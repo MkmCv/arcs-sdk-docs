@@ -1,0 +1,955 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="lsf__client_2fifo_2fifo_8h" kind="file" language="C++">
+    <compoundname>fifo.h</compoundname>
+    <includes refid="lsf__client_2fifo_2circ__arr_8h" local="yes">circ_arr.h</includes>
+    <incdepgraph>
+      <node id="2">
+        <label>circ_arr.h</label>
+        <link refid="lsf__client_2fifo_2circ__arr_8h"/>
+      </node>
+      <node id="1">
+        <label>arcs-base/hal/chip/arcs/include/lsf_client/fifo/fifo.h</label>
+        <link refid="lsf__client_2fifo_2fifo_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+    </incdepgraph>
+    <innerclass refid="structFIFO__T" prot="public">FIFO_T</innerclass>
+    <sectiondef kind="user-defined">
+      <header>Initialization</header>
+      <memberdef kind="define" id="lsf__client_2fifo_2fifo_8h_1a6648631326fb1ee90d32d723917a8477" prot="public" static="no">
+        <name>FIFO_DECLARE</name>
+        <param><defname>q</defname></param>
+        <param><defname>b</defname></param>
+        <param><defname>sz</defname></param>
+        <initializer>    <ref refid="lsf__client_2ic__stream_8h_1a36cd8bd51b4262abc50a8d9d0dfe9ec2" kindref="member">FIFO_CELL_T</ref> b [sz]; \
+    <ref refid="structFIFO__T" kindref="compound">FIFO_T</ref> q = { head: { w: (b) }, tail: { w: (b) }, base: (b), end: (b) + (sz), \
+                 size: (sz), max: (sz), mask: (sz) - 1, \
+                 next_frame: <ref refid="ic__message_8c_1a070d2ce7b6bb7e5c05602aa8c308d0c4" kindref="member">NULL</ref>, frame_size: 0 }</initializer>
+        <briefdescription>
+<para>Declares and statically initializes a queue. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/lsf_client/fifo/fifo.h" line="120" column="11" bodyfile="arcs-base/hal/chip/arcs/include/lsf_client/fifo/fifo.h" bodystart="120" bodyend="124"/>
+      </memberdef>
+      <memberdef kind="define" id="lsf__client_2fifo_2fifo_8h_1aa3dd5c12fb0eea2a46758bf8973f252e" prot="public" static="no">
+        <name>FIFO_INIT</name>
+        <param><defname>q</defname></param>
+        <param><defname>b</defname></param>
+        <param><defname>sz</defname></param>
+        <initializer>    (\
+    (q)-&gt;<ref refid="lsf__client_2fifo_2fifo_8h_1a3adaa30a9956fcde00a2418256d1acd7" kindref="member">tail.w</ref> = (q)-&gt;<ref refid="lsf__client_2fifo_2fifo_8h_1a3adaa30a9956fcde00a2418256d1acd7" kindref="member">head.w</ref> = (b), \
+    (q)-&gt;base = (b), \
+    (q)-&gt;end = (b) + (sz), \
+    (q)-&gt;<ref refid="client_2disk__mem_8h_1ab2c6b258f02add8fdf4cfc7c371dd772" kindref="member">size</ref> = (q)-&gt;<ref refid="rf__fxp_8h_1affe776513b24d84b39af8ab0930fef7f" kindref="member">max</ref> = (sz), (q)-&gt;mask = (sz) - 1, \
+    (q)-&gt;frame_size = 0, (q)-&gt;next_frame = <ref refid="ic__message_8c_1a070d2ce7b6bb7e5c05602aa8c308d0c4" kindref="member">NULL</ref> \
+  )</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/lsf_client/fifo/fifo.h" line="138" column="12" bodyfile="arcs-base/hal/chip/arcs/include/lsf_client/fifo/fifo.h" bodystart="138" bodyend="144"/>
+      </memberdef>
+      <memberdef kind="define" id="lsf__client_2fifo_2fifo_8h_1ac98dbb4586b6d5552f2e041819b061a5" prot="public" static="no">
+        <name>FIFO_INIT_FRAME</name>
+        <param><defname>q</defname></param>
+        <param><defname>fs</defname></param>
+        <initializer>    ( \
+    (q)-&gt;frame_size = fs, \
+    (q)-&gt;next_frame = (fs) == 0 ? 0 : (q)-&gt;base + fs \
+  )</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Configures queue for framed-insertion mode <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>fs</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>frame size (zero for no framing) </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/lsf_client/fifo/fifo.h" line="148" column="11" bodyfile="arcs-base/hal/chip/arcs/include/lsf_client/fifo/fifo.h" bodystart="148" bodyend="151"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="user-defined">
+      <header>Producers</header>
+      <description><para>Producer primitives. These functions add/insert elements. Insertion methods are of two kinds<itemizedlist>
+<listitem>
+</listitem>
+</itemizedlist>
+</para>
+</description>
+      <memberdef kind="define" id="lsf__client_2fifo_2fifo_8h_1a0d286846148320bdd9e4e6b21a4848b4" prot="public" static="no">
+        <name>FIFO_FULL</name>
+        <param><defname>q</defname></param>
+        <initializer>    <ref refid="lsf__client_2fifo_2fifo_8h_1af3f13b240ceda7eef4168d72a25e2402" kindref="member">fifo_full</ref> (q)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/lsf_client/fifo/fifo.h" line="187" column="11" bodyfile="arcs-base/hal/chip/arcs/include/lsf_client/fifo/fifo.h" bodystart="187" bodyend="188"/>
+      </memberdef>
+      <memberdef kind="define" id="lsf__client_2fifo_2fifo_8h_1a97454cef0d6c5b4f4fe463cd9d7d306d" prot="public" static="no">
+        <name>FIFO_AVAIL</name>
+        <param><defname>q</defname></param>
+        <initializer>    <ref refid="lsf__client_2fifo_2fifo_8h_1a7b64d5e464e5b2bf599a7d21b3facde1" kindref="member">fifo_avail</ref> (q)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/lsf_client/fifo/fifo.h" line="205" column="11" bodyfile="arcs-base/hal/chip/arcs/include/lsf_client/fifo/fifo.h" bodystart="205" bodyend="206"/>
+      </memberdef>
+      <memberdef kind="define" id="lsf__client_2fifo_2fifo_8h_1a26532e1ddc81d034da5f64d8052ae2ac" prot="public" static="no">
+        <name>FIFO_LAVAIL</name>
+        <param><defname>q</defname></param>
+        <initializer>    <ref refid="lsf__client_2fifo_2fifo_8h_1af238947612ab84007b7295f1346baacd" kindref="member">fifo_lavail</ref> (q)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/lsf_client/fifo/fifo.h" line="223" column="11" bodyfile="arcs-base/hal/chip/arcs/include/lsf_client/fifo/fifo.h" bodystart="223" bodyend="224"/>
+      </memberdef>
+      <memberdef kind="define" id="lsf__client_2fifo_2fifo_8h_1af5676c185e6722ae6c8af77acb4702d6" prot="public" static="no">
+        <name>FIFO_INS</name>
+        <param><defname>q</defname></param>
+        <param><defname>x</defname></param>
+        <initializer>    (\
+    *((q)-&gt;<ref refid="lsf__client_2fifo_2fifo_8h_1a566211fd6c58af48345153125247a0ec" kindref="member">tail.l</ref>) = (x), \
+    (q)-&gt;<ref refid="lsf__client_2fifo_2fifo_8h_1a3adaa30a9956fcde00a2418256d1acd7" kindref="member">tail.w</ref> = <ref refid="lsf__client_2fifo_2circ__arr_8h_1a66252b58722a8b4fbb7899b61e0acbb8" kindref="member">CIRC_ARR_ADV_PTR</ref> ((q)-&gt;<ref refid="lsf__client_2fifo_2fifo_8h_1a566211fd6c58af48345153125247a0ec" kindref="member">tail.l</ref>, (q)-&gt;base, (q)-&gt;end) \
+  )</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/lsf_client/fifo/fifo.h" line="226" column="11" bodyfile="arcs-base/hal/chip/arcs/include/lsf_client/fifo/fifo.h" bodystart="226" bodyend="229"/>
+      </memberdef>
+      <memberdef kind="define" id="lsf__client_2fifo_2fifo_8h_1ac58da09c1cd58d956e8cb065cebf5fde" prot="public" static="no">
+        <name>FIFO_INS_CHK</name>
+        <param><defname>q</defname></param>
+        <param><defname>x</defname></param>
+        <initializer>    (<ref refid="lsf__client_2fifo_2fifo_8h_1a0d286846148320bdd9e4e6b21a4848b4" kindref="member">FIFO_FULL</ref> (q) ? <ref refid="lsf__client_2ic__stream_8h_1aa93f0eb578d23995850d61f7d61c55c1" kindref="member">FALSE</ref> : (<ref refid="lsf__client_2fifo_2fifo_8h_1af5676c185e6722ae6c8af77acb4702d6" kindref="member">FIFO_INS</ref> (q, x), <ref refid="lsf__client_2ic__stream_8h_1aa8cecfc5c5c054d2875c03e77b7be15d" kindref="member">TRUE</ref>))</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/lsf_client/fifo/fifo.h" line="230" column="11" bodyfile="arcs-base/hal/chip/arcs/include/lsf_client/fifo/fifo.h" bodystart="230" bodyend="231"/>
+      </memberdef>
+      <memberdef kind="define" id="lsf__client_2fifo_2fifo_8h_1acebce69aae3c6806e21e49a51bbc43dd" prot="public" static="no">
+        <name>FIFO_SWALLOW_SLOTS</name>
+        <param><defname>q</defname></param>
+        <param><defname>delta</defname></param>
+        <initializer>    (\
+    ((q)-&gt;<ref refid="lsf__client_2fifo_2fifo_8h_1a3adaa30a9956fcde00a2418256d1acd7" kindref="member">tail.w</ref> = <ref refid="lsf__client_2fifo_2circ__arr_8h_1a67766b36015dc3214d5a8bbbd991c61f" kindref="member">CIRC_ARR_WRAP_FWD</ref> ((q)-&gt;<ref refid="lsf__client_2fifo_2fifo_8h_1a566211fd6c58af48345153125247a0ec" kindref="member">tail.l</ref> + delta, (q)-&gt;end, (q)-&gt;<ref refid="client_2disk__mem_8h_1ab2c6b258f02add8fdf4cfc7c371dd772" kindref="member">size</ref>)) \
+  )</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/lsf_client/fifo/fifo.h" line="249" column="12" bodyfile="arcs-base/hal/chip/arcs/include/lsf_client/fifo/fifo.h" bodystart="249" bodyend="251"/>
+      </memberdef>
+      <memberdef kind="define" id="lsf__client_2fifo_2fifo_8h_1a3027ec95f8ad7307aa5115bba61676a7" prot="public" static="no">
+        <name>FIFO_SWALLOW</name>
+        <param><defname>q</defname></param>
+        <param><defname>delta</defname></param>
+        <initializer>    ((q)-&gt;<ref refid="lsf__client_2fifo_2fifo_8h_1a3adaa30a9956fcde00a2418256d1acd7" kindref="member">tail.w</ref> = <ref refid="lsf__client_2fifo_2circ__arr_8h_1a514a4caf9ce228ac859fa6b49eb322f9" kindref="member">CIRC_ARR_WRAP_END</ref> ((q)-&gt;<ref refid="lsf__client_2fifo_2fifo_8h_1a566211fd6c58af48345153125247a0ec" kindref="member">tail.l</ref> + delta, (q)-&gt;base, (q)-&gt;end))</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/lsf_client/fifo/fifo.h" line="259" column="12" bodyfile="arcs-base/hal/chip/arcs/include/lsf_client/fifo/fifo.h" bodystart="259" bodyend="260"/>
+      </memberdef>
+      <memberdef kind="define" id="lsf__client_2fifo_2fifo_8h_1a22f7735d0306b15e989582c65ee24026" prot="public" static="no">
+        <name>FIFO_INS_BLK</name>
+        <param><defname>q</defname></param>
+        <param><defname>ptr</defname></param>
+        <param><defname>len</defname></param>
+        <initializer>    (\
+    memcpy ((<ref refid="lsf__client_2ic__stream_8h_1a36cd8bd51b4262abc50a8d9d0dfe9ec2" kindref="member">FIFO_CELL_T</ref> *) (q)-&gt;<ref refid="lsf__client_2fifo_2fifo_8h_1a566211fd6c58af48345153125247a0ec" kindref="member">tail.l</ref>, ptr, (len) * sizeof (<ref refid="lsf__client_2ic__stream_8h_1a36cd8bd51b4262abc50a8d9d0dfe9ec2" kindref="member">FIFO_CELL_T</ref>)), \
+    <ref refid="lsf__client_2fifo_2fifo_8h_1a3027ec95f8ad7307aa5115bba61676a7" kindref="member">FIFO_SWALLOW</ref> (q, len) \
+  )</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/lsf_client/fifo/fifo.h" line="263" column="11" bodyfile="arcs-base/hal/chip/arcs/include/lsf_client/fifo/fifo.h" bodystart="263" bodyend="266"/>
+      </memberdef>
+      <memberdef kind="define" id="lsf__client_2fifo_2fifo_8h_1a1fe2c2ef83a298c6672419ebcc59c95f" prot="public" static="no">
+        <name>FIFO_INS_BLK_CHK</name>
+        <param><defname>q</defname></param>
+        <param><defname>ptr</defname></param>
+        <param><defname>len</defname></param>
+        <initializer>    (<ref refid="lsf__client_2fifo_2fifo_8h_1a26532e1ddc81d034da5f64d8052ae2ac" kindref="member">FIFO_LAVAIL</ref> (q) &gt;= (len) ? (<ref refid="lsf__client_2fifo_2fifo_8h_1a22f7735d0306b15e989582c65ee24026" kindref="member">FIFO_INS_BLK</ref> (q, ptr, len), <ref refid="lsf__client_2ic__stream_8h_1aa8cecfc5c5c054d2875c03e77b7be15d" kindref="member">TRUE</ref>) : <ref refid="lsf__client_2ic__stream_8h_1aa93f0eb578d23995850d61f7d61c55c1" kindref="member">FALSE</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/lsf_client/fifo/fifo.h" line="267" column="11" bodyfile="arcs-base/hal/chip/arcs/include/lsf_client/fifo/fifo.h" bodystart="267" bodyend="268"/>
+      </memberdef>
+      <memberdef kind="define" id="lsf__client_2fifo_2fifo_8h_1ae195b0e0f38bccf96c34fe11d52bc9f1" prot="public" static="no">
+        <name>FIFO_INS_FRAME_CHK</name>
+        <param><defname>q</defname></param>
+        <param><defname>x</defname></param>
+        <initializer>    <ref refid="lsf__client_2fifo_2fifo_8h_1a4ade41815d515cc33ea332de0e3c3e33" kindref="member">fifo_ins_frame_chk</ref> (q, x)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/lsf_client/fifo/fifo.h" line="308" column="11" bodyfile="arcs-base/hal/chip/arcs/include/lsf_client/fifo/fifo.h" bodystart="308" bodyend="309"/>
+      </memberdef>
+      <memberdef kind="function" id="lsf__client_2fifo_2fifo_8h_1af3f13b240ceda7eef4168d72a25e2402" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type><ref refid="lsf__client_2ic__stream_8h_1a050c65e107f0c828f856a231f4b4e788" kindref="member">BOOL</ref></type>
+        <definition>static BOOL fifo_full</definition>
+        <argsstring>(const FIFO_T *q)</argsstring>
+        <name>fifo_full</name>
+        <param>
+          <type>const <ref refid="structFIFO__T" kindref="compound">FIFO_T</ref> *</type>
+          <declname>q</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>copying insertions enqueue elements one at a time or in blocks. One-by-one insertions operate in framed or unframed mode. In framed mode, the <ref refid="lsf__client_2fifo_2fifo_8h_1a4ade41815d515cc33ea332de0e3c3e33" kindref="member">fifo_ins_frame_chk()</ref> keeps track of frame boundaries and notifies the caller once a new frame has been filled.  direct access insertion <ndash/> unused slots beyond the tail (tail) of the queue are modified directly, then the tail pointer is updated. The user is responsible for not crossing over the dummy slot. Checks whether the queue is full. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/lsf_client/fifo/fifo.h" line="173" column="24" bodyfile="arcs-base/hal/chip/arcs/include/lsf_client/fifo/fifo.h" bodystart="173" bodyend="186"/>
+      </memberdef>
+      <memberdef kind="function" id="lsf__client_2fifo_2fifo_8h_1a7b64d5e464e5b2bf599a7d21b3facde1" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>int</type>
+        <definition>static int fifo_avail</definition>
+        <argsstring>(const FIFO_T *q)</argsstring>
+        <name>fifo_avail</name>
+        <param>
+          <type>const <ref refid="structFIFO__T" kindref="compound">FIFO_T</ref> *</type>
+          <declname>q</declname>
+        </param>
+        <briefdescription>
+<para>Counts available slots. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/lsf_client/fifo/fifo.h" line="191" column="25" bodyfile="arcs-base/hal/chip/arcs/include/lsf_client/fifo/fifo.h" bodystart="191" bodyend="204"/>
+      </memberdef>
+      <memberdef kind="function" id="lsf__client_2fifo_2fifo_8h_1af238947612ab84007b7295f1346baacd" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>int</type>
+        <definition>static int fifo_lavail</definition>
+        <argsstring>(const FIFO_T *q)</argsstring>
+        <name>fifo_lavail</name>
+        <param>
+          <type>const <ref refid="structFIFO__T" kindref="compound">FIFO_T</ref> *</type>
+          <declname>q</declname>
+        </param>
+        <briefdescription>
+<para>Counts slots available without wrapping. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/lsf_client/fifo/fifo.h" line="209" column="25" bodyfile="arcs-base/hal/chip/arcs/include/lsf_client/fifo/fifo.h" bodystart="209" bodyend="222"/>
+      </memberdef>
+      <memberdef kind="function" id="lsf__client_2fifo_2fifo_8h_1a4ade41815d515cc33ea332de0e3c3e33" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type><ref refid="lsf__client_2ic__stream_8h_1a050c65e107f0c828f856a231f4b4e788" kindref="member">BOOL</ref></type>
+        <definition>static BOOL fifo_ins_frame_chk</definition>
+        <argsstring>(FIFO_T *q, FIFO_CELL_T x)</argsstring>
+        <name>fifo_ins_frame_chk</name>
+        <param>
+          <type><ref refid="structFIFO__T" kindref="compound">FIFO_T</ref> *</type>
+          <declname>q</declname>
+        </param>
+        <param>
+          <type><ref refid="lsf__client_2ic__stream_8h_1a36cd8bd51b4262abc50a8d9d0dfe9ec2" kindref="member">FIFO_CELL_T</ref></type>
+          <declname>x</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Inserts and checks current frame. If full, advances frame pointer. No overflow check. <simplesect kind="return"><para>current frame full </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/lsf_client/fifo/fifo.h" line="294" column="24" bodyfile="arcs-base/hal/chip/arcs/include/lsf_client/fifo/fifo.h" bodystart="294" bodyend="307"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="user-defined">
+      <header>Consumers</header>
+      <description><para>Consumer primitives. These functions remove elements from queue. </para>
+</description>
+      <memberdef kind="define" id="lsf__client_2fifo_2fifo_8h_1aa37c3c8d8ecada8c6abb707873393fd9" prot="public" static="no">
+        <name>FIFO_EMPTY</name>
+        <param><defname>q</defname></param>
+        <initializer>    <ref refid="lsf__client_2fifo_2fifo_8h_1a7bedd3dc0d99306e2e800a8eb9e1ff81" kindref="member">fifo_empty</ref> (q)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/lsf_client/fifo/fifo.h" line="325" column="11" bodyfile="arcs-base/hal/chip/arcs/include/lsf_client/fifo/fifo.h" bodystart="325" bodyend="326"/>
+      </memberdef>
+      <memberdef kind="define" id="lsf__client_2fifo_2fifo_8h_1af92b61919718428e0508d9e5b44134bd" prot="public" static="no">
+        <name>FIFO_LEN</name>
+        <param><defname>q</defname></param>
+        <initializer>    <ref refid="lsf__client_2fifo_2fifo_8h_1ac716076e5227e2891d116de83bdf99bc" kindref="member">fifo_len</ref> (q)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/lsf_client/fifo/fifo.h" line="342" column="11" bodyfile="arcs-base/hal/chip/arcs/include/lsf_client/fifo/fifo.h" bodystart="342" bodyend="343"/>
+      </memberdef>
+      <memberdef kind="define" id="lsf__client_2fifo_2fifo_8h_1ab783a38ac9b99c01609767f4c567b8c2" prot="public" static="no">
+        <name>FIFO_USED</name>
+        <param><defname>q</defname></param>
+        <initializer>    <ref refid="lsf__client_2fifo_2fifo_8h_1af92b61919718428e0508d9e5b44134bd" kindref="member">FIFO_LEN</ref> (q)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/lsf_client/fifo/fifo.h" line="344" column="11" bodyfile="arcs-base/hal/chip/arcs/include/lsf_client/fifo/fifo.h" bodystart="344" bodyend="345"/>
+      </memberdef>
+      <memberdef kind="define" id="lsf__client_2fifo_2fifo_8h_1a933c6f2c103d7c8cefb0a5d409d8fcbf" prot="public" static="no">
+        <name>FIFO_LUSED</name>
+        <param><defname>q</defname></param>
+        <initializer>    <ref refid="lsf__client_2fifo_2fifo_8h_1ad955f16bc8d9dca606f566af8993747b" kindref="member">fifo_lused</ref> (q)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/lsf_client/fifo/fifo.h" line="356" column="11" bodyfile="arcs-base/hal/chip/arcs/include/lsf_client/fifo/fifo.h" bodystart="356" bodyend="357"/>
+      </memberdef>
+      <memberdef kind="define" id="lsf__client_2fifo_2fifo_8h_1a4f9e27f4bf5d0427787df69aa7cbd571" prot="public" static="no">
+        <name>FIFO_PEEK</name>
+        <param><defname>q</defname></param>
+        <initializer>(*((q)-&gt;<ref refid="lsf__client_2fifo_2fifo_8h_1a566211fd6c58af48345153125247a0ec" kindref="member">head.l</ref>))</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/lsf_client/fifo/fifo.h" line="359" column="11" bodyfile="arcs-base/hal/chip/arcs/include/lsf_client/fifo/fifo.h" bodystart="359" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="lsf__client_2fifo_2fifo_8h_1ad4e64a7d0da4b3d7f65938851be71cdb" prot="public" static="no">
+        <name>FIFO_READ</name>
+        <param><defname>q</defname></param>
+        <initializer>    <ref refid="lsf__client_2fifo_2fifo_8h_1a6315bea9c816369b073772f5b02394a8" kindref="member">fifo_read</ref> (q)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/lsf_client/fifo/fifo.h" line="373" column="11" bodyfile="arcs-base/hal/chip/arcs/include/lsf_client/fifo/fifo.h" bodystart="373" bodyend="374"/>
+      </memberdef>
+      <memberdef kind="define" id="lsf__client_2fifo_2fifo_8h_1a17e415cc884e2b2fb1eb0b0cddcfa369" prot="public" static="no">
+        <name>FIFO_DROP</name>
+        <param><defname>q</defname></param>
+        <param><defname>n</defname></param>
+        <initializer>    (\
+    ((q)-&gt;<ref refid="lsf__client_2fifo_2fifo_8h_1a3adaa30a9956fcde00a2418256d1acd7" kindref="member">head.w</ref> = <ref refid="lsf__client_2fifo_2circ__arr_8h_1a67766b36015dc3214d5a8bbbd991c61f" kindref="member">CIRC_ARR_WRAP_FWD</ref> ((q)-&gt;<ref refid="lsf__client_2fifo_2fifo_8h_1a566211fd6c58af48345153125247a0ec" kindref="member">head.l</ref> + n, (q)-&gt;end, (q)-&gt;<ref refid="client_2disk__mem_8h_1ab2c6b258f02add8fdf4cfc7c371dd772" kindref="member">size</ref>)) \
+  )</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/lsf_client/fifo/fifo.h" line="383" column="12" bodyfile="arcs-base/hal/chip/arcs/include/lsf_client/fifo/fifo.h" bodystart="383" bodyend="385"/>
+      </memberdef>
+      <memberdef kind="define" id="lsf__client_2fifo_2fifo_8h_1a2a5f12cfb5d71cd0d721cfa11d398c5b" prot="public" static="no">
+        <name>FIFO_CLEAR</name>
+        <param><defname>q</defname></param>
+        <initializer>    ((q)-&gt;<ref refid="lsf__client_2fifo_2fifo_8h_1a3adaa30a9956fcde00a2418256d1acd7" kindref="member">head.w</ref> = (<ref refid="lsf__client_2ic__stream_8h_1a36cd8bd51b4262abc50a8d9d0dfe9ec2" kindref="member">FIFO_CELL_T</ref> *) (q)-&gt;<ref refid="lsf__client_2fifo_2fifo_8h_1ade62eff4482550b006f92dcf0966a747" kindref="member">tail.r</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/lsf_client/fifo/fifo.h" line="388" column="11" bodyfile="arcs-base/hal/chip/arcs/include/lsf_client/fifo/fifo.h" bodystart="388" bodyend="389"/>
+      </memberdef>
+      <memberdef kind="define" id="lsf__client_2fifo_2fifo_8h_1a3eecf77a42f848b33cf7845b5a2042d6" prot="public" static="no">
+        <name>FIFO_RESET</name>
+        <param><defname>q</defname></param>
+        <initializer>    ((q)-&gt;<ref refid="lsf__client_2fifo_2fifo_8h_1a3adaa30a9956fcde00a2418256d1acd7" kindref="member">tail.w</ref> = (q)-&gt;<ref refid="lsf__client_2fifo_2fifo_8h_1a3adaa30a9956fcde00a2418256d1acd7" kindref="member">head.w</ref> = (q)-&gt;base)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/lsf_client/fifo/fifo.h" line="390" column="11" bodyfile="arcs-base/hal/chip/arcs/include/lsf_client/fifo/fifo.h" bodystart="390" bodyend="391"/>
+      </memberdef>
+      <memberdef kind="define" id="lsf__client_2fifo_2fifo_8h_1a5b727b1a131eae3f15eb81740d905ae2" prot="public" static="no">
+        <name>FIFO_READ_BLK</name>
+        <param><defname>q</defname></param>
+        <param><defname>ptr</defname></param>
+        <param><defname>len</defname></param>
+        <initializer>    ( \
+    memcpy (ptr, (<ref refid="lsf__client_2ic__stream_8h_1a36cd8bd51b4262abc50a8d9d0dfe9ec2" kindref="member">FIFO_CELL_T</ref> *) (q)-&gt;<ref refid="lsf__client_2fifo_2fifo_8h_1a566211fd6c58af48345153125247a0ec" kindref="member">head.l</ref>, len * sizeof (<ref refid="lsf__client_2ic__stream_8h_1a36cd8bd51b4262abc50a8d9d0dfe9ec2" kindref="member">FIFO_CELL_T</ref>)), \
+    <ref refid="lsf__client_2fifo_2fifo_8h_1a17e415cc884e2b2fb1eb0b0cddcfa369" kindref="member">FIFO_DROP</ref> (q, len) \
+  )</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/lsf_client/fifo/fifo.h" line="393" column="11" bodyfile="arcs-base/hal/chip/arcs/include/lsf_client/fifo/fifo.h" bodystart="393" bodyend="396"/>
+      </memberdef>
+      <memberdef kind="function" id="lsf__client_2fifo_2fifo_8h_1a7bedd3dc0d99306e2e800a8eb9e1ff81" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type><ref refid="lsf__client_2ic__stream_8h_1a050c65e107f0c828f856a231f4b4e788" kindref="member">BOOL</ref></type>
+        <definition>static BOOL fifo_empty</definition>
+        <argsstring>(const FIFO_T *q)</argsstring>
+        <name>fifo_empty</name>
+        <param>
+          <type>const <ref refid="structFIFO__T" kindref="compound">FIFO_T</ref> *</type>
+          <declname>q</declname>
+        </param>
+        <briefdescription>
+<para>Checks whether the queue is empty. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/lsf_client/fifo/fifo.h" line="316" column="24" bodyfile="arcs-base/hal/chip/arcs/include/lsf_client/fifo/fifo.h" bodystart="316" bodyend="324"/>
+      </memberdef>
+      <memberdef kind="function" id="lsf__client_2fifo_2fifo_8h_1ac716076e5227e2891d116de83bdf99bc" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>int</type>
+        <definition>static int fifo_len</definition>
+        <argsstring>(const FIFO_T *q)</argsstring>
+        <name>fifo_len</name>
+        <param>
+          <type>const <ref refid="structFIFO__T" kindref="compound">FIFO_T</ref> *</type>
+          <declname>q</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/lsf_client/fifo/fifo.h" line="328" column="25" bodyfile="arcs-base/hal/chip/arcs/include/lsf_client/fifo/fifo.h" bodystart="328" bodyend="341"/>
+      </memberdef>
+      <memberdef kind="function" id="lsf__client_2fifo_2fifo_8h_1ad955f16bc8d9dca606f566af8993747b" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>int</type>
+        <definition>static int fifo_lused</definition>
+        <argsstring>(const FIFO_T *q)</argsstring>
+        <name>fifo_lused</name>
+        <param>
+          <type>const <ref refid="structFIFO__T" kindref="compound">FIFO_T</ref> *</type>
+          <declname>q</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/lsf_client/fifo/fifo.h" line="347" column="25" bodyfile="arcs-base/hal/chip/arcs/include/lsf_client/fifo/fifo.h" bodystart="347" bodyend="355"/>
+      </memberdef>
+      <memberdef kind="function" id="lsf__client_2fifo_2fifo_8h_1a6315bea9c816369b073772f5b02394a8" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type><ref refid="lsf__client_2ic__stream_8h_1a36cd8bd51b4262abc50a8d9d0dfe9ec2" kindref="member">FIFO_CELL_T</ref></type>
+        <definition>static FIFO_CELL_T fifo_read</definition>
+        <argsstring>(FIFO_T *q)</argsstring>
+        <name>fifo_read</name>
+        <param>
+          <type><ref refid="structFIFO__T" kindref="compound">FIFO_T</ref> *</type>
+          <declname>q</declname>
+        </param>
+        <briefdescription>
+<para>Removes slots from queue, without checking for underflow. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/lsf_client/fifo/fifo.h" line="368" column="31" bodyfile="arcs-base/hal/chip/arcs/include/lsf_client/fifo/fifo.h" bodystart="368" bodyend="372"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="define">
+      <memberdef kind="define" id="lsf__client_2fifo_2fifo_8h_1a612f1ad72b3a50b4d9830bcbb3b50b42" prot="public" static="no">
+        <name>BASIC_FIFO_REVISION</name>
+        <initializer>&quot;$Revision: 1.7 $&quot;</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/lsf_client/fifo/fifo.h" line="42" column="9" bodyfile="arcs-base/hal/chip/arcs/include/lsf_client/fifo/fifo.h" bodystart="42" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="lsf__client_2fifo_2fifo_8h_1ae926807bd6da66f484d097d37ad4f636" prot="public" static="no">
+        <name>FIFO_SIZE_T</name>
+        <initializer>int</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Some signed type. Defaults to <computeroutput>int</computeroutput> </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/lsf_client/fifo/fifo.h" line="59" column="9" bodyfile="arcs-base/hal/chip/arcs/include/lsf_client/fifo/fifo.h" bodystart="59" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="lsf__client_2fifo_2fifo_8h_1aa442c49517bf07df0d17b7de5555d869" prot="public" static="no">
+        <name>BASIC_FIFO_T</name>
+        <initializer><ref refid="structFIFO__T" kindref="compound">FIFO_T</ref></initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/lsf_client/fifo/fifo.h" line="65" column="9" bodyfile="arcs-base/hal/chip/arcs/include/lsf_client/fifo/fifo.h" bodystart="65" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="var">
+      <memberdef kind="variable" id="lsf__client_2fifo_2fifo_8h_1a3adaa30a9956fcde00a2418256d1acd7" prot="public" static="no" mutable="no">
+        <type>volatile <ref refid="lsf__client_2ic__stream_8h_1a36cd8bd51b4262abc50a8d9d0dfe9ec2" kindref="member">FIFO_CELL_T</ref> *volatile</type>
+        <definition>volatile FIFO_CELL_T* volatile w</definition>
+        <argsstring></argsstring>
+        <name>w</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/lsf_client/fifo/fifo.h" line="0" column="36" bodyfile="arcs-base/hal/chip/arcs/include/lsf_client/fifo/fifo.h" bodystart="0" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="lsf__client_2fifo_2fifo_8h_1ade62eff4482550b006f92dcf0966a747" prot="public" static="no" mutable="no">
+        <type>volatile <ref refid="lsf__client_2ic__stream_8h_1a36cd8bd51b4262abc50a8d9d0dfe9ec2" kindref="member">FIFO_CELL_T</ref> *volatile const</type>
+        <definition>volatile FIFO_CELL_T* volatile const r</definition>
+        <argsstring></argsstring>
+        <name>r</name>
+        <briefdescription>
+<para>writeable version </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/lsf_client/fifo/fifo.h" line="1" column="42" bodyfile="arcs-base/hal/chip/arcs/include/lsf_client/fifo/fifo.h" bodystart="1" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="lsf__client_2fifo_2fifo_8h_1a566211fd6c58af48345153125247a0ec" prot="public" static="no" mutable="no">
+        <type>volatile <ref refid="lsf__client_2ic__stream_8h_1a36cd8bd51b4262abc50a8d9d0dfe9ec2" kindref="member">FIFO_CELL_T</ref> *const</type>
+        <definition>volatile FIFO_CELL_T* const l</definition>
+        <argsstring></argsstring>
+        <name>l</name>
+        <briefdescription>
+<para>read-only version </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/lsf_client/fifo/fifo.h" line="2" column="33" bodyfile="arcs-base/hal/chip/arcs/include/lsf_client/fifo/fifo.h" bodystart="2" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>Basic FIFO implementation. <simplesect kind="author"><para>Dan A. Muresan </para>
+</simplesect>
+<simplesect kind="date"><para>July - September 2003</para>
+</simplesect>
+<simplesect kind="rcs"><title>Revision</title><para>1.7 </para>
+</simplesect>
+Note: producers insert (add) elements to tail of queue; consumers remove elements from head of queue </para>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1" refid="lsf__client_2fifo_2fifo_8h_1ade62eff4482550b006f92dcf0966a747" refkind="member"><highlight class="comment">/*</highlight></codeline>
+<codeline lineno="2" refid="lsf__client_2fifo_2fifo_8h_1a566211fd6c58af48345153125247a0ec" refkind="member"><highlight class="comment">Copyright<sp/>(c)<sp/>2004-2006,<sp/>Dan<sp/>Muresan</highlight></codeline>
+<codeline lineno="3"><highlight class="comment">All<sp/>rights<sp/>reserved.</highlight></codeline>
+<codeline lineno="4"><highlight class="comment"></highlight></codeline>
+<codeline lineno="5"><highlight class="comment">Redistribution<sp/>and<sp/>use<sp/>in<sp/>source<sp/>and<sp/>binary<sp/>forms,<sp/>with<sp/>or<sp/>without</highlight></codeline>
+<codeline lineno="6"><highlight class="comment">modification,<sp/>are<sp/>permitted<sp/>provided<sp/>that<sp/>the<sp/>following<sp/>conditions<sp/>are</highlight></codeline>
+<codeline lineno="7"><highlight class="comment">met:</highlight></codeline>
+<codeline lineno="8"><highlight class="comment"></highlight></codeline>
+<codeline lineno="9"><highlight class="comment">*<sp/>Redistributions<sp/>of<sp/>source<sp/>code<sp/>must<sp/>retain<sp/>the<sp/>above<sp/>copyright<sp/>notice,</highlight></codeline>
+<codeline lineno="10"><highlight class="comment">this<sp/>list<sp/>of<sp/>conditions<sp/>and<sp/>the<sp/>following<sp/>disclaimer.</highlight></codeline>
+<codeline lineno="11"><highlight class="comment"></highlight></codeline>
+<codeline lineno="12"><highlight class="comment">*<sp/>Redistributions<sp/>in<sp/>binary<sp/>form<sp/>must<sp/>reproduce<sp/>the<sp/>above<sp/>copyright</highlight></codeline>
+<codeline lineno="13"><highlight class="comment">notice,<sp/>this<sp/>list<sp/>of<sp/>conditions<sp/>and<sp/>the<sp/>following<sp/>disclaimer<sp/>in<sp/>the</highlight></codeline>
+<codeline lineno="14"><highlight class="comment">documentation<sp/>and/or<sp/>other<sp/>materials<sp/>provided<sp/>with<sp/>the<sp/>distribution.</highlight></codeline>
+<codeline lineno="15"><highlight class="comment"></highlight></codeline>
+<codeline lineno="16"><highlight class="comment">*<sp/>The<sp/>names<sp/>of<sp/>the<sp/>copyright<sp/>holders<sp/>may<sp/>be<sp/>used<sp/>to<sp/>endorse<sp/>or<sp/>promote</highlight></codeline>
+<codeline lineno="17"><highlight class="comment">products<sp/>derived<sp/>from<sp/>this<sp/>software<sp/>without<sp/>specific<sp/>prior<sp/>written</highlight></codeline>
+<codeline lineno="18"><highlight class="comment">permission.</highlight></codeline>
+<codeline lineno="19"><highlight class="comment"></highlight></codeline>
+<codeline lineno="20"><highlight class="comment">THIS<sp/>SOFTWARE<sp/>IS<sp/>PROVIDED<sp/>BY<sp/>THE<sp/>COPYRIGHT<sp/>HOLDERS<sp/>AND<sp/>CONTRIBUTORS<sp/>&quot;AS</highlight></codeline>
+<codeline lineno="21"><highlight class="comment">IS&quot;<sp/>AND<sp/>ANY<sp/>EXPRESS<sp/>OR<sp/>IMPLIED<sp/>WARRANTIES,<sp/>INCLUDING,<sp/>BUT<sp/>NOT<sp/>LIMITED</highlight></codeline>
+<codeline lineno="22"><highlight class="comment">TO,<sp/>THE<sp/>IMPLIED<sp/>WARRANTIES<sp/>OF<sp/>MERCHANTABILITY<sp/>AND<sp/>FITNESS<sp/>FOR<sp/>A</highlight></codeline>
+<codeline lineno="23"><highlight class="comment">PARTICULAR<sp/>PURPOSE<sp/>ARE<sp/>DISCLAIMED.<sp/>IN<sp/>NO<sp/>EVENT<sp/>SHALL<sp/>THE<sp/>COPYRIGHT<sp/>OWNER</highlight></codeline>
+<codeline lineno="24"><highlight class="comment">OR<sp/>CONTRIBUTORS<sp/>BE<sp/>LIABLE<sp/>FOR<sp/>ANY<sp/>DIRECT,<sp/>INDIRECT,<sp/>INCIDENTAL,<sp/>SPECIAL,</highlight></codeline>
+<codeline lineno="25"><highlight class="comment">EXEMPLARY,<sp/>OR<sp/>CONSEQUENTIAL<sp/>DAMAGES<sp/>(INCLUDING,<sp/>BUT<sp/>NOT<sp/>LIMITED<sp/>TO,</highlight></codeline>
+<codeline lineno="26"><highlight class="comment">PROCUREMENT<sp/>OF<sp/>SUBSTITUTE<sp/>GOODS<sp/>OR<sp/>SERVICES;<sp/>LOSS<sp/>OF<sp/>USE,<sp/>DATA,<sp/>OR</highlight></codeline>
+<codeline lineno="27"><highlight class="comment">PROFITS;<sp/>OR<sp/>BUSINESS<sp/>INTERRUPTION)<sp/>HOWEVER<sp/>CAUSED<sp/>AND<sp/>ON<sp/>ANY<sp/>THEORY<sp/>OF</highlight></codeline>
+<codeline lineno="28"><highlight class="comment">LIABILITY,<sp/>WHETHER<sp/>IN<sp/>CONTRACT,<sp/>STRICT<sp/>LIABILITY,<sp/>OR<sp/>TORT<sp/>(INCLUDING</highlight></codeline>
+<codeline lineno="29"><highlight class="comment">NEGLIGENCE<sp/>OR<sp/>OTHERWISE)<sp/>ARISING<sp/>IN<sp/>ANY<sp/>WAY<sp/>OUT<sp/>OF<sp/>THE<sp/>USE<sp/>OF<sp/>THIS</highlight></codeline>
+<codeline lineno="30"><highlight class="comment">SOFTWARE,<sp/>EVEN<sp/>IF<sp/>ADVISED<sp/>OF<sp/>THE<sp/>POSSIBILITY<sp/>OF<sp/>SUCH<sp/>DAMAGE.</highlight></codeline>
+<codeline lineno="31"><highlight class="comment">*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="32"><highlight class="normal"></highlight></codeline>
+<codeline lineno="41"><highlight class="normal"></highlight></codeline>
+<codeline lineno="42" refid="lsf__client_2fifo_2fifo_8h_1a612f1ad72b3a50b4d9830bcbb3b50b42" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BASIC_FIFO_REVISION<sp/>&quot;$Revision:<sp/>1.7<sp/>$&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="43"><highlight class="normal"></highlight></codeline>
+<codeline lineno="44"><highlight class="normal"></highlight><highlight class="preprocessor">#if<sp/>0<sp/><sp/></highlight><highlight class="comment">//<sp/>REQUIRES</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="45"><highlight class="normal"></highlight><highlight class="preprocessor"><sp/><sp/>#define<sp/>STATIC_INLINE</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="46"><highlight class="normal"><sp/><sp/></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="lsf__client_2ic__stream_8h_1a050c65e107f0c828f856a231f4b4e788" kindref="member">BOOL</ref>;</highlight></codeline>
+<codeline lineno="47"><highlight class="normal"></highlight><highlight class="preprocessor"><sp/><sp/>#define<sp/>TRUE<sp/>1</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="48"><highlight class="normal"></highlight><highlight class="preprocessor"><sp/><sp/>#define<sp/>FALSE<sp/>0</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="49"><highlight class="normal"><sp/><sp/></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="lsf__client_2fifo_2fifo_8h_1ae926807bd6da66f484d097d37ad4f636" kindref="member">FIFO_SIZE_T</ref>;<sp/><sp/></highlight><highlight class="comment">//<sp/>optional:<sp/>some<sp/>signed<sp/>type</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="50"><highlight class="normal"><sp/><sp/></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="lsf__client_2ic__stream_8h_1a36cd8bd51b4262abc50a8d9d0dfe9ec2" kindref="member">FIFO_CELL_T</ref>;</highlight></codeline>
+<codeline lineno="51"><highlight class="normal"></highlight><highlight class="preprocessor"><sp/><sp/>#define<sp/>FIFO_T<sp/>myq<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>optional,<sp/>name<sp/>of<sp/>queue<sp/>type</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="52"><highlight class="normal"></highlight><highlight class="preprocessor"><sp/><sp/>#define<sp/>FIFO_P2_SIZE<sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>optimize<sp/>power-of-2<sp/>lengths</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="53"><highlight class="normal"></highlight><highlight class="preprocessor"><sp/><sp/>#define<sp/>FIFO_NO_DS<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>no<sp/>dummy<sp/>slot<sp/>convention</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="54"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="55"><highlight class="normal"></highlight></codeline>
+<codeline lineno="56"><highlight class="normal"></highlight><highlight class="preprocessor">#ifndef<sp/>FIFO_SIZE_T</highlight></codeline>
+<codeline lineno="59" refid="lsf__client_2fifo_2fifo_8h_1ae926807bd6da66f484d097d37ad4f636" refkind="member"><highlight class="preprocessor">#define<sp/>FIFO_SIZE_T<sp/>int</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="60"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="61"><highlight class="normal"></highlight></codeline>
+<codeline lineno="62"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="lsf__server_2fifo_2circ__arr_8h" kindref="compound">circ_arr.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="63"><highlight class="normal"></highlight></codeline>
+<codeline lineno="64"><highlight class="normal"></highlight><highlight class="preprocessor">#ifndef<sp/>BASIC_FIFO_T</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="65" refid="lsf__client_2fifo_2fifo_8h_1aa442c49517bf07df0d17b7de5555d869" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BASIC_FIFO_T<sp/>FIFO_T</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="66"><highlight class="normal"></highlight><highlight class="preprocessor">#else</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="67"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>FIFO_T<sp/>BASIC_FIFO_T</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="68"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="69"><highlight class="normal"></highlight></codeline>
+<codeline lineno="79" refid="structFIFO__T" refkind="compound"><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal">{</highlight></codeline>
+<codeline lineno="80" refid="structFIFO__T_1aa8ef0521c26833e2c688b9db5b84d4b9" refkind="member"><highlight class="normal"><sp/><sp/><ref refid="lsf__client_2ic__stream_8h_1a36cd8bd51b4262abc50a8d9d0dfe9ec2" kindref="member">FIFO_CELL_T</ref><sp/>*<ref refid="structFIFO__T_1aa8ef0521c26833e2c688b9db5b84d4b9" kindref="member">base</ref>,<sp/></highlight></codeline>
+<codeline lineno="81" refid="structFIFO__T_1af28d869d152e23523d79c111dd8e712d" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>*<ref refid="structFIFO__T_1af28d869d152e23523d79c111dd8e712d" kindref="member">end</ref>;<sp/><sp/></highlight></codeline>
+<codeline lineno="82" refid="structFIFO__T_1ae3c7a93b0f11c891c3f53095b10adb47" refkind="member"><highlight class="normal"><sp/><sp/><ref refid="lsf__client_2ic__stream_8h_1a36cd8bd51b4262abc50a8d9d0dfe9ec2" kindref="member">FIFO_CELL_T</ref><sp/></highlight><highlight class="keyword">volatile</highlight><highlight class="normal"><sp/>*<ref refid="structFIFO__T_1ae3c7a93b0f11c891c3f53095b10adb47" kindref="member">next_frame</ref>;<sp/><sp/></highlight></codeline>
+<codeline lineno="83"><highlight class="normal"></highlight><highlight class="preprocessor">#ifdef<sp/>FIFO_NO_DS</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="84"><highlight class="normal"><sp/><sp/></highlight><highlight class="keyword">union<sp/></highlight><highlight class="normal">{</highlight></codeline>
+<codeline lineno="85"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">volatile</highlight><highlight class="normal"><sp/><ref refid="lsf__client_2ic__stream_8h_1a36cd8bd51b4262abc50a8d9d0dfe9ec2" kindref="member">FIFO_CELL_T</ref><sp/>*<sp/><ref refid="lsf__client_2fifo_2fifo_8h_1a3adaa30a9956fcde00a2418256d1acd7" kindref="member">w</ref>;<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="86"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">volatile</highlight><highlight class="normal"><sp/><ref refid="lsf__client_2ic__stream_8h_1a36cd8bd51b4262abc50a8d9d0dfe9ec2" kindref="member">FIFO_CELL_T</ref><sp/>*<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/><ref refid="lsf__client_2fifo_2fifo_8h_1ade62eff4482550b006f92dcf0966a747" kindref="member">r</ref>;<sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="87"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">volatile</highlight><highlight class="normal"><sp/><ref refid="lsf__client_2ic__stream_8h_1a36cd8bd51b4262abc50a8d9d0dfe9ec2" kindref="member">FIFO_CELL_T</ref><sp/>*<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/><ref refid="lsf__client_2fifo_2fifo_8h_1a566211fd6c58af48345153125247a0ec" kindref="member">l</ref>;<sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="88"><highlight class="normal"><sp/><sp/>}<sp/>__attribute__<sp/>((<ref refid="acomp__ipc_8h_1aabec0e021f8e467b90fb42f49558330d" kindref="member">aligned</ref><sp/>(<ref refid="lsf__client_2ic__common_8h_1a420969edf73e765a50390fb213ad9fba" kindref="member">IC_MAX_DCACHE_LINESIZE</ref>)))<sp/>head,<sp/><sp/></highlight></codeline>
+<codeline lineno="89"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>tail;<sp/><sp/></highlight></codeline>
+<codeline lineno="90"><highlight class="normal"></highlight><highlight class="preprocessor">#else</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="91"><highlight class="normal"><sp/><sp/></highlight><highlight class="keyword">union<sp/></highlight><highlight class="normal">{</highlight></codeline>
+<codeline lineno="92" refid="structFIFO__T_1ab335385dcc67c38b8b531e7718cc0b37" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">volatile</highlight><highlight class="normal"><sp/><ref refid="lsf__client_2ic__stream_8h_1a36cd8bd51b4262abc50a8d9d0dfe9ec2" kindref="member">FIFO_CELL_T</ref><sp/>*<sp/></highlight><highlight class="keyword">volatile</highlight><highlight class="normal"><sp/><ref refid="structFIFO__T_1ab335385dcc67c38b8b531e7718cc0b37" kindref="member">w</ref>;<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="93" refid="structFIFO__T_1a019b6ba84305c33bef7439cc79436472" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">volatile</highlight><highlight class="normal"><sp/><ref refid="lsf__client_2ic__stream_8h_1a36cd8bd51b4262abc50a8d9d0dfe9ec2" kindref="member">FIFO_CELL_T</ref><sp/>*<sp/></highlight><highlight class="keyword">volatile</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/><ref refid="structFIFO__T_1a019b6ba84305c33bef7439cc79436472" kindref="member">r</ref>;<sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="94" refid="structFIFO__T_1a8b3ae5f1602bb49bc62d2e50d500a165" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">volatile</highlight><highlight class="normal"><sp/><ref refid="lsf__client_2ic__stream_8h_1a36cd8bd51b4262abc50a8d9d0dfe9ec2" kindref="member">FIFO_CELL_T</ref><sp/>*<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/><ref refid="structFIFO__T_1a8b3ae5f1602bb49bc62d2e50d500a165" kindref="member">l</ref>;<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="95"><highlight class="normal"><sp/><sp/>}<sp/>__attribute__<sp/>((<ref refid="acomp__ipc_8h_1aabec0e021f8e467b90fb42f49558330d" kindref="member">aligned</ref><sp/>(<ref refid="lsf__client_2ic__common_8h_1a420969edf73e765a50390fb213ad9fba" kindref="member">IC_MAX_DCACHE_LINESIZE</ref>)))<sp/>head,<sp/><sp/></highlight></codeline>
+<codeline lineno="96" refid="structFIFO__T_1ac824c1792013d4c9d05b4ab1008f23cf" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="structFIFO__T_1ac824c1792013d4c9d05b4ab1008f23cf" kindref="member">tail</ref>;<sp/><sp/></highlight></codeline>
+<codeline lineno="97"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="98"><highlight class="normal"></highlight></codeline>
+<codeline lineno="99"><highlight class="normal"></highlight><highlight class="preprocessor">#ifdef<sp/>FIFO_NO_DS</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="100"><highlight class="normal"><sp/><sp/></highlight><highlight class="comment">//<sp/>shared<sp/>head/tail<sp/>index</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="101"><highlight class="normal"><sp/><sp/></highlight><highlight class="keyword">union<sp/></highlight><highlight class="normal">{</highlight></codeline>
+<codeline lineno="102"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">volatile</highlight><highlight class="normal"><sp/><ref refid="lsf__client_2ic__stream_8h_1a0b8310f90164d5edc461aca927abe21b" kindref="member">FIFO_SIZE_T</ref><sp/><ref refid="lsf__client_2fifo_2fifo_8h_1a3adaa30a9956fcde00a2418256d1acd7" kindref="member">w</ref>;<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="103"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">volatile</highlight><highlight class="normal"><sp/><ref refid="lsf__client_2ic__stream_8h_1a0b8310f90164d5edc461aca927abe21b" kindref="member">FIFO_SIZE_T</ref><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/><ref refid="lsf__client_2fifo_2fifo_8h_1ade62eff4482550b006f92dcf0966a747" kindref="member">r</ref>;<sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="104"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lsf__client_2ic__stream_8h_1a0b8310f90164d5edc461aca927abe21b" kindref="member">FIFO_SIZE_T</ref><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/><ref refid="lsf__client_2fifo_2fifo_8h_1a566211fd6c58af48345153125247a0ec" kindref="member">l</ref>;<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="105"><highlight class="normal"><sp/><sp/>}<sp/>__attribute__<sp/>((<ref refid="acomp__ipc_8h_1aabec0e021f8e467b90fb42f49558330d" kindref="member">aligned</ref><sp/>(<ref refid="lsf__client_2ic__common_8h_1a420969edf73e765a50390fb213ad9fba" kindref="member">IC_MAX_DCACHE_LINESIZE</ref>)))<sp/>head_index,<sp/><sp/></highlight></codeline>
+<codeline lineno="106"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>tail_index;<sp/><sp/></highlight></codeline>
+<codeline lineno="107"><highlight class="normal"></highlight></codeline>
+<codeline lineno="108"><highlight class="normal"><sp/><sp/><ref refid="lsf__client_2ic__stream_8h_1a0b8310f90164d5edc461aca927abe21b" kindref="member">FIFO_SIZE_T</ref><sp/>index_size;<sp/><sp/></highlight></codeline>
+<codeline lineno="109"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="110"><highlight class="normal"></highlight></codeline>
+<codeline lineno="111" refid="structFIFO__T_1a6e772180d3d1196320d823a42374599a" refkind="member"><highlight class="normal"><sp/><sp/><ref refid="lsf__client_2ic__stream_8h_1a0b8310f90164d5edc461aca927abe21b" kindref="member">FIFO_SIZE_T</ref><sp/><ref refid="structFIFO__T_1a6e772180d3d1196320d823a42374599a" kindref="member">size</ref>,<sp/><sp/></highlight></codeline>
+<codeline lineno="112" refid="structFIFO__T_1acf4740b891112f03a20c8ca2b2dbed77" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="structFIFO__T_1acf4740b891112f03a20c8ca2b2dbed77" kindref="member">max</ref>,<sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="113" refid="structFIFO__T_1a1cf876343c5a3f5513818a8d3f1a9285" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="structFIFO__T_1a1cf876343c5a3f5513818a8d3f1a9285" kindref="member">mask</ref>,<sp/><sp/></highlight></codeline>
+<codeline lineno="114" refid="structFIFO__T_1afa76c965459901254c9e433ca6944e23" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="structFIFO__T_1afa76c965459901254c9e433ca6944e23" kindref="member">frame_size</ref>;<sp/><sp/></highlight></codeline>
+<codeline lineno="115"><highlight class="normal">}<sp/><ref refid="lsf__client_2ic__stream_8h_1a92c2dfcfada1b56811b841ce8f462cad" kindref="member">FIFO_T</ref>;</highlight></codeline>
+<codeline lineno="116"><highlight class="normal"></highlight></codeline>
+<codeline lineno="118"><highlight class="comment">//<sp/>@{</highlight></codeline>
+<codeline lineno="120" refid="lsf__client_2fifo_2fifo_8h_1a6648631326fb1ee90d32d723917a8477" refkind="member"><highlight class="preprocessor"><sp/><sp/>#define<sp/>FIFO_DECLARE(<sp/>q,<sp/>b,<sp/>sz<sp/>)<sp/>\</highlight></codeline>
+<codeline lineno="121"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>FIFO_CELL_T<sp/>b<sp/>[sz];<sp/>\</highlight></codeline>
+<codeline lineno="122"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>FIFO_T<sp/>q<sp/>=<sp/>{<sp/>head:<sp/>{<sp/>w:<sp/>(b)<sp/>},<sp/>tail:<sp/>{<sp/>w:<sp/>(b)<sp/>},<sp/>base:<sp/>(b),<sp/>end:<sp/>(b)<sp/>+<sp/>(sz),<sp/>\</highlight></codeline>
+<codeline lineno="123"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>size:<sp/>(sz),<sp/>max:<sp/>(sz),<sp/>mask:<sp/>(sz)<sp/>-<sp/>1,<sp/>\</highlight></codeline>
+<codeline lineno="124"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>next_frame:<sp/>NULL,<sp/>frame_size:<sp/>0<sp/>}</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="125"><highlight class="normal"></highlight></codeline>
+<codeline lineno="126"><highlight class="normal"></highlight><highlight class="preprocessor">#ifdef<sp/>FIFO_NO_DS</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="127"><highlight class="normal"></highlight><highlight class="preprocessor"><sp/><sp/>#define<sp/>FIFO_INIT(<sp/>q,<sp/>b,<sp/>sz<sp/>)<sp/>(\</highlight></codeline>
+<codeline lineno="128"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>(q)-&gt;tail.w<sp/>=<sp/>(q)-&gt;head.w<sp/>=<sp/>(b),<sp/>\</highlight></codeline>
+<codeline lineno="129"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>(q)-&gt;base<sp/>=<sp/>(b),<sp/>\</highlight></codeline>
+<codeline lineno="130"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>(q)-&gt;end<sp/>=<sp/>(b)<sp/>+<sp/>(sz),<sp/>\</highlight></codeline>
+<codeline lineno="131"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>(q)-&gt;size<sp/>=<sp/>(q)-&gt;max<sp/>=<sp/>(sz),<sp/>(q)-&gt;mask<sp/>=<sp/>(sz)<sp/>-<sp/>1,<sp/>\</highlight></codeline>
+<codeline lineno="132"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>(q)-&gt;head_index.w<sp/>=<sp/>0,<sp/>\</highlight></codeline>
+<codeline lineno="133"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>(q)-&gt;tail_index.w<sp/>=<sp/>0,<sp/>\</highlight></codeline>
+<codeline lineno="134"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>(q)-&gt;index_size<sp/>=<sp/>(q)-&gt;size<sp/>+<sp/>(q)-&gt;size,<sp/>\</highlight></codeline>
+<codeline lineno="135"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>(q)-&gt;frame_size<sp/>=<sp/>0,<sp/>(q)-&gt;next_frame<sp/>=<sp/>NULL<sp/>\</highlight></codeline>
+<codeline lineno="136"><highlight class="preprocessor"><sp/><sp/>)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="137"><highlight class="normal"></highlight><highlight class="preprocessor">#else</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="138" refid="lsf__client_2fifo_2fifo_8h_1aa3dd5c12fb0eea2a46758bf8973f252e" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor"><sp/><sp/>#define<sp/>FIFO_INIT(<sp/>q,<sp/>b,<sp/>sz<sp/>)<sp/>(\</highlight></codeline>
+<codeline lineno="139"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>(q)-&gt;tail.w<sp/>=<sp/>(q)-&gt;head.w<sp/>=<sp/>(b),<sp/>\</highlight></codeline>
+<codeline lineno="140"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>(q)-&gt;base<sp/>=<sp/>(b),<sp/>\</highlight></codeline>
+<codeline lineno="141"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>(q)-&gt;end<sp/>=<sp/>(b)<sp/>+<sp/>(sz),<sp/>\</highlight></codeline>
+<codeline lineno="142"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>(q)-&gt;size<sp/>=<sp/>(q)-&gt;max<sp/>=<sp/>(sz),<sp/>(q)-&gt;mask<sp/>=<sp/>(sz)<sp/>-<sp/>1,<sp/>\</highlight></codeline>
+<codeline lineno="143"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>(q)-&gt;frame_size<sp/>=<sp/>0,<sp/>(q)-&gt;next_frame<sp/>=<sp/>NULL<sp/>\</highlight></codeline>
+<codeline lineno="144"><highlight class="preprocessor"><sp/><sp/>)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="145"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight></codeline>
+<codeline lineno="148" refid="lsf__client_2fifo_2fifo_8h_1ac98dbb4586b6d5552f2e041819b061a5" refkind="member"><highlight class="preprocessor"><sp/><sp/>#define<sp/>FIFO_INIT_FRAME(<sp/>q,<sp/>fs<sp/>)<sp/>(<sp/>\</highlight></codeline>
+<codeline lineno="149"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>(q)-&gt;frame_size<sp/>=<sp/>fs,<sp/>\</highlight></codeline>
+<codeline lineno="150"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>(q)-&gt;next_frame<sp/>=<sp/>(fs)<sp/>==<sp/>0<sp/>?<sp/>0<sp/>:<sp/>(q)-&gt;base<sp/>+<sp/>fs<sp/>\</highlight></codeline>
+<codeline lineno="151"><highlight class="preprocessor"><sp/><sp/>)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="152"><highlight class="normal"></highlight><highlight class="preprocessor"><sp/><sp/>#ifdef<sp/>MACROS_TO_INLINES</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="153"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lsf__client_2fifo_2circ__arr_8h_1a718749e18d63ca0d6b0d1b918efb41d6" kindref="member">STATIC_INLINE</ref><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>fifo_init<sp/>(<ref refid="structFIFO__T" kindref="compound">FIFO_T</ref><sp/>*q,<sp/><ref refid="lsf__client_2ic__stream_8h_1a36cd8bd51b4262abc50a8d9d0dfe9ec2" kindref="member">FIFO_CELL_T</ref><sp/>*base,<sp/><ref refid="lsf__client_2ic__stream_8h_1a0b8310f90164d5edc461aca927abe21b" kindref="member">FIFO_SIZE_T</ref><sp/><ref refid="client_2disk__mem_8h_1ab2c6b258f02add8fdf4cfc7c371dd772" kindref="member">size</ref>)</highlight></codeline>
+<codeline lineno="154"><highlight class="normal"><sp/><sp/><sp/><sp/>{<sp/><ref refid="lsf__client_2fifo_2fifo_8h_1aa3dd5c12fb0eea2a46758bf8973f252e" kindref="member">FIFO_INIT</ref><sp/>(q,<sp/>base,<sp/><ref refid="client_2disk__mem_8h_1ab2c6b258f02add8fdf4cfc7c371dd772" kindref="member">size</ref>);<sp/>}</highlight></codeline>
+<codeline lineno="155"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lsf__client_2fifo_2circ__arr_8h_1a718749e18d63ca0d6b0d1b918efb41d6" kindref="member">STATIC_INLINE</ref><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>fifo_init_frame<sp/>(<ref refid="structFIFO__T" kindref="compound">FIFO_T</ref><sp/>*q,<sp/><ref refid="lsf__client_2ic__stream_8h_1a0b8310f90164d5edc461aca927abe21b" kindref="member">FIFO_SIZE_T</ref><sp/>fs)</highlight></codeline>
+<codeline lineno="156"><highlight class="normal"><sp/><sp/><sp/><sp/>{<sp/><ref refid="lsf__client_2fifo_2fifo_8h_1ac98dbb4586b6d5552f2e041819b061a5" kindref="member">FIFO_INIT_FRAME</ref><sp/>(q,<sp/>fs);<sp/>}</highlight></codeline>
+<codeline lineno="157"><highlight class="normal"></highlight><highlight class="preprocessor"><sp/><sp/>#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="158"><highlight class="normal"></highlight><highlight class="comment">//<sp/>@}</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="159"><highlight class="normal"></highlight></codeline>
+<codeline lineno="171"><highlight class="comment">//<sp/>@{</highlight></codeline>
+<codeline lineno="173" refid="lsf__client_2fifo_2fifo_8h_1af3f13b240ceda7eef4168d72a25e2402" refkind="member"><highlight class="normal"><sp/><sp/><ref refid="lsf__client_2fifo_2circ__arr_8h_1a718749e18d63ca0d6b0d1b918efb41d6" kindref="member">STATIC_INLINE</ref><sp/><ref refid="lsf__client_2ic__stream_8h_1a050c65e107f0c828f856a231f4b4e788" kindref="member">BOOL</ref><sp/><ref refid="lsf__client_2fifo_2fifo_8h_1af3f13b240ceda7eef4168d72a25e2402" kindref="member">fifo_full</ref><sp/>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/><ref refid="structFIFO__T" kindref="compound">FIFO_T</ref><sp/>*q)<sp/>{</highlight></codeline>
+<codeline lineno="174"><highlight class="normal"></highlight><highlight class="preprocessor">#ifdef<sp/>FIFO_NO_DS</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="175"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">volatile</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/><ref refid="lsf__client_2ic__stream_8h_1a0b8310f90164d5edc461aca927abe21b" kindref="member">FIFO_SIZE_T</ref><sp/>head_index<sp/>=<sp/>q-&gt;head_index.<ref refid="structFIFO__T_1a019b6ba84305c33bef7439cc79436472" kindref="member">r</ref>;</highlight></codeline>
+<codeline lineno="176"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="lsf__client_2fifo_2circ__arr_8h_1a70933961b27327307571408237064adc" kindref="member">CIRC_ARR_NO_DS_FULL</ref><sp/>(head_index,<sp/>q-&gt;tail_index.<ref refid="structFIFO__T_1a8b3ae5f1602bb49bc62d2e50d500a165" kindref="member">l</ref>,<sp/>q-&gt;index_size,<sp/>q-&gt;<ref refid="structFIFO__T_1a6e772180d3d1196320d823a42374599a" kindref="member">size</ref>);</highlight></codeline>
+<codeline lineno="177"><highlight class="normal"></highlight><highlight class="preprocessor">#else</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="178"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">volatile</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/><ref refid="lsf__client_2ic__stream_8h_1a36cd8bd51b4262abc50a8d9d0dfe9ec2" kindref="member">FIFO_CELL_T</ref><sp/>*head<sp/>=<sp/>q-&gt;head.<ref refid="structFIFO__T_1a019b6ba84305c33bef7439cc79436472" kindref="member">r</ref>;</highlight></codeline>
+<codeline lineno="179"><highlight class="normal"></highlight></codeline>
+<codeline lineno="180"><highlight class="normal"></highlight><highlight class="preprocessor"><sp/><sp/><sp/><sp/>#ifdef<sp/>FIFO_P2_SIZE</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="181"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="lsf__client_2fifo_2circ__arr_8h_1ad64ff365e6c3b3a034da84272da675d4" kindref="member">CIRC_ARR_P2_DS_FULL</ref><sp/>(head,<sp/>q-&gt;<ref refid="structFIFO__T_1ac824c1792013d4c9d05b4ab1008f23cf" kindref="member">tail</ref>.<ref refid="structFIFO__T_1a8b3ae5f1602bb49bc62d2e50d500a165" kindref="member">l</ref>,<sp/>q-&gt;<ref refid="structFIFO__T_1a1cf876343c5a3f5513818a8d3f1a9285" kindref="member">mask</ref>);</highlight></codeline>
+<codeline lineno="182"><highlight class="normal"></highlight><highlight class="preprocessor"><sp/><sp/><sp/><sp/>#else</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="183"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="lsf__client_2fifo_2circ__arr_8h_1a0338522df550296ad1dfc28344e33073" kindref="member">CIRC_ARR_DS_FULL</ref><sp/>(head,<sp/>q-&gt;<ref refid="structFIFO__T_1ac824c1792013d4c9d05b4ab1008f23cf" kindref="member">tail</ref>.<ref refid="structFIFO__T_1a8b3ae5f1602bb49bc62d2e50d500a165" kindref="member">l</ref>,<sp/>q-&gt;<ref refid="structFIFO__T_1a6e772180d3d1196320d823a42374599a" kindref="member">size</ref>);</highlight></codeline>
+<codeline lineno="184"><highlight class="normal"></highlight><highlight class="preprocessor"><sp/><sp/><sp/><sp/>#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="185"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="186"><highlight class="normal"><sp/><sp/>}</highlight></codeline>
+<codeline lineno="187" refid="lsf__client_2fifo_2fifo_8h_1a0d286846148320bdd9e4e6b21a4848b4" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor"><sp/><sp/>#define<sp/>FIFO_FULL(<sp/>q<sp/>)<sp/>\</highlight></codeline>
+<codeline lineno="188"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>fifo_full<sp/>(q)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="189"><highlight class="normal"></highlight></codeline>
+<codeline lineno="191" refid="lsf__client_2fifo_2fifo_8h_1a7b64d5e464e5b2bf599a7d21b3facde1" refkind="member"><highlight class="normal"><sp/><sp/><ref refid="lsf__client_2fifo_2circ__arr_8h_1a718749e18d63ca0d6b0d1b918efb41d6" kindref="member">STATIC_INLINE</ref><sp/><ref refid="lsf__client_2ic__stream_8h_1a0b8310f90164d5edc461aca927abe21b" kindref="member">FIFO_SIZE_T</ref><sp/><ref refid="lsf__client_2fifo_2fifo_8h_1a7b64d5e464e5b2bf599a7d21b3facde1" kindref="member">fifo_avail</ref><sp/>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/><ref refid="structFIFO__T" kindref="compound">FIFO_T</ref><sp/>*q)<sp/>{</highlight></codeline>
+<codeline lineno="192"><highlight class="normal"></highlight><highlight class="preprocessor">#ifdef<sp/>FIFO_NO_DS</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="193"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">volatile</highlight><highlight class="normal"><sp/><ref refid="lsf__client_2ic__stream_8h_1a0b8310f90164d5edc461aca927abe21b" kindref="member">FIFO_SIZE_T</ref><sp/>head_index<sp/>=<sp/>q-&gt;head_index.<ref refid="structFIFO__T_1a019b6ba84305c33bef7439cc79436472" kindref="member">r</ref>;</highlight></codeline>
+<codeline lineno="194"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="lsf__client_2fifo_2circ__arr_8h_1a24ba103d038d64356da961b3e069d92e" kindref="member">CIRC_ARR_NO_DS_AVAIL</ref><sp/>(head_index,<sp/>q-&gt;tail_index.<ref refid="structFIFO__T_1a8b3ae5f1602bb49bc62d2e50d500a165" kindref="member">l</ref>,<sp/>q-&gt;index_size,<sp/>q-&gt;<ref refid="structFIFO__T_1a6e772180d3d1196320d823a42374599a" kindref="member">size</ref>);</highlight></codeline>
+<codeline lineno="195"><highlight class="normal"></highlight><highlight class="preprocessor">#else</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="196"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/><ref refid="lsf__client_2ic__stream_8h_1a36cd8bd51b4262abc50a8d9d0dfe9ec2" kindref="member">FIFO_CELL_T</ref><sp/>*head<sp/>=<sp/>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/><ref refid="lsf__client_2ic__stream_8h_1a36cd8bd51b4262abc50a8d9d0dfe9ec2" kindref="member">FIFO_CELL_T</ref><sp/>*)<sp/>q-&gt;head.<ref refid="structFIFO__T_1a019b6ba84305c33bef7439cc79436472" kindref="member">r</ref>;</highlight></codeline>
+<codeline lineno="197"><highlight class="normal"></highlight></codeline>
+<codeline lineno="198"><highlight class="normal"></highlight><highlight class="preprocessor"><sp/><sp/><sp/><sp/>#ifdef<sp/>FIFO_P2_SIZE</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="199"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="lsf__client_2fifo_2circ__arr_8h_1a8f10db6b793df87e228dcda48eebe95d" kindref="member">CIRC_ARR_P2_DS_AVAIL</ref><sp/>(head,<sp/>(q)-&gt;tail.l,<sp/>(q)-&gt;mask);</highlight></codeline>
+<codeline lineno="200"><highlight class="normal"></highlight><highlight class="preprocessor"><sp/><sp/><sp/><sp/>#else</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="201"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="lsf__client_2fifo_2circ__arr_8h_1a56dc36ad4b276be6b5afaed90fb47059" kindref="member">CIRC_ARR_DS_AVAIL</ref><sp/>(head,<sp/>(q)-&gt;tail.l,<sp/>(q)-&gt;size);</highlight></codeline>
+<codeline lineno="202"><highlight class="normal"></highlight><highlight class="preprocessor"><sp/><sp/><sp/><sp/>#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="203"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="204"><highlight class="normal"><sp/><sp/>}</highlight></codeline>
+<codeline lineno="205" refid="lsf__client_2fifo_2fifo_8h_1a97454cef0d6c5b4f4fe463cd9d7d306d" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor"><sp/><sp/>#define<sp/>FIFO_AVAIL(<sp/>q<sp/>)<sp/>\</highlight></codeline>
+<codeline lineno="206"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>fifo_avail<sp/>(q)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="207"><highlight class="normal"></highlight></codeline>
+<codeline lineno="209" refid="lsf__client_2fifo_2fifo_8h_1af238947612ab84007b7295f1346baacd" refkind="member"><highlight class="normal"><sp/><sp/><ref refid="lsf__client_2fifo_2circ__arr_8h_1a718749e18d63ca0d6b0d1b918efb41d6" kindref="member">STATIC_INLINE</ref><sp/><ref refid="lsf__client_2ic__stream_8h_1a0b8310f90164d5edc461aca927abe21b" kindref="member">FIFO_SIZE_T</ref><sp/><ref refid="lsf__client_2fifo_2fifo_8h_1af238947612ab84007b7295f1346baacd" kindref="member">fifo_lavail</ref><sp/>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/><ref refid="structFIFO__T" kindref="compound">FIFO_T</ref><sp/>*q)<sp/>{</highlight></codeline>
+<codeline lineno="210"><highlight class="normal"></highlight><highlight class="preprocessor">#ifdef<sp/>FIFO_NO_DS</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="211"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">volatile</highlight><highlight class="normal"><sp/><ref refid="lsf__client_2ic__stream_8h_1a0b8310f90164d5edc461aca927abe21b" kindref="member">FIFO_SIZE_T</ref><sp/>head_index<sp/>=<sp/>q-&gt;head_index.<ref refid="structFIFO__T_1a019b6ba84305c33bef7439cc79436472" kindref="member">r</ref>;</highlight></codeline>
+<codeline lineno="212"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="lsf__client_2fifo_2circ__arr_8h_1a1c281c13a18fad9a270c8de1c4628fea" kindref="member">CIRC_ARR_NO_DS_LAVAIL</ref><sp/>(head_index,<sp/>q-&gt;tail_index.<ref refid="structFIFO__T_1a8b3ae5f1602bb49bc62d2e50d500a165" kindref="member">l</ref>,<sp/>q-&gt;index_size,<sp/>q-&gt;<ref refid="structFIFO__T_1a6e772180d3d1196320d823a42374599a" kindref="member">size</ref>);</highlight></codeline>
+<codeline lineno="213"><highlight class="normal"></highlight><highlight class="preprocessor">#else</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="214"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">volatile</highlight><highlight class="normal"><sp/><ref refid="lsf__client_2ic__stream_8h_1a36cd8bd51b4262abc50a8d9d0dfe9ec2" kindref="member">FIFO_CELL_T</ref><sp/>*head<sp/>=<sp/>q-&gt;head.<ref refid="structFIFO__T_1a019b6ba84305c33bef7439cc79436472" kindref="member">r</ref>;</highlight></codeline>
+<codeline lineno="215"><highlight class="normal"></highlight></codeline>
+<codeline lineno="216"><highlight class="normal"></highlight><highlight class="preprocessor"><sp/><sp/><sp/><sp/>#ifdef<sp/>FIFO_P2_SIZE</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="217"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="lsf__client_2fifo_2circ__arr_8h_1a9c41368ad271e15d63e1eec9851edb7f" kindref="member">CIRC_ARR_P2_DS_LAVAIL</ref><sp/>((q)-&gt;base,<sp/>(q)-&gt;end,<sp/>head,<sp/>(q)-&gt;tail.l,<sp/>(q)-&gt;mask);</highlight></codeline>
+<codeline lineno="218"><highlight class="normal"></highlight><highlight class="preprocessor"><sp/><sp/><sp/><sp/>#else</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="219"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="lsf__client_2fifo_2circ__arr_8h_1ad83193b86e63c4dcaf83d7f8ca44f541" kindref="member">CIRC_ARR_DS_LAVAIL</ref><sp/>((q)-&gt;base,<sp/>(q)-&gt;end,<sp/>head,<sp/>(q)-&gt;tail.l,<sp/>(q)-&gt;size);</highlight></codeline>
+<codeline lineno="220"><highlight class="normal"></highlight><highlight class="preprocessor"><sp/><sp/><sp/><sp/>#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="221"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="222"><highlight class="normal"><sp/><sp/>}</highlight></codeline>
+<codeline lineno="223" refid="lsf__client_2fifo_2fifo_8h_1a26532e1ddc81d034da5f64d8052ae2ac" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor"><sp/><sp/>#define<sp/>FIFO_LAVAIL(<sp/>q<sp/>)<sp/>\</highlight></codeline>
+<codeline lineno="224"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>fifo_lavail<sp/>(q)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="225"><highlight class="normal"></highlight></codeline>
+<codeline lineno="226" refid="lsf__client_2fifo_2fifo_8h_1af5676c185e6722ae6c8af77acb4702d6" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor"><sp/><sp/>#define<sp/>FIFO_INS(<sp/>q,<sp/>x<sp/>)<sp/>(\</highlight></codeline>
+<codeline lineno="227"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>*((q)-&gt;tail.l)<sp/>=<sp/>(x),<sp/>\</highlight></codeline>
+<codeline lineno="228"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>(q)-&gt;tail.w<sp/>=<sp/>CIRC_ARR_ADV_PTR<sp/>((q)-&gt;tail.l,<sp/>(q)-&gt;base,<sp/>(q)-&gt;end)<sp/>\</highlight></codeline>
+<codeline lineno="229"><highlight class="preprocessor"><sp/><sp/>)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="230" refid="lsf__client_2fifo_2fifo_8h_1ac58da09c1cd58d956e8cb065cebf5fde" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor"><sp/><sp/>#define<sp/>FIFO_INS_CHK(<sp/>q,<sp/>x<sp/>)<sp/>\</highlight></codeline>
+<codeline lineno="231"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>(FIFO_FULL<sp/>(q)<sp/>?<sp/>FALSE<sp/>:<sp/>(FIFO_INS<sp/>(q,<sp/>x),<sp/>TRUE))</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="232"><highlight class="normal"></highlight><highlight class="preprocessor"><sp/><sp/>#ifdef<sp/>MACROS_TO_INLINES</highlight></codeline>
+<codeline lineno="234"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lsf__client_2fifo_2circ__arr_8h_1a718749e18d63ca0d6b0d1b918efb41d6" kindref="member">STATIC_INLINE</ref><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>fifo_ins<sp/>(<ref refid="structFIFO__T" kindref="compound">FIFO_T</ref><sp/>*q,<sp/><ref refid="lsf__client_2ic__stream_8h_1a36cd8bd51b4262abc50a8d9d0dfe9ec2" kindref="member">FIFO_CELL_T</ref><sp/>x)</highlight></codeline>
+<codeline lineno="235"><highlight class="normal"><sp/><sp/><sp/><sp/>{<sp/><ref refid="lsf__client_2fifo_2fifo_8h_1af5676c185e6722ae6c8af77acb4702d6" kindref="member">FIFO_INS</ref><sp/>(q,<sp/>x);<sp/>}</highlight></codeline>
+<codeline lineno="238"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lsf__client_2fifo_2circ__arr_8h_1a718749e18d63ca0d6b0d1b918efb41d6" kindref="member">STATIC_INLINE</ref><sp/><ref refid="lsf__client_2ic__stream_8h_1a050c65e107f0c828f856a231f4b4e788" kindref="member">BOOL</ref><sp/>fifo_ins_chk<sp/>(<ref refid="structFIFO__T" kindref="compound">FIFO_T</ref><sp/>*q,<sp/><ref refid="lsf__client_2ic__stream_8h_1a36cd8bd51b4262abc50a8d9d0dfe9ec2" kindref="member">FIFO_CELL_T</ref><sp/>x)</highlight></codeline>
+<codeline lineno="239"><highlight class="normal"><sp/><sp/><sp/><sp/>{<sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="lsf__client_2fifo_2fifo_8h_1ac58da09c1cd58d956e8cb065cebf5fde" kindref="member">FIFO_INS_CHK</ref><sp/>(q,<sp/>x);<sp/>}</highlight></codeline>
+<codeline lineno="240"><highlight class="normal"></highlight><highlight class="preprocessor"><sp/><sp/>#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="241"><highlight class="normal"></highlight></codeline>
+<codeline lineno="242"><highlight class="normal"><sp/><sp/></highlight><highlight class="comment">//<sp/>slot<sp/>operations</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="243"><highlight class="normal"></highlight><highlight class="preprocessor">#ifdef<sp/>FIFO_NO_DS</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="244"><highlight class="normal"></highlight><highlight class="preprocessor"><sp/><sp/>#define<sp/>FIFO_SWALLOW_SLOTS(<sp/>q,<sp/>delta<sp/>)<sp/>(\</highlight></codeline>
+<codeline lineno="245"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>((q)-&gt;tail_index.w<sp/>=<sp/>CIRC_ARR_WRAP_FWD<sp/>((q)-&gt;tail_index.l<sp/>+<sp/>delta,<sp/>(q)-&gt;index_size,<sp/>(q)-&gt;index_size)),<sp/>\</highlight></codeline>
+<codeline lineno="246"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>((q)-&gt;tail.w<sp/>=<sp/>(q)-&gt;base<sp/>+<sp/>(CIRC_ARR_WRAP_FWD<sp/>((q)-&gt;tail_index.l,<sp/>(q)-&gt;size,<sp/>(q)-&gt;size)))<sp/>\</highlight></codeline>
+<codeline lineno="247"><highlight class="preprocessor"><sp/><sp/>)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="248"><highlight class="normal"></highlight><highlight class="preprocessor">#else</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="249" refid="lsf__client_2fifo_2fifo_8h_1acebce69aae3c6806e21e49a51bbc43dd" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor"><sp/><sp/>#define<sp/>FIFO_SWALLOW_SLOTS(<sp/>q,<sp/>delta<sp/>)<sp/>(\</highlight></codeline>
+<codeline lineno="250"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>((q)-&gt;tail.w<sp/>=<sp/>CIRC_ARR_WRAP_FWD<sp/>((q)-&gt;tail.l<sp/>+<sp/>delta,<sp/>(q)-&gt;end,<sp/>(q)-&gt;size))<sp/>\</highlight></codeline>
+<codeline lineno="251"><highlight class="preprocessor"><sp/><sp/>)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="252"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="253"><highlight class="normal"></highlight></codeline>
+<codeline lineno="254"><highlight class="normal"><sp/><sp/></highlight><highlight class="comment">//<sp/>block<sp/>operations</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="255"><highlight class="normal"></highlight><highlight class="preprocessor">#ifdef<sp/>FIFO_NO_DS</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="256"><highlight class="normal"></highlight><highlight class="preprocessor"><sp/><sp/>#define<sp/>FIFO_SWALLOW(<sp/>q,<sp/>delta<sp/>)<sp/>\</highlight></codeline>
+<codeline lineno="257"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>FIFO_SWALLOW_SLOTS(<sp/>q,<sp/>delta<sp/>)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="258"><highlight class="normal"></highlight><highlight class="preprocessor">#else</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="259" refid="lsf__client_2fifo_2fifo_8h_1a3027ec95f8ad7307aa5115bba61676a7" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor"><sp/><sp/>#define<sp/>FIFO_SWALLOW(<sp/>q,<sp/>delta<sp/>)<sp/>\</highlight></codeline>
+<codeline lineno="260"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>((q)-&gt;tail.w<sp/>=<sp/>CIRC_ARR_WRAP_END<sp/>((q)-&gt;tail.l<sp/>+<sp/>delta,<sp/>(q)-&gt;base,<sp/>(q)-&gt;end))</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="261"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="262"><highlight class="normal"></highlight></codeline>
+<codeline lineno="263" refid="lsf__client_2fifo_2fifo_8h_1a22f7735d0306b15e989582c65ee24026" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor"><sp/><sp/>#define<sp/>FIFO_INS_BLK(<sp/>q,<sp/>ptr,<sp/>len<sp/>)<sp/>(\</highlight></codeline>
+<codeline lineno="264"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>memcpy<sp/>((FIFO_CELL_T<sp/>*)<sp/>(q)-&gt;tail.l,<sp/>ptr,<sp/>(len)<sp/>*<sp/>sizeof<sp/>(FIFO_CELL_T)),<sp/>\</highlight></codeline>
+<codeline lineno="265"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>FIFO_SWALLOW<sp/>(q,<sp/>len)<sp/>\</highlight></codeline>
+<codeline lineno="266"><highlight class="preprocessor"><sp/><sp/>)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="267" refid="lsf__client_2fifo_2fifo_8h_1a1fe2c2ef83a298c6672419ebcc59c95f" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor"><sp/><sp/>#define<sp/>FIFO_INS_BLK_CHK(<sp/>q,<sp/>ptr,<sp/>len<sp/>)<sp/>\</highlight></codeline>
+<codeline lineno="268"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>(FIFO_LAVAIL<sp/>(q)<sp/>&gt;=<sp/>(len)<sp/>?<sp/>(FIFO_INS_BLK<sp/>(q,<sp/>ptr,<sp/>len),<sp/>TRUE)<sp/>:<sp/>FALSE)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="269"><highlight class="normal"></highlight><highlight class="preprocessor"><sp/><sp/>#ifdef<sp/>MACROS_TO_INLINES</highlight></codeline>
+<codeline lineno="273"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lsf__client_2fifo_2circ__arr_8h_1a718749e18d63ca0d6b0d1b918efb41d6" kindref="member">STATIC_INLINE</ref><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>fifo_swallow_slots<sp/>(<ref refid="structFIFO__T" kindref="compound">FIFO_T</ref><sp/>*q,<sp/><ref refid="lsf__client_2ic__stream_8h_1a0b8310f90164d5edc461aca927abe21b" kindref="member">FIFO_SIZE_T</ref><sp/>delta)</highlight></codeline>
+<codeline lineno="274"><highlight class="normal"><sp/><sp/><sp/><sp/>{<sp/><ref refid="lsf__client_2fifo_2fifo_8h_1acebce69aae3c6806e21e49a51bbc43dd" kindref="member">FIFO_SWALLOW_SLOTS</ref><sp/>(q,<sp/>delta);<sp/>}</highlight></codeline>
+<codeline lineno="275"><highlight class="normal"></highlight></codeline>
+<codeline lineno="279"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lsf__client_2fifo_2circ__arr_8h_1a718749e18d63ca0d6b0d1b918efb41d6" kindref="member">STATIC_INLINE</ref><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>fifo_swallow<sp/>(<ref refid="structFIFO__T" kindref="compound">FIFO_T</ref><sp/>*q,<sp/><ref refid="lsf__client_2ic__stream_8h_1a0b8310f90164d5edc461aca927abe21b" kindref="member">FIFO_SIZE_T</ref><sp/>delta)</highlight></codeline>
+<codeline lineno="280"><highlight class="normal"><sp/><sp/><sp/><sp/>{<sp/><ref refid="lsf__client_2fifo_2fifo_8h_1a3027ec95f8ad7307aa5115bba61676a7" kindref="member">FIFO_SWALLOW</ref><sp/>(q,<sp/>delta);<sp/>}</highlight></codeline>
+<codeline lineno="282"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lsf__client_2fifo_2circ__arr_8h_1a718749e18d63ca0d6b0d1b918efb41d6" kindref="member">STATIC_INLINE</ref><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>fifo_ins_blk<sp/>(<ref refid="structFIFO__T" kindref="compound">FIFO_T</ref><sp/>*q,<sp/><ref refid="lsf__client_2ic__stream_8h_1a36cd8bd51b4262abc50a8d9d0dfe9ec2" kindref="member">FIFO_CELL_T</ref><sp/>*ptr,<sp/><ref refid="lsf__client_2ic__stream_8h_1a0b8310f90164d5edc461aca927abe21b" kindref="member">FIFO_SIZE_T</ref><sp/>len)</highlight></codeline>
+<codeline lineno="283"><highlight class="normal"><sp/><sp/><sp/><sp/>{<sp/><ref refid="lsf__client_2fifo_2fifo_8h_1a22f7735d0306b15e989582c65ee24026" kindref="member">FIFO_INS_BLK</ref><sp/>(q,<sp/>ptr,<sp/>len);<sp/>}</highlight></codeline>
+<codeline lineno="287"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lsf__client_2fifo_2circ__arr_8h_1a718749e18d63ca0d6b0d1b918efb41d6" kindref="member">STATIC_INLINE</ref><sp/><ref refid="lsf__client_2ic__stream_8h_1a050c65e107f0c828f856a231f4b4e788" kindref="member">BOOL</ref><sp/>fifo_ins_blk_chk<sp/>(<ref refid="structFIFO__T" kindref="compound">FIFO_T</ref><sp/>*q,<sp/><ref refid="lsf__client_2ic__stream_8h_1a36cd8bd51b4262abc50a8d9d0dfe9ec2" kindref="member">FIFO_CELL_T</ref><sp/>*ptr,<sp/><ref refid="lsf__client_2ic__stream_8h_1a0b8310f90164d5edc461aca927abe21b" kindref="member">FIFO_SIZE_T</ref><sp/>len)</highlight></codeline>
+<codeline lineno="288"><highlight class="normal"><sp/><sp/><sp/><sp/>{<sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="lsf__client_2fifo_2fifo_8h_1a1fe2c2ef83a298c6672419ebcc59c95f" kindref="member">FIFO_INS_BLK_CHK</ref><sp/>(q,<sp/>ptr,<sp/>len);<sp/>}</highlight></codeline>
+<codeline lineno="289"><highlight class="normal"></highlight><highlight class="preprocessor"><sp/><sp/>#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="290"><highlight class="normal"></highlight></codeline>
+<codeline lineno="294" refid="lsf__client_2fifo_2fifo_8h_1a4ade41815d515cc33ea332de0e3c3e33" refkind="member"><highlight class="normal"><sp/><sp/><ref refid="lsf__client_2fifo_2circ__arr_8h_1a718749e18d63ca0d6b0d1b918efb41d6" kindref="member">STATIC_INLINE</ref><sp/><ref refid="lsf__client_2ic__stream_8h_1a050c65e107f0c828f856a231f4b4e788" kindref="member">BOOL</ref><sp/><ref refid="lsf__client_2fifo_2fifo_8h_1a4ade41815d515cc33ea332de0e3c3e33" kindref="member">fifo_ins_frame_chk</ref><sp/>(<ref refid="structFIFO__T" kindref="compound">FIFO_T</ref><sp/>*q,<sp/><ref refid="lsf__client_2ic__stream_8h_1a36cd8bd51b4262abc50a8d9d0dfe9ec2" kindref="member">FIFO_CELL_T</ref><sp/>x)<sp/>{</highlight></codeline>
+<codeline lineno="295"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">volatile</highlight><highlight class="normal"><sp/><ref refid="lsf__client_2ic__stream_8h_1a36cd8bd51b4262abc50a8d9d0dfe9ec2" kindref="member">FIFO_CELL_T</ref><sp/>*ptr<sp/>=<sp/>q-&gt;<ref refid="structFIFO__T_1ac824c1792013d4c9d05b4ab1008f23cf" kindref="member">tail</ref>.<ref refid="structFIFO__T_1a8b3ae5f1602bb49bc62d2e50d500a165" kindref="member">l</ref>;</highlight></codeline>
+<codeline lineno="296"><highlight class="normal"></highlight></codeline>
+<codeline lineno="297"><highlight class="normal"><sp/><sp/><sp/><sp/>*ptr++<sp/>=<sp/>x;</highlight></codeline>
+<codeline lineno="298"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(ptr<sp/>==<sp/>q-&gt;<ref refid="structFIFO__T_1ae3c7a93b0f11c891c3f53095b10adb47" kindref="member">next_frame</ref>)<sp/>{</highlight></codeline>
+<codeline lineno="299"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(ptr<sp/>==<sp/>q-&gt;<ref refid="structFIFO__T_1af28d869d152e23523d79c111dd8e712d" kindref="member">end</ref>)<sp/>ptr<sp/>=<sp/>q-&gt;<ref refid="structFIFO__T_1aa8ef0521c26833e2c688b9db5b84d4b9" kindref="member">base</ref>;</highlight></codeline>
+<codeline lineno="300"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/>q-&gt;<ref refid="structFIFO__T_1ac824c1792013d4c9d05b4ab1008f23cf" kindref="member">tail</ref>.<ref refid="structFIFO__T_1ab335385dcc67c38b8b531e7718cc0b37" kindref="member">w</ref><sp/>=<sp/>ptr;</highlight></codeline>
+<codeline lineno="301"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/>q-&gt;<ref refid="structFIFO__T_1ae3c7a93b0f11c891c3f53095b10adb47" kindref="member">next_frame</ref><sp/>=<sp/>ptr<sp/>+<sp/>q-&gt;<ref refid="structFIFO__T_1afa76c965459901254c9e433ca6944e23" kindref="member">frame_size</ref>;</highlight></codeline>
+<codeline lineno="302"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="lsf__client_2ic__stream_8h_1aa8cecfc5c5c054d2875c03e77b7be15d" kindref="member">TRUE</ref>;</highlight></codeline>
+<codeline lineno="303"><highlight class="normal"><sp/><sp/><sp/><sp/>}<sp/></highlight><highlight class="keywordflow">else</highlight><highlight class="normal"><sp/>{</highlight></codeline>
+<codeline lineno="304"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/>q-&gt;<ref refid="structFIFO__T_1ac824c1792013d4c9d05b4ab1008f23cf" kindref="member">tail</ref>.<ref refid="structFIFO__T_1ab335385dcc67c38b8b531e7718cc0b37" kindref="member">w</ref><sp/>=<sp/>ptr;</highlight></codeline>
+<codeline lineno="305"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="lsf__client_2ic__stream_8h_1aa93f0eb578d23995850d61f7d61c55c1" kindref="member">FALSE</ref>;</highlight></codeline>
+<codeline lineno="306"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="307"><highlight class="normal"><sp/><sp/>}</highlight></codeline>
+<codeline lineno="308" refid="lsf__client_2fifo_2fifo_8h_1ae195b0e0f38bccf96c34fe11d52bc9f1" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor"><sp/><sp/>#define<sp/>FIFO_INS_FRAME_CHK(<sp/>q,<sp/>x<sp/>)<sp/>\</highlight></codeline>
+<codeline lineno="309"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>fifo_ins_frame_chk<sp/>(q,<sp/>x)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="310"><highlight class="normal"></highlight><highlight class="comment">//<sp/>@}</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="311"><highlight class="normal"></highlight></codeline>
+<codeline lineno="314"><highlight class="comment">//<sp/>@{</highlight></codeline>
+<codeline lineno="316" refid="lsf__client_2fifo_2fifo_8h_1a7bedd3dc0d99306e2e800a8eb9e1ff81" refkind="member"><highlight class="normal"><sp/><sp/><ref refid="lsf__client_2fifo_2circ__arr_8h_1a718749e18d63ca0d6b0d1b918efb41d6" kindref="member">STATIC_INLINE</ref><sp/><ref refid="lsf__client_2ic__stream_8h_1a050c65e107f0c828f856a231f4b4e788" kindref="member">BOOL</ref><sp/><ref refid="lsf__client_2fifo_2fifo_8h_1a7bedd3dc0d99306e2e800a8eb9e1ff81" kindref="member">fifo_empty</ref><sp/>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/><ref refid="structFIFO__T" kindref="compound">FIFO_T</ref><sp/>*q)<sp/>{</highlight></codeline>
+<codeline lineno="317"><highlight class="normal"></highlight><highlight class="preprocessor">#ifdef<sp/>FIFO_NO_DS</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="318"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">volatile</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/><ref refid="lsf__client_2ic__stream_8h_1a0b8310f90164d5edc461aca927abe21b" kindref="member">FIFO_SIZE_T</ref><sp/>tail_index<sp/>=<sp/>q-&gt;tail_index.<ref refid="structFIFO__T_1a019b6ba84305c33bef7439cc79436472" kindref="member">r</ref>;</highlight></codeline>
+<codeline lineno="319"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="lsf__client_2fifo_2circ__arr_8h_1a445fda78838aa09b939c6eead21f1425" kindref="member">CIRC_ARR_EMPTY</ref><sp/>(q-&gt;head_index.<ref refid="structFIFO__T_1a8b3ae5f1602bb49bc62d2e50d500a165" kindref="member">l</ref>,<sp/>tail_index);</highlight></codeline>
+<codeline lineno="320"><highlight class="normal"></highlight><highlight class="preprocessor">#else</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="321"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">volatile</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/><ref refid="lsf__client_2ic__stream_8h_1a36cd8bd51b4262abc50a8d9d0dfe9ec2" kindref="member">FIFO_CELL_T</ref><sp/>*tail<sp/>=<sp/>q-&gt;<ref refid="structFIFO__T_1ac824c1792013d4c9d05b4ab1008f23cf" kindref="member">tail</ref>.<ref refid="structFIFO__T_1a019b6ba84305c33bef7439cc79436472" kindref="member">r</ref>;</highlight></codeline>
+<codeline lineno="322"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="lsf__client_2fifo_2circ__arr_8h_1a445fda78838aa09b939c6eead21f1425" kindref="member">CIRC_ARR_EMPTY</ref><sp/>(q-&gt;head.<ref refid="structFIFO__T_1a8b3ae5f1602bb49bc62d2e50d500a165" kindref="member">l</ref>,<sp/>tail);</highlight></codeline>
+<codeline lineno="323"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="324"><highlight class="normal"><sp/><sp/>}</highlight></codeline>
+<codeline lineno="325" refid="lsf__client_2fifo_2fifo_8h_1aa37c3c8d8ecada8c6abb707873393fd9" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor"><sp/><sp/>#define<sp/>FIFO_EMPTY(<sp/>q<sp/>)<sp/>\</highlight></codeline>
+<codeline lineno="326"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>fifo_empty<sp/>(q)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="327"><highlight class="normal"></highlight></codeline>
+<codeline lineno="328" refid="lsf__client_2fifo_2fifo_8h_1ac716076e5227e2891d116de83bdf99bc" refkind="member"><highlight class="normal"><sp/><sp/><ref refid="lsf__client_2fifo_2circ__arr_8h_1a718749e18d63ca0d6b0d1b918efb41d6" kindref="member">STATIC_INLINE</ref><sp/><ref refid="lsf__client_2ic__stream_8h_1a0b8310f90164d5edc461aca927abe21b" kindref="member">FIFO_SIZE_T</ref><sp/><ref refid="lsf__client_2fifo_2fifo_8h_1ac716076e5227e2891d116de83bdf99bc" kindref="member">fifo_len</ref><sp/>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/><ref refid="structFIFO__T" kindref="compound">FIFO_T</ref><sp/>*q)<sp/>{</highlight></codeline>
+<codeline lineno="329"><highlight class="normal"></highlight><highlight class="preprocessor">#ifdef<sp/>FIFO_NO_DS</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="330"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">volatile</highlight><highlight class="normal"><sp/><ref refid="lsf__client_2ic__stream_8h_1a0b8310f90164d5edc461aca927abe21b" kindref="member">FIFO_SIZE_T</ref><sp/>tail_index<sp/>=<sp/>q-&gt;tail_index.<ref refid="structFIFO__T_1a019b6ba84305c33bef7439cc79436472" kindref="member">r</ref>;</highlight></codeline>
+<codeline lineno="331"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="lsf__client_2fifo_2circ__arr_8h_1a91640642e1f70953c9af539f5a77ff14" kindref="member">CIRC_ARR_NO_DS_USED</ref><sp/>(q-&gt;head_index.<ref refid="structFIFO__T_1a8b3ae5f1602bb49bc62d2e50d500a165" kindref="member">l</ref>,<sp/>tail_index,<sp/>q-&gt;index_size);</highlight></codeline>
+<codeline lineno="332"><highlight class="normal"></highlight><highlight class="preprocessor">#else</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="333"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">volatile</highlight><highlight class="normal"><sp/><ref refid="lsf__client_2ic__stream_8h_1a36cd8bd51b4262abc50a8d9d0dfe9ec2" kindref="member">FIFO_CELL_T</ref><sp/>*tail<sp/>=<sp/>q-&gt;<ref refid="structFIFO__T_1ac824c1792013d4c9d05b4ab1008f23cf" kindref="member">tail</ref>.<ref refid="structFIFO__T_1a019b6ba84305c33bef7439cc79436472" kindref="member">r</ref>;</highlight></codeline>
+<codeline lineno="334"><highlight class="normal"></highlight></codeline>
+<codeline lineno="335"><highlight class="normal"></highlight><highlight class="preprocessor"><sp/><sp/><sp/><sp/>#ifdef<sp/>FIFO_P2_SIZE</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="336"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="lsf__client_2fifo_2circ__arr_8h_1acb750cf244ecdd8db9f082226dab227f" kindref="member">CIRC_ARR_P2_USED</ref><sp/>((q)-&gt;head.l,<sp/>tail,<sp/>(q)-&gt;mask);</highlight></codeline>
+<codeline lineno="337"><highlight class="normal"></highlight><highlight class="preprocessor"><sp/><sp/><sp/><sp/>#else</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="338"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="lsf__client_2fifo_2circ__arr_8h_1af933507ed28807cf9488b735ce9d3ddb" kindref="member">CIRC_ARR_USED</ref><sp/>((q)-&gt;head.l,<sp/>tail,<sp/>(q)-&gt;size);</highlight></codeline>
+<codeline lineno="339"><highlight class="normal"></highlight><highlight class="preprocessor"><sp/><sp/><sp/><sp/>#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="340"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="341"><highlight class="normal"><sp/><sp/>}</highlight></codeline>
+<codeline lineno="342" refid="lsf__client_2fifo_2fifo_8h_1af92b61919718428e0508d9e5b44134bd" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor"><sp/><sp/>#define<sp/>FIFO_LEN(<sp/>q<sp/>)<sp/>\</highlight></codeline>
+<codeline lineno="343"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>fifo_len<sp/>(q)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="344" refid="lsf__client_2fifo_2fifo_8h_1ab783a38ac9b99c01609767f4c567b8c2" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor"><sp/><sp/>#define<sp/>FIFO_USED(<sp/>q<sp/>)<sp/>\</highlight></codeline>
+<codeline lineno="345"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>FIFO_LEN<sp/>(q)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="346"><highlight class="normal"></highlight></codeline>
+<codeline lineno="347" refid="lsf__client_2fifo_2fifo_8h_1ad955f16bc8d9dca606f566af8993747b" refkind="member"><highlight class="normal"><sp/><sp/><ref refid="lsf__client_2fifo_2circ__arr_8h_1a718749e18d63ca0d6b0d1b918efb41d6" kindref="member">STATIC_INLINE</ref><sp/><ref refid="lsf__client_2ic__stream_8h_1a0b8310f90164d5edc461aca927abe21b" kindref="member">FIFO_SIZE_T</ref><sp/><ref refid="lsf__client_2fifo_2fifo_8h_1ad955f16bc8d9dca606f566af8993747b" kindref="member">fifo_lused</ref><sp/>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/><ref refid="structFIFO__T" kindref="compound">FIFO_T</ref><sp/>*q)<sp/>{</highlight></codeline>
+<codeline lineno="348"><highlight class="normal"></highlight><highlight class="preprocessor">#ifdef<sp/>FIFO_NO_DS</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="349"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">volatile</highlight><highlight class="normal"><sp/><ref refid="lsf__client_2ic__stream_8h_1a0b8310f90164d5edc461aca927abe21b" kindref="member">FIFO_SIZE_T</ref><sp/>tail_index<sp/>=<sp/>q-&gt;tail_index.<ref refid="structFIFO__T_1a019b6ba84305c33bef7439cc79436472" kindref="member">r</ref>;</highlight></codeline>
+<codeline lineno="350"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="lsf__client_2fifo_2circ__arr_8h_1abd1f72d05ab626fd1271d52775419443" kindref="member">CIRC_ARR_NO_DS_LUSED</ref><sp/>(q-&gt;head_index.<ref refid="structFIFO__T_1a8b3ae5f1602bb49bc62d2e50d500a165" kindref="member">l</ref>,<sp/>tail_index,<sp/>q-&gt;index_size,<sp/>q-&gt;<ref refid="structFIFO__T_1a6e772180d3d1196320d823a42374599a" kindref="member">size</ref>);</highlight></codeline>
+<codeline lineno="351"><highlight class="normal"></highlight><highlight class="preprocessor">#else</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="352"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">volatile</highlight><highlight class="normal"><sp/><ref refid="lsf__client_2ic__stream_8h_1a36cd8bd51b4262abc50a8d9d0dfe9ec2" kindref="member">FIFO_CELL_T</ref><sp/>*tail<sp/>=<sp/>q-&gt;<ref refid="structFIFO__T_1ac824c1792013d4c9d05b4ab1008f23cf" kindref="member">tail</ref>.<ref refid="structFIFO__T_1a019b6ba84305c33bef7439cc79436472" kindref="member">r</ref>;</highlight></codeline>
+<codeline lineno="353"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="lsf__client_2fifo_2circ__arr_8h_1a22df285f79d90f984161a109f6ff852d" kindref="member">CIRC_ARR_LUSED</ref><sp/>((q)-&gt;head.l,<sp/>tail,<sp/>(q)-&gt;end);</highlight></codeline>
+<codeline lineno="354"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="355"><highlight class="normal"><sp/><sp/>}</highlight></codeline>
+<codeline lineno="356" refid="lsf__client_2fifo_2fifo_8h_1a933c6f2c103d7c8cefb0a5d409d8fcbf" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor"><sp/><sp/>#define<sp/>FIFO_LUSED(<sp/>q<sp/>)<sp/>\</highlight></codeline>
+<codeline lineno="357"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>fifo_lused<sp/>(q)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="358"><highlight class="normal"></highlight></codeline>
+<codeline lineno="359" refid="lsf__client_2fifo_2fifo_8h_1a4f9e27f4bf5d0427787df69aa7cbd571" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor"><sp/><sp/>#define<sp/>FIFO_PEEK(<sp/>q<sp/>)<sp/>(*((q)-&gt;head.l))</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="360"><highlight class="normal"></highlight><highlight class="preprocessor"><sp/><sp/>#ifdef<sp/>MACROS_TO_INLINES</highlight></codeline>
+<codeline lineno="363"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lsf__client_2fifo_2circ__arr_8h_1a718749e18d63ca0d6b0d1b918efb41d6" kindref="member">STATIC_INLINE</ref><sp/><ref refid="lsf__client_2ic__stream_8h_1a36cd8bd51b4262abc50a8d9d0dfe9ec2" kindref="member">FIFO_CELL_T</ref><sp/>fifo_peek<sp/>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/><ref refid="structFIFO__T" kindref="compound">FIFO_T</ref><sp/>*q)<sp/>{</highlight></codeline>
+<codeline lineno="364"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="lsf__client_2fifo_2fifo_8h_1a4f9e27f4bf5d0427787df69aa7cbd571" kindref="member">FIFO_PEEK</ref><sp/>(q);</highlight></codeline>
+<codeline lineno="365"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="366"><highlight class="normal"></highlight><highlight class="preprocessor"><sp/><sp/>#endif</highlight></codeline>
+<codeline lineno="368" refid="lsf__client_2fifo_2fifo_8h_1a6315bea9c816369b073772f5b02394a8" refkind="member"><highlight class="normal"><sp/><sp/><ref refid="lsf__client_2fifo_2circ__arr_8h_1a718749e18d63ca0d6b0d1b918efb41d6" kindref="member">STATIC_INLINE</ref><sp/><ref refid="lsf__client_2ic__stream_8h_1a36cd8bd51b4262abc50a8d9d0dfe9ec2" kindref="member">FIFO_CELL_T</ref><sp/><ref refid="lsf__client_2fifo_2fifo_8h_1a6315bea9c816369b073772f5b02394a8" kindref="member">fifo_read</ref><sp/>(<ref refid="structFIFO__T" kindref="compound">FIFO_T</ref><sp/>*q)<sp/>{</highlight></codeline>
+<codeline lineno="369"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">volatile</highlight><highlight class="normal"><sp/><ref refid="lsf__client_2ic__stream_8h_1a36cd8bd51b4262abc50a8d9d0dfe9ec2" kindref="member">FIFO_CELL_T</ref><sp/>*head<sp/>=<sp/>q-&gt;head.<ref refid="structFIFO__T_1a8b3ae5f1602bb49bc62d2e50d500a165" kindref="member">l</ref>;</highlight></codeline>
+<codeline lineno="370"><highlight class="normal"><sp/><sp/><sp/><sp/>q-&gt;head.<ref refid="structFIFO__T_1ab335385dcc67c38b8b531e7718cc0b37" kindref="member">w</ref><sp/>=<sp/><ref refid="lsf__client_2fifo_2circ__arr_8h_1a66252b58722a8b4fbb7899b61e0acbb8" kindref="member">CIRC_ARR_ADV_PTR</ref><sp/>(head,<sp/>q-&gt;<ref refid="structFIFO__T_1aa8ef0521c26833e2c688b9db5b84d4b9" kindref="member">base</ref>,<sp/>q-&gt;<ref refid="structFIFO__T_1af28d869d152e23523d79c111dd8e712d" kindref="member">end</ref>);</highlight></codeline>
+<codeline lineno="371"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>*head;</highlight></codeline>
+<codeline lineno="372"><highlight class="normal"><sp/><sp/>}</highlight></codeline>
+<codeline lineno="373" refid="lsf__client_2fifo_2fifo_8h_1ad4e64a7d0da4b3d7f65938851be71cdb" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor"><sp/><sp/>#define<sp/>FIFO_READ(<sp/>q<sp/>)<sp/>\</highlight></codeline>
+<codeline lineno="374"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>fifo_read<sp/>(q)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="375"><highlight class="normal"></highlight></codeline>
+<codeline lineno="376"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Wrap<sp/>around,<sp/>n<sp/>&lt;=<sp/>q-&gt;size</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="377"><highlight class="normal"></highlight><highlight class="preprocessor">#ifdef<sp/>FIFO_NO_DS</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="378"><highlight class="normal"></highlight><highlight class="preprocessor"><sp/><sp/>#define<sp/>FIFO_DROP(<sp/>q,<sp/>n<sp/>)<sp/>(\</highlight></codeline>
+<codeline lineno="379"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>((q)-&gt;head_index.w<sp/>=<sp/>CIRC_ARR_WRAP_FWD<sp/>((q)-&gt;head_index.l<sp/>+<sp/>n,<sp/>(q)-&gt;index_size,<sp/>(q)-&gt;index_size)),<sp/>\</highlight></codeline>
+<codeline lineno="380"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>((q)-&gt;head.w<sp/>=<sp/>(q)-&gt;base<sp/>+<sp/>(CIRC_ARR_WRAP_FWD<sp/>((q)-&gt;head_index.l,<sp/>(q)-&gt;size,<sp/>(q)-&gt;size)))<sp/>\</highlight></codeline>
+<codeline lineno="381"><highlight class="preprocessor"><sp/><sp/>)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="382"><highlight class="normal"></highlight><highlight class="preprocessor">#else</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="383" refid="lsf__client_2fifo_2fifo_8h_1a17e415cc884e2b2fb1eb0b0cddcfa369" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor"><sp/><sp/>#define<sp/>FIFO_DROP(<sp/>q,<sp/>n<sp/>)<sp/>(\</highlight></codeline>
+<codeline lineno="384"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>((q)-&gt;head.w<sp/>=<sp/>CIRC_ARR_WRAP_FWD<sp/>((q)-&gt;head.l<sp/>+<sp/>n,<sp/>(q)-&gt;end,<sp/>(q)-&gt;size))<sp/>\</highlight></codeline>
+<codeline lineno="385"><highlight class="preprocessor"><sp/><sp/>)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="386"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="387"><highlight class="normal"></highlight></codeline>
+<codeline lineno="388" refid="lsf__client_2fifo_2fifo_8h_1a2a5f12cfb5d71cd0d721cfa11d398c5b" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor"><sp/><sp/>#define<sp/>FIFO_CLEAR(<sp/>q<sp/>)<sp/>\</highlight></codeline>
+<codeline lineno="389"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>((q)-&gt;head.w<sp/>=<sp/>(FIFO_CELL_T<sp/>*)<sp/>(q)-&gt;tail.r)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="390" refid="lsf__client_2fifo_2fifo_8h_1a3eecf77a42f848b33cf7845b5a2042d6" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor"><sp/><sp/>#define<sp/>FIFO_RESET(<sp/>q<sp/>)<sp/>\</highlight></codeline>
+<codeline lineno="391"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>((q)-&gt;tail.w<sp/>=<sp/>(q)-&gt;head.w<sp/>=<sp/>(q)-&gt;base)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="392"><highlight class="normal"></highlight><highlight class="comment">//<sp/>No<sp/>wrap<sp/>around</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="393" refid="lsf__client_2fifo_2fifo_8h_1a5b727b1a131eae3f15eb81740d905ae2" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor"><sp/><sp/>#define<sp/>FIFO_READ_BLK(<sp/>q,<sp/>ptr,<sp/>len<sp/>)<sp/>(<sp/>\</highlight></codeline>
+<codeline lineno="394"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>memcpy<sp/>(ptr,<sp/>(FIFO_CELL_T<sp/>*)<sp/>(q)-&gt;head.l,<sp/>len<sp/>*<sp/>sizeof<sp/>(FIFO_CELL_T)),<sp/>\</highlight></codeline>
+<codeline lineno="395"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>FIFO_DROP<sp/>(q,<sp/>len)<sp/>\</highlight></codeline>
+<codeline lineno="396"><highlight class="preprocessor"><sp/><sp/>)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="397"><highlight class="normal"></highlight><highlight class="preprocessor"><sp/><sp/>#ifdef<sp/>MACROS_TO_INLINES</highlight></codeline>
+<codeline lineno="399"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lsf__client_2fifo_2circ__arr_8h_1a718749e18d63ca0d6b0d1b918efb41d6" kindref="member">STATIC_INLINE</ref><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>fifo_drop<sp/>(<ref refid="structFIFO__T" kindref="compound">FIFO_T</ref><sp/>*q,<sp/><ref refid="lsf__client_2ic__stream_8h_1a0b8310f90164d5edc461aca927abe21b" kindref="member">FIFO_SIZE_T</ref><sp/>n)</highlight></codeline>
+<codeline lineno="400"><highlight class="normal"><sp/><sp/><sp/><sp/>{<sp/><ref refid="lsf__client_2fifo_2fifo_8h_1a17e415cc884e2b2fb1eb0b0cddcfa369" kindref="member">FIFO_DROP</ref><sp/>(q,<sp/>n);<sp/>}</highlight></codeline>
+<codeline lineno="402"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lsf__client_2fifo_2circ__arr_8h_1a718749e18d63ca0d6b0d1b918efb41d6" kindref="member">STATIC_INLINE</ref><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>fifo_clear<sp/>(<ref refid="structFIFO__T" kindref="compound">FIFO_T</ref><sp/>*q)</highlight></codeline>
+<codeline lineno="403"><highlight class="normal"><sp/><sp/><sp/><sp/>{<sp/><ref refid="lsf__client_2fifo_2fifo_8h_1a2a5f12cfb5d71cd0d721cfa11d398c5b" kindref="member">FIFO_CLEAR</ref><sp/>(q);<sp/>}</highlight></codeline>
+<codeline lineno="405"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lsf__client_2fifo_2circ__arr_8h_1a718749e18d63ca0d6b0d1b918efb41d6" kindref="member">STATIC_INLINE</ref><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>fifo_reset<sp/>(<ref refid="structFIFO__T" kindref="compound">FIFO_T</ref><sp/>*q)</highlight></codeline>
+<codeline lineno="406"><highlight class="normal"><sp/><sp/><sp/><sp/>{<sp/><ref refid="lsf__client_2fifo_2fifo_8h_1a3eecf77a42f848b33cf7845b5a2042d6" kindref="member">FIFO_RESET</ref><sp/>(q);<sp/>}</highlight></codeline>
+<codeline lineno="408"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lsf__client_2fifo_2circ__arr_8h_1a718749e18d63ca0d6b0d1b918efb41d6" kindref="member">STATIC_INLINE</ref><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>fifo_read_blk<sp/>(<ref refid="structFIFO__T" kindref="compound">FIFO_T</ref><sp/>*q,<sp/><ref refid="lsf__client_2ic__stream_8h_1a36cd8bd51b4262abc50a8d9d0dfe9ec2" kindref="member">FIFO_CELL_T</ref><sp/>*ptr,<sp/><ref refid="lsf__client_2ic__stream_8h_1a0b8310f90164d5edc461aca927abe21b" kindref="member">FIFO_SIZE_T</ref><sp/>len)</highlight></codeline>
+<codeline lineno="409"><highlight class="normal"><sp/><sp/><sp/><sp/>{<sp/><ref refid="lsf__client_2fifo_2fifo_8h_1a5b727b1a131eae3f15eb81740d905ae2" kindref="member">FIFO_READ_BLK</ref><sp/>(q,<sp/>ptr,<sp/>len);<sp/>}</highlight></codeline>
+<codeline lineno="410"><highlight class="normal"></highlight><highlight class="preprocessor"><sp/><sp/>#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="411"><highlight class="normal"></highlight><highlight class="comment">//<sp/>@}</highlight><highlight class="normal"></highlight></codeline>
+    </programlisting>
+    <location file="arcs-base/hal/chip/arcs/include/lsf_client/fifo/fifo.h"/>
+  </compounddef>
+</doxygen>

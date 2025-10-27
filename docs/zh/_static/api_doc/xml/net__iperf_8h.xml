@@ -1,0 +1,800 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="net__iperf_8h" kind="file" language="C++">
+    <compoundname>net_iperf.h</compoundname>
+    <includes local="no">stdbool.h</includes>
+    <includes local="yes">lwip/sockets.h</includes>
+    <incdepgraph>
+      <node id="1">
+        <label>arcs-base/hal/chip/arcs/include/net/net_iperf.h</label>
+        <link refid="net__iperf_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="3">
+        <label>lwip/sockets.h</label>
+      </node>
+      <node id="2">
+        <label>stdbool.h</label>
+      </node>
+    </incdepgraph>
+    <innerclass refid="structiperf__UDP__datagram" prot="public">iperf_UDP_datagram</innerclass>
+    <innerclass refid="structiperf__time" prot="public">iperf_time</innerclass>
+    <innerclass refid="structnet__iperf__flags" prot="public">net_iperf_flags</innerclass>
+    <innerclass refid="structnet__iperf__settings" prot="public">net_iperf_settings</innerclass>
+    <innerclass refid="structiperf__stats" prot="public">iperf_stats</innerclass>
+    <innerclass refid="structiperf__report" prot="public">iperf_report</innerclass>
+    <innerclass refid="structnet__iperf__stream" prot="public">net_iperf_stream</innerclass>
+    <sectiondef kind="define">
+      <memberdef kind="define" id="net__iperf_8h_1afd2b52e4c6d761861b8f99c67abef08f" prot="public" static="no">
+        <name>NET_IPERF_MAX_STREAMS</name>
+        <initializer>4</initializer>
+        <briefdescription>
+<para>Maximum number of iperf streams. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_iperf.h" line="28" column="9" bodyfile="arcs-base/hal/chip/arcs/include/net/net_iperf.h" bodystart="28" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="net__iperf_8h_1af786c0c35b8f6b152867baf50b5b3520" prot="public" static="no">
+        <name>NET_IPERF_DEFAULT_UDPRATE</name>
+        <initializer>1024 * 1024</initializer>
+        <briefdescription>
+<para>UDP Rate. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_iperf.h" line="31" column="9" bodyfile="arcs-base/hal/chip/arcs/include/net/net_iperf.h" bodystart="31" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="net__iperf_8h_1a18599e2d88bf03b041420c457ec78236" prot="public" static="no">
+        <name>NET_IPERF_DEFAULT_UDPBUFLEN</name>
+        <initializer>1470</initializer>
+        <briefdescription>
+<para>UDP buffer length. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_iperf.h" line="33" column="9" bodyfile="arcs-base/hal/chip/arcs/include/net/net_iperf.h" bodystart="33" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="net__iperf_8h_1a0aec831c8263e9a0f878d38fbb7c9027" prot="public" static="no">
+        <name>NET_IPERF_INVALID_SOCKET</name>
+        <initializer>-1</initializer>
+        <briefdescription>
+<para>Invalid socket id. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_iperf.h" line="35" column="9" bodyfile="arcs-base/hal/chip/arcs/include/net/net_iperf.h" bodystart="35" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="net__iperf_8h_1a3aad997d5acfe71c0a1d3e1cf9461c06" prot="public" static="no">
+        <name>NET_IPERF_TTL</name>
+        <initializer>128</initializer>
+        <briefdescription>
+<para>Time to travel. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_iperf.h" line="37" column="9" bodyfile="arcs-base/hal/chip/arcs/include/net/net_iperf.h" bodystart="37" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="net__iperf_8h_1ac00cde5dc21a64aa6860ddfba04cc13c" prot="public" static="no">
+        <name>NET_IPERF_SEND_BUF_CNT</name>
+        <initializer><ref refid="lwipopts_8h_1a1a6518a42e46ce82fbbf3c6ba0f278a4" kindref="member">MAC_TXQ_DEPTH</ref></initializer>
+        <briefdescription>
+<para>Number of IPERF send buffers (credits) </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_iperf.h" line="39" column="9" bodyfile="arcs-base/hal/chip/arcs/include/net/net_iperf.h" bodystart="39" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="net__iperf_8h_1a26c9c3df144a2b8fad376a3426eae542" prot="public" static="no">
+        <name>IPERF_REPORT_TIMER</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_iperf.h" line="40" column="9" bodyfile="arcs-base/hal/chip/arcs/include/net/net_iperf.h" bodystart="40" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="net__iperf_8h_1a4bcf4880b51feb899264f2b8df8138f0" prot="public" static="no">
+        <name>UPD_CLIENT_EXTRA_HDR_LEN</name>
+        <initializer>24</initializer>
+        <briefdescription>
+<para>Datagram for UDP packets. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_iperf.h" line="58" column="9" bodyfile="arcs-base/hal/chip/arcs/include/net/net_iperf.h" bodystart="58" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="net__iperf_8h_1a987cd3b093d61882333cc0b5f02eb1a4" prot="public" static="no">
+        <name>iperf_current_time</name>
+        <param><defname>a</defname></param>
+        <initializer>    rtos_get_sys_time(SINCE_BOOT, &amp;(a)-&gt;sec, &amp;(a)-&gt;usec);</initializer>
+        <briefdescription>
+<para>Current time. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_iperf.h" line="209" column="9" bodyfile="arcs-base/hal/chip/arcs/include/net/net_iperf.h" bodystart="209" bodyend="210"/>
+      </memberdef>
+      <memberdef kind="define" id="net__iperf_8h_1ac886f13b72eb1798877f4050b16c04ac" prot="public" static="no">
+        <name>iperf_timeradd</name>
+        <param><defname>a</defname></param>
+        <param><defname>b</defname></param>
+        <param><defname>result</defname></param>
+        <initializer>    (<ref refid="lis__ocr_8c_1a179b70ad0fead86555368dc8edf9469e" kindref="member">result</ref>)-&gt;sec = (a)-&gt;sec + (b)-&gt;sec;    \
+    (<ref refid="lis__ocr_8c_1a179b70ad0fead86555368dc8edf9469e" kindref="member">result</ref>)-&gt;usec = (a)-&gt;usec + (b)-&gt;usec; \
+    while ((<ref refid="lis__ocr_8c_1a179b70ad0fead86555368dc8edf9469e" kindref="member">result</ref>)-&gt;usec &gt; 1000000)        \
+    {                                       \
+        (<ref refid="lis__ocr_8c_1a179b70ad0fead86555368dc8edf9469e" kindref="member">result</ref>)-&gt;usec -= 1000000;          \
+        (<ref refid="lis__ocr_8c_1a179b70ad0fead86555368dc8edf9469e" kindref="member">result</ref>)-&gt;sec++;                    \
+    }</initializer>
+        <briefdescription>
+<para>Timer addition. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_iperf.h" line="213" column="9" bodyfile="arcs-base/hal/chip/arcs/include/net/net_iperf.h" bodystart="213" bodyend="220"/>
+      </memberdef>
+      <memberdef kind="define" id="net__iperf_8h_1a68ff95fea0f8d293df57a47efc1644d4" prot="public" static="no">
+        <name>iperf_timersub</name>
+        <param><defname>a</defname></param>
+        <param><defname>b</defname></param>
+        <param><defname>result</defname></param>
+        <initializer>    do                                       \
+    {                                        \
+        int32_t usec;                        \
+        (<ref refid="lis__ocr_8c_1a179b70ad0fead86555368dc8edf9469e" kindref="member">result</ref>)-&gt;sec = (a)-&gt;sec - (b)-&gt;sec; \
+        usec = (a)-&gt;usec - (b)-&gt;usec;        \
+        (<ref refid="lis__ocr_8c_1a179b70ad0fead86555368dc8edf9469e" kindref="member">result</ref>)-&gt;usec = usec;               \
+        if (usec &lt; 0)                        \
+        {                                    \
+            --(<ref refid="lis__ocr_8c_1a179b70ad0fead86555368dc8edf9469e" kindref="member">result</ref>)-&gt;sec;                 \
+            (<ref refid="lis__ocr_8c_1a179b70ad0fead86555368dc8edf9469e" kindref="member">result</ref>)-&gt;usec = usec + 1000000; \
+        }                                    \
+    } while (0)</initializer>
+        <briefdescription>
+<para>Timer subtraction. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_iperf.h" line="223" column="9" bodyfile="arcs-base/hal/chip/arcs/include/net/net_iperf.h" bodystart="223" bodyend="235"/>
+      </memberdef>
+      <memberdef kind="define" id="net__iperf_8h_1a29a6a1f2eedd05d7346869706271e7e8" prot="public" static="no">
+        <name>iperf_timerbefore</name>
+        <param><defname>a</defname></param>
+        <param><defname>b</defname></param>
+        <initializer>    (((a)-&gt;sec &lt; (b)-&gt;sec) ||   \
+     ((a)-&gt;sec == (b)-&gt;sec &amp;&amp;   \
+      (a)-&gt;usec &lt; (b)-&gt;usec))</initializer>
+        <briefdescription>
+<para>Check if timer a is before timer b. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_iperf.h" line="238" column="9" bodyfile="arcs-base/hal/chip/arcs/include/net/net_iperf.h" bodystart="238" bodyend="241"/>
+      </memberdef>
+      <memberdef kind="define" id="net__iperf_8h_1a0522c47cbf30ddc8db586df5c87593d0" prot="public" static="no">
+        <name>iperf_timerafter</name>
+        <param><defname>a</defname></param>
+        <param><defname>b</defname></param>
+        <initializer><ref refid="net__iperf_8h_1a29a6a1f2eedd05d7346869706271e7e8" kindref="member">iperf_timerbefore</ref>(b, a)</initializer>
+        <briefdescription>
+<para>Check if timer a is after timer b. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_iperf.h" line="244" column="9" bodyfile="arcs-base/hal/chip/arcs/include/net/net_iperf.h" bodystart="244" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="net__iperf_8h_1aafae554bfed33eb6961f4eb95b8a8df3" prot="public" static="no">
+        <name>iperf_timermsec</name>
+        <param><defname>a</defname></param>
+        <initializer>(((a)-&gt;sec * 1000) + ((a)-&gt;usec + 500) / 1000)</initializer>
+        <briefdescription>
+<para>Extract timer milliseconds. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_iperf.h" line="247" column="9" bodyfile="arcs-base/hal/chip/arcs/include/net/net_iperf.h" bodystart="247" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="net__iperf_8h_1a868ee4fc104af3ecf33b2d39236a34a7" prot="public" static="no">
+        <name>iperf_timerusec</name>
+        <param><defname>a</defname></param>
+        <initializer>(((uint64_t)(a)-&gt;sec * 1000000) + (a)-&gt;usec)</initializer>
+        <briefdescription>
+<para>Extract timer microseconds. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_iperf.h" line="250" column="9" bodyfile="arcs-base/hal/chip/arcs/include/net/net_iperf.h" bodystart="250" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="enum">
+      <memberdef kind="enum" id="net__iperf_8h_1a56abfad8e5ba8bb9fe5586531081e057" prot="public" static="no" strong="no">
+        <type></type>
+        <name>test_mode</name>
+        <enumvalue id="net__iperf_8h_1a56abfad8e5ba8bb9fe5586531081e057a9f0da6f75cf84508a7df32efc9d048e7" prot="public">
+          <name>NET_IPERF_TEST_NORMAL</name>
+          <initializer>= 0</initializer>
+          <briefdescription>
+<para>Unidirectional test. </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="net__iperf_8h_1a56abfad8e5ba8bb9fe5586531081e057af8fdb079843cb8303a63e637769b89e2" prot="public">
+          <name>NET_IPERF_TEST_DUALTEST</name>
+          <briefdescription>
+<para>Bidirectional test simultaneously. </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="net__iperf_8h_1a56abfad8e5ba8bb9fe5586531081e057a3ee06fed5190617a898248bba6545edf" prot="public">
+          <name>NET_IPERF_TEST_UNKNOWN</name>
+          <briefdescription>
+<para>Unkwnow test mode. </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <briefdescription>
+<para>Type of traffic generation. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_iperf.h" line="42" column="1" bodyfile="arcs-base/hal/chip/arcs/include/net/net_iperf.h" bodystart="43" bodyend="50"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="var">
+      <memberdef kind="variable" id="net__iperf_8h_1a981e00b33af0d0384d163d930c007912" prot="public" static="no" extern="yes" mutable="no">
+        <type>const char</type>
+        <definition>const char iperf_long_help[]</definition>
+        <argsstring>[]</argsstring>
+        <name>iperf_long_help</name>
+        <briefdescription>
+<para>Iperf help string. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_iperf.h" line="257" column="19" declfile="arcs-base/hal/chip/arcs/include/net/net_iperf.h" declline="257" declcolumn="19"/>
+      </memberdef>
+      <memberdef kind="variable" id="net__iperf_8h_1af1fc6e72a58dee103b3e2c55cb644c97" prot="public" static="no" extern="yes" mutable="no">
+        <type>struct <ref refid="structnet__iperf__stream" kindref="compound">net_iperf_stream</ref></type>
+        <definition>struct net_iperf_stream i_streams[4]</definition>
+        <argsstring>[4]</argsstring>
+        <name>i_streams</name>
+        <briefdescription>
+<para>Iperf streams. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_iperf.h" line="259" column="30" declfile="arcs-base/hal/chip/arcs/include/net/net_iperf.h" declline="259" declcolumn="30"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="func">
+      <memberdef kind="function" id="net__iperf_8h_1a417538f2d876cf3472937ae732a59cda" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void net_iperf_settings_init</definition>
+        <argsstring>(struct net_iperf_settings *iperf_settings)</argsstring>
+        <name>net_iperf_settings_init</name>
+        <param>
+          <type>struct <ref refid="structnet__iperf__settings" kindref="compound">net_iperf_settings</ref> *</type>
+          <declname>iperf_settings</declname>
+        </param>
+        <briefdescription>
+<para>Initialize iperf settings. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">iperf_settings</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Iperf settings to initialize </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_iperf.h" line="273" column="6" declfile="arcs-base/hal/chip/arcs/include/net/net_iperf.h" declline="273" declcolumn="6"/>
+      </memberdef>
+      <memberdef kind="function" id="net__iperf_8h_1af3f66dc333f39815d140b1e694d67418" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>rtos_task_handle</type>
+        <definition>rtos_task_handle net_iperf_start</definition>
+        <argsstring>(void *args)</argsstring>
+        <name>net_iperf_start</name>
+        <param>
+          <type>void *</type>
+          <declname>args</declname>
+        </param>
+        <briefdescription>
+<para>Start iperf command with certain configuration options This function creates the RTOS task dedicated to the iperf command. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">args</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Iperf configuration</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>task handle of the created task </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_iperf.h" line="285" column="18" declfile="arcs-base/hal/chip/arcs/include/net/net_iperf.h" declline="285" declcolumn="18"/>
+      </memberdef>
+      <memberdef kind="function" id="net__iperf_8h_1ab465b8d669c7e174d5d2d12546e965c2" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void net_iperf_init_stats</definition>
+        <argsstring>(struct net_iperf_stream *stream)</argsstring>
+        <name>net_iperf_init_stats</name>
+        <param>
+          <type>struct <ref refid="structnet__iperf__stream" kindref="compound">net_iperf_stream</ref> *</type>
+          <declname>stream</declname>
+        </param>
+        <briefdescription>
+<para>Initialize Iperf Statistics. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>To be called before each test. This initialize statistics and other test variables (start_time, interval_time ...)</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">stream</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Iperf stream </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_iperf.h" line="297" column="6" declfile="arcs-base/hal/chip/arcs/include/net/net_iperf.h" declline="297" declcolumn="6"/>
+      </memberdef>
+      <memberdef kind="function" id="net__iperf_8h_1af176806e29b2b42c5025121062007929" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void net_iperf_print_interv_stats</definition>
+        <argsstring>(struct net_iperf_stream *stream)</argsstring>
+        <name>net_iperf_print_interv_stats</name>
+        <param>
+          <type>struct <ref refid="structnet__iperf__stream" kindref="compound">net_iperf_stream</ref> *</type>
+          <declname>stream</declname>
+        </param>
+        <briefdescription>
+<para>Print interval statistics. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>Does nothing if interval statistics are not enabled or this is not the time to print them. &apos;stream-&gt;report.packet_time&apos; is used to test the current time so it has to be set by the caller.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">stream</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Iperf stream </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_iperf.h" line="310" column="6" declfile="arcs-base/hal/chip/arcs/include/net/net_iperf.h" declline="310" declcolumn="6"/>
+      </memberdef>
+      <memberdef kind="function" id="net__iperf_8h_1a4cfed3658de1252e780d57368b5ebc6f" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void net_iperf_print_stats</definition>
+        <argsstring>(const struct net_iperf_stream *stream, struct iperf_time *start_time, struct iperf_time *end_time, const struct iperf_stats *stats)</argsstring>
+        <name>net_iperf_print_stats</name>
+        <param>
+          <type>const struct <ref refid="structnet__iperf__stream" kindref="compound">net_iperf_stream</ref> *</type>
+          <declname>stream</declname>
+        </param>
+        <param>
+          <type>struct <ref refid="structiperf__time" kindref="compound">iperf_time</ref> *</type>
+          <declname>start_time</declname>
+        </param>
+        <param>
+          <type>struct <ref refid="structiperf__time" kindref="compound">iperf_time</ref> *</type>
+          <declname>end_time</declname>
+        </param>
+        <param>
+          <type>const struct <ref refid="structiperf__stats" kindref="compound">iperf_stats</ref> *</type>
+          <declname>stats</declname>
+        </param>
+        <briefdescription>
+<para>Print iperf statistics for a given interval. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>Statistics format is different for TCP/UDP Server and Client.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">stream</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Iperf stream </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="in">start_time</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Global start time </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="in">end_time</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Global end time </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="in">stats</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Statistics for this period </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_iperf.h" line="324" column="6" declfile="arcs-base/hal/chip/arcs/include/net/net_iperf.h" declline="324" declcolumn="6"/>
+      </memberdef>
+      <memberdef kind="function" id="net__iperf_8h_1a851a0dd10fe8eca4d47bd38431ed147a" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int net_iperf_sigkill_handler</definition>
+        <argsstring>(rtos_task_handle iperf_handle)</argsstring>
+        <name>net_iperf_sigkill_handler</name>
+        <param>
+          <type>rtos_task_handle</type>
+          <declname>iperf_handle</declname>
+        </param>
+        <briefdescription>
+<para>Iperf sigkill handler. Closes TCP/UDP Server and Client connection. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">iperf_handle</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Iperf task handle</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>FHOST_CLI_SUCCESS if successful, FHOST_CLI_ERROR otherwise </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_iperf.h" line="338" column="5" declfile="arcs-base/hal/chip/arcs/include/net/net_iperf.h" declline="338" declcolumn="5"/>
+      </memberdef>
+      <memberdef kind="function" id="net__iperf_8h_1a930b7dae9760aa5634c26a1df50d3bf1" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void net_iperf_wait_report_timer</definition>
+        <argsstring>(struct net_iperf_stream *stream)</argsstring>
+        <name>net_iperf_wait_report_timer</name>
+        <param>
+          <type>struct <ref refid="structnet__iperf__stream" kindref="compound">net_iperf_stream</ref> *</type>
+          <declname>stream</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_iperf.h" line="341" column="6" declfile="arcs-base/hal/chip/arcs/include/net/net_iperf.h" declline="341" declcolumn="6"/>
+      </memberdef>
+      <memberdef kind="function" id="net__iperf_8h_1a6a3a902dd64a83895ae89c614f38a3d7" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void net_iperf_report_timer_start</definition>
+        <argsstring>(struct net_iperf_stream *iperf_stream)</argsstring>
+        <name>net_iperf_report_timer_start</name>
+        <param>
+          <type>struct <ref refid="structnet__iperf__stream" kindref="compound">net_iperf_stream</ref> *</type>
+          <declname>iperf_stream</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_iperf.h" line="342" column="6" declfile="arcs-base/hal/chip/arcs/include/net/net_iperf.h" declline="342" declcolumn="6"/>
+      </memberdef>
+      <memberdef kind="function" id="net__iperf_8h_1a23d7b5ac44c9b1f30b44d7fa37b55779" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void net_iperf_report_timer_stop</definition>
+        <argsstring>(struct net_iperf_stream *iperf_stream)</argsstring>
+        <name>net_iperf_report_timer_stop</name>
+        <param>
+          <type>struct <ref refid="structnet__iperf__stream" kindref="compound">net_iperf_stream</ref> *</type>
+          <declname>iperf_stream</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_iperf.h" line="343" column="6" declfile="arcs-base/hal/chip/arcs/include/net/net_iperf.h" declline="343" declcolumn="6"/>
+      </memberdef>
+      <memberdef kind="function" id="net__iperf_8h_1aea79b1c4b688fa15252723253a2114c3" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void net_iperf_report_timer_cb</definition>
+        <argsstring>(rtos_timer timer)</argsstring>
+        <name>net_iperf_report_timer_cb</name>
+        <param>
+          <type>rtos_timer</type>
+          <declname>timer</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_iperf.h" line="344" column="6" declfile="arcs-base/hal/chip/arcs/include/net/net_iperf.h" declline="344" declcolumn="6"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>Definitions of the Iperf task. </para>
+    </briefdescription>
+    <detaileddescription>
+<para>Copyright (C) ListenAI 2024-2025 </para>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="normal"></highlight></codeline>
+<codeline lineno="12"><highlight class="normal"></highlight><highlight class="preprocessor">#ifndef<sp/>_NET_IPERF_H_</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="13"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>_NET_IPERF_H_</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="14"><highlight class="normal"></highlight></codeline>
+<codeline lineno="15"><highlight class="normal"></highlight></codeline>
+<codeline lineno="16"><highlight class="normal"></highlight><highlight class="comment">/*</highlight></codeline>
+<codeline lineno="17"><highlight class="comment"><sp/>*<sp/>INCLUDE<sp/>FILES</highlight></codeline>
+<codeline lineno="18"><highlight class="comment"><sp/>****************************************************************************************</highlight></codeline>
+<codeline lineno="19"><highlight class="comment"><sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="20"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;stdbool.h&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="21"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;lwip/sockets.h&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="22"><highlight class="normal"></highlight></codeline>
+<codeline lineno="23"><highlight class="normal"></highlight><highlight class="comment">/*</highlight></codeline>
+<codeline lineno="24"><highlight class="comment"><sp/>*<sp/>DEFINITIONS</highlight></codeline>
+<codeline lineno="25"><highlight class="comment"><sp/>****************************************************************************************</highlight></codeline>
+<codeline lineno="26"><highlight class="comment"><sp/>*/</highlight></codeline>
+<codeline lineno="28" refid="net__iperf_8h_1afd2b52e4c6d761861b8f99c67abef08f" refkind="member"><highlight class="preprocessor">#define<sp/>NET_IPERF_MAX_STREAMS<sp/>4</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="29"><highlight class="normal"></highlight></codeline>
+<codeline lineno="31" refid="net__iperf_8h_1af786c0c35b8f6b152867baf50b5b3520" refkind="member"><highlight class="preprocessor">#define<sp/>NET_IPERF_DEFAULT_UDPRATE<sp/><sp/><sp/><sp/><sp/>1024<sp/>*<sp/>1024<sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>1<sp/>Mbit/sec<sp/>(-u)</highlight></codeline>
+<codeline lineno="33" refid="net__iperf_8h_1a18599e2d88bf03b041420c457ec78236" refkind="member"><highlight class="normal">#define<sp/>NET_IPERF_DEFAULT_UDPBUFLEN<sp/><sp/><sp/>1470<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>read/write<sp/>1470<sp/>bytes<sp/>(-u)</highlight></codeline>
+<codeline lineno="35" refid="net__iperf_8h_1a0aec831c8263e9a0f878d38fbb7c9027" refkind="member"><highlight class="normal">#define<sp/>NET_IPERF_INVALID_SOCKET<sp/><sp/><sp/><sp/><sp/><sp/>-1</highlight></codeline>
+<codeline lineno="37" refid="net__iperf_8h_1a3aad997d5acfe71c0a1d3e1cf9461c06" refkind="member"><highlight class="preprocessor">#define<sp/>NET_IPERF_TTL<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>128</highlight></codeline>
+<codeline lineno="39" refid="net__iperf_8h_1ac00cde5dc21a64aa6860ddfba04cc13c" refkind="member"><highlight class="preprocessor">#define<sp/>NET_IPERF_SEND_BUF_CNT<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>MAC_TXQ_DEPTH</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="40" refid="net__iperf_8h_1a26c9c3df144a2b8fad376a3426eae542" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>IPERF_REPORT_TIMER</highlight></codeline>
+<codeline lineno="42" refid="net__iperf_8h_1a56abfad8e5ba8bb9fe5586531081e057" refkind="member"><highlight class="keyword">enum</highlight><highlight class="normal"><sp/><ref refid="net__iperf_8h_1a56abfad8e5ba8bb9fe5586531081e057" kindref="member">test_mode</ref></highlight></codeline>
+<codeline lineno="43"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="45" refid="net__iperf_8h_1a56abfad8e5ba8bb9fe5586531081e057a9f0da6f75cf84508a7df32efc9d048e7" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="net__iperf_8h_1a56abfad8e5ba8bb9fe5586531081e057a9f0da6f75cf84508a7df32efc9d048e7" kindref="member">NET_IPERF_TEST_NORMAL</ref><sp/>=<sp/>0,</highlight></codeline>
+<codeline lineno="47" refid="net__iperf_8h_1a56abfad8e5ba8bb9fe5586531081e057af8fdb079843cb8303a63e637769b89e2" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="net__iperf_8h_1a56abfad8e5ba8bb9fe5586531081e057af8fdb079843cb8303a63e637769b89e2" kindref="member">NET_IPERF_TEST_DUALTEST</ref>,</highlight></codeline>
+<codeline lineno="49" refid="net__iperf_8h_1a56abfad8e5ba8bb9fe5586531081e057a3ee06fed5190617a898248bba6545edf" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="net__iperf_8h_1a56abfad8e5ba8bb9fe5586531081e057a3ee06fed5190617a898248bba6545edf" kindref="member">NET_IPERF_TEST_UNKNOWN</ref>,</highlight></codeline>
+<codeline lineno="50"><highlight class="normal">};</highlight></codeline>
+<codeline lineno="51"><highlight class="normal"></highlight></codeline>
+<codeline lineno="52"><highlight class="normal"></highlight><highlight class="comment">/*</highlight></codeline>
+<codeline lineno="53"><highlight class="comment"><sp/>*<sp/>TYPE<sp/>DEFINITIONS</highlight></codeline>
+<codeline lineno="54"><highlight class="comment"><sp/>****************************************************************************************</highlight></codeline>
+<codeline lineno="55"><highlight class="comment"><sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="56"><highlight class="normal"></highlight></codeline>
+<codeline lineno="58" refid="net__iperf_8h_1a4bcf4880b51feb899264f2b8df8138f0" refkind="member"><highlight class="preprocessor">#define<sp/>UPD_CLIENT_EXTRA_HDR_LEN<sp/>24</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="59" refid="structiperf__UDP__datagram" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="structiperf__UDP__datagram" kindref="compound">iperf_UDP_datagram</ref></highlight></codeline>
+<codeline lineno="60"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="62" refid="structiperf__UDP__datagram_1aee4d159b5e2a73c88c2d8e99fa0a57a5" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>int32_t<sp/><ref refid="structiperf__UDP__datagram_1aee4d159b5e2a73c88c2d8e99fa0a57a5" kindref="member">id</ref>;</highlight></codeline>
+<codeline lineno="64" refid="structiperf__UDP__datagram_1aed12186e309d686073a7b36ec9acf9d1" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/><ref refid="structiperf__UDP__datagram_1aed12186e309d686073a7b36ec9acf9d1" kindref="member">sec</ref>;</highlight></codeline>
+<codeline lineno="66" refid="structiperf__UDP__datagram_1ab0b28962faa1dccfddcd8eb2d91c66ce" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/><ref refid="structiperf__UDP__datagram_1ab0b28962faa1dccfddcd8eb2d91c66ce" kindref="member">usec</ref>;</highlight></codeline>
+<codeline lineno="68" refid="structiperf__UDP__datagram_1a6775764ca284d6b6ec7c2c477948083d" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint8_t<sp/><ref refid="structiperf__UDP__datagram_1a6775764ca284d6b6ec7c2c477948083d" kindref="member">array</ref>[<ref refid="net__iperf_8h_1a4bcf4880b51feb899264f2b8df8138f0" kindref="member">UPD_CLIENT_EXTRA_HDR_LEN</ref>];</highlight></codeline>
+<codeline lineno="69"><highlight class="normal">};</highlight></codeline>
+<codeline lineno="70"><highlight class="normal"></highlight></codeline>
+<codeline lineno="72" refid="structiperf__time" refkind="compound"><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="structiperf__time" kindref="compound">iperf_time</ref></highlight></codeline>
+<codeline lineno="73"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="75" refid="structiperf__time_1ac5dbda4ad0b60ee3064d071908b2af6c" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/><ref refid="structiperf__time_1ac5dbda4ad0b60ee3064d071908b2af6c" kindref="member">sec</ref>;</highlight></codeline>
+<codeline lineno="77" refid="structiperf__time_1a9e6ce59fa31685fe1c3ba9a64119f2b2" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/><ref refid="structiperf__time_1a9e6ce59fa31685fe1c3ba9a64119f2b2" kindref="member">usec</ref>;</highlight></codeline>
+<codeline lineno="78"><highlight class="normal">};</highlight></codeline>
+<codeline lineno="79"><highlight class="normal"></highlight></codeline>
+<codeline lineno="81" refid="structnet__iperf__flags" refkind="compound"><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="structnet__iperf__flags" kindref="compound">net_iperf_flags</ref></highlight></codeline>
+<codeline lineno="82"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="84" refid="structnet__iperf__flags_1abb80f7a44a6957cd750d49629cac4f90" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="structnet__iperf__flags_1abb80f7a44a6957cd750d49629cac4f90" kindref="member">is_buf_len_set</ref><sp/>:<sp/>1;</highlight></codeline>
+<codeline lineno="86" refid="structnet__iperf__flags_1a7ffe484ac1e50c8e8a3d056c27605cc7" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="structnet__iperf__flags_1a7ffe484ac1e50c8e8a3d056c27605cc7" kindref="member">is_udp</ref><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>:<sp/>1;</highlight></codeline>
+<codeline lineno="88" refid="structnet__iperf__flags_1a827e2e460c2b1bec2c73149e109fab88" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="structnet__iperf__flags_1a827e2e460c2b1bec2c73149e109fab88" kindref="member">is_time_mode</ref><sp/><sp/><sp/>:<sp/>1;</highlight></codeline>
+<codeline lineno="90" refid="structnet__iperf__flags_1a120180dd6c4811a61869af2de095f78e" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="structnet__iperf__flags_1a120180dd6c4811a61869af2de095f78e" kindref="member">is_bw_set</ref><sp/><sp/><sp/><sp/><sp/><sp/>:<sp/>1;</highlight></codeline>
+<codeline lineno="92" refid="structnet__iperf__flags_1a21bde52ac583f4c8df880b33657dd9ac" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="structnet__iperf__flags_1a21bde52ac583f4c8df880b33657dd9ac" kindref="member">is_server</ref><sp/><sp/><sp/><sp/><sp/><sp/>:<sp/>1;</highlight></codeline>
+<codeline lineno="94" refid="structnet__iperf__flags_1a6c68f72042cd9a6c709cc9763d4832ea" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="structnet__iperf__flags_1a6c68f72042cd9a6c709cc9763d4832ea" kindref="member">is_peer_ver</ref><sp/><sp/><sp/><sp/>:<sp/>1;</highlight></codeline>
+<codeline lineno="96" refid="structnet__iperf__flags_1abb9c7bf54db96ef90884142f4695dddf" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="structnet__iperf__flags_1abb9c7bf54db96ef90884142f4695dddf" kindref="member">show_int_stats</ref><sp/>:<sp/>1;</highlight></codeline>
+<codeline lineno="97"><highlight class="normal">};</highlight></codeline>
+<codeline lineno="98"><highlight class="normal"></highlight></codeline>
+<codeline lineno="100" refid="structnet__iperf__settings" refkind="compound"><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="structnet__iperf__settings" kindref="compound">net_iperf_settings</ref></highlight></codeline>
+<codeline lineno="101"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="103" refid="structnet__iperf__settings_1a2e29fbf87e0a573c2fb6f920eb454b88" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/><ref refid="structnet__iperf__settings_1a2e29fbf87e0a573c2fb6f920eb454b88" kindref="member">host_ip</ref>;</highlight></codeline>
+<codeline lineno="105" refid="structnet__iperf__settings_1abaa015413e061929629a5da5650c51e2" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/><ref refid="structnet__iperf__settings_1abaa015413e061929629a5da5650c51e2" kindref="member">buf_len</ref>;</highlight></codeline>
+<codeline lineno="107" refid="structnet__iperf__settings_1a3fd5725ff07a839e3134f172c923d974" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">enum</highlight><highlight class="normal"><sp/><ref refid="net__iperf_8h_1a56abfad8e5ba8bb9fe5586531081e057" kindref="member">test_mode</ref><sp/><ref refid="structnet__iperf__settings_1a3fd5725ff07a839e3134f172c923d974" kindref="member">test_mode</ref>;</highlight></codeline>
+<codeline lineno="110" refid="structnet__iperf__settings_1a7940cadd3db7f331d0671b4c15058768" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal"><sp/><ref refid="structnet__iperf__settings_1a7940cadd3db7f331d0671b4c15058768" kindref="member">format</ref>;</highlight></codeline>
+<codeline lineno="112" refid="structnet__iperf__settings_1a8ae2ca63ee31db1b60675519e527ae3f" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint16_t<sp/><ref refid="structnet__iperf__settings_1a8ae2ca63ee31db1b60675519e527ae3f" kindref="member">listen_port</ref>;</highlight></codeline>
+<codeline lineno="114" refid="structnet__iperf__settings_1a6d0820096fd9cf309e1841cfc01ceec2" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint16_t<sp/><ref refid="structnet__iperf__settings_1a6d0820096fd9cf309e1841cfc01ceec2" kindref="member">port</ref>;</highlight></codeline>
+<codeline lineno="116" refid="structnet__iperf__settings_1a9a68758476c6c1389a873590a937cc35" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint16_t<sp/><ref refid="structnet__iperf__settings_1a9a68758476c6c1389a873590a937cc35" kindref="member">tos</ref>;</highlight></codeline>
+<codeline lineno="118" refid="structnet__iperf__settings_1ad33c53eff05b864763acac0e82a6b1ab" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint16_t<sp/><ref refid="structnet__iperf__settings_1ad33c53eff05b864763acac0e82a6b1ab" kindref="member">ttl</ref>;</highlight></codeline>
+<codeline lineno="120" refid="structnet__iperf__settings_1a7d8b6c6c1627f6410932ed2501eafb08" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint64_t<sp/><ref refid="structnet__iperf__settings_1a7d8b6c6c1627f6410932ed2501eafb08" kindref="member">udprate</ref>;</highlight></codeline>
+<codeline lineno="122" refid="structnet__iperf__settings_1ae2244e9b5420bd74e472c1385d8c804c" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint64_t<sp/><ref refid="structnet__iperf__settings_1ae2244e9b5420bd74e472c1385d8c804c" kindref="member">amount</ref>;</highlight></codeline>
+<codeline lineno="124" refid="structnet__iperf__settings_1a9af977bdfda6e2713a247c7f357e7d2f" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="structiperf__time" kindref="compound">iperf_time</ref><sp/><ref refid="structnet__iperf__settings_1a9af977bdfda6e2713a247c7f357e7d2f" kindref="member">interval</ref>;</highlight></codeline>
+<codeline lineno="126" refid="structnet__iperf__settings_1a8dfc4d8528c6e611da235641a5dfd6c6" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="structnet__iperf__flags" kindref="compound">net_iperf_flags</ref><sp/><ref refid="structnet__iperf__settings_1a8dfc4d8528c6e611da235641a5dfd6c6" kindref="member">flags</ref>;</highlight></codeline>
+<codeline lineno="127"><highlight class="normal">};</highlight></codeline>
+<codeline lineno="128"><highlight class="normal"></highlight></codeline>
+<codeline lineno="130" refid="structiperf__stats" refkind="compound"><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="structiperf__stats" kindref="compound">iperf_stats</ref></highlight></codeline>
+<codeline lineno="131"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="133" refid="structiperf__stats_1a40f9641eaf76becf2d5070ce9d0aa7b2" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint64_t<sp/><ref refid="structiperf__stats_1a40f9641eaf76becf2d5070ce9d0aa7b2" kindref="member">bytes</ref>;</highlight></codeline>
+<codeline lineno="135" refid="structiperf__stats_1a5961c12a5b92d31953e9221328b2de57" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/><ref refid="structiperf__stats_1a5961c12a5b92d31953e9221328b2de57" kindref="member">nb_datagrams</ref>;</highlight></codeline>
+<codeline lineno="137" refid="structiperf__stats_1ad654bb55f84337a01226c6a41d829ba3" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/><ref refid="structiperf__stats_1ad654bb55f84337a01226c6a41d829ba3" kindref="member">nb_error</ref>;</highlight></codeline>
+<codeline lineno="139" refid="structiperf__stats_1a1fea2c6d34dc0e5c1e924276320a52df" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/><ref refid="structiperf__stats_1a1fea2c6d34dc0e5c1e924276320a52df" kindref="member">nb_out_of_orded</ref>;</highlight></codeline>
+<codeline lineno="141" refid="structiperf__stats_1a5eff22b3e30e06ee0f6c77dbd76e627b" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/><ref refid="structiperf__stats_1a5eff22b3e30e06ee0f6c77dbd76e627b" kindref="member">jitter_us</ref>;</highlight></codeline>
+<codeline lineno="142"><highlight class="normal">};</highlight></codeline>
+<codeline lineno="143"><highlight class="normal"></highlight></codeline>
+<codeline lineno="145" refid="structiperf__report" refkind="compound"><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="structiperf__report" kindref="compound">iperf_report</ref></highlight></codeline>
+<codeline lineno="146"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="148" refid="structiperf__report_1a2f0dffd15d546d9ecfb6376630f27712" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>int32_t<sp/><ref refid="structiperf__report_1a2f0dffd15d546d9ecfb6376630f27712" kindref="member">packet_id</ref>;</highlight></codeline>
+<codeline lineno="150" refid="structiperf__report_1a8f6d486b196c35ba36786adec9a055aa" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="structiperf__stats" kindref="compound">iperf_stats</ref><sp/><ref refid="structiperf__report_1a8f6d486b196c35ba36786adec9a055aa" kindref="member">stats</ref>;</highlight></codeline>
+<codeline lineno="152" refid="structiperf__report_1a08a1da6a735308c89b4f6b259cedc601" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="structiperf__stats" kindref="compound">iperf_stats</ref><sp/><ref refid="structiperf__report_1a08a1da6a735308c89b4f6b259cedc601" kindref="member">last_stats</ref>;</highlight></codeline>
+<codeline lineno="154" refid="structiperf__report_1ad1a80d31b5bb39c9b7f3ab2f692818d3" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="structiperf__time" kindref="compound">iperf_time</ref><sp/><ref refid="structiperf__report_1ad1a80d31b5bb39c9b7f3ab2f692818d3" kindref="member">packet_time</ref>;</highlight></codeline>
+<codeline lineno="156" refid="structiperf__report_1a27b2ac6c569a7258d4911d11065265fb" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="structiperf__time" kindref="compound">iperf_time</ref><sp/><ref refid="structiperf__report_1a27b2ac6c569a7258d4911d11065265fb" kindref="member">start_time</ref>;</highlight></codeline>
+<codeline lineno="158" refid="structiperf__report_1aefc4007a5be7ff9345ed8a49abeac192" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="structiperf__time" kindref="compound">iperf_time</ref><sp/><ref refid="structiperf__report_1aefc4007a5be7ff9345ed8a49abeac192" kindref="member">end_time</ref>;</highlight></codeline>
+<codeline lineno="160" refid="structiperf__report_1a52912bdbb37e51f968ab9122bba6f13e" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="structiperf__time" kindref="compound">iperf_time</ref><sp/><ref refid="structiperf__report_1a52912bdbb37e51f968ab9122bba6f13e" kindref="member">sent_time</ref>;</highlight></codeline>
+<codeline lineno="162" refid="structiperf__report_1a31972ea770997b5603b124a7656d390f" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="structiperf__time" kindref="compound">iperf_time</ref><sp/><ref refid="structiperf__report_1a31972ea770997b5603b124a7656d390f" kindref="member">last_transit</ref>;</highlight></codeline>
+<codeline lineno="164" refid="structiperf__report_1a26ce466bee66416494ebb451d3050fbe" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="structiperf__time" kindref="compound">iperf_time</ref><sp/><ref refid="structiperf__report_1a26ce466bee66416494ebb451d3050fbe" kindref="member">last_interval</ref>;</highlight></codeline>
+<codeline lineno="166" refid="structiperf__report_1a6096938b30415ed5c9580ca31120fc56" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="structiperf__time" kindref="compound">iperf_time</ref><sp/><ref refid="structiperf__report_1a6096938b30415ed5c9580ca31120fc56" kindref="member">interval_target</ref>;</highlight></codeline>
+<codeline lineno="168" refid="structiperf__report_1a20e37c904ff7bb816392dcbae90ba317" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>ip_addr_t<sp/><ref refid="structiperf__report_1a20e37c904ff7bb816392dcbae90ba317" kindref="member">addr</ref>;</highlight></codeline>
+<codeline lineno="170" refid="structiperf__report_1a74d3aa20d5335e2b7c0283a8ff236c5d" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>u16_t<sp/><ref refid="structiperf__report_1a74d3aa20d5335e2b7c0283a8ff236c5d" kindref="member">port</ref>;</highlight></codeline>
+<codeline lineno="171"><highlight class="normal"></highlight><highlight class="preprocessor">#ifdef<sp/>IPERF_REPORT_TIMER</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="172" refid="structiperf__report_1a53f1b0f2a6198abeb4e8b393927360d7" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="structiperf__report_1a53f1b0f2a6198abeb4e8b393927360d7" kindref="member">title_print</ref>;</highlight></codeline>
+<codeline lineno="173"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="174"><highlight class="normal">};</highlight></codeline>
+<codeline lineno="175"><highlight class="normal"></highlight></codeline>
+<codeline lineno="177" refid="structnet__iperf__stream" refkind="compound"><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="structnet__iperf__stream" kindref="compound">net_iperf_stream</ref></highlight></codeline>
+<codeline lineno="178"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="180" refid="structnet__iperf__stream_1ac8642ea1940fcae95368ec0dbc5850a1" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/><ref refid="structnet__iperf__stream_1ac8642ea1940fcae95368ec0dbc5850a1" kindref="member">id</ref>;</highlight></codeline>
+<codeline lineno="182" refid="structnet__iperf__stream_1a3a3dddd6e69fbc6349e727f77486eb6c" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="structnet__iperf__stream_1a3a3dddd6e69fbc6349e727f77486eb6c" kindref="member">active</ref>;</highlight></codeline>
+<codeline lineno="183" refid="structnet__iperf__stream_1a8a1975b080dd899a58e359a5511df81a" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="structnet__iperf__stream_1a8a1975b080dd899a58e359a5511df81a" kindref="member">connected</ref>;</highlight></codeline>
+<codeline lineno="185" refid="structnet__iperf__stream_1a57b310e2ee9de489d7eb2b7992aebb9c" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="structnet__iperf__settings" kindref="compound">net_iperf_settings</ref><sp/><ref refid="structnet__iperf__stream_1a57b310e2ee9de489d7eb2b7992aebb9c" kindref="member">iperf_settings</ref>;</highlight></codeline>
+<codeline lineno="187" refid="structnet__iperf__stream_1a834da97eaeb10542458656fce9f403ad" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>rtos_task_handle<sp/><ref refid="structnet__iperf__stream_1a834da97eaeb10542458656fce9f403ad" kindref="member">iperf_handle</ref>;</highlight></codeline>
+<codeline lineno="189" refid="structnet__iperf__stream_1a19ecac8796613b5ea035dfcb7d84377f" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>rtos_semaphore<sp/><ref refid="structnet__iperf__stream_1a19ecac8796613b5ea035dfcb7d84377f" kindref="member">iperf_task_semaphore</ref>;</highlight></codeline>
+<codeline lineno="191" refid="structnet__iperf__stream_1a8452dd6a9d7a86107de985dbab302fd0" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>rtos_semaphore<sp/><ref refid="structnet__iperf__stream_1a8452dd6a9d7a86107de985dbab302fd0" kindref="member">send_buf_semaphore</ref>;</highlight></codeline>
+<codeline lineno="193" refid="structnet__iperf__stream_1af143bb4ca4fa7b887deba05059b3e3c7" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>rtos_semaphore<sp/><ref refid="structnet__iperf__stream_1af143bb4ca4fa7b887deba05059b3e3c7" kindref="member">to_semaphore</ref>;</highlight></codeline>
+<codeline lineno="195" refid="structnet__iperf__stream_1a0d6c7ee609a1dd5bb496942d392d030b" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>rtos_mutex<sp/><ref refid="structnet__iperf__stream_1a0d6c7ee609a1dd5bb496942d392d030b" kindref="member">iperf_mutex</ref>;</highlight></codeline>
+<codeline lineno="197" refid="structnet__iperf__stream_1a1214c318ce55a9124be0bc76e4314786" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*<ref refid="structnet__iperf__stream_1a1214c318ce55a9124be0bc76e4314786" kindref="member">arg</ref>;</highlight></codeline>
+<codeline lineno="198"><highlight class="normal"></highlight><highlight class="preprocessor">#ifdef<sp/>IPERF_REPORT_TIMER</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="199" refid="structnet__iperf__stream_1aab779136c5bb2b402eb37ab255904283" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>rtos_timer<sp/><ref refid="structnet__iperf__stream_1aab779136c5bb2b402eb37ab255904283" kindref="member">report_timer</ref>;</highlight></codeline>
+<codeline lineno="200" refid="structnet__iperf__stream_1ab9bc91b6bd97cf4185d4107be3021c4c" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="structnet__iperf__stream_1ab9bc91b6bd97cf4185d4107be3021c4c" kindref="member">done</ref>;</highlight></codeline>
+<codeline lineno="201"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight></codeline>
+<codeline lineno="203" refid="structnet__iperf__stream_1ae37d58cc74fa7613482fd3bfae6d2830" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="structiperf__report" kindref="compound">iperf_report</ref><sp/><ref refid="structnet__iperf__stream_1ae37d58cc74fa7613482fd3bfae6d2830" kindref="member">report</ref>;</highlight></codeline>
+<codeline lineno="204"><highlight class="normal">};</highlight></codeline>
+<codeline lineno="205"><highlight class="normal"></highlight></codeline>
+<codeline lineno="206"><highlight class="normal"></highlight><highlight class="comment">/*<sp/>Macros<sp/>for<sp/>timers<sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="207"><highlight class="normal"></highlight></codeline>
+<codeline lineno="209" refid="net__iperf_8h_1a987cd3b093d61882333cc0b5f02eb1a4" refkind="member"><highlight class="preprocessor">#define<sp/>iperf_current_time(a)<sp/>\</highlight></codeline>
+<codeline lineno="210"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>rtos_get_sys_time(SINCE_BOOT,<sp/>&amp;(a)-&gt;sec,<sp/>&amp;(a)-&gt;usec);</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="211"><highlight class="normal"></highlight></codeline>
+<codeline lineno="213" refid="net__iperf_8h_1ac886f13b72eb1798877f4050b16c04ac" refkind="member"><highlight class="preprocessor">#define<sp/>iperf_timeradd(a,<sp/>b,<sp/>result)<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>\</highlight></codeline>
+<codeline lineno="214"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>(result)-&gt;sec<sp/>=<sp/>(a)-&gt;sec<sp/>+<sp/>(b)-&gt;sec;<sp/><sp/><sp/><sp/>\</highlight></codeline>
+<codeline lineno="215"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>(result)-&gt;usec<sp/>=<sp/>(a)-&gt;usec<sp/>+<sp/>(b)-&gt;usec;<sp/>\</highlight></codeline>
+<codeline lineno="216"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>while<sp/>((result)-&gt;usec<sp/>&gt;<sp/>1000000)<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>\</highlight></codeline>
+<codeline lineno="217"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>{<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>\</highlight></codeline>
+<codeline lineno="218"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(result)-&gt;usec<sp/>-=<sp/>1000000;<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>\</highlight></codeline>
+<codeline lineno="219"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(result)-&gt;sec++;<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>\</highlight></codeline>
+<codeline lineno="220"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>}</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="221"><highlight class="normal"></highlight></codeline>
+<codeline lineno="223" refid="net__iperf_8h_1a68ff95fea0f8d293df57a47efc1644d4" refkind="member"><highlight class="preprocessor">#define<sp/>iperf_timersub(a,<sp/>b,<sp/>result)<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>\</highlight></codeline>
+<codeline lineno="224"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>do<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>\</highlight></codeline>
+<codeline lineno="225"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>{<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>\</highlight></codeline>
+<codeline lineno="226"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>int32_t<sp/>usec;<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>\</highlight></codeline>
+<codeline lineno="227"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(result)-&gt;sec<sp/>=<sp/>(a)-&gt;sec<sp/>-<sp/>(b)-&gt;sec;<sp/>\</highlight></codeline>
+<codeline lineno="228"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>usec<sp/>=<sp/>(a)-&gt;usec<sp/>-<sp/>(b)-&gt;usec;<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>\</highlight></codeline>
+<codeline lineno="229"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(result)-&gt;usec<sp/>=<sp/>usec;<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>\</highlight></codeline>
+<codeline lineno="230"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>if<sp/>(usec<sp/>&lt;<sp/>0)<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>\</highlight></codeline>
+<codeline lineno="231"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>{<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>\</highlight></codeline>
+<codeline lineno="232"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>--(result)-&gt;sec;<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>\</highlight></codeline>
+<codeline lineno="233"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(result)-&gt;usec<sp/>=<sp/>usec<sp/>+<sp/>1000000;<sp/>\</highlight></codeline>
+<codeline lineno="234"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>\</highlight></codeline>
+<codeline lineno="235"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>}<sp/>while<sp/>(0)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="236"><highlight class="normal"></highlight></codeline>
+<codeline lineno="238" refid="net__iperf_8h_1a29a6a1f2eedd05d7346869706271e7e8" refkind="member"><highlight class="preprocessor">#define<sp/>iperf_timerbefore(a,<sp/>b)<sp/>\</highlight></codeline>
+<codeline lineno="239"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>(((a)-&gt;sec<sp/>&lt;<sp/>(b)-&gt;sec)<sp/>||<sp/><sp/><sp/>\</highlight></codeline>
+<codeline lineno="240"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/>((a)-&gt;sec<sp/>==<sp/>(b)-&gt;sec<sp/>&amp;&amp;<sp/><sp/><sp/>\</highlight></codeline>
+<codeline lineno="241"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/>(a)-&gt;usec<sp/>&lt;<sp/>(b)-&gt;usec))</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="242"><highlight class="normal"></highlight></codeline>
+<codeline lineno="244" refid="net__iperf_8h_1a0522c47cbf30ddc8db586df5c87593d0" refkind="member"><highlight class="preprocessor">#define<sp/>iperf_timerafter(a,<sp/>b)<sp/>iperf_timerbefore(b,<sp/>a)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="245"><highlight class="normal"></highlight></codeline>
+<codeline lineno="247" refid="net__iperf_8h_1aafae554bfed33eb6961f4eb95b8a8df3" refkind="member"><highlight class="preprocessor">#define<sp/>iperf_timermsec(a)<sp/>(((a)-&gt;sec<sp/>*<sp/>1000)<sp/>+<sp/>((a)-&gt;usec<sp/>+<sp/>500)<sp/>/<sp/>1000)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="248"><highlight class="normal"></highlight></codeline>
+<codeline lineno="250" refid="net__iperf_8h_1a868ee4fc104af3ecf33b2d39236a34a7" refkind="member"><highlight class="preprocessor">#define<sp/>iperf_timerusec(a)<sp/>(((uint64_t)(a)-&gt;sec<sp/>*<sp/>1000000)<sp/>+<sp/>(a)-&gt;usec)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="251"><highlight class="normal"></highlight></codeline>
+<codeline lineno="252"><highlight class="normal"></highlight><highlight class="comment">/*</highlight></codeline>
+<codeline lineno="253"><highlight class="comment"><sp/>*<sp/>GLOBAL<sp/>VARIABLES</highlight></codeline>
+<codeline lineno="254"><highlight class="comment"><sp/>****************************************************************************************</highlight></codeline>
+<codeline lineno="255"><highlight class="comment"><sp/>*/</highlight></codeline>
+<codeline lineno="257"><highlight class="keyword">extern</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal"><sp/><ref refid="net__iperf_8h_1a981e00b33af0d0384d163d930c007912" kindref="member">iperf_long_help</ref>[];</highlight></codeline>
+<codeline lineno="259"><highlight class="keyword">extern</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="structnet__iperf__stream" kindref="compound">net_iperf_stream</ref><sp/><ref refid="net__iperf_8h_1af1fc6e72a58dee103b3e2c55cb644c97" kindref="member">i_streams</ref>[<ref refid="net__iperf_8h_1afd2b52e4c6d761861b8f99c67abef08f" kindref="member">NET_IPERF_MAX_STREAMS</ref>];</highlight></codeline>
+<codeline lineno="260"><highlight class="normal"></highlight></codeline>
+<codeline lineno="261"><highlight class="normal"></highlight><highlight class="comment">/*</highlight></codeline>
+<codeline lineno="262"><highlight class="comment"><sp/>*<sp/>FUNCTIONS</highlight></codeline>
+<codeline lineno="263"><highlight class="comment"><sp/>****************************************************************************************</highlight></codeline>
+<codeline lineno="264"><highlight class="comment"><sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="265"><highlight class="normal"></highlight></codeline>
+<codeline lineno="273" refid="net__iperf_8h_1a417538f2d876cf3472937ae732a59cda" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="net__iperf_8h_1a417538f2d876cf3472937ae732a59cda" kindref="member">net_iperf_settings_init</ref>(</highlight><highlight class="keyword">struct</highlight><highlight class="normal"><sp/><ref refid="structnet__iperf__settings" kindref="compound">net_iperf_settings</ref><sp/>*<ref refid="structnet__iperf__stream_1a57b310e2ee9de489d7eb2b7992aebb9c" kindref="member">iperf_settings</ref>);</highlight></codeline>
+<codeline lineno="274"><highlight class="normal"></highlight></codeline>
+<codeline lineno="285" refid="net__iperf_8h_1af3f66dc333f39815d140b1e694d67418" refkind="member"><highlight class="normal">rtos_task_handle<sp/><ref refid="net__iperf_8h_1af3f66dc333f39815d140b1e694d67418" kindref="member">net_iperf_start</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*args);</highlight></codeline>
+<codeline lineno="286"><highlight class="normal"></highlight></codeline>
+<codeline lineno="297" refid="net__iperf_8h_1ab465b8d669c7e174d5d2d12546e965c2" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="net__iperf_8h_1ab465b8d669c7e174d5d2d12546e965c2" kindref="member">net_iperf_init_stats</ref>(</highlight><highlight class="keyword">struct</highlight><highlight class="normal"><sp/><ref refid="structnet__iperf__stream" kindref="compound">net_iperf_stream</ref><sp/>*stream);</highlight></codeline>
+<codeline lineno="298"><highlight class="normal"></highlight></codeline>
+<codeline lineno="310" refid="net__iperf_8h_1af176806e29b2b42c5025121062007929" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="net__iperf_8h_1af176806e29b2b42c5025121062007929" kindref="member">net_iperf_print_interv_stats</ref>(</highlight><highlight class="keyword">struct</highlight><highlight class="normal"><sp/><ref refid="structnet__iperf__stream" kindref="compound">net_iperf_stream</ref><sp/>*stream);</highlight></codeline>
+<codeline lineno="311"><highlight class="normal"></highlight></codeline>
+<codeline lineno="324" refid="net__iperf_8h_1a4cfed3658de1252e780d57368b5ebc6f" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="net__iperf_8h_1a4cfed3658de1252e780d57368b5ebc6f" kindref="member">net_iperf_print_stats</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">struct</highlight><highlight class="normal"><sp/><ref refid="structnet__iperf__stream" kindref="compound">net_iperf_stream</ref><sp/>*stream,</highlight></codeline>
+<codeline lineno="325"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">struct</highlight><highlight class="normal"><sp/><ref refid="structiperf__time" kindref="compound">iperf_time</ref><sp/>*start_time,</highlight></codeline>
+<codeline lineno="326"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">struct</highlight><highlight class="normal"><sp/><ref refid="structiperf__time" kindref="compound">iperf_time</ref><sp/>*end_time,</highlight></codeline>
+<codeline lineno="327"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">struct</highlight><highlight class="normal"><sp/><ref refid="structiperf__stats" kindref="compound">iperf_stats</ref><sp/>*stats);</highlight></codeline>
+<codeline lineno="328"><highlight class="normal"></highlight></codeline>
+<codeline lineno="338" refid="net__iperf_8h_1a851a0dd10fe8eca4d47bd38431ed147a" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="net__iperf_8h_1a851a0dd10fe8eca4d47bd38431ed147a" kindref="member">net_iperf_sigkill_handler</ref>(rtos_task_handle<sp/><ref refid="structnet__iperf__stream_1a834da97eaeb10542458656fce9f403ad" kindref="member">iperf_handle</ref>);</highlight></codeline>
+<codeline lineno="339"><highlight class="normal"></highlight></codeline>
+<codeline lineno="340"><highlight class="normal"></highlight><highlight class="preprocessor">#ifdef<sp/>IPERF_REPORT_TIMER</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="341" refid="net__iperf_8h_1a930b7dae9760aa5634c26a1df50d3bf1" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="net__iperf_8h_1a930b7dae9760aa5634c26a1df50d3bf1" kindref="member">net_iperf_wait_report_timer</ref>(</highlight><highlight class="keyword">struct</highlight><highlight class="normal"><sp/><ref refid="structnet__iperf__stream" kindref="compound">net_iperf_stream</ref><sp/>*stream);</highlight></codeline>
+<codeline lineno="342" refid="net__iperf_8h_1a6a3a902dd64a83895ae89c614f38a3d7" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="net__iperf_8h_1a6a3a902dd64a83895ae89c614f38a3d7" kindref="member">net_iperf_report_timer_start</ref>(</highlight><highlight class="keyword">struct</highlight><highlight class="normal"><sp/><ref refid="structnet__iperf__stream" kindref="compound">net_iperf_stream</ref><sp/>*iperf_stream);</highlight></codeline>
+<codeline lineno="343" refid="net__iperf_8h_1a23d7b5ac44c9b1f30b44d7fa37b55779" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="net__iperf_8h_1a23d7b5ac44c9b1f30b44d7fa37b55779" kindref="member">net_iperf_report_timer_stop</ref>(</highlight><highlight class="keyword">struct</highlight><highlight class="normal"><sp/><ref refid="structnet__iperf__stream" kindref="compound">net_iperf_stream</ref><sp/>*iperf_stream);</highlight></codeline>
+<codeline lineno="344" refid="net__iperf_8h_1aea79b1c4b688fa15252723253a2114c3" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="net__iperf_8h_1aea79b1c4b688fa15252723253a2114c3" kindref="member">net_iperf_report_timer_cb</ref>(rtos_timer<sp/>timer);</highlight></codeline>
+<codeline lineno="345"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="346"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight></codeline>
+    </programlisting>
+    <location file="arcs-base/hal/chip/arcs/include/net/net_iperf.h"/>
+  </compounddef>
+</doxygen>

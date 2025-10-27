@@ -1,0 +1,9 @@
+var structWIFI__MAC__REG__EDCACNTRLREG__BITS =
+[
+    [ "KEEPTXOPOPEN", "structWIFI__MAC__REG__EDCACNTRLREG__BITS.html#a627eedf67aecfd3c9eb52efb8811a55a", null ],
+    [ "REMTXOPINDURFIELD", "structWIFI__MAC__REG__EDCACNTRLREG__BITS.html#aa632b28663ec0e98d5d71d68302e9bd5", null ],
+    [ "RESV_2_3", "structWIFI__MAC__REG__EDCACNTRLREG__BITS.html#a42cd8f06487127de857259afc4f1f9dd", null ],
+    [ "RESV_6_31", "structWIFI__MAC__REG__EDCACNTRLREG__BITS.html#aeba05106483185d3a85bdd9a5a245e49", null ],
+    [ "SENDCFEND", "structWIFI__MAC__REG__EDCACNTRLREG__BITS.html#a594d072412965e7a5e632b554139b582", null ],
+    [ "SENDCFENDNOW", "structWIFI__MAC__REG__EDCACNTRLREG__BITS.html#ae9bc9615e8015acbe04bc811bd587253", null ]
+];

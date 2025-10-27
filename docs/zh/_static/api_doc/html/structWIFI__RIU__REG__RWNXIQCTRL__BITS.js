@@ -1,0 +1,21 @@
+var structWIFI__RIU__REG__RWNXIQCTRL__BITS =
+[
+    [ "RESV_16_21", "structWIFI__RIU__REG__RWNXIQCTRL__BITS.html#a047aeaf628c3ca68d61c6d66350ea2d9", null ],
+    [ "RESV_24_26", "structWIFI__RIU__REG__RWNXIQCTRL__BITS.html#a01b21f06d34f9fdaeddfca5e70355d65", null ],
+    [ "RESV_29_31", "structWIFI__RIU__REG__RWNXIQCTRL__BITS.html#af15714cd8ba86b6826aa2794722a8bd4", null ],
+    [ "RESV_6_11", "structWIFI__RIU__REG__RWNXIQCTRL__BITS.html#a110434a1330c5815dff857a162af42d0", null ],
+    [ "RXC2SDISBCFG", "structWIFI__RIU__REG__RWNXIQCTRL__BITS.html#aa7cc5ae35bdeaef5231af719299374ef", null ],
+    [ "RXIQDELPATHI0", "structWIFI__RIU__REG__RWNXIQCTRL__BITS.html#a6ad52b668af46229205a00986501a155", null ],
+    [ "RXIQDELPATHI1", "structWIFI__RIU__REG__RWNXIQCTRL__BITS.html#a1b3549fcfc3bc9d77fa4a0cb24fbea50", null ],
+    [ "RXIQDELPATHQ0", "structWIFI__RIU__REG__RWNXIQCTRL__BITS.html#a002ef1165f7b343c10708b0783547e45", null ],
+    [ "RXIQDELPATHQ1", "structWIFI__RIU__REG__RWNXIQCTRL__BITS.html#af5956e625cfd80d4e5b2f3117650263c", null ],
+    [ "RXIQSWAPPATH0", "structWIFI__RIU__REG__RWNXIQCTRL__BITS.html#a787a9c2d6ca8da9172667429750ba45b", null ],
+    [ "RXIQSWAPPATH1", "structWIFI__RIU__REG__RWNXIQCTRL__BITS.html#a6e90a42cb5d33911c278592a66954688", null ],
+    [ "TXC2SDISBCFG", "structWIFI__RIU__REG__RWNXIQCTRL__BITS.html#ab9168c1ed9d5013101214d00c9f54c75", null ],
+    [ "TXIQDELPATHI0", "structWIFI__RIU__REG__RWNXIQCTRL__BITS.html#a1ca0530ca05b9fe05b107d319be64b34", null ],
+    [ "TXIQDELPATHI1", "structWIFI__RIU__REG__RWNXIQCTRL__BITS.html#a710af41c8a21dbfa808870fb4e9cb511", null ],
+    [ "TXIQDELPATHQ0", "structWIFI__RIU__REG__RWNXIQCTRL__BITS.html#aa5e2e1958b25d1a0ca2a0dd2e45588f9", null ],
+    [ "TXIQDELPATHQ1", "structWIFI__RIU__REG__RWNXIQCTRL__BITS.html#a42d610ea4d9887b55344fed8a51f41dc", null ],
+    [ "TXIQSWAPPATH0", "structWIFI__RIU__REG__RWNXIQCTRL__BITS.html#a0dc891d8dd5f0f5c09a27141a546b6bf", null ],
+    [ "TXIQSWAPPATH1", "structWIFI__RIU__REG__RWNXIQCTRL__BITS.html#a2dcca8a7a9ccb5f9b9ad37a2ff856110", null ]
+];

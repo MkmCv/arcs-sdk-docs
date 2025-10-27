@@ -1,0 +1,5 @@
+var structBT__REG__MWSSFTABLE8__BITS =
+[
+    [ "MWSSCANFREQH8", "structBT__REG__MWSSFTABLE8__BITS.html#a5051714d6aa0a09009f35064d4f1b5d8", null ],
+    [ "MWSSCANFREQL8", "structBT__REG__MWSSFTABLE8__BITS.html#a48ebe5b6274868d1dc462f0e16684129", null ]
+];

@@ -1,0 +1,5 @@
+var structCRYPTO__AES__REG__GCM__MODE__AAD__INFO__BITS =
+[
+    [ "AAD_LEN_TOT", "structCRYPTO__AES__REG__GCM__MODE__AAD__INFO__BITS.html#a49ea74628a8f8a4360a541a421000a1e", null ],
+    [ "RESV_28_31", "structCRYPTO__AES__REG__GCM__MODE__AAD__INFO__BITS.html#a8a7973f50d52340d23496e2ae34fe1e1", null ]
+];

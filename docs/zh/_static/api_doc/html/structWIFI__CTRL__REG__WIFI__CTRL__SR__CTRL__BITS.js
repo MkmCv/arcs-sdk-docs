@@ -1,0 +1,5 @@
+var structWIFI__CTRL__REG__WIFI__CTRL__SR__CTRL__BITS =
+[
+    [ "CFG_SR_SINGLE_TX_PROC", "structWIFI__CTRL__REG__WIFI__CTRL__SR__CTRL__BITS.html#ab567036e5092b58f32bba004306a70ad", null ],
+    [ "RESV_1_31", "structWIFI__CTRL__REG__WIFI__CTRL__SR__CTRL__BITS.html#a95e46701eda67075550a3a467ab3d10c", null ]
+];

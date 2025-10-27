@@ -1,0 +1,14 @@
+var structRFIF__REG__LOGEN__LOGIC0__BITS =
+[
+    [ "REG_RF_LOGEN_BIAS_EN", "structRFIF__REG__LOGEN__LOGIC0__BITS.html#ac0909a7154b4dcbad4193ad03f5608b7", null ],
+    [ "REG_RF_LOGEN_BUF_RX_EN", "structRFIF__REG__LOGEN__LOGIC0__BITS.html#ab12e2baa668400d4e87680661b688721", null ],
+    [ "REG_RF_LOGEN_BUF_TX_EN", "structRFIF__REG__LOGEN__LOGIC0__BITS.html#ac76917c19e95b38495f6ced3d8713042", null ],
+    [ "REG_RF_LOGEN_LDO_EN", "structRFIF__REG__LOGEN__LOGIC0__BITS.html#ad69f8a77f8289d740c821cd21274c12f", null ],
+    [ "REG_RF_LOGEN_LDO_FC_EN", "structRFIF__REG__LOGEN__LOGIC0__BITS.html#aac76120a6e5adda4d73848a470719011", null ],
+    [ "RESV_10_31", "structRFIF__REG__LOGEN__LOGIC0__BITS.html#a3ca2ef4148e846214584fa7c4daa94d7", null ],
+    [ "RF_LOGEN_BIAS_EN_FORCE", "structRFIF__REG__LOGEN__LOGIC0__BITS.html#aacb1920d78fa38655c4e16df1a3295f7", null ],
+    [ "RF_LOGEN_BUF_RX_EN_FORCE", "structRFIF__REG__LOGEN__LOGIC0__BITS.html#a53e5853898b3243d80a880fa9288f48f", null ],
+    [ "RF_LOGEN_BUF_TX_EN_FORCE", "structRFIF__REG__LOGEN__LOGIC0__BITS.html#a458041f130967191c1a07e84a1a14f2f", null ],
+    [ "RF_LOGEN_LDO_EN_FORCE", "structRFIF__REG__LOGEN__LOGIC0__BITS.html#aa7a19b91cb914b24ea54fedd661f7ed8", null ],
+    [ "RF_LOGEN_LDO_FC_EN_FORCE", "structRFIF__REG__LOGEN__LOGIC0__BITS.html#accf0525c3cb4eed0bf5375b0270b8d3d", null ]
+];

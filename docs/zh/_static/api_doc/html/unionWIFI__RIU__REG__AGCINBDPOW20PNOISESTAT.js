@@ -1,0 +1,5 @@
+var unionWIFI__RIU__REG__AGCINBDPOW20PNOISESTAT =
+[
+    [ "all", "unionWIFI__RIU__REG__AGCINBDPOW20PNOISESTAT.html#a9907ed548a2fb3883c43f79622e452f9", null ],
+    [ "bit", "unionWIFI__RIU__REG__AGCINBDPOW20PNOISESTAT.html#a4eb675fe645d47b659bf33a09a9e548e", null ]
+];

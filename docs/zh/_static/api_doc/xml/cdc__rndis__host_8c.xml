@@ -1,0 +1,311 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="cdc__rndis__host_8c" kind="file" language="C++">
+    <compoundname>cdc_rndis_host.c</compoundname>
+    <includes refid="tusb__option_8h" local="yes">tusb_option.h</includes>
+    <incdepgraph>
+      <node id="1">
+        <label>arcs-base/hal/chip/arcs/driver/usb_subsys/class/cdc/cdc_rndis_host.c</label>
+        <link refid="cdc__rndis__host_8c"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+      <node id="3">
+        <label>tusb_config.h</label>
+        <link refid="tusb__config_8h"/>
+      </node>
+      <node id="2">
+        <label>tusb_option.h</label>
+        <link refid="tusb__option_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+    </incdepgraph>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="comment">/*<sp/></highlight></codeline>
+<codeline lineno="2"><highlight class="comment"><sp/>*<sp/>The<sp/>MIT<sp/>License<sp/>(MIT)</highlight></codeline>
+<codeline lineno="3"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="4"><highlight class="comment"><sp/>*<sp/>Copyright<sp/>(c)<sp/>2019<sp/>Ha<sp/>Thach<sp/>(tinyusb.org)</highlight></codeline>
+<codeline lineno="5"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="6"><highlight class="comment"><sp/>*<sp/>Permission<sp/>is<sp/>hereby<sp/>granted,<sp/>free<sp/>of<sp/>charge,<sp/>to<sp/>any<sp/>person<sp/>obtaining<sp/>a<sp/>copy</highlight></codeline>
+<codeline lineno="7"><highlight class="comment"><sp/>*<sp/>of<sp/>this<sp/>software<sp/>and<sp/>associated<sp/>documentation<sp/>files<sp/>(the<sp/>&quot;Software&quot;),<sp/>to<sp/>deal</highlight></codeline>
+<codeline lineno="8"><highlight class="comment"><sp/>*<sp/>in<sp/>the<sp/>Software<sp/>without<sp/>restriction,<sp/>including<sp/>without<sp/>limitation<sp/>the<sp/>rights</highlight></codeline>
+<codeline lineno="9"><highlight class="comment"><sp/>*<sp/>to<sp/>use,<sp/>copy,<sp/>modify,<sp/>merge,<sp/>publish,<sp/>distribute,<sp/>sublicense,<sp/>and/or<sp/>sell</highlight></codeline>
+<codeline lineno="10"><highlight class="comment"><sp/>*<sp/>copies<sp/>of<sp/>the<sp/>Software,<sp/>and<sp/>to<sp/>permit<sp/>persons<sp/>to<sp/>whom<sp/>the<sp/>Software<sp/>is</highlight></codeline>
+<codeline lineno="11"><highlight class="comment"><sp/>*<sp/>furnished<sp/>to<sp/>do<sp/>so,<sp/>subject<sp/>to<sp/>the<sp/>following<sp/>conditions:</highlight></codeline>
+<codeline lineno="12"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="13"><highlight class="comment"><sp/>*<sp/>The<sp/>above<sp/>copyright<sp/>notice<sp/>and<sp/>this<sp/>permission<sp/>notice<sp/>shall<sp/>be<sp/>included<sp/>in</highlight></codeline>
+<codeline lineno="14"><highlight class="comment"><sp/>*<sp/>all<sp/>copies<sp/>or<sp/>substantial<sp/>portions<sp/>of<sp/>the<sp/>Software.</highlight></codeline>
+<codeline lineno="15"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="16"><highlight class="comment"><sp/>*<sp/>THE<sp/>SOFTWARE<sp/>IS<sp/>PROVIDED<sp/>&quot;AS<sp/>IS&quot;,<sp/>WITHOUT<sp/>WARRANTY<sp/>OF<sp/>ANY<sp/>KIND,<sp/>EXPRESS<sp/>OR</highlight></codeline>
+<codeline lineno="17"><highlight class="comment"><sp/>*<sp/>IMPLIED,<sp/>INCLUDING<sp/>BUT<sp/>NOT<sp/>LIMITED<sp/>TO<sp/>THE<sp/>WARRANTIES<sp/>OF<sp/>MERCHANTABILITY,</highlight></codeline>
+<codeline lineno="18"><highlight class="comment"><sp/>*<sp/>FITNESS<sp/>FOR<sp/>A<sp/>PARTICULAR<sp/>PURPOSE<sp/>AND<sp/>NONINFRINGEMENT.<sp/>IN<sp/>NO<sp/>EVENT<sp/>SHALL<sp/>THE</highlight></codeline>
+<codeline lineno="19"><highlight class="comment"><sp/>*<sp/>AUTHORS<sp/>OR<sp/>COPYRIGHT<sp/>HOLDERS<sp/>BE<sp/>LIABLE<sp/>FOR<sp/>ANY<sp/>CLAIM,<sp/>DAMAGES<sp/>OR<sp/>OTHER</highlight></codeline>
+<codeline lineno="20"><highlight class="comment"><sp/>*<sp/>LIABILITY,<sp/>WHETHER<sp/>IN<sp/>AN<sp/>ACTION<sp/>OF<sp/>CONTRACT,<sp/>TORT<sp/>OR<sp/>OTHERWISE,<sp/>ARISING<sp/>FROM,</highlight></codeline>
+<codeline lineno="21"><highlight class="comment"><sp/>*<sp/>OUT<sp/>OF<sp/>OR<sp/>IN<sp/>CONNECTION<sp/>WITH<sp/>THE<sp/>SOFTWARE<sp/>OR<sp/>THE<sp/>USE<sp/>OR<sp/>OTHER<sp/>DEALINGS<sp/>IN</highlight></codeline>
+<codeline lineno="22"><highlight class="comment"><sp/>*<sp/>THE<sp/>SOFTWARE.</highlight></codeline>
+<codeline lineno="23"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="24"><highlight class="comment"><sp/>*<sp/>This<sp/>file<sp/>is<sp/>part<sp/>of<sp/>the<sp/>TinyUSB<sp/>stack.</highlight></codeline>
+<codeline lineno="25"><highlight class="comment"><sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="26"><highlight class="normal"></highlight></codeline>
+<codeline lineno="27"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="tusb__option_8h" kindref="compound">tusb_option.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="28"><highlight class="normal"></highlight></codeline>
+<codeline lineno="29"><highlight class="normal"></highlight><highlight class="preprocessor">#if<sp/>(TUSB_OPT_HOST_ENABLED<sp/>&amp;&amp;<sp/>CFG_TUH_CDC<sp/>&amp;&amp;<sp/>CFG_TUH_CDC_RNDIS)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="30"><highlight class="normal"></highlight></codeline>
+<codeline lineno="31"><highlight class="normal"></highlight><highlight class="comment">//--------------------------------------------------------------------+</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="32"><highlight class="normal"></highlight><highlight class="comment">//<sp/>INCLUDE</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="33"><highlight class="normal"></highlight><highlight class="comment">//--------------------------------------------------------------------+</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="34"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="tusb__common_8h" kindref="compound">common/tusb_common.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="35"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="cdc__host_8h" kindref="compound">cdc_host.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="36"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="cdc__rndis__host_8h" kindref="compound">cdc_rndis_host.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="37"><highlight class="normal"></highlight></codeline>
+<codeline lineno="38"><highlight class="normal"></highlight><highlight class="comment">//--------------------------------------------------------------------+</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="39"><highlight class="normal"></highlight><highlight class="comment">//<sp/>MACRO<sp/>CONSTANT<sp/>TYPEDEF</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="40"><highlight class="normal"></highlight><highlight class="comment">//--------------------------------------------------------------------+</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="41"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>RNDIS_MSG_PAYLOAD_MAX<sp/><sp/><sp/>(1024*4)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="42"><highlight class="normal"></highlight></codeline>
+<codeline lineno="43"><highlight class="normal"><ref refid="tusb__config_8h_1a360b21fa11ef498d9c4dc49428ab780f" kindref="member">CFG_TUSB_MEM_SECTION</ref><sp/></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/>uint8_t<sp/>msg_notification[CFG_TUSB_HOST_DEVICE_MAX][8];</highlight></codeline>
+<codeline lineno="44"><highlight class="normal"><ref refid="tusb__config_8h_1a360b21fa11ef498d9c4dc49428ab780f" kindref="member">CFG_TUSB_MEM_SECTION</ref><sp/><ref refid="group__group__dcd_1gaf1535ada9506cb96e3a4e5058a25e376" kindref="member">TU_ATTR_ALIGNED</ref>(4)<sp/>static<sp/>uint8_t<sp/>msg_payload[RNDIS_MSG_PAYLOAD_MAX];</highlight></codeline>
+<codeline lineno="45"><highlight class="normal"></highlight></codeline>
+<codeline lineno="46"><highlight class="normal">static<sp/><ref refid="structrndish__data__t" kindref="compound">rndish_data_t</ref><sp/>rndish_data[CFG_TUSB_HOST_DEVICE_MAX];</highlight></codeline>
+<codeline lineno="47"><highlight class="normal"></highlight></codeline>
+<codeline lineno="48"><highlight class="normal"></highlight><highlight class="comment">//<sp/>TODO<sp/>Microsoft<sp/>requires<sp/>message<sp/>length<sp/>for<sp/>any<sp/>get<sp/>command<sp/>must<sp/>be<sp/>at<sp/>least<sp/>4096<sp/>bytes</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="49"><highlight class="normal"></highlight></codeline>
+<codeline lineno="50"><highlight class="normal"></highlight><highlight class="comment">//--------------------------------------------------------------------+</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="51"><highlight class="normal"></highlight><highlight class="comment">//<sp/>INTERNAL<sp/>OBJECT<sp/>&amp;<sp/>FUNCTION<sp/>DECLARATION</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="52"><highlight class="normal"></highlight><highlight class="comment">//--------------------------------------------------------------------+</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="53"><highlight class="normal">static<sp/><ref refid="group__Group__Error_1ga225612897c510054ef4026586562f716" kindref="member">tusb_error_t</ref><sp/>rndis_body_subtask(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="54"><highlight class="normal">static<sp/><ref refid="group__Group__Error_1ga225612897c510054ef4026586562f716" kindref="member">tusb_error_t</ref><sp/>send_message_get_response_subtask(<sp/>uint8_t<sp/>dev_addr,<sp/>cdch_data_t<sp/>*p_cdc,</highlight></codeline>
+<codeline lineno="55"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>uint8_t<sp/>*<sp/>p_mess,<sp/>uint32_t<sp/>mess_length,</highlight></codeline>
+<codeline lineno="56"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>uint8_t<sp/>*p_response<sp/>);</highlight></codeline>
+<codeline lineno="57"><highlight class="normal"></highlight></codeline>
+<codeline lineno="58"><highlight class="normal"></highlight><highlight class="comment">//--------------------------------------------------------------------+</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="59"><highlight class="normal"></highlight><highlight class="comment">//<sp/>APPLICATION<sp/>API</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="60"><highlight class="normal"></highlight><highlight class="comment">//--------------------------------------------------------------------+</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="61"><highlight class="normal"><ref refid="group__Group__Error_1ga225612897c510054ef4026586562f716" kindref="member">tusb_error_t</ref><sp/>tusbh_cdc_rndis_get_mac_addr(uint8_t<sp/>dev_addr,<sp/>uint8_t<sp/>mac_address[6])</highlight></codeline>
+<codeline lineno="62"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="63"><highlight class="normal"><sp/><sp/><ref refid="tusb__verify_8h_1a1ead83e69ebb5cc4507317ea4613ac6a" kindref="member">TU_ASSERT</ref>(<sp/>tusbh_cdc_rndis_is_mounted(dev_addr),<sp/><sp/><ref refid="group__Group__Error_1gga225612897c510054ef4026586562f716a77aea34d14af11f3d3ca0cfe4396a274" kindref="member">TUSB_ERROR_CDCH_DEVICE_NOT_MOUNTED</ref>);</highlight></codeline>
+<codeline lineno="64"><highlight class="normal"><sp/><sp/><ref refid="tusb__verify_8h_1afb6b8e4dd651848b2c84cc0e5013ca27" kindref="member">TU_VERIFY</ref>(<sp/>mac_address,<sp/><sp/><ref refid="group__Group__Error_1gga225612897c510054ef4026586562f716a9c9045a5fa7d061251cf8db1b279503f" kindref="member">TUSB_ERROR_INVALID_PARA</ref>);</highlight></codeline>
+<codeline lineno="65"><highlight class="normal"></highlight></codeline>
+<codeline lineno="66"><highlight class="normal"><sp/><sp/>memcpy(mac_address,<sp/>rndish_data[dev_addr-1].mac_address,<sp/>6);</highlight></codeline>
+<codeline lineno="67"><highlight class="normal"></highlight></codeline>
+<codeline lineno="68"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="group__Group__Error_1gga225612897c510054ef4026586562f716ad8dd2c4af04f01b8d0011cae589ba25f" kindref="member">TUSB_ERROR_NONE</ref>;</highlight></codeline>
+<codeline lineno="69"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="70"><highlight class="normal"></highlight></codeline>
+<codeline lineno="71"><highlight class="normal"></highlight><highlight class="comment">//--------------------------------------------------------------------+</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="72"><highlight class="normal"></highlight><highlight class="comment">//<sp/>IMPLEMENTATION</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="73"><highlight class="normal"></highlight><highlight class="comment">//--------------------------------------------------------------------+</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="74"><highlight class="normal"></highlight></codeline>
+<codeline lineno="75"><highlight class="normal"></highlight><highlight class="comment">//<sp/>To<sp/>enable<sp/>the<sp/>TASK_ASSERT<sp/>style<sp/>(quick<sp/>return<sp/>on<sp/>false<sp/>condition)<sp/>in<sp/>a<sp/>real<sp/>RTOS,<sp/>a<sp/>task<sp/>must<sp/>act<sp/>as<sp/>a<sp/>wrapper</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="76"><highlight class="normal"></highlight><highlight class="comment">//<sp/>and<sp/>is<sp/>used<sp/>mainly<sp/>to<sp/>call<sp/>subtasks.<sp/>Within<sp/>a<sp/>subtask<sp/>return<sp/>statement<sp/>can<sp/>be<sp/>called<sp/>freely,<sp/>the<sp/>task<sp/>with</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="77"><highlight class="normal"></highlight><highlight class="comment">//<sp/>forever<sp/>loop<sp/>cannot<sp/>have<sp/>any<sp/>return<sp/>at<sp/>all.</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="78"><highlight class="normal">OSAL_TASK_FUNCTION(cdch_rndis_task)<sp/>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/><ref refid="structparam" kindref="compound">param</ref>;)</highlight></codeline>
+<codeline lineno="79"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="80"><highlight class="normal"><sp/><sp/>OSAL_TASK_BEGIN</highlight></codeline>
+<codeline lineno="81"><highlight class="normal"><sp/><sp/>rndis_body_subtask();</highlight></codeline>
+<codeline lineno="82"><highlight class="normal"><sp/><sp/>OSAL_TASK_END</highlight></codeline>
+<codeline lineno="83"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="84"><highlight class="normal"></highlight></codeline>
+<codeline lineno="85"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/><ref refid="group__Group__Error_1ga225612897c510054ef4026586562f716" kindref="member">tusb_error_t</ref><sp/>rndis_body_subtask(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">)</highlight></codeline>
+<codeline lineno="86"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="87"><highlight class="normal"><sp/><sp/></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/>uint8_t<sp/>relative_addr;</highlight></codeline>
+<codeline lineno="88"><highlight class="normal"></highlight></codeline>
+<codeline lineno="89"><highlight class="normal"><sp/><sp/>OSAL_SUBTASK_BEGIN</highlight></codeline>
+<codeline lineno="90"><highlight class="normal"></highlight></codeline>
+<codeline lineno="91"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordflow">for</highlight><highlight class="normal"><sp/>(relative_addr<sp/>=<sp/>0;<sp/>relative_addr<sp/>&lt;<sp/>CFG_TUSB_HOST_DEVICE_MAX;<sp/>relative_addr++)</highlight></codeline>
+<codeline lineno="92"><highlight class="normal"><sp/><sp/>{</highlight></codeline>
+<codeline lineno="93"><highlight class="normal"></highlight></codeline>
+<codeline lineno="94"><highlight class="normal"><sp/><sp/>}</highlight></codeline>
+<codeline lineno="95"><highlight class="normal"></highlight></codeline>
+<codeline lineno="96"><highlight class="normal"><sp/><sp/>osal_task_delay(100);</highlight></codeline>
+<codeline lineno="97"><highlight class="normal"></highlight></codeline>
+<codeline lineno="98"><highlight class="normal"><sp/><sp/>OSAL_SUBTASK_END</highlight></codeline>
+<codeline lineno="99"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="100"><highlight class="normal"></highlight></codeline>
+<codeline lineno="101"><highlight class="normal"></highlight><highlight class="comment">//--------------------------------------------------------------------+</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="102"><highlight class="normal"></highlight><highlight class="comment">//<sp/>RNDIS-CDC<sp/>Driver<sp/>API</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="103"><highlight class="normal"></highlight><highlight class="comment">//--------------------------------------------------------------------+</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="104"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="group__CDC__RNSID__Host_1ga05576fa25385d9b854f59df0fa80cbfa" kindref="member">rndish_init</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">)</highlight></codeline>
+<codeline lineno="105"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="106"><highlight class="normal"><sp/><sp/><ref refid="group__Group__CommonH_1ga28df73e545a0328d76424dc7b52d776b" kindref="member">tu_memclr</ref>(rndish_data,<sp/></highlight><highlight class="keyword">sizeof</highlight><highlight class="normal">(<ref refid="structrndish__data__t" kindref="compound">rndish_data_t</ref>)*CFG_TUSB_HOST_DEVICE_MAX);</highlight></codeline>
+<codeline lineno="107"><highlight class="normal"></highlight></codeline>
+<codeline lineno="108"><highlight class="normal"><sp/><sp/></highlight><highlight class="comment">//-------------<sp/>Task<sp/>creation<sp/>-------------//</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="109"><highlight class="normal"></highlight></codeline>
+<codeline lineno="110"><highlight class="normal"><sp/><sp/></highlight><highlight class="comment">//-------------<sp/>semaphore<sp/>creation<sp/>for<sp/>notificaiton<sp/>pipe<sp/>-------------//</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="111"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordflow">for</highlight><highlight class="normal">(uint8_t<sp/>i=0;<sp/>i&lt;CFG_TUSB_HOST_DEVICE_MAX;<sp/>i++)</highlight></codeline>
+<codeline lineno="112"><highlight class="normal"><sp/><sp/>{</highlight></codeline>
+<codeline lineno="113"><highlight class="normal"><sp/><sp/><sp/><sp/>rndish_data[i].sem_notification_hdl<sp/>=<sp/>osal_semaphore_create(<sp/>OSAL_SEM_REF(rndish_data[i].semaphore_notification)<sp/>);</highlight></codeline>
+<codeline lineno="114"><highlight class="normal"><sp/><sp/>}</highlight></codeline>
+<codeline lineno="115"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="116"><highlight class="normal"></highlight></codeline>
+<codeline lineno="117"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="group__CDC__RNSID__Host_1ga0bcef342007999b01c27bd707f0f991a" kindref="member">rndish_close</ref>(uint8_t<sp/>dev_addr)</highlight></codeline>
+<codeline lineno="118"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="119"><highlight class="normal"><sp/><sp/>osal_semaphore_reset(<sp/>rndish_data[dev_addr-1].sem_notification_hdl<sp/>);</highlight></codeline>
+<codeline lineno="120"><highlight class="normal"></highlight><highlight class="comment">//<sp/><sp/>tu_memclr(&amp;rndish_data[dev_addr-1],<sp/>sizeof(rndish_data_t));<sp/>TODO<sp/>need<sp/>to<sp/>move<sp/>semaphore<sp/>&amp;<sp/>its<sp/>handle<sp/>out<sp/>before<sp/>memclr</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="121"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="122"><highlight class="normal"></highlight></codeline>
+<codeline lineno="123"><highlight class="normal"></highlight></codeline>
+<codeline lineno="124"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/><ref refid="structrndis__msg__initialize__t" kindref="compound">rndis_msg_initialize_t</ref><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>msg_init<sp/>=</highlight></codeline>
+<codeline lineno="125"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="126"><highlight class="normal"><sp/><sp/><sp/><sp/>.<ref refid="structrndis__msg__initialize__t_1ac7955f5cbea78eaa44903c7aa81839e8" kindref="member">type</ref><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>=<sp/><ref refid="group__CDC__RNDIS__Common_1ggaa16227b27f1dd78363fe6d7b7a4d521aaed9a44798f16a25bbce433245ccced93" kindref="member">RNDIS_MSG_INITIALIZE</ref>,</highlight></codeline>
+<codeline lineno="127"><highlight class="normal"><sp/><sp/><sp/><sp/>.length<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>=<sp/></highlight><highlight class="keyword">sizeof</highlight><highlight class="normal">(<ref refid="structrndis__msg__initialize__t" kindref="compound">rndis_msg_initialize_t</ref>),</highlight></codeline>
+<codeline lineno="128"><highlight class="normal"><sp/><sp/><sp/><sp/>.request_id<sp/><sp/><sp/><sp/>=<sp/>1,<sp/></highlight><highlight class="comment">//<sp/>TODO<sp/>should<sp/>use<sp/>some<sp/>magic<sp/>number</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="129"><highlight class="normal"><sp/><sp/><sp/><sp/>.major_version<sp/>=<sp/>1,</highlight></codeline>
+<codeline lineno="130"><highlight class="normal"><sp/><sp/><sp/><sp/>.minor_version<sp/>=<sp/>0,</highlight></codeline>
+<codeline lineno="131"><highlight class="normal"><sp/><sp/><sp/><sp/>.max_xfer_size<sp/>=<sp/>0x4000<sp/></highlight><highlight class="comment">//<sp/>TODO<sp/>mimic<sp/>windows</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="132"><highlight class="normal">};</highlight></codeline>
+<codeline lineno="133"><highlight class="normal"></highlight></codeline>
+<codeline lineno="134"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/><ref refid="structrndis__msg__query__t" kindref="compound">rndis_msg_query_t</ref><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>msg_query_permanent_addr<sp/>=</highlight></codeline>
+<codeline lineno="135"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="136"><highlight class="normal"><sp/><sp/><sp/><sp/>.<ref refid="structrndis__msg__query__t_1a0bdb3d93b24291e8595fd7cb310661e5" kindref="member">type</ref><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>=<sp/><ref refid="group__CDC__RNDIS__Common_1ggaa16227b27f1dd78363fe6d7b7a4d521aa5527f05930d3cd882b24b96e1821defa" kindref="member">RNDIS_MSG_QUERY</ref>,</highlight></codeline>
+<codeline lineno="137"><highlight class="normal"><sp/><sp/><sp/><sp/>.length<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>=<sp/></highlight><highlight class="keyword">sizeof</highlight><highlight class="normal">(<ref refid="structrndis__msg__query__t" kindref="compound">rndis_msg_query_t</ref>)+6,</highlight></codeline>
+<codeline lineno="138"><highlight class="normal"><sp/><sp/><sp/><sp/>.request_id<sp/><sp/><sp/><sp/>=<sp/>1,</highlight></codeline>
+<codeline lineno="139"><highlight class="normal"><sp/><sp/><sp/><sp/>.oid<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>=<sp/><ref refid="group__CDC__RNDIS__Common_1gga1f481916fd3d96784ade7285b72c8e7aacfaa316f73bb2f57dd8063e0f0a40646" kindref="member">RNDIS_OID_802_3_PERMANENT_ADDRESS</ref>,</highlight></codeline>
+<codeline lineno="140"><highlight class="normal"><sp/><sp/><sp/><sp/>.buffer_length<sp/>=<sp/>6,</highlight></codeline>
+<codeline lineno="141"><highlight class="normal"><sp/><sp/><sp/><sp/>.buffer_offset<sp/>=<sp/>20,</highlight></codeline>
+<codeline lineno="142"><highlight class="normal">};</highlight></codeline>
+<codeline lineno="143"><highlight class="normal"></highlight></codeline>
+<codeline lineno="144"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/><ref refid="structrndis__msg__query__t" kindref="compound">rndis_msg_set_t</ref><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>msg_set_packet_filter<sp/>=</highlight></codeline>
+<codeline lineno="145"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="146"><highlight class="normal"><sp/><sp/><sp/><sp/>.<ref refid="structrndis__msg__query__t_1a0bdb3d93b24291e8595fd7cb310661e5" kindref="member">type</ref><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>=<sp/><ref refid="group__CDC__RNDIS__Common_1ggaa16227b27f1dd78363fe6d7b7a4d521aaefb2d74724e34d962de91d42aa47c61e" kindref="member">RNDIS_MSG_SET</ref>,</highlight></codeline>
+<codeline lineno="147"><highlight class="normal"><sp/><sp/><sp/><sp/>.length<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>=<sp/></highlight><highlight class="keyword">sizeof</highlight><highlight class="normal">(<ref refid="group__CDC__RNDIS__Common_1ga08ca37dc8c760cc6e2331fe8304f2652" kindref="member">rndis_msg_set_t</ref>)+4,</highlight></codeline>
+<codeline lineno="148"><highlight class="normal"><sp/><sp/><sp/><sp/>.request_id<sp/><sp/><sp/><sp/>=<sp/>1,</highlight></codeline>
+<codeline lineno="149"><highlight class="normal"><sp/><sp/><sp/><sp/>.oid<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>=<sp/><ref refid="group__CDC__RNDIS__Common_1gga1f481916fd3d96784ade7285b72c8e7aa0b7edd6d0275c76c9a7360973607263b" kindref="member">RNDIS_OID_GEN_CURRENT_PACKET_FILTER</ref>,</highlight></codeline>
+<codeline lineno="150"><highlight class="normal"><sp/><sp/><sp/><sp/>.buffer_length<sp/>=<sp/>4,</highlight></codeline>
+<codeline lineno="151"><highlight class="normal"><sp/><sp/><sp/><sp/>.buffer_offset<sp/>=<sp/>20,</highlight></codeline>
+<codeline lineno="152"><highlight class="normal">};</highlight></codeline>
+<codeline lineno="153"><highlight class="normal"></highlight></codeline>
+<codeline lineno="154"><highlight class="normal"><ref refid="group__Group__Error_1ga225612897c510054ef4026586562f716" kindref="member">tusb_error_t</ref><sp/><ref refid="group__CDC__RNSID__Host_1gae0def7e8b8d8d09871d03d270f02d594" kindref="member">rndish_open_subtask</ref>(uint8_t<sp/>dev_addr,<sp/>cdch_data_t<sp/>*p_cdc)</highlight></codeline>
+<codeline lineno="155"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="156"><highlight class="normal"><sp/><sp/><ref refid="group__Group__Error_1ga225612897c510054ef4026586562f716" kindref="member">tusb_error_t</ref><sp/><ref refid="playmp3_8c_1afa6f5ceb26bb019d69ab7b0c873d83dc" kindref="member">error</ref>;</highlight></codeline>
+<codeline lineno="157"><highlight class="normal"></highlight></codeline>
+<codeline lineno="158"><highlight class="normal"><sp/><sp/>OSAL_SUBTASK_BEGIN</highlight></codeline>
+<codeline lineno="159"><highlight class="normal"></highlight></codeline>
+<codeline lineno="160"><highlight class="normal"><sp/><sp/></highlight><highlight class="comment">//-------------<sp/>Message<sp/>Initialize<sp/>-------------//</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="161"><highlight class="normal"><sp/><sp/>memcpy(msg_payload,<sp/>&amp;msg_init,<sp/></highlight><highlight class="keyword">sizeof</highlight><highlight class="normal">(<ref refid="structrndis__msg__initialize__t" kindref="compound">rndis_msg_initialize_t</ref>));</highlight></codeline>
+<codeline lineno="162"><highlight class="normal"><sp/><sp/>STASK_INVOKE(</highlight></codeline>
+<codeline lineno="163"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/>send_message_get_response_subtask(<sp/>dev_addr,<sp/>p_cdc,</highlight></codeline>
+<codeline lineno="164"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>msg_payload,<sp/></highlight><highlight class="keyword">sizeof</highlight><highlight class="normal">(<ref refid="structrndis__msg__initialize__t" kindref="compound">rndis_msg_initialize_t</ref>),</highlight></codeline>
+<codeline lineno="165"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>msg_payload),</highlight></codeline>
+<codeline lineno="166"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="playmp3_8c_1afa6f5ceb26bb019d69ab7b0c873d83dc" kindref="member">error</ref></highlight></codeline>
+<codeline lineno="167"><highlight class="normal"><sp/><sp/>);</highlight></codeline>
+<codeline lineno="168"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(<sp/><ref refid="group__Group__Error_1gga225612897c510054ef4026586562f716ad8dd2c4af04f01b8d0011cae589ba25f" kindref="member">TUSB_ERROR_NONE</ref><sp/>!=<sp/><ref refid="playmp3_8c_1afa6f5ceb26bb019d69ab7b0c873d83dc" kindref="member">error</ref><sp/>)<sp/><sp/><sp/>STASK_RETURN(<ref refid="playmp3_8c_1afa6f5ceb26bb019d69ab7b0c873d83dc" kindref="member">error</ref>);</highlight></codeline>
+<codeline lineno="169"><highlight class="normal"></highlight></codeline>
+<codeline lineno="170"><highlight class="normal"><sp/><sp/></highlight><highlight class="comment">//<sp/>TODO<sp/>currently<sp/>not<sp/>support<sp/>multiple<sp/>data<sp/>packets<sp/>per<sp/>xfer</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="171"><highlight class="normal"><sp/><sp/><ref refid="structrndis__msg__initialize__cmplt__t" kindref="compound">rndis_msg_initialize_cmplt_t</ref><sp/>*<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>p_init_cmpt<sp/>=<sp/>(<ref refid="structrndis__msg__initialize__cmplt__t" kindref="compound">rndis_msg_initialize_cmplt_t</ref><sp/>*)<sp/>msg_payload;</highlight></codeline>
+<codeline lineno="172"><highlight class="normal"><sp/><sp/>STASK_ASSERT(p_init_cmpt-&gt;<ref refid="structrndis__msg__initialize__cmplt__t_1a10cf7d3f70984c59d5d225bb0218692a" kindref="member">type</ref><sp/>==<sp/><ref refid="group__CDC__RNDIS__Common_1ggaa16227b27f1dd78363fe6d7b7a4d521aa1df18d6cfc194db4e36c90f8058a2b80" kindref="member">RNDIS_MSG_INITIALIZE_CMPLT</ref><sp/>&amp;&amp;<sp/>p_init_cmpt-&gt;<ref refid="structrndis__msg__initialize__cmplt__t_1a749fab3a48d6e98e1355832b0f209ce2" kindref="member">status</ref><sp/>==<sp/><ref refid="group__CDC__RNDIS__Common_1gga68258ea157c329f651e9e539eb1b268da60a3b810656d00e78327c554c74961e8" kindref="member">RNDIS_STATUS_SUCCESS</ref><sp/>&amp;&amp;</highlight></codeline>
+<codeline lineno="173"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>p_init_cmpt-&gt;<ref refid="structrndis__msg__initialize__cmplt__t_1a7e7752760ad47328663581c48f9e79f2" kindref="member">max_packet_per_xfer</ref><sp/>==<sp/>1<sp/>&amp;&amp;<sp/>p_init_cmpt-&gt;<ref refid="structrndis__msg__initialize__cmplt__t_1a7527de4cbfcefb7ad3727ce4ae4279df" kindref="member">max_xfer_size</ref><sp/>&lt;=<sp/>RNDIS_MSG_PAYLOAD_MAX);</highlight></codeline>
+<codeline lineno="174"><highlight class="normal"><sp/><sp/>rndish_data[dev_addr-1].max_xfer_size<sp/>=<sp/>p_init_cmpt-&gt;<ref refid="structrndis__msg__initialize__cmplt__t_1a7527de4cbfcefb7ad3727ce4ae4279df" kindref="member">max_xfer_size</ref>;</highlight></codeline>
+<codeline lineno="175"><highlight class="normal"></highlight></codeline>
+<codeline lineno="176"><highlight class="normal"><sp/><sp/></highlight><highlight class="comment">//-------------<sp/>Message<sp/>Query<sp/>802.3<sp/>Permanent<sp/>Address<sp/>-------------//</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="177"><highlight class="normal"><sp/><sp/>memcpy(msg_payload,<sp/>&amp;msg_query_permanent_addr,<sp/></highlight><highlight class="keyword">sizeof</highlight><highlight class="normal">(<ref refid="structrndis__msg__query__t" kindref="compound">rndis_msg_query_t</ref>));</highlight></codeline>
+<codeline lineno="178"><highlight class="normal"><sp/><sp/><ref refid="group__Group__CommonH_1ga28df73e545a0328d76424dc7b52d776b" kindref="member">tu_memclr</ref>(msg_payload<sp/>+<sp/></highlight><highlight class="keyword">sizeof</highlight><highlight class="normal">(<ref refid="structrndis__msg__query__t" kindref="compound">rndis_msg_query_t</ref>),<sp/>6);<sp/></highlight><highlight class="comment">//<sp/>6<sp/>bytes<sp/>for<sp/>MAC<sp/>address</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="179"><highlight class="normal"></highlight></codeline>
+<codeline lineno="180"><highlight class="normal"><sp/><sp/>STASK_INVOKE(</highlight></codeline>
+<codeline lineno="181"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/>send_message_get_response_subtask(<sp/>dev_addr,<sp/>p_cdc,</highlight></codeline>
+<codeline lineno="182"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>msg_payload,<sp/></highlight><highlight class="keyword">sizeof</highlight><highlight class="normal">(<ref refid="structrndis__msg__query__t" kindref="compound">rndis_msg_query_t</ref>)<sp/>+<sp/>6,</highlight></codeline>
+<codeline lineno="183"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>msg_payload),</highlight></codeline>
+<codeline lineno="184"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="playmp3_8c_1afa6f5ceb26bb019d69ab7b0c873d83dc" kindref="member">error</ref></highlight></codeline>
+<codeline lineno="185"><highlight class="normal"><sp/><sp/>);</highlight></codeline>
+<codeline lineno="186"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(<sp/><ref refid="group__Group__Error_1gga225612897c510054ef4026586562f716ad8dd2c4af04f01b8d0011cae589ba25f" kindref="member">TUSB_ERROR_NONE</ref><sp/>!=<sp/><ref refid="playmp3_8c_1afa6f5ceb26bb019d69ab7b0c873d83dc" kindref="member">error</ref><sp/>)<sp/><sp/><sp/>STASK_RETURN(<ref refid="playmp3_8c_1afa6f5ceb26bb019d69ab7b0c873d83dc" kindref="member">error</ref>);</highlight></codeline>
+<codeline lineno="187"><highlight class="normal"></highlight></codeline>
+<codeline lineno="188"><highlight class="normal"><sp/><sp/><ref refid="structrndis__msg__query__cmplt__t" kindref="compound">rndis_msg_query_cmplt_t</ref><sp/>*<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>p_query_cmpt<sp/>=<sp/>(<ref refid="structrndis__msg__query__cmplt__t" kindref="compound">rndis_msg_query_cmplt_t</ref><sp/>*)<sp/>msg_payload;</highlight></codeline>
+<codeline lineno="189"><highlight class="normal"><sp/><sp/>STASK_ASSERT(p_query_cmpt-&gt;<ref refid="structrndis__msg__query__cmplt__t_1aec0078e6a3295d2d31114193ca003e9a" kindref="member">type</ref><sp/>==<sp/><ref refid="group__CDC__RNDIS__Common_1ggaa16227b27f1dd78363fe6d7b7a4d521aa78965b9677feda32d32b563afc828e99" kindref="member">RNDIS_MSG_QUERY_CMPLT</ref><sp/>&amp;&amp;<sp/>p_query_cmpt-&gt;<ref refid="structrndis__msg__query__cmplt__t_1aa9f38843670761f2c481f2e883d57688" kindref="member">status</ref><sp/>==<sp/><ref refid="group__CDC__RNDIS__Common_1gga68258ea157c329f651e9e539eb1b268da60a3b810656d00e78327c554c74961e8" kindref="member">RNDIS_STATUS_SUCCESS</ref>);</highlight></codeline>
+<codeline lineno="190"><highlight class="normal"><sp/><sp/>memcpy(rndish_data[dev_addr-1].mac_address,<sp/>msg_payload<sp/>+<sp/>8<sp/>+<sp/>p_query_cmpt-&gt;<ref refid="structrndis__msg__query__cmplt__t_1a3534767b1bb0bba136194b2ff9a96f49" kindref="member">buffer_offset</ref>,<sp/>6);</highlight></codeline>
+<codeline lineno="191"><highlight class="normal"></highlight></codeline>
+<codeline lineno="192"><highlight class="normal"><sp/><sp/></highlight><highlight class="comment">//-------------<sp/>Set<sp/>OID_GEN_CURRENT_PACKET_FILTER<sp/>to<sp/>(DIRECTED<sp/>|<sp/>MULTICAST<sp/>|<sp/>BROADCAST)<sp/>-------------//</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="193"><highlight class="normal"><sp/><sp/>memcpy(msg_payload,<sp/>&amp;msg_set_packet_filter,<sp/></highlight><highlight class="keyword">sizeof</highlight><highlight class="normal">(<ref refid="structrndis__msg__query__t" kindref="compound">rndis_msg_set_t</ref>));</highlight></codeline>
+<codeline lineno="194"><highlight class="normal"><sp/><sp/><ref refid="group__Group__CommonH_1ga28df73e545a0328d76424dc7b52d776b" kindref="member">tu_memclr</ref>(msg_payload<sp/>+<sp/></highlight><highlight class="keyword">sizeof</highlight><highlight class="normal">(<ref refid="structrndis__msg__query__t" kindref="compound">rndis_msg_set_t</ref>),<sp/>4);<sp/></highlight><highlight class="comment">//<sp/>4<sp/>bytes<sp/>for<sp/>filter<sp/>flags</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="195"><highlight class="normal"><sp/><sp/>((<ref refid="structrndis__msg__query__t" kindref="compound">rndis_msg_set_t</ref>*)<sp/>msg_payload)-&gt;oid_buffer[0]<sp/>=<sp/>(<ref refid="group__CDC__RNDIS__Common_1gga4e92796a7b6193715d6db3d55e52be58a0270fc4d5ee3ba871b26a6328c06a939" kindref="member">RNDIS_PACKET_TYPE_DIRECTED</ref><sp/>|<sp/><ref refid="group__CDC__RNDIS__Common_1gga4e92796a7b6193715d6db3d55e52be58a98c0274754aa091912f4df0004aeb9bd" kindref="member">RNDIS_PACKET_TYPE_MULTICAST</ref><sp/>|<sp/><ref refid="group__CDC__RNDIS__Common_1gga4e92796a7b6193715d6db3d55e52be58a988a38afd422356b791fe1932782c767" kindref="member">RNDIS_PACKET_TYPE_BROADCAST</ref>);</highlight></codeline>
+<codeline lineno="196"><highlight class="normal"></highlight></codeline>
+<codeline lineno="197"><highlight class="normal"><sp/><sp/>STASK_INVOKE(</highlight></codeline>
+<codeline lineno="198"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/>send_message_get_response_subtask(<sp/>dev_addr,<sp/>p_cdc,</highlight></codeline>
+<codeline lineno="199"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>msg_payload,<sp/></highlight><highlight class="keyword">sizeof</highlight><highlight class="normal">(<ref refid="structrndis__msg__query__t" kindref="compound">rndis_msg_set_t</ref>)<sp/>+<sp/>4,</highlight></codeline>
+<codeline lineno="200"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>msg_payload),</highlight></codeline>
+<codeline lineno="201"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="playmp3_8c_1afa6f5ceb26bb019d69ab7b0c873d83dc" kindref="member">error</ref></highlight></codeline>
+<codeline lineno="202"><highlight class="normal"><sp/><sp/>);</highlight></codeline>
+<codeline lineno="203"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(<sp/><ref refid="group__Group__Error_1gga225612897c510054ef4026586562f716ad8dd2c4af04f01b8d0011cae589ba25f" kindref="member">TUSB_ERROR_NONE</ref><sp/>!=<sp/><ref refid="playmp3_8c_1afa6f5ceb26bb019d69ab7b0c873d83dc" kindref="member">error</ref><sp/>)<sp/><sp/><sp/>STASK_RETURN(<ref refid="playmp3_8c_1afa6f5ceb26bb019d69ab7b0c873d83dc" kindref="member">error</ref>);</highlight></codeline>
+<codeline lineno="204"><highlight class="normal"></highlight></codeline>
+<codeline lineno="205"><highlight class="normal"><sp/><sp/><ref refid="structrndis__msg__set__cmplt__t" kindref="compound">rndis_msg_set_cmplt_t</ref><sp/>*<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>p_set_cmpt<sp/>=<sp/>(<ref refid="structrndis__msg__set__cmplt__t" kindref="compound">rndis_msg_set_cmplt_t</ref><sp/>*)<sp/>msg_payload;</highlight></codeline>
+<codeline lineno="206"><highlight class="normal"><sp/><sp/>STASK_ASSERT(p_set_cmpt-&gt;<ref refid="structrndis__msg__set__cmplt__t_1aed57a1422839e258cd690f493746ad7c" kindref="member">type</ref><sp/>==<sp/><ref refid="group__CDC__RNDIS__Common_1ggaa16227b27f1dd78363fe6d7b7a4d521aa80d1bae27e52bba0d83719dcc6088d56" kindref="member">RNDIS_MSG_SET_CMPLT</ref><sp/>&amp;&amp;<sp/>p_set_cmpt-&gt;<ref refid="structrndis__msg__set__cmplt__t_1a85bf2ca25746555400df0d4063436a81" kindref="member">status</ref><sp/>==<sp/><ref refid="group__CDC__RNDIS__Common_1gga68258ea157c329f651e9e539eb1b268da60a3b810656d00e78327c554c74961e8" kindref="member">RNDIS_STATUS_SUCCESS</ref>);</highlight></codeline>
+<codeline lineno="207"><highlight class="normal"></highlight></codeline>
+<codeline lineno="208"><highlight class="normal"><sp/><sp/>tusbh_cdc_rndis_mounted_cb(dev_addr);</highlight></codeline>
+<codeline lineno="209"><highlight class="normal"></highlight></codeline>
+<codeline lineno="210"><highlight class="normal"><sp/><sp/>OSAL_SUBTASK_END</highlight></codeline>
+<codeline lineno="211"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="212"><highlight class="normal"></highlight></codeline>
+<codeline lineno="213"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="group__CDC__RNSID__Host_1ga3686f667d426d091443e9300eb3450e5" kindref="member">rndish_xfer_isr</ref>(cdch_data_t<sp/>*p_cdc,<sp/>pipe_handle_t<sp/>pipe_hdl,<sp/><ref refid="group__USBDef__Type_1ga6a3b3a4d6801fd9b02feb0510c84e5f9" kindref="member">xfer_result_t</ref><sp/>event,<sp/>uint32_t<sp/>xferred_bytes)</highlight></codeline>
+<codeline lineno="214"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="215"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(<sp/>pipehandle_is_equal(pipe_hdl,<sp/>p_cdc-&gt;pipe_notification)<sp/>)</highlight></codeline>
+<codeline lineno="216"><highlight class="normal"><sp/><sp/>{</highlight></codeline>
+<codeline lineno="217"><highlight class="normal"><sp/><sp/><sp/><sp/>osal_semaphore_post(<sp/>rndish_data[pipe_hdl.dev_addr-1].sem_notification_hdl<sp/>);</highlight></codeline>
+<codeline lineno="218"><highlight class="normal"><sp/><sp/>}</highlight></codeline>
+<codeline lineno="219"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="220"><highlight class="normal"></highlight></codeline>
+<codeline lineno="221"><highlight class="normal"></highlight><highlight class="comment">//--------------------------------------------------------------------+</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="222"><highlight class="normal"></highlight><highlight class="comment">//<sp/>INTERNAL<sp/>&amp;<sp/>HELPER</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="223"><highlight class="normal"></highlight><highlight class="comment">//--------------------------------------------------------------------+</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="224"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/><ref refid="group__Group__Error_1ga225612897c510054ef4026586562f716" kindref="member">tusb_error_t</ref><sp/>send_message_get_response_subtask(<sp/>uint8_t<sp/>dev_addr,<sp/>cdch_data_t<sp/>*p_cdc,</highlight></codeline>
+<codeline lineno="225"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>uint8_t<sp/>*<sp/>p_mess,<sp/>uint32_t<sp/>mess_length,</highlight></codeline>
+<codeline lineno="226"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>uint8_t<sp/>*p_response)</highlight></codeline>
+<codeline lineno="227"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="228"><highlight class="normal"><sp/><sp/><ref refid="group__Group__Error_1ga225612897c510054ef4026586562f716" kindref="member">tusb_error_t</ref><sp/><ref refid="playmp3_8c_1afa6f5ceb26bb019d69ab7b0c873d83dc" kindref="member">error</ref>;</highlight></codeline>
+<codeline lineno="229"><highlight class="normal"></highlight></codeline>
+<codeline lineno="230"><highlight class="normal"><sp/><sp/>OSAL_SUBTASK_BEGIN</highlight></codeline>
+<codeline lineno="231"><highlight class="normal"></highlight></codeline>
+<codeline lineno="232"><highlight class="normal"><sp/><sp/></highlight><highlight class="comment">//-------------<sp/>Send<sp/>RNDIS<sp/>Control<sp/>Message<sp/>-------------//</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="233"><highlight class="normal"><sp/><sp/>STASK_INVOKE(</highlight></codeline>
+<codeline lineno="234"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/>usbh_control_xfer_subtask(<sp/>dev_addr,<sp/><ref refid="group__USBDef__Type_1ga7af729bb868b8672878a098ff9cde15e" kindref="member">bm_request_type</ref>(<ref refid="group__USBDef__Type_1gga0c1b25b161b272f5f39e4ba49478289ca96d25fd7f8e59bc00cdfd0cbeaa285ae" kindref="member">TUSB_DIR_OUT</ref>,<sp/><ref refid="group__USBDef__Type_1ggabbeae90d995af4a347e21ab82eec9456abe22791174a5bf81fd550e340aae7d12" kindref="member">TUSB_REQ_TYPE_CLASS</ref>,<sp/><ref refid="group__USBDef__Type_1gga7edb52971e0f0a9fa25fbc3a55469a98ab7cd0143d8423e9520467d425ca88a7e" kindref="member">TUSB_REQ_RCPT_INTERFACE</ref>),</highlight></codeline>
+<codeline lineno="235"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="group__ClassDriver__CDC__Common_1gga2a389fb44d9e4275e44370e34303476fa8088573b5b7b4c544af1f84f258fb7be" kindref="member">CDC_REQUEST_SEND_ENCAPSULATED_COMMAND</ref>,<sp/>0,<sp/>p_cdc-&gt;interface_number,</highlight></codeline>
+<codeline lineno="236"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>mess_length,<sp/>p_mess),</highlight></codeline>
+<codeline lineno="237"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="playmp3_8c_1afa6f5ceb26bb019d69ab7b0c873d83dc" kindref="member">error</ref></highlight></codeline>
+<codeline lineno="238"><highlight class="normal"><sp/><sp/>);</highlight></codeline>
+<codeline lineno="239"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(<sp/><ref refid="group__Group__Error_1gga225612897c510054ef4026586562f716ad8dd2c4af04f01b8d0011cae589ba25f" kindref="member">TUSB_ERROR_NONE</ref><sp/>!=<sp/><ref refid="playmp3_8c_1afa6f5ceb26bb019d69ab7b0c873d83dc" kindref="member">error</ref><sp/>)<sp/><sp/><sp/>STASK_RETURN(<ref refid="playmp3_8c_1afa6f5ceb26bb019d69ab7b0c873d83dc" kindref="member">error</ref>);</highlight></codeline>
+<codeline lineno="240"><highlight class="normal"></highlight></codeline>
+<codeline lineno="241"><highlight class="normal"><sp/><sp/></highlight><highlight class="comment">//-------------<sp/>waiting<sp/>for<sp/>Response<sp/>Available<sp/>notification<sp/>-------------//</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="242"><highlight class="normal"><sp/><sp/>(void)<sp/>hcd_pipe_xfer(p_cdc-&gt;pipe_notification,<sp/>msg_notification[dev_addr-1],<sp/>8,<sp/></highlight><highlight class="keyword">true</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="243"><highlight class="normal"><sp/><sp/>osal_semaphore_wait(rndish_data[dev_addr-1].sem_notification_hdl,<sp/>OSAL_TIMEOUT_NORMAL,<sp/>&amp;<ref refid="playmp3_8c_1afa6f5ceb26bb019d69ab7b0c873d83dc" kindref="member">error</ref>);</highlight></codeline>
+<codeline lineno="244"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(<sp/><ref refid="group__Group__Error_1gga225612897c510054ef4026586562f716ad8dd2c4af04f01b8d0011cae589ba25f" kindref="member">TUSB_ERROR_NONE</ref><sp/>!=<sp/><ref refid="playmp3_8c_1afa6f5ceb26bb019d69ab7b0c873d83dc" kindref="member">error</ref><sp/>)<sp/><sp/><sp/>STASK_RETURN(<ref refid="playmp3_8c_1afa6f5ceb26bb019d69ab7b0c873d83dc" kindref="member">error</ref>);</highlight></codeline>
+<codeline lineno="245"><highlight class="normal"><sp/><sp/>STASK_ASSERT(msg_notification[dev_addr-1][0]<sp/>==<sp/>1);</highlight></codeline>
+<codeline lineno="246"><highlight class="normal"></highlight></codeline>
+<codeline lineno="247"><highlight class="normal"><sp/><sp/></highlight><highlight class="comment">//-------------<sp/>Get<sp/>RNDIS<sp/>Message<sp/>Initialize<sp/>Complete<sp/>-------------//</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="248"><highlight class="normal"><sp/><sp/>STASK_INVOKE(</highlight></codeline>
+<codeline lineno="249"><highlight class="normal"><sp/><sp/><sp/><sp/>usbh_control_xfer_subtask(<sp/>dev_addr,<sp/><ref refid="group__USBDef__Type_1ga7af729bb868b8672878a098ff9cde15e" kindref="member">bm_request_type</ref>(<ref refid="group__USBDef__Type_1gga0c1b25b161b272f5f39e4ba49478289ca29e402c2558d1a97a08294c5d1837444" kindref="member">TUSB_DIR_IN</ref>,<sp/><ref refid="group__USBDef__Type_1ggabbeae90d995af4a347e21ab82eec9456abe22791174a5bf81fd550e340aae7d12" kindref="member">TUSB_REQ_TYPE_CLASS</ref>,<sp/><ref refid="group__USBDef__Type_1gga7edb52971e0f0a9fa25fbc3a55469a98ab7cd0143d8423e9520467d425ca88a7e" kindref="member">TUSB_REQ_RCPT_INTERFACE</ref>),</highlight></codeline>
+<codeline lineno="250"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="group__ClassDriver__CDC__Common_1gga2a389fb44d9e4275e44370e34303476faad12f262ac806e26502830bdde26be4d" kindref="member">CDC_REQUEST_GET_ENCAPSULATED_RESPONSE</ref>,<sp/>0,<sp/>p_cdc-&gt;interface_number,</highlight></codeline>
+<codeline lineno="251"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>RNDIS_MSG_PAYLOAD_MAX,<sp/>p_response),</highlight></codeline>
+<codeline lineno="252"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="playmp3_8c_1afa6f5ceb26bb019d69ab7b0c873d83dc" kindref="member">error</ref></highlight></codeline>
+<codeline lineno="253"><highlight class="normal"><sp/><sp/>);</highlight></codeline>
+<codeline lineno="254"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(<sp/><ref refid="group__Group__Error_1gga225612897c510054ef4026586562f716ad8dd2c4af04f01b8d0011cae589ba25f" kindref="member">TUSB_ERROR_NONE</ref><sp/>!=<sp/><ref refid="playmp3_8c_1afa6f5ceb26bb019d69ab7b0c873d83dc" kindref="member">error</ref><sp/>)<sp/><sp/><sp/>STASK_RETURN(<ref refid="playmp3_8c_1afa6f5ceb26bb019d69ab7b0c873d83dc" kindref="member">error</ref>);</highlight></codeline>
+<codeline lineno="255"><highlight class="normal"></highlight></codeline>
+<codeline lineno="256"><highlight class="normal"><sp/><sp/>OSAL_SUBTASK_END</highlight></codeline>
+<codeline lineno="257"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="258"><highlight class="normal"></highlight></codeline>
+<codeline lineno="259"><highlight class="normal"></highlight><highlight class="comment">//static<sp/>tusb_error_t<sp/>send_process_msg_initialize_subtask(uint8_t<sp/>dev_addr,<sp/>cdch_data_t<sp/>*p_cdc)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="260"><highlight class="normal"></highlight><highlight class="comment">//{</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="261"><highlight class="normal"></highlight><highlight class="comment">//<sp/><sp/>tusb_error_t<sp/>error;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="262"><highlight class="normal"></highlight><highlight class="comment">//</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="263"><highlight class="normal"></highlight><highlight class="comment">//<sp/><sp/>OSAL_SUBTASK_BEGIN</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="264"><highlight class="normal"></highlight><highlight class="comment">//</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="265"><highlight class="normal"></highlight><highlight class="comment">//<sp/><sp/>*((rndis_msg_initialize_t*)<sp/>msg_payload)<sp/>=<sp/>(rndis_msg_initialize_t)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="266"><highlight class="normal"></highlight><highlight class="comment">//<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>{</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="267"><highlight class="normal"></highlight><highlight class="comment">//<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>.type<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>=<sp/>RNDIS_MSG_INITIALIZE,</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="268"><highlight class="normal"></highlight><highlight class="comment">//<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>.length<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>=<sp/>sizeof(rndis_msg_initialize_t),</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="269"><highlight class="normal"></highlight><highlight class="comment">//<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>.request_id<sp/><sp/><sp/><sp/>=<sp/>1,<sp/>//<sp/>TODO<sp/>should<sp/>use<sp/>some<sp/>magic<sp/>number</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="270"><highlight class="normal"></highlight><highlight class="comment">//<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>.major_version<sp/>=<sp/>1,</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="271"><highlight class="normal"></highlight><highlight class="comment">//<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>.minor_version<sp/>=<sp/>0,</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="272"><highlight class="normal"></highlight><highlight class="comment">//<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>.max_xfer_size<sp/>=<sp/>0x4000<sp/>//<sp/>TODO<sp/>mimic<sp/>windows</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="273"><highlight class="normal"></highlight><highlight class="comment">//<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>};</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="274"><highlight class="normal"></highlight><highlight class="comment">//</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="275"><highlight class="normal"></highlight><highlight class="comment">//</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="276"><highlight class="normal"></highlight><highlight class="comment">//</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="277"><highlight class="normal"></highlight><highlight class="comment">//<sp/><sp/>OSAL_SUBTASK_END</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="278"><highlight class="normal"></highlight><highlight class="comment">//}</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="279"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight></codeline>
+    </programlisting>
+    <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/class/cdc/cdc_rndis_host.c"/>
+  </compounddef>
+</doxygen>

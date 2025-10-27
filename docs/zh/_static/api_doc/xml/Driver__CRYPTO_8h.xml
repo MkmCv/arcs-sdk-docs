@@ -1,0 +1,2369 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="Driver__CRYPTO_8h" kind="file" language="C++">
+    <compoundname>Driver_CRYPTO.h</compoundname>
+    <includes refid="Driver__Common_8h" local="yes">Driver_Common.h</includes>
+    <includedby refid="crypto__ecc__bt_8c" local="yes">arcs-base/hal/chip/arcs/driver/crypto/crypto_ecc_bt.c</includedby>
+    <includedby refid="crypto__sign_8c" local="yes">arcs-base/hal/chip/arcs/driver/crypto/crypto_sign.c</includedby>
+    <includedby refid="ota_8c" local="yes">arcs-base/hal/chip/arcs/driver/ota/ota.c</includedby>
+    <includedby refid="crypto_8h" local="yes">arcs-base/hal/chip/arcs/include/register/crypto.h</includedby>
+    <incdepgraph>
+      <node id="1">
+        <label>arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h</label>
+        <link refid="Driver__CRYPTO_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>Driver_Common.h</label>
+        <link refid="Driver__Common_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+      </node>
+      <node id="5">
+        <label>stdbool.h</label>
+      </node>
+      <node id="3">
+        <label>stddef.h</label>
+      </node>
+      <node id="4">
+        <label>stdint.h</label>
+      </node>
+    </incdepgraph>
+    <invincdepgraph>
+      <node id="6">
+        <label>arcs-base/hal/chip/arcs/driver/crypto/crypto.c</label>
+        <link refid="crypto_8c"/>
+      </node>
+      <node id="7">
+        <label>arcs-base/hal/chip/arcs/driver/crypto/crypto_aes.c</label>
+        <link refid="crypto__aes_8c"/>
+      </node>
+      <node id="8">
+        <label>arcs-base/hal/chip/arcs/driver/crypto/crypto_ecc.c</label>
+        <link refid="crypto__ecc_8c"/>
+      </node>
+      <node id="2">
+        <label>arcs-base/hal/chip/arcs/driver/crypto/crypto_ecc_bt.c</label>
+        <link refid="crypto__ecc__bt_8c"/>
+      </node>
+      <node id="9">
+        <label>arcs-base/hal/chip/arcs/driver/crypto/crypto_hsu.c</label>
+        <link refid="crypto__hsu_8c"/>
+      </node>
+      <node id="10">
+        <label>arcs-base/hal/chip/arcs/driver/crypto/crypto_rsa.c</label>
+        <link refid="crypto__rsa_8c"/>
+      </node>
+      <node id="11">
+        <label>arcs-base/hal/chip/arcs/driver/crypto/crypto_sha.c</label>
+        <link refid="crypto__sha_8c"/>
+      </node>
+      <node id="3">
+        <label>arcs-base/hal/chip/arcs/driver/crypto/crypto_sign.c</label>
+        <link refid="crypto__sign_8c"/>
+      </node>
+      <node id="4">
+        <label>arcs-base/hal/chip/arcs/driver/ota/ota.c</label>
+        <link refid="ota_8c"/>
+      </node>
+      <node id="1">
+        <label>arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h</label>
+        <link refid="Driver__CRYPTO_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+      </node>
+      <node id="5">
+        <label>arcs-base/hal/chip/arcs/include/register/crypto.h</label>
+        <link refid="crypto_8h"/>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+        <childnode refid="9" relation="include">
+        </childnode>
+        <childnode refid="10" relation="include">
+        </childnode>
+        <childnode refid="11" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+    </invincdepgraph>
+    <sectiondef kind="define">
+      <memberdef kind="define" id="Driver__CRYPTO_8h_1a443d0839fb8f77c1fad8d5d0ad7200d8" prot="public" static="no">
+        <name>CSK_CRYPTO_API_VERSION</name>
+        <initializer><ref refid="Driver__Common_8h_1ad534cba282ac5abf1c7b51aa313cc971" kindref="member">CSK_DRIVER_VERSION_MAJOR_MINOR</ref>(1,02)  /* API version */</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" line="14" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" bodystart="14" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__CRYPTO_8h_1a62882be8a8e176b713e1966a3ccd1bc1" prot="public" static="no">
+        <name>CRYPTO_MAX_PACKAGE_SIZE</name>
+        <initializer>(0x3c00)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" line="16" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" bodystart="16" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__CRYPTO_8h_1a16e3e9d893e1265c7e616162fe135241" prot="public" static="no">
+        <name>CRYPTO_ECC_MAX_LEN</name>
+        <initializer>(512)</initializer>
+        <briefdescription>
+<para>Maximum length in bits of ECC supported. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" line="19" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" bodystart="19" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__CRYPTO_8h_1a3fc4e63cffa38c469a88395f696c085a" prot="public" static="no">
+        <name>CRYPTO_RSA_MAX_LEN</name>
+        <initializer>(4096)</initializer>
+        <briefdescription>
+<para>Maximum length in bits of RSA supported. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" line="22" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" bodystart="22" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__CRYPTO_8h_1aed0871b5ac97be93367bd74f7a772b5e" prot="public" static="no">
+        <name>CSK_CRYPTO_AES_KEY_MODE_Pos</name>
+        <initializer>0</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" line="26" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" bodystart="26" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__CRYPTO_8h_1a38753045b625724f8313ab3ad3697af6" prot="public" static="no">
+        <name>CSK_CRYPTO_AES_KEY_MODE_Msk</name>
+        <initializer>(7UL &lt;&lt; <ref refid="Driver__CRYPTO_8h_1aed0871b5ac97be93367bd74f7a772b5e" kindref="member">CSK_CRYPTO_AES_KEY_MODE_Pos</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" line="27" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" bodystart="27" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__CRYPTO_8h_1add52797feeebaa01e1225b2236f90c45" prot="public" static="no">
+        <name>CSK_CRYPTO_AES_KEY_MODE_ROOT</name>
+        <initializer>(1UL &lt;&lt; <ref refid="Driver__CRYPTO_8h_1aed0871b5ac97be93367bd74f7a772b5e" kindref="member">CSK_CRYPTO_AES_KEY_MODE_Pos</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" line="28" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" bodystart="28" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__CRYPTO_8h_1a1514ebafc5379da7a62b32098e3d76a0" prot="public" static="no">
+        <name>CSK_CRYPTO_AES_KEY_MODE_USER</name>
+        <initializer>(2UL &lt;&lt; <ref refid="Driver__CRYPTO_8h_1aed0871b5ac97be93367bd74f7a772b5e" kindref="member">CSK_CRYPTO_AES_KEY_MODE_Pos</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" line="29" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" bodystart="29" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__CRYPTO_8h_1a36f5d6b7758ff4614c0655d73ea9f186" prot="public" static="no">
+        <name>CSK_CRYPTO_AES_KEY_MODE_TEST</name>
+        <initializer>(3UL &lt;&lt; <ref refid="Driver__CRYPTO_8h_1aed0871b5ac97be93367bd74f7a772b5e" kindref="member">CSK_CRYPTO_AES_KEY_MODE_Pos</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" line="30" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" bodystart="30" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__CRYPTO_8h_1a4550a8bd4e14e278007ab66224b4868b" prot="public" static="no">
+        <name>CSK_CRYPTO_AES_KEY_MODE_EFUSE1</name>
+        <initializer>(4UL &lt;&lt; <ref refid="Driver__CRYPTO_8h_1aed0871b5ac97be93367bd74f7a772b5e" kindref="member">CSK_CRYPTO_AES_KEY_MODE_Pos</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" line="31" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" bodystart="31" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__CRYPTO_8h_1acd4ef6e25ef0e09420d40174e32145cd" prot="public" static="no">
+        <name>CSK_CRYPTO_AES_KEY_MODE_EFUSE2</name>
+        <initializer>(5UL &lt;&lt; <ref refid="Driver__CRYPTO_8h_1aed0871b5ac97be93367bd74f7a772b5e" kindref="member">CSK_CRYPTO_AES_KEY_MODE_Pos</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" line="32" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" bodystart="32" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__CRYPTO_8h_1a7128d5953a5afb12ec61e340fb7b3384" prot="public" static="no">
+        <name>CSK_CRYPTO_AES_KEY_MODE_EFUSE_USER</name>
+        <initializer>(6UL &lt;&lt; <ref refid="Driver__CRYPTO_8h_1aed0871b5ac97be93367bd74f7a772b5e" kindref="member">CSK_CRYPTO_AES_KEY_MODE_Pos</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" line="33" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" bodystart="33" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__CRYPTO_8h_1a9ca90044e644b59229c966118791769c" prot="public" static="no">
+        <name>CSK_CRYPTO_SET_AES_MODE_Pos</name>
+        <initializer>3</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" line="36" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" bodystart="36" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__CRYPTO_8h_1a532c1c83c310b52d13dee379b832fd02" prot="public" static="no">
+        <name>CSK_CRYPTO_SET_AES_MODE_Msk</name>
+        <initializer>(1UL &lt;&lt; <ref refid="Driver__CRYPTO_8h_1a9ca90044e644b59229c966118791769c" kindref="member">CSK_CRYPTO_SET_AES_MODE_Pos</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" line="37" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" bodystart="37" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__CRYPTO_8h_1ae4e13df9e5e25aaf051efb33523ded55" prot="public" static="no">
+        <name>CSK_CRYPTO_SET_AES_MODE</name>
+        <initializer>(1UL &lt;&lt; <ref refid="Driver__CRYPTO_8h_1a9ca90044e644b59229c966118791769c" kindref="member">CSK_CRYPTO_SET_AES_MODE_Pos</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" line="38" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" bodystart="38" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__CRYPTO_8h_1a3e6838541d529ad28d304150c2eecdae" prot="public" static="no">
+        <name>CSK_CRYPTO_AES_MODE_ECB</name>
+        <initializer>(1UL)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" line="40" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" bodystart="40" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__CRYPTO_8h_1aea4064c7a2a0b65f78c8aa1cafbdb814" prot="public" static="no">
+        <name>CSK_CRYPTO_AES_MODE_CBC</name>
+        <initializer>(2UL)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" line="41" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" bodystart="41" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__CRYPTO_8h_1af2e8750e3591f4e6d8adcb95086ca35a" prot="public" static="no">
+        <name>CSK_CRYPTO_AES_MODE_CTR</name>
+        <initializer>(3UL)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" line="42" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" bodystart="42" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__CRYPTO_8h_1ae15b10baa55b3bedc527984449b5ce02" prot="public" static="no">
+        <name>CSK_CRYPTO_AES_MODE_CCM</name>
+        <initializer>(4UL)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" line="43" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" bodystart="43" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__CRYPTO_8h_1aa313d8b03f907439ab322d74b8fa8433" prot="public" static="no">
+        <name>CSK_CRYPTO_AES_MODE_CMAC</name>
+        <initializer>(5UL)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" line="44" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" bodystart="44" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__CRYPTO_8h_1a8d05e2ad5fc7b86a3c2c9fc9894d94c0" prot="public" static="no">
+        <name>CSK_CRYPTO_AES_MODE_GCM</name>
+        <initializer>(6UL)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" line="45" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" bodystart="45" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__CRYPTO_8h_1aa55814493b98a4649893ea05a460c623" prot="public" static="no">
+        <name>CSK_CRYPTO_SET_AES_IV_Pos</name>
+        <initializer>5</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" line="48" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" bodystart="48" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__CRYPTO_8h_1a021a17563334af41dc6151e057289b12" prot="public" static="no">
+        <name>CSK_CRYPTO_SET_AES_IV_Msk</name>
+        <initializer>(1UL &lt;&lt; <ref refid="Driver__CRYPTO_8h_1aa55814493b98a4649893ea05a460c623" kindref="member">CSK_CRYPTO_SET_AES_IV_Pos</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" line="49" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" bodystart="49" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__CRYPTO_8h_1aa2bde95ac37b7b6a134c204a51fd0c5a" prot="public" static="no">
+        <name>CSK_CRYPTO_SET_AES_IV</name>
+        <initializer>(1UL &lt;&lt; <ref refid="Driver__CRYPTO_8h_1aa55814493b98a4649893ea05a460c623" kindref="member">CSK_CRYPTO_SET_AES_IV_Pos</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" line="50" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" bodystart="50" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__CRYPTO_8h_1a6f08a33d0c580cb631f97ef45278035f" prot="public" static="no">
+        <name>CSK_CRYPTO_RESET_HASH_Pos</name>
+        <initializer>7</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" line="52" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" bodystart="52" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__CRYPTO_8h_1a73a598aac45f920ab1ea720dc4aeae55" prot="public" static="no">
+        <name>CSK_CRYPTO_RESET_HASH_Msk</name>
+        <initializer>(1UL &lt;&lt; <ref refid="Driver__CRYPTO_8h_1a6f08a33d0c580cb631f97ef45278035f" kindref="member">CSK_CRYPTO_RESET_HASH_Pos</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" line="53" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" bodystart="53" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__CRYPTO_8h_1a93b4efbb16ab093340d781e5d23c56ee" prot="public" static="no">
+        <name>CSK_CRYPTO_RESET_HASH</name>
+        <initializer>(1UL &lt;&lt; <ref refid="Driver__CRYPTO_8h_1a6f08a33d0c580cb631f97ef45278035f" kindref="member">CSK_CRYPTO_RESET_HASH_Pos</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" line="54" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" bodystart="54" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__CRYPTO_8h_1ac6d610aa74d0ece22fe0ce25ba5be196" prot="public" static="no">
+        <name>CSK_CRYPTO_SET_AES_KEY_SIZE_Pos</name>
+        <initializer>17</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" line="56" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" bodystart="56" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__CRYPTO_8h_1aaa7ea20703454df7eae005f70a3470a4" prot="public" static="no">
+        <name>CSK_CRYPTO_SET_AES_KEY_SIZE_Msk</name>
+        <initializer>(3UL &lt;&lt; <ref refid="Driver__CRYPTO_8h_1ac6d610aa74d0ece22fe0ce25ba5be196" kindref="member">CSK_CRYPTO_SET_AES_KEY_SIZE_Pos</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" line="57" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" bodystart="57" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__CRYPTO_8h_1af3f183dc1584fdcc6492c43e4643f21e" prot="public" static="no">
+        <name>CSK_CRYPTO_SET_AES_KEY_SIZE_128</name>
+        <initializer>(1UL &lt;&lt; <ref refid="Driver__CRYPTO_8h_1ac6d610aa74d0ece22fe0ce25ba5be196" kindref="member">CSK_CRYPTO_SET_AES_KEY_SIZE_Pos</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" line="58" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" bodystart="58" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__CRYPTO_8h_1ad7dd0e3ec1786ddc96093e8495605143" prot="public" static="no">
+        <name>CSK_CRYPTO_SET_AES_KEY_SIZE_192</name>
+        <initializer>(2UL &lt;&lt; <ref refid="Driver__CRYPTO_8h_1ac6d610aa74d0ece22fe0ce25ba5be196" kindref="member">CSK_CRYPTO_SET_AES_KEY_SIZE_Pos</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" line="59" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" bodystart="59" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__CRYPTO_8h_1ad437c6003784c7b215c9b2c51f35069e" prot="public" static="no">
+        <name>CSK_CRYPTO_SET_AES_KEY_SIZE_256</name>
+        <initializer>(3UL &lt;&lt; <ref refid="Driver__CRYPTO_8h_1ac6d610aa74d0ece22fe0ce25ba5be196" kindref="member">CSK_CRYPTO_SET_AES_KEY_SIZE_Pos</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" line="60" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" bodystart="60" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__CRYPTO_8h_1a4b35ed2c98a02ad4325862cd9cc7b74e" prot="public" static="no">
+        <name>CSK_CRYPTO_SET_AES_LENGTHS_Pos</name>
+        <initializer>19</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" line="64" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" bodystart="64" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__CRYPTO_8h_1ad20f4da7164ad83644277f8aff7ee5a2" prot="public" static="no">
+        <name>CSK_CRYPTO_SET_AES_LENGTHS_Msk</name>
+        <initializer>(1UL &lt;&lt; <ref refid="Driver__CRYPTO_8h_1a4b35ed2c98a02ad4325862cd9cc7b74e" kindref="member">CSK_CRYPTO_SET_AES_LENGTHS_Pos</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" line="65" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" bodystart="65" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__CRYPTO_8h_1aa6c0907ec74a85e9aac3e25248b2485e" prot="public" static="no">
+        <name>CSK_CRYPTO_SET_AES_LENGTHS</name>
+        <initializer>(1UL &lt;&lt; <ref refid="Driver__CRYPTO_8h_1a4b35ed2c98a02ad4325862cd9cc7b74e" kindref="member">CSK_CRYPTO_SET_AES_LENGTHS_Pos</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" line="66" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" bodystart="66" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__CRYPTO_8h_1ad605e17875804c469af15ce176f5ac72" prot="public" static="no">
+        <name>CSK_CRYPTO_GET_AES_MAC_Pos</name>
+        <initializer>22</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" line="69" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" bodystart="69" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__CRYPTO_8h_1a1e35e83ca251aac30b95eb2bd9dd3d6d" prot="public" static="no">
+        <name>CSK_CRYPTO_GET_AES_MAC_Msk</name>
+        <initializer>(1UL &lt;&lt; <ref refid="Driver__CRYPTO_8h_1ad605e17875804c469af15ce176f5ac72" kindref="member">CSK_CRYPTO_GET_AES_MAC_Pos</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" line="70" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" bodystart="70" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__CRYPTO_8h_1a3f7b7bb61bd3e5fc669ebfc8e180093c" prot="public" static="no">
+        <name>CSK_CRYPTO_GET_AES_MAC</name>
+        <initializer>(1UL &lt;&lt; <ref refid="Driver__CRYPTO_8h_1ad605e17875804c469af15ce176f5ac72" kindref="member">CSK_CRYPTO_GET_AES_MAC_Pos</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" line="71" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" bodystart="71" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__CRYPTO_8h_1a5d448789dfa6efd905cba78a9700b585" prot="public" static="no">
+        <name>CSK_CRYPTO_SET_HASH_MODE_Pos</name>
+        <initializer>23</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" line="74" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" bodystart="74" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__CRYPTO_8h_1a8a39e80b48c7842b27d4534ba166388d" prot="public" static="no">
+        <name>CSK_CRYPTO_SET_HASH_MODE_Msk</name>
+        <initializer>(1UL &lt;&lt; <ref refid="Driver__CRYPTO_8h_1a5d448789dfa6efd905cba78a9700b585" kindref="member">CSK_CRYPTO_SET_HASH_MODE_Pos</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" line="75" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" bodystart="75" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__CRYPTO_8h_1ab11fce0ca3384fb2e94485db7600e59e" prot="public" static="no">
+        <name>CSK_CRYPTO_SET_HASH_MODE</name>
+        <initializer>(1UL &lt;&lt; <ref refid="Driver__CRYPTO_8h_1a5d448789dfa6efd905cba78a9700b585" kindref="member">CSK_CRYPTO_SET_HASH_MODE_Pos</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" line="76" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" bodystart="76" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__CRYPTO_8h_1abea2f78482367d209a1d3ef2fdede05e" prot="public" static="no">
+        <name>CSK_CRYPTO_HASH_SHA1</name>
+        <initializer>(1UL)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" line="78" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" bodystart="78" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__CRYPTO_8h_1acbaa2321c943a4a5bf185cd34ff35364" prot="public" static="no">
+        <name>CSK_CRYPTO_HASH_SHA224</name>
+        <initializer>(2UL)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" line="79" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" bodystart="79" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__CRYPTO_8h_1a081dabd3919b4e4632baea24b02e7af8" prot="public" static="no">
+        <name>CSK_CRYPTO_HASH_SHA256</name>
+        <initializer>(3UL)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" line="80" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" bodystart="80" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__CRYPTO_8h_1a1c14ca920e590da2d10aef9166bee0a3" prot="public" static="no">
+        <name>CSK_CRYPTO_HASH_SHA384</name>
+        <initializer>(4UL)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" line="81" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" bodystart="81" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__CRYPTO_8h_1aada8e25bac4f546852babea8086a5ff1" prot="public" static="no">
+        <name>CSK_CRYPTO_HASH_SHA512</name>
+        <initializer>(5UL)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" line="82" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" bodystart="82" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__CRYPTO_8h_1a4104bdb8e5e66449a0e97dc4f997cafb" prot="public" static="no">
+        <name>CSK_CRYPTO_SET_LITTLE_ENDIAN_Pos</name>
+        <initializer>24</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" line="85" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" bodystart="85" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__CRYPTO_8h_1a4c49c58133ef65f4453d35440c138a0a" prot="public" static="no">
+        <name>CSK_CRYPTO_SET_LITTLE_ENDIAN_Msk</name>
+        <initializer>(1UL &lt;&lt; <ref refid="Driver__CRYPTO_8h_1a4104bdb8e5e66449a0e97dc4f997cafb" kindref="member">CSK_CRYPTO_SET_LITTLE_ENDIAN_Pos</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" line="86" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" bodystart="86" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__CRYPTO_8h_1a2b689e78af52b4a41f1f950f66cc3d5b" prot="public" static="no">
+        <name>CSK_CRYPTO_SET_LITTLE_ENDIAN</name>
+        <initializer>(1UL &lt;&lt; <ref refid="Driver__CRYPTO_8h_1a4104bdb8e5e66449a0e97dc4f997cafb" kindref="member">CSK_CRYPTO_SET_LITTLE_ENDIAN_Pos</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" line="87" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" bodystart="87" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__CRYPTO_8h_1a0cde950af3d8b01e2054e5f52d882acd" prot="public" static="no">
+        <name>CSK_CRYPTO_SET_RSA_MODE_Pos</name>
+        <initializer>25</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" line="90" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" bodystart="90" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__CRYPTO_8h_1ab8b2380300b6c73ddb7beff4425062c0" prot="public" static="no">
+        <name>CSK_CRYPTO_SET_RSA_MODE_Msk</name>
+        <initializer>(3UL &lt;&lt; <ref refid="Driver__CRYPTO_8h_1a0cde950af3d8b01e2054e5f52d882acd" kindref="member">CSK_CRYPTO_SET_RSA_MODE_Pos</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" line="91" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" bodystart="91" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__CRYPTO_8h_1a06a72f28621098c61d9f749dceed03aa" prot="public" static="no">
+        <name>CSK_CRYPTO_SET_RSA_RSA1024</name>
+        <initializer>(1UL &lt;&lt; <ref refid="Driver__CRYPTO_8h_1a0cde950af3d8b01e2054e5f52d882acd" kindref="member">CSK_CRYPTO_SET_RSA_MODE_Pos</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" line="92" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" bodystart="92" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__CRYPTO_8h_1a74872722e7c5984ae2ff64ae3f6fa99e" prot="public" static="no">
+        <name>CSK_CRYPTO_SET_RSA_RSA2048</name>
+        <initializer>(2UL &lt;&lt; <ref refid="Driver__CRYPTO_8h_1a0cde950af3d8b01e2054e5f52d882acd" kindref="member">CSK_CRYPTO_SET_RSA_MODE_Pos</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" line="93" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" bodystart="93" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__CRYPTO_8h_1a43ed6deaf3cccb778c352f525758f081" prot="public" static="no">
+        <name>CSK_CRYPTO_SET_RSA_RSA4096</name>
+        <initializer>(3UL &lt;&lt; <ref refid="Driver__CRYPTO_8h_1a0cde950af3d8b01e2054e5f52d882acd" kindref="member">CSK_CRYPTO_SET_RSA_MODE_Pos</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" line="94" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" bodystart="94" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__CRYPTO_8h_1a31f0acf77276c5426926cf37c6aa2613" prot="public" static="no">
+        <name>CSK_CRYPTO_SET_RSA_PADDING_MODE_Pos</name>
+        <initializer>27</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" line="97" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" bodystart="97" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__CRYPTO_8h_1af2f6372f411e08518ab36ed0d043f742" prot="public" static="no">
+        <name>CSK_CRYPTO_SET_RSA_PADDING_MODE_Msk</name>
+        <initializer>(1UL &lt;&lt; <ref refid="Driver__CRYPTO_8h_1a31f0acf77276c5426926cf37c6aa2613" kindref="member">CSK_CRYPTO_SET_RSA_PADDING_MODE_Pos</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" line="98" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" bodystart="98" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__CRYPTO_8h_1adcac31ef6d4fc520e208192e92afbac4" prot="public" static="no">
+        <name>CSK_CRYPTO_SET_RSA_PADDING_MODE</name>
+        <initializer>(1UL &lt;&lt; <ref refid="Driver__CRYPTO_8h_1a31f0acf77276c5426926cf37c6aa2613" kindref="member">CSK_CRYPTO_SET_RSA_PADDING_MODE_Pos</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" line="99" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" bodystart="99" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__CRYPTO_8h_1ac031ff78c7bf9846d1077520788e920c" prot="public" static="no">
+        <name>CSK_CRYPTO_RSA_PADDING_NONE</name>
+        <initializer>(0)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" line="101" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" bodystart="101" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__CRYPTO_8h_1a078dfae4589cf1a6d28620e6387cb649" prot="public" static="no">
+        <name>CSK_CRYPTO_RSA_PADDING_PKCS1</name>
+        <initializer>(1)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" line="102" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" bodystart="102" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__CRYPTO_8h_1a6195dca3a3fef73c414181a59a2c3838" prot="public" static="no">
+        <name>CSK_CRYPTO_RSA_PADDING_PSS</name>
+        <initializer>(2)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" line="103" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" bodystart="103" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__CRYPTO_8h_1adfc1e7e6369ed9a6f2c73a66ab74af7d" prot="public" static="no">
+        <name>CSK_CRYPTO_RSA_PADDING_X931</name>
+        <initializer>(3)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" line="104" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" bodystart="104" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__CRYPTO_8h_1ad89f30d0a4e2a6364721afcf3e8bd5f3" prot="public" static="no">
+        <name>CSK_CRYPTO_RSA_PADDING_OAEP</name>
+        <initializer>(4)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" line="105" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" bodystart="105" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__CRYPTO_8h_1ad37e9367fdaad42da430bb81dcca005f" prot="public" static="no">
+        <name>CSK_CRYPTO_SET_RSA_PADDING_LABEL_Pos</name>
+        <initializer>28</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" line="107" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" bodystart="107" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__CRYPTO_8h_1aebc20658e6a41ed3dedeeec28765cce0" prot="public" static="no">
+        <name>CSK_CRYPTO_SET_RSA_PADDING_LABEL_Msk</name>
+        <initializer>(1UL &lt;&lt; <ref refid="Driver__CRYPTO_8h_1ad37e9367fdaad42da430bb81dcca005f" kindref="member">CSK_CRYPTO_SET_RSA_PADDING_LABEL_Pos</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" line="108" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" bodystart="108" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__CRYPTO_8h_1a2b72265f6594032a0ea999879cb94204" prot="public" static="no">
+        <name>CSK_CRYPTO_SET_RSA_PADDING_LABEL</name>
+        <initializer>(1UL &lt;&lt; <ref refid="Driver__CRYPTO_8h_1ad37e9367fdaad42da430bb81dcca005f" kindref="member">CSK_CRYPTO_SET_RSA_PADDING_LABEL_Pos</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" line="109" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" bodystart="109" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__CRYPTO_8h_1a7034750232458932f2eb87fbd9aaa4e3" prot="public" static="no">
+        <name>CSK_CRYPTO_SET_ECC_CURVE_Pos</name>
+        <initializer>29</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" line="112" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" bodystart="112" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__CRYPTO_8h_1a26eaa03f6749925fed781e65f3ed4e3c" prot="public" static="no">
+        <name>CSK_CRYPTO_SET_ECC_CURVE_Msk</name>
+        <initializer>(1UL &lt;&lt; <ref refid="Driver__CRYPTO_8h_1a7034750232458932f2eb87fbd9aaa4e3" kindref="member">CSK_CRYPTO_SET_ECC_CURVE_Pos</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" line="113" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" bodystart="113" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__CRYPTO_8h_1a5b52a617286f6613391f9cc881a04964" prot="public" static="no">
+        <name>CSK_CRYPTO_SET_ECC_CURVE</name>
+        <initializer>(1UL &lt;&lt; <ref refid="Driver__CRYPTO_8h_1a7034750232458932f2eb87fbd9aaa4e3" kindref="member">CSK_CRYPTO_SET_ECC_CURVE_Pos</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" line="114" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" bodystart="114" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__CRYPTO_8h_1a3bd559aa2876cd7c400dd8838e9fd893" prot="public" static="no">
+        <name>CSK_CRYPTO_SET_MIC_KEY_Pos</name>
+        <initializer>30</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" line="117" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" bodystart="117" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__CRYPTO_8h_1aede2992065066fba6e481e991e3fb1f9" prot="public" static="no">
+        <name>CSK_CRYPTO_SET_MIC_KEY_Msk</name>
+        <initializer>(1UL &lt;&lt; <ref refid="Driver__CRYPTO_8h_1a3bd559aa2876cd7c400dd8838e9fd893" kindref="member">CSK_CRYPTO_SET_MIC_KEY_Pos</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" line="118" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" bodystart="118" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__CRYPTO_8h_1a9ebdd8eb5f6caece09df743b16ced888" prot="public" static="no">
+        <name>CSK_CRYPTO_SET_MIC_KEY</name>
+        <initializer>(1UL &lt;&lt; <ref refid="Driver__CRYPTO_8h_1a3bd559aa2876cd7c400dd8838e9fd893" kindref="member">CSK_CRYPTO_SET_MIC_KEY_Pos</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" line="119" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" bodystart="119" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__CRYPTO_8h_1adc44cfc5b961ea0ee015caa50465b315" prot="public" static="no">
+        <name>CSK_CRYPTO_EVENT_WAIT_DONE</name>
+        <initializer>(1UL &lt;&lt; 0)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" line="133" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" bodystart="133" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__CRYPTO_8h_1a26e11a64b5ddd67b3da7cdb1f6ab6b68" prot="public" static="no">
+        <name>CSK_CRYPTO_EVENT_DONE</name>
+        <initializer>(1UL &lt;&lt; 1)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" line="135" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" bodystart="135" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__CRYPTO_8h_1a377b4d8220557b3ab9e5384ee2356957" prot="public" static="no">
+        <name>CSK_CRYPTO_EVENT_WAIT_BUSY</name>
+        <initializer>(1UL &lt;&lt; 2)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" line="137" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" bodystart="137" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__CRYPTO_8h_1acab0aa7f034f032b5f3e0202a2c3a281" prot="public" static="no">
+        <name>CSK_CRYPTO_EVENT_FINISHED</name>
+        <initializer>(1UL &lt;&lt; 3)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" line="139" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" bodystart="139" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__CRYPTO_8h_1a599eba73706d60ce09dc30593d8b127d" prot="public" static="no">
+        <name>CSK_CRYPTO_ERROR_HARDWARE</name>
+        <initializer>(-8)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" line="142" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" bodystart="142" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__CRYPTO_8h_1ad84fa2eb243992bea445f789b3ae3e25" prot="public" static="no">
+        <name>CSK_CRYPTO_ERROR_VERIFY</name>
+        <initializer>(-9)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" line="144" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" bodystart="144" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__CRYPTO_8h_1a2076ade3f469700878449f165dd767fe" prot="public" static="no">
+        <name>CRYPTO_Hash_Update</name>
+        <param><defname>res</defname></param>
+        <param><defname>src</defname></param>
+        <param><defname>num</defname></param>
+        <initializer>        <ref refid="Driver__CRYPTO_8h_1a5a96d4a12621bc0e1d0ebd17572a95c1" kindref="member">CRYPTO_Hash</ref>(res, src, num, <ref refid="ic__message_8c_1a070d2ce7b6bb7e5c05602aa8c308d0c4" kindref="member">NULL</ref>, 1)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" line="199" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" bodystart="199" bodyend="200"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__CRYPTO_8h_1a7fc060a6977aaf6eeae72c9b46179c15" prot="public" static="no">
+        <name>CRYPTO_Hash_Final</name>
+        <param><defname>res</defname></param>
+        <param><defname>result</defname></param>
+        <initializer>        <ref refid="Driver__CRYPTO_8h_1a5a96d4a12621bc0e1d0ebd17572a95c1" kindref="member">CRYPTO_Hash</ref>(res, <ref refid="ic__message_8c_1a070d2ce7b6bb7e5c05602aa8c308d0c4" kindref="member">NULL</ref>, 0, <ref refid="lis__ocr_8c_1a179b70ad0fead86555368dc8edf9469e" kindref="member">result</ref>, 1)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" line="201" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" bodystart="201" bodyend="202"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__CRYPTO_8h_1aa5a01da325af8fe51bf0321b4c796cc1" prot="public" static="no">
+        <name>CRYPTO_HMAC_Update</name>
+        <param><defname>res</defname></param>
+        <param><defname>src</defname></param>
+        <param><defname>num</defname></param>
+        <initializer>        <ref refid="Driver__CRYPTO_8h_1a5a96d4a12621bc0e1d0ebd17572a95c1" kindref="member">CRYPTO_Hash</ref>(res, src, num, <ref refid="ic__message_8c_1a070d2ce7b6bb7e5c05602aa8c308d0c4" kindref="member">NULL</ref>, 1)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" line="209" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" bodystart="209" bodyend="210"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__CRYPTO_8h_1ab131edc8ae768b0cbcf51401c7767f91" prot="public" static="no">
+        <name>CRYPTO_HMAC_Final</name>
+        <param><defname>res</defname></param>
+        <param><defname>result</defname></param>
+        <initializer>        <ref refid="Driver__CRYPTO_8h_1a5a96d4a12621bc0e1d0ebd17572a95c1" kindref="member">CRYPTO_Hash</ref>(res, <ref refid="ic__message_8c_1a070d2ce7b6bb7e5c05602aa8c308d0c4" kindref="member">NULL</ref>, 0, <ref refid="lis__ocr_8c_1a179b70ad0fead86555368dc8edf9469e" kindref="member">result</ref>, 1)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" line="211" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" bodystart="211" bodyend="212"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="enum">
+      <memberdef kind="enum" id="Driver__CRYPTO_8h_1a35bb6dc8eda391f06dbe973b887fe623" prot="public" static="no" strong="no">
+        <type></type>
+        <name>crypto_mode_operate</name>
+        <enumvalue id="Driver__CRYPTO_8h_1a35bb6dc8eda391f06dbe973b887fe623a9c69d90e127c613b421919ec5fd43743" prot="public">
+          <name>CRYPTO_MOD_MULT</name>
+          <initializer>= 1</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="Driver__CRYPTO_8h_1a35bb6dc8eda391f06dbe973b887fe623abb5e1b36566052574501847652262018" prot="public">
+          <name>CRYPTO_MOD_ADD</name>
+          <initializer>= 2</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="Driver__CRYPTO_8h_1a35bb6dc8eda391f06dbe973b887fe623acfea6dd2eb724a809e3c1420e9380442" prot="public">
+          <name>CRYPTO_MOD_SUB</name>
+          <initializer>= 3</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="Driver__CRYPTO_8h_1a35bb6dc8eda391f06dbe973b887fe623af5aa3ad2b294e1163be0daf6fb00dcfd" prot="public">
+          <name>CRYPTO_MOD_DIV</name>
+          <initializer>= 4</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="Driver__CRYPTO_8h_1a35bb6dc8eda391f06dbe973b887fe623a6c39c953fbb9749f5be9dd3a9859c091" prot="public">
+          <name>CRYPTO_MOD_INV</name>
+          <initializer>= 5</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="Driver__CRYPTO_8h_1a35bb6dc8eda391f06dbe973b887fe623aa425d7bdebb6266e970406be31f89091" prot="public">
+          <name>CRYPTO_MOD_MOD</name>
+          <initializer>= 6</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="Driver__CRYPTO_8h_1a35bb6dc8eda391f06dbe973b887fe623ae5a64b0203cba3f34c65e33170bb10f9" prot="public">
+          <name>CRYPTO_MOD_EXP</name>
+          <initializer>= 7</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" line="219" column="1" bodyfile="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" bodystart="219" bodyend="221"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="typedef">
+      <memberdef kind="typedef" id="Driver__CRYPTO_8h_1a6965fbb9f78e4a3d35904e217afa6dbe" prot="public" static="no">
+        <type>enum _CRYPTO_HW_</type>
+        <definition>typedef enum _CRYPTO_HW_ CRYPTO_HW_MODULE</definition>
+        <argsstring></argsstring>
+        <name>CRYPTO_HW_MODULE</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" line="128" column="18"/>
+      </memberdef>
+      <memberdef kind="typedef" id="Driver__CRYPTO_8h_1a21d9187692e5a5534972c32fe09d2f37" prot="public" static="no">
+        <type>int32_t(*</type>
+        <definition>typedef int32_t(* CSK_CRYPTO_SignalEvent_t) (uint32_t event, int32_t result, void *workspace)</definition>
+        <argsstring>)(uint32_t event, int32_t result, void *workspace)</argsstring>
+        <name>CSK_CRYPTO_SignalEvent_t</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" line="146" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" bodystart="146" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="typedef" id="Driver__CRYPTO_8h_1a84214dd00a1603b929e14cc5596b162f" prot="public" static="no">
+        <type>struct _CRYPTO_ECC_CURVE</type>
+        <definition>typedef struct _CRYPTO_ECC_CURVE CRYPTO_ECC_CURVE</definition>
+        <argsstring></argsstring>
+        <name>CRYPTO_ECC_CURVE</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" line="231" column="18"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="var">
+      <memberdef kind="variable" id="Driver__CRYPTO_8h_1a5e22983b354091878ddcc1647ec54109" prot="public" static="no" extern="yes" mutable="no">
+        <type>const <ref refid="Driver__CRYPTO_8h_1a84214dd00a1603b929e14cc5596b162f" kindref="member">CRYPTO_ECC_CURVE</ref></type>
+        <definition>const CRYPTO_ECC_CURVE CRYPTO_ECC_CURVE_P192</definition>
+        <argsstring></argsstring>
+        <name>CRYPTO_ECC_CURVE_P192</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" line="234" column="31" bodyfile="arcs-base/hal/chip/arcs/driver/crypto/crypto_ecc.c" bodystart="13" bodyend="42" declfile="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" declline="234" declcolumn="31"/>
+      </memberdef>
+      <memberdef kind="variable" id="Driver__CRYPTO_8h_1ae2cabf7df9e1e2f4d1af25abf742b8ed" prot="public" static="no" extern="yes" mutable="no">
+        <type>const <ref refid="Driver__CRYPTO_8h_1a84214dd00a1603b929e14cc5596b162f" kindref="member">CRYPTO_ECC_CURVE</ref></type>
+        <definition>const CRYPTO_ECC_CURVE CRYPTO_ECC_CURVE_P224</definition>
+        <argsstring></argsstring>
+        <name>CRYPTO_ECC_CURVE_P224</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" line="235" column="31" bodyfile="arcs-base/hal/chip/arcs/driver/crypto/crypto_ecc.c" bodystart="44" bodyend="81" declfile="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" declline="235" declcolumn="31"/>
+      </memberdef>
+      <memberdef kind="variable" id="Driver__CRYPTO_8h_1a50916a225d96878f285e1f2169d01611" prot="public" static="no" extern="yes" mutable="no">
+        <type>const <ref refid="Driver__CRYPTO_8h_1a84214dd00a1603b929e14cc5596b162f" kindref="member">CRYPTO_ECC_CURVE</ref></type>
+        <definition>const CRYPTO_ECC_CURVE CRYPTO_ECC_CURVE_P256</definition>
+        <argsstring></argsstring>
+        <name>CRYPTO_ECC_CURVE_P256</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" line="236" column="31" bodyfile="arcs-base/hal/chip/arcs/driver/crypto/crypto_ecc.c" bodystart="83" bodyend="121" declfile="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" declline="236" declcolumn="31"/>
+      </memberdef>
+      <memberdef kind="variable" id="Driver__CRYPTO_8h_1a316790f96153f7c35f05b6959862d81f" prot="public" static="no" extern="yes" mutable="no">
+        <type>const <ref refid="Driver__CRYPTO_8h_1a84214dd00a1603b929e14cc5596b162f" kindref="member">CRYPTO_ECC_CURVE</ref></type>
+        <definition>const CRYPTO_ECC_CURVE CRYPTO_ECC_CURVE_P384</definition>
+        <argsstring></argsstring>
+        <name>CRYPTO_ECC_CURVE_P384</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" line="237" column="31" bodyfile="arcs-base/hal/chip/arcs/driver/crypto/crypto_ecc.c" bodystart="124" bodyend="169" declfile="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" declline="237" declcolumn="31"/>
+      </memberdef>
+      <memberdef kind="variable" id="Driver__CRYPTO_8h_1a1b83ec218c2765fa46fcdb3de85d8eed" prot="public" static="no" extern="yes" mutable="no">
+        <type>const <ref refid="Driver__CRYPTO_8h_1a84214dd00a1603b929e14cc5596b162f" kindref="member">CRYPTO_ECC_CURVE</ref></type>
+        <definition>const CRYPTO_ECC_CURVE CRYPTO_ECC_CURVE_BP512R1</definition>
+        <argsstring></argsstring>
+        <name>CRYPTO_ECC_CURVE_BP512R1</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" line="239" column="31" bodyfile="arcs-base/hal/chip/arcs/driver/crypto/crypto_ecc.c" bodystart="172" bodyend="233" declfile="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" declline="239" declcolumn="31"/>
+      </memberdef>
+      <memberdef kind="variable" id="Driver__CRYPTO_8h_1a0f61fce05e3dc00dba06ce5700e3ffd3" prot="public" static="no" extern="yes" mutable="no">
+        <type>const <ref refid="Driver__CRYPTO_8h_1a84214dd00a1603b929e14cc5596b162f" kindref="member">CRYPTO_ECC_CURVE</ref></type>
+        <definition>const CRYPTO_ECC_CURVE CRYPTO_ECC_CURVE_BP512T1</definition>
+        <argsstring></argsstring>
+        <name>CRYPTO_ECC_CURVE_BP512T1</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" line="240" column="31" bodyfile="arcs-base/hal/chip/arcs/driver/crypto/crypto_ecc.c" bodystart="235" bodyend="296" declfile="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" declline="240" declcolumn="31"/>
+      </memberdef>
+      <memberdef kind="variable" id="Driver__CRYPTO_8h_1a06b86ef63f0368edf6c5bad9a02ca795" prot="public" static="no" extern="yes" mutable="no">
+        <type>const <ref refid="Driver__CRYPTO_8h_1a84214dd00a1603b929e14cc5596b162f" kindref="member">CRYPTO_ECC_CURVE</ref></type>
+        <definition>const CRYPTO_ECC_CURVE CRYPTO_ECC_CURVE_SM2P256</definition>
+        <argsstring></argsstring>
+        <name>CRYPTO_ECC_CURVE_SM2P256</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" line="242" column="31" bodyfile="arcs-base/hal/chip/arcs/driver/crypto/crypto_ecc.c" bodystart="298" bodyend="335" declfile="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" declline="242" declcolumn="31"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="func">
+      <memberdef kind="function" id="Driver__CRYPTO_8h_1a8cbb49f1e78ff663cbb9180403750901" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="Driver__Common_8h_1a5bb0cc88f57371dda97b753ecd447a99" kindref="member">CSK_DRIVER_VERSION</ref></type>
+        <definition>CSK_DRIVER_VERSION CRYPTO_GetVersion</definition>
+        <argsstring>(void)</argsstring>
+        <name>CRYPTO_GetVersion</name>
+        <param>
+          <type>void</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" line="149" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/crypto/crypto.c" bodystart="62" bodyend="65" declfile="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" declline="149" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__CRYPTO_8h_1af9c588f3c81fe47c73475fb195f4c604" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void *</type>
+        <definition>void * CRYPTO0</definition>
+        <argsstring>()</argsstring>
+        <name>CRYPTO0</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" line="151" column="6" bodyfile="arcs-base/hal/chip/arcs/driver/crypto/crypto.c" bodystart="67" bodyend="70" declfile="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" declline="151" declcolumn="6"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__CRYPTO_8h_1a964a6d729e60e5fef906fe07c83ed36d" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t CRYPTO_Initialize</definition>
+        <argsstring>(void *res, CSK_CRYPTO_SignalEvent_t cb_event, void *workspace)</argsstring>
+        <name>CRYPTO_Initialize</name>
+        <param>
+          <type>void *</type>
+          <declname>res</declname>
+        </param>
+        <param>
+          <type><ref refid="Driver__CRYPTO_8h_1a21d9187692e5a5534972c32fe09d2f37" kindref="member">CSK_CRYPTO_SignalEvent_t</ref></type>
+          <declname>cb_event</declname>
+        </param>
+        <param>
+          <type>void *</type>
+          <declname>workspace</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" line="155" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/crypto/crypto.c" bodystart="73" bodyend="102" declfile="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" declline="155" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__CRYPTO_8h_1a6e6c3f3e5f79ff89b976e8b183331177" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t CRYPTO_Uninitialize</definition>
+        <argsstring>(void *res)</argsstring>
+        <name>CRYPTO_Uninitialize</name>
+        <param>
+          <type>void *</type>
+          <declname>res</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" line="158" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/crypto/crypto.c" bodystart="105" bodyend="126" declfile="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" declline="158" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__CRYPTO_8h_1a141638591906dbd814732e45d4f5cb7b" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t CRYPTO_PowerControl</definition>
+        <argsstring>(void *res, CRYPTO_HW_MODULE module, CSK_POWER_STATE state)</argsstring>
+        <name>CRYPTO_PowerControl</name>
+        <param>
+          <type>void *</type>
+          <declname>res</declname>
+        </param>
+        <param>
+          <type><ref refid="Driver__CRYPTO_8h_1a6965fbb9f78e4a3d35904e217afa6dbe" kindref="member">CRYPTO_HW_MODULE</ref></type>
+          <declname>module</declname>
+        </param>
+        <param>
+          <type><ref refid="Driver__Common_8h_1acbec325fbdaf2e9c14bb4ddcef23d224" kindref="member">CSK_POWER_STATE</ref></type>
+          <declname>state</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" line="161" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/crypto/crypto.c" bodystart="129" bodyend="200" declfile="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" declline="161" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__CRYPTO_8h_1a7fc33f23e6f9158894d49eca1f0cfa74" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t CRYPTO_Control</definition>
+        <argsstring>(void *res, uint32_t control, uint32_t arg0)</argsstring>
+        <name>CRYPTO_Control</name>
+        <param>
+          <type>void *</type>
+          <declname>res</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>control</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>arg0</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" line="164" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/crypto/crypto.c" bodystart="203" bodyend="242" declfile="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" declline="164" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__CRYPTO_8h_1a413e4736ae28d3e93a22a726e2388ca9" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t CRYPTO_SWAP_Bytes</definition>
+        <argsstring>(void *res, const uint32_t *data, uint32_t length, uint32_t *out)</argsstring>
+        <name>CRYPTO_SWAP_Bytes</name>
+        <param>
+          <type>void *</type>
+          <declname>res</declname>
+        </param>
+        <param>
+          <type>const uint32_t *</type>
+          <declname>data</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>length</declname>
+        </param>
+        <param>
+          <type>uint32_t *</type>
+          <declname>out</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" line="167" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/crypto/crypto.c" bodystart="244" bodyend="260" declfile="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" declline="167" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__CRYPTO_8h_1aa085b229f1b7467c3cd56cf36ced0a74" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t CRYPTO_AES_Encrypt</definition>
+        <argsstring>(void *res, const uint32_t *p_source, uint32_t num_bytes, uint32_t *p_dest)</argsstring>
+        <name>CRYPTO_AES_Encrypt</name>
+        <param>
+          <type>void *</type>
+          <declname>res</declname>
+        </param>
+        <param>
+          <type>const uint32_t *</type>
+          <declname>p_source</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>num_bytes</declname>
+        </param>
+        <param>
+          <type>uint32_t *</type>
+          <declname>p_dest</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" line="171" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/crypto/crypto_aes.c" bodystart="302" bodyend="310" declfile="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" declline="171" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__CRYPTO_8h_1a9b2df0bd752bb1f1133bc0b6999777d7" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t CRYPTO_AES_Decrypt</definition>
+        <argsstring>(void *res, const uint32_t *p_source, uint32_t num_bytes, uint32_t *p_dest)</argsstring>
+        <name>CRYPTO_AES_Decrypt</name>
+        <param>
+          <type>void *</type>
+          <declname>res</declname>
+        </param>
+        <param>
+          <type>const uint32_t *</type>
+          <declname>p_source</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>num_bytes</declname>
+        </param>
+        <param>
+          <type>uint32_t *</type>
+          <declname>p_dest</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" line="175" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/crypto/crypto_aes.c" bodystart="314" bodyend="322" declfile="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" declline="175" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__CRYPTO_8h_1ae62eb18c4f700a3a38264707a6800386" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t CRYPTO_ECB_Encrypt</definition>
+        <argsstring>(void *res, const uint32_t *p_source, uint32_t num_bytes, uint32_t *p_dest)</argsstring>
+        <name>CRYPTO_ECB_Encrypt</name>
+        <param>
+          <type>void *</type>
+          <declname>res</declname>
+        </param>
+        <param>
+          <type>const uint32_t *</type>
+          <declname>p_source</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>num_bytes</declname>
+        </param>
+        <param>
+          <type>uint32_t *</type>
+          <declname>p_dest</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" line="179" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/crypto/crypto_aes.c" bodystart="336" bodyend="347" declfile="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" declline="179" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__CRYPTO_8h_1aafc983a2e1559d5c0ab1972d1572ad24" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t CRYPTO_ECB_Decrypt</definition>
+        <argsstring>(void *res, const uint32_t *p_source, uint32_t num_bytes, uint32_t *p_dest)</argsstring>
+        <name>CRYPTO_ECB_Decrypt</name>
+        <param>
+          <type>void *</type>
+          <declname>res</declname>
+        </param>
+        <param>
+          <type>const uint32_t *</type>
+          <declname>p_source</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>num_bytes</declname>
+        </param>
+        <param>
+          <type>uint32_t *</type>
+          <declname>p_dest</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" line="183" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/crypto/crypto_aes.c" bodystart="351" bodyend="361" declfile="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" declline="183" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__CRYPTO_8h_1aec8f35b75cdbcaa3e75ee23eafee711e" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t CRYPTO_CBC_Encrypt</definition>
+        <argsstring>(void *res, const uint32_t *p_source, uint32_t num_bytes, uint32_t *p_dest)</argsstring>
+        <name>CRYPTO_CBC_Encrypt</name>
+        <param>
+          <type>void *</type>
+          <declname>res</declname>
+        </param>
+        <param>
+          <type>const uint32_t *</type>
+          <declname>p_source</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>num_bytes</declname>
+        </param>
+        <param>
+          <type>uint32_t *</type>
+          <declname>p_dest</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" line="187" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/crypto/crypto_aes.c" bodystart="365" bodyend="375" declfile="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" declline="187" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__CRYPTO_8h_1a875594b87768e9450da3c7212cc762ef" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t CRYPTO_CBC_Decrypt</definition>
+        <argsstring>(void *res, const uint32_t *p_source, uint32_t num_bytes, uint32_t *p_dest)</argsstring>
+        <name>CRYPTO_CBC_Decrypt</name>
+        <param>
+          <type>void *</type>
+          <declname>res</declname>
+        </param>
+        <param>
+          <type>const uint32_t *</type>
+          <declname>p_source</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>num_bytes</declname>
+        </param>
+        <param>
+          <type>uint32_t *</type>
+          <declname>p_dest</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" line="191" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/crypto/crypto_aes.c" bodystart="379" bodyend="389" declfile="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" declline="191" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__CRYPTO_8h_1a5a96d4a12621bc0e1d0ebd17572a95c1" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t CRYPTO_Hash</definition>
+        <argsstring>(void *res, const uint32_t *p_source, uint32_t num_bytes, uint32_t *p_result, uint32_t update)</argsstring>
+        <name>CRYPTO_Hash</name>
+        <param>
+          <type>void *</type>
+          <declname>res</declname>
+        </param>
+        <param>
+          <type>const uint32_t *</type>
+          <declname>p_source</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>num_bytes</declname>
+        </param>
+        <param>
+          <type>uint32_t *</type>
+          <declname>p_result</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>update</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" line="196" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/crypto/crypto_sha.c" bodystart="56" bodyend="76" declfile="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" declline="196" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__CRYPTO_8h_1a1d7c594e3c1b65b917d84a61f94d3358" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t CRYPTO_HMAC</definition>
+        <argsstring>(void *res, const uint32_t *p_source, uint32_t num_bytes, const uint32_t *key, uint32_t key_bytes, uint32_t *p_result)</argsstring>
+        <name>CRYPTO_HMAC</name>
+        <param>
+          <type>void *</type>
+          <declname>res</declname>
+        </param>
+        <param>
+          <type>const uint32_t *</type>
+          <declname>p_source</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>num_bytes</declname>
+        </param>
+        <param>
+          <type>const uint32_t *</type>
+          <declname>key</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>key_bytes</declname>
+        </param>
+        <param>
+          <type>uint32_t *</type>
+          <declname>p_result</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" line="206" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/crypto/crypto_sha.c" bodystart="81" bodyend="126" declfile="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" declline="206" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__CRYPTO_8h_1ad2d53bf5440a9a42181fde8b397cce17" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t CRYPTO_Get_Hash</definition>
+        <argsstring>(void *res, uint32_t *p_result)</argsstring>
+        <name>CRYPTO_Get_Hash</name>
+        <param>
+          <type>void *</type>
+          <declname>res</declname>
+        </param>
+        <param>
+          <type>uint32_t *</type>
+          <declname>p_result</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" line="215" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/crypto/crypto_sha.c" bodystart="128" bodyend="143" declfile="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" declline="215" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__CRYPTO_8h_1a87fbfc69a6dbb912622c449dbccdd3ee" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t CRYPTO_Mod_Operate</definition>
+        <argsstring>(void *res, uint8_t op, uint8_t num_bytes, uint32_t *r, const uint32_t *a, const uint32_t *b, const uint32_t *n)</argsstring>
+        <name>CRYPTO_Mod_Operate</name>
+        <param>
+          <type>void *</type>
+          <declname>res</declname>
+        </param>
+        <param>
+          <type>uint8_t</type>
+          <declname>op</declname>
+        </param>
+        <param>
+          <type>uint8_t</type>
+          <declname>num_bytes</declname>
+        </param>
+        <param>
+          <type>uint32_t *</type>
+          <declname>r</declname>
+        </param>
+        <param>
+          <type>const uint32_t *</type>
+          <declname>a</declname>
+        </param>
+        <param>
+          <type>const uint32_t *</type>
+          <declname>b</declname>
+        </param>
+        <param>
+          <type>const uint32_t *</type>
+          <declname>n</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" line="223" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/crypto/crypto_ecc.c" bodystart="548" bodyend="625" declfile="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" declline="223" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__CRYPTO_8h_1a98534ee318e0b1baaf0d87a315414438" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t CRYPTO_ECC_Build_Curve</definition>
+        <argsstring>(void *res, CRYPTO_ECC_CURVE *curve)</argsstring>
+        <name>CRYPTO_ECC_Build_Curve</name>
+        <param>
+          <type>void *</type>
+          <declname>res</declname>
+        </param>
+        <param>
+          <type><ref refid="Driver__CRYPTO_8h_1a84214dd00a1603b929e14cc5596b162f" kindref="member">CRYPTO_ECC_CURVE</ref> *</type>
+          <declname>curve</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" line="245" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/crypto/crypto_ecc.c" bodystart="628" bodyend="665" declfile="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" declline="245" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__CRYPTO_8h_1a6aef05a8a0b6b905dc02b2c9a3fecf5b" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t CRYPTO_ECC_Generate_Key</definition>
+        <argsstring>(void *res, uint32_t seed, uint32_t *priv_key, uint32_t *public_key)</argsstring>
+        <name>CRYPTO_ECC_Generate_Key</name>
+        <param>
+          <type>void *</type>
+          <declname>res</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>seed</declname>
+        </param>
+        <param>
+          <type>uint32_t *</type>
+          <declname>priv_key</declname>
+        </param>
+        <param>
+          <type>uint32_t *</type>
+          <declname>public_key</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" line="248" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/crypto/crypto_ecc.c" bodystart="668" bodyend="698" declfile="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" declline="248" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__CRYPTO_8h_1a45cc090e44d1b0b6d1f6adf45a75b11a" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t CRYPTO_ECC_Verify_Key</definition>
+        <argsstring>(void *res, const uint32_t *point)</argsstring>
+        <name>CRYPTO_ECC_Verify_Key</name>
+        <param>
+          <type>void *</type>
+          <declname>res</declname>
+        </param>
+        <param>
+          <type>const uint32_t *</type>
+          <declname>point</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" line="251" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/crypto/crypto_ecc.c" bodystart="701" bodyend="725" declfile="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" declline="251" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__CRYPTO_8h_1aff56bcfd2d66c737e05453cd582633f4" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t CRYPTO_ECC_Multiply</definition>
+        <argsstring>(void *res, uint32_t *result, const uint32_t *p, const uint32_t *k)</argsstring>
+        <name>CRYPTO_ECC_Multiply</name>
+        <param>
+          <type>void *</type>
+          <declname>res</declname>
+        </param>
+        <param>
+          <type>uint32_t *</type>
+          <declname>result</declname>
+        </param>
+        <param>
+          <type>const uint32_t *</type>
+          <declname>p</declname>
+        </param>
+        <param>
+          <type>const uint32_t *</type>
+          <declname>k</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" line="255" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/crypto/crypto_ecc.c" bodystart="729" bodyend="770" declfile="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" declline="255" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__CRYPTO_8h_1a2477094a1cfc51ad467e5273ca846c03" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t CRYPTO_ECC_Add</definition>
+        <argsstring>(void *res, uint32_t *result, const uint32_t *p1, const uint32_t *p2)</argsstring>
+        <name>CRYPTO_ECC_Add</name>
+        <param>
+          <type>void *</type>
+          <declname>res</declname>
+        </param>
+        <param>
+          <type>uint32_t *</type>
+          <declname>result</declname>
+        </param>
+        <param>
+          <type>const uint32_t *</type>
+          <declname>p1</declname>
+        </param>
+        <param>
+          <type>const uint32_t *</type>
+          <declname>p2</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" line="259" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/crypto/crypto_ecc.c" bodystart="773" bodyend="806" declfile="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" declline="259" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__CRYPTO_8h_1a3314234f81aac05f577e26be35f1e3cf" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t CRYPTO_ECSDA_Verify_Signature</definition>
+        <argsstring>(void *res, const uint32_t *hash, const uint32_t *pub_key, const uint32_t *sign)</argsstring>
+        <name>CRYPTO_ECSDA_Verify_Signature</name>
+        <param>
+          <type>void *</type>
+          <declname>res</declname>
+        </param>
+        <param>
+          <type>const uint32_t *</type>
+          <declname>hash</declname>
+        </param>
+        <param>
+          <type>const uint32_t *</type>
+          <declname>pub_key</declname>
+        </param>
+        <param>
+          <type>const uint32_t *</type>
+          <declname>sign</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" line="262" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/crypto/crypto_ecc.c" bodystart="810" bodyend="900" declfile="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" declline="262" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__CRYPTO_8h_1a8b164d229fcd2a18eb89dfec0b1112c7" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t CRYPTO_Verify_Flash_Signature</definition>
+        <argsstring>(void *res, const void *flash_zone, int sign_mode)</argsstring>
+        <name>CRYPTO_Verify_Flash_Signature</name>
+        <param>
+          <type>void *</type>
+          <declname>res</declname>
+        </param>
+        <param>
+          <type>const void *</type>
+          <declname>flash_zone</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>sign_mode</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+<para>the sign is based on the flag 0xffffffff</para>
+<para>the sign is base on zeros with sign data</para>
+<para>calculate the image data</para>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" line="265" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/crypto/crypto_sign.c" bodystart="50" bodyend="138" declfile="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" declline="265" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__CRYPTO_8h_1a29860b01cb0f6e2f282303f95da3b5b3" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t CRYPTO_RSA_Encrypt</definition>
+        <argsstring>(void *res, const uint32_t *p_source, uint32_t num_bytes, uint32_t *p_dest, const uint32_t *n, uint32_t public_key)</argsstring>
+        <name>CRYPTO_RSA_Encrypt</name>
+        <param>
+          <type>void *</type>
+          <declname>res</declname>
+        </param>
+        <param>
+          <type>const uint32_t *</type>
+          <declname>p_source</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>num_bytes</declname>
+        </param>
+        <param>
+          <type>uint32_t *</type>
+          <declname>p_dest</declname>
+        </param>
+        <param>
+          <type>const uint32_t *</type>
+          <declname>n</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>public_key</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" line="270" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/crypto/crypto_rsa.c" bodystart="802" bodyend="834" declfile="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" declline="270" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__CRYPTO_8h_1a3f3b06a51d0b18a52e7ad8e4cdeb4ecd" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t CRYPTO_RSA_Decrypt</definition>
+        <argsstring>(void *res, const uint32_t *p_source, uint32_t num_bytes, uint32_t *p_dest, uint32_t *out_bytes, const uint32_t *n, const uint32_t *priv_key)</argsstring>
+        <name>CRYPTO_RSA_Decrypt</name>
+        <param>
+          <type>void *</type>
+          <declname>res</declname>
+        </param>
+        <param>
+          <type>const uint32_t *</type>
+          <declname>p_source</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>num_bytes</declname>
+        </param>
+        <param>
+          <type>uint32_t *</type>
+          <declname>p_dest</declname>
+        </param>
+        <param>
+          <type>uint32_t *</type>
+          <declname>out_bytes</declname>
+        </param>
+        <param>
+          <type>const uint32_t *</type>
+          <declname>n</declname>
+        </param>
+        <param>
+          <type>const uint32_t *</type>
+          <declname>priv_key</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" line="275" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/crypto/crypto_rsa.c" bodystart="838" bodyend="868" declfile="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" declline="275" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__CRYPTO_8h_1a66aef96129847fb44233514f2153e5bc" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t CRYPTO_RSA_Sign_Signature</definition>
+        <argsstring>(void *res, const uint32_t *hash, uint32_t hash_len, const uint32_t *n, const uint32_t *priv_key, uint32_t *sign)</argsstring>
+        <name>CRYPTO_RSA_Sign_Signature</name>
+        <param>
+          <type>void *</type>
+          <declname>res</declname>
+        </param>
+        <param>
+          <type>const uint32_t *</type>
+          <declname>hash</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>hash_len</declname>
+        </param>
+        <param>
+          <type>const uint32_t *</type>
+          <declname>n</declname>
+        </param>
+        <param>
+          <type>const uint32_t *</type>
+          <declname>priv_key</declname>
+        </param>
+        <param>
+          <type>uint32_t *</type>
+          <declname>sign</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" line="280" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/crypto/crypto_rsa.c" bodystart="872" bodyend="904" declfile="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" declline="280" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__CRYPTO_8h_1a477de91110f8651563f3bc5162c1e795" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t CRYPTO_RSA_Verify_Signature</definition>
+        <argsstring>(void *res, const uint32_t *hash, uint32_t hash_len, const uint32_t *n, uint32_t pub_key, const uint32_t *sign)</argsstring>
+        <name>CRYPTO_RSA_Verify_Signature</name>
+        <param>
+          <type>void *</type>
+          <declname>res</declname>
+        </param>
+        <param>
+          <type>const uint32_t *</type>
+          <declname>hash</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>hash_len</declname>
+        </param>
+        <param>
+          <type>const uint32_t *</type>
+          <declname>n</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>pub_key</declname>
+        </param>
+        <param>
+          <type>const uint32_t *</type>
+          <declname>sign</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" line="284" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/crypto/crypto_rsa.c" bodystart="909" bodyend="938" declfile="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" declline="284" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__CRYPTO_8h_1a3b116c6396c882b8900b611e7d08133c" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t CRYPTO_TKIP_Michael</definition>
+        <argsstring>(void *res, const uint8_t *data, uint32_t data_len, uint8_t is_end, uint32_t *result)</argsstring>
+        <name>CRYPTO_TKIP_Michael</name>
+        <param>
+          <type>void *</type>
+          <declname>res</declname>
+        </param>
+        <param>
+          <type>const uint8_t *</type>
+          <declname>data</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>data_len</declname>
+        </param>
+        <param>
+          <type>uint8_t</type>
+          <declname>is_end</declname>
+        </param>
+        <param>
+          <type>uint32_t *</type>
+          <declname>result</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" line="287" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/crypto/crypto_hsu.c" bodystart="29" bodyend="74" declfile="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" declline="287" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__CRYPTO_8h_1acc8a71761dd78d79c5b3f8bbcd3a9671" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t CRYPTO_IP_Checksum</definition>
+        <argsstring>(void *res, const uint8_t *addr, uint16_t len, uint16_t *checksum)</argsstring>
+        <name>CRYPTO_IP_Checksum</name>
+        <param>
+          <type>void *</type>
+          <declname>res</declname>
+        </param>
+        <param>
+          <type>const uint8_t *</type>
+          <declname>addr</declname>
+        </param>
+        <param>
+          <type>uint16_t</type>
+          <declname>len</declname>
+        </param>
+        <param>
+          <type>uint16_t *</type>
+          <declname>checksum</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" line="290" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/crypto/crypto_hsu.c" bodystart="77" bodyend="108" declfile="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h" declline="290" declcolumn="1"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="comment">/*</highlight></codeline>
+<codeline lineno="2"><highlight class="comment"><sp/>*<sp/>Driver_CRYPTO.h</highlight></codeline>
+<codeline lineno="3"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="4"><highlight class="comment"><sp/>*<sp/><sp/>Created<sp/>on:<sp/>2020/9/25</highlight></codeline>
+<codeline lineno="5"><highlight class="comment"><sp/>*<sp/><sp/><sp/><sp/><sp/><sp/>Author:<sp/>USER</highlight></codeline>
+<codeline lineno="6"><highlight class="comment"><sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="7"><highlight class="normal"></highlight></codeline>
+<codeline lineno="8"><highlight class="normal"></highlight><highlight class="preprocessor">#ifndef<sp/>INCLUDE_DRIVER_DRIVER_CRYPTO_H_</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="9"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>INCLUDE_DRIVER_DRIVER_CRYPTO_H_</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="10"><highlight class="normal"></highlight></codeline>
+<codeline lineno="11"><highlight class="normal"></highlight></codeline>
+<codeline lineno="12"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="Driver__Common_8h" kindref="compound">Driver_Common.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="13"><highlight class="normal"></highlight></codeline>
+<codeline lineno="14" refid="Driver__CRYPTO_8h_1a443d0839fb8f77c1fad8d5d0ad7200d8" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_CRYPTO_API_VERSION<sp/>CSK_DRIVER_VERSION_MAJOR_MINOR(1,02)<sp/><sp/></highlight><highlight class="comment">/*<sp/>API<sp/>version<sp/>*/</highlight><highlight class="preprocessor"></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="15"><highlight class="normal"></highlight></codeline>
+<codeline lineno="16" refid="Driver__CRYPTO_8h_1a62882be8a8e176b713e1966a3ccd1bc1" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CRYPTO_MAX_PACKAGE_SIZE<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x3c00)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="17"><highlight class="normal"></highlight></codeline>
+<codeline lineno="19" refid="Driver__CRYPTO_8h_1a16e3e9d893e1265c7e616162fe135241" refkind="member"><highlight class="preprocessor">#define<sp/>CRYPTO_ECC_MAX_LEN<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(512)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="20"><highlight class="normal"></highlight></codeline>
+<codeline lineno="22" refid="Driver__CRYPTO_8h_1a3fc4e63cffa38c469a88395f696c085a" refkind="member"><highlight class="preprocessor">#define<sp/>CRYPTO_RSA_MAX_LEN<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(4096)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="23"><highlight class="normal"></highlight></codeline>
+<codeline lineno="24"><highlight class="normal"></highlight><highlight class="comment">/******<sp/>CRYPTO<sp/>Control<sp/>Codes<sp/>*****/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="25"><highlight class="normal"></highlight><highlight class="comment">/*-----<sp/>CRYPTO<sp/>Control<sp/>Codes:<sp/>AES<sp/>Parameters:<sp/>Key<sp/>mode<sp/>-----*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="26" refid="Driver__CRYPTO_8h_1aed0871b5ac97be93367bd74f7a772b5e" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_CRYPTO_AES_KEY_MODE_Pos<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>0</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="27" refid="Driver__CRYPTO_8h_1a38753045b625724f8313ab3ad3697af6" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_CRYPTO_AES_KEY_MODE_Msk<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(7UL<sp/>&lt;&lt;<sp/>CSK_CRYPTO_AES_KEY_MODE_Pos)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="28" refid="Driver__CRYPTO_8h_1add52797feeebaa01e1225b2236f90c45" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_CRYPTO_AES_KEY_MODE_ROOT<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(1UL<sp/>&lt;&lt;<sp/>CSK_CRYPTO_AES_KEY_MODE_Pos)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="29" refid="Driver__CRYPTO_8h_1a1514ebafc5379da7a62b32098e3d76a0" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_CRYPTO_AES_KEY_MODE_USER<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(2UL<sp/>&lt;&lt;<sp/>CSK_CRYPTO_AES_KEY_MODE_Pos)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="30" refid="Driver__CRYPTO_8h_1a36f5d6b7758ff4614c0655d73ea9f186" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_CRYPTO_AES_KEY_MODE_TEST<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(3UL<sp/>&lt;&lt;<sp/>CSK_CRYPTO_AES_KEY_MODE_Pos)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="31" refid="Driver__CRYPTO_8h_1a4550a8bd4e14e278007ab66224b4868b" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_CRYPTO_AES_KEY_MODE_EFUSE1<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(4UL<sp/>&lt;&lt;<sp/>CSK_CRYPTO_AES_KEY_MODE_Pos)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="32" refid="Driver__CRYPTO_8h_1acd4ef6e25ef0e09420d40174e32145cd" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_CRYPTO_AES_KEY_MODE_EFUSE2<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(5UL<sp/>&lt;&lt;<sp/>CSK_CRYPTO_AES_KEY_MODE_Pos)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="33" refid="Driver__CRYPTO_8h_1a7128d5953a5afb12ec61e340fb7b3384" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_CRYPTO_AES_KEY_MODE_EFUSE_USER<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(6UL<sp/>&lt;&lt;<sp/>CSK_CRYPTO_AES_KEY_MODE_Pos)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="34"><highlight class="normal"></highlight></codeline>
+<codeline lineno="35"><highlight class="normal"></highlight><highlight class="comment">//<sp/>set<sp/>AES<sp/>mode</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="36" refid="Driver__CRYPTO_8h_1a9ca90044e644b59229c966118791769c" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_CRYPTO_SET_AES_MODE_Pos<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>3</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="37" refid="Driver__CRYPTO_8h_1a532c1c83c310b52d13dee379b832fd02" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_CRYPTO_SET_AES_MODE_Msk<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(1UL<sp/>&lt;&lt;<sp/>CSK_CRYPTO_SET_AES_MODE_Pos)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="38" refid="Driver__CRYPTO_8h_1ae4e13df9e5e25aaf051efb33523ded55" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_CRYPTO_SET_AES_MODE<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(1UL<sp/>&lt;&lt;<sp/>CSK_CRYPTO_SET_AES_MODE_Pos)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="39"><highlight class="normal"></highlight><highlight class="comment">//<sp/>AES<sp/>mode</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="40" refid="Driver__CRYPTO_8h_1a3e6838541d529ad28d304150c2eecdae" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_CRYPTO_AES_MODE_ECB<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(1UL)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="41" refid="Driver__CRYPTO_8h_1aea4064c7a2a0b65f78c8aa1cafbdb814" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_CRYPTO_AES_MODE_CBC<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(2UL)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="42" refid="Driver__CRYPTO_8h_1af2e8750e3591f4e6d8adcb95086ca35a" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_CRYPTO_AES_MODE_CTR<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(3UL)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="43" refid="Driver__CRYPTO_8h_1ae15b10baa55b3bedc527984449b5ce02" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_CRYPTO_AES_MODE_CCM<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(4UL)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="44" refid="Driver__CRYPTO_8h_1aa313d8b03f907439ab322d74b8fa8433" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_CRYPTO_AES_MODE_CMAC<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(5UL)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="45" refid="Driver__CRYPTO_8h_1a8d05e2ad5fc7b86a3c2c9fc9894d94c0" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_CRYPTO_AES_MODE_GCM<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(6UL)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="46"><highlight class="normal"></highlight></codeline>
+<codeline lineno="47"><highlight class="normal"></highlight><highlight class="comment">/*-----<sp/>CRYPTO<sp/>Control<sp/>Codes:<sp/>AES<sp/>Parameters:<sp/>Set<sp/>AES<sp/>Init<sp/>Vector<sp/>-----*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="48" refid="Driver__CRYPTO_8h_1aa55814493b98a4649893ea05a460c623" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_CRYPTO_SET_AES_IV_Pos<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>5</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="49" refid="Driver__CRYPTO_8h_1a021a17563334af41dc6151e057289b12" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_CRYPTO_SET_AES_IV_Msk<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(1UL<sp/>&lt;&lt;<sp/>CSK_CRYPTO_SET_AES_IV_Pos)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="50" refid="Driver__CRYPTO_8h_1aa2bde95ac37b7b6a134c204a51fd0c5a" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_CRYPTO_SET_AES_IV<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(1UL<sp/>&lt;&lt;<sp/>CSK_CRYPTO_SET_AES_IV_Pos)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="51"><highlight class="normal"></highlight></codeline>
+<codeline lineno="52" refid="Driver__CRYPTO_8h_1a6f08a33d0c580cb631f97ef45278035f" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_CRYPTO_RESET_HASH_Pos<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>7</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="53" refid="Driver__CRYPTO_8h_1a73a598aac45f920ab1ea720dc4aeae55" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_CRYPTO_RESET_HASH_Msk<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(1UL<sp/>&lt;&lt;<sp/>CSK_CRYPTO_RESET_HASH_Pos)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="54" refid="Driver__CRYPTO_8h_1a93b4efbb16ab093340d781e5d23c56ee" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_CRYPTO_RESET_HASH<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(1UL<sp/>&lt;&lt;<sp/>CSK_CRYPTO_RESET_HASH_Pos)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="55"><highlight class="normal"></highlight></codeline>
+<codeline lineno="56" refid="Driver__CRYPTO_8h_1ac6d610aa74d0ece22fe0ce25ba5be196" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_CRYPTO_SET_AES_KEY_SIZE_Pos<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>17</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="57" refid="Driver__CRYPTO_8h_1aaa7ea20703454df7eae005f70a3470a4" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_CRYPTO_SET_AES_KEY_SIZE_Msk<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(3UL<sp/>&lt;&lt;<sp/>CSK_CRYPTO_SET_AES_KEY_SIZE_Pos)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="58" refid="Driver__CRYPTO_8h_1af3f183dc1584fdcc6492c43e4643f21e" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_CRYPTO_SET_AES_KEY_SIZE_128<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(1UL<sp/>&lt;&lt;<sp/>CSK_CRYPTO_SET_AES_KEY_SIZE_Pos)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="59" refid="Driver__CRYPTO_8h_1ad7dd0e3ec1786ddc96093e8495605143" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_CRYPTO_SET_AES_KEY_SIZE_192<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(2UL<sp/>&lt;&lt;<sp/>CSK_CRYPTO_SET_AES_KEY_SIZE_Pos)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="60" refid="Driver__CRYPTO_8h_1ad437c6003784c7b215c9b2c51f35069e" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_CRYPTO_SET_AES_KEY_SIZE_256<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(3UL<sp/>&lt;&lt;<sp/>CSK_CRYPTO_SET_AES_KEY_SIZE_Pos)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="61"><highlight class="normal"></highlight></codeline>
+<codeline lineno="62"><highlight class="normal"></highlight><highlight class="comment">//<sp/>set<sp/>parameters<sp/>length<sp/>for<sp/>aes<sp/>cmac,<sp/>ctr,<sp/>ccm,<sp/>gcm<sp/>mode</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="63"><highlight class="normal"></highlight><highlight class="comment">//<sp/>[MAC<sp/>length,<sp/>IV<sp/>length,<sp/>aad<sp/>length,<sp/>data<sp/>length]</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="64" refid="Driver__CRYPTO_8h_1a4b35ed2c98a02ad4325862cd9cc7b74e" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_CRYPTO_SET_AES_LENGTHS_Pos<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>19</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="65" refid="Driver__CRYPTO_8h_1ad20f4da7164ad83644277f8aff7ee5a2" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_CRYPTO_SET_AES_LENGTHS_Msk<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(1UL<sp/>&lt;&lt;<sp/>CSK_CRYPTO_SET_AES_LENGTHS_Pos)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="66" refid="Driver__CRYPTO_8h_1aa6c0907ec74a85e9aac3e25248b2485e" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_CRYPTO_SET_AES_LENGTHS<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(1UL<sp/>&lt;&lt;<sp/>CSK_CRYPTO_SET_AES_LENGTHS_Pos)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="67"><highlight class="normal"></highlight></codeline>
+<codeline lineno="68"><highlight class="normal"></highlight><highlight class="comment">//<sp/>CMAC/CCM/GCM<sp/>MAC</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="69" refid="Driver__CRYPTO_8h_1ad605e17875804c469af15ce176f5ac72" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_CRYPTO_GET_AES_MAC_Pos<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>22</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="70" refid="Driver__CRYPTO_8h_1a1e35e83ca251aac30b95eb2bd9dd3d6d" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_CRYPTO_GET_AES_MAC_Msk<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(1UL<sp/>&lt;&lt;<sp/>CSK_CRYPTO_GET_AES_MAC_Pos)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="71" refid="Driver__CRYPTO_8h_1a3f7b7bb61bd3e5fc669ebfc8e180093c" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_CRYPTO_GET_AES_MAC<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(1UL<sp/>&lt;&lt;<sp/>CSK_CRYPTO_GET_AES_MAC_Pos)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="72"><highlight class="normal"></highlight></codeline>
+<codeline lineno="73"><highlight class="normal"></highlight><highlight class="comment">//<sp/>set<sp/>hash<sp/>mode</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="74" refid="Driver__CRYPTO_8h_1a5d448789dfa6efd905cba78a9700b585" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_CRYPTO_SET_HASH_MODE_Pos<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>23</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="75" refid="Driver__CRYPTO_8h_1a8a39e80b48c7842b27d4534ba166388d" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_CRYPTO_SET_HASH_MODE_Msk<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(1UL<sp/>&lt;&lt;<sp/>CSK_CRYPTO_SET_HASH_MODE_Pos)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="76" refid="Driver__CRYPTO_8h_1ab11fce0ca3384fb2e94485db7600e59e" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_CRYPTO_SET_HASH_MODE<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(1UL<sp/>&lt;&lt;<sp/>CSK_CRYPTO_SET_HASH_MODE_Pos)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="77"><highlight class="normal"></highlight><highlight class="comment">//<sp/>hash<sp/>mode</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="78" refid="Driver__CRYPTO_8h_1abea2f78482367d209a1d3ef2fdede05e" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_CRYPTO_HASH_SHA1<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(1UL)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="79" refid="Driver__CRYPTO_8h_1acbaa2321c943a4a5bf185cd34ff35364" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_CRYPTO_HASH_SHA224<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(2UL)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="80" refid="Driver__CRYPTO_8h_1a081dabd3919b4e4632baea24b02e7af8" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_CRYPTO_HASH_SHA256<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(3UL)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="81" refid="Driver__CRYPTO_8h_1a1c14ca920e590da2d10aef9166bee0a3" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_CRYPTO_HASH_SHA384<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(4UL)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="82" refid="Driver__CRYPTO_8h_1aada8e25bac4f546852babea8086a5ff1" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_CRYPTO_HASH_SHA512<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(5UL)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="83"><highlight class="normal"></highlight></codeline>
+<codeline lineno="84"><highlight class="normal"></highlight><highlight class="comment">//<sp/>only<sp/>valid<sp/>for<sp/>rsa<sp/>and<sp/>ecc</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="85" refid="Driver__CRYPTO_8h_1a4104bdb8e5e66449a0e97dc4f997cafb" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_CRYPTO_SET_LITTLE_ENDIAN_Pos<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>24</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="86" refid="Driver__CRYPTO_8h_1a4c49c58133ef65f4453d35440c138a0a" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_CRYPTO_SET_LITTLE_ENDIAN_Msk<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(1UL<sp/>&lt;&lt;<sp/>CSK_CRYPTO_SET_LITTLE_ENDIAN_Pos)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="87" refid="Driver__CRYPTO_8h_1a2b689e78af52b4a41f1f950f66cc3d5b" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_CRYPTO_SET_LITTLE_ENDIAN<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(1UL<sp/>&lt;&lt;<sp/>CSK_CRYPTO_SET_LITTLE_ENDIAN_Pos)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="88"><highlight class="normal"></highlight></codeline>
+<codeline lineno="89"><highlight class="normal"></highlight><highlight class="comment">//<sp/>set<sp/>rsa<sp/>mode</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="90" refid="Driver__CRYPTO_8h_1a0cde950af3d8b01e2054e5f52d882acd" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_CRYPTO_SET_RSA_MODE_Pos<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>25</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="91" refid="Driver__CRYPTO_8h_1ab8b2380300b6c73ddb7beff4425062c0" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_CRYPTO_SET_RSA_MODE_Msk<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(3UL<sp/>&lt;&lt;<sp/>CSK_CRYPTO_SET_RSA_MODE_Pos)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="92" refid="Driver__CRYPTO_8h_1a06a72f28621098c61d9f749dceed03aa" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_CRYPTO_SET_RSA_RSA1024<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(1UL<sp/>&lt;&lt;<sp/>CSK_CRYPTO_SET_RSA_MODE_Pos)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="93" refid="Driver__CRYPTO_8h_1a74872722e7c5984ae2ff64ae3f6fa99e" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_CRYPTO_SET_RSA_RSA2048<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(2UL<sp/>&lt;&lt;<sp/>CSK_CRYPTO_SET_RSA_MODE_Pos)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="94" refid="Driver__CRYPTO_8h_1a43ed6deaf3cccb778c352f525758f081" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_CRYPTO_SET_RSA_RSA4096<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(3UL<sp/>&lt;&lt;<sp/>CSK_CRYPTO_SET_RSA_MODE_Pos)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="95"><highlight class="normal"></highlight></codeline>
+<codeline lineno="96"><highlight class="normal"></highlight><highlight class="comment">//<sp/>set<sp/>rsa<sp/>padding<sp/>mode</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="97" refid="Driver__CRYPTO_8h_1a31f0acf77276c5426926cf37c6aa2613" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_CRYPTO_SET_RSA_PADDING_MODE_Pos<sp/><sp/><sp/><sp/><sp/><sp/><sp/>27</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="98" refid="Driver__CRYPTO_8h_1af2f6372f411e08518ab36ed0d043f742" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_CRYPTO_SET_RSA_PADDING_MODE_Msk<sp/><sp/><sp/><sp/><sp/><sp/><sp/>(1UL<sp/>&lt;&lt;<sp/>CSK_CRYPTO_SET_RSA_PADDING_MODE_Pos)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="99" refid="Driver__CRYPTO_8h_1adcac31ef6d4fc520e208192e92afbac4" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_CRYPTO_SET_RSA_PADDING_MODE<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(1UL<sp/>&lt;&lt;<sp/>CSK_CRYPTO_SET_RSA_PADDING_MODE_Pos)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="100"><highlight class="normal"></highlight><highlight class="comment">//<sp/>rsa<sp/>padding<sp/>mode</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="101" refid="Driver__CRYPTO_8h_1ac031ff78c7bf9846d1077520788e920c" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_CRYPTO_RSA_PADDING_NONE<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="102" refid="Driver__CRYPTO_8h_1a078dfae4589cf1a6d28620e6387cb649" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_CRYPTO_RSA_PADDING_PKCS1<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(1)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="103" refid="Driver__CRYPTO_8h_1a6195dca3a3fef73c414181a59a2c3838" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_CRYPTO_RSA_PADDING_PSS<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(2)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="104" refid="Driver__CRYPTO_8h_1adfc1e7e6369ed9a6f2c73a66ab74af7d" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_CRYPTO_RSA_PADDING_X931<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(3)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="105" refid="Driver__CRYPTO_8h_1ad89f30d0a4e2a6364721afcf3e8bd5f3" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_CRYPTO_RSA_PADDING_OAEP<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(4)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="106"><highlight class="normal"></highlight><highlight class="comment">//<sp/>rsa<sp/>oaep<sp/>label</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="107" refid="Driver__CRYPTO_8h_1ad37e9367fdaad42da430bb81dcca005f" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_CRYPTO_SET_RSA_PADDING_LABEL_Pos<sp/><sp/><sp/><sp/><sp/><sp/>28</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="108" refid="Driver__CRYPTO_8h_1aebc20658e6a41ed3dedeeec28765cce0" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_CRYPTO_SET_RSA_PADDING_LABEL_Msk<sp/><sp/><sp/><sp/><sp/><sp/>(1UL<sp/>&lt;&lt;<sp/>CSK_CRYPTO_SET_RSA_PADDING_LABEL_Pos)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="109" refid="Driver__CRYPTO_8h_1a2b72265f6594032a0ea999879cb94204" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_CRYPTO_SET_RSA_PADDING_LABEL<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(1UL<sp/>&lt;&lt;<sp/>CSK_CRYPTO_SET_RSA_PADDING_LABEL_Pos)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="110"><highlight class="normal"></highlight></codeline>
+<codeline lineno="111"><highlight class="normal"></highlight><highlight class="comment">//<sp/>select<sp/>ecc<sp/>curve</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="112" refid="Driver__CRYPTO_8h_1a7034750232458932f2eb87fbd9aaa4e3" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_CRYPTO_SET_ECC_CURVE_Pos<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>29</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="113" refid="Driver__CRYPTO_8h_1a26eaa03f6749925fed781e65f3ed4e3c" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_CRYPTO_SET_ECC_CURVE_Msk<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(1UL<sp/>&lt;&lt;<sp/>CSK_CRYPTO_SET_ECC_CURVE_Pos)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="114" refid="Driver__CRYPTO_8h_1a5b52a617286f6613391f9cc881a04964" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_CRYPTO_SET_ECC_CURVE<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(1UL<sp/>&lt;&lt;<sp/>CSK_CRYPTO_SET_ECC_CURVE_Pos)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="115"><highlight class="normal"></highlight></codeline>
+<codeline lineno="116"><highlight class="normal"></highlight><highlight class="comment">//<sp/>set<sp/>Michael<sp/>MIC<sp/>Key</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="117" refid="Driver__CRYPTO_8h_1a3bd559aa2876cd7c400dd8838e9fd893" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_CRYPTO_SET_MIC_KEY_Pos<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>30</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="118" refid="Driver__CRYPTO_8h_1aede2992065066fba6e481e991e3fb1f9" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_CRYPTO_SET_MIC_KEY_Msk<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(1UL<sp/>&lt;&lt;<sp/>CSK_CRYPTO_SET_MIC_KEY_Pos)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="119" refid="Driver__CRYPTO_8h_1a9ebdd8eb5f6caece09df743b16ced888" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_CRYPTO_SET_MIC_KEY<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(1UL<sp/>&lt;&lt;<sp/>CSK_CRYPTO_SET_MIC_KEY_Pos)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="120"><highlight class="normal"></highlight></codeline>
+<codeline lineno="121"><highlight class="normal"></highlight></codeline>
+<codeline lineno="122"><highlight class="normal"></highlight><highlight class="comment">//<sp/>the<sp/>IP<sp/>Checksum<sp/>HW<sp/>module<sp/>can<sp/>use<sp/>simultaneous<sp/>with<sp/>other<sp/>module</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="123"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">enum</highlight><highlight class="normal"><sp/>_CRYPTO_HW_</highlight></codeline>
+<codeline lineno="124"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="125" refid="Driver__CRYPTO_8h_1a1e9dd657a5af76d23e4bea9c36730073" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__CRYPTO_8h_1a1e9dd657a5af76d23e4bea9c36730073" kindref="member">CSK_CRYPTO_HW_IP_CHECKSUM</ref><sp/>=<sp/>(1UL<sp/>&lt;&lt;<sp/>0),</highlight></codeline>
+<codeline lineno="126" refid="Driver__CRYPTO_8h_1ae73cee2a6ec68ecb25045fde919d20ec" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__CRYPTO_8h_1ae73cee2a6ec68ecb25045fde919d20ec" kindref="member">CSK_CRYPTO_HW_AES_SHA</ref><sp/><sp/><sp/><sp/><sp/>=<sp/>(1UL<sp/>&lt;&lt;<sp/>1),</highlight></codeline>
+<codeline lineno="127" refid="Driver__CRYPTO_8h_1a1fe6fc31cc8b22a04545d553d4b5bf69" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__CRYPTO_8h_1a1fe6fc31cc8b22a04545d553d4b5bf69" kindref="member">CSK_CRYPTO_HW_ECC_RSA</ref><sp/><sp/><sp/><sp/><sp/>=<sp/>(1UL<sp/>&lt;&lt;<sp/>2),</highlight></codeline>
+<codeline lineno="128" refid="Driver__CRYPTO_8h_1a6965fbb9f78e4a3d35904e217afa6dbe" refkind="member"><highlight class="normal">}<sp/><ref refid="Driver__CRYPTO_8h_1a6965fbb9f78e4a3d35904e217afa6dbe" kindref="member">CRYPTO_HW_MODULE</ref>;</highlight></codeline>
+<codeline lineno="129"><highlight class="normal"></highlight></codeline>
+<codeline lineno="130"><highlight class="normal"></highlight></codeline>
+<codeline lineno="131"><highlight class="normal"></highlight><highlight class="comment">/******<sp/>CRYPTO<sp/>Event<sp/>*****/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="132"><highlight class="normal"></highlight><highlight class="comment">//<sp/>wait<sp/>current<sp/>crypto<sp/>HW<sp/>finished</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="133" refid="Driver__CRYPTO_8h_1adc44cfc5b961ea0ee015caa50465b315" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_CRYPTO_EVENT_WAIT_DONE<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(1UL<sp/>&lt;&lt;<sp/>0)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="134"><highlight class="normal"></highlight><highlight class="comment">//<sp/>callback<sp/>event<sp/>after<sp/>crypto<sp/>HW<sp/>done</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="135" refid="Driver__CRYPTO_8h_1a26e11a64b5ddd67b3da7cdb1f6ab6b68" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_CRYPTO_EVENT_DONE<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(1UL<sp/>&lt;&lt;<sp/>1)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="136"><highlight class="normal"></highlight><highlight class="comment">//<sp/>wait<sp/>if<sp/>crypto<sp/>HW<sp/>busy</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="137" refid="Driver__CRYPTO_8h_1a377b4d8220557b3ab9e5384ee2356957" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_CRYPTO_EVENT_WAIT_BUSY<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(1UL<sp/>&lt;&lt;<sp/>2)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="138"><highlight class="normal"></highlight><highlight class="comment">//<sp/>callback<sp/>event<sp/>after<sp/>crypto<sp/>procedure<sp/>finished</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="139" refid="Driver__CRYPTO_8h_1acab0aa7f034f032b5f3e0202a2c3a281" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_CRYPTO_EVENT_FINISHED<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(1UL<sp/>&lt;&lt;<sp/>3)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="140"><highlight class="normal"></highlight></codeline>
+<codeline lineno="141"><highlight class="normal"></highlight><highlight class="comment">//<sp/>If<sp/>this<sp/>happens,<sp/>a<sp/>new<sp/>start<sp/>of<sp/>crypto<sp/>peripheral<sp/>is<sp/>needed.</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="142" refid="Driver__CRYPTO_8h_1a599eba73706d60ce09dc30593d8b127d" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_CRYPTO_ERROR_HARDWARE<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(-8)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="143"><highlight class="normal"></highlight><highlight class="comment">//<sp/>if<sp/>verify<sp/>fail,<sp/>return<sp/>this<sp/>value</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="144" refid="Driver__CRYPTO_8h_1ad84fa2eb243992bea445f789b3ae3e25" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_CRYPTO_ERROR_VERIFY<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(-9)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="145"><highlight class="normal"></highlight></codeline>
+<codeline lineno="146" refid="Driver__CRYPTO_8h_1a21d9187692e5a5534972c32fe09d2f37" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/>int32_t<sp/>(*<ref refid="Driver__CRYPTO_8h_1a21d9187692e5a5534972c32fe09d2f37" kindref="member">CSK_CRYPTO_SignalEvent_t</ref>)<sp/>(uint32_t<sp/>event,<sp/>int32_t<sp/><ref refid="lis__ocr_8c_1a179b70ad0fead86555368dc8edf9469e" kindref="member">result</ref>,<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/>workspace);</highlight></codeline>
+<codeline lineno="147"><highlight class="normal"></highlight><highlight class="comment">//<sp/>common<sp/>functions</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="148"><highlight class="normal"><ref refid="Driver__Common_8h_1a5bb0cc88f57371dda97b753ecd447a99" kindref="member">CSK_DRIVER_VERSION</ref></highlight></codeline>
+<codeline lineno="149"><highlight class="normal"><ref refid="Driver__CRYPTO_8h_1a8cbb49f1e78ff663cbb9180403750901" kindref="member">CRYPTO_GetVersion</ref><sp/>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="150"><highlight class="normal"></highlight></codeline>
+<codeline lineno="151"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/><ref refid="Driver__CRYPTO_8h_1af9c588f3c81fe47c73475fb195f4c604" kindref="member">CRYPTO0</ref>();</highlight></codeline>
+<codeline lineno="152"><highlight class="normal"></highlight></codeline>
+<codeline lineno="153"><highlight class="normal"></highlight><highlight class="comment">//<sp/>this<sp/>function<sp/>should<sp/>only<sp/>be<sp/>called<sp/>once<sp/>in<sp/>one<sp/>CPU</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="154"><highlight class="normal">int32_t</highlight></codeline>
+<codeline lineno="155"><highlight class="normal"><ref refid="Driver__CRYPTO_8h_1a964a6d729e60e5fef906fe07c83ed36d" kindref="member">CRYPTO_Initialize</ref><sp/>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*res,<sp/><ref refid="Driver__CRYPTO_8h_1a21d9187692e5a5534972c32fe09d2f37" kindref="member">CSK_CRYPTO_SignalEvent_t</ref><sp/>cb_event,<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/>workspace);</highlight></codeline>
+<codeline lineno="156"><highlight class="normal"></highlight></codeline>
+<codeline lineno="157"><highlight class="normal">int32_t</highlight></codeline>
+<codeline lineno="158"><highlight class="normal"><ref refid="Driver__CRYPTO_8h_1a6e6c3f3e5f79ff89b976e8b183331177" kindref="member">CRYPTO_Uninitialize</ref><sp/>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*res);</highlight></codeline>
+<codeline lineno="159"><highlight class="normal"></highlight></codeline>
+<codeline lineno="160"><highlight class="normal">int32_t</highlight></codeline>
+<codeline lineno="161"><highlight class="normal"><ref refid="Driver__CRYPTO_8h_1a141638591906dbd814732e45d4f5cb7b" kindref="member">CRYPTO_PowerControl</ref><sp/>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/>res,<sp/><ref refid="Driver__CRYPTO_8h_1a6965fbb9f78e4a3d35904e217afa6dbe" kindref="member">CRYPTO_HW_MODULE</ref><sp/>module,<sp/><ref refid="Driver__Common_8h_1acbec325fbdaf2e9c14bb4ddcef23d224" kindref="member">CSK_POWER_STATE</ref><sp/>state);</highlight></codeline>
+<codeline lineno="162"><highlight class="normal"></highlight></codeline>
+<codeline lineno="163"><highlight class="normal">int32_t</highlight></codeline>
+<codeline lineno="164"><highlight class="normal"><ref refid="Driver__CRYPTO_8h_1a7fc33f23e6f9158894d49eca1f0cfa74" kindref="member">CRYPTO_Control</ref><sp/>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/>res,<sp/>uint32_t<sp/>control,<sp/>uint32_t<sp/>arg0);</highlight></codeline>
+<codeline lineno="165"><highlight class="normal"></highlight></codeline>
+<codeline lineno="166"><highlight class="normal">int32_t</highlight></codeline>
+<codeline lineno="167"><highlight class="normal"><ref refid="Driver__CRYPTO_8h_1a413e4736ae28d3e93a22a726e2388ca9" kindref="member">CRYPTO_SWAP_Bytes</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*res,<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>uint32_t<sp/>*data,<sp/>uint32_t<sp/><ref refid="crypto__rsa_8c_1ab2b3adeb2a67e656ff030b56727fd0ac" kindref="member">length</ref>,<sp/>uint32_t<sp/>*out);</highlight></codeline>
+<codeline lineno="168"><highlight class="normal"></highlight></codeline>
+<codeline lineno="169"><highlight class="normal"></highlight><highlight class="comment">//<sp/>aes<sp/>functions</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="170"><highlight class="normal">int32_t</highlight></codeline>
+<codeline lineno="171"><highlight class="normal"><ref refid="Driver__CRYPTO_8h_1aa085b229f1b7467c3cd56cf36ced0a74" kindref="member">CRYPTO_AES_Encrypt</ref><sp/>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/>res,<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>uint32_t<sp/>*<sp/>p_source,</highlight></codeline>
+<codeline lineno="172"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>uint32_t<sp/>num_bytes,<sp/>uint32_t<sp/>*<sp/>p_dest);</highlight></codeline>
+<codeline lineno="173"><highlight class="normal"></highlight></codeline>
+<codeline lineno="174"><highlight class="normal">int32_t</highlight></codeline>
+<codeline lineno="175"><highlight class="normal"><ref refid="Driver__CRYPTO_8h_1a9b2df0bd752bb1f1133bc0b6999777d7" kindref="member">CRYPTO_AES_Decrypt</ref><sp/>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/>res,<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>uint32_t<sp/>*<sp/>p_source,</highlight></codeline>
+<codeline lineno="176"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>uint32_t<sp/>num_bytes,<sp/>uint32_t<sp/>*<sp/>p_dest);</highlight></codeline>
+<codeline lineno="177"><highlight class="normal"></highlight></codeline>
+<codeline lineno="178"><highlight class="normal">int32_t</highlight></codeline>
+<codeline lineno="179"><highlight class="normal"><ref refid="Driver__CRYPTO_8h_1ae62eb18c4f700a3a38264707a6800386" kindref="member">CRYPTO_ECB_Encrypt</ref><sp/>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/>res,<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>uint32_t<sp/>*<sp/>p_source,</highlight></codeline>
+<codeline lineno="180"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>uint32_t<sp/>num_bytes,<sp/>uint32_t<sp/>*<sp/>p_dest);</highlight></codeline>
+<codeline lineno="181"><highlight class="normal"></highlight></codeline>
+<codeline lineno="182"><highlight class="normal">int32_t</highlight></codeline>
+<codeline lineno="183"><highlight class="normal"><ref refid="Driver__CRYPTO_8h_1aafc983a2e1559d5c0ab1972d1572ad24" kindref="member">CRYPTO_ECB_Decrypt</ref><sp/>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/>res,<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>uint32_t<sp/>*<sp/>p_source,</highlight></codeline>
+<codeline lineno="184"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>uint32_t<sp/>num_bytes,<sp/>uint32_t<sp/>*<sp/>p_dest);</highlight></codeline>
+<codeline lineno="185"><highlight class="normal"></highlight></codeline>
+<codeline lineno="186"><highlight class="normal">int32_t</highlight></codeline>
+<codeline lineno="187"><highlight class="normal"><ref refid="Driver__CRYPTO_8h_1aec8f35b75cdbcaa3e75ee23eafee711e" kindref="member">CRYPTO_CBC_Encrypt</ref><sp/>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/>res,<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>uint32_t<sp/>*<sp/>p_source,</highlight></codeline>
+<codeline lineno="188"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>uint32_t<sp/>num_bytes,<sp/>uint32_t<sp/>*<sp/>p_dest);</highlight></codeline>
+<codeline lineno="189"><highlight class="normal"></highlight></codeline>
+<codeline lineno="190"><highlight class="normal">int32_t</highlight></codeline>
+<codeline lineno="191"><highlight class="normal"><ref refid="Driver__CRYPTO_8h_1a875594b87768e9450da3c7212cc762ef" kindref="member">CRYPTO_CBC_Decrypt</ref><sp/>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/>res,<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>uint32_t<sp/>*<sp/>p_source,</highlight></codeline>
+<codeline lineno="192"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>uint32_t<sp/>num_bytes,<sp/>uint32_t<sp/>*<sp/>p_dest);</highlight></codeline>
+<codeline lineno="193"><highlight class="normal"></highlight></codeline>
+<codeline lineno="194"><highlight class="normal"></highlight><highlight class="comment">//<sp/>hash<sp/>functions,<sp/>p_result<sp/>only<sp/>valid<sp/>for<sp/>last<sp/>part,<sp/>else<sp/>set<sp/>to<sp/>NULL</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="195"><highlight class="normal">int32_t</highlight></codeline>
+<codeline lineno="196"><highlight class="normal"><ref refid="Driver__CRYPTO_8h_1a5a96d4a12621bc0e1d0ebd17572a95c1" kindref="member">CRYPTO_Hash</ref><sp/>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/>res,<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>uint32_t<sp/>*<sp/>p_source,</highlight></codeline>
+<codeline lineno="197"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>uint32_t<sp/>num_bytes,<sp/>uint32_t<sp/>*<sp/>p_result,<sp/>uint32_t<sp/>update);</highlight></codeline>
+<codeline lineno="198"><highlight class="normal"></highlight></codeline>
+<codeline lineno="199" refid="Driver__CRYPTO_8h_1a2076ade3f469700878449f165dd767fe" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CRYPTO_Hash_Update(res,<sp/>src,<sp/>num)<sp/><sp/><sp/><sp/><sp/><sp/>\</highlight></codeline>
+<codeline lineno="200"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>CRYPTO_Hash(res,<sp/>src,<sp/>num,<sp/>NULL,<sp/>1)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="201" refid="Driver__CRYPTO_8h_1a7fc060a6977aaf6eeae72c9b46179c15" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CRYPTO_Hash_Final(res,<sp/>result)<sp/><sp/><sp/><sp/><sp/><sp/>\</highlight></codeline>
+<codeline lineno="202"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>CRYPTO_Hash(res,<sp/>NULL,<sp/>0,<sp/>result,<sp/>1)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="203"><highlight class="normal"></highlight></codeline>
+<codeline lineno="204"><highlight class="normal"></highlight><highlight class="comment">//<sp/>hmac<sp/>functions,<sp/>call<sp/>CRYPTO_Hash<sp/>for<sp/>more<sp/>data</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="205"><highlight class="normal">int32_t</highlight></codeline>
+<codeline lineno="206"><highlight class="normal"><ref refid="Driver__CRYPTO_8h_1a1d7c594e3c1b65b917d84a61f94d3358" kindref="member">CRYPTO_HMAC</ref><sp/>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/>res,<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>uint32_t<sp/>*<sp/>p_source,<sp/>uint32_t<sp/>num_bytes,</highlight></codeline>
+<codeline lineno="207"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>uint32_t<sp/>*<sp/>key,<sp/>uint32_t<sp/>key_bytes,<sp/>uint32_t<sp/>*<sp/>p_result);</highlight></codeline>
+<codeline lineno="208"><highlight class="normal"></highlight></codeline>
+<codeline lineno="209" refid="Driver__CRYPTO_8h_1aa5a01da325af8fe51bf0321b4c796cc1" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CRYPTO_HMAC_Update(res,<sp/>src,<sp/>num)<sp/><sp/><sp/><sp/><sp/><sp/>\</highlight></codeline>
+<codeline lineno="210"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>CRYPTO_Hash(res,<sp/>src,<sp/>num,<sp/>NULL,<sp/>1)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="211" refid="Driver__CRYPTO_8h_1ab131edc8ae768b0cbcf51401c7767f91" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CRYPTO_HMAC_Final(res,<sp/>result)<sp/><sp/><sp/><sp/><sp/><sp/>\</highlight></codeline>
+<codeline lineno="212"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>CRYPTO_Hash(res,<sp/>NULL,<sp/>0,<sp/>result,<sp/>1)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="213"><highlight class="normal"></highlight></codeline>
+<codeline lineno="214"><highlight class="normal">int32_t</highlight></codeline>
+<codeline lineno="215"><highlight class="normal"><ref refid="Driver__CRYPTO_8h_1ad2d53bf5440a9a42181fde8b397cce17" kindref="member">CRYPTO_Get_Hash</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/>res,<sp/>uint32_t<sp/>*<sp/>p_result);</highlight></codeline>
+<codeline lineno="216"><highlight class="normal"></highlight></codeline>
+<codeline lineno="217"><highlight class="normal"></highlight><highlight class="comment">//<sp/>ecc<sp/>functions</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="218"><highlight class="normal"></highlight><highlight class="comment">//<sp/>calculate<sp/>r<sp/>=<sp/>a<sp/>op<sp/>b<sp/>mode<sp/>n</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="219" refid="Driver__CRYPTO_8h_1a35bb6dc8eda391f06dbe973b887fe623" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">enum</highlight><highlight class="normal"><sp/><ref refid="Driver__CRYPTO_8h_1a35bb6dc8eda391f06dbe973b887fe623" kindref="member">crypto_mode_operate</ref><sp/>{</highlight></codeline>
+<codeline lineno="220" refid="Driver__CRYPTO_8h_1a35bb6dc8eda391f06dbe973b887fe623abb5e1b36566052574501847652262018" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__CRYPTO_8h_1a35bb6dc8eda391f06dbe973b887fe623a9c69d90e127c613b421919ec5fd43743" kindref="member">CRYPTO_MOD_MULT</ref><sp/>=<sp/>1,<sp/><ref refid="Driver__CRYPTO_8h_1a35bb6dc8eda391f06dbe973b887fe623abb5e1b36566052574501847652262018" kindref="member">CRYPTO_MOD_ADD</ref><sp/>=<sp/>2,<sp/><ref refid="Driver__CRYPTO_8h_1a35bb6dc8eda391f06dbe973b887fe623acfea6dd2eb724a809e3c1420e9380442" kindref="member">CRYPTO_MOD_SUB</ref><sp/>=<sp/>3,<sp/><ref refid="Driver__CRYPTO_8h_1a35bb6dc8eda391f06dbe973b887fe623af5aa3ad2b294e1163be0daf6fb00dcfd" kindref="member">CRYPTO_MOD_DIV</ref><sp/>=<sp/>4,<sp/><ref refid="Driver__CRYPTO_8h_1a35bb6dc8eda391f06dbe973b887fe623a6c39c953fbb9749f5be9dd3a9859c091" kindref="member">CRYPTO_MOD_INV</ref><sp/>=<sp/>5,<sp/><ref refid="Driver__CRYPTO_8h_1a35bb6dc8eda391f06dbe973b887fe623aa425d7bdebb6266e970406be31f89091" kindref="member">CRYPTO_MOD_MOD</ref><sp/>=<sp/>6,<sp/><ref refid="Driver__CRYPTO_8h_1a35bb6dc8eda391f06dbe973b887fe623ae5a64b0203cba3f34c65e33170bb10f9" kindref="member">CRYPTO_MOD_EXP</ref><sp/>=<sp/>7</highlight></codeline>
+<codeline lineno="221" refid="Driver__CRYPTO_8h_1a35bb6dc8eda391f06dbe973b887fe623ae5a64b0203cba3f34c65e33170bb10f9" refkind="member"><highlight class="normal">};</highlight></codeline>
+<codeline lineno="222"><highlight class="normal">int32_t</highlight></codeline>
+<codeline lineno="223"><highlight class="normal"><ref refid="Driver__CRYPTO_8h_1a87fbfc69a6dbb912622c449dbccdd3ee" kindref="member">CRYPTO_Mod_Operate</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*res,<sp/>uint8_t<sp/>op,<sp/>uint8_t<sp/>num_bytes,<sp/>uint32_t<sp/>*<ref refid="lsf__client_2fifo_2fifo_8h_1ade62eff4482550b006f92dcf0966a747" kindref="member">r</ref>,<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>uint32_t<sp/>*a,<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>uint32_t<sp/>*b,<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>uint32_t<sp/>*n);</highlight></codeline>
+<codeline lineno="224"><highlight class="normal"></highlight></codeline>
+<codeline lineno="225"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal">_CRYPTO_ECC_CURVE<sp/>{</highlight></codeline>
+<codeline lineno="226"><highlight class="normal"><sp/><sp/><sp/><sp/>uint16_t<sp/>param_len;</highlight></codeline>
+<codeline lineno="227"><highlight class="normal"><sp/><sp/><sp/><sp/>uint16_t<sp/>cofactor;</highlight></codeline>
+<codeline lineno="228"><highlight class="normal"><sp/><sp/><sp/><sp/>uint16_t<sp/>param_flag;<sp/></highlight><highlight class="comment">//<sp/>1<sp/>for<sp/>data<sp/>with<sp/>p&apos;,<sp/>r^2;<sp/>0<sp/>for<sp/>only<sp/>curve<sp/>data</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="229"><highlight class="normal"><sp/><sp/><sp/><sp/>uint16_t<sp/>resvered;</highlight></codeline>
+<codeline lineno="230"><highlight class="normal"><sp/><sp/><sp/><sp/>uint8_t<sp/><ref refid="structparam" kindref="compound">param</ref>[];<sp/></highlight><highlight class="comment">//<sp/>total<sp/>param<sp/>buffer<sp/>length<sp/>=<sp/>param_len<sp/>*<sp/>8</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="231" refid="Driver__CRYPTO_8h_1a84214dd00a1603b929e14cc5596b162f" refkind="member"><highlight class="normal">}<sp/><ref refid="Driver__CRYPTO_8h_1a84214dd00a1603b929e14cc5596b162f" kindref="member">CRYPTO_ECC_CURVE</ref>;</highlight></codeline>
+<codeline lineno="232"><highlight class="normal"></highlight></codeline>
+<codeline lineno="233"><highlight class="normal"></highlight><highlight class="comment">//<sp/>NIST<sp/>prime<sp/>curve</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="234"><highlight class="normal"></highlight><highlight class="keyword">extern</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/><ref refid="Driver__CRYPTO_8h_1a84214dd00a1603b929e14cc5596b162f" kindref="member">CRYPTO_ECC_CURVE</ref><sp/><ref refid="Driver__CRYPTO_8h_1a5e22983b354091878ddcc1647ec54109" kindref="member">CRYPTO_ECC_CURVE_P192</ref>;</highlight></codeline>
+<codeline lineno="235"><highlight class="normal"></highlight><highlight class="keyword">extern</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/><ref refid="Driver__CRYPTO_8h_1a84214dd00a1603b929e14cc5596b162f" kindref="member">CRYPTO_ECC_CURVE</ref><sp/><ref refid="Driver__CRYPTO_8h_1ae2cabf7df9e1e2f4d1af25abf742b8ed" kindref="member">CRYPTO_ECC_CURVE_P224</ref>;</highlight></codeline>
+<codeline lineno="236"><highlight class="normal"></highlight><highlight class="keyword">extern</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/><ref refid="Driver__CRYPTO_8h_1a84214dd00a1603b929e14cc5596b162f" kindref="member">CRYPTO_ECC_CURVE</ref><sp/><ref refid="Driver__CRYPTO_8h_1a50916a225d96878f285e1f2169d01611" kindref="member">CRYPTO_ECC_CURVE_P256</ref>;</highlight></codeline>
+<codeline lineno="237"><highlight class="normal"></highlight><highlight class="keyword">extern</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/><ref refid="Driver__CRYPTO_8h_1a84214dd00a1603b929e14cc5596b162f" kindref="member">CRYPTO_ECC_CURVE</ref><sp/><ref refid="Driver__CRYPTO_8h_1a316790f96153f7c35f05b6959862d81f" kindref="member">CRYPTO_ECC_CURVE_P384</ref>;</highlight></codeline>
+<codeline lineno="238"><highlight class="normal"></highlight><highlight class="comment">//<sp/>brain<sp/>pool<sp/>curve</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="239"><highlight class="normal"></highlight><highlight class="keyword">extern</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/><ref refid="Driver__CRYPTO_8h_1a84214dd00a1603b929e14cc5596b162f" kindref="member">CRYPTO_ECC_CURVE</ref><sp/><ref refid="Driver__CRYPTO_8h_1a1b83ec218c2765fa46fcdb3de85d8eed" kindref="member">CRYPTO_ECC_CURVE_BP512R1</ref>;</highlight></codeline>
+<codeline lineno="240"><highlight class="normal"></highlight><highlight class="keyword">extern</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/><ref refid="Driver__CRYPTO_8h_1a84214dd00a1603b929e14cc5596b162f" kindref="member">CRYPTO_ECC_CURVE</ref><sp/><ref refid="Driver__CRYPTO_8h_1a0f61fce05e3dc00dba06ce5700e3ffd3" kindref="member">CRYPTO_ECC_CURVE_BP512T1</ref>;</highlight></codeline>
+<codeline lineno="241"><highlight class="normal"></highlight><highlight class="comment">//<sp/>guomi<sp/>SM2<sp/>p256</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="242"><highlight class="normal"></highlight><highlight class="keyword">extern</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/><ref refid="Driver__CRYPTO_8h_1a84214dd00a1603b929e14cc5596b162f" kindref="member">CRYPTO_ECC_CURVE</ref><sp/><ref refid="Driver__CRYPTO_8h_1a06b86ef63f0368edf6c5bad9a02ca795" kindref="member">CRYPTO_ECC_CURVE_SM2P256</ref>;</highlight></codeline>
+<codeline lineno="243"><highlight class="normal"></highlight></codeline>
+<codeline lineno="244"><highlight class="normal">int32_t</highlight></codeline>
+<codeline lineno="245"><highlight class="normal"><ref refid="Driver__CRYPTO_8h_1a98534ee318e0b1baaf0d87a315414438" kindref="member">CRYPTO_ECC_Build_Curve</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*res,<sp/><ref refid="Driver__CRYPTO_8h_1a84214dd00a1603b929e14cc5596b162f" kindref="member">CRYPTO_ECC_CURVE</ref><sp/>*curve);</highlight></codeline>
+<codeline lineno="246"><highlight class="normal"></highlight></codeline>
+<codeline lineno="247"><highlight class="normal">int32_t</highlight></codeline>
+<codeline lineno="248"><highlight class="normal"><ref refid="Driver__CRYPTO_8h_1a6aef05a8a0b6b905dc02b2c9a3fecf5b" kindref="member">CRYPTO_ECC_Generate_Key</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*res,<sp/>uint32_t<sp/>seed,<sp/>uint32_t<sp/>*priv_key,<sp/>uint32_t<sp/>*public_key);</highlight></codeline>
+<codeline lineno="249"><highlight class="normal"></highlight></codeline>
+<codeline lineno="250"><highlight class="normal">int32_t</highlight></codeline>
+<codeline lineno="251"><highlight class="normal"><ref refid="Driver__CRYPTO_8h_1a45cc090e44d1b0b6d1f6adf45a75b11a" kindref="member">CRYPTO_ECC_Verify_Key</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*res,<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>uint32_t<sp/>*point);</highlight></codeline>
+<codeline lineno="252"><highlight class="normal"></highlight></codeline>
+<codeline lineno="253"><highlight class="normal"></highlight><highlight class="comment">//<sp/>calculate<sp/>result<sp/>=<sp/>P<sp/>*<sp/>k,<sp/>if<sp/>P<sp/>==<sp/>NULL,<sp/>use<sp/>G<sp/>*<sp/>k,<sp/>if<sp/>k<sp/>==<sp/>NULL,<sp/>use<sp/>efuse<sp/>ecc<sp/>key</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="254"><highlight class="normal">int32_t</highlight></codeline>
+<codeline lineno="255"><highlight class="normal"><ref refid="Driver__CRYPTO_8h_1aff56bcfd2d66c737e05453cd582633f4" kindref="member">CRYPTO_ECC_Multiply</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*res,<sp/>uint32_t<sp/>*<ref refid="lis__ocr_8c_1a179b70ad0fead86555368dc8edf9469e" kindref="member">result</ref>,<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>uint32_t<sp/>*p,<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>uint32_t<sp/>*k);</highlight></codeline>
+<codeline lineno="256"><highlight class="normal"></highlight></codeline>
+<codeline lineno="257"><highlight class="normal"></highlight><highlight class="comment">//<sp/>calculate<sp/>result<sp/>=<sp/>P1<sp/>+<sp/>P2</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="258"><highlight class="normal">int32_t</highlight></codeline>
+<codeline lineno="259"><highlight class="normal"><ref refid="Driver__CRYPTO_8h_1a2477094a1cfc51ad467e5273ca846c03" kindref="member">CRYPTO_ECC_Add</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*res,<sp/>uint32_t<sp/>*<ref refid="lis__ocr_8c_1a179b70ad0fead86555368dc8edf9469e" kindref="member">result</ref>,<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>uint32_t<sp/>*p1,<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>uint32_t<sp/>*p2);</highlight></codeline>
+<codeline lineno="260"><highlight class="normal"></highlight></codeline>
+<codeline lineno="261"><highlight class="normal">int32_t</highlight></codeline>
+<codeline lineno="262"><highlight class="normal"><ref refid="Driver__CRYPTO_8h_1a3314234f81aac05f577e26be35f1e3cf" kindref="member">CRYPTO_ECSDA_Verify_Signature</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*res,<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>uint32_t<sp/>*hash,<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>uint32_t<sp/>*pub_key,<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>uint32_t<sp/>*sign);</highlight></codeline>
+<codeline lineno="263"><highlight class="normal"></highlight></codeline>
+<codeline lineno="264"><highlight class="normal">int32_t</highlight></codeline>
+<codeline lineno="265"><highlight class="normal"><ref refid="Driver__CRYPTO_8h_1a8b164d229fcd2a18eb89dfec0b1112c7" kindref="member">CRYPTO_Verify_Flash_Signature</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*res,<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*flash_zone,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>sign_mode);</highlight></codeline>
+<codeline lineno="266"><highlight class="normal"></highlight></codeline>
+<codeline lineno="267"><highlight class="normal"></highlight><highlight class="comment">//<sp/>RSA<sp/>functions</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="268"><highlight class="normal"></highlight><highlight class="comment">//<sp/>dest=source^public_key<sp/>mode<sp/>n</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="269"><highlight class="normal">int32_t</highlight></codeline>
+<codeline lineno="270"><highlight class="normal"><ref refid="Driver__CRYPTO_8h_1a29860b01cb0f6e2f282303f95da3b5b3" kindref="member">CRYPTO_RSA_Encrypt</ref><sp/>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/>res,<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>uint32_t<sp/>*<sp/>p_source,<sp/>uint32_t<sp/>num_bytes,</highlight></codeline>
+<codeline lineno="271"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>uint32_t<sp/>*<sp/>p_dest,<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>uint32_t<sp/>*n,<sp/>uint32_t<sp/>public_key);</highlight></codeline>
+<codeline lineno="272"><highlight class="normal"></highlight></codeline>
+<codeline lineno="273"><highlight class="normal"></highlight><highlight class="comment">//<sp/>dest=source^priv_key<sp/>mode<sp/>n</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="274"><highlight class="normal">int32_t</highlight></codeline>
+<codeline lineno="275"><highlight class="normal"><ref refid="Driver__CRYPTO_8h_1a3f3b06a51d0b18a52e7ad8e4cdeb4ecd" kindref="member">CRYPTO_RSA_Decrypt</ref><sp/>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/>res,<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>uint32_t<sp/>*<sp/>p_source,<sp/>uint32_t<sp/>num_bytes,</highlight></codeline>
+<codeline lineno="276"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>uint32_t<sp/>*<sp/>p_dest,<sp/>uint32_t<sp/>*out_bytes,<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>uint32_t<sp/>*n,<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>uint32_t<sp/>*priv_key);</highlight></codeline>
+<codeline lineno="277"><highlight class="normal"></highlight></codeline>
+<codeline lineno="278"><highlight class="normal"></highlight><highlight class="comment">//<sp/>sign=hash^priv_key<sp/>mode<sp/>n</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="279"><highlight class="normal">int32_t</highlight></codeline>
+<codeline lineno="280"><highlight class="normal"><ref refid="Driver__CRYPTO_8h_1a66aef96129847fb44233514f2153e5bc" kindref="member">CRYPTO_RSA_Sign_Signature</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*res,<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>uint32_t<sp/>*hash,<sp/>uint32_t<sp/>hash_len,<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>uint32_t<sp/>*n,<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>uint32_t<sp/>*priv_key,<sp/>uint32_t<sp/>*sign);</highlight></codeline>
+<codeline lineno="281"><highlight class="normal"></highlight></codeline>
+<codeline lineno="282"><highlight class="normal"></highlight><highlight class="comment">//<sp/>check<sp/>hash=sign^public_key<sp/>mode<sp/>n</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="283"><highlight class="normal">int32_t</highlight></codeline>
+<codeline lineno="284"><highlight class="normal"><ref refid="Driver__CRYPTO_8h_1a477de91110f8651563f3bc5162c1e795" kindref="member">CRYPTO_RSA_Verify_Signature</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*res,<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>uint32_t<sp/>*hash,<sp/>uint32_t<sp/>hash_len,<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>uint32_t<sp/>*n,<sp/>uint32_t<sp/>pub_key,<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>uint32_t<sp/>*sign);</highlight></codeline>
+<codeline lineno="285"><highlight class="normal"></highlight></codeline>
+<codeline lineno="286"><highlight class="normal">int32_t</highlight></codeline>
+<codeline lineno="287"><highlight class="normal"><ref refid="Driver__CRYPTO_8h_1a3b116c6396c882b8900b611e7d08133c" kindref="member">CRYPTO_TKIP_Michael</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*res,<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>uint8_t<sp/>*data,<sp/>uint32_t<sp/>data_len,<sp/>uint8_t<sp/>is_end,<sp/>uint32_t<sp/>*<ref refid="lis__ocr_8c_1a179b70ad0fead86555368dc8edf9469e" kindref="member">result</ref>);</highlight></codeline>
+<codeline lineno="288"><highlight class="normal"></highlight></codeline>
+<codeline lineno="289"><highlight class="normal">int32_t</highlight></codeline>
+<codeline lineno="290"><highlight class="normal"><ref refid="Driver__CRYPTO_8h_1acc8a71761dd78d79c5b3f8bbcd3a9671" kindref="member">CRYPTO_IP_Checksum</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*res,<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>uint8_t<sp/>*<ref refid="img__stream_8h_1ab439e3a90339e2e8ca8f82d4557a34e5" kindref="member">addr</ref>,<sp/>uint16_t<sp/>len,<sp/>uint16_t<sp/>*checksum);</highlight></codeline>
+<codeline lineno="291"><highlight class="normal"></highlight></codeline>
+<codeline lineno="292"><highlight class="normal"></highlight><highlight class="preprocessor">#endif<sp/></highlight><highlight class="comment">/*<sp/>INCLUDE_DRIVER_DRIVER_CRYPTO_H_<sp/>*/</highlight><highlight class="preprocessor"></highlight></codeline>
+    </programlisting>
+    <location file="arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h"/>
+  </compounddef>
+</doxygen>

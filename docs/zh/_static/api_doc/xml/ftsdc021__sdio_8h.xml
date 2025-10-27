@@ -1,0 +1,1268 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="ftsdc021__sdio_8h" kind="file" language="C++">
+    <compoundname>ftsdc021_sdio.h</compoundname>
+    <includedby refid="ftsdc021__ops_8c" local="yes">arcs-base/hal/chip/arcs/driver/sdmmc/ftsdc021_ops.c</includedby>
+    <includedby refid="ftsdc021__sdio_8c" local="yes">arcs-base/hal/chip/arcs/driver/sdmmc/ftsdc021_sdio.c</includedby>
+    <includedby refid="ftsdc021_8h" local="yes">arcs-base/hal/chip/arcs/include/register/ftsdc021.h</includedby>
+    <invincdepgraph>
+      <node id="5">
+        <label>arcs-base/hal/chip/arcs/driver/sdmmc/drv_sdc.c</label>
+        <link refid="drv__sdc_8c"/>
+      </node>
+      <node id="6">
+        <label>arcs-base/hal/chip/arcs/driver/sdmmc/ftsdc021.c</label>
+        <link refid="ftsdc021_8c"/>
+      </node>
+      <node id="7">
+        <label>arcs-base/hal/chip/arcs/driver/sdmmc/ftsdc021_cis.c</label>
+        <link refid="ftsdc021__cis_8c"/>
+      </node>
+      <node id="2">
+        <label>arcs-base/hal/chip/arcs/driver/sdmmc/ftsdc021_ops.c</label>
+        <link refid="ftsdc021__ops_8c"/>
+      </node>
+      <node id="3">
+        <label>arcs-base/hal/chip/arcs/driver/sdmmc/ftsdc021_sdio.c</label>
+        <link refid="ftsdc021__sdio_8c"/>
+      </node>
+      <node id="8">
+        <label>arcs-base/hal/chip/arcs/include/register/drv_sdc.h</label>
+        <link refid="drv__sdc_8h"/>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="9" relation="include">
+        </childnode>
+      </node>
+      <node id="4">
+        <label>arcs-base/hal/chip/arcs/include/register/ftsdc021.h</label>
+        <link refid="ftsdc021_8h"/>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+      </node>
+      <node id="1">
+        <label>arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h</label>
+        <link refid="ftsdc021__sdio_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+      </node>
+      <node id="9">
+        <label>components/ipclsf/diskmem/server/disk_mem_urpc.c</label>
+        <link refid="server_2disk__mem__urpc_8c"/>
+      </node>
+    </invincdepgraph>
+    <innerclass refid="structSDIO__Card__Feature" prot="public">SDIO_Card_Feature</innerclass>
+    <innerclass refid="structSDIO__CCCR" prot="public">SDIO_CCCR</innerclass>
+    <innerclass refid="structSDIO__CIS" prot="public">SDIO_CIS</innerclass>
+    <sectiondef kind="define">
+      <memberdef kind="define" id="ftsdc021__sdio_8h_1aa92057e7ecf85c78ee94fb6e8bec8528" prot="public" static="no">
+        <name>R4_18V_PRESENT</name>
+        <initializer>(1&lt;&lt;24)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" line="33" column="9" bodyfile="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" bodystart="33" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="ftsdc021__sdio_8h_1ade636611f62cf3d30219492c25d48885" prot="public" static="no">
+        <name>R4_MEMORY_PRESENT</name>
+        <initializer>(1 &lt;&lt; 27)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" line="34" column="9" bodyfile="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" bodystart="34" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="ftsdc021__sdio_8h_1acd4523d36f771710028227972af3538f" prot="public" static="no">
+        <name>R5_COM_CRC_ERROR</name>
+        <initializer>(1 &lt;&lt; 15)   /* er, b */</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" line="36" column="9" bodyfile="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" bodystart="36" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="ftsdc021__sdio_8h_1a6f306a3cbbb36732ffe2c737ec30afe0" prot="public" static="no">
+        <name>R5_ILLEGAL_COMMAND</name>
+        <initializer>(1 &lt;&lt; 14)   /* er, b */</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" line="37" column="9" bodyfile="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" bodystart="37" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="ftsdc021__sdio_8h_1a7cbc1a8fdc7fec7438908264159ea30e" prot="public" static="no">
+        <name>R5_ERROR</name>
+        <initializer>(1 &lt;&lt; 11)   /* erx, c */</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" line="38" column="9" bodyfile="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" bodystart="38" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="ftsdc021__sdio_8h_1a40b4b69b452914cf358fafdee693e1a6" prot="public" static="no">
+        <name>R5_FUNCTION_NUMBER</name>
+        <initializer>(1 &lt;&lt; 9)    /* er, c */</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" line="39" column="9" bodyfile="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" bodystart="39" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="ftsdc021__sdio_8h_1a4d357164a507e51367fd36350add1881" prot="public" static="no">
+        <name>R5_OUT_OF_RANGE</name>
+        <initializer>(1 &lt;&lt; 8)    /* er, c */</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" line="40" column="9" bodyfile="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" bodystart="40" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="ftsdc021__sdio_8h_1a2abdc8cf2a0281d27281110829ee51b1" prot="public" static="no">
+        <name>R5_STATUS</name>
+        <param><defname>x</defname></param>
+        <initializer>(x &amp; 0xCB00)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" line="41" column="9" bodyfile="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" bodystart="41" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="ftsdc021__sdio_8h_1ac9bf8e9706577e630aaa43392bd6c533" prot="public" static="no">
+        <name>R5_IO_CURRENT_STATE</name>
+        <param><defname>x</defname></param>
+        <initializer>((x &amp; 0x3000) &gt;&gt; 12)    /* s, b */</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" line="42" column="9" bodyfile="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" bodystart="42" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="ftsdc021__sdio_8h_1ae211fa0bfa6809273b5f7267c95ce681" prot="public" static="no">
+        <name>SDIO_CCCR_CCCR</name>
+        <initializer>0x00</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" line="45" column="9" bodyfile="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" bodystart="45" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="ftsdc021__sdio_8h_1ab3faddf01289d928d2cb951cc199818c" prot="public" static="no">
+        <name>SDIO_CCCR_REV_1_00</name>
+        <initializer>0   /* CCCR/FBR Version 1.00 */</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" line="47" column="10" bodyfile="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" bodystart="47" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="ftsdc021__sdio_8h_1ab1bf496f2434d4490fca734d577523c2" prot="public" static="no">
+        <name>SDIO_CCCR_REV_1_10</name>
+        <initializer>1   /* CCCR/FBR Version 1.10 */</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" line="48" column="10" bodyfile="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" bodystart="48" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="ftsdc021__sdio_8h_1a412d390d48257650d97be0e3da25c300" prot="public" static="no">
+        <name>SDIO_CCCR_REV_1_20</name>
+        <initializer>2   /* CCCR/FBR Version 1.20 */</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" line="49" column="10" bodyfile="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" bodystart="49" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="ftsdc021__sdio_8h_1a36734ecf50583393f4da3ab4bef812ab" prot="public" static="no">
+        <name>SDIO_CCCR_REV_3_00</name>
+        <initializer>3   /* CCCR/FBR Version 3.00 */</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" line="50" column="10" bodyfile="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" bodystart="50" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="ftsdc021__sdio_8h_1affb7f82544dca023112246ef11a8c069" prot="public" static="no">
+        <name>SDIO_SDIO_REV_1_00</name>
+        <initializer>0   /* SDIO Spec Version 1.00 */</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" line="52" column="10" bodyfile="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" bodystart="52" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="ftsdc021__sdio_8h_1a6a8890129d6cd00eb1fbb9e386542e40" prot="public" static="no">
+        <name>SDIO_SDIO_REV_1_10</name>
+        <initializer>1   /* SDIO Spec Version 1.10 */</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" line="53" column="10" bodyfile="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" bodystart="53" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="ftsdc021__sdio_8h_1a91cd12402846c93f4ba0d0afcabf0ca3" prot="public" static="no">
+        <name>SDIO_SDIO_REV_1_20</name>
+        <initializer>2   /* SDIO Spec Version 1.20 */</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" line="54" column="10" bodyfile="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" bodystart="54" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="ftsdc021__sdio_8h_1a6a3c4ecc3e4a44d06d1399671ab5018d" prot="public" static="no">
+        <name>SDIO_SDIO_REV_2_00</name>
+        <initializer>3   /* SDIO Spec Version 2.00 */</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" line="55" column="10" bodyfile="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" bodystart="55" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="ftsdc021__sdio_8h_1a74df325c413dfa91e053bf73dad8379e" prot="public" static="no">
+        <name>SDIO_SDIO_REV_3_00</name>
+        <initializer>4   /* SDIO Spec Version 3.00 */</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" line="56" column="10" bodyfile="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" bodystart="56" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="ftsdc021__sdio_8h_1aafc2b0c434dff4a0903e4910181f9e81" prot="public" static="no">
+        <name>SDIO_CCCR_SD</name>
+        <initializer>0x01</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" line="58" column="9" bodyfile="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" bodystart="58" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="ftsdc021__sdio_8h_1af6a126e4949df74e7983c541a07e501a" prot="public" static="no">
+        <name>SDIO_SD_REV_1_01</name>
+        <initializer>0   /* SD Physical Spec Version 1.01 */</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" line="60" column="10" bodyfile="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" bodystart="60" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="ftsdc021__sdio_8h_1a260c6eeb9330a1a6b543d6e2e58c8ce0" prot="public" static="no">
+        <name>SDIO_SD_REV_1_10</name>
+        <initializer>1   /* SD Physical Spec Version 1.10 */</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" line="61" column="10" bodyfile="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" bodystart="61" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="ftsdc021__sdio_8h_1af16d009d7db47a503e15509e4f6b6d8b" prot="public" static="no">
+        <name>SDIO_SD_REV_2_00</name>
+        <initializer>2   /* SD Physical Spec Version 2.00 */</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" line="62" column="10" bodyfile="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" bodystart="62" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="ftsdc021__sdio_8h_1a3191450dcd10b6fabedeedcc91379446" prot="public" static="no">
+        <name>SDIO_SD_REV_3_00</name>
+        <initializer>3   /* SD Physical Spev Version 3.00 */</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" line="63" column="10" bodyfile="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" bodystart="63" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="ftsdc021__sdio_8h_1ac45e1be4c7c0f2fe54079d1cb13b175d" prot="public" static="no">
+        <name>SDIO_CCCR_IOEx</name>
+        <initializer>0x02</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" line="65" column="9" bodyfile="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" bodystart="65" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="ftsdc021__sdio_8h_1ad6fe5b2aabd867119dad4115e420c47e" prot="public" static="no">
+        <name>SDIO_CCCR_IORx</name>
+        <initializer>0x03</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" line="66" column="9" bodyfile="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" bodystart="66" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="ftsdc021__sdio_8h_1aec47600595be21ec9691924211a74036" prot="public" static="no">
+        <name>SDIO_CCCR_IENx</name>
+        <initializer>0x04    /* Function/Master Interrupt Enable */</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" line="68" column="9" bodyfile="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" bodystart="68" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="ftsdc021__sdio_8h_1a8334beda73b6e02300a1059f92cf85ed" prot="public" static="no">
+        <name>SDIO_CCCR_INTx</name>
+        <initializer>0x05    /* Function Interrupt Pending */</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" line="69" column="9" bodyfile="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" bodystart="69" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="ftsdc021__sdio_8h_1a7e061818bc8f923d5342c38721a1a501" prot="public" static="no">
+        <name>SDIO_CCCR_ABORT</name>
+        <initializer>0x06    /* function abort/card <ref refid="bf20a6_8c_1a34bc517b3324f3d817faf544b8d0a3de" kindref="member">reset</ref> */</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" line="71" column="9" bodyfile="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" bodystart="71" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="ftsdc021__sdio_8h_1a4f6cab8f3f3749363479e1c414dfea10" prot="public" static="no">
+        <name>SDIO_CCCR_IF</name>
+        <initializer>0x07    /* bus interface controls */</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" line="73" column="9" bodyfile="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" bodystart="73" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="ftsdc021__sdio_8h_1ae27e74a6d04d8c65c1b2a75b722d1cfe" prot="public" static="no">
+        <name>SDIO_BUS_WIDTH_1BIT</name>
+        <initializer>0x00</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" line="75" column="10" bodyfile="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" bodystart="75" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="ftsdc021__sdio_8h_1adc2873eb55123885733c214ed4c3fc0d" prot="public" static="no">
+        <name>SDIO_BUS_WIDTH_4BIT</name>
+        <initializer>0x02</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" line="76" column="10" bodyfile="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" bodystart="76" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="ftsdc021__sdio_8h_1a94dd328fa957515a8f3c9b4eb3e59d9e" prot="public" static="no">
+        <name>SDIO_BUS_ECSI</name>
+        <initializer>0x20    /* Enable continuous SPI interrupt */</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" line="77" column="10" bodyfile="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" bodystart="77" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="ftsdc021__sdio_8h_1acd4e308d871a9389c97c72fdcc4c4830" prot="public" static="no">
+        <name>SDIO_BUS_SCSI</name>
+        <initializer>0x40    /* Support continuous SPI interrupt */</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" line="78" column="10" bodyfile="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" bodystart="78" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="ftsdc021__sdio_8h_1a3459cc7dfef603d1f5b6827fa557b83a" prot="public" static="no">
+        <name>SDIO_BUS_ASYNC_INT</name>
+        <initializer>0x20</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" line="80" column="10" bodyfile="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" bodystart="80" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="ftsdc021__sdio_8h_1ab88be085ef7f6512dbbce27ec6025be9" prot="public" static="no">
+        <name>SDIO_BUS_CD_DISABLE</name>
+        <initializer>0x80   /* disable pull-up on DAT3 (pin 1) */</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" line="82" column="10" bodyfile="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" bodystart="82" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="ftsdc021__sdio_8h_1a0b878d7e794d3edd127c3f08633efbbc" prot="public" static="no">
+        <name>SDIO_CCCR_CAPS</name>
+        <initializer>0x08</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" line="84" column="9" bodyfile="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" bodystart="84" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="ftsdc021__sdio_8h_1afe3d94abc2a80848fd6474ec1e36d0ae" prot="public" static="no">
+        <name>SDIO_CCCR_CAP_SDC</name>
+        <initializer>0x01    /* can do CMD52 while data transfer */</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" line="86" column="10" bodyfile="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" bodystart="86" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="ftsdc021__sdio_8h_1aa49ca38400efee75d36346fd1307f8cf" prot="public" static="no">
+        <name>SDIO_CCCR_CAP_SMB</name>
+        <initializer>0x02    /* can do multi-block xfers (CMD53) */</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" line="87" column="10" bodyfile="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" bodystart="87" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="ftsdc021__sdio_8h_1adbf6da6e966340bf8bc9df6b1cb85537" prot="public" static="no">
+        <name>SDIO_CCCR_CAP_SRW</name>
+        <initializer>0x04    /* supports read-wait protocol */</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" line="88" column="10" bodyfile="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" bodystart="88" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="ftsdc021__sdio_8h_1a7f7363936fde6a94dce93bcbca1e13f1" prot="public" static="no">
+        <name>SDIO_CCCR_CAP_SBS</name>
+        <initializer>0x08    /* supports suspend/resume */</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" line="89" column="10" bodyfile="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" bodystart="89" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="ftsdc021__sdio_8h_1a7a5741617a1870148692ff101fbca9ee" prot="public" static="no">
+        <name>SDIO_CCCR_CAP_S4MI</name>
+        <initializer>0x10    /* interrupt during 4-<ref refid="lite__dac__proxy_8c_1a90634fb2745f9a300c54f6c1553d01a9" kindref="member">bit</ref> CMD53 */</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" line="90" column="10" bodyfile="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" bodystart="90" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="ftsdc021__sdio_8h_1a8003817b3f4217eb08e7dd347477e53a" prot="public" static="no">
+        <name>SDIO_CCCR_CAP_E4MI</name>
+        <initializer>0x20    /* enable ints during 4-<ref refid="lite__dac__proxy_8c_1a90634fb2745f9a300c54f6c1553d01a9" kindref="member">bit</ref> CMD53 */</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" line="91" column="10" bodyfile="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" bodystart="91" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="ftsdc021__sdio_8h_1a1c52619c88c01fdbe38ceaa94835922d" prot="public" static="no">
+        <name>SDIO_CCCR_CAP_LSC</name>
+        <initializer>0x40    /* low speed card */</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" line="92" column="10" bodyfile="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" bodystart="92" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="ftsdc021__sdio_8h_1a688d7850d25f4240c285ba926e8861b2" prot="public" static="no">
+        <name>SDIO_CCCR_CAP_4BLS</name>
+        <initializer>0x80    /* 4 <ref refid="lite__dac__proxy_8c_1a90634fb2745f9a300c54f6c1553d01a9" kindref="member">bit</ref> low speed card */</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" line="93" column="10" bodyfile="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" bodystart="93" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="ftsdc021__sdio_8h_1a8f97c16c091bd19b545bbe452581dfff" prot="public" static="no">
+        <name>SDIO_CCCR_CIS</name>
+        <initializer>0x09    /* common CIS pointer (3 bytes) */</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" line="95" column="9" bodyfile="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" bodystart="95" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="ftsdc021__sdio_8h_1a74f9335125f2d1c6291cd48e6ebe41c9" prot="public" static="no">
+        <name>SDIO_CCCR_SUSPEND</name>
+        <initializer>0x0c</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" line="98" column="9" bodyfile="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" bodystart="98" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="ftsdc021__sdio_8h_1a0fa55ee0580a8f223bb00b7652fc6c26" prot="public" static="no">
+        <name>SDIO_CCCR_SELx</name>
+        <initializer>0x0d</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" line="99" column="9" bodyfile="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" bodystart="99" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="ftsdc021__sdio_8h_1a3574b0aeb96119c3edaef955306dbe67" prot="public" static="no">
+        <name>SDIO_CCCR_EXECx</name>
+        <initializer>0x0e</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" line="100" column="9" bodyfile="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" bodystart="100" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="ftsdc021__sdio_8h_1aa70644f04ea003cd077d61dc3d140d6d" prot="public" static="no">
+        <name>SDIO_CCCR_READYx</name>
+        <initializer>0x0f</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" line="101" column="9" bodyfile="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" bodystart="101" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="ftsdc021__sdio_8h_1aa462e6be5425ae501a6e017881705bab" prot="public" static="no">
+        <name>SDIO_CCCR_BLKSIZE</name>
+        <initializer>0x10</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" line="103" column="9" bodyfile="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" bodystart="103" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="ftsdc021__sdio_8h_1a81f9b4d42266aa70cb8d0df0eea89b92" prot="public" static="no">
+        <name>SDIO_CCCR_POWER</name>
+        <initializer>0x12</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" line="105" column="9" bodyfile="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" bodystart="105" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="ftsdc021__sdio_8h_1a353d2401da7eaa192b65840ad92678de" prot="public" static="no">
+        <name>SDIO_POWER_SMPC</name>
+        <initializer>0x01    /* Supports Master Power Control */</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" line="107" column="10" bodyfile="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" bodystart="107" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="ftsdc021__sdio_8h_1ae5ef60f97841889e33a3e0a3d54291ae" prot="public" static="no">
+        <name>SDIO_POWER_EMPC</name>
+        <initializer>0x02    /* Enable Master Power Control */</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" line="108" column="10" bodyfile="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" bodystart="108" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="ftsdc021__sdio_8h_1a05edbcb4a98831cbeac509f26e881de8" prot="public" static="no">
+        <name>SDIO_CCCR_SPEED</name>
+        <initializer>0x13</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" line="110" column="9" bodyfile="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" bodystart="110" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="ftsdc021__sdio_8h_1a81908430ede0b63646c49029abf8a0db" prot="public" static="no">
+        <name>SDIO_SPEED_SHS</name>
+        <initializer>0x01    /* Supports High-Speed <ref refid="lis__ocr_8c_1a78aa289127d1375124bf86f41b213372" kindref="member">mode</ref> */</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" line="112" column="10" bodyfile="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" bodystart="112" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="ftsdc021__sdio_8h_1a3a9315b0fd1d8a1bb3314608100e6bd3" prot="public" static="no">
+        <name>SDIO_SPEED_BSS_SHIFT</name>
+        <initializer>1</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" line="113" column="10" bodyfile="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" bodystart="113" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="ftsdc021__sdio_8h_1ab83595f937e5fbc0e9a80818ffe830aa" prot="public" static="no">
+        <name>SDIO_SPEED_BSS_MASK</name>
+        <initializer>(7&lt;&lt;<ref refid="ftsdc021__sdio_8h_1a3a9315b0fd1d8a1bb3314608100e6bd3" kindref="member">SDIO_SPEED_BSS_SHIFT</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" line="114" column="10" bodyfile="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" bodystart="114" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="ftsdc021__sdio_8h_1a2a52f53647afd1174573efc80923789c" prot="public" static="no">
+        <name>SDIO_SPEED_SDR12</name>
+        <initializer>(0&lt;&lt;<ref refid="ftsdc021__sdio_8h_1a3a9315b0fd1d8a1bb3314608100e6bd3" kindref="member">SDIO_SPEED_BSS_SHIFT</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" line="115" column="10" bodyfile="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" bodystart="115" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="ftsdc021__sdio_8h_1a4cb4dca2e5033c38a76e297d55a40ac8" prot="public" static="no">
+        <name>SDIO_SPEED_SDR25</name>
+        <initializer>(1&lt;&lt;<ref refid="ftsdc021__sdio_8h_1a3a9315b0fd1d8a1bb3314608100e6bd3" kindref="member">SDIO_SPEED_BSS_SHIFT</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" line="116" column="10" bodyfile="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" bodystart="116" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="ftsdc021__sdio_8h_1a021c0ac74e6636b0a07532c6196e78af" prot="public" static="no">
+        <name>SDIO_SPEED_SDR50</name>
+        <initializer>(2&lt;&lt;<ref refid="ftsdc021__sdio_8h_1a3a9315b0fd1d8a1bb3314608100e6bd3" kindref="member">SDIO_SPEED_BSS_SHIFT</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" line="117" column="10" bodyfile="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" bodystart="117" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="ftsdc021__sdio_8h_1a63d08f87a4cd4a1a136e33812f64b35a" prot="public" static="no">
+        <name>SDIO_SPEED_SDR104</name>
+        <initializer>(3&lt;&lt;<ref refid="ftsdc021__sdio_8h_1a3a9315b0fd1d8a1bb3314608100e6bd3" kindref="member">SDIO_SPEED_BSS_SHIFT</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" line="118" column="10" bodyfile="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" bodystart="118" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="ftsdc021__sdio_8h_1a562759621e98f89f26a86a6906c6b905" prot="public" static="no">
+        <name>SDIO_SPEED_DDR50</name>
+        <initializer>(4&lt;&lt;<ref refid="ftsdc021__sdio_8h_1a3a9315b0fd1d8a1bb3314608100e6bd3" kindref="member">SDIO_SPEED_BSS_SHIFT</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" line="119" column="10" bodyfile="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" bodystart="119" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="ftsdc021__sdio_8h_1abb3fad31cd7de24980578c1c018478c6" prot="public" static="no">
+        <name>SDIO_SPEED_EHS</name>
+        <initializer><ref refid="ftsdc021__sdio_8h_1a4cb4dca2e5033c38a76e297d55a40ac8" kindref="member">SDIO_SPEED_SDR25</ref>    /* Enable High-Speed */</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" line="120" column="10" bodyfile="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" bodystart="120" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="ftsdc021__sdio_8h_1afb72ff0aa5b90446db296af16bf9bb02" prot="public" static="no">
+        <name>SDIO_CCCR_UHS</name>
+        <initializer>0x14</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" line="122" column="9" bodyfile="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" bodystart="122" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="ftsdc021__sdio_8h_1a4985e4905776ed1fa31eb99e9582e6fb" prot="public" static="no">
+        <name>SDIO_UHS_SDR50</name>
+        <initializer>0x01</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" line="123" column="10" bodyfile="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" bodystart="123" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="ftsdc021__sdio_8h_1ab39517489fdaa0ee9e7b970c475c1824" prot="public" static="no">
+        <name>SDIO_UHS_SDR104</name>
+        <initializer>0x02</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" line="124" column="10" bodyfile="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" bodystart="124" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="ftsdc021__sdio_8h_1adc3807c1c3186f0f56749e0df18a8e86" prot="public" static="no">
+        <name>SDIO_UHS_DDR50</name>
+        <initializer>0x04</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" line="125" column="10" bodyfile="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" bodystart="125" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="ftsdc021__sdio_8h_1a3a5d01e688b18109ad2f19bc5d017f26" prot="public" static="no">
+        <name>SDIO_CCCR_DRIVE_STRENGTH</name>
+        <initializer>0x15</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" line="127" column="9" bodyfile="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" bodystart="127" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="ftsdc021__sdio_8h_1ab2a9fa05f15e80fea2b810764c3353de" prot="public" static="no">
+        <name>SDIO_SDTx_MASK</name>
+        <initializer>0x07</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" line="128" column="10" bodyfile="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" bodystart="128" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="ftsdc021__sdio_8h_1a7623475c865e83b134f549bac6723b08" prot="public" static="no">
+        <name>SDIO_DRIVE_SDTA</name>
+        <initializer>(1&lt;&lt;0)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" line="129" column="10" bodyfile="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" bodystart="129" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="ftsdc021__sdio_8h_1a77aeeee643b50f49ebbc8c5cec12a416" prot="public" static="no">
+        <name>SDIO_DRIVE_SDTC</name>
+        <initializer>(1&lt;&lt;1)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" line="130" column="10" bodyfile="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" bodystart="130" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="ftsdc021__sdio_8h_1abeaeb7b599415fbeff592dedb4339b33" prot="public" static="no">
+        <name>SDIO_DRIVE_SDTD</name>
+        <initializer>(1&lt;&lt;2)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" line="131" column="10" bodyfile="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" bodystart="131" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="ftsdc021__sdio_8h_1ae6aa4c1cc3089fcb524480d8feb5ad79" prot="public" static="no">
+        <name>SDIO_DRIVE_DTSx_MASK</name>
+        <initializer>0x03</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" line="132" column="10" bodyfile="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" bodystart="132" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="ftsdc021__sdio_8h_1a1cc72f080f028f3790ba934332a6e50d" prot="public" static="no">
+        <name>SDIO_DRIVE_DTSx_SHIFT</name>
+        <initializer>4</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" line="133" column="10" bodyfile="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" bodystart="133" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="ftsdc021__sdio_8h_1a6082b0c9b98bcd49a23b4f48f7bfb122" prot="public" static="no">
+        <name>SDIO_DTSx_SET_TYPE_B</name>
+        <initializer>(0 &lt;&lt; <ref refid="ftsdc021__sdio_8h_1a1cc72f080f028f3790ba934332a6e50d" kindref="member">SDIO_DRIVE_DTSx_SHIFT</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" line="134" column="10" bodyfile="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" bodystart="134" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="ftsdc021__sdio_8h_1ad533891d3fbb4f4fbacfb7581ff32e00" prot="public" static="no">
+        <name>SDIO_DTSx_SET_TYPE_A</name>
+        <initializer>(1 &lt;&lt; <ref refid="ftsdc021__sdio_8h_1a1cc72f080f028f3790ba934332a6e50d" kindref="member">SDIO_DRIVE_DTSx_SHIFT</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" line="135" column="10" bodyfile="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" bodystart="135" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="ftsdc021__sdio_8h_1a68899724483d9566ea45ab170c57751b" prot="public" static="no">
+        <name>SDIO_DTSx_SET_TYPE_C</name>
+        <initializer>(2 &lt;&lt; <ref refid="ftsdc021__sdio_8h_1a1cc72f080f028f3790ba934332a6e50d" kindref="member">SDIO_DRIVE_DTSx_SHIFT</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" line="136" column="10" bodyfile="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" bodystart="136" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="ftsdc021__sdio_8h_1a661dcec9b649a15b91b780d595acef75" prot="public" static="no">
+        <name>SDIO_DTSx_SET_TYPE_D</name>
+        <initializer>(3 &lt;&lt; <ref refid="ftsdc021__sdio_8h_1a1cc72f080f028f3790ba934332a6e50d" kindref="member">SDIO_DRIVE_DTSx_SHIFT</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" line="137" column="10" bodyfile="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" bodystart="137" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="ftsdc021__sdio_8h_1abf116fd44be9a75d5b2c73f63efa2d09" prot="public" static="no">
+        <name>SDIO_FBR_BASE</name>
+        <param><defname>f</defname></param>
+        <initializer>((f) * 0x100) /* base of function f&apos;s FBRs */</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" line="142" column="9" bodyfile="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" bodystart="142" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="ftsdc021__sdio_8h_1a582d290a5232d529f86effc116ab1cce" prot="public" static="no">
+        <name>SDIO_FBR_STD_IF</name>
+        <initializer>0x00</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" line="144" column="9" bodyfile="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" bodystart="144" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="ftsdc021__sdio_8h_1a6107a416f5af92839d84905dd713e038" prot="public" static="no">
+        <name>SDIO_FBR_SUPPORTS_CSA</name>
+        <initializer>0x40    /* supports Code Storage Area */</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" line="146" column="10" bodyfile="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" bodystart="146" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="ftsdc021__sdio_8h_1a3535f14398ea46226b3337941b9e4637" prot="public" static="no">
+        <name>SDIO_FBR_ENABLE_CSA</name>
+        <initializer>0x80    /* enable Code Storage Area */</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" line="147" column="10" bodyfile="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" bodystart="147" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="ftsdc021__sdio_8h_1a396d66da778f3f124897db918d8738f9" prot="public" static="no">
+        <name>SDIO_FBR_STD_IF_EXT</name>
+        <initializer>0x01</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" line="149" column="9" bodyfile="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" bodystart="149" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="ftsdc021__sdio_8h_1a5c19443d68f21079091c42fc159f423f" prot="public" static="no">
+        <name>SDIO_FBR_POWER</name>
+        <initializer>0x02</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" line="151" column="9" bodyfile="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" bodystart="151" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="ftsdc021__sdio_8h_1a8c51d8d8d7af24a28607b9f234aaeb05" prot="public" static="no">
+        <name>SDIO_FBR_POWER_SPS</name>
+        <initializer>0x01    /* Supports Power Selection */</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" line="153" column="10" bodyfile="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" bodystart="153" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="ftsdc021__sdio_8h_1aca856861cb9ca32b620b2a148ec73b18" prot="public" static="no">
+        <name>SDIO_FBR_POWER_EPS</name>
+        <initializer>0x02    /* Enable (low) Power Selection */</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" line="154" column="10" bodyfile="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" bodystart="154" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="ftsdc021__sdio_8h_1aea0ed052a9d94d2e2b96931752975858" prot="public" static="no">
+        <name>SDIO_FBR_CIS</name>
+        <initializer>0x09    /* CIS pointer (3 bytes) */</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" line="156" column="9" bodyfile="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" bodystart="156" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="ftsdc021__sdio_8h_1a28fb27484353eb075d501b1ad7a76112" prot="public" static="no">
+        <name>SDIO_FBR_CSA</name>
+        <initializer>0x0C    /* CSA pointer (3 bytes) */</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" line="159" column="9" bodyfile="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" bodystart="159" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="ftsdc021__sdio_8h_1a8478d07a4ad960646d8f082e9453a964" prot="public" static="no">
+        <name>SDIO_FBR_CSA_DATA</name>
+        <initializer>0x0F</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" line="161" column="9" bodyfile="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" bodystart="161" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="ftsdc021__sdio_8h_1aa3b59f951a49df7861c6ea11ab789554" prot="public" static="no">
+        <name>SDIO_FBR_BLKSIZE</name>
+        <initializer>0x10    /* block <ref refid="client_2disk__mem_8h_1ab2c6b258f02add8fdf4cfc7c371dd772" kindref="member">size</ref> (2 bytes) */</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" line="163" column="9" bodyfile="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" bodystart="163" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="typedef">
+      <memberdef kind="typedef" id="ftsdc021__sdio_8h_1a8c4055228d007dcd856cc5aa8e8b58a5" prot="public" static="no">
+        <type>struct <ref refid="structSDIO__Card__Feature" kindref="compound">SDIO_Card_Feature</ref></type>
+        <definition>typedef struct SDIO_Card_Feature SDIO_Card_Feature</definition>
+        <argsstring></argsstring>
+        <name>SDIO_Card_Feature</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h" line="9" column="19"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="normal"></highlight></codeline>
+<codeline lineno="2"><highlight class="normal"></highlight><highlight class="preprocessor">#ifndef<sp/>FTSDC021_SDIO_H</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="3"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>FTSDC021_SDIO_H</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="4"><highlight class="normal"></highlight></codeline>
+<codeline lineno="5" refid="structSDIO__Card__Feature" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="structSDIO__Card__Feature" kindref="compound">SDIO_Card_Feature</ref></highlight></codeline>
+<codeline lineno="6"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="7" refid="structSDIO__Card__Feature_1ae60931e0d304ed8108cd0acee037f2db" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lib__sdc_8h_1a543c9bcb4e7b83b40dd6ae7a024a63d2" kindref="member">s8</ref>*<sp/><ref refid="structSDIO__Card__Feature_1ae60931e0d304ed8108cd0acee037f2db" kindref="member">name</ref>;</highlight></codeline>
+<codeline lineno="8" refid="structSDIO__Card__Feature_1abb0597c3efb25332f2f2a699750f227c" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lib__sdc_8h_1a543c9bcb4e7b83b40dd6ae7a024a63d2" kindref="member">s8</ref><sp/><ref refid="structSDIO__Card__Feature_1abb0597c3efb25332f2f2a699750f227c" kindref="member">support</ref>;</highlight></codeline>
+<codeline lineno="9" refid="ftsdc021__sdio_8h_1a8c4055228d007dcd856cc5aa8e8b58a5" refkind="member"><highlight class="normal">}<sp/><ref refid="structSDIO__Card__Feature" kindref="compound">SDIO_Card_Feature</ref>;</highlight></codeline>
+<codeline lineno="10"><highlight class="normal"></highlight></codeline>
+<codeline lineno="11"><highlight class="normal"></highlight></codeline>
+<codeline lineno="12" refid="structSDIO__CCCR" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">struct</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="13"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="14" refid="structSDIO__CCCR_1aae07d7b0edf6dcf335850abd1ee808ee" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lib__sdc_8h_1a332ccd83dfe2973e6cb2b61e4f3ab7e6" kindref="member">u32</ref><sp/><ref refid="structSDIO__CCCR_1aae07d7b0edf6dcf335850abd1ee808ee" kindref="member">sdio_vsn</ref>;</highlight></codeline>
+<codeline lineno="15" refid="structSDIO__CCCR_1a6c7157d90a128aaf6825fde659ed1a44" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lib__sdc_8h_1a332ccd83dfe2973e6cb2b61e4f3ab7e6" kindref="member">u32</ref><sp/><ref refid="structSDIO__CCCR_1a6c7157d90a128aaf6825fde659ed1a44" kindref="member">sd_vsn</ref>;</highlight></codeline>
+<codeline lineno="16" refid="structSDIO__CCCR_1a17a706fb1d0c04b015287b99afb09cdf" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lib__sdc_8h_1a332ccd83dfe2973e6cb2b61e4f3ab7e6" kindref="member">u32</ref><sp/><ref refid="structSDIO__CCCR_1a17a706fb1d0c04b015287b99afb09cdf" kindref="member">multi_block</ref>:<sp/>1,</highlight></codeline>
+<codeline lineno="17" refid="structSDIO__CCCR_1a8d21e55d6235b68f1b8216449275f1d0" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="structSDIO__CCCR_1a8d21e55d6235b68f1b8216449275f1d0" kindref="member">low_speed</ref>:<sp/>1,</highlight></codeline>
+<codeline lineno="18" refid="structSDIO__CCCR_1a0dac5f6fca308b9901698a5aef80b807" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="structSDIO__CCCR_1a0dac5f6fca308b9901698a5aef80b807" kindref="member">wide_bus</ref>:<sp/>1,</highlight></codeline>
+<codeline lineno="19" refid="structSDIO__CCCR_1a88de57678ccabe6b5e014d6230607859" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="structSDIO__CCCR_1a88de57678ccabe6b5e014d6230607859" kindref="member">high_power</ref>:<sp/>1,</highlight></codeline>
+<codeline lineno="20" refid="structSDIO__CCCR_1a59cb07208b5b8e3a0564a36005b6442a" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="structSDIO__CCCR_1a59cb07208b5b8e3a0564a36005b6442a" kindref="member">high_speed</ref>:<sp/>1,</highlight></codeline>
+<codeline lineno="21" refid="structSDIO__CCCR_1a32986069d778aa9216df0ffecc9bbb2f" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="structSDIO__CCCR_1a32986069d778aa9216df0ffecc9bbb2f" kindref="member">disable_cd</ref>:<sp/>1;</highlight></codeline>
+<codeline lineno="22"><highlight class="normal">}<sp/><ref refid="structSDIO__CCCR" kindref="compound">SDIO_CCCR</ref>;</highlight></codeline>
+<codeline lineno="23"><highlight class="normal"></highlight></codeline>
+<codeline lineno="24" refid="structSDIO__CIS" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">struct</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="25"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="26" refid="structSDIO__CIS_1a44f10785eef259e3e691b2470ff53ebc" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lib__sdc_8h_1a2b19d553290a8d4a083d3c03280ea800" kindref="member">u16</ref><sp/><ref refid="structSDIO__CIS_1a44f10785eef259e3e691b2470ff53ebc" kindref="member">vendor</ref>;</highlight></codeline>
+<codeline lineno="27" refid="structSDIO__CIS_1a758c691393399acb789cdf6c1f1409cb" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lib__sdc_8h_1a2b19d553290a8d4a083d3c03280ea800" kindref="member">u16</ref><sp/><ref refid="structSDIO__CIS_1a758c691393399acb789cdf6c1f1409cb" kindref="member">device</ref>;</highlight></codeline>
+<codeline lineno="28" refid="structSDIO__CIS_1ab5ec3fdcb898d7f6e9a65f924817ed3e" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lib__sdc_8h_1a2b19d553290a8d4a083d3c03280ea800" kindref="member">u16</ref><sp/><ref refid="structSDIO__CIS_1ab5ec3fdcb898d7f6e9a65f924817ed3e" kindref="member">blksize</ref>;</highlight></codeline>
+<codeline lineno="29" refid="structSDIO__CIS_1a3dde3a33b22e30b3550699ddd172f9c1" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lib__sdc_8h_1a332ccd83dfe2973e6cb2b61e4f3ab7e6" kindref="member">u32</ref><sp/><ref refid="structSDIO__CIS_1a3dde3a33b22e30b3550699ddd172f9c1" kindref="member">max_dtr</ref>;</highlight></codeline>
+<codeline lineno="30"><highlight class="normal">}<sp/><ref refid="structSDIO__CIS" kindref="compound">SDIO_CIS</ref>;</highlight></codeline>
+<codeline lineno="31"><highlight class="normal"></highlight></codeline>
+<codeline lineno="32"><highlight class="normal"></highlight></codeline>
+<codeline lineno="33" refid="ftsdc021__sdio_8h_1aa92057e7ecf85c78ee94fb6e8bec8528" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>R4_18V_PRESENT<sp/>(1&lt;&lt;24)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="34" refid="ftsdc021__sdio_8h_1ade636611f62cf3d30219492c25d48885" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>R4_MEMORY_PRESENT<sp/>(1<sp/>&lt;&lt;<sp/>27)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="35"><highlight class="normal"></highlight></codeline>
+<codeline lineno="36" refid="ftsdc021__sdio_8h_1acd4523d36f771710028227972af3538f" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>R5_COM_CRC_ERROR<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(1<sp/>&lt;&lt;<sp/>15)<sp/><sp/><sp/></highlight><highlight class="comment">/*<sp/>er,<sp/>b<sp/>*/</highlight><highlight class="preprocessor"></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="37" refid="ftsdc021__sdio_8h_1a6f306a3cbbb36732ffe2c737ec30afe0" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>R5_ILLEGAL_COMMAND<sp/><sp/><sp/><sp/><sp/><sp/>(1<sp/>&lt;&lt;<sp/>14)<sp/><sp/><sp/></highlight><highlight class="comment">/*<sp/>er,<sp/>b<sp/>*/</highlight><highlight class="preprocessor"></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="38" refid="ftsdc021__sdio_8h_1a7cbc1a8fdc7fec7438908264159ea30e" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>R5_ERROR<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(1<sp/>&lt;&lt;<sp/>11)<sp/><sp/><sp/></highlight><highlight class="comment">/*<sp/>erx,<sp/>c<sp/>*/</highlight><highlight class="preprocessor"></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="39" refid="ftsdc021__sdio_8h_1a40b4b69b452914cf358fafdee693e1a6" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>R5_FUNCTION_NUMBER<sp/><sp/><sp/><sp/><sp/><sp/>(1<sp/>&lt;&lt;<sp/>9)<sp/><sp/><sp/><sp/></highlight><highlight class="comment">/*<sp/>er,<sp/>c<sp/>*/</highlight><highlight class="preprocessor"></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="40" refid="ftsdc021__sdio_8h_1a4d357164a507e51367fd36350add1881" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>R5_OUT_OF_RANGE<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(1<sp/>&lt;&lt;<sp/>8)<sp/><sp/><sp/><sp/></highlight><highlight class="comment">/*<sp/>er,<sp/>c<sp/>*/</highlight><highlight class="preprocessor"></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="41" refid="ftsdc021__sdio_8h_1a2abdc8cf2a0281d27281110829ee51b1" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>R5_STATUS(x)<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(x<sp/>&amp;<sp/>0xCB00)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="42" refid="ftsdc021__sdio_8h_1ac9bf8e9706577e630aaa43392bd6c533" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>R5_IO_CURRENT_STATE(x)<sp/><sp/>((x<sp/>&amp;<sp/>0x3000)<sp/>&gt;&gt;<sp/>12)<sp/><sp/><sp/><sp/></highlight><highlight class="comment">/*<sp/>s,<sp/>b<sp/>*/</highlight><highlight class="preprocessor"></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="43"><highlight class="normal"></highlight></codeline>
+<codeline lineno="44"><highlight class="normal"></highlight></codeline>
+<codeline lineno="45" refid="ftsdc021__sdio_8h_1ae211fa0bfa6809273b5f7267c95ce681" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SDIO_CCCR_CCCR<sp/><sp/><sp/><sp/><sp/><sp/>0x00</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="46"><highlight class="normal"></highlight></codeline>
+<codeline lineno="47" refid="ftsdc021__sdio_8h_1ab3faddf01289d928d2cb951cc199818c" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/><sp/>SDIO_CCCR_REV_1_00<sp/>0<sp/><sp/><sp/></highlight><highlight class="comment">/*<sp/>CCCR/FBR<sp/>Version<sp/>1.00<sp/>*/</highlight><highlight class="preprocessor"></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="48" refid="ftsdc021__sdio_8h_1ab1bf496f2434d4490fca734d577523c2" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/><sp/>SDIO_CCCR_REV_1_10<sp/>1<sp/><sp/><sp/></highlight><highlight class="comment">/*<sp/>CCCR/FBR<sp/>Version<sp/>1.10<sp/>*/</highlight><highlight class="preprocessor"></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="49" refid="ftsdc021__sdio_8h_1a412d390d48257650d97be0e3da25c300" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/><sp/>SDIO_CCCR_REV_1_20<sp/>2<sp/><sp/><sp/></highlight><highlight class="comment">/*<sp/>CCCR/FBR<sp/>Version<sp/>1.20<sp/>*/</highlight><highlight class="preprocessor"></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="50" refid="ftsdc021__sdio_8h_1a36734ecf50583393f4da3ab4bef812ab" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/><sp/>SDIO_CCCR_REV_3_00<sp/>3<sp/><sp/><sp/></highlight><highlight class="comment">/*<sp/>CCCR/FBR<sp/>Version<sp/>3.00<sp/>*/</highlight><highlight class="preprocessor"></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="51"><highlight class="normal"></highlight></codeline>
+<codeline lineno="52" refid="ftsdc021__sdio_8h_1affb7f82544dca023112246ef11a8c069" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/><sp/>SDIO_SDIO_REV_1_00<sp/>0<sp/><sp/><sp/></highlight><highlight class="comment">/*<sp/>SDIO<sp/>Spec<sp/>Version<sp/>1.00<sp/>*/</highlight><highlight class="preprocessor"></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="53" refid="ftsdc021__sdio_8h_1a6a8890129d6cd00eb1fbb9e386542e40" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/><sp/>SDIO_SDIO_REV_1_10<sp/>1<sp/><sp/><sp/></highlight><highlight class="comment">/*<sp/>SDIO<sp/>Spec<sp/>Version<sp/>1.10<sp/>*/</highlight><highlight class="preprocessor"></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="54" refid="ftsdc021__sdio_8h_1a91cd12402846c93f4ba0d0afcabf0ca3" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/><sp/>SDIO_SDIO_REV_1_20<sp/>2<sp/><sp/><sp/></highlight><highlight class="comment">/*<sp/>SDIO<sp/>Spec<sp/>Version<sp/>1.20<sp/>*/</highlight><highlight class="preprocessor"></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="55" refid="ftsdc021__sdio_8h_1a6a3c4ecc3e4a44d06d1399671ab5018d" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/><sp/>SDIO_SDIO_REV_2_00<sp/>3<sp/><sp/><sp/></highlight><highlight class="comment">/*<sp/>SDIO<sp/>Spec<sp/>Version<sp/>2.00<sp/>*/</highlight><highlight class="preprocessor"></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="56" refid="ftsdc021__sdio_8h_1a74df325c413dfa91e053bf73dad8379e" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/><sp/>SDIO_SDIO_REV_3_00<sp/>4<sp/><sp/><sp/></highlight><highlight class="comment">/*<sp/>SDIO<sp/>Spec<sp/>Version<sp/>3.00<sp/>*/</highlight><highlight class="preprocessor"></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="57"><highlight class="normal"></highlight></codeline>
+<codeline lineno="58" refid="ftsdc021__sdio_8h_1aafc2b0c434dff4a0903e4910181f9e81" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SDIO_CCCR_SD<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>0x01</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="59"><highlight class="normal"></highlight></codeline>
+<codeline lineno="60" refid="ftsdc021__sdio_8h_1af6a126e4949df74e7983c541a07e501a" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/><sp/>SDIO_SD_REV_1_01<sp/><sp/><sp/>0<sp/><sp/><sp/></highlight><highlight class="comment">/*<sp/>SD<sp/>Physical<sp/>Spec<sp/>Version<sp/>1.01<sp/>*/</highlight><highlight class="preprocessor"></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="61" refid="ftsdc021__sdio_8h_1a260c6eeb9330a1a6b543d6e2e58c8ce0" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/><sp/>SDIO_SD_REV_1_10<sp/><sp/><sp/>1<sp/><sp/><sp/></highlight><highlight class="comment">/*<sp/>SD<sp/>Physical<sp/>Spec<sp/>Version<sp/>1.10<sp/>*/</highlight><highlight class="preprocessor"></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="62" refid="ftsdc021__sdio_8h_1af16d009d7db47a503e15509e4f6b6d8b" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/><sp/>SDIO_SD_REV_2_00<sp/><sp/><sp/>2<sp/><sp/><sp/></highlight><highlight class="comment">/*<sp/>SD<sp/>Physical<sp/>Spec<sp/>Version<sp/>2.00<sp/>*/</highlight><highlight class="preprocessor"></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="63" refid="ftsdc021__sdio_8h_1a3191450dcd10b6fabedeedcc91379446" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/><sp/>SDIO_SD_REV_3_00<sp/><sp/><sp/>3<sp/><sp/><sp/></highlight><highlight class="comment">/*<sp/>SD<sp/>Physical<sp/>Spev<sp/>Version<sp/>3.00<sp/>*/</highlight><highlight class="preprocessor"></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="64"><highlight class="normal"></highlight></codeline>
+<codeline lineno="65" refid="ftsdc021__sdio_8h_1ac45e1be4c7c0f2fe54079d1cb13b175d" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SDIO_CCCR_IOEx<sp/><sp/><sp/><sp/><sp/><sp/>0x02</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="66" refid="ftsdc021__sdio_8h_1ad6fe5b2aabd867119dad4115e420c47e" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SDIO_CCCR_IORx<sp/><sp/><sp/><sp/><sp/><sp/>0x03</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="67"><highlight class="normal"></highlight></codeline>
+<codeline lineno="68" refid="ftsdc021__sdio_8h_1aec47600595be21ec9691924211a74036" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SDIO_CCCR_IENx<sp/><sp/><sp/><sp/><sp/><sp/>0x04<sp/><sp/><sp/><sp/></highlight><highlight class="comment">/*<sp/>Function/Master<sp/>Interrupt<sp/>Enable<sp/>*/</highlight><highlight class="preprocessor"></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="69" refid="ftsdc021__sdio_8h_1a8334beda73b6e02300a1059f92cf85ed" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SDIO_CCCR_INTx<sp/><sp/><sp/><sp/><sp/><sp/>0x05<sp/><sp/><sp/><sp/></highlight><highlight class="comment">/*<sp/>Function<sp/>Interrupt<sp/>Pending<sp/>*/</highlight><highlight class="preprocessor"></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="70"><highlight class="normal"></highlight></codeline>
+<codeline lineno="71" refid="ftsdc021__sdio_8h_1a7e061818bc8f923d5342c38721a1a501" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SDIO_CCCR_ABORT<sp/><sp/><sp/><sp/><sp/>0x06<sp/><sp/><sp/><sp/></highlight><highlight class="comment">/*<sp/>function<sp/>abort/card<sp/>reset<sp/>*/</highlight><highlight class="preprocessor"></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="72"><highlight class="normal"></highlight></codeline>
+<codeline lineno="73" refid="ftsdc021__sdio_8h_1a4f6cab8f3f3749363479e1c414dfea10" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SDIO_CCCR_IF<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>0x07<sp/><sp/><sp/><sp/></highlight><highlight class="comment">/*<sp/>bus<sp/>interface<sp/>controls<sp/>*/</highlight><highlight class="preprocessor"></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="74"><highlight class="normal"></highlight></codeline>
+<codeline lineno="75" refid="ftsdc021__sdio_8h_1ae27e74a6d04d8c65c1b2a75b722d1cfe" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/><sp/>SDIO_BUS_WIDTH_1BIT<sp/><sp/><sp/><sp/>0x00</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="76" refid="ftsdc021__sdio_8h_1adc2873eb55123885733c214ed4c3fc0d" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/><sp/>SDIO_BUS_WIDTH_4BIT<sp/><sp/><sp/><sp/>0x02</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="77" refid="ftsdc021__sdio_8h_1a94dd328fa957515a8f3c9b4eb3e59d9e" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/><sp/>SDIO_BUS_ECSI<sp/><sp/><sp/><sp/><sp/><sp/>0x20<sp/><sp/><sp/><sp/></highlight><highlight class="comment">/*<sp/>Enable<sp/>continuous<sp/>SPI<sp/>interrupt<sp/>*/</highlight><highlight class="preprocessor"></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="78" refid="ftsdc021__sdio_8h_1acd4e308d871a9389c97c72fdcc4c4830" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/><sp/>SDIO_BUS_SCSI<sp/><sp/><sp/><sp/><sp/><sp/>0x40<sp/><sp/><sp/><sp/></highlight><highlight class="comment">/*<sp/>Support<sp/>continuous<sp/>SPI<sp/>interrupt<sp/>*/</highlight><highlight class="preprocessor"></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="79"><highlight class="normal"></highlight></codeline>
+<codeline lineno="80" refid="ftsdc021__sdio_8h_1a3459cc7dfef603d1f5b6827fa557b83a" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/><sp/>SDIO_BUS_ASYNC_INT<sp/>0x20</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="81"><highlight class="normal"></highlight></codeline>
+<codeline lineno="82" refid="ftsdc021__sdio_8h_1ab88be085ef7f6512dbbce27ec6025be9" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/><sp/>SDIO_BUS_CD_DISABLE<sp/><sp/><sp/><sp/><sp/>0x80<sp/><sp/><sp/></highlight><highlight class="comment">/*<sp/>disable<sp/>pull-up<sp/>on<sp/>DAT3<sp/>(pin<sp/>1)<sp/>*/</highlight><highlight class="preprocessor"></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="83"><highlight class="normal"></highlight></codeline>
+<codeline lineno="84" refid="ftsdc021__sdio_8h_1a0b878d7e794d3edd127c3f08633efbbc" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SDIO_CCCR_CAPS<sp/><sp/><sp/><sp/><sp/><sp/>0x08</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="85"><highlight class="normal"></highlight></codeline>
+<codeline lineno="86" refid="ftsdc021__sdio_8h_1afe3d94abc2a80848fd6474ec1e36d0ae" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/><sp/>SDIO_CCCR_CAP_SDC<sp/><sp/>0x01<sp/><sp/><sp/><sp/></highlight><highlight class="comment">/*<sp/>can<sp/>do<sp/>CMD52<sp/>while<sp/>data<sp/>transfer<sp/>*/</highlight><highlight class="preprocessor"></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="87" refid="ftsdc021__sdio_8h_1aa49ca38400efee75d36346fd1307f8cf" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/><sp/>SDIO_CCCR_CAP_SMB<sp/><sp/>0x02<sp/><sp/><sp/><sp/></highlight><highlight class="comment">/*<sp/>can<sp/>do<sp/>multi-block<sp/>xfers<sp/>(CMD53)<sp/>*/</highlight><highlight class="preprocessor"></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="88" refid="ftsdc021__sdio_8h_1adbf6da6e966340bf8bc9df6b1cb85537" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/><sp/>SDIO_CCCR_CAP_SRW<sp/><sp/>0x04<sp/><sp/><sp/><sp/></highlight><highlight class="comment">/*<sp/>supports<sp/>read-wait<sp/>protocol<sp/>*/</highlight><highlight class="preprocessor"></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="89" refid="ftsdc021__sdio_8h_1a7f7363936fde6a94dce93bcbca1e13f1" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/><sp/>SDIO_CCCR_CAP_SBS<sp/><sp/>0x08<sp/><sp/><sp/><sp/></highlight><highlight class="comment">/*<sp/>supports<sp/>suspend/resume<sp/>*/</highlight><highlight class="preprocessor"></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="90" refid="ftsdc021__sdio_8h_1a7a5741617a1870148692ff101fbca9ee" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/><sp/>SDIO_CCCR_CAP_S4MI<sp/>0x10<sp/><sp/><sp/><sp/></highlight><highlight class="comment">/*<sp/>interrupt<sp/>during<sp/>4-bit<sp/>CMD53<sp/>*/</highlight><highlight class="preprocessor"></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="91" refid="ftsdc021__sdio_8h_1a8003817b3f4217eb08e7dd347477e53a" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/><sp/>SDIO_CCCR_CAP_E4MI<sp/>0x20<sp/><sp/><sp/><sp/></highlight><highlight class="comment">/*<sp/>enable<sp/>ints<sp/>during<sp/>4-bit<sp/>CMD53<sp/>*/</highlight><highlight class="preprocessor"></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="92" refid="ftsdc021__sdio_8h_1a1c52619c88c01fdbe38ceaa94835922d" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/><sp/>SDIO_CCCR_CAP_LSC<sp/><sp/>0x40<sp/><sp/><sp/><sp/></highlight><highlight class="comment">/*<sp/>low<sp/>speed<sp/>card<sp/>*/</highlight><highlight class="preprocessor"></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="93" refid="ftsdc021__sdio_8h_1a688d7850d25f4240c285ba926e8861b2" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/><sp/>SDIO_CCCR_CAP_4BLS<sp/>0x80<sp/><sp/><sp/><sp/></highlight><highlight class="comment">/*<sp/>4<sp/>bit<sp/>low<sp/>speed<sp/>card<sp/>*/</highlight><highlight class="preprocessor"></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="94"><highlight class="normal"></highlight></codeline>
+<codeline lineno="95" refid="ftsdc021__sdio_8h_1a8f97c16c091bd19b545bbe452581dfff" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SDIO_CCCR_CIS<sp/><sp/><sp/><sp/><sp/><sp/><sp/>0x09<sp/><sp/><sp/><sp/></highlight><highlight class="comment">/*<sp/>common<sp/>CIS<sp/>pointer<sp/>(3<sp/>bytes)<sp/>*/</highlight><highlight class="preprocessor"></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="96"><highlight class="normal"></highlight></codeline>
+<codeline lineno="97"><highlight class="normal"></highlight><highlight class="comment">/*<sp/>Following<sp/>4<sp/>regs<sp/>are<sp/>valid<sp/>only<sp/>if<sp/>SBS<sp/>is<sp/>set<sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="98" refid="ftsdc021__sdio_8h_1a74f9335125f2d1c6291cd48e6ebe41c9" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SDIO_CCCR_SUSPEND<sp/><sp/><sp/>0x0c</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="99" refid="ftsdc021__sdio_8h_1a0fa55ee0580a8f223bb00b7652fc6c26" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SDIO_CCCR_SELx<sp/><sp/><sp/><sp/><sp/><sp/>0x0d</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="100" refid="ftsdc021__sdio_8h_1a3574b0aeb96119c3edaef955306dbe67" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SDIO_CCCR_EXECx<sp/><sp/><sp/><sp/><sp/>0x0e</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="101" refid="ftsdc021__sdio_8h_1aa70644f04ea003cd077d61dc3d140d6d" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SDIO_CCCR_READYx<sp/><sp/><sp/><sp/>0x0f</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="102"><highlight class="normal"></highlight></codeline>
+<codeline lineno="103" refid="ftsdc021__sdio_8h_1aa462e6be5425ae501a6e017881705bab" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SDIO_CCCR_BLKSIZE<sp/><sp/><sp/>0x10</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="104"><highlight class="normal"></highlight></codeline>
+<codeline lineno="105" refid="ftsdc021__sdio_8h_1a81f9b4d42266aa70cb8d0df0eea89b92" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SDIO_CCCR_POWER<sp/><sp/><sp/><sp/><sp/>0x12</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="106"><highlight class="normal"></highlight></codeline>
+<codeline lineno="107" refid="ftsdc021__sdio_8h_1a353d2401da7eaa192b65840ad92678de" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/><sp/>SDIO_POWER_SMPC<sp/><sp/><sp/><sp/>0x01<sp/><sp/><sp/><sp/></highlight><highlight class="comment">/*<sp/>Supports<sp/>Master<sp/>Power<sp/>Control<sp/>*/</highlight><highlight class="preprocessor"></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="108" refid="ftsdc021__sdio_8h_1ae5ef60f97841889e33a3e0a3d54291ae" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/><sp/>SDIO_POWER_EMPC<sp/><sp/><sp/><sp/>0x02<sp/><sp/><sp/><sp/></highlight><highlight class="comment">/*<sp/>Enable<sp/>Master<sp/>Power<sp/>Control<sp/>*/</highlight><highlight class="preprocessor"></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="109"><highlight class="normal"></highlight></codeline>
+<codeline lineno="110" refid="ftsdc021__sdio_8h_1a05edbcb4a98831cbeac509f26e881de8" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SDIO_CCCR_SPEED<sp/><sp/><sp/><sp/><sp/>0x13</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="111"><highlight class="normal"></highlight></codeline>
+<codeline lineno="112" refid="ftsdc021__sdio_8h_1a81908430ede0b63646c49029abf8a0db" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/><sp/>SDIO_SPEED_SHS<sp/><sp/><sp/><sp/><sp/>0x01<sp/><sp/><sp/><sp/></highlight><highlight class="comment">/*<sp/>Supports<sp/>High-Speed<sp/>mode<sp/>*/</highlight><highlight class="preprocessor"></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="113" refid="ftsdc021__sdio_8h_1a3a9315b0fd1d8a1bb3314608100e6bd3" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/><sp/>SDIO_SPEED_BSS_SHIFT<sp/><sp/><sp/>1</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="114" refid="ftsdc021__sdio_8h_1ab83595f937e5fbc0e9a80818ffe830aa" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/><sp/>SDIO_SPEED_BSS_MASK<sp/><sp/><sp/><sp/>(7&lt;&lt;SDIO_SPEED_BSS_SHIFT)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="115" refid="ftsdc021__sdio_8h_1a2a52f53647afd1174573efc80923789c" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/><sp/>SDIO_SPEED_SDR12<sp/><sp/><sp/>(0&lt;&lt;SDIO_SPEED_BSS_SHIFT)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="116" refid="ftsdc021__sdio_8h_1a4cb4dca2e5033c38a76e297d55a40ac8" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/><sp/>SDIO_SPEED_SDR25<sp/><sp/><sp/>(1&lt;&lt;SDIO_SPEED_BSS_SHIFT)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="117" refid="ftsdc021__sdio_8h_1a021c0ac74e6636b0a07532c6196e78af" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/><sp/>SDIO_SPEED_SDR50<sp/><sp/><sp/>(2&lt;&lt;SDIO_SPEED_BSS_SHIFT)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="118" refid="ftsdc021__sdio_8h_1a63d08f87a4cd4a1a136e33812f64b35a" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/><sp/>SDIO_SPEED_SDR104<sp/><sp/>(3&lt;&lt;SDIO_SPEED_BSS_SHIFT)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="119" refid="ftsdc021__sdio_8h_1a562759621e98f89f26a86a6906c6b905" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/><sp/>SDIO_SPEED_DDR50<sp/><sp/><sp/>(4&lt;&lt;SDIO_SPEED_BSS_SHIFT)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="120" refid="ftsdc021__sdio_8h_1abb3fad31cd7de24980578c1c018478c6" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/><sp/>SDIO_SPEED_EHS<sp/><sp/><sp/><sp/><sp/>SDIO_SPEED_SDR25<sp/><sp/><sp/><sp/></highlight><highlight class="comment">/*<sp/>Enable<sp/>High-Speed<sp/>*/</highlight><highlight class="preprocessor"></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="121"><highlight class="normal"></highlight></codeline>
+<codeline lineno="122" refid="ftsdc021__sdio_8h_1afb72ff0aa5b90446db296af16bf9bb02" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SDIO_CCCR_UHS<sp/><sp/><sp/><sp/><sp/><sp/><sp/>0x14</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="123" refid="ftsdc021__sdio_8h_1a4985e4905776ed1fa31eb99e9582e6fb" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/><sp/>SDIO_UHS_SDR50<sp/><sp/><sp/><sp/><sp/>0x01</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="124" refid="ftsdc021__sdio_8h_1ab39517489fdaa0ee9e7b970c475c1824" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/><sp/>SDIO_UHS_SDR104<sp/><sp/><sp/><sp/>0x02</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="125" refid="ftsdc021__sdio_8h_1adc3807c1c3186f0f56749e0df18a8e86" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/><sp/>SDIO_UHS_DDR50<sp/><sp/><sp/><sp/><sp/>0x04</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="126"><highlight class="normal"></highlight></codeline>
+<codeline lineno="127" refid="ftsdc021__sdio_8h_1a3a5d01e688b18109ad2f19bc5d017f26" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SDIO_CCCR_DRIVE_STRENGTH<sp/>0x15</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="128" refid="ftsdc021__sdio_8h_1ab2a9fa05f15e80fea2b810764c3353de" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/><sp/>SDIO_SDTx_MASK<sp/><sp/><sp/><sp/><sp/>0x07</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="129" refid="ftsdc021__sdio_8h_1a7623475c865e83b134f549bac6723b08" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/><sp/>SDIO_DRIVE_SDTA<sp/><sp/><sp/><sp/>(1&lt;&lt;0)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="130" refid="ftsdc021__sdio_8h_1a77aeeee643b50f49ebbc8c5cec12a416" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/><sp/>SDIO_DRIVE_SDTC<sp/><sp/><sp/><sp/>(1&lt;&lt;1)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="131" refid="ftsdc021__sdio_8h_1abeaeb7b599415fbeff592dedb4339b33" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/><sp/>SDIO_DRIVE_SDTD<sp/><sp/><sp/><sp/>(1&lt;&lt;2)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="132" refid="ftsdc021__sdio_8h_1ae6aa4c1cc3089fcb524480d8feb5ad79" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/><sp/>SDIO_DRIVE_DTSx_MASK<sp/><sp/><sp/>0x03</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="133" refid="ftsdc021__sdio_8h_1a1cc72f080f028f3790ba934332a6e50d" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/><sp/>SDIO_DRIVE_DTSx_SHIFT<sp/><sp/>4</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="134" refid="ftsdc021__sdio_8h_1a6082b0c9b98bcd49a23b4f48f7bfb122" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/><sp/>SDIO_DTSx_SET_TYPE_B<sp/><sp/><sp/>(0<sp/>&lt;&lt;<sp/>SDIO_DRIVE_DTSx_SHIFT)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="135" refid="ftsdc021__sdio_8h_1ad533891d3fbb4f4fbacfb7581ff32e00" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/><sp/>SDIO_DTSx_SET_TYPE_A<sp/><sp/><sp/>(1<sp/>&lt;&lt;<sp/>SDIO_DRIVE_DTSx_SHIFT)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="136" refid="ftsdc021__sdio_8h_1a68899724483d9566ea45ab170c57751b" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/><sp/>SDIO_DTSx_SET_TYPE_C<sp/><sp/><sp/>(2<sp/>&lt;&lt;<sp/>SDIO_DRIVE_DTSx_SHIFT)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="137" refid="ftsdc021__sdio_8h_1a661dcec9b649a15b91b780d595acef75" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/><sp/>SDIO_DTSx_SET_TYPE_D<sp/><sp/><sp/>(3<sp/>&lt;&lt;<sp/>SDIO_DRIVE_DTSx_SHIFT)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="138"><highlight class="normal"></highlight><highlight class="comment">/*</highlight></codeline>
+<codeline lineno="139"><highlight class="comment"><sp/>*<sp/>Function<sp/>Basic<sp/>Registers<sp/>(FBR)</highlight></codeline>
+<codeline lineno="140"><highlight class="comment"><sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="141"><highlight class="normal"></highlight></codeline>
+<codeline lineno="142" refid="ftsdc021__sdio_8h_1abf116fd44be9a75d5b2c73f63efa2d09" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SDIO_FBR_BASE(f)<sp/><sp/><sp/><sp/>((f)<sp/>*<sp/>0x100)<sp/></highlight><highlight class="comment">/*<sp/>base<sp/>of<sp/>function<sp/>f&apos;s<sp/>FBRs<sp/>*/</highlight><highlight class="preprocessor"></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="143"><highlight class="normal"></highlight></codeline>
+<codeline lineno="144" refid="ftsdc021__sdio_8h_1a582d290a5232d529f86effc116ab1cce" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SDIO_FBR_STD_IF<sp/><sp/><sp/><sp/><sp/>0x00</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="145"><highlight class="normal"></highlight></codeline>
+<codeline lineno="146" refid="ftsdc021__sdio_8h_1a6107a416f5af92839d84905dd713e038" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/><sp/>SDIO_FBR_SUPPORTS_CSA<sp/><sp/>0x40<sp/><sp/><sp/><sp/></highlight><highlight class="comment">/*<sp/>supports<sp/>Code<sp/>Storage<sp/>Area<sp/>*/</highlight><highlight class="preprocessor"></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="147" refid="ftsdc021__sdio_8h_1a3535f14398ea46226b3337941b9e4637" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/><sp/>SDIO_FBR_ENABLE_CSA<sp/><sp/><sp/><sp/>0x80<sp/><sp/><sp/><sp/></highlight><highlight class="comment">/*<sp/>enable<sp/>Code<sp/>Storage<sp/>Area<sp/>*/</highlight><highlight class="preprocessor"></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="148"><highlight class="normal"></highlight></codeline>
+<codeline lineno="149" refid="ftsdc021__sdio_8h_1a396d66da778f3f124897db918d8738f9" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SDIO_FBR_STD_IF_EXT<sp/>0x01</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="150"><highlight class="normal"></highlight></codeline>
+<codeline lineno="151" refid="ftsdc021__sdio_8h_1a5c19443d68f21079091c42fc159f423f" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SDIO_FBR_POWER<sp/><sp/><sp/><sp/><sp/><sp/>0x02</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="152"><highlight class="normal"></highlight></codeline>
+<codeline lineno="153" refid="ftsdc021__sdio_8h_1a8c51d8d8d7af24a28607b9f234aaeb05" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/><sp/>SDIO_FBR_POWER_SPS<sp/>0x01<sp/><sp/><sp/><sp/></highlight><highlight class="comment">/*<sp/>Supports<sp/>Power<sp/>Selection<sp/>*/</highlight><highlight class="preprocessor"></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="154" refid="ftsdc021__sdio_8h_1aca856861cb9ca32b620b2a148ec73b18" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/><sp/>SDIO_FBR_POWER_EPS<sp/>0x02<sp/><sp/><sp/><sp/></highlight><highlight class="comment">/*<sp/>Enable<sp/>(low)<sp/>Power<sp/>Selection<sp/>*/</highlight><highlight class="preprocessor"></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="155"><highlight class="normal"></highlight></codeline>
+<codeline lineno="156" refid="ftsdc021__sdio_8h_1aea0ed052a9d94d2e2b96931752975858" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SDIO_FBR_CIS<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>0x09<sp/><sp/><sp/><sp/></highlight><highlight class="comment">/*<sp/>CIS<sp/>pointer<sp/>(3<sp/>bytes)<sp/>*/</highlight><highlight class="preprocessor"></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="157"><highlight class="normal"></highlight></codeline>
+<codeline lineno="158"><highlight class="normal"></highlight></codeline>
+<codeline lineno="159" refid="ftsdc021__sdio_8h_1a28fb27484353eb075d501b1ad7a76112" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SDIO_FBR_CSA<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>0x0C<sp/><sp/><sp/><sp/></highlight><highlight class="comment">/*<sp/>CSA<sp/>pointer<sp/>(3<sp/>bytes)<sp/>*/</highlight><highlight class="preprocessor"></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="160"><highlight class="normal"></highlight></codeline>
+<codeline lineno="161" refid="ftsdc021__sdio_8h_1a8478d07a4ad960646d8f082e9453a964" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SDIO_FBR_CSA_DATA<sp/><sp/><sp/>0x0F</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="162"><highlight class="normal"></highlight></codeline>
+<codeline lineno="163" refid="ftsdc021__sdio_8h_1aa3b59f951a49df7861c6ea11ab789554" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SDIO_FBR_BLKSIZE<sp/><sp/><sp/><sp/>0x10<sp/><sp/><sp/><sp/></highlight><highlight class="comment">/*<sp/>block<sp/>size<sp/>(2<sp/>bytes)<sp/>*/</highlight><highlight class="preprocessor"></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="164"><highlight class="normal"></highlight></codeline>
+<codeline lineno="165"><highlight class="normal"></highlight></codeline>
+<codeline lineno="166"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight></codeline>
+    </programlisting>
+    <location file="arcs-base/hal/chip/arcs/include/register/ftsdc021_sdio.h"/>
+  </compounddef>
+</doxygen>

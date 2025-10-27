@@ -1,0 +1,300 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="net__ip_8h" kind="file" language="C++">
+    <compoundname>net_ip.h</compoundname>
+    <innerclass refid="structip__addr__cfg" prot="public">ip_addr_cfg</innerclass>
+    <sectiondef kind="enum">
+      <memberdef kind="enum" id="net__ip_8h_1a0c9cb9c176bf7584781f679b695168a6" prot="public" static="no" strong="no">
+        <type></type>
+        <name>ip_addr_mode</name>
+        <enumvalue id="net__ip_8h_1a0c9cb9c176bf7584781f679b695168a6a6a8336dff765e71f22c109099507d1ce" prot="public">
+          <name>IP_ADDR_NONE</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="net__ip_8h_1a0c9cb9c176bf7584781f679b695168a6abd2da3138397592c79dae2eddf063393" prot="public">
+          <name>IP_ADDR_STATIC_IPV4</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="net__ip_8h_1a0c9cb9c176bf7584781f679b695168a6a9dd5a311b9f0601c1980e9a5fec88a82" prot="public">
+          <name>IP_ADDR_DHCP_CLIENT</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Enum for IP address configuration mode </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_ip.h" line="20" column="1" bodyfile="arcs-base/hal/chip/arcs/include/net/net_ip.h" bodystart="21" bodyend="25"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="func">
+      <memberdef kind="function" id="net__ip_8h_1ad236716aae45dd788122a411c2e76ec0" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int ls_get_ip</definition>
+        <argsstring>(int vif_idx, struct ip_addr_cfg *cfg)</argsstring>
+        <name>ls_get_ip</name>
+        <param>
+          <type>int</type>
+          <declname>vif_idx</declname>
+        </param>
+        <param>
+          <type>struct <ref refid="structip__addr__cfg" kindref="compound">ip_addr_cfg</ref> *</type>
+          <declname>cfg</declname>
+        </param>
+        <briefdescription>
+<para>Retrieve IP address configuration of an interface. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>This function can be used to retrieve ip address of an interface. So far only IPv4 is supported.</para>
+<para><simplesect kind="note"><para>This function can only be used if the NET_AL implements the IP related functions</para>
+</simplesect>
+<parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">vif_idx</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Index of the interface </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="out">cfg</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Configuration of the interface</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>LS_OK on success and LS_NET_IP_ERR_XXX if any error occurred. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_ip.h" line="100" column="5" declfile="arcs-base/hal/chip/arcs/include/net/net_ip.h" declline="100" declcolumn="5"/>
+      </memberdef>
+      <memberdef kind="function" id="net__ip_8h_1a75adf61f09c7eec06e5bdd802abbfde8" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int ls_dhcpc_start</definition>
+        <argsstring>(int vif_idx)</argsstring>
+        <name>ls_dhcpc_start</name>
+        <param>
+          <type>int</type>
+          <declname>vif_idx</declname>
+        </param>
+        <briefdescription>
+<para>Start DHCPC for an interface. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="note"><para>This function can only be used if the NET_AL implements the IP related functions</para>
+</simplesect>
+<parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">vif_idx</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Index of the interface</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>LS_OK on success and LS_NET_IP_ERR_XXX if any error occurred. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_ip.h" line="113" column="5" declfile="arcs-base/hal/chip/arcs/include/net/net_ip.h" declline="113" declcolumn="5"/>
+      </memberdef>
+      <memberdef kind="function" id="net__ip_8h_1a7fa4442906410ad6ffee44fbeffeb54d" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int ls_set_static_ip</definition>
+        <argsstring>(int vif_idx, struct ip_addr_cfg *cfg)</argsstring>
+        <name>ls_set_static_ip</name>
+        <param>
+          <type>int</type>
+          <declname>vif_idx</declname>
+        </param>
+        <param>
+          <type>struct <ref refid="structip__addr__cfg" kindref="compound">ip_addr_cfg</ref> *</type>
+          <declname>cfg</declname>
+        </param>
+        <briefdescription>
+<para>Configure an interface static IP address. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="note"><para>This function can only be used if the NET_AL implements the IP related functions</para>
+</simplesect>
+<parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">vif_idx</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Index of the interface </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="in">cfg</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Configuration of the interface</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>LS_OK on success and LS_NET_IP_ERR_XXX if any error occurred. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_ip.h" line="127" column="5" declfile="arcs-base/hal/chip/arcs/include/net/net_ip.h" declline="127" declcolumn="5"/>
+      </memberdef>
+      <memberdef kind="function" id="net__ip_8h_1af008382e5f5f345abd1426612c34da5b" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int ls_dhcpc_stop</definition>
+        <argsstring>(int vif_idx)</argsstring>
+        <name>ls_dhcpc_stop</name>
+        <param>
+          <type>int</type>
+          <declname>vif_idx</declname>
+        </param>
+        <briefdescription>
+<para>Stop DHCPC for an interface. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="note"><para>This function can only be used if the NET_AL implements the IP related functions</para>
+</simplesect>
+<parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">vif_idx</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Index of the interface</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>LS_OK on success and LS_NET_IP_ERR_XXX if any error occurred. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_ip.h" line="141" column="5" declfile="arcs-base/hal/chip/arcs/include/net/net_ip.h" declline="141" declcolumn="5"/>
+      </memberdef>
+      <memberdef kind="function" id="net__ip_8h_1a2903708895b88d7584270b33ba9e34d8" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int ls_dhcps_start</definition>
+        <argsstring>(int vif_idx)</argsstring>
+        <name>ls_dhcps_start</name>
+        <param>
+          <type>int</type>
+          <declname>vif_idx</declname>
+        </param>
+        <briefdescription>
+<para>Start DHCP Server for SoftAP interface. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">vif_idx</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Index of the interface</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>LS_OK on success and LS_NET_IP_ERR_XXX if any error occurred. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_ip.h" line="153" column="5" declfile="arcs-base/hal/chip/arcs/include/net/net_ip.h" declline="153" declcolumn="5"/>
+      </memberdef>
+      <memberdef kind="function" id="net__ip_8h_1a082ddf57c69cd874ff491aa69de31b2d" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int ls_dhcps_stop</definition>
+        <argsstring>(void)</argsstring>
+        <name>ls_dhcps_stop</name>
+        <param>
+          <type>void</type>
+        </param>
+        <briefdescription>
+<para>Stop DHCP Server for SoftAP interface. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="return"><para>LS_OK on success and LS_NET_IP_ERR_XXX if any error occurred. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_ip.h" line="163" column="5" declfile="arcs-base/hal/chip/arcs/include/net/net_ip.h" declline="163" declcolumn="5"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>Definitions for net ip. </para>
+    </briefdescription>
+    <detaileddescription>
+<para>Copyright (C) ListenAI 2024-2099 </para>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="normal"></highlight></codeline>
+<codeline lineno="13"><highlight class="normal"></highlight><highlight class="preprocessor">#ifndef<sp/>_NET_IP_H_</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="14"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>_NET_IP_H_</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="15"><highlight class="normal"></highlight></codeline>
+<codeline lineno="16"><highlight class="normal"></highlight></codeline>
+<codeline lineno="20" refid="net__ip_8h_1a0c9cb9c176bf7584781f679b695168a6" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">enum</highlight><highlight class="normal"><sp/><ref refid="net__ip_8h_1a0c9cb9c176bf7584781f679b695168a6" kindref="member">ip_addr_mode</ref></highlight></codeline>
+<codeline lineno="21"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="22" refid="net__ip_8h_1a0c9cb9c176bf7584781f679b695168a6a6a8336dff765e71f22c109099507d1ce" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="net__ip_8h_1a0c9cb9c176bf7584781f679b695168a6a6a8336dff765e71f22c109099507d1ce" kindref="member">IP_ADDR_NONE</ref>,</highlight></codeline>
+<codeline lineno="23" refid="net__ip_8h_1a0c9cb9c176bf7584781f679b695168a6abd2da3138397592c79dae2eddf063393" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="net__ip_8h_1a0c9cb9c176bf7584781f679b695168a6abd2da3138397592c79dae2eddf063393" kindref="member">IP_ADDR_STATIC_IPV4</ref>,</highlight></codeline>
+<codeline lineno="24" refid="net__ip_8h_1a0c9cb9c176bf7584781f679b695168a6a9dd5a311b9f0601c1980e9a5fec88a82" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="net__ip_8h_1a0c9cb9c176bf7584781f679b695168a6a9dd5a311b9f0601c1980e9a5fec88a82" kindref="member">IP_ADDR_DHCP_CLIENT</ref>,</highlight></codeline>
+<codeline lineno="25"><highlight class="normal">};</highlight></codeline>
+<codeline lineno="26"><highlight class="normal"></highlight></codeline>
+<codeline lineno="30" refid="structip__addr__cfg" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="structip__addr__cfg" kindref="compound">ip_addr_cfg</ref></highlight></codeline>
+<codeline lineno="31"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="36" refid="structip__addr__cfg_1acaf819de7f6a8a451386b0a965208c6c" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">enum</highlight><highlight class="normal"><sp/><ref refid="net__ip_8h_1a0c9cb9c176bf7584781f679b695168a6" kindref="member">ip_addr_mode</ref><sp/><ref refid="structip__addr__cfg_1acaf819de7f6a8a451386b0a965208c6c" kindref="member">mode</ref>;</highlight></codeline>
+<codeline lineno="41" refid="structip__addr__cfg_1a5aaeb72eaa8b60972472e38830c02448" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="structip__addr__cfg_1a5aaeb72eaa8b60972472e38830c02448" kindref="member">default_output</ref>;</highlight></codeline>
+<codeline lineno="42"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">union</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="43"><highlight class="normal"><sp/><sp/><sp/><sp/>{</highlight></codeline>
+<codeline lineno="50"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">struct</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="51"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>{</highlight></codeline>
+<codeline lineno="55" refid="structip__addr__cfg_1a5d4d321798d71f84c18ce3218a702d99" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>uint32_t<sp/><ref refid="structip__addr__cfg_1a5d4d321798d71f84c18ce3218a702d99" kindref="member">addr</ref>;</highlight></codeline>
+<codeline lineno="59" refid="structip__addr__cfg_1aa255eef7fa9958098f8a453e4fdf7ad5" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>uint32_t<sp/><ref refid="structip__addr__cfg_1aa255eef7fa9958098f8a453e4fdf7ad5" kindref="member">mask</ref>;</highlight></codeline>
+<codeline lineno="63" refid="structip__addr__cfg_1a4f336932643d92bb8dc4946f14f18e45" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>uint32_t<sp/><ref refid="structip__addr__cfg_1a4f336932643d92bb8dc4946f14f18e45" kindref="member">gw</ref>;</highlight></codeline>
+<codeline lineno="67" refid="structip__addr__cfg_1acce08511caf1587fd90c40e434809065" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>uint32_t<sp/><ref refid="structip__addr__cfg_1acce08511caf1587fd90c40e434809065" kindref="member">dns</ref>;</highlight></codeline>
+<codeline lineno="68" refid="structip__addr__cfg_1ad5d1a62d55e8b2649119e09eeaa848d1" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}<sp/><ref refid="structip__addr__cfg_1ad5d1a62d55e8b2649119e09eeaa848d1" kindref="member">ipv4</ref>;</highlight></codeline>
+<codeline lineno="74"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">struct</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="75"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>{</highlight></codeline>
+<codeline lineno="79" refid="structip__addr__cfg_1a37729d3676b7f8d78561300717a10dd6" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>uint32_t<sp/><ref refid="structip__addr__cfg_1a37729d3676b7f8d78561300717a10dd6" kindref="member">to_ms</ref>;</highlight></codeline>
+<codeline lineno="80" refid="structip__addr__cfg_1a621a29888b287d3d420d5db8d2c5de30" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}<sp/><ref refid="structip__addr__cfg_1a621a29888b287d3d420d5db8d2c5de30" kindref="member">dhcp</ref>;</highlight></codeline>
+<codeline lineno="81"><highlight class="normal"><sp/><sp/><sp/><sp/>};</highlight></codeline>
+<codeline lineno="82"><highlight class="normal">};</highlight></codeline>
+<codeline lineno="83"><highlight class="normal"></highlight></codeline>
+<codeline lineno="100" refid="net__ip_8h_1ad236716aae45dd788122a411c2e76ec0" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="net__ip_8h_1ad236716aae45dd788122a411c2e76ec0" kindref="member">ls_get_ip</ref>(</highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>vif_idx,<sp/></highlight><highlight class="keyword">struct</highlight><highlight class="normal"><sp/><ref refid="structip__addr__cfg" kindref="compound">ip_addr_cfg</ref><sp/>*cfg);</highlight></codeline>
+<codeline lineno="113" refid="net__ip_8h_1a75adf61f09c7eec06e5bdd802abbfde8" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="net__ip_8h_1a75adf61f09c7eec06e5bdd802abbfde8" kindref="member">ls_dhcpc_start</ref>(</highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>vif_idx);</highlight></codeline>
+<codeline lineno="127" refid="net__ip_8h_1a7fa4442906410ad6ffee44fbeffeb54d" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="net__ip_8h_1a7fa4442906410ad6ffee44fbeffeb54d" kindref="member">ls_set_static_ip</ref>(</highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>vif_idx,<sp/></highlight><highlight class="keyword">struct</highlight><highlight class="normal"><sp/><ref refid="structip__addr__cfg" kindref="compound">ip_addr_cfg</ref><sp/>*cfg);</highlight></codeline>
+<codeline lineno="128"><highlight class="normal"></highlight></codeline>
+<codeline lineno="141" refid="net__ip_8h_1af008382e5f5f345abd1426612c34da5b" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="net__ip_8h_1af008382e5f5f345abd1426612c34da5b" kindref="member">ls_dhcpc_stop</ref>(</highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>vif_idx);</highlight></codeline>
+<codeline lineno="142"><highlight class="normal"></highlight></codeline>
+<codeline lineno="153" refid="net__ip_8h_1a2903708895b88d7584270b33ba9e34d8" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="net__ip_8h_1a2903708895b88d7584270b33ba9e34d8" kindref="member">ls_dhcps_start</ref>(</highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>vif_idx);</highlight></codeline>
+<codeline lineno="154"><highlight class="normal"></highlight></codeline>
+<codeline lineno="163" refid="net__ip_8h_1a082ddf57c69cd874ff491aa69de31b2d" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="net__ip_8h_1a082ddf57c69cd874ff491aa69de31b2d" kindref="member">ls_dhcps_stop</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="164"><highlight class="normal"></highlight></codeline>
+<codeline lineno="166"><highlight class="normal"></highlight></codeline>
+<codeline lineno="167"><highlight class="normal"></highlight><highlight class="preprocessor">#endif<sp/></highlight><highlight class="comment">//<sp/>_NET_IP_H_</highlight><highlight class="normal"></highlight></codeline>
+    </programlisting>
+    <location file="arcs-base/hal/chip/arcs/include/net/net_ip.h"/>
+  </compounddef>
+</doxygen>

@@ -1,0 +1,5 @@
+var structCMN__MAILBOX__REG__CP__MAILBOX__LOCK__BITS =
+[
+    [ "CP_MAILBOX_LOCK", "structCMN__MAILBOX__REG__CP__MAILBOX__LOCK__BITS.html#ae7c57d03465eb9ad0419723d69efe652", null ],
+    [ "RESV_1_31", "structCMN__MAILBOX__REG__CP__MAILBOX__LOCK__BITS.html#a1e305b9945ea23bf362a9995676f3417", null ]
+];

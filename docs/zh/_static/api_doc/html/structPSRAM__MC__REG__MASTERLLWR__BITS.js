@@ -1,0 +1,20 @@
+var structPSRAM__MC__REG__MASTERLLWR__BITS =
+[
+    [ "MASTER0_LLWR_EN", "structPSRAM__MC__REG__MASTERLLWR__BITS.html#a22f11abf0f9b840ae0be6ae4684d6bbb", null ],
+    [ "MASTER10_LLWR_EN", "structPSRAM__MC__REG__MASTERLLWR__BITS.html#a54db82bf24c83a13690f97845d7ef357", null ],
+    [ "MASTER11_LLWR_EN", "structPSRAM__MC__REG__MASTERLLWR__BITS.html#a9b69787ea181147170b825f0e30d2eb0", null ],
+    [ "MASTER12_LLWR_EN", "structPSRAM__MC__REG__MASTERLLWR__BITS.html#a2d0421e4126c43d465e3353f604b2fc8", null ],
+    [ "MASTER13_LLWR_EN", "structPSRAM__MC__REG__MASTERLLWR__BITS.html#a84e218fccc78c254da2bb70447d74491", null ],
+    [ "MASTER14_LLWR_EN", "structPSRAM__MC__REG__MASTERLLWR__BITS.html#aae85f8c74c05caa2a9a98741e2b3a4de", null ],
+    [ "MASTER15_LLWR_EN", "structPSRAM__MC__REG__MASTERLLWR__BITS.html#a34a1cdd73300c2a665887c6dad4e3a63", null ],
+    [ "MASTER1_LLWR_EN", "structPSRAM__MC__REG__MASTERLLWR__BITS.html#aa271364a3611b13c8202a94d0d559dc7", null ],
+    [ "MASTER2_LLWR_EN", "structPSRAM__MC__REG__MASTERLLWR__BITS.html#a537ad3b3a2b33102ecb5499b263fa028", null ],
+    [ "MASTER3_LLWR_EN", "structPSRAM__MC__REG__MASTERLLWR__BITS.html#ac8ca63d4eacdeb948230411fc26be614", null ],
+    [ "MASTER4_LLWR_EN", "structPSRAM__MC__REG__MASTERLLWR__BITS.html#af1fbf04ccb7f812468288470c891c230", null ],
+    [ "MASTER5_LLWR_EN", "structPSRAM__MC__REG__MASTERLLWR__BITS.html#a7167d6bcf3f93a30bbe14b2c96f1bca7", null ],
+    [ "MASTER6_LLWR_EN", "structPSRAM__MC__REG__MASTERLLWR__BITS.html#a759e66efe3449cbc8ed76a1f7233c028", null ],
+    [ "MASTER7_LLWR_EN", "structPSRAM__MC__REG__MASTERLLWR__BITS.html#a8db1a5a1c717b5ac2fce5439731342aa", null ],
+    [ "MASTER8_LLWR_EN", "structPSRAM__MC__REG__MASTERLLWR__BITS.html#a30f7f41bf8cd0e929c61b84312cb8898", null ],
+    [ "MASTER9_LLWR_EN", "structPSRAM__MC__REG__MASTERLLWR__BITS.html#a8f656279ebf175c275e057fad8c9b365", null ],
+    [ "RESV_16_31", "structPSRAM__MC__REG__MASTERLLWR__BITS.html#a446d5074e3fddbc351c36d2770edeb99", null ]
+];

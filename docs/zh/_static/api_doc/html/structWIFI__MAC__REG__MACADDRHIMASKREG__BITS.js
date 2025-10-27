@@ -1,0 +1,5 @@
+var structWIFI__MAC__REG__MACADDRHIMASKREG__BITS =
+[
+    [ "MACADDRHIGHMASK", "structWIFI__MAC__REG__MACADDRHIMASKREG__BITS.html#aeb7ffae4484ae5985a3f90da433f84bd", null ],
+    [ "RESV_16_31", "structWIFI__MAC__REG__MACADDRHIMASKREG__BITS.html#a943dee4ee8fdf81ce03e2b2a8cf09bc8", null ]
+];

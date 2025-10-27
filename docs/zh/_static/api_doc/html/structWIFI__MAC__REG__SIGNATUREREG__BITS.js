@@ -1,0 +1,4 @@
+var structWIFI__MAC__REG__SIGNATUREREG__BITS =
+[
+    [ "SIGNATURE", "structWIFI__MAC__REG__SIGNATUREREG__BITS.html#a57b049efe650f2ed6940cf5068a93cf6", null ]
+];

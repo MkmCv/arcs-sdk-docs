@@ -1,0 +1,27 @@
+var structBT__REG__LSBTCNTL__BITS =
+[
+    [ "ARQNDSB", "structBT__REG__LSBTCNTL__BITS.html#afabdbc116a8dd87c277904124e0aa722", null ],
+    [ "CRCDSB", "structBT__REG__LSBTCNTL__BITS.html#a151b5ced11d7ddbd491d8f556a83e632", null ],
+    [ "CRYPTDSB", "structBT__REG__LSBTCNTL__BITS.html#a8a25cea46cbb6fc9e3aaad8af23b4b2a", null ],
+    [ "CX_DNABORT", "structBT__REG__LSBTCNTL__BITS.html#acca26d1319ac16e52d63ba6d2c21f6a7", null ],
+    [ "CX_RXBSYENA", "structBT__REG__LSBTCNTL__BITS.html#a7bb1e92169dbdd17c3fffed62cf2665a", null ],
+    [ "CX_TXBSYENA", "structBT__REG__LSBTCNTL__BITS.html#a7552509e813ebea935f258463664c0a9", null ],
+    [ "FLOWDSB", "structBT__REG__LSBTCNTL__BITS.html#a408e9856853e6c00303516e61cd4d8aa", null ],
+    [ "HOPDSB", "structBT__REG__LSBTCNTL__BITS.html#a1adc56a7f5d1c2574a0db35121f1c5b9", null ],
+    [ "LMPFLOWDSB", "structBT__REG__LSBTCNTL__BITS.html#a8808a31c8d40cde400db8174b3efe174", null ],
+    [ "LSBTEN", "structBT__REG__LSBTCNTL__BITS.html#ae7622fb7d8087e0de80c9383054a5212", null ],
+    [ "MASTER_SOFT_RST", "structBT__REG__LSBTCNTL__BITS.html#a1b4355b42dcebe7f702818eaa263c308", null ],
+    [ "MASTER_TGSOFT_RST", "structBT__REG__LSBTCNTL__BITS.html#a51bf3a1266aaa8418292cdd6dcf141d1", null ],
+    [ "NWINSIZE", "structBT__REG__LSBTCNTL__BITS.html#a4fbe977e648809ce2c2a956e4a0ae66c", null ],
+    [ "PAGEINQ_ABORT", "structBT__REG__LSBTCNTL__BITS.html#abe059921ca112f0019ae6121b57d0a49", null ],
+    [ "RADIOCNTL_SOFT_RST", "structBT__REG__LSBTCNTL__BITS.html#a92f3483140f3886dad8b3c9ee66e1efa", null ],
+    [ "REG_SOFT_RST", "structBT__REG__LSBTCNTL__BITS.html#aff0b2e38602c9e68bb494f0d89fc8461", null ],
+    [ "RESV_24_26", "structBT__REG__LSBTCNTL__BITS.html#aa0378dd686a1948eb05453a4e8f1fdad", null ],
+    [ "RESV_6_7", "structBT__REG__LSBTCNTL__BITS.html#a93f4c7c28dd9300f0eedb3c240c35eab", null ],
+    [ "RFTEST_ABORT", "structBT__REG__LSBTCNTL__BITS.html#a2173403b5f95ce54ce2eb0bfe74285a1", null ],
+    [ "SCAN_ABORT", "structBT__REG__LSBTCNTL__BITS.html#a2d4935c818d9e3ce1ef2b6e0b45075db", null ],
+    [ "SEQNDSB", "structBT__REG__LSBTCNTL__BITS.html#a99d687c5a3a51b6257e2e61ca7e8eea9", null ],
+    [ "SNIFF_ABORT", "structBT__REG__LSBTCNTL__BITS.html#a6c28ad11267a76ca18852833bee0dea7", null ],
+    [ "SWINT_REQ", "structBT__REG__LSBTCNTL__BITS.html#ab7d77f559d817f0ae1fdac8b979bc9aa", null ],
+    [ "WHITDSB", "structBT__REG__LSBTCNTL__BITS.html#a1def09c8db52dfc931331f93da66a28d", null ]
+];

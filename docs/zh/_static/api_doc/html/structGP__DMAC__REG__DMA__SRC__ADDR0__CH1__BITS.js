@@ -1,0 +1,4 @@
+var structGP__DMAC__REG__DMA__SRC__ADDR0__CH1__BITS =
+[
+    [ "CFG_SRC_ADDR0_CH1", "structGP__DMAC__REG__DMA__SRC__ADDR0__CH1__BITS.html#a6d0a7763f71699aaa79d15332392997d", null ]
+];

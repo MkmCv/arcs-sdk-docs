@@ -1,0 +1,9 @@
+var structWIFI__MDMCFG__REG__RXFOESTCTRL__BITS =
+[
+    [ "FOESTFDDATAEN", "structWIFI__MDMCFG__REG__RXFOESTCTRL__BITS.html#a84337d9ad9fca410841a76b3aea7df95", null ],
+    [ "FOESTFDPREAMBEN", "structWIFI__MDMCFG__REG__RXFOESTCTRL__BITS.html#a5f3a35f88f5c9e2119f6d082ecf5afb3", null ],
+    [ "FOESTTDEN", "structWIFI__MDMCFG__REG__RXFOESTCTRL__BITS.html#af3896bf83d64fc243ec4d8e5e498675a", null ],
+    [ "INVCARRIERFREQ", "structWIFI__MDMCFG__REG__RXFOESTCTRL__BITS.html#afa9d532a8c1d58707dab1fbdcd95597d", null ],
+    [ "RESV_15_23", "structWIFI__MDMCFG__REG__RXFOESTCTRL__BITS.html#ab76cb75b9508f2561ab8e78cb6a9cca1", null ],
+    [ "RESV_27_31", "structWIFI__MDMCFG__REG__RXFOESTCTRL__BITS.html#a816b61b56f53ae306b4e700c9b873f7e", null ]
+];

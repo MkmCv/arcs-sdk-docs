@@ -1,0 +1,2559 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="spiflash_8h" kind="file" language="C++">
+    <compoundname>spiflash.h</compoundname>
+    <includes local="no">sys/types.h</includes>
+    <includes local="no">stdbool.h</includes>
+    <includes local="no">stdint.h</includes>
+    <includes local="yes">types.h</includes>
+    <includedby refid="ota_8c" local="yes">arcs-base/hal/chip/arcs/driver/ota/ota.c</includedby>
+    <includedby refid="arcs-base_2hal_2chip_2arcs_2driver_2spiflash_2platform_8c" local="yes">arcs-base/hal/chip/arcs/driver/spiflash/platform.c</includedby>
+    <includedby refid="spiflash_8c" local="yes">arcs-base/hal/chip/arcs/driver/spiflash/spiflash.c</includedby>
+    <includedby refid="flash__if_8h" local="yes">arcs-base/hal/chip/arcs/include/flash_if.h</includedby>
+    <includedby refid="arcs__flash_8c" local="yes">components/flash/arcs_flash.c</includedby>
+    <incdepgraph>
+      <node id="1">
+        <label>arcs-base/hal/chip/arcs/include/spiflash.h</label>
+        <link refid="spiflash_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+      </node>
+      <node id="3">
+        <label>stdbool.h</label>
+      </node>
+      <node id="4">
+        <label>stdint.h</label>
+      </node>
+      <node id="2">
+        <label>sys/types.h</label>
+      </node>
+      <node id="5">
+        <label>types.h</label>
+      </node>
+    </incdepgraph>
+    <invincdepgraph>
+      <node id="2">
+        <label>arcs-base/hal/chip/arcs/driver/ota/ota.c</label>
+        <link refid="ota_8c"/>
+      </node>
+      <node id="3">
+        <label>arcs-base/hal/chip/arcs/driver/spiflash/platform.c</label>
+        <link refid="arcs-base_2hal_2chip_2arcs_2driver_2spiflash_2platform_8c"/>
+      </node>
+      <node id="4">
+        <label>arcs-base/hal/chip/arcs/driver/spiflash/spiflash.c</label>
+        <link refid="spiflash_8c"/>
+      </node>
+      <node id="5">
+        <label>arcs-base/hal/chip/arcs/include/flash_if.h</label>
+        <link refid="flash__if_8h"/>
+      </node>
+      <node id="1">
+        <label>arcs-base/hal/chip/arcs/include/spiflash.h</label>
+        <link refid="spiflash_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+      </node>
+      <node id="6">
+        <label>components/flash/arcs_flash.c</label>
+        <link refid="arcs__flash_8c"/>
+      </node>
+    </invincdepgraph>
+    <innerclass refid="structFLASH__DEV" prot="public">FLASH_DEV</innerclass>
+    <innerclass refid="structFLASH__SFDP__TAB" prot="public">FLASH_SFDP_TAB</innerclass>
+    <innerclass refid="structFLASH__SFDP__JEDEC" prot="public">FLASH_SFDP_JEDEC</innerclass>
+    <innerclass refid="structflash__pages__info" prot="public">flash_pages_info</innerclass>
+    <sectiondef kind="define">
+      <memberdef kind="define" id="spiflash_8h_1a31dc75a1891ff77f8470c77fd24f92fd" prot="public" static="no">
+        <name>INDIVIDUAL_BLK_PROTECT</name>
+        <initializer>0</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/spiflash.h" line="75" column="9" bodyfile="arcs-base/hal/chip/arcs/include/spiflash.h" bodystart="75" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="spiflash_8h_1a44abc499b66449a1c47364fe61625c17" prot="public" static="no">
+        <name>SPIROM_ID_VERSION</name>
+        <initializer>0x1420c2 /* MXIC 25L8006  */</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/spiflash.h" line="79" column="9" bodyfile="arcs-base/hal/chip/arcs/include/spiflash.h" bodystart="79" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="spiflash_8h_1a3c97093645993a38706f85c844df3367" prot="public" static="no">
+        <name>SPIROM_ID_MASK</name>
+        <initializer>0x00ffffff</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/spiflash.h" line="81" column="9" bodyfile="arcs-base/hal/chip/arcs/include/spiflash.h" bodystart="81" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="spiflash_8h_1a75230dfec04daf151a5a22a149c833a6" prot="public" static="no">
+        <name>SPIROM_OP_READ</name>
+        <initializer>0x03      /*-- read --*/</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/spiflash.h" line="82" column="9" bodyfile="arcs-base/hal/chip/arcs/include/spiflash.h" bodystart="82" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="spiflash_8h_1a0cbfcf70ef9e368eea4227531430f924" prot="public" static="no">
+        <name>SPIROM_OP_QFAST_READ</name>
+        <initializer>0xeb /*-- quad read in higher speed --*/</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/spiflash.h" line="83" column="9" bodyfile="arcs-base/hal/chip/arcs/include/spiflash.h" bodystart="83" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="spiflash_8h_1aba0bfa7434a4947941dc81f0bdb7cada" prot="public" static="no">
+        <name>SPIROM_OP_QFAST_READA4</name>
+        <initializer>0xec /*-- quad read in higher speed --*/</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/spiflash.h" line="84" column="9" bodyfile="arcs-base/hal/chip/arcs/include/spiflash.h" bodystart="84" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="spiflash_8h_1ae2b4e98f60acb4dc82b834b5183f11f8" prot="public" static="no">
+        <name>SPIROM_OP_FAST_READ</name>
+        <initializer>0x0b /*-- read in higher speed --*/</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/spiflash.h" line="85" column="9" bodyfile="arcs-base/hal/chip/arcs/include/spiflash.h" bodystart="85" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="spiflash_8h_1a35614f7141fa60ab3107256ad584f63e" prot="public" static="no">
+        <name>SPIROM_OP_FAST_READA4</name>
+        <initializer>0x0c /*-- read in higher speed --*/</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/spiflash.h" line="86" column="9" bodyfile="arcs-base/hal/chip/arcs/include/spiflash.h" bodystart="86" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="spiflash_8h_1a6b1f438830bd55b2a17a39e45d4f60c6" prot="public" static="no">
+        <name>SPIROM_OP_DFAST_READ</name>
+        <initializer>0xbb /*-- dual read in higher speed --*/</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/spiflash.h" line="87" column="9" bodyfile="arcs-base/hal/chip/arcs/include/spiflash.h" bodystart="87" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="spiflash_8h_1a8eed5891caaabb6fa3717a36a94e3f5d" prot="public" static="no">
+        <name>SPIROM_OP_DFAST_READA4</name>
+        <initializer>0xbc /*-- dual read in higher speed --*/</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/spiflash.h" line="88" column="9" bodyfile="arcs-base/hal/chip/arcs/include/spiflash.h" bodystart="88" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="spiflash_8h_1a507cb9c9edb38d33ad172af62aa388f0" prot="public" static="no">
+        <name>SPIROM_OP_RDID</name>
+        <initializer>0x9f      /*-- manufacturer/device ID read --*/</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/spiflash.h" line="89" column="9" bodyfile="arcs-base/hal/chip/arcs/include/spiflash.h" bodystart="89" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="spiflash_8h_1a434f13563ceef13981b05a76b9bd7db5" prot="public" static="no">
+        <name>SPIROM_OP_RUID</name>
+        <initializer>0x4b /* -- read unique <ref refid="ic__message_8c_1a1e6927fa1486224044e568f9c370519b" kindref="member">id</ref> --*/</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/spiflash.h" line="90" column="9" bodyfile="arcs-base/hal/chip/arcs/include/spiflash.h" bodystart="90" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="spiflash_8h_1a912956d540c5b221ed164a74e583dc1a" prot="public" static="no">
+        <name>SPIROM_OP_READ_ID</name>
+        <initializer>0x90   /*-- manufacturer/device ID read --*/</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/spiflash.h" line="91" column="9" bodyfile="arcs-base/hal/chip/arcs/include/spiflash.h" bodystart="91" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="spiflash_8h_1a160416728fa84293435b2e5a6eb0a401" prot="public" static="no">
+        <name>SPIROM_OP_WREN</name>
+        <initializer>0x06      /*-- write enable --*/</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/spiflash.h" line="92" column="9" bodyfile="arcs-base/hal/chip/arcs/include/spiflash.h" bodystart="92" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="spiflash_8h_1aa6216f907f7ad84caa3e6c260904899d" prot="public" static="no">
+        <name>SPIROM_OP_WRDI</name>
+        <initializer>0x04      /*-- write disable --*/</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/spiflash.h" line="93" column="9" bodyfile="arcs-base/hal/chip/arcs/include/spiflash.h" bodystart="93" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="spiflash_8h_1abe1ed1c5c09c875ef2d7e0832f6dedf6" prot="public" static="no">
+        <name>SPIROM_OP_PE</name>
+        <initializer>0x81       /*-- page erase --*/</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/spiflash.h" line="94" column="9" bodyfile="arcs-base/hal/chip/arcs/include/spiflash.h" bodystart="94" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="spiflash_8h_1a9c208a84ee0a44987f30c8750200b690" prot="public" static="no">
+        <name>SPIROM_OP_SE</name>
+        <initializer>0x20       /*-- sector erase --*/</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/spiflash.h" line="95" column="9" bodyfile="arcs-base/hal/chip/arcs/include/spiflash.h" bodystart="95" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="spiflash_8h_1af8c19358a0ae3dab021162bf8ac51914" prot="public" static="no">
+        <name>SPIROM_OP_SEA4</name>
+        <initializer>0x21       /*-- sector erase --*/</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/spiflash.h" line="96" column="9" bodyfile="arcs-base/hal/chip/arcs/include/spiflash.h" bodystart="96" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="spiflash_8h_1a0861042aed3b688280cc971aad96be27" prot="public" static="no">
+        <name>SPIROM_OP_BE</name>
+        <initializer>0x52       /*-- block erase 32K --*/</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/spiflash.h" line="97" column="9" bodyfile="arcs-base/hal/chip/arcs/include/spiflash.h" bodystart="97" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="spiflash_8h_1a567750e354549f8f26930ae964a3a0d1" prot="public" static="no">
+        <name>SPIROM_OP_BEA4</name>
+        <initializer>0x5c       /*-- block erase 32K --*/</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/spiflash.h" line="98" column="9" bodyfile="arcs-base/hal/chip/arcs/include/spiflash.h" bodystart="98" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="spiflash_8h_1aed935c48184caf8a9cf04142693a5f0a" prot="public" static="no">
+        <name>SPIROM_OP_BE2</name>
+        <initializer>0xd8       /*-- block erase 64K --*/</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/spiflash.h" line="99" column="9" bodyfile="arcs-base/hal/chip/arcs/include/spiflash.h" bodystart="99" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="spiflash_8h_1a979757bfc066509ec5c14f3b1c4928a4" prot="public" static="no">
+        <name>SPIROM_OP_BE2A4</name>
+        <initializer>0xdc       /*-- block erase 64K --*/</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/spiflash.h" line="100" column="9" bodyfile="arcs-base/hal/chip/arcs/include/spiflash.h" bodystart="100" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="spiflash_8h_1aea77981ba082e384ac58f7b9ba4a387d" prot="public" static="no">
+        <name>SPIROM_OP_PP</name>
+        <initializer>0x02        /*-- page program --*/</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/spiflash.h" line="101" column="9" bodyfile="arcs-base/hal/chip/arcs/include/spiflash.h" bodystart="101" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="spiflash_8h_1af353b2aa291a922b84084c6ef91234f5" prot="public" static="no">
+        <name>SPIROM_OP_PPA4</name>
+        <initializer>0x12        /*-- page program --*/</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/spiflash.h" line="102" column="9" bodyfile="arcs-base/hal/chip/arcs/include/spiflash.h" bodystart="102" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="spiflash_8h_1a70478b6c999dc04d44d536ee9866409a" prot="public" static="no">
+        <name>SPIROM_OP_QPP</name>
+        <initializer>0x32       /*-- quad page program --*/</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/spiflash.h" line="103" column="9" bodyfile="arcs-base/hal/chip/arcs/include/spiflash.h" bodystart="103" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="spiflash_8h_1a6cdb56748e5bc528ef75b98f833d186f" prot="public" static="no">
+        <name>SPIROM_OP_QPPA4</name>
+        <initializer>0x34       /*-- quad page program --*/</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/spiflash.h" line="104" column="9" bodyfile="arcs-base/hal/chip/arcs/include/spiflash.h" bodystart="104" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="spiflash_8h_1a69a44846a5f66786c813efaab8849891" prot="public" static="no">
+        <name>SPIROM_OP_RDSR</name>
+        <initializer>0x05      /*-- read status register --*/</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/spiflash.h" line="105" column="9" bodyfile="arcs-base/hal/chip/arcs/include/spiflash.h" bodystart="105" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="spiflash_8h_1a2f9f27f6be84cd00e3771d7b6f96d135" prot="public" static="no">
+        <name>SPIROM_OP_RDSR2</name>
+        <initializer>0x35     /*-- read status register2 --*/</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/spiflash.h" line="106" column="9" bodyfile="arcs-base/hal/chip/arcs/include/spiflash.h" bodystart="106" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="spiflash_8h_1a760fd5b3f8ea94a31e5c817ba513b595" prot="public" static="no">
+        <name>SPIROM_OP_RDSR3</name>
+        <initializer>0x15     /*-- read status register3 --*/</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/spiflash.h" line="107" column="9" bodyfile="arcs-base/hal/chip/arcs/include/spiflash.h" bodystart="107" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="spiflash_8h_1a33ca66ce2096890107eb048d75652c0c" prot="public" static="no">
+        <name>SPIROM_OP_WRSR</name>
+        <initializer>0x01      /*-- write status register --*/</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/spiflash.h" line="108" column="9" bodyfile="arcs-base/hal/chip/arcs/include/spiflash.h" bodystart="108" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="spiflash_8h_1a3daf58168ae4fd32c30d1cb31428d848" prot="public" static="no">
+        <name>SPIROM_OP_WRSR2</name>
+        <initializer>0x31     /*-- write status register2 --*/</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/spiflash.h" line="109" column="9" bodyfile="arcs-base/hal/chip/arcs/include/spiflash.h" bodystart="109" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="spiflash_8h_1ab037a1bb7bb3356bdcbf41059ba1ed43" prot="public" static="no">
+        <name>SPIROM_OP_WRSR3</name>
+        <initializer>0x11     /*-- write status register3 --*/</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/spiflash.h" line="110" column="9" bodyfile="arcs-base/hal/chip/arcs/include/spiflash.h" bodystart="110" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="spiflash_8h_1a395abf83c0e05bce716c454dae58bcbc" prot="public" static="no">
+        <name>SPIROM_OP_SBLK</name>
+        <initializer>0x36      /*-- single block lock --*/</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/spiflash.h" line="111" column="9" bodyfile="arcs-base/hal/chip/arcs/include/spiflash.h" bodystart="111" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="spiflash_8h_1aca069106fc8a052be11306b4bd67658d" prot="public" static="no">
+        <name>SPIROM_OP_SBULK</name>
+        <initializer>0x39     /*-- single block unlock --*/</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/spiflash.h" line="112" column="9" bodyfile="arcs-base/hal/chip/arcs/include/spiflash.h" bodystart="112" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="spiflash_8h_1a8d32d4a3ffab3d7816a2e1648a067727" prot="public" static="no">
+        <name>SPIROM_OP_RDBLOCK</name>
+        <initializer>0x3C</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/spiflash.h" line="113" column="9" bodyfile="arcs-base/hal/chip/arcs/include/spiflash.h" bodystart="113" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="spiflash_8h_1ae113a3576b667e9669b2f0ce340a498f" prot="public" static="no">
+        <name>SPIROM_OP_RDSCUR</name>
+        <initializer>0x2B</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/spiflash.h" line="114" column="9" bodyfile="arcs-base/hal/chip/arcs/include/spiflash.h" bodystart="114" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="spiflash_8h_1ad8fa3193c8cf95684b656a315f8c8951" prot="public" static="no">
+        <name>SPIROM_OP_WPSEL</name>
+        <initializer>0x68</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/spiflash.h" line="115" column="9" bodyfile="arcs-base/hal/chip/arcs/include/spiflash.h" bodystart="115" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="spiflash_8h_1a518a7a33ac916671c195c72b33008e53" prot="public" static="no">
+        <name>SPIROM_OP_GBLK</name>
+        <initializer>0x7E</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/spiflash.h" line="116" column="9" bodyfile="arcs-base/hal/chip/arcs/include/spiflash.h" bodystart="116" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="spiflash_8h_1a02c5031519419927caa72d52240b937e" prot="public" static="no">
+        <name>SPIROM_OP_GBULK</name>
+        <initializer>0x98</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/spiflash.h" line="117" column="9" bodyfile="arcs-base/hal/chip/arcs/include/spiflash.h" bodystart="117" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="spiflash_8h_1afddd1896f78fdf1f358d618129588078" prot="public" static="no">
+        <name>SPIROM_OP_EN_RESET</name>
+        <initializer>0x66 /*-- enable <ref refid="bf20a6_8c_1a34bc517b3324f3d817faf544b8d0a3de" kindref="member">reset</ref> --*/</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/spiflash.h" line="118" column="9" bodyfile="arcs-base/hal/chip/arcs/include/spiflash.h" bodystart="118" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="spiflash_8h_1a66ed2035c8eb166fd0af06ed515b59c6" prot="public" static="no">
+        <name>SPIROM_OP_RESET</name>
+        <initializer>0x99 /*-- <ref refid="bf20a6_8c_1a34bc517b3324f3d817faf544b8d0a3de" kindref="member">reset</ref> --*/</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/spiflash.h" line="119" column="9" bodyfile="arcs-base/hal/chip/arcs/include/spiflash.h" bodystart="119" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="spiflash_8h_1a89e9d0cd844ef8506c049227e43cf13b" prot="public" static="no">
+        <name>SPIROM_OP_RDSFDP</name>
+        <initializer>0x5A /*-- read SFDP --*/</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/spiflash.h" line="120" column="9" bodyfile="arcs-base/hal/chip/arcs/include/spiflash.h" bodystart="120" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="spiflash_8h_1a114a4a81400726e8ecd806cc8e93a3bb" prot="public" static="no">
+        <name>SPIROM_OP_SEC_PRGM</name>
+        <initializer>0x42 /*-- program security register --*/</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/spiflash.h" line="121" column="9" bodyfile="arcs-base/hal/chip/arcs/include/spiflash.h" bodystart="121" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="spiflash_8h_1a3e134a9fcdff407e1e1a176fc5eb2690" prot="public" static="no">
+        <name>SPIROM_OP_SEC_ERASE</name>
+        <initializer>0x44 /*-- erase security register --*/</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/spiflash.h" line="122" column="9" bodyfile="arcs-base/hal/chip/arcs/include/spiflash.h" bodystart="122" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="spiflash_8h_1a94841b78bb8394c1e8d777c0c23c2339" prot="public" static="no">
+        <name>SPIROM_OP_SEC_READ</name>
+        <initializer>0x48 /*-- read security register --*/</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/spiflash.h" line="123" column="9" bodyfile="arcs-base/hal/chip/arcs/include/spiflash.h" bodystart="123" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="spiflash_8h_1afe81dda7d6c81910b5c8f142fef598e7" prot="public" static="no">
+        <name>SPIROM_OP_POW_DOWN</name>
+        <initializer>0xb9 /*-- deep power-down --*/</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/spiflash.h" line="124" column="9" bodyfile="arcs-base/hal/chip/arcs/include/spiflash.h" bodystart="124" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="spiflash_8h_1a3d1fc59f017b31aeba9d98a023d78f02" prot="public" static="no">
+        <name>SPIROM_OP_REL_POW_DOWN</name>
+        <initializer>0xab /*-- release from deep power-down and read device <ref refid="ic__message_8c_1a1e6927fa1486224044e568f9c370519b" kindref="member">id</ref> --*/</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/spiflash.h" line="125" column="9" bodyfile="arcs-base/hal/chip/arcs/include/spiflash.h" bodystart="125" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="spiflash_8h_1a46049481d736c73d4b5991cb6792a2ce" prot="public" static="no">
+        <name>SPIROM_OP_CHIP_ERASE</name>
+        <initializer>0x60 /*-- chip erase --*/</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/spiflash.h" line="126" column="9" bodyfile="arcs-base/hal/chip/arcs/include/spiflash.h" bodystart="126" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="spiflash_8h_1a2aa78c62dcebeafef162517611dfc32d" prot="public" static="no">
+        <name>SPIROM_SR_WIP_MASK</name>
+        <initializer>0x01   /*-- write in progress --*/</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/spiflash.h" line="129" column="9" bodyfile="arcs-base/hal/chip/arcs/include/spiflash.h" bodystart="129" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="spiflash_8h_1a03a86e95aa5a7538933082663bfe2032" prot="public" static="no">
+        <name>SPIROM_SR_WEL_MASK</name>
+        <initializer>0x02   /*-- write enable --*/</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/spiflash.h" line="130" column="9" bodyfile="arcs-base/hal/chip/arcs/include/spiflash.h" bodystart="130" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="spiflash_8h_1a1216523280e79db6d284ddd470552d93" prot="public" static="no">
+        <name>SPIROM_SR_BP_MASK</name>
+        <initializer>0x3C    /*-- BP protection <ref refid="lis__ocr_8c_1a78aa289127d1375124bf86f41b213372" kindref="member">mode</ref> --*/</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/spiflash.h" line="131" column="9" bodyfile="arcs-base/hal/chip/arcs/include/spiflash.h" bodystart="131" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="spiflash_8h_1a47cf552d91f9564f1228e72c416b6751" prot="public" static="no">
+        <name>SPIROM_PAGE_SIZE</name>
+        <initializer>0x100    /*-- page <ref refid="client_2disk__mem_8h_1ab2c6b258f02add8fdf4cfc7c371dd772" kindref="member">size</ref> in bytes --*/</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/spiflash.h" line="132" column="9" bodyfile="arcs-base/hal/chip/arcs/include/spiflash.h" bodystart="132" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="spiflash_8h_1a50442b1e69df93bdd82e0d8b2483d39b" prot="public" static="no">
+        <name>SPIROM_SECTOR_SIZE</name>
+        <initializer>0x1000   /*-- sector <ref refid="client_2disk__mem_8h_1ab2c6b258f02add8fdf4cfc7c371dd772" kindref="member">size</ref> in bytes --*/</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/spiflash.h" line="133" column="9" bodyfile="arcs-base/hal/chip/arcs/include/spiflash.h" bodystart="133" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="spiflash_8h_1a375e07ff953dc18fee81f31598918134" prot="public" static="no">
+        <name>SPIROM_BLK32_SIZE</name>
+        <initializer>0x8000    /*-- block 32K in bytes --*/</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/spiflash.h" line="134" column="9" bodyfile="arcs-base/hal/chip/arcs/include/spiflash.h" bodystart="134" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="spiflash_8h_1ad1b5c8e5ad8520621f673041f3bd97b8" prot="public" static="no">
+        <name>SPIROM_BLK64_SIZE</name>
+        <initializer>0x10000   /*-- block 64K in bytes --*/</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/spiflash.h" line="135" column="9" bodyfile="arcs-base/hal/chip/arcs/include/spiflash.h" bodystart="135" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="spiflash_8h_1a51c04a3a981f05f7758249fda3ccb043" prot="public" static="no">
+        <name>SPIROM_SECTOR_MASK</name>
+        <initializer>0xfffUL  /*-- sector 4K mask --*/</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/spiflash.h" line="136" column="9" bodyfile="arcs-base/hal/chip/arcs/include/spiflash.h" bodystart="136" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="spiflash_8h_1a472b4fb33d4fb5df13740b9c5ae3ceb3" prot="public" static="no">
+        <name>SPIROM_BLK32_MASK</name>
+        <initializer>0x7fffUL /*-- block 32K mask --*/</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/spiflash.h" line="137" column="9" bodyfile="arcs-base/hal/chip/arcs/include/spiflash.h" bodystart="137" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="spiflash_8h_1a6a38c9c959c3cfd4e0fdca3cfee2e502" prot="public" static="no">
+        <name>SPIROM_BLK64_MASK</name>
+        <initializer>0xffffUL /*-- block 64K mask --*/</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/spiflash.h" line="138" column="9" bodyfile="arcs-base/hal/chip/arcs/include/spiflash.h" bodystart="138" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="spiflash_8h_1a47cf552d91f9564f1228e72c416b6751" prot="public" static="no">
+        <name>SPIROM_PAGE_SIZE</name>
+        <initializer>0x100    /*-- page <ref refid="client_2disk__mem_8h_1ab2c6b258f02add8fdf4cfc7c371dd772" kindref="member">size</ref> --*/</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/spiflash.h" line="139" column="9" bodyfile="arcs-base/hal/chip/arcs/include/spiflash.h" bodystart="132" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="spiflash_8h_1aaef639057ea528ee42ca2e7edd9be856" prot="public" static="no">
+        <name>SPIROM_PAGE_MASK</name>
+        <initializer>0xFF</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/spiflash.h" line="140" column="9" bodyfile="arcs-base/hal/chip/arcs/include/spiflash.h" bodystart="140" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="spiflash_8h_1a61223968d17ba8a6c9a638fc4cdec948" prot="public" static="no">
+        <name>SPIROM_CMD_READ</name>
+        <initializer>0x0</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/spiflash.h" line="143" column="9" bodyfile="arcs-base/hal/chip/arcs/include/spiflash.h" bodystart="143" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="spiflash_8h_1acb8f3710ac1ce01e27e92fd63c0d63b2" prot="public" static="no">
+        <name>SPIROM_CMD_RDID</name>
+        <initializer>0x1</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/spiflash.h" line="144" column="9" bodyfile="arcs-base/hal/chip/arcs/include/spiflash.h" bodystart="144" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="spiflash_8h_1a5e10c42a0724940869e93ae0ced9377f" prot="public" static="no">
+        <name>SPIROM_CMD_RDST</name>
+        <initializer>0x2</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/spiflash.h" line="145" column="9" bodyfile="arcs-base/hal/chip/arcs/include/spiflash.h" bodystart="145" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="spiflash_8h_1a9aa735e50f172844b3b0c4d18580cdd9" prot="public" static="no">
+        <name>SPIROM_CMD_WREN</name>
+        <initializer>0x3</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/spiflash.h" line="146" column="9" bodyfile="arcs-base/hal/chip/arcs/include/spiflash.h" bodystart="146" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="spiflash_8h_1a81136e301c8fd1c01daf369d45524ae4" prot="public" static="no">
+        <name>SPIROM_CMD_WRDI</name>
+        <initializer>0x4</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/spiflash.h" line="147" column="9" bodyfile="arcs-base/hal/chip/arcs/include/spiflash.h" bodystart="147" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="spiflash_8h_1ad884bc6bd93dfaf36691b0d06d79e82c" prot="public" static="no">
+        <name>SPIROM_CMD_ERASE</name>
+        <initializer>0x5</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/spiflash.h" line="148" column="9" bodyfile="arcs-base/hal/chip/arcs/include/spiflash.h" bodystart="148" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="spiflash_8h_1a4fccc8efe1fc89528641a6e1421a0d9d" prot="public" static="no">
+        <name>SPIROM_CMD_PROGRAM</name>
+        <initializer>0x6</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/spiflash.h" line="149" column="9" bodyfile="arcs-base/hal/chip/arcs/include/spiflash.h" bodystart="149" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="spiflash_8h_1abb76cfe5c653e199656c77609cb14188" prot="public" static="no">
+        <name>SPIROM_CMD_LOCK</name>
+        <initializer>0x7</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/spiflash.h" line="150" column="9" bodyfile="arcs-base/hal/chip/arcs/include/spiflash.h" bodystart="150" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="spiflash_8h_1a180da15387c90aae488a280135db8103" prot="public" static="no">
+        <name>SPIROM_CMD_UNLOCK</name>
+        <initializer>0x8</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/spiflash.h" line="151" column="9" bodyfile="arcs-base/hal/chip/arcs/include/spiflash.h" bodystart="151" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="spiflash_8h_1af41c0f23c60e99ddca68fa6f8c735389" prot="public" static="no">
+        <name>SPIROM_CMD_RDBLOCK</name>
+        <initializer>0x9</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/spiflash.h" line="152" column="9" bodyfile="arcs-base/hal/chip/arcs/include/spiflash.h" bodystart="152" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="spiflash_8h_1a62a6ebc373fe85485198fbfa340e33ec" prot="public" static="no">
+        <name>SPIROM_CMD_RDSCUR</name>
+        <initializer>0xA</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/spiflash.h" line="153" column="9" bodyfile="arcs-base/hal/chip/arcs/include/spiflash.h" bodystart="153" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="spiflash_8h_1ae966564e8c60282fafe4312eb42c4b32" prot="public" static="no">
+        <name>SPIROM_CMD_WPSEL</name>
+        <initializer>0xB</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/spiflash.h" line="154" column="9" bodyfile="arcs-base/hal/chip/arcs/include/spiflash.h" bodystart="154" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="spiflash_8h_1a2334ed97d5d252b1e2001c208d31e622" prot="public" static="no">
+        <name>SPIROM_CMD_CHIP_UNLOCK</name>
+        <initializer>0xC</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/spiflash.h" line="155" column="9" bodyfile="arcs-base/hal/chip/arcs/include/spiflash.h" bodystart="155" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="spiflash_8h_1a5021644610e27197fde2753c45afd585" prot="public" static="no">
+        <name>SPIROM_CMD_WRSR</name>
+        <initializer>0xD</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/spiflash.h" line="156" column="9" bodyfile="arcs-base/hal/chip/arcs/include/spiflash.h" bodystart="156" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="spiflash_8h_1ad386d8d35b2e7f09563c2172bff17ff3" prot="public" static="no">
+        <name>SPIROM_CMD_RDST2</name>
+        <initializer>0xE</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/spiflash.h" line="157" column="9" bodyfile="arcs-base/hal/chip/arcs/include/spiflash.h" bodystart="157" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="spiflash_8h_1ae2dda93cf395784f4e7d8fbe373ad05c" prot="public" static="no">
+        <name>SPIROM_CMD_WRSR2</name>
+        <initializer>0xF</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/spiflash.h" line="158" column="9" bodyfile="arcs-base/hal/chip/arcs/include/spiflash.h" bodystart="158" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="spiflash_8h_1a246e2c12e4c28b7341df99cc961af207" prot="public" static="no">
+        <name>SPIROM_CMD_ERASE_B32</name>
+        <initializer>0x10</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/spiflash.h" line="159" column="9" bodyfile="arcs-base/hal/chip/arcs/include/spiflash.h" bodystart="159" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="spiflash_8h_1a7ae7ac9635ef537b1550eade9b3addc3" prot="public" static="no">
+        <name>SPIROM_CMD_ERASE_B64</name>
+        <initializer>0x11</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/spiflash.h" line="160" column="9" bodyfile="arcs-base/hal/chip/arcs/include/spiflash.h" bodystart="160" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="spiflash_8h_1aacbb5d2f6ca1ee2afe278d25081f5f47" prot="public" static="no">
+        <name>SPIROM_CMD_RDST3</name>
+        <initializer>0x12</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/spiflash.h" line="161" column="9" bodyfile="arcs-base/hal/chip/arcs/include/spiflash.h" bodystart="161" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="spiflash_8h_1aefb259a0b6c679092bb7179a0b825fa8" prot="public" static="no">
+        <name>SPIROM_CMD_WRSR3</name>
+        <initializer>0x13</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/spiflash.h" line="162" column="9" bodyfile="arcs-base/hal/chip/arcs/include/spiflash.h" bodystart="162" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="spiflash_8h_1a8ddf4542d516f598248ca580657e47a8" prot="public" static="no">
+        <name>SPIROM_CMD_ERASE_PG</name>
+        <initializer>0x14</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/spiflash.h" line="163" column="9" bodyfile="arcs-base/hal/chip/arcs/include/spiflash.h" bodystart="163" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="spiflash_8h_1a47da07050328fdfc8291c3be09a3a2b6" prot="public" static="no">
+        <name>SPIROM_CMD_RESET_DEV</name>
+        <initializer>0x15</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/spiflash.h" line="164" column="9" bodyfile="arcs-base/hal/chip/arcs/include/spiflash.h" bodystart="164" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="spiflash_8h_1aa962dab2ad48c19fba3838196284aa9e" prot="public" static="no">
+        <name>SPIROM_CMD_READ_SFDP</name>
+        <initializer>0x16</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/spiflash.h" line="165" column="9" bodyfile="arcs-base/hal/chip/arcs/include/spiflash.h" bodystart="165" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="spiflash_8h_1a22bb2993232bb536fc7a48a0040debfe" prot="public" static="no">
+        <name>SPIROM_CMD_RUID</name>
+        <initializer>0X17</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/spiflash.h" line="166" column="9" bodyfile="arcs-base/hal/chip/arcs/include/spiflash.h" bodystart="166" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="spiflash_8h_1a6adcdc5ddfaa4736be6833ccd0df20d8" prot="public" static="no">
+        <name>SPIROM_CMD_SEC_PRGM</name>
+        <initializer>0x18</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/spiflash.h" line="167" column="9" bodyfile="arcs-base/hal/chip/arcs/include/spiflash.h" bodystart="167" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="spiflash_8h_1a447cab1fd4ce8e48e9a6c690585e783d" prot="public" static="no">
+        <name>SPIROM_CMD_SEC_ERASE</name>
+        <initializer>0x19</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/spiflash.h" line="168" column="9" bodyfile="arcs-base/hal/chip/arcs/include/spiflash.h" bodystart="168" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="spiflash_8h_1a5586fb0f11b329846be25bd5df5faed5" prot="public" static="no">
+        <name>SPIROM_CMD_SEC_READ</name>
+        <initializer>0x1A</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/spiflash.h" line="169" column="9" bodyfile="arcs-base/hal/chip/arcs/include/spiflash.h" bodystart="169" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="spiflash_8h_1a7906faa006e59d1e9bf81269996dfa98" prot="public" static="no">
+        <name>SPIROM_CMD_PD</name>
+        <initializer>0x1B</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/spiflash.h" line="170" column="9" bodyfile="arcs-base/hal/chip/arcs/include/spiflash.h" bodystart="170" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="spiflash_8h_1a6206ae294d73728b560c19431a36dbc5" prot="public" static="no">
+        <name>SPIROM_CMD_REL_PD</name>
+        <initializer>0x1C</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/spiflash.h" line="171" column="9" bodyfile="arcs-base/hal/chip/arcs/include/spiflash.h" bodystart="171" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="spiflash_8h_1abec557694fe2dcd26ceaa3d9feda08ef" prot="public" static="no">
+        <name>SPIROM_CMD_ERASE_CHIP</name>
+        <initializer>0x1D</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/spiflash.h" line="172" column="9" bodyfile="arcs-base/hal/chip/arcs/include/spiflash.h" bodystart="172" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="spiflash_8h_1ad9d95972df7d5795d0859cd64a2f9251" prot="public" static="no">
+        <name>SPIROM_CMD_REMSID</name>
+        <initializer>0X1E</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/spiflash.h" line="173" column="9" bodyfile="arcs-base/hal/chip/arcs/include/spiflash.h" bodystart="173" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="spiflash_8h_1aaf9852637b1bfbdf413d8bc92073f12a" prot="public" static="no">
+        <name>FLASH_BLKSIZE</name>
+        <initializer><ref refid="spiflash_8h_1a50442b1e69df93bdd82e0d8b2483d39b" kindref="member">SPIROM_SECTOR_SIZE</ref> * 16</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/spiflash.h" line="177" column="9" bodyfile="arcs-base/hal/chip/arcs/include/spiflash.h" bodystart="177" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="spiflash_8h_1af349f36217063565ffc9c804221a9588" prot="public" static="no">
+        <name>FLASH_RETRY_TIMES</name>
+        <initializer>1800000</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/spiflash.h" line="178" column="9" bodyfile="arcs-base/hal/chip/arcs/include/spiflash.h" bodystart="178" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="enum">
+      <memberdef kind="enum" id="spiflash_8h_1a777eab4b932961cd9bc2448660f48665" prot="public" static="no" strong="no">
+        <type></type>
+        <name>RUN_MOD</name>
+        <enumvalue id="spiflash_8h_1a777eab4b932961cd9bc2448660f48665ad31e280da67825f90c1e76ad1768e034" prot="public">
+          <name>RUN_WITHOUT_INT</name>
+          <initializer>= 0</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="spiflash_8h_1a777eab4b932961cd9bc2448660f48665a53f184166aebfc8823083c67b37221c8" prot="public">
+          <name>RUN_WITH_INT</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/spiflash.h" line="12" column="1" bodyfile="arcs-base/hal/chip/arcs/include/spiflash.h" bodystart="12" bodyend="15"/>
+      </memberdef>
+      <memberdef kind="enum" id="spiflash_8h_1a779fe2830d9e17a928c3e0b2cadc7061" prot="public" static="no" strong="no">
+        <type></type>
+        <name>FLASH_ENUM</name>
+        <enumvalue id="spiflash_8h_1a779fe2830d9e17a928c3e0b2cadc7061aa382d888a489b9839a7b1691b1adb232" prot="public">
+          <name>FLASH_SPI_1_INN</name>
+          <initializer>= 0</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="spiflash_8h_1a779fe2830d9e17a928c3e0b2cadc7061a96604b69c16528b584c5162ae82cbaa1" prot="public">
+          <name>FLASH_SPI_1_EXT</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="spiflash_8h_1a779fe2830d9e17a928c3e0b2cadc7061ae4e996eaab25da2daf720921d6ae7006" prot="public">
+          <name>FLASH_SPI_2_PA04_PA07</name>
+          <initializer>= 10</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="spiflash_8h_1a779fe2830d9e17a928c3e0b2cadc7061a1e6b56d47c9716566e5317a469246a39" prot="public">
+          <name>FLASH_SPI_2_PA08_PA11</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="spiflash_8h_1a779fe2830d9e17a928c3e0b2cadc7061a626800fe1fc2ccb653ade7cadf615852" prot="public">
+          <name>FLASH_SPI_3_PA12_PA15</name>
+          <initializer>= 20</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="spiflash_8h_1a779fe2830d9e17a928c3e0b2cadc7061aab91b58d71cef5231d21cc850fe49fc0" prot="public">
+          <name>FLASH_SPI_3_PA22_PA25</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="spiflash_8h_1a779fe2830d9e17a928c3e0b2cadc7061a5a25941e04bb771672c9ea13b63b169b" prot="public">
+          <name>FLASH_SPI_3_PA31_PB02</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="spiflash_8h_1a779fe2830d9e17a928c3e0b2cadc7061aaee769179dff4881548f5e0e535a72b4" prot="public">
+          <name>FLASH_SPI_RELEASE_DPD</name>
+          <initializer>= 0x40</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="spiflash_8h_1a779fe2830d9e17a928c3e0b2cadc7061ae01b06084efebc5ce6c3d21db0a97392" prot="public">
+          <name>FLASH_SPI_IGNORE_QE</name>
+          <initializer>= 0x80</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/spiflash.h" line="63" column="1" bodyfile="arcs-base/hal/chip/arcs/include/spiflash.h" bodystart="63" bodyend="73"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="typedef">
+      <memberdef kind="typedef" id="spiflash_8h_1a55d05d26fb28866ae828a4e097d078ed" prot="public" static="no">
+        <type>struct <ref refid="structFLASH__DEV" kindref="compound">FLASH_DEV</ref></type>
+        <definition>typedef struct FLASH_DEV FLASH_DEV</definition>
+        <argsstring></argsstring>
+        <name>FLASH_DEV</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/spiflash.h" line="29" column="10"/>
+      </memberdef>
+      <memberdef kind="typedef" id="spiflash_8h_1a9b26aba57fa7c92468c3bdbc088b80ae" prot="public" static="no">
+        <type>struct <ref refid="structFLASH__SFDP__TAB" kindref="compound">FLASH_SFDP_TAB</ref></type>
+        <definition>typedef struct FLASH_SFDP_TAB FLASH_SFDP_TAB</definition>
+        <argsstring></argsstring>
+        <name>FLASH_SFDP_TAB</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/spiflash.h" line="44" column="15"/>
+      </memberdef>
+      <memberdef kind="typedef" id="spiflash_8h_1aaeb14c0767e1037e67cae195879c757e" prot="public" static="no">
+        <type>struct <ref refid="structFLASH__SFDP__JEDEC" kindref="compound">FLASH_SFDP_JEDEC</ref></type>
+        <definition>typedef struct FLASH_SFDP_JEDEC FLASH_SFDP_JEDEC</definition>
+        <argsstring></argsstring>
+        <name>FLASH_SFDP_JEDEC</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/spiflash.h" line="61" column="17"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="func">
+      <memberdef kind="function" id="spiflash_8h_1ae916b08f6937a1552b9e2fcd3f097da9" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int flash_init</definition>
+        <argsstring>(FLASH_DEV *dev, unsigned char ud0, unsigned char ud1)</argsstring>
+        <name>flash_init</name>
+        <param>
+          <type><ref refid="structFLASH__DEV" kindref="compound">FLASH_DEV</ref> *</type>
+          <declname>dev</declname>
+        </param>
+        <param>
+          <type>unsigned char</type>
+          <declname>ud0</declname>
+        </param>
+        <param>
+          <type>unsigned char</type>
+          <declname>ud1</declname>
+        </param>
+        <briefdescription>
+<para>initial spi flash device </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="return"><para>0 on success, negative errno code on fail. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/spiflash.h" line="185" column="5" bodyfile="arcs-base/hal/chip/arcs/driver/spiflash/spiflash.c" bodystart="97" bodyend="126" declfile="arcs-base/hal/chip/arcs/include/spiflash.h" declline="185" declcolumn="5"/>
+      </memberdef>
+      <memberdef kind="function" id="spiflash_8h_1a7a14e037a762d795fa0862e1cd59e5e1" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int flash_read</definition>
+        <argsstring>(FLASH_DEV *dev, off_t offset, void *data, size_t len)</argsstring>
+        <name>flash_read</name>
+        <param>
+          <type><ref refid="structFLASH__DEV" kindref="compound">FLASH_DEV</ref> *</type>
+          <declname>dev</declname>
+        </param>
+        <param>
+          <type>off_t</type>
+          <declname>offset</declname>
+        </param>
+        <param>
+          <type>void *</type>
+          <declname>data</declname>
+        </param>
+        <param>
+          <type>size_t</type>
+          <declname>len</declname>
+        </param>
+        <briefdescription>
+<para>Read data from flash. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>dev</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>: flash dev </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>offset</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>: Offset (byte aligned) to read </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>data</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>: Buffer to store read data </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>len</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>: Number of bytes to read.</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>0 on success, negative errno code on fail. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/spiflash.h" line="197" column="5" bodyfile="arcs-base/hal/chip/arcs/driver/spiflash/spiflash.c" bodystart="128" bodyend="144" declfile="arcs-base/hal/chip/arcs/include/spiflash.h" declline="197" declcolumn="5"/>
+      </memberdef>
+      <memberdef kind="function" id="spiflash_8h_1a27680735b7f723d49e272e102527de4e" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int flash_write</definition>
+        <argsstring>(FLASH_DEV *dev, off_t offset, const void *data, size_t len)</argsstring>
+        <name>flash_write</name>
+        <param>
+          <type><ref refid="structFLASH__DEV" kindref="compound">FLASH_DEV</ref> *</type>
+          <declname>dev</declname>
+        </param>
+        <param>
+          <type>off_t</type>
+          <declname>offset</declname>
+        </param>
+        <param>
+          <type>const void *</type>
+          <declname>data</declname>
+        </param>
+        <param>
+          <type>size_t</type>
+          <declname>len</declname>
+        </param>
+        <briefdescription>
+<para>Write buffer into flash memory. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>Prior to the invocation of this API, the flash_write_protection_set needs to be called first to disable the write protection.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>dev</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>: flash device </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>offset</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>: starting offset for the write </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>data</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>: data to write </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>len</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>: Number of bytes to write</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>0 on success, negative errno code on fail. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/spiflash.h" line="212" column="5" bodyfile="arcs-base/hal/chip/arcs/driver/spiflash/spiflash.c" bodystart="146" bodyend="181" declfile="arcs-base/hal/chip/arcs/include/spiflash.h" declline="212" declcolumn="5"/>
+      </memberdef>
+      <memberdef kind="function" id="spiflash_8h_1a8d056eedbdc1398638ec1df8c5ea39b2" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int flash_erase</definition>
+        <argsstring>(FLASH_DEV *dev, off_t offset, size_t size)</argsstring>
+        <name>flash_erase</name>
+        <param>
+          <type><ref refid="structFLASH__DEV" kindref="compound">FLASH_DEV</ref> *</type>
+          <declname>dev</declname>
+        </param>
+        <param>
+          <type>off_t</type>
+          <declname>offset</declname>
+        </param>
+        <param>
+          <type>size_t</type>
+          <declname>size</declname>
+        </param>
+        <briefdescription>
+<para>Erase part or all of a flash memory. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>Acceptable values of erase size and offset are subject to hardware-specific multiples of page size and offset. Please check the API implemented by the underlying sub driver, for example by using <ref refid="spiflash_8h_1aa564ce0649f915c6bbbfd3e878646f64" kindref="member">flash_get_page_info_by_offs()</ref> if that is supported by your flash driver.</para>
+<para>Prior to the invocation of this API, the flash_write_protection_set needs to be called first to disable the write protection.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>dev</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>: flash device </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>offset</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>: erase area starting offset </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>size</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>: size of area to be erased</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>0 on success, negative errno code on fail.</para>
+</simplesect>
+<simplesect kind="see"><para><ref refid="spiflash_8h_1aa564ce0649f915c6bbbfd3e878646f64" kindref="member">flash_get_page_info_by_offs()</ref> </para>
+</simplesect>
+<simplesect kind="see"><para>flash_get_page_info_by_idx() </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/spiflash.h" line="235" column="5" bodyfile="arcs-base/hal/chip/arcs/driver/spiflash/spiflash.c" bodystart="183" bodyend="208" declfile="arcs-base/hal/chip/arcs/include/spiflash.h" declline="235" declcolumn="5"/>
+      </memberdef>
+      <memberdef kind="function" id="spiflash_8h_1a233af34d0ca2c17a231f8ef825de20b2" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int flash_erase_page</definition>
+        <argsstring>(FLASH_DEV *dev, off_t offset, size_t size)</argsstring>
+        <name>flash_erase_page</name>
+        <param>
+          <type><ref refid="structFLASH__DEV" kindref="compound">FLASH_DEV</ref> *</type>
+          <declname>dev</declname>
+        </param>
+        <param>
+          <type>off_t</type>
+          <declname>offset</declname>
+        </param>
+        <param>
+          <type>size_t</type>
+          <declname>size</declname>
+        </param>
+        <briefdescription>
+<para>Erase part or all of a flash memory. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>Acceptable values of erase size and offset are subject to hardware-specific multiples of page size and offset. Prior to the invocation of this API, the flash_write_protection_set needs to be called first to disable the write protection.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>dev</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>: flash device </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>offset</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>: erase area starting offset </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>size</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>: size of area to be erased</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>0 on success, negative errno code on fail. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/spiflash.h" line="251" column="5" bodyfile="arcs-base/hal/chip/arcs/driver/spiflash/spiflash.c" bodystart="210" bodyend="235" declfile="arcs-base/hal/chip/arcs/include/spiflash.h" declline="251" declcolumn="5"/>
+      </memberdef>
+      <memberdef kind="function" id="spiflash_8h_1a90ef15e6c046cafbf3b21e1ca08b9b00" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int flash_write_protection_set</definition>
+        <argsstring>(FLASH_DEV *dev, bool enable)</argsstring>
+        <name>flash_write_protection_set</name>
+        <param>
+          <type><ref refid="structFLASH__DEV" kindref="compound">FLASH_DEV</ref> *</type>
+          <declname>dev</declname>
+        </param>
+        <param>
+          <type>bool</type>
+          <declname>enable</declname>
+        </param>
+        <briefdescription>
+<para>Enable or disable write protection for a flash memory. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>This API is required to be called before the invocation of write or erase API. Please note that on some flash components, the write protection is automatically turned on again by the device after the completion of each write or erase calls. Therefore, on those flash parts, write protection needs to be disabled before each invocation of the write or erase API. Please refer to the sub-driver API or the data sheet of the flash component to get details on the write protection behavior.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>dev</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>: flash device </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>enable</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>: enable or disable flash write protection</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>0 on success, negative errno code on fail. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/spiflash.h" line="269" column="5" bodyfile="arcs-base/hal/chip/arcs/driver/spiflash/spiflash.c" bodystart="390" bodyend="399" declfile="arcs-base/hal/chip/arcs/include/spiflash.h" declline="269" declcolumn="5"/>
+      </memberdef>
+      <memberdef kind="function" id="spiflash_8h_1a083e932cfd616e0e9b896a8e8d372bde" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>size_t</type>
+        <definition>size_t flash_get_write_block_size</definition>
+        <argsstring>(FLASH_DEV *dev)</argsstring>
+        <name>flash_get_write_block_size</name>
+        <param>
+          <type><ref refid="structFLASH__DEV" kindref="compound">FLASH_DEV</ref> *</type>
+          <declname>dev</declname>
+        </param>
+        <briefdescription>
+<para>Get the minimum write block size supported by the driver. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>The write block size supported by the driver might differ from the write block size of memory used because the driver might implements write-modify algorithm.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>dev</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>flash device</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>write block size in bytes. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/spiflash.h" line="282" column="8" bodyfile="arcs-base/hal/chip/arcs/driver/spiflash/spiflash.c" bodystart="401" bodyend="404" declfile="arcs-base/hal/chip/arcs/include/spiflash.h" declline="282" declcolumn="8"/>
+      </memberdef>
+      <memberdef kind="function" id="spiflash_8h_1aa564ce0649f915c6bbbfd3e878646f64" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int flash_get_page_info_by_offs</definition>
+        <argsstring>(FLASH_DEV *dev, off_t offset, struct flash_pages_info *info)</argsstring>
+        <name>flash_get_page_info_by_offs</name>
+        <param>
+          <type><ref refid="structFLASH__DEV" kindref="compound">FLASH_DEV</ref> *</type>
+          <declname>dev</declname>
+        </param>
+        <param>
+          <type>off_t</type>
+          <declname>offset</declname>
+        </param>
+        <param>
+          <type>struct <ref refid="structflash__pages__info" kindref="compound">flash_pages_info</ref> *</type>
+          <declname>info</declname>
+        </param>
+        <briefdescription>
+<para>Get the size and start offset of flash page at certain flash offset. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>dev</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>flash device </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>offset</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Offset within the page </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>info</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Page Info structure to be filled</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>0 on success, -EINVAL if page of the offset doesn&apos;t exist. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/spiflash.h" line="306" column="5" bodyfile="arcs-base/hal/chip/arcs/driver/spiflash/spiflash.c" bodystart="406" bodyend="412" declfile="arcs-base/hal/chip/arcs/include/spiflash.h" declline="306" declcolumn="5"/>
+      </memberdef>
+      <memberdef kind="function" id="spiflash_8h_1a4cd5b4d94dffe3f39f05438c6ffa3255" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int spirom_cmd_send</definition>
+        <argsstring>(FLASH_DEV *dev, unsigned int cmd, unsigned int addr, unsigned int bytes, unsigned int *pdata, unsigned int *Retdata)</argsstring>
+        <name>spirom_cmd_send</name>
+        <param>
+          <type><ref refid="structFLASH__DEV" kindref="compound">FLASH_DEV</ref> *</type>
+          <declname>dev</declname>
+        </param>
+        <param>
+          <type>unsigned int</type>
+          <declname>cmd</declname>
+        </param>
+        <param>
+          <type>unsigned int</type>
+          <declname>addr</declname>
+        </param>
+        <param>
+          <type>unsigned int</type>
+          <declname>bytes</declname>
+        </param>
+        <param>
+          <type>unsigned int *</type>
+          <declname>pdata</declname>
+        </param>
+        <param>
+          <type>unsigned int *</type>
+          <declname>Retdata</declname>
+        </param>
+        <briefdescription>
+<para>Send command to spirom and read/write data. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>This function sends a command to the spirom device, along with address and data if required. It can be used to read data from the spirom, write data to it, or perform other operations as specified by the command.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>dev</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pointer to the <ref refid="structFLASH__DEV" kindref="compound">FLASH_DEV</ref> structure representing the spirom device. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>cmd</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Command code to send to the spirom. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>addr</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Address parameter for the command (if required). </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>bytes</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Number of bytes to read/write (if applicable). </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>pdata</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pointer to the data buffer for read/write operation (if applicable). </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>Retdata</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pointer to store returned data (if applicable). </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>Returns 0 on success, negative error code on failure. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/spiflash.h" line="324" column="5" bodyfile="arcs-base/hal/chip/arcs/driver/spiflash/spiflash.c" bodystart="453" bodyend="669" declfile="arcs-base/hal/chip/arcs/include/spiflash.h" declline="324" declcolumn="5"/>
+      </memberdef>
+      <memberdef kind="function" id="spiflash_8h_1a341313aa3efd97eb336fdcdbc82da514" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int platform_init</definition>
+        <argsstring>(FLASH_DEV *dev, unsigned char udc0, unsigned char udc1)</argsstring>
+        <name>platform_init</name>
+        <param>
+          <type><ref refid="structFLASH__DEV" kindref="compound">FLASH_DEV</ref> *</type>
+          <declname>dev</declname>
+        </param>
+        <param>
+          <type>unsigned char</type>
+          <declname>udc0</declname>
+        </param>
+        <param>
+          <type>unsigned char</type>
+          <declname>udc1</declname>
+        </param>
+        <briefdescription>
+<para>Initialize the platform and spirom device. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>This function initializes the platform and sets up the spirom device for communication. It may perform platform-specific initialization tasks as well as configuring the spirom device.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>dev</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pointer to the <ref refid="structFLASH__DEV" kindref="compound">FLASH_DEV</ref> structure representing the spirom device. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>udc0</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Value for platform-specific initialization parameter 0. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>udc1</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Value for platform-specific initialization parameter 1. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>Returns 0 on success, negative error code on failure. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/spiflash.h" line="339" column="5" bodyfile="arcs-base/hal/chip/arcs/driver/spiflash/platform.c" bodystart="134" bodyend="228" declfile="arcs-base/hal/chip/arcs/include/spiflash.h" declline="339" declcolumn="5"/>
+      </memberdef>
+      <memberdef kind="function" id="spiflash_8h_1a0252ffd7853eeeb0a91fe069c65c9b3e" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int flash_security_erase</definition>
+        <argsstring>(FLASH_DEV *dev, off_t offset)</argsstring>
+        <name>flash_security_erase</name>
+        <param>
+          <type><ref refid="structFLASH__DEV" kindref="compound">FLASH_DEV</ref> *</type>
+          <declname>dev</declname>
+        </param>
+        <param>
+          <type>off_t</type>
+          <declname>offset</declname>
+        </param>
+        <briefdescription>
+<para>Erase security information in the flash memory. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>This function erases security information in the flash memory at the specified offset.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>dev</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pointer to the <ref refid="structFLASH__DEV" kindref="compound">FLASH_DEV</ref> structure representing the flash device. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>offset</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Offset from the base of flash memory where security information is located. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>Returns 0 on success, negative error code on failure. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/spiflash.h" line="350" column="5" bodyfile="arcs-base/hal/chip/arcs/driver/spiflash/spiflash.c" bodystart="280" bodyend="297" declfile="arcs-base/hal/chip/arcs/include/spiflash.h" declline="350" declcolumn="5"/>
+      </memberdef>
+      <memberdef kind="function" id="spiflash_8h_1aaf585d262b2af7eeaa5b421dfaa83390" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int flash_security_read</definition>
+        <argsstring>(FLASH_DEV *dev, off_t offset, void *data, size_t len)</argsstring>
+        <name>flash_security_read</name>
+        <param>
+          <type><ref refid="structFLASH__DEV" kindref="compound">FLASH_DEV</ref> *</type>
+          <declname>dev</declname>
+        </param>
+        <param>
+          <type>off_t</type>
+          <declname>offset</declname>
+        </param>
+        <param>
+          <type>void *</type>
+          <declname>data</declname>
+        </param>
+        <param>
+          <type>size_t</type>
+          <declname>len</declname>
+        </param>
+        <briefdescription>
+<para>Read security information from the flash memory. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>This function reads security information from the flash memory at the specified offset and stores it in the provided data buffer.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>dev</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pointer to the <ref refid="structFLASH__DEV" kindref="compound">FLASH_DEV</ref> structure representing the flash device. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>offset</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Offset from the base of flash memory where security information is located. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>data</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pointer to the buffer to store the read security information. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>len</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Length of the security information to read. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>Returns 0 on success, negative error code on failure. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/spiflash.h" line="364" column="5" bodyfile="arcs-base/hal/chip/arcs/driver/spiflash/spiflash.c" bodystart="237" bodyend="257" declfile="arcs-base/hal/chip/arcs/include/spiflash.h" declline="364" declcolumn="5"/>
+      </memberdef>
+      <memberdef kind="function" id="spiflash_8h_1ad4d25b8314dcd82aaa8a8c9762799a27" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int flash_security_write</definition>
+        <argsstring>(FLASH_DEV *dev, off_t offset, const void *data, size_t len)</argsstring>
+        <name>flash_security_write</name>
+        <param>
+          <type><ref refid="structFLASH__DEV" kindref="compound">FLASH_DEV</ref> *</type>
+          <declname>dev</declname>
+        </param>
+        <param>
+          <type>off_t</type>
+          <declname>offset</declname>
+        </param>
+        <param>
+          <type>const void *</type>
+          <declname>data</declname>
+        </param>
+        <param>
+          <type>size_t</type>
+          <declname>len</declname>
+        </param>
+        <briefdescription>
+<para>Write security information to the flash memory. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>This function writes security information to the flash memory at the specified offset using the provided data buffer.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>dev</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pointer to the <ref refid="structFLASH__DEV" kindref="compound">FLASH_DEV</ref> structure representing the flash device. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>offset</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Offset from the base of flash memory where security information will be written. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>data</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pointer to the buffer containing the security information to be written. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>len</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Length of the security information to write. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>Returns 0 on success, negative error code on failure. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/spiflash.h" line="378" column="5" bodyfile="arcs-base/hal/chip/arcs/driver/spiflash/spiflash.c" bodystart="259" bodyend="278" declfile="arcs-base/hal/chip/arcs/include/spiflash.h" declline="378" declcolumn="5"/>
+      </memberdef>
+      <memberdef kind="function" id="spiflash_8h_1ab09b2894fd3b8eb65a07350f88665fb6" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int flash_status_register_get</definition>
+        <argsstring>(FLASH_DEV *dev, unsigned char reg_addr, uint32_t *data_out)</argsstring>
+        <name>flash_status_register_get</name>
+        <param>
+          <type><ref refid="structFLASH__DEV" kindref="compound">FLASH_DEV</ref> *</type>
+          <declname>dev</declname>
+        </param>
+        <param>
+          <type>unsigned char</type>
+          <declname>reg_addr</declname>
+        </param>
+        <param>
+          <type>uint32_t *</type>
+          <declname>data_out</declname>
+        </param>
+        <briefdescription>
+<para>Get the value of a status register in the flash memory. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>This function gets the value of a status register in the flash memory at the specified register address.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>dev</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pointer to the <ref refid="structFLASH__DEV" kindref="compound">FLASH_DEV</ref> structure representing the flash device. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>reg_addr</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Address of the status register to be gotten. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>data_out</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pointer to store the value read from the status register (if applicable). </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>Returns 0 on success, negative error code on failure. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/spiflash.h" line="390" column="5" bodyfile="arcs-base/hal/chip/arcs/driver/spiflash/spiflash.c" bodystart="299" bodyend="336" declfile="arcs-base/hal/chip/arcs/include/spiflash.h" declline="390" declcolumn="5"/>
+      </memberdef>
+      <memberdef kind="function" id="spiflash_8h_1afb174d439ed6e07721603ba80dcf7167" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int flash_status_register_set</definition>
+        <argsstring>(FLASH_DEV *dev, unsigned char reg_addr, const uint32_t data_in, uint32_t *data_out)</argsstring>
+        <name>flash_status_register_set</name>
+        <param>
+          <type><ref refid="structFLASH__DEV" kindref="compound">FLASH_DEV</ref> *</type>
+          <declname>dev</declname>
+        </param>
+        <param>
+          <type>unsigned char</type>
+          <declname>reg_addr</declname>
+        </param>
+        <param>
+          <type>const uint32_t</type>
+          <declname>data_in</declname>
+        </param>
+        <param>
+          <type>uint32_t *</type>
+          <declname>data_out</declname>
+        </param>
+        <briefdescription>
+<para>Set the value of a status register in the flash memory. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>This function sets the value of a status register in the flash memory at the specified register address.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>dev</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pointer to the <ref refid="structFLASH__DEV" kindref="compound">FLASH_DEV</ref> structure representing the flash device. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>reg_addr</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Address of the status register to be set. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>data_in</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The value to be written to the status register. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>data_out</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pointer to store the value read from the status register (if applicable). </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>Returns 0 on success, negative error code on failure. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/spiflash.h" line="403" column="5" bodyfile="arcs-base/hal/chip/arcs/driver/spiflash/spiflash.c" bodystart="338" bodyend="388" declfile="arcs-base/hal/chip/arcs/include/spiflash.h" declline="403" declcolumn="5"/>
+      </memberdef>
+      <memberdef kind="function" id="spiflash_8h_1ab8d7e12ab6417a8d0658f39742677822" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int mxic_deep_power_down</definition>
+        <argsstring>(FLASH_DEV *dev)</argsstring>
+        <name>mxic_deep_power_down</name>
+        <param>
+          <type><ref refid="structFLASH__DEV" kindref="compound">FLASH_DEV</ref> *</type>
+          <declname>dev</declname>
+        </param>
+        <briefdescription>
+<para>Enter deep power-down mode for MXIC flash memory. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>This function puts the MXIC flash memory into deep power-down mode, reducing power consumption.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>dev</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pointer to the <ref refid="structFLASH__DEV" kindref="compound">FLASH_DEV</ref> structure representing the MXIC flash device. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>Returns 0 on success, negative error code on failure. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/spiflash.h" line="413" column="5" bodyfile="arcs-base/hal/chip/arcs/driver/spiflash/spiflash.c" bodystart="1307" bodyend="1315" declfile="arcs-base/hal/chip/arcs/include/spiflash.h" declline="413" declcolumn="5"/>
+      </memberdef>
+      <memberdef kind="function" id="spiflash_8h_1ad5f8778a0a5cb66b46c79e0ce6caa442" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int mxic_release_deep_power_down</definition>
+        <argsstring>(FLASH_DEV *dev)</argsstring>
+        <name>mxic_release_deep_power_down</name>
+        <param>
+          <type><ref refid="structFLASH__DEV" kindref="compound">FLASH_DEV</ref> *</type>
+          <declname>dev</declname>
+        </param>
+        <briefdescription>
+<para>Release deep power-down mode for MXIC flash memory. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>This function releases the MXIC flash memory from deep power-down mode, allowing normal operation.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>dev</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pointer to the <ref refid="structFLASH__DEV" kindref="compound">FLASH_DEV</ref> structure representing the MXIC flash device. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>Returns 0 on success, negative error code on failure. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/spiflash.h" line="423" column="5" bodyfile="arcs-base/hal/chip/arcs/driver/spiflash/spiflash.c" bodystart="1317" bodyend="1325" declfile="arcs-base/hal/chip/arcs/include/spiflash.h" declline="423" declcolumn="5"/>
+      </memberdef>
+      <memberdef kind="function" id="spiflash_8h_1a6879cb8d168617bbb5f3b57439f6ba8c" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int mxic_write_lock_bit</definition>
+        <argsstring>(FLASH_DEV *dev, unsigned char value)</argsstring>
+        <name>mxic_write_lock_bit</name>
+        <param>
+          <type><ref refid="structFLASH__DEV" kindref="compound">FLASH_DEV</ref> *</type>
+          <declname>dev</declname>
+        </param>
+        <param>
+          <type>unsigned char</type>
+          <declname>value</declname>
+        </param>
+        <briefdescription>
+<para>Set the write lock bit for MXIC flash memory. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>This function sets or clears the write lock bit for MXIC flash memory, depending on the specified value.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>dev</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pointer to the <ref refid="structFLASH__DEV" kindref="compound">FLASH_DEV</ref> structure representing the MXIC flash device. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>value</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Value to set the write lock bit (0 for clear, non-zero for set). </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>Returns 0 on success, negative error code on failure. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/spiflash.h" line="434" column="5" bodyfile="arcs-base/hal/chip/arcs/driver/spiflash/spiflash.c" bodystart="1327" bodyend="1362" declfile="arcs-base/hal/chip/arcs/include/spiflash.h" declline="434" declcolumn="5"/>
+      </memberdef>
+      <memberdef kind="function" id="spiflash_8h_1a528a5b94c99f386e90671dce5537cce5" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int mxic_read_uinque_id</definition>
+        <argsstring>(FLASH_DEV *dev, unsigned char *buff)</argsstring>
+        <name>mxic_read_uinque_id</name>
+        <param>
+          <type><ref refid="structFLASH__DEV" kindref="compound">FLASH_DEV</ref> *</type>
+          <declname>dev</declname>
+        </param>
+        <param>
+          <type>unsigned char *</type>
+          <declname>buff</declname>
+        </param>
+        <briefdescription>
+<para>Reads the unique ID from the flash memory device. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>This function sends a command to the flash memory device to read its unique ID. The ID is then stored in the provided buffer.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>dev</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pointer to the <ref refid="structFLASH__DEV" kindref="compound">FLASH_DEV</ref> structure representing the flash device. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>buff</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pointer to the buffer where the unique ID will be stored. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>0 on success, non-zero error code on failure. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/spiflash.h" line="446" column="5" bodyfile="arcs-base/hal/chip/arcs/driver/spiflash/spiflash.c" bodystart="1365" bodyend="1374" declfile="arcs-base/hal/chip/arcs/include/spiflash.h" declline="446" declcolumn="5"/>
+      </memberdef>
+      <memberdef kind="function" id="spiflash_8h_1a4e7dfe924f2e84ccad886c04eee55093" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void flash_dualflash_config</definition>
+        <argsstring>(uint32_t flash0_low, uint32_t flash0_high)</argsstring>
+        <name>flash_dualflash_config</name>
+        <param>
+          <type>uint32_t</type>
+          <declname>flash0_low</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>flash0_high</declname>
+        </param>
+        <briefdescription>
+<para>Configures the dual flash settings for the system. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>This function sets up the dual flash configuration by specifying the low and high addresses of Flash0. It is used to configure the memory mapping for dual flash operation.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>flash0_low</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The low address of Flash0. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>flash0_high</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The high address of Flash0. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>None. note: Range of Flash0: [flash0_low - flash0_high - 1], flash0_low and flash0_high should be aligned to 4K </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/spiflash.h" line="459" column="6" declfile="arcs-base/hal/chip/arcs/include/spiflash.h" declline="459" declcolumn="6"/>
+      </memberdef>
+      <memberdef kind="function" id="spiflash_8h_1a95622aab39ad12d5a0655a295b8ac0bd" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int flash_id</definition>
+        <argsstring>(FLASH_DEV *dev, uint32_t *id_manufacturer, uint32_t *id_device)</argsstring>
+        <name>flash_id</name>
+        <param>
+          <type><ref refid="structFLASH__DEV" kindref="compound">FLASH_DEV</ref> *</type>
+          <declname>dev</declname>
+        </param>
+        <param>
+          <type>uint32_t *</type>
+          <declname>id_manufacturer</declname>
+        </param>
+        <param>
+          <type>uint32_t *</type>
+          <declname>id_device</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/spiflash.h" line="461" column="5" bodyfile="arcs-base/hal/chip/arcs/driver/spiflash/spiflash.c" bodystart="414" bodyend="440" declfile="arcs-base/hal/chip/arcs/include/spiflash.h" declline="461" declcolumn="5"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="preprocessor">#ifndef<sp/>__FLASHROM__</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="2"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>__FLASHROM__</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="3"><highlight class="normal"></highlight><highlight class="preprocessor">#ifdef<sp/>__clang__</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="4"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;stddef.h&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="5"><highlight class="normal"></highlight><highlight class="preprocessor">#else</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="6"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;sys/types.h&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="7"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="8"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;stdbool.h&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="9"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;stdint.h&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="10"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;types.h&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="11"><highlight class="normal"></highlight></codeline>
+<codeline lineno="12" refid="spiflash_8h_1a777eab4b932961cd9bc2448660f48665" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">enum</highlight><highlight class="normal"><sp/>{</highlight></codeline>
+<codeline lineno="13" refid="spiflash_8h_1a777eab4b932961cd9bc2448660f48665ad31e280da67825f90c1e76ad1768e034" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="spiflash_8h_1a777eab4b932961cd9bc2448660f48665ad31e280da67825f90c1e76ad1768e034" kindref="member">RUN_WITHOUT_INT</ref><sp/>=<sp/>0,<sp/><sp/></highlight><highlight class="comment">//run<sp/>without<sp/>interrupt</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="14"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="spiflash_8h_1a777eab4b932961cd9bc2448660f48665a53f184166aebfc8823083c67b37221c8" kindref="member">RUN_WITH_INT</ref><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//run<sp/>with<sp/>interrupt</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="15" refid="spiflash_8h_1a777eab4b932961cd9bc2448660f48665a53f184166aebfc8823083c67b37221c8" refkind="member"><highlight class="normal">}<ref refid="spiflash_8h_1a777eab4b932961cd9bc2448660f48665" kindref="member">RUN_MOD</ref>;</highlight></codeline>
+<codeline lineno="16"><highlight class="normal"></highlight></codeline>
+<codeline lineno="17" refid="structFLASH__DEV" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="structFLASH__DEV" kindref="compound">FLASH_DEV</ref><sp/>{</highlight></codeline>
+<codeline lineno="18" refid="structFLASH__DEV_1a6efb86d7454bedb59ed7922e2c5602b5" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">unsigned</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">long</highlight><highlight class="normal"><sp/><sp/><sp/><ref refid="structFLASH__DEV_1a6efb86d7454bedb59ed7922e2c5602b5" kindref="member">base_addr</ref>;</highlight></codeline>
+<codeline lineno="19" refid="structFLASH__DEV_1a515ada0610640dcb4055a06210c13c35" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">unsigned</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal"><sp/><sp/><sp/><ref refid="structFLASH__DEV_1a515ada0610640dcb4055a06210c13c35" kindref="member">d_width</ref>;<sp/><sp/><sp/></highlight><highlight class="comment">//1,<sp/>2,<sp/>4</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="20" refid="structFLASH__DEV_1a11ec7944ae3f220ca3ac0beeaf953612" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">unsigned</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal"><sp/><sp/><sp/><ref refid="structFLASH__DEV_1a11ec7944ae3f220ca3ac0beeaf953612" kindref="member">sclk_div</ref>;</highlight></codeline>
+<codeline lineno="21" refid="structFLASH__DEV_1ad7370bfb2bc034c0f3a4a69c5bef3c5d" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">unsigned</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal"><sp/><sp/><sp/><ref refid="structFLASH__DEV_1ad7370bfb2bc034c0f3a4a69c5bef3c5d" kindref="member">run_mod</ref>;</highlight></codeline>
+<codeline lineno="22" refid="structFLASH__DEV_1a3dc7a04b1479b79d277fcf39ce6fe7ba" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">unsigned</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal"><sp/><sp/><sp/><ref refid="structFLASH__DEV_1a3dc7a04b1479b79d277fcf39ce6fe7ba" kindref="member">w_protect</ref>;</highlight></codeline>
+<codeline lineno="23" refid="structFLASH__DEV_1a92eb68afffd8e59b687933d005c3253b" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">unsigned</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">long</highlight><highlight class="normal"><sp/><sp/><sp/><ref refid="structFLASH__DEV_1a92eb68afffd8e59b687933d005c3253b" kindref="member">timeout</ref>;</highlight></codeline>
+<codeline lineno="24" refid="structFLASH__DEV_1a41aa6f1d0fddd167e5038c551d8aa166" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">unsigned</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal"><sp/><sp/><sp/><ref refid="structFLASH__DEV_1a41aa6f1d0fddd167e5038c551d8aa166" kindref="member">addr_bytes</ref>;</highlight><highlight class="comment">//<sp/>3,4</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="25" refid="structFLASH__DEV_1a7c0e80c5037620b6b6a104804e2a8f19" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">unsigned</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal"><sp/><sp/><sp/><ref refid="structFLASH__DEV_1a7c0e80c5037620b6b6a104804e2a8f19" kindref="member">addr_auto</ref>;</highlight></codeline>
+<codeline lineno="26" refid="structFLASH__DEV_1aa5db977beb5467a7a2df0dc17dbf5fd4" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>void<sp/>(*<ref refid="structFLASH__DEV_1aa5db977beb5467a7a2df0dc17dbf5fd4" kindref="member">interrupt_enable</ref>)(void);</highlight></codeline>
+<codeline lineno="27" refid="structFLASH__DEV_1a3d96b3a67dfed277934abcb5941f6648" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>void<sp/>(*<ref refid="structFLASH__DEV_1a3d96b3a67dfed277934abcb5941f6648" kindref="member">interrupt_disable</ref>)(void);</highlight></codeline>
+<codeline lineno="28" refid="structFLASH__DEV_1a3cdb53f58fa6ec511f8203530469c35c" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">unsigned</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal"><sp/><sp/><sp/><ref refid="structFLASH__DEV_1a3cdb53f58fa6ec511f8203530469c35c" kindref="member">dualflash_mode</ref>;<sp/><sp/></highlight><highlight class="comment">//0:<sp/>disable,<sp/>1:<sp/>enable,<sp/>0xAD:<sp/>auto<sp/>detect</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="29" refid="spiflash_8h_1a55d05d26fb28866ae828a4e097d078ed" refkind="member"><highlight class="normal">}<ref refid="structFLASH__DEV" kindref="compound">FLASH_DEV</ref>;</highlight></codeline>
+<codeline lineno="30"><highlight class="normal"></highlight></codeline>
+<codeline lineno="31" refid="structFLASH__SFDP__TAB" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="structFLASH__SFDP__TAB" kindref="compound">FLASH_SFDP_TAB</ref><sp/>{</highlight></codeline>
+<codeline lineno="32" refid="structFLASH__SFDP__TAB_1ab148af3a86366e52cfff1251e963f7fc" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="structFLASH__SFDP__TAB_1ab148af3a86366e52cfff1251e963f7fc" kindref="member">sig</ref>[4];</highlight></codeline>
+<codeline lineno="33" refid="structFLASH__SFDP__TAB_1a6b08323ad1962f49529063b3bad05a09" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">unsigned</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal"><sp/><sp/><ref refid="structFLASH__SFDP__TAB_1a6b08323ad1962f49529063b3bad05a09" kindref="member">rev_minor</ref>;</highlight></codeline>
+<codeline lineno="34" refid="structFLASH__SFDP__TAB_1a63205ecc7e96d2138604ea65285a5fc0" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">unsigned</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal"><sp/><sp/><ref refid="structFLASH__SFDP__TAB_1a63205ecc7e96d2138604ea65285a5fc0" kindref="member">rev_major</ref>;</highlight></codeline>
+<codeline lineno="35" refid="structFLASH__SFDP__TAB_1aad71f5f5ba7045870763bbee90cf1060" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">unsigned</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal"><sp/><sp/><ref refid="structFLASH__SFDP__TAB_1aad71f5f5ba7045870763bbee90cf1060" kindref="member">nph</ref>;<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>number<sp/>of<sp/>parameter<sp/>header</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="36" refid="structFLASH__SFDP__TAB_1a10d8c0dcd40bd04310b0929544f71d5e" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">unsigned</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal"><sp/><sp/><ref refid="structFLASH__SFDP__TAB_1a10d8c0dcd40bd04310b0929544f71d5e" kindref="member">unused</ref>;</highlight></codeline>
+<codeline lineno="37"><highlight class="normal"></highlight></codeline>
+<codeline lineno="38" refid="structFLASH__SFDP__TAB_1a2a360877b175abb3ea9e8a9316bf4eba" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">unsigned</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal"><sp/><sp/><ref refid="structFLASH__SFDP__TAB_1a2a360877b175abb3ea9e8a9316bf4eba" kindref="member">id_0</ref>;</highlight></codeline>
+<codeline lineno="39" refid="structFLASH__SFDP__TAB_1a585af38771b21ca1ed22dc95f0628ed8" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">unsigned</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal"><sp/><sp/><ref refid="structFLASH__SFDP__TAB_1a585af38771b21ca1ed22dc95f0628ed8" kindref="member">rev_minor_0</ref>;</highlight></codeline>
+<codeline lineno="40" refid="structFLASH__SFDP__TAB_1a2839935c15e010c58ea30a8657495d35" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">unsigned</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal"><sp/><sp/><ref refid="structFLASH__SFDP__TAB_1a2839935c15e010c58ea30a8657495d35" kindref="member">rev_major_0</ref>;</highlight></codeline>
+<codeline lineno="41" refid="structFLASH__SFDP__TAB_1a28170ee2cc7cd525cc16ca8677f3af6d" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">unsigned</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal"><sp/><sp/><ref refid="structFLASH__SFDP__TAB_1a28170ee2cc7cd525cc16ca8677f3af6d" kindref="member">len_0</ref>;</highlight></codeline>
+<codeline lineno="42" refid="structFLASH__SFDP__TAB_1a255d80ee7b599df2fd0307742dc67eff" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">unsigned</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">short</highlight><highlight class="normal"><sp/><ref refid="structFLASH__SFDP__TAB_1a255d80ee7b599df2fd0307742dc67eff" kindref="member">ptp_0</ref>;</highlight></codeline>
+<codeline lineno="43" refid="structFLASH__SFDP__TAB_1ad95a1ac96ac50415255e83386c11e2dc" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">unsigned</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">short</highlight><highlight class="normal"><sp/><ref refid="structFLASH__SFDP__TAB_1ad95a1ac96ac50415255e83386c11e2dc" kindref="member">unused_0</ref>;</highlight></codeline>
+<codeline lineno="44" refid="spiflash_8h_1a9b26aba57fa7c92468c3bdbc088b80ae" refkind="member"><highlight class="normal">}<ref refid="structFLASH__SFDP__TAB" kindref="compound">FLASH_SFDP_TAB</ref>;</highlight></codeline>
+<codeline lineno="45"><highlight class="normal"></highlight></codeline>
+<codeline lineno="46" refid="structFLASH__SFDP__JEDEC" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="structFLASH__SFDP__JEDEC" kindref="compound">FLASH_SFDP_JEDEC</ref><sp/>{</highlight></codeline>
+<codeline lineno="47" refid="structFLASH__SFDP__JEDEC_1a2eefd56c430536aac8577d5554d8113d" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">unsigned</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="structFLASH__SFDP__JEDEC_1a2eefd56c430536aac8577d5554d8113d" kindref="member">JEDEC_ERASE_SIZE</ref><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>:<sp/>2;<sp/></highlight><highlight class="comment">//<sp/>bit<sp/>0~1</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="48" refid="structFLASH__SFDP__JEDEC_1ad031345a028a17344b4e93976ae68aa3" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">unsigned</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="structFLASH__SFDP__JEDEC_1ad031345a028a17344b4e93976ae68aa3" kindref="member">JEDEC_WRITE_GRANULARITY</ref><sp/><sp/><sp/><sp/><sp/><sp/>:<sp/>1;<sp/></highlight><highlight class="comment">//<sp/>bit<sp/>2</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="49" refid="structFLASH__SFDP__JEDEC_1a9e57410e445c894b68daa65ed6e099b3" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">unsigned</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="structFLASH__SFDP__JEDEC_1a9e57410e445c894b68daa65ed6e099b3" kindref="member">JEDEC_WRITE_ENABLE_REQ</ref><sp/><sp/><sp/><sp/><sp/><sp/><sp/>:<sp/>1;<sp/></highlight><highlight class="comment">//<sp/>bit<sp/>3</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="50" refid="structFLASH__SFDP__JEDEC_1a47b409b4f5dedc6d2c533ad0fb42a2ef" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">unsigned</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="structFLASH__SFDP__JEDEC_1a47b409b4f5dedc6d2c533ad0fb42a2ef" kindref="member">JEDEC_WRITE_ENABLE_OP</ref><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>:<sp/>1;<sp/></highlight><highlight class="comment">//<sp/>bit<sp/>4</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="51" refid="structFLASH__SFDP__JEDEC_1ae1ff5b03fa995b544fe4e729e7e0fb66" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">unsigned</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="structFLASH__SFDP__JEDEC_1ae1ff5b03fa995b544fe4e729e7e0fb66" kindref="member">JEDEC_UNUSED_0</ref><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>:<sp/>3;<sp/></highlight><highlight class="comment">//<sp/>bit<sp/>5~7</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="52" refid="structFLASH__SFDP__JEDEC_1ab5300dca57d25a1275afd22c85e842d8" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">unsigned</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="structFLASH__SFDP__JEDEC_1ab5300dca57d25a1275afd22c85e842d8" kindref="member">JEDEC_ERASE_OPCODE</ref><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>:<sp/>8;<sp/></highlight><highlight class="comment">//<sp/>bit<sp/>8~15</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="53" refid="structFLASH__SFDP__JEDEC_1aee145541e6cb2eefb8331d65dbfd7a8f" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">unsigned</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="structFLASH__SFDP__JEDEC_1aee145541e6cb2eefb8331d65dbfd7a8f" kindref="member">JEDEC_SUPPORT_FAST_READ</ref><sp/><sp/><sp/><sp/><sp/><sp/>:<sp/>1;<sp/></highlight><highlight class="comment">//<sp/>bit<sp/>16</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="54" refid="structFLASH__SFDP__JEDEC_1aa7817c8fe8d21a29996f136e90d9f7c9" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">unsigned</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="structFLASH__SFDP__JEDEC_1aa7817c8fe8d21a29996f136e90d9f7c9" kindref="member">JEDEC_ADDRESS_BYTES</ref><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>:<sp/>2;<sp/></highlight><highlight class="comment">//<sp/>bit<sp/>17~18</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="55" refid="structFLASH__SFDP__JEDEC_1ae794485a1f685420e2b65c6a32023356" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">unsigned</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="structFLASH__SFDP__JEDEC_1ae794485a1f685420e2b65c6a32023356" kindref="member">JEDEC_SUPPORT_DTR</ref><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>:<sp/>1;<sp/></highlight><highlight class="comment">//<sp/>bit<sp/>19</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="56" refid="structFLASH__SFDP__JEDEC_1a2c0c451c97d28558f8990aa3581cc995" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">unsigned</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="structFLASH__SFDP__JEDEC_1a2c0c451c97d28558f8990aa3581cc995" kindref="member">JEDEC_SUPPORT_FAST_READ122</ref><sp/><sp/><sp/>:<sp/>1;<sp/></highlight><highlight class="comment">//<sp/>bit<sp/>20</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="57" refid="structFLASH__SFDP__JEDEC_1a3547ea0986dafb6b6a4fcb3e4afce025" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">unsigned</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="structFLASH__SFDP__JEDEC_1a3547ea0986dafb6b6a4fcb3e4afce025" kindref="member">JEDEC_SUPPORT_FAST_READ144</ref><sp/><sp/><sp/>:<sp/>1;<sp/></highlight><highlight class="comment">//<sp/>bit<sp/>21</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="58" refid="structFLASH__SFDP__JEDEC_1a8f9e1bc8564960ae5edbd449319c2ceb" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">unsigned</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="structFLASH__SFDP__JEDEC_1a8f9e1bc8564960ae5edbd449319c2ceb" kindref="member">JEDEC_SUPPORT_FAST_READ114</ref><sp/><sp/><sp/>:<sp/>1;<sp/></highlight><highlight class="comment">//<sp/>bit<sp/>22</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="59" refid="structFLASH__SFDP__JEDEC_1a5a961482f6ce8e2e7736fd8a0f4e760e" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">unsigned</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="structFLASH__SFDP__JEDEC_1a5a961482f6ce8e2e7736fd8a0f4e760e" kindref="member">JEDEC_UNUSED_1</ref><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>:<sp/>9;<sp/></highlight><highlight class="comment">//<sp/>bit<sp/>23~31</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="60" refid="structFLASH__SFDP__JEDEC_1a4d139fa6053e8e5f64b6d42bc142a66c" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">unsigned</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="structFLASH__SFDP__JEDEC_1a4d139fa6053e8e5f64b6d42bc142a66c" kindref="member">JEDEC_FLASH_MEM_DENS</ref><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>:<sp/>32;</highlight><highlight class="comment">//<sp/>bit<sp/>32~63</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="61" refid="spiflash_8h_1aaeb14c0767e1037e67cae195879c757e" refkind="member"><highlight class="normal">}<ref refid="structFLASH__SFDP__JEDEC" kindref="compound">FLASH_SFDP_JEDEC</ref>;</highlight></codeline>
+<codeline lineno="62"><highlight class="normal"></highlight></codeline>
+<codeline lineno="63" refid="spiflash_8h_1a779fe2830d9e17a928c3e0b2cadc7061" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">enum</highlight><highlight class="normal"><sp/>{</highlight></codeline>
+<codeline lineno="64" refid="spiflash_8h_1a779fe2830d9e17a928c3e0b2cadc7061aa382d888a489b9839a7b1691b1adb232" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="spiflash_8h_1a779fe2830d9e17a928c3e0b2cadc7061aa382d888a489b9839a7b1691b1adb232" kindref="member">FLASH_SPI_1_INN</ref><sp/>=<sp/>0,</highlight></codeline>
+<codeline lineno="65" refid="spiflash_8h_1a779fe2830d9e17a928c3e0b2cadc7061a96604b69c16528b584c5162ae82cbaa1" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="spiflash_8h_1a779fe2830d9e17a928c3e0b2cadc7061a96604b69c16528b584c5162ae82cbaa1" kindref="member">FLASH_SPI_1_EXT</ref>,</highlight></codeline>
+<codeline lineno="66" refid="spiflash_8h_1a779fe2830d9e17a928c3e0b2cadc7061ae4e996eaab25da2daf720921d6ae7006" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="spiflash_8h_1a779fe2830d9e17a928c3e0b2cadc7061ae4e996eaab25da2daf720921d6ae7006" kindref="member">FLASH_SPI_2_PA04_PA07</ref><sp/>=<sp/>10,</highlight></codeline>
+<codeline lineno="67" refid="spiflash_8h_1a779fe2830d9e17a928c3e0b2cadc7061a1e6b56d47c9716566e5317a469246a39" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="spiflash_8h_1a779fe2830d9e17a928c3e0b2cadc7061a1e6b56d47c9716566e5317a469246a39" kindref="member">FLASH_SPI_2_PA08_PA11</ref>,</highlight></codeline>
+<codeline lineno="68" refid="spiflash_8h_1a779fe2830d9e17a928c3e0b2cadc7061a626800fe1fc2ccb653ade7cadf615852" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="spiflash_8h_1a779fe2830d9e17a928c3e0b2cadc7061a626800fe1fc2ccb653ade7cadf615852" kindref="member">FLASH_SPI_3_PA12_PA15</ref><sp/>=<sp/>20,</highlight></codeline>
+<codeline lineno="69" refid="spiflash_8h_1a779fe2830d9e17a928c3e0b2cadc7061aab91b58d71cef5231d21cc850fe49fc0" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="spiflash_8h_1a779fe2830d9e17a928c3e0b2cadc7061aab91b58d71cef5231d21cc850fe49fc0" kindref="member">FLASH_SPI_3_PA22_PA25</ref>,</highlight></codeline>
+<codeline lineno="70" refid="spiflash_8h_1a779fe2830d9e17a928c3e0b2cadc7061a5a25941e04bb771672c9ea13b63b169b" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="spiflash_8h_1a779fe2830d9e17a928c3e0b2cadc7061a5a25941e04bb771672c9ea13b63b169b" kindref="member">FLASH_SPI_3_PA31_PB02</ref>,</highlight></codeline>
+<codeline lineno="71" refid="spiflash_8h_1a779fe2830d9e17a928c3e0b2cadc7061aaee769179dff4881548f5e0e535a72b4" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="spiflash_8h_1a779fe2830d9e17a928c3e0b2cadc7061aaee769179dff4881548f5e0e535a72b4" kindref="member">FLASH_SPI_RELEASE_DPD</ref><sp/>=<sp/>0x40,</highlight></codeline>
+<codeline lineno="72" refid="spiflash_8h_1a779fe2830d9e17a928c3e0b2cadc7061ae01b06084efebc5ce6c3d21db0a97392" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="spiflash_8h_1a779fe2830d9e17a928c3e0b2cadc7061ae01b06084efebc5ce6c3d21db0a97392" kindref="member">FLASH_SPI_IGNORE_QE</ref><sp/>=<sp/>0x80,</highlight></codeline>
+<codeline lineno="73"><highlight class="normal">}<ref refid="spiflash_8h_1a779fe2830d9e17a928c3e0b2cadc7061" kindref="member">FLASH_ENUM</ref>;</highlight></codeline>
+<codeline lineno="74"><highlight class="normal"></highlight></codeline>
+<codeline lineno="75" refid="spiflash_8h_1a31dc75a1891ff77f8470c77fd24f92fd" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>INDIVIDUAL_BLK_PROTECT<sp/>0</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="76"><highlight class="normal"></highlight><highlight class="comment">/*--------------------------------------------*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="77"><highlight class="normal"></highlight><highlight class="comment">/*<sp/>SPI<sp/>Flash<sp/>ROM<sp/>definition<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="78"><highlight class="normal"></highlight><highlight class="comment">/*--------------------------------------------*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="79" refid="spiflash_8h_1a44abc499b66449a1c47364fe61625c17" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SPIROM_ID_VERSION<sp/><sp/><sp/><sp/><sp/><sp/>0x1420c2<sp/></highlight><highlight class="comment">/*<sp/>MXIC<sp/>25L8006<sp/><sp/>*/</highlight><highlight class="preprocessor"></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="80"><highlight class="normal"></highlight><highlight class="comment">/*<sp/>#define<sp/>SPIROM_ID_VERSION<sp/><sp/><sp/>0x1520c2<sp/><sp/><sp/>MXIC<sp/>25L1606<sp/><sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="81" refid="spiflash_8h_1a3c97093645993a38706f85c844df3367" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SPIROM_ID_MASK<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>0x00ffffff</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="82" refid="spiflash_8h_1a75230dfec04daf151a5a22a149c833a6" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SPIROM_OP_READ<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>0x03<sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">/*--<sp/>read<sp/>--*/</highlight><highlight class="preprocessor"></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="83" refid="spiflash_8h_1a0cbfcf70ef9e368eea4227531430f924" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SPIROM_OP_QFAST_READ<sp/><sp/><sp/>0xeb<sp/></highlight><highlight class="comment">/*--<sp/>quad<sp/>read<sp/>in<sp/>higher<sp/>speed<sp/>--*/</highlight><highlight class="preprocessor"></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="84" refid="spiflash_8h_1aba0bfa7434a4947941dc81f0bdb7cada" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SPIROM_OP_QFAST_READA4<sp/>0xec<sp/></highlight><highlight class="comment">/*--<sp/>quad<sp/>read<sp/>in<sp/>higher<sp/>speed<sp/>--*/</highlight><highlight class="preprocessor"></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="85" refid="spiflash_8h_1ae2b4e98f60acb4dc82b834b5183f11f8" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SPIROM_OP_FAST_READ<sp/><sp/><sp/><sp/>0x0b<sp/></highlight><highlight class="comment">/*--<sp/>read<sp/>in<sp/>higher<sp/>speed<sp/>--*/</highlight><highlight class="preprocessor"></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="86" refid="spiflash_8h_1a35614f7141fa60ab3107256ad584f63e" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SPIROM_OP_FAST_READA4<sp/><sp/>0x0c<sp/></highlight><highlight class="comment">/*--<sp/>read<sp/>in<sp/>higher<sp/>speed<sp/>--*/</highlight><highlight class="preprocessor"></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="87" refid="spiflash_8h_1a6b1f438830bd55b2a17a39e45d4f60c6" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SPIROM_OP_DFAST_READ<sp/><sp/><sp/>0xbb<sp/></highlight><highlight class="comment">/*--<sp/>dual<sp/>read<sp/>in<sp/>higher<sp/>speed<sp/>--*/</highlight><highlight class="preprocessor"></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="88" refid="spiflash_8h_1a8eed5891caaabb6fa3717a36a94e3f5d" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SPIROM_OP_DFAST_READA4<sp/>0xbc<sp/></highlight><highlight class="comment">/*--<sp/>dual<sp/>read<sp/>in<sp/>higher<sp/>speed<sp/>--*/</highlight><highlight class="preprocessor"></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="89" refid="spiflash_8h_1a507cb9c9edb38d33ad172af62aa388f0" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SPIROM_OP_RDID<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>0x9f<sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">/*--<sp/>manufacturer/device<sp/>ID<sp/>read<sp/>--*/</highlight><highlight class="preprocessor"></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="90" refid="spiflash_8h_1a434f13563ceef13981b05a76b9bd7db5" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SPIROM_OP_RUID<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>0x4b<sp/></highlight><highlight class="comment">/*<sp/>--<sp/>read<sp/>unique<sp/>id<sp/>--*/</highlight><highlight class="preprocessor"></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="91" refid="spiflash_8h_1a912956d540c5b221ed164a74e583dc1a" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SPIROM_OP_READ_ID<sp/><sp/><sp/><sp/><sp/><sp/>0x90<sp/><sp/><sp/></highlight><highlight class="comment">/*--<sp/>manufacturer/device<sp/>ID<sp/>read<sp/>--*/</highlight><highlight class="preprocessor"></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="92" refid="spiflash_8h_1a160416728fa84293435b2e5a6eb0a401" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SPIROM_OP_WREN<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>0x06<sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">/*--<sp/>write<sp/>enable<sp/>--*/</highlight><highlight class="preprocessor"></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="93" refid="spiflash_8h_1aa6216f907f7ad84caa3e6c260904899d" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SPIROM_OP_WRDI<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>0x04<sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">/*--<sp/>write<sp/>disable<sp/>--*/</highlight><highlight class="preprocessor"></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="94" refid="spiflash_8h_1abe1ed1c5c09c875ef2d7e0832f6dedf6" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SPIROM_OP_PE<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>0x81<sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">/*--<sp/>page<sp/>erase<sp/>--*/</highlight><highlight class="preprocessor"></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="95" refid="spiflash_8h_1a9c208a84ee0a44987f30c8750200b690" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SPIROM_OP_SE<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>0x20<sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">/*--<sp/>sector<sp/>erase<sp/>--*/</highlight><highlight class="preprocessor"></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="96" refid="spiflash_8h_1af8c19358a0ae3dab021162bf8ac51914" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SPIROM_OP_SEA4<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>0x21<sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">/*--<sp/>sector<sp/>erase<sp/>--*/</highlight><highlight class="preprocessor"></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="97" refid="spiflash_8h_1a0861042aed3b688280cc971aad96be27" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SPIROM_OP_BE<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>0x52<sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">/*--<sp/>block<sp/>erase<sp/>32K<sp/>--*/</highlight><highlight class="preprocessor"></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="98" refid="spiflash_8h_1a567750e354549f8f26930ae964a3a0d1" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SPIROM_OP_BEA4<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>0x5c<sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">/*--<sp/>block<sp/>erase<sp/>32K<sp/>--*/</highlight><highlight class="preprocessor"></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="99" refid="spiflash_8h_1aed935c48184caf8a9cf04142693a5f0a" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SPIROM_OP_BE2<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>0xd8<sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">/*--<sp/>block<sp/>erase<sp/>64K<sp/>--*/</highlight><highlight class="preprocessor"></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="100" refid="spiflash_8h_1a979757bfc066509ec5c14f3b1c4928a4" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SPIROM_OP_BE2A4<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>0xdc<sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">/*--<sp/>block<sp/>erase<sp/>64K<sp/>--*/</highlight><highlight class="preprocessor"></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="101" refid="spiflash_8h_1aea77981ba082e384ac58f7b9ba4a387d" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SPIROM_OP_PP<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>0x02<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">/*--<sp/>page<sp/>program<sp/>--*/</highlight><highlight class="preprocessor"></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="102" refid="spiflash_8h_1af353b2aa291a922b84084c6ef91234f5" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SPIROM_OP_PPA4<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>0x12<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">/*--<sp/>page<sp/>program<sp/>--*/</highlight><highlight class="preprocessor"></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="103" refid="spiflash_8h_1a70478b6c999dc04d44d536ee9866409a" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SPIROM_OP_QPP<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>0x32<sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">/*--<sp/>quad<sp/>page<sp/>program<sp/>--*/</highlight><highlight class="preprocessor"></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="104" refid="spiflash_8h_1a6cdb56748e5bc528ef75b98f833d186f" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SPIROM_OP_QPPA4<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>0x34<sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">/*--<sp/>quad<sp/>page<sp/>program<sp/>--*/</highlight><highlight class="preprocessor"></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="105" refid="spiflash_8h_1a69a44846a5f66786c813efaab8849891" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SPIROM_OP_RDSR<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>0x05<sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">/*--<sp/>read<sp/>status<sp/>register<sp/>--*/</highlight><highlight class="preprocessor"></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="106" refid="spiflash_8h_1a2f9f27f6be84cd00e3771d7b6f96d135" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SPIROM_OP_RDSR2<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>0x35<sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">/*--<sp/>read<sp/>status<sp/>register2<sp/>--*/</highlight><highlight class="preprocessor"></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="107" refid="spiflash_8h_1a760fd5b3f8ea94a31e5c817ba513b595" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SPIROM_OP_RDSR3<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>0x15<sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">/*--<sp/>read<sp/>status<sp/>register3<sp/>--*/</highlight><highlight class="preprocessor"></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="108" refid="spiflash_8h_1a33ca66ce2096890107eb048d75652c0c" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SPIROM_OP_WRSR<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>0x01<sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">/*--<sp/>write<sp/>status<sp/>register<sp/>--*/</highlight><highlight class="preprocessor"></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="109" refid="spiflash_8h_1a3daf58168ae4fd32c30d1cb31428d848" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SPIROM_OP_WRSR2<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>0x31<sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">/*--<sp/>write<sp/>status<sp/>register2<sp/>--*/</highlight><highlight class="preprocessor"></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="110" refid="spiflash_8h_1ab037a1bb7bb3356bdcbf41059ba1ed43" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SPIROM_OP_WRSR3<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>0x11<sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">/*--<sp/>write<sp/>status<sp/>register3<sp/>--*/</highlight><highlight class="preprocessor"></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="111" refid="spiflash_8h_1a395abf83c0e05bce716c454dae58bcbc" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SPIROM_OP_SBLK<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>0x36<sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">/*--<sp/>single<sp/>block<sp/>lock<sp/>--*/</highlight><highlight class="preprocessor"></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="112" refid="spiflash_8h_1aca069106fc8a052be11306b4bd67658d" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SPIROM_OP_SBULK<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>0x39<sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">/*--<sp/>single<sp/>block<sp/>unlock<sp/>--*/</highlight><highlight class="preprocessor"></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="113" refid="spiflash_8h_1a8d32d4a3ffab3d7816a2e1648a067727" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SPIROM_OP_RDBLOCK<sp/><sp/><sp/><sp/><sp/><sp/>0x3C</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="114" refid="spiflash_8h_1ae113a3576b667e9669b2f0ce340a498f" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SPIROM_OP_RDSCUR<sp/><sp/><sp/><sp/><sp/><sp/><sp/>0x2B</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="115" refid="spiflash_8h_1ad8fa3193c8cf95684b656a315f8c8951" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SPIROM_OP_WPSEL<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>0x68</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="116" refid="spiflash_8h_1a518a7a33ac916671c195c72b33008e53" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SPIROM_OP_GBLK<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>0x7E</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="117" refid="spiflash_8h_1a02c5031519419927caa72d52240b937e" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SPIROM_OP_GBULK<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>0x98</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="118" refid="spiflash_8h_1afddd1896f78fdf1f358d618129588078" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SPIROM_OP_EN_RESET<sp/><sp/><sp/><sp/><sp/>0x66<sp/></highlight><highlight class="comment">/*--<sp/>enable<sp/>reset<sp/>--*/</highlight><highlight class="preprocessor"></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="119" refid="spiflash_8h_1a66ed2035c8eb166fd0af06ed515b59c6" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SPIROM_OP_RESET<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>0x99<sp/></highlight><highlight class="comment">/*--<sp/>reset<sp/>--*/</highlight><highlight class="preprocessor"></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="120" refid="spiflash_8h_1a89e9d0cd844ef8506c049227e43cf13b" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SPIROM_OP_RDSFDP<sp/><sp/><sp/><sp/><sp/><sp/><sp/>0x5A<sp/></highlight><highlight class="comment">/*--<sp/>read<sp/>SFDP<sp/>--*/</highlight><highlight class="preprocessor"></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="121" refid="spiflash_8h_1a114a4a81400726e8ecd806cc8e93a3bb" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SPIROM_OP_SEC_PRGM<sp/><sp/><sp/><sp/><sp/>0x42<sp/></highlight><highlight class="comment">/*--<sp/>program<sp/>security<sp/>register<sp/>--*/</highlight><highlight class="preprocessor"></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="122" refid="spiflash_8h_1a3e134a9fcdff407e1e1a176fc5eb2690" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SPIROM_OP_SEC_ERASE<sp/><sp/><sp/><sp/>0x44<sp/></highlight><highlight class="comment">/*--<sp/>erase<sp/>security<sp/>register<sp/>--*/</highlight><highlight class="preprocessor"></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="123" refid="spiflash_8h_1a94841b78bb8394c1e8d777c0c23c2339" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SPIROM_OP_SEC_READ<sp/><sp/><sp/><sp/><sp/>0x48<sp/></highlight><highlight class="comment">/*--<sp/>read<sp/>security<sp/>register<sp/>--*/</highlight><highlight class="preprocessor"></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="124" refid="spiflash_8h_1afe81dda7d6c81910b5c8f142fef598e7" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SPIROM_OP_POW_DOWN<sp/><sp/><sp/><sp/><sp/>0xb9<sp/></highlight><highlight class="comment">/*--<sp/>deep<sp/>power-down<sp/>--*/</highlight><highlight class="preprocessor"></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="125" refid="spiflash_8h_1a3d1fc59f017b31aeba9d98a023d78f02" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SPIROM_OP_REL_POW_DOWN<sp/>0xab<sp/></highlight><highlight class="comment">/*--<sp/>release<sp/>from<sp/>deep<sp/>power-down<sp/>and<sp/>read<sp/>device<sp/>id<sp/>--*/</highlight><highlight class="preprocessor"></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="126" refid="spiflash_8h_1a46049481d736c73d4b5991cb6792a2ce" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SPIROM_OP_CHIP_ERASE<sp/><sp/><sp/>0x60<sp/></highlight><highlight class="comment">/*--<sp/>chip<sp/>erase<sp/>--*/</highlight><highlight class="preprocessor"></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="127"><highlight class="normal"></highlight></codeline>
+<codeline lineno="128"><highlight class="normal"></highlight><highlight class="comment">/*--<sp/>bit<sp/>mask<sp/>for<sp/>status<sp/>register<sp/>--*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="129" refid="spiflash_8h_1a2aa78c62dcebeafef162517611dfc32d" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SPIROM_SR_WIP_MASK<sp/><sp/><sp/><sp/><sp/>0x01<sp/><sp/><sp/></highlight><highlight class="comment">/*--<sp/>write<sp/>in<sp/>progress<sp/>--*/</highlight><highlight class="preprocessor"></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="130" refid="spiflash_8h_1a03a86e95aa5a7538933082663bfe2032" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SPIROM_SR_WEL_MASK<sp/><sp/><sp/><sp/><sp/>0x02<sp/><sp/><sp/></highlight><highlight class="comment">/*--<sp/>write<sp/>enable<sp/>--*/</highlight><highlight class="preprocessor"></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="131" refid="spiflash_8h_1a1216523280e79db6d284ddd470552d93" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SPIROM_SR_BP_MASK<sp/><sp/><sp/><sp/><sp/><sp/>0x3C<sp/><sp/><sp/><sp/></highlight><highlight class="comment">/*--<sp/>BP<sp/>protection<sp/>mode<sp/>--*/</highlight><highlight class="preprocessor"></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="132" refid="spiflash_8h_1a47cf552d91f9564f1228e72c416b6751" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SPIROM_PAGE_SIZE<sp/><sp/><sp/><sp/><sp/><sp/><sp/>0x100<sp/><sp/><sp/><sp/></highlight><highlight class="comment">/*--<sp/>page<sp/>size<sp/>in<sp/>bytes<sp/>--*/</highlight><highlight class="preprocessor"></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="133" refid="spiflash_8h_1a50442b1e69df93bdd82e0d8b2483d39b" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SPIROM_SECTOR_SIZE<sp/><sp/><sp/><sp/><sp/>0x1000<sp/><sp/><sp/></highlight><highlight class="comment">/*--<sp/>sector<sp/>size<sp/>in<sp/>bytes<sp/>--*/</highlight><highlight class="preprocessor"></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="134" refid="spiflash_8h_1a375e07ff953dc18fee81f31598918134" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SPIROM_BLK32_SIZE<sp/><sp/><sp/><sp/><sp/><sp/>0x8000<sp/><sp/><sp/><sp/></highlight><highlight class="comment">/*--<sp/>block<sp/>32K<sp/>in<sp/>bytes<sp/>--*/</highlight><highlight class="preprocessor"></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="135" refid="spiflash_8h_1ad1b5c8e5ad8520621f673041f3bd97b8" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SPIROM_BLK64_SIZE<sp/><sp/><sp/><sp/><sp/><sp/>0x10000<sp/><sp/><sp/></highlight><highlight class="comment">/*--<sp/>block<sp/>64K<sp/>in<sp/>bytes<sp/>--*/</highlight><highlight class="preprocessor"></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="136" refid="spiflash_8h_1a51c04a3a981f05f7758249fda3ccb043" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SPIROM_SECTOR_MASK<sp/><sp/><sp/><sp/><sp/>0xfffUL<sp/><sp/></highlight><highlight class="comment">/*--<sp/>sector<sp/>4K<sp/>mask<sp/>--*/</highlight><highlight class="preprocessor"></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="137" refid="spiflash_8h_1a472b4fb33d4fb5df13740b9c5ae3ceb3" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SPIROM_BLK32_MASK<sp/><sp/><sp/><sp/><sp/><sp/>0x7fffUL<sp/></highlight><highlight class="comment">/*--<sp/>block<sp/>32K<sp/>mask<sp/>--*/</highlight><highlight class="preprocessor"></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="138" refid="spiflash_8h_1a6a38c9c959c3cfd4e0fdca3cfee2e502" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SPIROM_BLK64_MASK<sp/><sp/><sp/><sp/><sp/><sp/>0xffffUL<sp/></highlight><highlight class="comment">/*--<sp/>block<sp/>64K<sp/>mask<sp/>--*/</highlight><highlight class="preprocessor"></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="139"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SPIROM_PAGE_SIZE<sp/><sp/><sp/><sp/><sp/><sp/><sp/>0x100<sp/><sp/><sp/><sp/></highlight><highlight class="comment">/*--<sp/>page<sp/>size<sp/>--*/</highlight><highlight class="preprocessor"></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="140" refid="spiflash_8h_1aaef639057ea528ee42ca2e7edd9be856" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SPIROM_PAGE_MASK<sp/><sp/><sp/><sp/><sp/><sp/><sp/>0xFF</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="141"><highlight class="normal"></highlight></codeline>
+<codeline lineno="142"><highlight class="normal"></highlight><highlight class="comment">/*--<sp/>SPI<sp/>ROM<sp/>cmd<sp/>--*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="143" refid="spiflash_8h_1a61223968d17ba8a6c9a638fc4cdec948" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SPIROM_CMD_READ<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>0x0</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="144" refid="spiflash_8h_1acb8f3710ac1ce01e27e92fd63c0d63b2" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SPIROM_CMD_RDID<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>0x1</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="145" refid="spiflash_8h_1a5e10c42a0724940869e93ae0ced9377f" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SPIROM_CMD_RDST<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>0x2</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="146" refid="spiflash_8h_1a9aa735e50f172844b3b0c4d18580cdd9" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SPIROM_CMD_WREN<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>0x3</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="147" refid="spiflash_8h_1a81136e301c8fd1c01daf369d45524ae4" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SPIROM_CMD_WRDI<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>0x4</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="148" refid="spiflash_8h_1ad884bc6bd93dfaf36691b0d06d79e82c" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SPIROM_CMD_ERASE<sp/><sp/><sp/><sp/><sp/><sp/><sp/>0x5</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="149" refid="spiflash_8h_1a4fccc8efe1fc89528641a6e1421a0d9d" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SPIROM_CMD_PROGRAM<sp/><sp/><sp/><sp/><sp/>0x6</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="150" refid="spiflash_8h_1abb76cfe5c653e199656c77609cb14188" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SPIROM_CMD_LOCK<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>0x7</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="151" refid="spiflash_8h_1a180da15387c90aae488a280135db8103" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SPIROM_CMD_UNLOCK<sp/><sp/><sp/><sp/><sp/><sp/>0x8</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="152" refid="spiflash_8h_1af41c0f23c60e99ddca68fa6f8c735389" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SPIROM_CMD_RDBLOCK<sp/><sp/><sp/><sp/><sp/>0x9</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="153" refid="spiflash_8h_1a62a6ebc373fe85485198fbfa340e33ec" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SPIROM_CMD_RDSCUR<sp/><sp/><sp/><sp/><sp/><sp/>0xA</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="154" refid="spiflash_8h_1ae966564e8c60282fafe4312eb42c4b32" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SPIROM_CMD_WPSEL<sp/><sp/><sp/><sp/><sp/><sp/><sp/>0xB</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="155" refid="spiflash_8h_1a2334ed97d5d252b1e2001c208d31e622" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SPIROM_CMD_CHIP_UNLOCK<sp/>0xC</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="156" refid="spiflash_8h_1a5021644610e27197fde2753c45afd585" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SPIROM_CMD_WRSR<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>0xD</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="157" refid="spiflash_8h_1ad386d8d35b2e7f09563c2172bff17ff3" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SPIROM_CMD_RDST2<sp/><sp/><sp/><sp/><sp/><sp/><sp/>0xE</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="158" refid="spiflash_8h_1ae2dda93cf395784f4e7d8fbe373ad05c" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SPIROM_CMD_WRSR2<sp/><sp/><sp/><sp/><sp/><sp/><sp/>0xF</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="159" refid="spiflash_8h_1a246e2c12e4c28b7341df99cc961af207" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SPIROM_CMD_ERASE_B32<sp/><sp/><sp/>0x10</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="160" refid="spiflash_8h_1a7ae7ac9635ef537b1550eade9b3addc3" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SPIROM_CMD_ERASE_B64<sp/><sp/><sp/>0x11</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="161" refid="spiflash_8h_1aacbb5d2f6ca1ee2afe278d25081f5f47" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SPIROM_CMD_RDST3<sp/><sp/><sp/><sp/><sp/><sp/><sp/>0x12</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="162" refid="spiflash_8h_1aefb259a0b6c679092bb7179a0b825fa8" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SPIROM_CMD_WRSR3<sp/><sp/><sp/><sp/><sp/><sp/><sp/>0x13</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="163" refid="spiflash_8h_1a8ddf4542d516f598248ca580657e47a8" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SPIROM_CMD_ERASE_PG<sp/><sp/><sp/><sp/>0x14</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="164" refid="spiflash_8h_1a47da07050328fdfc8291c3be09a3a2b6" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SPIROM_CMD_RESET_DEV<sp/><sp/><sp/>0x15</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="165" refid="spiflash_8h_1aa962dab2ad48c19fba3838196284aa9e" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SPIROM_CMD_READ_SFDP<sp/><sp/><sp/>0x16</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="166" refid="spiflash_8h_1a22bb2993232bb536fc7a48a0040debfe" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SPIROM_CMD_RUID<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>0X17</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="167" refid="spiflash_8h_1a6adcdc5ddfaa4736be6833ccd0df20d8" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SPIROM_CMD_SEC_PRGM<sp/><sp/><sp/><sp/>0x18</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="168" refid="spiflash_8h_1a447cab1fd4ce8e48e9a6c690585e783d" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SPIROM_CMD_SEC_ERASE<sp/><sp/><sp/>0x19</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="169" refid="spiflash_8h_1a5586fb0f11b329846be25bd5df5faed5" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SPIROM_CMD_SEC_READ<sp/><sp/><sp/><sp/>0x1A</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="170" refid="spiflash_8h_1a7906faa006e59d1e9bf81269996dfa98" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SPIROM_CMD_PD<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>0x1B</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="171" refid="spiflash_8h_1a6206ae294d73728b560c19431a36dbc5" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SPIROM_CMD_REL_PD<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>0x1C</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="172" refid="spiflash_8h_1abec557694fe2dcd26ceaa3d9feda08ef" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SPIROM_CMD_ERASE_CHIP<sp/><sp/>0x1D</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="173" refid="spiflash_8h_1ad9d95972df7d5795d0859cd64a2f9251" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SPIROM_CMD_REMSID<sp/><sp/><sp/><sp/><sp/><sp/>0X1E</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="174"><highlight class="normal"></highlight></codeline>
+<codeline lineno="175"><highlight class="normal"></highlight></codeline>
+<codeline lineno="176"><highlight class="normal"></highlight></codeline>
+<codeline lineno="177" refid="spiflash_8h_1aaf9852637b1bfbdf413d8bc92073f12a" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>FLASH_BLKSIZE<sp/>SPIROM_SECTOR_SIZE<sp/>*<sp/>16</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="178" refid="spiflash_8h_1af349f36217063565ffc9c804221a9588" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>FLASH_RETRY_TIMES<sp/>1800000</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="179"><highlight class="normal"></highlight></codeline>
+<codeline lineno="185"><highlight class="normal"></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="spiflash_8h_1ae916b08f6937a1552b9e2fcd3f097da9" kindref="member">flash_init</ref>(<ref refid="structFLASH__DEV" kindref="compound">FLASH_DEV</ref><sp/>*<ref refid="lisa__display_8c_1a342972ac4d7c4c97cfe8b391b8b9edeb" kindref="member">dev</ref>,<sp/></highlight><highlight class="keywordtype">unsigned</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal"><sp/>ud0,<sp/></highlight><highlight class="keywordtype">unsigned</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal"><sp/>ud1);</highlight></codeline>
+<codeline lineno="186"><highlight class="normal"></highlight></codeline>
+<codeline lineno="197"><highlight class="normal"></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="spiflash_8h_1a7a14e037a762d795fa0862e1cd59e5e1" kindref="member">flash_read</ref>(<ref refid="structFLASH__DEV" kindref="compound">FLASH_DEV</ref><sp/>*<ref refid="lisa__display_8c_1a342972ac4d7c4c97cfe8b391b8b9edeb" kindref="member">dev</ref>,<sp/>off_t<sp/>offset,<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*data,<sp/></highlight><highlight class="keywordtype">size_t</highlight><highlight class="normal"><sp/>len);</highlight></codeline>
+<codeline lineno="198"><highlight class="normal"></highlight></codeline>
+<codeline lineno="212"><highlight class="normal"></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="spiflash_8h_1a27680735b7f723d49e272e102527de4e" kindref="member">flash_write</ref>(<ref refid="structFLASH__DEV" kindref="compound">FLASH_DEV</ref><sp/>*<ref refid="lisa__display_8c_1a342972ac4d7c4c97cfe8b391b8b9edeb" kindref="member">dev</ref>,<sp/>off_t<sp/>offset,<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*data,<sp/></highlight><highlight class="keywordtype">size_t</highlight><highlight class="normal"><sp/>len);</highlight></codeline>
+<codeline lineno="213"><highlight class="normal"></highlight></codeline>
+<codeline lineno="235"><highlight class="normal"></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="spiflash_8h_1a8d056eedbdc1398638ec1df8c5ea39b2" kindref="member">flash_erase</ref>(<ref refid="structFLASH__DEV" kindref="compound">FLASH_DEV</ref><sp/>*<ref refid="lisa__display_8c_1a342972ac4d7c4c97cfe8b391b8b9edeb" kindref="member">dev</ref>,<sp/>off_t<sp/>offset,<sp/></highlight><highlight class="keywordtype">size_t</highlight><highlight class="normal"><sp/><ref refid="client_2disk__mem_8h_1ab2c6b258f02add8fdf4cfc7c371dd772" kindref="member">size</ref>);</highlight></codeline>
+<codeline lineno="236"><highlight class="normal"></highlight></codeline>
+<codeline lineno="251"><highlight class="normal"></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="spiflash_8h_1a233af34d0ca2c17a231f8ef825de20b2" kindref="member">flash_erase_page</ref>(<ref refid="structFLASH__DEV" kindref="compound">FLASH_DEV</ref><sp/>*<ref refid="lisa__display_8c_1a342972ac4d7c4c97cfe8b391b8b9edeb" kindref="member">dev</ref>,<sp/>off_t<sp/>offset,<sp/></highlight><highlight class="keywordtype">size_t</highlight><highlight class="normal"><sp/><ref refid="client_2disk__mem_8h_1ab2c6b258f02add8fdf4cfc7c371dd772" kindref="member">size</ref>);</highlight></codeline>
+<codeline lineno="252"><highlight class="normal"></highlight></codeline>
+<codeline lineno="269"><highlight class="normal"></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="spiflash_8h_1a90ef15e6c046cafbf3b21e1ca08b9b00" kindref="member">flash_write_protection_set</ref>(<ref refid="structFLASH__DEV" kindref="compound">FLASH_DEV</ref><sp/>*<ref refid="lisa__display_8c_1a342972ac4d7c4c97cfe8b391b8b9edeb" kindref="member">dev</ref>,<sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>enable);</highlight></codeline>
+<codeline lineno="270"><highlight class="normal"></highlight></codeline>
+<codeline lineno="282"><highlight class="normal"></highlight><highlight class="keywordtype">size_t</highlight><highlight class="normal"><sp/><ref refid="spiflash_8h_1a083e932cfd616e0e9b896a8e8d372bde" kindref="member">flash_get_write_block_size</ref>(<ref refid="structFLASH__DEV" kindref="compound">FLASH_DEV</ref><sp/>*<ref refid="lisa__display_8c_1a342972ac4d7c4c97cfe8b391b8b9edeb" kindref="member">dev</ref>);</highlight></codeline>
+<codeline lineno="283"><highlight class="normal"></highlight></codeline>
+<codeline lineno="291" refid="structflash__pages__info" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="structflash__pages__info" kindref="compound">flash_pages_info</ref><sp/>{</highlight></codeline>
+<codeline lineno="292" refid="structflash__pages__info_1a5c841987fef1636b83141871456ea867" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>off_t<sp/><ref refid="structflash__pages__info_1a5c841987fef1636b83141871456ea867" kindref="member">start_offset</ref>;<sp/></highlight><highlight class="comment">/*<sp/>offset<sp/>from<sp/>the<sp/>base<sp/>of<sp/>flash<sp/>address<sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="293" refid="structflash__pages__info_1a1ef4b965caaeed26014a6d6ae85c93c1" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">size_t</highlight><highlight class="normal"><sp/><ref refid="structflash__pages__info_1a1ef4b965caaeed26014a6d6ae85c93c1" kindref="member">size</ref>;</highlight></codeline>
+<codeline lineno="294" refid="structflash__pages__info_1a228a9928c11dfe1c0e4aea6e177c1edf" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>u32_t<sp/><ref refid="structflash__pages__info_1a228a9928c11dfe1c0e4aea6e177c1edf" kindref="member">index</ref>;</highlight></codeline>
+<codeline lineno="295"><highlight class="normal">};</highlight></codeline>
+<codeline lineno="296"><highlight class="normal"></highlight></codeline>
+<codeline lineno="306"><highlight class="normal"></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="spiflash_8h_1aa564ce0649f915c6bbbfd3e878646f64" kindref="member">flash_get_page_info_by_offs</ref>(<ref refid="structFLASH__DEV" kindref="compound">FLASH_DEV</ref><sp/>*<ref refid="lisa__display_8c_1a342972ac4d7c4c97cfe8b391b8b9edeb" kindref="member">dev</ref>,<sp/>off_t<sp/>offset,</highlight></codeline>
+<codeline lineno="307"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">struct</highlight><highlight class="normal"><sp/><ref refid="structflash__pages__info" kindref="compound">flash_pages_info</ref><sp/>*<ref refid="calendar_8c_1a5cc31ac0072717b159aafb00af0721af" kindref="member">info</ref>);</highlight></codeline>
+<codeline lineno="308"><highlight class="normal"></highlight></codeline>
+<codeline lineno="324"><highlight class="normal"></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="spiflash_8h_1a4cd5b4d94dffe3f39f05438c6ffa3255" kindref="member">spirom_cmd_send</ref>(<ref refid="structFLASH__DEV" kindref="compound">FLASH_DEV</ref><sp/>*<ref refid="lisa__display_8c_1a342972ac4d7c4c97cfe8b391b8b9edeb" kindref="member">dev</ref>,<sp/></highlight><highlight class="keywordtype">unsigned</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>cmd,<sp/></highlight><highlight class="keywordtype">unsigned</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="img__stream_8h_1ab439e3a90339e2e8ca8f82d4557a34e5" kindref="member">addr</ref>,</highlight></codeline>
+<codeline lineno="325"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">unsigned</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>bytes,<sp/></highlight><highlight class="keywordtype">unsigned</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal">*<sp/>pdata,<sp/></highlight><highlight class="keywordtype">unsigned</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal">*<sp/>Retdata);</highlight></codeline>
+<codeline lineno="326"><highlight class="normal"></highlight></codeline>
+<codeline lineno="339"><highlight class="normal"></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="spiflash_8h_1a341313aa3efd97eb336fdcdbc82da514" kindref="member">platform_init</ref>(<ref refid="structFLASH__DEV" kindref="compound">FLASH_DEV</ref><sp/>*<ref refid="lisa__display_8c_1a342972ac4d7c4c97cfe8b391b8b9edeb" kindref="member">dev</ref>,<sp/></highlight><highlight class="keywordtype">unsigned</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal"><sp/>udc0,<sp/></highlight><highlight class="keywordtype">unsigned</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal"><sp/>udc1);</highlight></codeline>
+<codeline lineno="340"><highlight class="normal"></highlight></codeline>
+<codeline lineno="350"><highlight class="normal"></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="spiflash_8h_1a0252ffd7853eeeb0a91fe069c65c9b3e" kindref="member">flash_security_erase</ref>(<ref refid="structFLASH__DEV" kindref="compound">FLASH_DEV</ref><sp/>*<ref refid="lisa__display_8c_1a342972ac4d7c4c97cfe8b391b8b9edeb" kindref="member">dev</ref>,<sp/>off_t<sp/>offset);</highlight></codeline>
+<codeline lineno="351"><highlight class="normal"></highlight></codeline>
+<codeline lineno="364"><highlight class="normal"></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="spiflash_8h_1aaf585d262b2af7eeaa5b421dfaa83390" kindref="member">flash_security_read</ref>(<ref refid="structFLASH__DEV" kindref="compound">FLASH_DEV</ref><sp/>*<ref refid="lisa__display_8c_1a342972ac4d7c4c97cfe8b391b8b9edeb" kindref="member">dev</ref>,<sp/>off_t<sp/>offset,<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*data,<sp/></highlight><highlight class="keywordtype">size_t</highlight><highlight class="normal"><sp/>len);</highlight></codeline>
+<codeline lineno="365"><highlight class="normal"></highlight></codeline>
+<codeline lineno="378"><highlight class="normal"></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="spiflash_8h_1ad4d25b8314dcd82aaa8a8c9762799a27" kindref="member">flash_security_write</ref>(<ref refid="structFLASH__DEV" kindref="compound">FLASH_DEV</ref><sp/>*<ref refid="lisa__display_8c_1a342972ac4d7c4c97cfe8b391b8b9edeb" kindref="member">dev</ref>,<sp/>off_t<sp/>offset,<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*data,<sp/></highlight><highlight class="keywordtype">size_t</highlight><highlight class="normal"><sp/>len);</highlight></codeline>
+<codeline lineno="379"><highlight class="normal"></highlight></codeline>
+<codeline lineno="390"><highlight class="normal"></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="spiflash_8h_1ab09b2894fd3b8eb65a07350f88665fb6" kindref="member">flash_status_register_get</ref>(<ref refid="structFLASH__DEV" kindref="compound">FLASH_DEV</ref><sp/>*<ref refid="lisa__display_8c_1a342972ac4d7c4c97cfe8b391b8b9edeb" kindref="member">dev</ref>,<sp/></highlight><highlight class="keywordtype">unsigned</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal"><sp/>reg_addr,<sp/>uint32_t<sp/>*data_out);</highlight></codeline>
+<codeline lineno="391"><highlight class="normal"></highlight></codeline>
+<codeline lineno="403"><highlight class="normal"></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="spiflash_8h_1afb174d439ed6e07721603ba80dcf7167" kindref="member">flash_status_register_set</ref>(<ref refid="structFLASH__DEV" kindref="compound">FLASH_DEV</ref><sp/>*<ref refid="lisa__display_8c_1a342972ac4d7c4c97cfe8b391b8b9edeb" kindref="member">dev</ref>,<sp/></highlight><highlight class="keywordtype">unsigned</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal"><sp/>reg_addr,<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>uint32_t<sp/>data_in,<sp/>uint32_t<sp/>*data_out);</highlight></codeline>
+<codeline lineno="404"><highlight class="normal"></highlight></codeline>
+<codeline lineno="413"><highlight class="normal"></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="spiflash_8h_1ab8d7e12ab6417a8d0658f39742677822" kindref="member">mxic_deep_power_down</ref>(<ref refid="structFLASH__DEV" kindref="compound">FLASH_DEV</ref><sp/>*<ref refid="lisa__display_8c_1a342972ac4d7c4c97cfe8b391b8b9edeb" kindref="member">dev</ref>);</highlight></codeline>
+<codeline lineno="414"><highlight class="normal"></highlight></codeline>
+<codeline lineno="423"><highlight class="normal"></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="spiflash_8h_1ad5f8778a0a5cb66b46c79e0ce6caa442" kindref="member">mxic_release_deep_power_down</ref>(<ref refid="structFLASH__DEV" kindref="compound">FLASH_DEV</ref><sp/>*<ref refid="lisa__display_8c_1a342972ac4d7c4c97cfe8b391b8b9edeb" kindref="member">dev</ref>);</highlight></codeline>
+<codeline lineno="424"><highlight class="normal"></highlight></codeline>
+<codeline lineno="434"><highlight class="normal"></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="spiflash_8h_1a6879cb8d168617bbb5f3b57439f6ba8c" kindref="member">mxic_write_lock_bit</ref>(<ref refid="structFLASH__DEV" kindref="compound">FLASH_DEV</ref><sp/>*<ref refid="lisa__display_8c_1a342972ac4d7c4c97cfe8b391b8b9edeb" kindref="member">dev</ref>,<sp/></highlight><highlight class="keywordtype">unsigned</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal"><sp/>value);</highlight></codeline>
+<codeline lineno="435"><highlight class="normal"></highlight></codeline>
+<codeline lineno="446"><highlight class="normal"></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="spiflash_8h_1a528a5b94c99f386e90671dce5537cce5" kindref="member">mxic_read_uinque_id</ref>(<ref refid="structFLASH__DEV" kindref="compound">FLASH_DEV</ref><sp/>*<ref refid="lisa__display_8c_1a342972ac4d7c4c97cfe8b391b8b9edeb" kindref="member">dev</ref>,<sp/></highlight><highlight class="keywordtype">unsigned</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal"><sp/>*buff);</highlight></codeline>
+<codeline lineno="447"><highlight class="normal"></highlight></codeline>
+<codeline lineno="459" refid="spiflash_8h_1a4e7dfe924f2e84ccad886c04eee55093" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="spiflash_8h_1a4e7dfe924f2e84ccad886c04eee55093" kindref="member">flash_dualflash_config</ref>(uint32_t<sp/>flash0_low,<sp/>uint32_t<sp/>flash0_high);</highlight></codeline>
+<codeline lineno="460"><highlight class="normal"></highlight></codeline>
+<codeline lineno="461"><highlight class="normal"></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="spiflash_8h_1a95622aab39ad12d5a0655a295b8ac0bd" kindref="member">flash_id</ref>(<ref refid="structFLASH__DEV" kindref="compound">FLASH_DEV</ref><sp/>*<ref refid="lisa__display_8c_1a342972ac4d7c4c97cfe8b391b8b9edeb" kindref="member">dev</ref>,<sp/>uint32_t<sp/>*id_manufacturer,<sp/>uint32_t<sp/>*id_device);</highlight></codeline>
+<codeline lineno="462"><highlight class="normal"></highlight></codeline>
+<codeline lineno="463"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight></codeline>
+    </programlisting>
+    <location file="arcs-base/hal/chip/arcs/include/spiflash.h"/>
+  </compounddef>
+</doxygen>

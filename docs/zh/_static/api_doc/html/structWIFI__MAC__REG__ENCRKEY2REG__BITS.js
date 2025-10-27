@@ -1,0 +1,4 @@
+var structWIFI__MAC__REG__ENCRKEY2REG__BITS =
+[
+    [ "ENCRKEYRAMWORD2", "structWIFI__MAC__REG__ENCRKEY2REG__BITS.html#aec262b65de198f6491728d1100b41f4a", null ]
+];

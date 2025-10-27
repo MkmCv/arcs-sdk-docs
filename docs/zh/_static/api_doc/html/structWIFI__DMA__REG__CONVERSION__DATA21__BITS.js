@@ -1,0 +1,4 @@
+var structWIFI__DMA__REG__CONVERSION__DATA21__BITS =
+[
+    [ "CONV_DATA21", "structWIFI__DMA__REG__CONVERSION__DATA21__BITS.html#a8cc30280e8db0fd26a835c8d5c0a6bd4", null ]
+];

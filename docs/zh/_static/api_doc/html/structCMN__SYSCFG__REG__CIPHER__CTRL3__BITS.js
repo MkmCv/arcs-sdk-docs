@@ -1,0 +1,9 @@
+var structCMN__SYSCFG__REG__CIPHER__CTRL3__BITS =
+[
+    [ "CIPHER_EN_REGION_A", "structCMN__SYSCFG__REG__CIPHER__CTRL3__BITS.html#a4a974490deac7e2db578d3aee202ddb5", null ],
+    [ "CIPHER_EN_REGION_B", "structCMN__SYSCFG__REG__CIPHER__CTRL3__BITS.html#a60c790305f56e6b5600f0e625eeadb0d", null ],
+    [ "CIPHER_EN_REGION_C", "structCMN__SYSCFG__REG__CIPHER__CTRL3__BITS.html#aa32302d3e848c8e65f6d91bb8a396130", null ],
+    [ "CIPHER_EN_REGION_D", "structCMN__SYSCFG__REG__CIPHER__CTRL3__BITS.html#a77b652cd01458174499c3777cc7be579", null ],
+    [ "CIPHER_TGT_SLV_SEL", "structCMN__SYSCFG__REG__CIPHER__CTRL3__BITS.html#a53bad3bd443246ac48bd0565a59ae082", null ],
+    [ "RESV_5_31", "structCMN__SYSCFG__REG__CIPHER__CTRL3__BITS.html#a217f5dcb81cbe131d28ce4b7511b5d83", null ]
+];

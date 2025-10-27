@@ -1,0 +1,26 @@
+var PSRAMManager_8h =
+[
+    [ "PSRAM_BASE_ADDRESS", "PSRAMManager_8h.html#a18a9ab46a135dec5f22362125ef9d543", null ],
+    [ "PSRAM_DIE_TYPE", "PSRAMManager_8h.html#a4973d6699ff2c62ac5bc17a650fbccd2", null ],
+    [ "PSRAM_DIE_TYPE_APM", "PSRAMManager_8h.html#a4ea6257b9e12df89936f6e79b3794535", null ],
+    [ "PSRAM_DIE_TYPE_XCCELA", "PSRAMManager_8h.html#a38c7666cf985a070e566a499571c2818", null ],
+    [ "PSRAM_DRV_STR_EN", "PSRAMManager_8h.html#a17afd8ab84d96324aaa4324c0a89ab80", null ],
+    [ "PSRAM_INNER_SEARCH_LOOP_NUM", "PSRAMManager_8h.html#a24f142a19985f7282596e418c8554ce7", null ],
+    [ "PSRAM_LOG_CHECK", "PSRAMManager_8h.html#ab342677536a8ecf1f0723684ca180727", null ],
+    [ "PSRAM_MEM_128Mb_DIE", "PSRAMManager_8h.html#a1a11dd78c5c8ef564669c28fac2f7cb3", null ],
+    [ "PSRAM_MEM_256Mb_DIE", "PSRAMManager_8h.html#a4931828c39773c2bc1c8235ac8d25500", null ],
+    [ "PSRAM_MEM_32Mb_DIE", "PSRAMManager_8h.html#a26852ba96e158db85bf66e75c526e2ea", null ],
+    [ "PSRAM_MEM_512Mb_DIE", "PSRAMManager_8h.html#a5400b1982eb2dc3203dac362cb9ce035", null ],
+    [ "PSRAM_MEM_64Mb_DIE", "PSRAMManager_8h.html#a14e37fa15ce1a1251f4ddd6e948406b0", null ],
+    [ "PSRAM_PREFETCH_EN", "PSRAMManager_8h.html#a23e2529e2e8c8943202de26d19ed0234", null ],
+    [ "PSRAM_PREFETCH_FIFO0_HM", "PSRAMManager_8h.html#a1ca30b3fe17539e1f65f42ef8a2d4e0f", null ],
+    [ "PSRAM_PREFETCH_FIFO0_HM_EN", "PSRAMManager_8h.html#a16799cfb156691661e1c9bf7b56d63fb", null ],
+    [ "PSRAM_PREFETCH_FIFO1_HM", "PSRAMManager_8h.html#ae9d654a517c29dc700144351f27079b4", null ],
+    [ "PSRAM_PREFETCH_FIFO1_HM_EN", "PSRAMManager_8h.html#a89c5a194e274a730df0e16f266025648", null ],
+    [ "PSRAM_REFERENCE_ADDRESS", "PSRAMManager_8h.html#a071893a233f41a04c09830edca2a3c7a", null ],
+    [ "PSRAM_REFRESH_PARA", "PSRAMManager_8h.html#a6698897d9064019625b8e7bc7125c6c0", null ],
+    [ "PSRAM_RX_DIFF_EN", "PSRAMManager_8h.html#a57b5961965c02b12f4c5ddd396e20499", null ],
+    [ "PSRAM_SEARCH_DQS_NUM", "PSRAMManager_8h.html#a9357d6bd4c596d18eee04c3cf014d3a4", null ],
+    [ "PSRAM_GetDensity", "PSRAMManager_8h.html#a9296d357623e88ce3c7ec37976359e71", null ],
+    [ "PSRAM_Initialize", "PSRAMManager_8h.html#a7698c09f992e8476f92ee7d991a4a356", null ]
+];

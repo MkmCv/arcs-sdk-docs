@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="group____CRM__DMA2D" kind="group">
+    <compoundname>_CRM_DMA2D</compoundname>
+    <title>DMA2D_CLK_FUNC</title>
+    <sectiondef kind="func">
+      <memberdef kind="function" id="group____CRM__DMA2D_1ga8c7ec0d9a63ab9fac1b02561e71b81b7" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>uint32_t</type>
+        <definition>uint32_t CRM_GetDma2dFreq</definition>
+        <argsstring>()</argsstring>
+        <name>CRM_GetDma2dFreq</name>
+        <briefdescription>
+<para>Retrieves the current operating frequency of DMA2D. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>This function returns the frequency (in Hz) at which the DMA2D is currently operating. The frequency is calculated based on the current configuration of the system&apos;s clock sources and the DMA2D clock divider settings.</para>
+<para><simplesect kind="return"><para>uint32_t The operating frequency of DMA2D in Hertz. If the frequency cannot be determined, or if DMA2D is not properly configured, the function may return 0.</para>
+</simplesect>
+<simplesect kind="note"><para>The returned frequency value is dependent on the current state of the system&apos;s clock configuration and the DMA2D divider settings. Changes in these parameters can affect the DMA2D frequency.</para>
+</simplesect>
+<simplesect kind="warning"><para>Ensure that DMA2D and its clock sources are properly configured before calling this function. Calling this function without proper initialization may lead to undefined behavior or incorrect frequency values.</para>
+</simplesect>
+Retrieves the current operating frequency of DMA2D.</para>
+<para>This function returns the frequency (in Hz) at which Dma2d is currently operating. The frequency is determined by the current configuration of the system&apos;s clock sources and the Dma2d clock divider settings. This value is important for setting up Dma2d communication parameters.</para>
+<para><simplesect kind="return"><para>uint32_t The operating frequency of Dma2d in Hertz. If the frequency cannot be determined or if Dma2d is not properly configured, the function may return 0.</para>
+</simplesect>
+<simplesect kind="note"><para>The returned frequency value is dependent on the current state of the system&apos;s clock configuration. Changes to the clock setup may affect the Dma2d frequency.</para>
+</simplesect>
+<simplesect kind="warning"><para>This function can call anywhere which get the Dma2d clock frequency. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/ClockManager.h" line="4700" column="10" bodyfile="arcs-base/hal/chip/arcs/driver/cmu/ClockManager.c" bodystart="2348" bodyend="2354" declfile="arcs-base/hal/chip/arcs/include/ClockManager.h" declline="4700" declcolumn="10"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>DMA2D clock control function which can enable, disable or get status from corresponding device, set ip clock source, set ip clock divider, or get ip clock configuration, help you calculate the ip divider parameter when having ip reference clock and desire clock. </para>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+  </compounddef>
+</doxygen>

@@ -1,0 +1,6 @@
+var structWIFI__MDMCFG__REG__TXCTRL1__BITS =
+[
+    [ "RESV_20_31", "structWIFI__MDMCFG__REG__TXCTRL1__BITS.html#a2174bbd04a3b434053cb2d118f0290d1", null ],
+    [ "TXFEDSSSDELAY", "structWIFI__MDMCFG__REG__TXCTRL1__BITS.html#a575d8f4896e66f0864aeb674e4f6ae98", null ],
+    [ "TXFEOFDM20DELAY", "structWIFI__MDMCFG__REG__TXCTRL1__BITS.html#a0eb1e9ee6b1a6569906c75839af9379a", null ]
+];

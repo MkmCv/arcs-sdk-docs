@@ -1,0 +1,6 @@
+var structWIFI__MAC__REG__DEBUGQLSRCREG4__BITS =
+[
+    [ "AC4QLRC", "structWIFI__MAC__REG__DEBUGQLSRCREG4__BITS.html#a660618d374a8db174ea479894f35df32", null ],
+    [ "AC4QSRC", "structWIFI__MAC__REG__DEBUGQLSRCREG4__BITS.html#a95f0ee9b51e9b19691c57d5631437d7c", null ],
+    [ "RESV_16_31", "structWIFI__MAC__REG__DEBUGQLSRCREG4__BITS.html#a2c1e0dd19e860b3843c11d209a6bb012", null ]
+];

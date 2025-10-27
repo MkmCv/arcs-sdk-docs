@@ -1,0 +1,66 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="group____CRM__I2S" kind="group">
+    <compoundname>_CRM_I2S</compoundname>
+    <title>I2S_CLK_FUNC</title>
+    <sectiondef kind="func">
+      <memberdef kind="function" id="group____CRM__I2S_1ga9e816c30c315bef2df2d557fec8448d8" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>uint32_t</type>
+        <definition>static uint32_t HAL_CRM_I2sClkIsEnabled</definition>
+        <argsstring>()</argsstring>
+        <name>HAL_CRM_I2sClkIsEnabled</name>
+        <briefdescription>
+<para>Checks if the I2S clock is enabled. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>This inline static function determines whether the clock for the I2S module is currently enabled. It typically checks a specific bit in a control register and returns the status. This function can be used to verify the clock state of I2S before performing operations that require the clock to be active.</para>
+<para><simplesect kind="return"><para>uint32_t Returns 1 if the I2S clock is enabled, and 0 if it is disabled.</para>
+</simplesect>
+<simplesect kind="note"><para>Since this is an inline function, it is expanded at the point of each call, which can lead to increased code size if used frequently. However, inlining often results in faster execution, as the overhead of a function call is eliminated.</para>
+</simplesect>
+<simplesect kind="warning"><para>This function should be used with the understanding that the state of the clock could change immediately after the function call, especially in multi-threaded or interrupt-driven environments. Additional synchronization mechanisms may be needed in such cases. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/ClockManager.h" line="4356" column="24" bodyfile="arcs-base/hal/chip/arcs/include/ClockManager.h" bodystart="4356" bodyend="4358"/>
+      </memberdef>
+      <memberdef kind="function" id="group____CRM__I2S_1gaf6cdc13baa8e21662c86f4d3ac422ad1" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>uint32_t</type>
+        <definition>uint32_t CRM_GetI2sFreq</definition>
+        <argsstring>()</argsstring>
+        <name>CRM_GetI2sFreq</name>
+        <briefdescription>
+<para>Retrieves the current operating frequency of I2S. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>This function returns the frequency (in Hz) at which the I2S is currently operating. The frequency is calculated based on the current configuration of the system&apos;s clock sources and the I2S clock divider settings.</para>
+<para><simplesect kind="return"><para>uint32_t The operating frequency of I2S in Hertz. If the frequency cannot be determined, or if I2S is not properly configured, the function may return 0.</para>
+</simplesect>
+<simplesect kind="note"><para>The returned frequency value is dependent on the current state of the system&apos;s clock configuration and the I2S divider settings. Changes in these parameters can affect the I2S frequency.</para>
+</simplesect>
+<simplesect kind="warning"><para>Ensure that I2S and its clock sources are properly configured before calling this function. Calling this function without proper initialization may lead to undefined behavior or incorrect frequency values.</para>
+</simplesect>
+Retrieves the current operating frequency of I2S.</para>
+<para>This function returns the frequency (in Hz) at which I2s is currently operating. The frequency is determined by the current configuration of the system&apos;s clock sources and the I2s clock divider settings. This value is important for setting up I2s communication parameters.</para>
+<para><simplesect kind="return"><para>uint32_t The operating frequency of I2s in Hertz. If the frequency cannot be determined or if I2s is not properly configured, the function may return 0.</para>
+</simplesect>
+<simplesect kind="note"><para>The returned frequency value is dependent on the current state of the system&apos;s clock configuration. Changes to the clock setup may affect the I2s frequency.</para>
+</simplesect>
+<simplesect kind="warning"><para>This function can call anywhere which get the I2s clock frequency. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/ClockManager.h" line="4377" column="10" bodyfile="arcs-base/hal/chip/arcs/driver/cmu/ClockManager.c" bodystart="2249" bodyend="2258" declfile="arcs-base/hal/chip/arcs/include/ClockManager.h" declline="4377" declcolumn="10"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>I2S clock control function which can enable, disable or get status from corresponding device, set ip clock source, set ip clock divider, or get ip clock configuration, help you calculate the ip divider parameter when having ip reference clock and desire clock. </para>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+  </compounddef>
+</doxygen>

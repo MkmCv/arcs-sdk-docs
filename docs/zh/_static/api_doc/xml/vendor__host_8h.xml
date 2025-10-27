@@ -1,0 +1,201 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="vendor__host_8h" kind="file" language="C++">
+    <compoundname>vendor_host.h</compoundname>
+    <includes refid="tusb__common_8h" local="yes">common/tusb_common.h</includes>
+    <includes local="yes">host/usbh.h</includes>
+    <incdepgraph>
+      <node id="1">
+        <label>arcs-base/hal/chip/arcs/driver/usb_subsys/class/vendor/vendor_host.h</label>
+        <link refid="vendor__host_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="16" relation="include">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>common/tusb_common.h</label>
+        <link refid="tusb__common_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+        <childnode refid="10" relation="include">
+        </childnode>
+        <childnode refid="11" relation="include">
+        </childnode>
+        <childnode refid="12" relation="include">
+        </childnode>
+        <childnode refid="13" relation="include">
+        </childnode>
+        <childnode refid="14" relation="include">
+        </childnode>
+      </node>
+      <node id="10">
+        <label>tusb_compiler.h</label>
+        <link refid="tusb__compiler_8h"/>
+      </node>
+      <node id="12">
+        <label>tusb_error.h</label>
+        <link refid="tusb__error_8h"/>
+        <childnode refid="8" relation="include">
+        </childnode>
+      </node>
+      <node id="13">
+        <label>tusb_types.h</label>
+        <link refid="tusb__types_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="10" relation="include">
+        </childnode>
+      </node>
+      <node id="11">
+        <label>tusb_verify.h</label>
+        <link refid="tusb__verify_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+        <childnode refid="10" relation="include">
+        </childnode>
+      </node>
+      <node id="9">
+        <label>tusb_config.h</label>
+        <link refid="tusb__config_8h"/>
+      </node>
+      <node id="8">
+        <label>tusb_option.h</label>
+        <link refid="tusb__option_8h"/>
+        <childnode refid="9" relation="include">
+        </childnode>
+      </node>
+      <node id="14">
+        <label>log_print.h</label>
+        <link refid="log__print_8h"/>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="15" relation="include">
+        </childnode>
+      </node>
+      <node id="16">
+        <label>host/usbh.h</label>
+      </node>
+      <node id="15">
+        <label>stdarg.h</label>
+      </node>
+      <node id="3">
+        <label>stdbool.h</label>
+      </node>
+      <node id="5">
+        <label>stddef.h</label>
+      </node>
+      <node id="4">
+        <label>stdint.h</label>
+      </node>
+      <node id="7">
+        <label>stdio.h</label>
+      </node>
+      <node id="6">
+        <label>string.h</label>
+      </node>
+    </incdepgraph>
+    <innerclass refid="structcustom__interface__info__t" prot="public">custom_interface_info_t</innerclass>
+    <sectiondef kind="func">
+      <member refid="group__Group__Custom_1ga44dcd0f7e38937ee5ffcf45d4214de0a" kind="function"><name>tusbh_custom_is_mounted</name></member>
+      <member refid="group__Group__Custom_1gaeb6e30966f80d7c255be2d59b96c158d" kind="function"><name>tusbh_custom_read</name></member>
+      <member refid="group__Group__Custom_1ga050f836855a8fd2d3472223d7e5354a1" kind="function"><name>tusbh_custom_write</name></member>
+      <member refid="group__Group__Custom_1ga2721a2838b4c2517ec78347c860aaa10" kind="function"><name>cush_init</name></member>
+      <member refid="group__Group__Custom_1ga9b36d6665274b2f91b5dd603bb50082b" kind="function"><name>cush_open_subtask</name></member>
+      <member refid="group__Group__Custom_1ga291bd7f2731bb0da60b4acb0ab312513" kind="function"><name>cush_isr</name></member>
+      <member refid="group__Group__Custom_1gaf434910826b1167c7e612245622a84c6" kind="function"><name>cush_close</name></member>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="comment">/*<sp/></highlight></codeline>
+<codeline lineno="2"><highlight class="comment"><sp/>*<sp/>The<sp/>MIT<sp/>License<sp/>(MIT)</highlight></codeline>
+<codeline lineno="3"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="4"><highlight class="comment"><sp/>*<sp/>Copyright<sp/>(c)<sp/>2019<sp/>Ha<sp/>Thach<sp/>(tinyusb.org)</highlight></codeline>
+<codeline lineno="5"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="6"><highlight class="comment"><sp/>*<sp/>Permission<sp/>is<sp/>hereby<sp/>granted,<sp/>free<sp/>of<sp/>charge,<sp/>to<sp/>any<sp/>person<sp/>obtaining<sp/>a<sp/>copy</highlight></codeline>
+<codeline lineno="7"><highlight class="comment"><sp/>*<sp/>of<sp/>this<sp/>software<sp/>and<sp/>associated<sp/>documentation<sp/>files<sp/>(the<sp/>&quot;Software&quot;),<sp/>to<sp/>deal</highlight></codeline>
+<codeline lineno="8"><highlight class="comment"><sp/>*<sp/>in<sp/>the<sp/>Software<sp/>without<sp/>restriction,<sp/>including<sp/>without<sp/>limitation<sp/>the<sp/>rights</highlight></codeline>
+<codeline lineno="9"><highlight class="comment"><sp/>*<sp/>to<sp/>use,<sp/>copy,<sp/>modify,<sp/>merge,<sp/>publish,<sp/>distribute,<sp/>sublicense,<sp/>and/or<sp/>sell</highlight></codeline>
+<codeline lineno="10"><highlight class="comment"><sp/>*<sp/>copies<sp/>of<sp/>the<sp/>Software,<sp/>and<sp/>to<sp/>permit<sp/>persons<sp/>to<sp/>whom<sp/>the<sp/>Software<sp/>is</highlight></codeline>
+<codeline lineno="11"><highlight class="comment"><sp/>*<sp/>furnished<sp/>to<sp/>do<sp/>so,<sp/>subject<sp/>to<sp/>the<sp/>following<sp/>conditions:</highlight></codeline>
+<codeline lineno="12"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="13"><highlight class="comment"><sp/>*<sp/>The<sp/>above<sp/>copyright<sp/>notice<sp/>and<sp/>this<sp/>permission<sp/>notice<sp/>shall<sp/>be<sp/>included<sp/>in</highlight></codeline>
+<codeline lineno="14"><highlight class="comment"><sp/>*<sp/>all<sp/>copies<sp/>or<sp/>substantial<sp/>portions<sp/>of<sp/>the<sp/>Software.</highlight></codeline>
+<codeline lineno="15"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="16"><highlight class="comment"><sp/>*<sp/>THE<sp/>SOFTWARE<sp/>IS<sp/>PROVIDED<sp/>&quot;AS<sp/>IS&quot;,<sp/>WITHOUT<sp/>WARRANTY<sp/>OF<sp/>ANY<sp/>KIND,<sp/>EXPRESS<sp/>OR</highlight></codeline>
+<codeline lineno="17"><highlight class="comment"><sp/>*<sp/>IMPLIED,<sp/>INCLUDING<sp/>BUT<sp/>NOT<sp/>LIMITED<sp/>TO<sp/>THE<sp/>WARRANTIES<sp/>OF<sp/>MERCHANTABILITY,</highlight></codeline>
+<codeline lineno="18"><highlight class="comment"><sp/>*<sp/>FITNESS<sp/>FOR<sp/>A<sp/>PARTICULAR<sp/>PURPOSE<sp/>AND<sp/>NONINFRINGEMENT.<sp/>IN<sp/>NO<sp/>EVENT<sp/>SHALL<sp/>THE</highlight></codeline>
+<codeline lineno="19"><highlight class="comment"><sp/>*<sp/>AUTHORS<sp/>OR<sp/>COPYRIGHT<sp/>HOLDERS<sp/>BE<sp/>LIABLE<sp/>FOR<sp/>ANY<sp/>CLAIM,<sp/>DAMAGES<sp/>OR<sp/>OTHER</highlight></codeline>
+<codeline lineno="20"><highlight class="comment"><sp/>*<sp/>LIABILITY,<sp/>WHETHER<sp/>IN<sp/>AN<sp/>ACTION<sp/>OF<sp/>CONTRACT,<sp/>TORT<sp/>OR<sp/>OTHERWISE,<sp/>ARISING<sp/>FROM,</highlight></codeline>
+<codeline lineno="21"><highlight class="comment"><sp/>*<sp/>OUT<sp/>OF<sp/>OR<sp/>IN<sp/>CONNECTION<sp/>WITH<sp/>THE<sp/>SOFTWARE<sp/>OR<sp/>THE<sp/>USE<sp/>OR<sp/>OTHER<sp/>DEALINGS<sp/>IN</highlight></codeline>
+<codeline lineno="22"><highlight class="comment"><sp/>*<sp/>THE<sp/>SOFTWARE.</highlight></codeline>
+<codeline lineno="23"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="24"><highlight class="comment"><sp/>*<sp/>This<sp/>file<sp/>is<sp/>part<sp/>of<sp/>the<sp/>TinyUSB<sp/>stack.</highlight></codeline>
+<codeline lineno="25"><highlight class="comment"><sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="26"><highlight class="normal"></highlight></codeline>
+<codeline lineno="31"><highlight class="normal"></highlight><highlight class="preprocessor">#ifndef<sp/>_TUSB_VENDOR_HOST_H_</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="32"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>_TUSB_VENDOR_HOST_H_</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="33"><highlight class="normal"></highlight></codeline>
+<codeline lineno="34"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="tusb__common_8h" kindref="compound">common/tusb_common.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="35"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;host/usbh.h&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="36"><highlight class="normal"></highlight></codeline>
+<codeline lineno="37"><highlight class="normal"></highlight><highlight class="preprocessor">#ifdef<sp/>__cplusplus</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="38"><highlight class="normal"><sp/></highlight><highlight class="keyword">extern</highlight><highlight class="normal"><sp/></highlight><highlight class="stringliteral">&quot;C&quot;</highlight><highlight class="normal"><sp/>{</highlight></codeline>
+<codeline lineno="39"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="40"><highlight class="normal"></highlight></codeline>
+<codeline lineno="41" refid="structcustom__interface__info__t" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal">{</highlight></codeline>
+<codeline lineno="42" refid="structcustom__interface__info__t_1a6502c12cc439d5b7cec5a1e41a7fc565" refkind="member"><highlight class="normal"><sp/><sp/>pipe_handle_t<sp/><ref refid="structcustom__interface__info__t_1a6502c12cc439d5b7cec5a1e41a7fc565" kindref="member">pipe_in</ref>;</highlight></codeline>
+<codeline lineno="43" refid="structcustom__interface__info__t_1a60f3e4743fdf56569c0365b14608d93b" refkind="member"><highlight class="normal"><sp/><sp/>pipe_handle_t<sp/><ref refid="structcustom__interface__info__t_1a60f3e4743fdf56569c0365b14608d93b" kindref="member">pipe_out</ref>;</highlight></codeline>
+<codeline lineno="44"><highlight class="normal">}<ref refid="structcustom__interface__info__t" kindref="compound">custom_interface_info_t</ref>;</highlight></codeline>
+<codeline lineno="45"><highlight class="normal"></highlight></codeline>
+<codeline lineno="46"><highlight class="normal"></highlight><highlight class="comment">//--------------------------------------------------------------------+</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="47"><highlight class="normal"></highlight><highlight class="comment">//<sp/>USBH-CLASS<sp/>DRIVER<sp/>API</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="48"><highlight class="normal"></highlight><highlight class="comment">//--------------------------------------------------------------------+</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="49" refid="group__Group__Custom_1ga44dcd0f7e38937ee5ffcf45d4214de0a" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">inline</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="group__Group__Custom_1ga44dcd0f7e38937ee5ffcf45d4214de0a" kindref="member">tusbh_custom_is_mounted</ref>(uint8_t<sp/>dev_addr,<sp/>uint16_t<sp/>vendor_id,<sp/>uint16_t<sp/>product_id)</highlight></codeline>
+<codeline lineno="50"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="51"><highlight class="normal"><sp/><sp/>(void)<sp/>vendor_id;<sp/></highlight><highlight class="comment">//<sp/>TODO<sp/>check<sp/>this<sp/>later</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="52"><highlight class="normal"><sp/><sp/>(void)<sp/>product_id;</highlight></codeline>
+<codeline lineno="53"><highlight class="normal"></highlight><highlight class="comment">//<sp/><sp/>return<sp/>(tusbh_device_get_mounted_class_flag(dev_addr)<sp/>&amp;<sp/>TU_BIT(TUSB_CLASS_MAPPED_INDEX_END-1)<sp/>)<sp/>!=<sp/>0;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="54"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">false</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="55"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="56"><highlight class="normal"></highlight></codeline>
+<codeline lineno="57" refid="group__Group__Custom_1gaeb6e30966f80d7c255be2d59b96c158d" refkind="member"><highlight class="normal"><ref refid="group__Group__Error_1ga225612897c510054ef4026586562f716" kindref="member">tusb_error_t</ref><sp/><ref refid="group__Group__Custom_1gaeb6e30966f80d7c255be2d59b96c158d" kindref="member">tusbh_custom_read</ref>(uint8_t<sp/>dev_addr,<sp/>uint16_t<sp/>vendor_id,<sp/>uint16_t<sp/>product_id,<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*<sp/>p_buffer,<sp/>uint16_t<sp/><ref refid="crypto__rsa_8c_1ab2b3adeb2a67e656ff030b56727fd0ac" kindref="member">length</ref>);</highlight></codeline>
+<codeline lineno="58" refid="group__Group__Custom_1ga050f836855a8fd2d3472223d7e5354a1" refkind="member"><highlight class="normal"><ref refid="group__Group__Error_1ga225612897c510054ef4026586562f716" kindref="member">tusb_error_t</ref><sp/><ref refid="group__Group__Custom_1ga050f836855a8fd2d3472223d7e5354a1" kindref="member">tusbh_custom_write</ref>(uint8_t<sp/>dev_addr,<sp/>uint16_t<sp/>vendor_id,<sp/>uint16_t<sp/>product_id,<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>*<sp/>p_data,<sp/>uint16_t<sp/><ref refid="crypto__rsa_8c_1ab2b3adeb2a67e656ff030b56727fd0ac" kindref="member">length</ref>);</highlight></codeline>
+<codeline lineno="59"><highlight class="normal"></highlight></codeline>
+<codeline lineno="60"><highlight class="normal"></highlight><highlight class="comment">//--------------------------------------------------------------------+</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="61"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Internal<sp/>Class<sp/>Driver<sp/>API</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="62"><highlight class="normal"></highlight><highlight class="comment">//--------------------------------------------------------------------+</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="63" refid="group__Group__Custom_1ga2721a2838b4c2517ec78347c860aaa10" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="group__Group__Custom_1ga2721a2838b4c2517ec78347c860aaa10" kindref="member">cush_init</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="64" refid="group__Group__Custom_1ga9b36d6665274b2f91b5dd603bb50082b" refkind="member"><highlight class="normal"><ref refid="group__Group__Error_1ga225612897c510054ef4026586562f716" kindref="member">tusb_error_t</ref><sp/><ref refid="group__Group__Custom_1ga9b36d6665274b2f91b5dd603bb50082b" kindref="member">cush_open_subtask</ref>(uint8_t<sp/>dev_addr,<sp/><ref refid="structTU__ATTR__PACKED" kindref="compound">tusb_desc_interface_t</ref><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>*p_interface_desc,<sp/>uint16_t<sp/>*p_length);</highlight></codeline>
+<codeline lineno="65" refid="group__Group__Custom_1ga291bd7f2731bb0da60b4acb0ab312513" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="group__Group__Custom_1ga291bd7f2731bb0da60b4acb0ab312513" kindref="member">cush_isr</ref>(pipe_handle_t<sp/>pipe_hdl,<sp/><ref refid="group__USBDef__Type_1ga6a3b3a4d6801fd9b02feb0510c84e5f9" kindref="member">xfer_result_t</ref><sp/>event);</highlight></codeline>
+<codeline lineno="66" refid="group__Group__Custom_1gaf434910826b1167c7e612245622a84c6" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="group__Group__Custom_1gaf434910826b1167c7e612245622a84c6" kindref="member">cush_close</ref>(uint8_t<sp/>dev_addr);</highlight></codeline>
+<codeline lineno="67"><highlight class="normal"></highlight></codeline>
+<codeline lineno="68"><highlight class="normal"></highlight><highlight class="preprocessor">#ifdef<sp/>__cplusplus</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="69"><highlight class="normal"><sp/>}</highlight></codeline>
+<codeline lineno="70"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="71"><highlight class="normal"></highlight></codeline>
+<codeline lineno="72"><highlight class="normal"></highlight><highlight class="preprocessor">#endif<sp/></highlight><highlight class="comment">/*<sp/>_TUSB_VENDOR_HOST_H_<sp/>*/</highlight><highlight class="preprocessor"></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="73"><highlight class="normal"></highlight></codeline>
+    </programlisting>
+    <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/class/vendor/vendor_host.h"/>
+  </compounddef>
+</doxygen>

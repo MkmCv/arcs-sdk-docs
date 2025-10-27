@@ -1,0 +1,224 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="structnet__ping__stream" kind="struct" language="C++" prot="public">
+    <compoundname>net_ping_stream</compoundname>
+    <includes refid="net__ping_8h" local="no">net_ping.h</includes>
+    <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structnet__ping__stream_1a5bfdaf73c80260d4c5a1191da9a36f6b" prot="public" static="no" mutable="no">
+        <type>uint32_t</type>
+        <definition>uint32_t net_ping_stream::id</definition>
+        <argsstring></argsstring>
+        <name>id</name>
+        <qualifiedname>net_ping_stream::id</qualifiedname>
+        <briefdescription>
+<para>Ping thread ID. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_ping.h" line="72" column="14" bodyfile="arcs-base/hal/chip/arcs/include/net/net_ping.h" bodystart="72" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structnet__ping__stream_1af83060a7f0b4a1138a63c101095a91e4" prot="public" static="no" mutable="no">
+        <type>bool</type>
+        <definition>bool net_ping_stream::active</definition>
+        <argsstring></argsstring>
+        <name>active</name>
+        <qualifiedname>net_ping_stream::active</qualifiedname>
+        <briefdescription>
+<para>State of ping thread (true for active, false for inactive) </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_ping.h" line="74" column="10" bodyfile="arcs-base/hal/chip/arcs/include/net/net_ping.h" bodystart="74" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structnet__ping__stream_1a8b8b79151384de6e8b18394c8129313c" prot="public" static="no" mutable="no">
+        <type>void *</type>
+        <definition>void* net_ping_stream::arg</definition>
+        <argsstring></argsstring>
+        <name>arg</name>
+        <qualifiedname>net_ping_stream::arg</qualifiedname>
+        <briefdescription>
+<para>Param pointer for the net_tg_al layer. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_ping.h" line="76" column="10" bodyfile="arcs-base/hal/chip/arcs/include/net/net_ping.h" bodystart="76" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structnet__ping__stream_1a1469c00aea1ab336ba1a2d5a758b186c" prot="public" static="no" mutable="no">
+        <type>uint16_t</type>
+        <definition>uint16_t net_ping_stream::ping_seq_num</definition>
+        <argsstring></argsstring>
+        <name>ping_seq_num</name>
+        <qualifiedname>net_ping_stream::ping_seq_num</qualifiedname>
+        <briefdescription>
+<para>Ping sequence number. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_ping.h" line="78" column="14" bodyfile="arcs-base/hal/chip/arcs/include/net/net_ping.h" bodystart="78" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structnet__ping__stream_1a6ce65152362a8e52fcaf592d8d1774c3" prot="public" static="no" mutable="no">
+        <type>uint16_t</type>
+        <definition>uint16_t net_ping_stream::ping_reply_num</definition>
+        <argsstring></argsstring>
+        <name>ping_reply_num</name>
+        <qualifiedname>net_ping_stream::ping_reply_num</qualifiedname>
+        <briefdescription>
+<para>Ping latest reply received. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_ping.h" line="80" column="14" bodyfile="arcs-base/hal/chip/arcs/include/net/net_ping.h" bodystart="80" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structnet__ping__stream_1a8102e0bff31a6876571d8c35bca2750b" prot="public" static="no" mutable="no">
+        <type>rtos_semaphore</type>
+        <definition>rtos_semaphore net_ping_stream::ping_semaphore</definition>
+        <argsstring></argsstring>
+        <name>ping_semaphore</name>
+        <qualifiedname>net_ping_stream::ping_semaphore</qualifiedname>
+        <briefdescription>
+<para>Ping semaphore used to synchronize the ping thread and the NET CLI one. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_ping.h" line="82" column="20" bodyfile="arcs-base/hal/chip/arcs/include/net/net_ping.h" bodystart="82" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structnet__ping__stream_1a2d3c67e6420d54f8d92f7dee57e0ed5d" prot="public" static="no" mutable="no">
+        <type>rtos_task_handle</type>
+        <definition>rtos_task_handle net_ping_stream::ping_handle</definition>
+        <argsstring></argsstring>
+        <name>ping_handle</name>
+        <qualifiedname>net_ping_stream::ping_handle</qualifiedname>
+        <briefdescription>
+<para>Handle of ping send task (not used yet) </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_ping.h" line="84" column="22" bodyfile="arcs-base/hal/chip/arcs/include/net/net_ping.h" bodystart="84" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structnet__ping__stream_1a9d12b56e494a3704004c75dda073fe49" prot="public" static="no" mutable="no">
+        <type>struct <ref refid="structnet__tg__time" kindref="compound">net_tg_time</ref></type>
+        <definition>struct net_tg_time net_ping_stream::ping_timestamp</definition>
+        <argsstring></argsstring>
+        <name>ping_timestamp</name>
+        <qualifiedname>net_ping_stream::ping_timestamp</qualifiedname>
+        <briefdescription>
+<para>Ping timestamp. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_ping.h" line="86" column="22" bodyfile="arcs-base/hal/chip/arcs/include/net/net_ping.h" bodystart="86" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structnet__ping__stream_1a813d0ee86625787f441ed04d613009a1" prot="public" static="no" mutable="no">
+        <type>struct <ref refid="structnet__ping__profile" kindref="compound">net_ping_profile</ref></type>
+        <definition>struct net_ping_profile net_ping_stream::prof</definition>
+        <argsstring></argsstring>
+        <name>prof</name>
+        <qualifiedname>net_ping_stream::prof</qualifiedname>
+        <briefdescription>
+<para>Ping profile. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_ping.h" line="88" column="27" bodyfile="arcs-base/hal/chip/arcs/include/net/net_ping.h" bodystart="88" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structnet__ping__stream_1ad8f970f61c0097771767bdfc18f55f28" prot="public" static="no" mutable="no">
+        <type>struct <ref refid="structnet__ping__stats" kindref="compound">net_ping_stats</ref></type>
+        <definition>struct net_ping_stats net_ping_stream::stats</definition>
+        <argsstring></argsstring>
+        <name>stats</name>
+        <qualifiedname>net_ping_stream::stats</qualifiedname>
+        <briefdescription>
+<para>Ping statistics. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_ping.h" line="90" column="25" bodyfile="arcs-base/hal/chip/arcs/include/net/net_ping.h" bodystart="90" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structnet__ping__stream_1ae33680ace17e143cbe012fc5adc2d83e" prot="public" static="no" mutable="no">
+        <type>bool</type>
+        <definition>bool net_ping_stream::background</definition>
+        <argsstring></argsstring>
+        <name>background</name>
+        <qualifiedname>net_ping_stream::background</qualifiedname>
+        <briefdescription>
+<para>Background task. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_ping.h" line="92" column="10" bodyfile="arcs-base/hal/chip/arcs/include/net/net_ping.h" bodystart="92" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>Ping configuration structure. </para>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <collaborationgraph>
+      <node id="3">
+        <label>net_ping_profile</label>
+        <link refid="structnet__ping__profile"/>
+      </node>
+      <node id="4">
+        <label>net_ping_stats</label>
+        <link refid="structnet__ping__stats"/>
+        <childnode refid="2" relation="usage">
+          <edgelabel>first_msg</edgelabel>
+          <edgelabel>last_msg</edgelabel>
+        </childnode>
+      </node>
+      <node id="1">
+        <label>net_ping_stream</label>
+        <link refid="structnet__ping__stream"/>
+        <childnode refid="2" relation="usage">
+          <edgelabel>ping_timestamp</edgelabel>
+        </childnode>
+        <childnode refid="3" relation="usage">
+          <edgelabel>prof</edgelabel>
+        </childnode>
+        <childnode refid="4" relation="usage">
+          <edgelabel>stats</edgelabel>
+        </childnode>
+      </node>
+      <node id="2">
+        <label>net_tg_time</label>
+        <link refid="structnet__tg__time"/>
+      </node>
+    </collaborationgraph>
+    <location file="arcs-base/hal/chip/arcs/include/net/net_ping.h" line="69" column="1" bodyfile="arcs-base/hal/chip/arcs/include/net/net_ping.h" bodystart="70" bodyend="93"/>
+    <listofallmembers>
+      <member refid="structnet__ping__stream_1af83060a7f0b4a1138a63c101095a91e4" prot="public" virt="non-virtual"><scope>net_ping_stream</scope><name>active</name></member>
+      <member refid="structnet__ping__stream_1a8b8b79151384de6e8b18394c8129313c" prot="public" virt="non-virtual"><scope>net_ping_stream</scope><name>arg</name></member>
+      <member refid="structnet__ping__stream_1ae33680ace17e143cbe012fc5adc2d83e" prot="public" virt="non-virtual"><scope>net_ping_stream</scope><name>background</name></member>
+      <member refid="structnet__ping__stream_1a5bfdaf73c80260d4c5a1191da9a36f6b" prot="public" virt="non-virtual"><scope>net_ping_stream</scope><name>id</name></member>
+      <member refid="structnet__ping__stream_1a2d3c67e6420d54f8d92f7dee57e0ed5d" prot="public" virt="non-virtual"><scope>net_ping_stream</scope><name>ping_handle</name></member>
+      <member refid="structnet__ping__stream_1a6ce65152362a8e52fcaf592d8d1774c3" prot="public" virt="non-virtual"><scope>net_ping_stream</scope><name>ping_reply_num</name></member>
+      <member refid="structnet__ping__stream_1a8102e0bff31a6876571d8c35bca2750b" prot="public" virt="non-virtual"><scope>net_ping_stream</scope><name>ping_semaphore</name></member>
+      <member refid="structnet__ping__stream_1a1469c00aea1ab336ba1a2d5a758b186c" prot="public" virt="non-virtual"><scope>net_ping_stream</scope><name>ping_seq_num</name></member>
+      <member refid="structnet__ping__stream_1a9d12b56e494a3704004c75dda073fe49" prot="public" virt="non-virtual"><scope>net_ping_stream</scope><name>ping_timestamp</name></member>
+      <member refid="structnet__ping__stream_1a813d0ee86625787f441ed04d613009a1" prot="public" virt="non-virtual"><scope>net_ping_stream</scope><name>prof</name></member>
+      <member refid="structnet__ping__stream_1ad8f970f61c0097771767bdfc18f55f28" prot="public" virt="non-virtual"><scope>net_ping_stream</scope><name>stats</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

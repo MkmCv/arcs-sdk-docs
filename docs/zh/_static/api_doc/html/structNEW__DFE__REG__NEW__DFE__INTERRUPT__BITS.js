@@ -1,0 +1,7 @@
+var structNEW__DFE__REG__NEW__DFE__INTERRUPT__BITS =
+[
+    [ "IRQ_WB_OVERLOAD_EN", "structNEW__DFE__REG__NEW__DFE__INTERRUPT__BITS.html#a225beea2c8ba7ef35bb5060a28359a6a", null ],
+    [ "IRQMACCCATIMEOUTEN", "structNEW__DFE__REG__NEW__DFE__INTERRUPT__BITS.html#a9ba69cc785de2a04516ec1a944e8bc7d", null ],
+    [ "IRQMACRADARDETEN", "structNEW__DFE__REG__NEW__DFE__INTERRUPT__BITS.html#a8acb19502da6c8c72b351a2399eb4baa", null ],
+    [ "RESV_3_31", "structNEW__DFE__REG__NEW__DFE__INTERRUPT__BITS.html#a0645c80c96abf5f7311403710a04f726", null ]
+];

@@ -1,0 +1,1025 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="log__print_8c" kind="file" language="C++">
+    <compoundname>log_print.c</compoundname>
+    <includes local="no">stdio.h</includes>
+    <includes local="no">stdint.h</includes>
+    <includes refid="tinyprintf_8h" local="yes">tinyprintf.h</includes>
+    <includes refid="uart__reg_8h" local="yes">uart_reg.h</includes>
+    <includes refid="log__print_8h" local="yes">log_print.h</includes>
+    <includes refid="arcs__ap_8h" local="yes">arcs_ap.h</includes>
+    <includes refid="ClockManager_8h" local="yes">ClockManager.h</includes>
+    <includes refid="IOMuxManager_8h" local="yes">IOMuxManager.h</includes>
+    <incdepgraph>
+      <node id="1">
+        <label>arcs-base/hal/chip/arcs/driver/debug/log_print.c</label>
+        <link refid="log__print_8c"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+        <childnode refid="9" relation="include">
+        </childnode>
+        <childnode refid="61" relation="include">
+        </childnode>
+        <childnode refid="65" relation="include">
+        </childnode>
+      </node>
+      <node id="4">
+        <label>tinyprintf.h</label>
+        <link refid="tinyprintf_8h"/>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+      </node>
+      <node id="61">
+        <label>ClockManager.h</label>
+        <link refid="ClockManager_8h"/>
+        <childnode refid="62" relation="include">
+        </childnode>
+        <childnode refid="64" relation="include">
+        </childnode>
+        <childnode refid="9" relation="include">
+        </childnode>
+      </node>
+      <node id="62">
+        <label>Driver_Common.h</label>
+        <link refid="Driver__Common_8h"/>
+        <childnode refid="10" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="63" relation="include">
+        </childnode>
+      </node>
+      <node id="65">
+        <label>IOMuxManager.h</label>
+        <link refid="IOMuxManager_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="62" relation="include">
+        </childnode>
+      </node>
+      <node id="9">
+        <label>arcs_ap.h</label>
+        <link refid="arcs__ap_8h"/>
+        <childnode refid="10" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="11" relation="include">
+        </childnode>
+        <childnode refid="12" relation="include">
+        </childnode>
+        <childnode refid="13" relation="include">
+        </childnode>
+        <childnode refid="14" relation="include">
+        </childnode>
+        <childnode refid="15" relation="include">
+        </childnode>
+        <childnode refid="16" relation="include">
+        </childnode>
+        <childnode refid="17" relation="include">
+        </childnode>
+        <childnode refid="18" relation="include">
+        </childnode>
+        <childnode refid="19" relation="include">
+        </childnode>
+        <childnode refid="20" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="21" relation="include">
+        </childnode>
+        <childnode refid="22" relation="include">
+        </childnode>
+        <childnode refid="23" relation="include">
+        </childnode>
+        <childnode refid="24" relation="include">
+        </childnode>
+        <childnode refid="25" relation="include">
+        </childnode>
+        <childnode refid="26" relation="include">
+        </childnode>
+        <childnode refid="27" relation="include">
+        </childnode>
+        <childnode refid="28" relation="include">
+        </childnode>
+        <childnode refid="29" relation="include">
+        </childnode>
+        <childnode refid="30" relation="include">
+        </childnode>
+        <childnode refid="31" relation="include">
+        </childnode>
+        <childnode refid="32" relation="include">
+        </childnode>
+        <childnode refid="33" relation="include">
+        </childnode>
+        <childnode refid="34" relation="include">
+        </childnode>
+        <childnode refid="35" relation="include">
+        </childnode>
+        <childnode refid="36" relation="include">
+        </childnode>
+        <childnode refid="37" relation="include">
+        </childnode>
+        <childnode refid="38" relation="include">
+        </childnode>
+        <childnode refid="39" relation="include">
+        </childnode>
+        <childnode refid="40" relation="include">
+        </childnode>
+        <childnode refid="41" relation="include">
+        </childnode>
+        <childnode refid="42" relation="include">
+        </childnode>
+        <childnode refid="43" relation="include">
+        </childnode>
+        <childnode refid="44" relation="include">
+        </childnode>
+        <childnode refid="45" relation="include">
+        </childnode>
+        <childnode refid="46" relation="include">
+        </childnode>
+        <childnode refid="47" relation="include">
+        </childnode>
+        <childnode refid="48" relation="include">
+        </childnode>
+        <childnode refid="49" relation="include">
+        </childnode>
+        <childnode refid="50" relation="include">
+        </childnode>
+        <childnode refid="51" relation="include">
+        </childnode>
+        <childnode refid="52" relation="include">
+        </childnode>
+        <childnode refid="53" relation="include">
+        </childnode>
+        <childnode refid="54" relation="include">
+        </childnode>
+        <childnode refid="55" relation="include">
+        </childnode>
+        <childnode refid="56" relation="include">
+        </childnode>
+        <childnode refid="57" relation="include">
+        </childnode>
+        <childnode refid="58" relation="include">
+        </childnode>
+        <childnode refid="59" relation="include">
+        </childnode>
+        <childnode refid="60" relation="include">
+        </childnode>
+      </node>
+      <node id="11">
+        <label>arcs_ap_base.h</label>
+        <link refid="arcs__ap__base_8h"/>
+      </node>
+      <node id="64">
+        <label>clock_config.h</label>
+        <link refid="clock__config_8h"/>
+      </node>
+      <node id="8">
+        <label>log_print.h</label>
+        <link refid="log__print_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+      </node>
+      <node id="12">
+        <label>aon_ctrl_reg.h</label>
+        <link refid="aon__ctrl__reg_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="13">
+        <label>aon_iomux_reg.h</label>
+        <link refid="aon__iomux__reg_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="22">
+        <label>aon_timer_reg.h</label>
+        <link refid="aon__timer__reg_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="47">
+        <label>aon_wdt_reg.h</label>
+        <link refid="aon__wdt__reg_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="21">
+        <label>ap_cfg_reg.h</label>
+        <link refid="ap__cfg__reg_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="38">
+        <label>apc_reg.h</label>
+        <link refid="apc__reg_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="39">
+        <label>audio_codec_reg.h</label>
+        <link refid="audio__codec__reg_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="42">
+        <label>bt_ctrl_top_reg.h</label>
+        <link refid="bt__ctrl__top__reg_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="41">
+        <label>bt_modem_reg.h</label>
+        <link refid="bt__modem__reg_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="54">
+        <label>calendar_reg.h</label>
+        <link refid="calendar__reg_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="16">
+        <label>cmn_buscfg_reg.h</label>
+        <link refid="cmn__buscfg__reg_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="50">
+        <label>cmn_mailbox_reg.h</label>
+        <link refid="cmn__mailbox__reg_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="15">
+        <label>cmn_syscfg_reg.h</label>
+        <link refid="cmn__syscfg__reg_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="14">
+        <label>core_iomux_reg.h</label>
+        <link refid="core__iomux__reg_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="43">
+        <label>crypto_aes_reg.h</label>
+        <link refid="crypto__aes__reg_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="44">
+        <label>crypto_ecc_reg.h</label>
+        <link refid="crypto__ecc__reg_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="45">
+        <label>crypto_hsu_reg.h</label>
+        <link refid="crypto__hsu__reg_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="17">
+        <label>dual_timer_reg.h</label>
+        <link refid="dual__timer__reg_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="48">
+        <label>efuse_ctrl_reg.h</label>
+        <link refid="efuse__ctrl__reg_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="40">
+        <label>flashc_reg.h</label>
+        <link refid="flashc__reg_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="49">
+        <label>gp_dmac_reg.h</label>
+        <link refid="gp__dmac__reg_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="28">
+        <label>gpadc_reg.h</label>
+        <link refid="gpadc__reg_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="18">
+        <label>gpio_reg.h</label>
+        <link refid="gpio__reg_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="26">
+        <label>gpt_reg.h</label>
+        <link refid="gpt__reg_8h"/>
+      </node>
+      <node id="29">
+        <label>i2c_reg.h</label>
+        <link refid="i2c__reg_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="36">
+        <label>image_d2blender_reg.h</label>
+        <link refid="image__d2blender__reg_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="34">
+        <label>image_vic_reg.h</label>
+        <link refid="image__vic__reg_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="30">
+        <label>ir_reg.h</label>
+        <link refid="ir__reg_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="35">
+        <label>jpeg_reg.h</label>
+        <link refid="jpeg__reg_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="46">
+        <label>keysense_reg.h</label>
+        <link refid="keysense__reg_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="51">
+        <label>new_dfe_reg.h</label>
+        <link refid="new__dfe__reg_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="19">
+        <label>psram_mc_reg.h</label>
+        <link refid="psram__mc__reg_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="32">
+        <label>qspi_lcd_reg.h</label>
+        <link refid="qspi__lcd__reg_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="33">
+        <label>qspi_sensor_in_reg.h</label>
+        <link refid="qspi__sensor__in__reg_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="20">
+        <label>rfif_reg.h</label>
+        <link refid="rfif__reg_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="37">
+        <label>rgb_interface_reg.h</label>
+        <link refid="rgb__interface__reg_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="25">
+        <label>sdiod_reg.h</label>
+        <link refid="sdiod__reg_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="24">
+        <label>sdioh_reg.h</label>
+        <link refid="sdioh__reg_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="31">
+        <label>spi_reg.h</label>
+        <link refid="spi__reg_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="27">
+        <label>trng_reg.h</label>
+        <link refid="trng__reg_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="7">
+        <label>uart_reg.h</label>
+        <link refid="uart__reg_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="23">
+        <label>usb_reg.h</label>
+        <link refid="usb__reg_8h"/>
+      </node>
+      <node id="53">
+        <label>wdt_reg.h</label>
+        <link refid="wdt__reg_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="55">
+        <label>wifi_crm_reg.h</label>
+        <link refid="wifi__crm__reg_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="52">
+        <label>wifi_ctrl_reg.h</label>
+        <link refid="wifi__ctrl__reg_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="58">
+        <label>wifi_la_reg.h</label>
+        <link refid="wifi__la__reg_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="57">
+        <label>wifi_mac_pl_reg.h</label>
+        <link refid="wifi__mac__pl__reg_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="56">
+        <label>wifi_mac_reg.h</label>
+        <link refid="wifi__mac__reg_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="59">
+        <label>nmsis_core.h</label>
+      </node>
+      <node id="5">
+        <label>stdarg.h</label>
+      </node>
+      <node id="63">
+        <label>stdbool.h</label>
+      </node>
+      <node id="10">
+        <label>stddef.h</label>
+      </node>
+      <node id="3">
+        <label>stdint.h</label>
+      </node>
+      <node id="2">
+        <label>stdio.h</label>
+      </node>
+      <node id="6">
+        <label>sys/types.h</label>
+      </node>
+      <node id="60">
+        <label>system_RISCVN300.h</label>
+      </node>
+    </incdepgraph>
+    <sectiondef kind="define">
+      <memberdef kind="define" id="log__print_8c_1a077adc32075ceac2876567b68ccfea44" prot="public" static="no">
+        <name>UART_TX_FIFO_DEPTH</name>
+        <initializer>16</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/debug/log_print.c" line="15" column="9" bodyfile="arcs-base/hal/chip/arcs/driver/debug/log_print.c" bodystart="15" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="log__print_8c_1ab1d864fe7519f78140b99338068c9874" prot="public" static="no">
+        <name>WEAK_LOG_LEVEL_VAR</name>
+        <param><defname>val</defname></param>
+        <initializer>__attribute__((weak)) uint32_t <ref refid="log__print_8h_1aa3e7d5067853d55bea7f1fd1d166678f" kindref="member">cloglvl</ref> = (val);</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/debug/log_print.c" line="20" column="9" bodyfile="arcs-base/hal/chip/arcs/driver/debug/log_print.c" bodystart="20" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="log__print_8c_1ace1ed3f2084c13e443758b163f7d58e9" prot="public" static="no">
+        <name>hal_SendByte</name>
+        <param><defname>uart</defname></param>
+        <param><defname>byte_to_send</defname></param>
+        <initializer><ref refid="log__print_8c_1a07b962260ddf2ee2c79d06e5517d340b" kindref="member">uart</ref>-&gt;REG_RXTX_BUFFER.all = byte_to_send;</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/debug/log_print.c" line="40" column="9"/>
+      </memberdef>
+      <memberdef kind="define" id="log__print_8c_1a95f9bb3338d1304acec81be4c8cfcf27" prot="public" static="no">
+        <name>UART0_TX_PIN_NUM</name>
+        <initializer>(3)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/debug/log_print.c" line="142" column="9" bodyfile="arcs-base/hal/chip/arcs/driver/debug/log_print.c" bodystart="142" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="log__print_8c_1a4d9e1f6f18c9b999d66121d86cff2bf8" prot="public" static="no">
+        <name>UART1_TX_PIN_NUM</name>
+        <initializer>(4)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/debug/log_print.c" line="143" column="9" bodyfile="arcs-base/hal/chip/arcs/driver/debug/log_print.c" bodystart="143" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="log__print_8c_1aa89c31aa9846a82a69882197be14b988" prot="public" static="no">
+        <name>UART0_TX_IO_MUX_FUNC_SEL</name>
+        <initializer>(0x2)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/debug/log_print.c" line="145" column="9" bodyfile="arcs-base/hal/chip/arcs/driver/debug/log_print.c" bodystart="145" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="log__print_8c_1a40e40cf634fd1a73265940ce4d227b5f" prot="public" static="no">
+        <name>UART1_TX_IO_MUX_FUNC_SEL</name>
+        <initializer>(0x3)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/debug/log_print.c" line="146" column="9" bodyfile="arcs-base/hal/chip/arcs/driver/debug/log_print.c" bodystart="146" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="var">
+      <memberdef kind="variable" id="log__print_8c_1a07b962260ddf2ee2c79d06e5517d340b" prot="public" static="yes" mutable="no">
+        <type><ref refid="structUART__RegDef" kindref="compound">UART_RegDef</ref> *</type>
+        <definition>UART_RegDef* uart</definition>
+        <argsstring></argsstring>
+        <name>uart</name>
+        <initializer>= <ref refid="ic__message_8c_1a070d2ce7b6bb7e5c05602aa8c308d0c4" kindref="member">NULL</ref></initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/debug/log_print.c" line="17" column="20" bodyfile="arcs-base/hal/chip/arcs/driver/debug/log_print.c" bodystart="17" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="log__print_8c_1a6476cf012799792202991644ad31e789" prot="public" static="no" mutable="no">
+        <type>uint32_t</type>
+        <definition>uint32_t taskmask</definition>
+        <argsstring></argsstring>
+        <name>taskmask</name>
+        <initializer>= 0xFFFFFFFF</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/debug/log_print.c" line="18" column="10" bodyfile="arcs-base/hal/chip/arcs/driver/debug/log_print.c" bodystart="18" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="log__print_8c_1a99ca14999bf50cd85d0be794708e7646" prot="public" static="yes" mutable="no">
+        <type>uint8_t</type>
+        <definition>uint8_t logd_close_flag</definition>
+        <argsstring></argsstring>
+        <name>logd_close_flag</name>
+        <initializer>=0</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/debug/log_print.c" line="210" column="16" bodyfile="arcs-base/hal/chip/arcs/driver/debug/log_print.c" bodystart="210" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="func">
+      <memberdef kind="function" id="log__print_8c_1af18e5a299d40b86b0a32912550260d48" prot="public" static="yes" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>uint32_t</type>
+        <definition>static uint32_t compute_gcd</definition>
+        <argsstring>(uint32_t a, uint32_t c)</argsstring>
+        <name>compute_gcd</name>
+        <param>
+          <type>uint32_t</type>
+          <declname>a</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>c</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/debug/log_print.c" line="84" column="17" bodyfile="arcs-base/hal/chip/arcs/driver/debug/log_print.c" bodystart="84" bodyend="93"/>
+      </memberdef>
+      <memberdef kind="function" id="log__print_8c_1afcf0ca201efb3af1ba2cd8a2dfb3154f" prot="public" static="yes" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>static int32_t log_compute_div</definition>
+        <argsstring>(int dbg, uint32_t baudrate, uint32_t *pm, uint32_t *pn, uint32_t *pdiv)</argsstring>
+        <name>log_compute_div</name>
+        <param>
+          <type>int</type>
+          <declname>dbg</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>baudrate</declname>
+        </param>
+        <param>
+          <type>uint32_t *</type>
+          <declname>pm</declname>
+        </param>
+        <param>
+          <type>uint32_t *</type>
+          <declname>pn</declname>
+        </param>
+        <param>
+          <type>uint32_t *</type>
+          <declname>pdiv</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/debug/log_print.c" line="123" column="16" bodyfile="arcs-base/hal/chip/arcs/driver/debug/log_print.c" bodystart="123" bodyend="140"/>
+      </memberdef>
+      <memberdef kind="function" id="log__print_8c_1aefdf7d848ac1163047f6b27bd369a0c9" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int logInit</definition>
+        <argsstring>(int dbg, uint32_t baudrate)</argsstring>
+        <name>logInit</name>
+        <param>
+          <type>int</type>
+          <declname>dbg</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>baudrate</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/debug/log_print.c" line="160" column="5" bodyfile="arcs-base/hal/chip/arcs/driver/debug/log_print.c" bodystart="160" bodyend="204"/>
+      </memberdef>
+      <memberdef kind="function" id="log__print_8c_1a34b1c3490d2a1721d66516fe70349714" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void logDbg_enable_set</definition>
+        <argsstring>(uint8_t logD_on_off)</argsstring>
+        <name>logDbg_enable_set</name>
+        <param>
+          <type>uint8_t</type>
+          <declname>logD_on_off</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/debug/log_print.c" line="211" column="6" bodyfile="arcs-base/hal/chip/arcs/driver/debug/log_print.c" bodystart="211" bodyend="215"/>
+      </memberdef>
+      <memberdef kind="function" id="log__print_8c_1ac21a2a17848b78dd1136eafebc72b3ca" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int log_print_hook_set</definition>
+        <argsstring>(void(*hook)(const char *, va_list))</argsstring>
+        <name>log_print_hook_set</name>
+        <param>
+          <type>void(*)(const char *, va_list)</type>
+          <declname>hook</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/debug/log_print.c" line="227" column="5" bodyfile="arcs-base/hal/chip/arcs/driver/debug/log_print.c" bodystart="227" bodyend="231"/>
+      </memberdef>
+      <memberdef kind="function" id="log__print_8c_1a48f4c041e1eeae34fb1bb87471fd60e5" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void log_print_level_set</definition>
+        <argsstring>(uint32_t level)</argsstring>
+        <name>log_print_level_set</name>
+        <param>
+          <type>uint32_t</type>
+          <declname>level</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/debug/log_print.c" line="233" column="6" bodyfile="arcs-base/hal/chip/arcs/driver/debug/log_print.c" bodystart="233" bodyend="236"/>
+      </memberdef>
+      <memberdef kind="function" id="log__print_8c_1a8281c88fd4ed8a3b5c376373b2fb24ac" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>uint32_t</type>
+        <definition>uint32_t log_print_level_get</definition>
+        <argsstring>(void)</argsstring>
+        <name>log_print_level_get</name>
+        <param>
+          <type>void</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/debug/log_print.c" line="238" column="10" bodyfile="arcs-base/hal/chip/arcs/driver/debug/log_print.c" bodystart="238" bodyend="241"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="comment">/*</highlight></codeline>
+<codeline lineno="2"><highlight class="comment"><sp/>*<sp/>log_print.c</highlight></codeline>
+<codeline lineno="3"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="4"><highlight class="comment"><sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="5"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;stdio.h&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="6"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;stdint.h&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="7"><highlight class="normal"></highlight></codeline>
+<codeline lineno="8"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="tinyprintf_8h" kindref="compound">tinyprintf.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="9"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="uart__reg_8h" kindref="compound">uart_reg.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="10"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="log__print_8h" kindref="compound">log_print.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="11"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="arcs__ap_8h" kindref="compound">arcs_ap.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="12"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="ClockManager_8h" kindref="compound">ClockManager.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="13"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="IOMuxManager_8h" kindref="compound">IOMuxManager.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="14"><highlight class="normal"></highlight></codeline>
+<codeline lineno="15"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>UART_TX_FIFO_DEPTH<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>16</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="16"><highlight class="normal"></highlight></codeline>
+<codeline lineno="17"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/><ref refid="structUART__RegDef" kindref="compound">UART_RegDef</ref>*<sp/><ref refid="log__print_8c_1a07b962260ddf2ee2c79d06e5517d340b" kindref="member">uart</ref><sp/>=<sp/><ref refid="ic__message_8c_1a070d2ce7b6bb7e5c05602aa8c308d0c4" kindref="member">NULL</ref>;</highlight></codeline>
+<codeline lineno="18"><highlight class="normal">uint32_t<sp/><ref refid="log__print_8c_1a6476cf012799792202991644ad31e789" kindref="member">taskmask</ref><sp/>=<sp/>0xFFFFFFFF;</highlight></codeline>
+<codeline lineno="19"><highlight class="normal"></highlight></codeline>
+<codeline lineno="20"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>WEAK_LOG_LEVEL_VAR(val)<sp/>__attribute__((weak))<sp/>uint32_t<sp/>cloglvl<sp/>=<sp/>(val);</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="21"><highlight class="normal"></highlight></codeline>
+<codeline lineno="22"><highlight class="normal"></highlight><highlight class="preprocessor">#if<sp/>defined(CONFIG_ARCS_HAL_LOG_LEVEL_NONE)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="23"><highlight class="normal"><ref refid="log__print_8c_1ab1d864fe7519f78140b99338068c9874" kindref="member">WEAK_LOG_LEVEL_VAR</ref>(0)</highlight></codeline>
+<codeline lineno="24"><highlight class="normal"></highlight><highlight class="preprocessor">#elif<sp/>defined(CONFIG_ARCS_HAL_LOG_LEVEL_ERROR)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="25"><highlight class="normal"><ref refid="log__print_8c_1ab1d864fe7519f78140b99338068c9874" kindref="member">WEAK_LOG_LEVEL_VAR</ref>(1)</highlight></codeline>
+<codeline lineno="26"><highlight class="normal"></highlight><highlight class="preprocessor">#elif<sp/>defined(CONFIG_ARCS_HAL_LOG_LEVEL_WARN)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="27"><highlight class="normal"><ref refid="log__print_8c_1ab1d864fe7519f78140b99338068c9874" kindref="member">WEAK_LOG_LEVEL_VAR</ref>(2)</highlight></codeline>
+<codeline lineno="28"><highlight class="normal"></highlight><highlight class="preprocessor">#elif<sp/>defined(CONFIG_ARCS_HAL_LOG_LEVEL_INFO)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="29"><highlight class="normal"><ref refid="log__print_8c_1ab1d864fe7519f78140b99338068c9874" kindref="member">WEAK_LOG_LEVEL_VAR</ref>(3)</highlight></codeline>
+<codeline lineno="30"><highlight class="normal"></highlight><highlight class="preprocessor">#elif<sp/>defined(CONFIG_ARCS_HAL_LOG_LEVEL_DEBUG)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="31"><highlight class="normal"><ref refid="log__print_8c_1ab1d864fe7519f78140b99338068c9874" kindref="member">WEAK_LOG_LEVEL_VAR</ref>(4)</highlight></codeline>
+<codeline lineno="32"><highlight class="normal"></highlight><highlight class="preprocessor">#elif<sp/>defined(CONFIG_ARCS_HAL_LOG_LEVEL_VERBOSE)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="33"><highlight class="normal"><ref refid="log__print_8c_1ab1d864fe7519f78140b99338068c9874" kindref="member">WEAK_LOG_LEVEL_VAR</ref>(5)</highlight></codeline>
+<codeline lineno="34"><highlight class="normal"></highlight><highlight class="preprocessor">#else</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="35"><highlight class="normal"><ref refid="log__print_8c_1ab1d864fe7519f78140b99338068c9874" kindref="member">WEAK_LOG_LEVEL_VAR</ref>(5)</highlight></codeline>
+<codeline lineno="36"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="37"><highlight class="normal"></highlight></codeline>
+<codeline lineno="38"><highlight class="normal">void<sp/>(*log_print_hook)(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal"><sp/>*,<sp/>va_list)<sp/>=<sp/><ref refid="ic__message_8c_1a070d2ce7b6bb7e5c05602aa8c308d0c4" kindref="member">NULL</ref>;</highlight></codeline>
+<codeline lineno="39"><highlight class="normal"></highlight></codeline>
+<codeline lineno="40"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>hal_SendByte(uart,<sp/>byte_to_send)<sp/><sp/><sp/><sp/><sp/><sp/>uart-&gt;REG_RXTX_BUFFER.all<sp/>=<sp/>byte_to_send;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="41"><highlight class="normal"></highlight></codeline>
+<codeline lineno="42"><highlight class="normal"></highlight><highlight class="preprocessor">#if<sp/>defined(CFG_RTOS)<sp/>&amp;&amp;<sp/>defined(CFG_AMP_IPC)<sp/>&amp;&amp;<sp/>(CFG_IPC_PRINT)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="43"><highlight class="normal"></highlight><highlight class="keyword">extern</highlight><highlight class="normal"><sp/>int32_t<sp/>ipc_dbg_output(</highlight><highlight class="keywordtype">char</highlight><highlight class="normal"><sp/>*</highlight><highlight class="keywordtype">string</highlight><highlight class="normal">,<sp/>int32_t<sp/>len);</highlight></codeline>
+<codeline lineno="44"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight></codeline>
+<codeline lineno="46"><highlight class="preprocessor">#ifdef<sp/>__clang__</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="47"><highlight class="normal">__attribute__((used))</highlight></codeline>
+<codeline lineno="48"><highlight class="normal"></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>fputc(</highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>ch,<sp/>FILE<sp/>*f)</highlight></codeline>
+<codeline lineno="49"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="50"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">/*<sp/>Place<sp/>your<sp/>implementation<sp/>of<sp/>fputc<sp/>here<sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="51"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">while</highlight><highlight class="normal">(!<ref refid="log__print_8c_1a07b962260ddf2ee2c79d06e5517d340b" kindref="member">uart</ref>-&gt;<ref refid="structUART__RegDef_1a733aee159ed583a58af6bca6bfe5ba31" kindref="member">REG_STATUS</ref>.<ref refid="unionUART__REG__STATUS_1aca0196704441fb6f5105def6165d8ba2" kindref="member">bit</ref>.<ref refid="structUART__REG__STATUS__BITS_1a8dd26b05b48248d736f64d13bc361a88" kindref="member">TX_FIFO_SPACE</ref>);</highlight></codeline>
+<codeline lineno="52"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="log__print_8c_1ace1ed3f2084c13e443758b163f7d58e9" kindref="member">hal_SendByte</ref>(<ref refid="log__print_8c_1a07b962260ddf2ee2c79d06e5517d340b" kindref="member">uart</ref>,<sp/>ch);</highlight></codeline>
+<codeline lineno="53"><highlight class="normal"></highlight></codeline>
+<codeline lineno="54"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>ch;</highlight></codeline>
+<codeline lineno="55"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="56"><highlight class="normal"></highlight><highlight class="preprocessor">#else</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="57"><highlight class="normal">__attribute__((used))</highlight></codeline>
+<codeline lineno="58"><highlight class="normal">__attribute__((weak))<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>_write(</highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>file,<sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal"><sp/>*data,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>len){</highlight></codeline>
+<codeline lineno="59"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>i;</highlight></codeline>
+<codeline lineno="60"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">for</highlight><highlight class="normal"><sp/>(i<sp/>=<sp/>0;<sp/>i<sp/>&lt;<sp/>len;<sp/>i++){</highlight></codeline>
+<codeline lineno="61"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="log__print_8c_1a07b962260ddf2ee2c79d06e5517d340b" kindref="member">uart</ref>-&gt;<ref refid="structUART__RegDef_1aac46458d3ffe6b1dfd4c5d49c1ba56b6" kindref="member">REG_RXTX_BUFFER</ref>.<ref refid="unionUART__REG__RXTX__BUFFER_1ae7309a69dceb48eec0100c67a0531bf0" kindref="member">all</ref><sp/>=<sp/>data[i];</highlight></codeline>
+<codeline lineno="62"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">while</highlight><highlight class="normal">(!<ref refid="log__print_8c_1a07b962260ddf2ee2c79d06e5517d340b" kindref="member">uart</ref>-&gt;<ref refid="structUART__RegDef_1a733aee159ed583a58af6bca6bfe5ba31" kindref="member">REG_STATUS</ref>.<ref refid="unionUART__REG__STATUS_1aca0196704441fb6f5105def6165d8ba2" kindref="member">bit</ref>.<ref refid="structUART__REG__STATUS__BITS_1a8dd26b05b48248d736f64d13bc361a88" kindref="member">TX_FIFO_SPACE</ref>);</highlight></codeline>
+<codeline lineno="63"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="64"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>len;</highlight></codeline>
+<codeline lineno="65"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="66"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="67"><highlight class="normal">__attribute__((weak))<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="lisa__log_8c_1a97a8477ce96255b4cb252bba7922bf20" kindref="member">log_write</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*unused,<sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal"><sp/>c){</highlight></codeline>
+<codeline lineno="68"><highlight class="normal"></highlight><highlight class="preprocessor">#if<sp/>defined(CFG_AMP_IPC)<sp/>&amp;&amp;<sp/>defined(CFG_AMP_IPC_SLAVE)<sp/>&amp;&amp;<sp/>(CFG_IPC_PRINT)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="69"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(rtos_os_started())</highlight></codeline>
+<codeline lineno="70"><highlight class="normal"><sp/><sp/><sp/><sp/>{</highlight></codeline>
+<codeline lineno="71"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>ipc_dbg_output(c);</highlight></codeline>
+<codeline lineno="72"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="73"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">else</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="74"><highlight class="normal"><sp/><sp/><sp/><sp/>{</highlight></codeline>
+<codeline lineno="75"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="log__print_8c_1a07b962260ddf2ee2c79d06e5517d340b" kindref="member">uart</ref>-&gt;<ref refid="structUART__RegDef_1aac46458d3ffe6b1dfd4c5d49c1ba56b6" kindref="member">REG_RXTX_BUFFER</ref>.<ref refid="unionUART__REG__RXTX__BUFFER_1ae7309a69dceb48eec0100c67a0531bf0" kindref="member">all</ref><sp/>=<sp/>c;</highlight></codeline>
+<codeline lineno="76"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">while</highlight><highlight class="normal">(!<ref refid="log__print_8c_1a07b962260ddf2ee2c79d06e5517d340b" kindref="member">uart</ref>-&gt;<ref refid="structUART__RegDef_1a733aee159ed583a58af6bca6bfe5ba31" kindref="member">REG_STATUS</ref>.<ref refid="unionUART__REG__STATUS_1aca0196704441fb6f5105def6165d8ba2" kindref="member">bit</ref>.<ref refid="structUART__REG__STATUS__BITS_1a8dd26b05b48248d736f64d13bc361a88" kindref="member">TX_FIFO_SPACE</ref>);</highlight></codeline>
+<codeline lineno="77"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="78"><highlight class="normal"></highlight><highlight class="preprocessor">#else</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="79"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="log__print_8c_1a07b962260ddf2ee2c79d06e5517d340b" kindref="member">uart</ref>-&gt;<ref refid="structUART__RegDef_1aac46458d3ffe6b1dfd4c5d49c1ba56b6" kindref="member">REG_RXTX_BUFFER</ref>.<ref refid="unionUART__REG__RXTX__BUFFER_1ae7309a69dceb48eec0100c67a0531bf0" kindref="member">all</ref><sp/>=<sp/>c;</highlight></codeline>
+<codeline lineno="80"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">while</highlight><highlight class="normal">(!<ref refid="log__print_8c_1a07b962260ddf2ee2c79d06e5517d340b" kindref="member">uart</ref>-&gt;<ref refid="structUART__RegDef_1a733aee159ed583a58af6bca6bfe5ba31" kindref="member">REG_STATUS</ref>.<ref refid="unionUART__REG__STATUS_1aca0196704441fb6f5105def6165d8ba2" kindref="member">bit</ref>.<ref refid="structUART__REG__STATUS__BITS_1a8dd26b05b48248d736f64d13bc361a88" kindref="member">TX_FIFO_SPACE</ref>);</highlight></codeline>
+<codeline lineno="81"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="82"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="83"><highlight class="normal"></highlight></codeline>
+<codeline lineno="84"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/>uint32_t<sp/><ref refid="log__print_8c_1af18e5a299d40b86b0a32912550260d48" kindref="member">compute_gcd</ref>(uint32_t<sp/>a,<sp/>uint32_t<sp/>c)</highlight></codeline>
+<codeline lineno="85"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="86"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>uint32_t<sp/>t;</highlight></codeline>
+<codeline lineno="87"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">while</highlight><highlight class="normal">(c<sp/>!=<sp/>0)<sp/>{</highlight></codeline>
+<codeline lineno="88"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>t<sp/>=<sp/>a<sp/>%<sp/>c;</highlight></codeline>
+<codeline lineno="89"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>a<sp/>=<sp/>c;</highlight></codeline>
+<codeline lineno="90"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>c<sp/>=<sp/>t;</highlight></codeline>
+<codeline lineno="91"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="92"><highlight class="normal"></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>a;</highlight></codeline>
+<codeline lineno="93"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="94"><highlight class="normal"></highlight></codeline>
+<codeline lineno="95"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/>int32_t<sp/>__log_compute_div(</highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>dbg,<sp/>uint32_t<sp/>baudrate,<sp/>uint32_t<sp/>*pm,<sp/>uint32_t<sp/>*pn,<sp/>uint32_t<sp/>div)</highlight></codeline>
+<codeline lineno="96"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="97"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>uint32_t<sp/>gcd,<sp/>m,<sp/>n,<sp/>tmp;</highlight></codeline>
+<codeline lineno="98"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>int32_t<sp/>ret<sp/>=<sp/>0;</highlight></codeline>
+<codeline lineno="99"><highlight class="normal"></highlight></codeline>
+<codeline lineno="100"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>tmp<sp/>=<sp/>div<sp/>*<sp/>baudrate;</highlight></codeline>
+<codeline lineno="101"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>uint32_t<sp/>uart_clk;</highlight></codeline>
+<codeline lineno="102"><highlight class="normal"></highlight></codeline>
+<codeline lineno="103"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(dbg<sp/>==<sp/>0){</highlight></codeline>
+<codeline lineno="104"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>uart_clk<sp/>=<sp/>24000000;</highlight></codeline>
+<codeline lineno="105"><highlight class="normal"><sp/><sp/><sp/><sp/>}<sp/></highlight><highlight class="keywordflow">else</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(dbg<sp/>==<sp/>1){</highlight></codeline>
+<codeline lineno="106"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>uart_clk<sp/>=<sp/>24000000;</highlight></codeline>
+<codeline lineno="107"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="108"><highlight class="normal"></highlight></codeline>
+<codeline lineno="109"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>gcd<sp/>=<sp/><ref refid="log__print_8c_1af18e5a299d40b86b0a32912550260d48" kindref="member">compute_gcd</ref>(uart_clk,<sp/>tmp);</highlight></codeline>
+<codeline lineno="110"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>m<sp/>=<sp/>uart_clk<sp/>/<sp/>gcd;</highlight></codeline>
+<codeline lineno="111"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>n<sp/>=<sp/>tmp<sp/>/<sp/>gcd;</highlight></codeline>
+<codeline lineno="112"><highlight class="normal"></highlight></codeline>
+<codeline lineno="113"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>((m<sp/>&gt;<sp/>1023)<sp/>||<sp/>(n<sp/>&gt;<sp/>511)){</highlight></codeline>
+<codeline lineno="114"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>-1;</highlight></codeline>
+<codeline lineno="115"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="116"><highlight class="normal"></highlight></codeline>
+<codeline lineno="117"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>*pm<sp/>=<sp/>m;</highlight></codeline>
+<codeline lineno="118"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>*pn<sp/>=<sp/>n;</highlight></codeline>
+<codeline lineno="119"><highlight class="normal"></highlight></codeline>
+<codeline lineno="120"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>0;</highlight></codeline>
+<codeline lineno="121"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="122"><highlight class="normal"></highlight></codeline>
+<codeline lineno="123"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/>int32_t<sp/><ref refid="log__print_8c_1afcf0ca201efb3af1ba2cd8a2dfb3154f" kindref="member">log_compute_div</ref>(</highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>dbg,<sp/>uint32_t<sp/>baudrate,<sp/>uint32_t<sp/>*pm,<sp/>uint32_t<sp/>*pn,<sp/>uint32_t<sp/>*pdiv)</highlight></codeline>
+<codeline lineno="124"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="125"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>int32_t<sp/>ret<sp/>=<sp/>0;</highlight></codeline>
+<codeline lineno="126"><highlight class="normal"></highlight></codeline>
+<codeline lineno="127"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">do</highlight><highlight class="normal"><sp/>{</highlight></codeline>
+<codeline lineno="128"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal">(__log_compute_div(dbg,<sp/>baudrate,<sp/>pm,<sp/>pn,<sp/>4)<sp/>==<sp/>0)<sp/>{</highlight></codeline>
+<codeline lineno="129"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>*pdiv<sp/>=<sp/>4;</highlight></codeline>
+<codeline lineno="130"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">break</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="131"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="132"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal">(__log_compute_div(dbg,<sp/>baudrate,<sp/>pm,<sp/>pn,<sp/>16)<sp/>==<sp/>0)<sp/>{</highlight></codeline>
+<codeline lineno="133"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>*pdiv<sp/>=<sp/>16;</highlight></codeline>
+<codeline lineno="134"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">break</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="135"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="136"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>ret<sp/>=<sp/>-1;</highlight></codeline>
+<codeline lineno="137"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}<sp/></highlight><highlight class="keywordflow">while</highlight><highlight class="normal">(0);</highlight></codeline>
+<codeline lineno="138"><highlight class="normal"></highlight></codeline>
+<codeline lineno="139"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>ret;</highlight></codeline>
+<codeline lineno="140"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="141"><highlight class="normal"></highlight></codeline>
+<codeline lineno="142"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>UART0_TX_PIN_NUM<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(3)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="143"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>UART1_TX_PIN_NUM<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(4)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="144"><highlight class="normal"></highlight></codeline>
+<codeline lineno="145"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>UART0_TX_IO_MUX_FUNC_SEL<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x2)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="146"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>UART1_TX_IO_MUX_FUNC_SEL<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x3)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="147"><highlight class="normal"></highlight></codeline>
+<codeline lineno="148"><highlight class="normal">__attribute__((weak))<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>__log_io_config(</highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>dbg){</highlight></codeline>
+<codeline lineno="149"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">switch</highlight><highlight class="normal"><sp/>(dbg){</highlight></codeline>
+<codeline lineno="150"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">case</highlight><highlight class="normal"><sp/>0:</highlight></codeline>
+<codeline lineno="151"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="IOMuxManager_8h_1a643dc58044dd6f4bde6c10a30cbb815d" kindref="member">IOMuxManager_PinConfigure</ref>(<ref refid="IOMuxManager_8h_1a19838c64afa01545df54204955ad3295" kindref="member">CSK_IOMUX_PAD_A</ref>,<sp/><ref refid="log__print_8c_1a95f9bb3338d1304acec81be4c8cfcf27" kindref="member">UART0_TX_PIN_NUM</ref>,<sp/><ref refid="log__print_8c_1aa89c31aa9846a82a69882197be14b988" kindref="member">UART0_TX_IO_MUX_FUNC_SEL</ref>);</highlight></codeline>
+<codeline lineno="152"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">break</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="153"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">case</highlight><highlight class="normal"><sp/>1:</highlight></codeline>
+<codeline lineno="154"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">default</highlight><highlight class="normal">:</highlight></codeline>
+<codeline lineno="155"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="IOMuxManager_8h_1a643dc58044dd6f4bde6c10a30cbb815d" kindref="member">IOMuxManager_PinConfigure</ref>(<ref refid="IOMuxManager_8h_1a19838c64afa01545df54204955ad3295" kindref="member">CSK_IOMUX_PAD_A</ref>,<sp/><ref refid="log__print_8c_1a4d9e1f6f18c9b999d66121d86cff2bf8" kindref="member">UART1_TX_PIN_NUM</ref>,<sp/><ref refid="log__print_8c_1a40e40cf634fd1a73265940ce4d227b5f" kindref="member">UART1_TX_IO_MUX_FUNC_SEL</ref>);</highlight></codeline>
+<codeline lineno="156"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">break</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="157"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="158"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="159"><highlight class="normal"></highlight></codeline>
+<codeline lineno="160"><highlight class="normal"></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="log__print_8c_1aefdf7d848ac1163047f6b27bd369a0c9" kindref="member">logInit</ref>(</highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>dbg,<sp/>uint32_t<sp/>baudrate)</highlight></codeline>
+<codeline lineno="161"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="162"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/>m,<sp/>n,<sp/>div,<sp/>uart_base,<sp/>cmn_reg;</highlight></codeline>
+<codeline lineno="163"><highlight class="normal"></highlight></codeline>
+<codeline lineno="164"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal">(<ref refid="log__print_8c_1afcf0ca201efb3af1ba2cd8a2dfb3154f" kindref="member">log_compute_div</ref>(dbg,<sp/>baudrate,<sp/>&amp;m,<sp/>&amp;n,<sp/>&amp;div)<sp/>&lt;<sp/>0)<sp/>{</highlight></codeline>
+<codeline lineno="165"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>-1;</highlight></codeline>
+<codeline lineno="166"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="167"><highlight class="normal"></highlight></codeline>
+<codeline lineno="168"><highlight class="normal"><sp/><sp/><sp/><sp/>__log_io_config(dbg);</highlight></codeline>
+<codeline lineno="169"><highlight class="normal"></highlight></codeline>
+<codeline lineno="170"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">switch</highlight><highlight class="normal"><sp/>(dbg){</highlight></codeline>
+<codeline lineno="171"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">case</highlight><highlight class="normal"><sp/>0:</highlight></codeline>
+<codeline lineno="172"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="log__print_8c_1a07b962260ddf2ee2c79d06e5517d340b" kindref="member">uart</ref><sp/>=<sp/>(<ref refid="structUART__RegDef" kindref="compound">UART_RegDef</ref><sp/>*)<ref refid="arcs__ap__base_8h_1a7a07348b4332ff6b88abf6092347deba" kindref="member">UART0_BASE</ref>;</highlight></codeline>
+<codeline lineno="173"><highlight class="normal"></highlight></codeline>
+<codeline lineno="174"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>__HAL_CRM_UART0_CLK_ENABLE();</highlight></codeline>
+<codeline lineno="175"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="group____CRM__UART0_1ga71dabffb00c11fc31cb4d70e4d45c33b" kindref="member">HAL_CRM_SetUart0ClkDiv</ref>(n,<sp/>m);</highlight></codeline>
+<codeline lineno="176"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">break</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="177"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">case</highlight><highlight class="normal"><sp/>1:</highlight></codeline>
+<codeline lineno="178"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">default</highlight><highlight class="normal">:</highlight></codeline>
+<codeline lineno="179"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="log__print_8c_1a07b962260ddf2ee2c79d06e5517d340b" kindref="member">uart</ref><sp/>=<sp/>(<ref refid="structUART__RegDef" kindref="compound">UART_RegDef</ref><sp/>*)<ref refid="arcs__ap__base_8h_1a383bf0c4670c3a7fa72df80f66331a46" kindref="member">UART1_BASE</ref>;</highlight></codeline>
+<codeline lineno="180"><highlight class="normal"></highlight></codeline>
+<codeline lineno="181"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>__HAL_CRM_UART1_CLK_ENABLE();</highlight></codeline>
+<codeline lineno="182"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="group____CRM__UART1_1ga7b894753c961e2445da19ec5269c6f4e" kindref="member">HAL_CRM_SetUart1ClkDiv</ref>(n,<sp/>m);</highlight></codeline>
+<codeline lineno="183"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">break</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="184"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="185"><highlight class="normal"></highlight></codeline>
+<codeline lineno="186"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="log__print_8c_1a07b962260ddf2ee2c79d06e5517d340b" kindref="member">uart</ref>-&gt;<ref refid="structUART__RegDef_1ad3eddf8f73cd04a2b8c16b11cc0ee75e" kindref="member">REG_IRQ_MASK</ref>.<ref refid="unionUART__REG__IRQ__MASK_1a5df038e236150045355d7fc238cc46d6" kindref="member">all</ref><sp/>=<sp/>0;</highlight></codeline>
+<codeline lineno="187"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="log__print_8c_1a07b962260ddf2ee2c79d06e5517d340b" kindref="member">uart</ref>-&gt;<ref refid="structUART__RegDef_1a02a4bfb884d5047d22ba138e25c71936" kindref="member">REG_CTRL</ref>.<ref refid="unionUART__REG__CTRL_1aae32b0d5cd7438d5c5e8b8791dc7bc3a" kindref="member">all</ref><sp/>=<sp/>0;</highlight></codeline>
+<codeline lineno="188"><highlight class="normal"></highlight></codeline>
+<codeline lineno="189"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal">(div<sp/>==<sp/>16)<sp/>{</highlight></codeline>
+<codeline lineno="190"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="log__print_8c_1a07b962260ddf2ee2c79d06e5517d340b" kindref="member">uart</ref>-&gt;<ref refid="structUART__RegDef_1a02a4bfb884d5047d22ba138e25c71936" kindref="member">REG_CTRL</ref>.<ref refid="unionUART__REG__CTRL_1a6d5076f22cb95d81f61483e734c654d4" kindref="member">bit</ref>.<ref refid="structUART__REG__CTRL__BITS_1ad87138d8576c8ded43d8d02954806483" kindref="member">DIVISOR_MODE</ref><sp/>=<sp/>1;<sp/><sp/></highlight><highlight class="comment">//0:<sp/>sclk/4;<sp/>1:<sp/>sclk/16</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="191"><highlight class="normal"><sp/><sp/><sp/><sp/>}<sp/></highlight><highlight class="keywordflow">else</highlight><highlight class="normal"><sp/>{</highlight></codeline>
+<codeline lineno="192"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="log__print_8c_1a07b962260ddf2ee2c79d06e5517d340b" kindref="member">uart</ref>-&gt;<ref refid="structUART__RegDef_1a02a4bfb884d5047d22ba138e25c71936" kindref="member">REG_CTRL</ref>.<ref refid="unionUART__REG__CTRL_1a6d5076f22cb95d81f61483e734c654d4" kindref="member">bit</ref>.<ref refid="structUART__REG__CTRL__BITS_1ad87138d8576c8ded43d8d02954806483" kindref="member">DIVISOR_MODE</ref><sp/>=<sp/>0;</highlight></codeline>
+<codeline lineno="193"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="194"><highlight class="normal"></highlight></codeline>
+<codeline lineno="195"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="log__print_8c_1a07b962260ddf2ee2c79d06e5517d340b" kindref="member">uart</ref>-&gt;<ref refid="structUART__RegDef_1a775c5bf765a9ee951c8e1e7aba9e4d80" kindref="member">REG_CMD_SET</ref>.<ref refid="unionUART__REG__CMD__SET_1a4d85f432453a09ca915c987fdfc589d1" kindref="member">bit</ref>.<ref refid="structUART__REG__CMD__SET__BITS_1aa275eafe2d0e44075859fd939f5d8ad9" kindref="member">TX_FIFO_RESET</ref><sp/>=<sp/>1;<sp/></highlight><highlight class="comment">//reset<sp/>tx<sp/>fifo</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="196"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="log__print_8c_1a07b962260ddf2ee2c79d06e5517d340b" kindref="member">uart</ref>-&gt;<ref refid="structUART__RegDef_1a775c5bf765a9ee951c8e1e7aba9e4d80" kindref="member">REG_CMD_SET</ref>.<ref refid="unionUART__REG__CMD__SET_1a4d85f432453a09ca915c987fdfc589d1" kindref="member">bit</ref>.<ref refid="structUART__REG__CMD__SET__BITS_1a8d320926d22579d2bd2bfe3a543efa67" kindref="member">RX_FIFO_RESET</ref><sp/>=<sp/>1;<sp/></highlight><highlight class="comment">//reset<sp/>rx<sp/>fifo</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="197"><highlight class="normal"></highlight></codeline>
+<codeline lineno="198"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="log__print_8c_1a07b962260ddf2ee2c79d06e5517d340b" kindref="member">uart</ref>-&gt;<ref refid="structUART__RegDef_1a02a4bfb884d5047d22ba138e25c71936" kindref="member">REG_CTRL</ref>.<ref refid="unionUART__REG__CTRL_1a6d5076f22cb95d81f61483e734c654d4" kindref="member">bit</ref>.<ref refid="structUART__REG__CTRL__BITS_1a6e0404bd279b11385ea4e3f9603518ef" kindref="member">DATA_BITS</ref><sp/>=<sp/>1;<sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>8bits</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="199"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="log__print_8c_1a07b962260ddf2ee2c79d06e5517d340b" kindref="member">uart</ref>-&gt;<ref refid="structUART__RegDef_1a02a4bfb884d5047d22ba138e25c71936" kindref="member">REG_CTRL</ref>.<ref refid="unionUART__REG__CTRL_1a6d5076f22cb95d81f61483e734c654d4" kindref="member">bit</ref>.<ref refid="structUART__REG__CTRL__BITS_1a4772ad515655e1ead43e27d88bf04bae" kindref="member">ENABLE</ref><sp/>=<sp/>1;<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>enable<sp/>uart</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="200"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="log__print_8c_1a07b962260ddf2ee2c79d06e5517d340b" kindref="member">uart</ref>-&gt;<ref refid="structUART__RegDef_1a733aee159ed583a58af6bca6bfe5ba31" kindref="member">REG_STATUS</ref>.<ref refid="unionUART__REG__STATUS_1adeb64c1018c75799c53cc0b6d0adc997" kindref="member">all</ref><sp/>=<sp/>1;<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>clear<sp/>line<sp/>error<sp/>bits</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="201"><highlight class="normal"></highlight></codeline>
+<codeline lineno="202"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="tinyprintf_8c_1ab19aa4cd2aa9057becfe5a3edb451e1d" kindref="member">init_printf</ref>(<ref refid="ic__message_8c_1a070d2ce7b6bb7e5c05602aa8c308d0c4" kindref="member">NULL</ref>,<sp/><ref refid="lisa__log_8c_1a97a8477ce96255b4cb252bba7922bf20" kindref="member">log_write</ref>);</highlight></codeline>
+<codeline lineno="203"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>0;</highlight></codeline>
+<codeline lineno="204"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="205"><highlight class="normal"></highlight></codeline>
+<codeline lineno="206"><highlight class="normal">__attribute__((weak))<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="lisa__log_8c_1a43a50f41e86933f8add4fcb43baed837" kindref="member">log_flush</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">){</highlight></codeline>
+<codeline lineno="207"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">while</highlight><highlight class="normal">(<ref refid="log__print_8c_1a077adc32075ceac2876567b68ccfea44" kindref="member">UART_TX_FIFO_DEPTH</ref><sp/>-<sp/><ref refid="log__print_8c_1a07b962260ddf2ee2c79d06e5517d340b" kindref="member">uart</ref>-&gt;<ref refid="structUART__RegDef_1a733aee159ed583a58af6bca6bfe5ba31" kindref="member">REG_STATUS</ref>.<ref refid="unionUART__REG__STATUS_1aca0196704441fb6f5105def6165d8ba2" kindref="member">bit</ref>.<ref refid="structUART__REG__STATUS__BITS_1a8dd26b05b48248d736f64d13bc361a88" kindref="member">TX_FIFO_SPACE</ref>);</highlight></codeline>
+<codeline lineno="208"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="209"><highlight class="normal"></highlight></codeline>
+<codeline lineno="210"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/>uint8_t<sp/><ref refid="log__print_8c_1a99ca14999bf50cd85d0be794708e7646" kindref="member">logd_close_flag</ref>=0;</highlight></codeline>
+<codeline lineno="211"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="log__print_8c_1a34b1c3490d2a1721d66516fe70349714" kindref="member">logDbg_enable_set</ref>(uint8_t<sp/>logD_on_off)</highlight></codeline>
+<codeline lineno="212"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="213"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="log__print_8c_1a99ca14999bf50cd85d0be794708e7646" kindref="member">logd_close_flag</ref><sp/>=<sp/>logD_on_off;</highlight></codeline>
+<codeline lineno="214"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="215"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="216"><highlight class="normal"></highlight></codeline>
+<codeline lineno="217"><highlight class="normal">__attribute__((weak))<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="log__print_8h_1aeedee59e66f71d53927a01ac75a470e0" kindref="member">logDbg</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal">*<sp/>format,<sp/>...)</highlight></codeline>
+<codeline lineno="218"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="219"><highlight class="normal"><sp/><sp/><sp/><sp/>va_list<sp/>args;</highlight></codeline>
+<codeline lineno="220"><highlight class="normal"><sp/><sp/><sp/><sp/>va_start(args,<sp/>format);</highlight></codeline>
+<codeline lineno="221"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(log_print_hook)<sp/>{</highlight></codeline>
+<codeline lineno="222"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>log_print_hook(format,<sp/>args);</highlight></codeline>
+<codeline lineno="223"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="224"><highlight class="normal"><sp/><sp/><sp/><sp/>va_end(args);</highlight></codeline>
+<codeline lineno="225"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="226"><highlight class="normal"></highlight></codeline>
+<codeline lineno="227"><highlight class="normal"></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="log__print_8c_1ac21a2a17848b78dd1136eafebc72b3ca" kindref="member">log_print_hook_set</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>(*hook)(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal"><sp/>*,<sp/>va_list))</highlight></codeline>
+<codeline lineno="228"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="229"><highlight class="normal"><sp/><sp/><sp/><sp/>log_print_hook<sp/>=<sp/>hook;</highlight></codeline>
+<codeline lineno="230"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>0;</highlight></codeline>
+<codeline lineno="231"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="232"><highlight class="normal"></highlight></codeline>
+<codeline lineno="233"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="log__print_8c_1a48f4c041e1eeae34fb1bb87471fd60e5" kindref="member">log_print_level_set</ref>(uint32_t<sp/>level)</highlight></codeline>
+<codeline lineno="234"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="235"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="log__print_8h_1aa3e7d5067853d55bea7f1fd1d166678f" kindref="member">cloglvl</ref><sp/>=<sp/>level;</highlight></codeline>
+<codeline lineno="236"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="237"><highlight class="normal"></highlight></codeline>
+<codeline lineno="238"><highlight class="normal">uint32_t<sp/><ref refid="log__print_8c_1a8281c88fd4ed8a3b5c376373b2fb24ac" kindref="member">log_print_level_get</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">)</highlight></codeline>
+<codeline lineno="239"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="240"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="log__print_8h_1aa3e7d5067853d55bea7f1fd1d166678f" kindref="member">cloglvl</ref>;</highlight></codeline>
+<codeline lineno="241"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="242"><highlight class="normal"></highlight></codeline>
+<codeline lineno="243"><highlight class="normal"></highlight></codeline>
+    </programlisting>
+    <location file="arcs-base/hal/chip/arcs/driver/debug/log_print.c"/>
+  </compounddef>
+</doxygen>

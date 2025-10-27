@@ -1,0 +1,7 @@
+var structGP__DMAC__REG__DMA__ZOOM__CTRL__CH9__BITS =
+[
+    [ "CFG_ZOOM_OUT_STCOL_CH9", "structGP__DMAC__REG__DMA__ZOOM__CTRL__CH9__BITS.html#af4e022ea3a5ac0f3c39a10909ebee799", null ],
+    [ "CFG_ZOOM_OUT_STLINE_CH9", "structGP__DMAC__REG__DMA__ZOOM__CTRL__CH9__BITS.html#a766a995694344a0f3618b470dd463e9a", null ],
+    [ "RESV_13_15", "structGP__DMAC__REG__DMA__ZOOM__CTRL__CH9__BITS.html#a83ebf9d96e6756f8f5fb463418503b02", null ],
+    [ "RESV_29_31", "structGP__DMAC__REG__DMA__ZOOM__CTRL__CH9__BITS.html#a28b861611204c1a7c2781c1942945448", null ]
+];

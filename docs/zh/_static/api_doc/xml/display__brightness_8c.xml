@@ -1,0 +1,313 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="display__brightness_8c" kind="file" language="C++">
+    <compoundname>display_brightness.c</compoundname>
+    <includes refid="Driver__GPIO_8h" local="yes">Driver_GPIO.h</includes>
+    <includes refid="Driver__GPT__PWM_8h" local="yes">Driver_GPT_PWM.h</includes>
+    <includes refid="IOMuxManager_8h" local="yes">IOMuxManager.h</includes>
+    <includes refid="lisa__display_8h" local="yes">lisa_display.h</includes>
+    <includes refid="lisa__log_8h" local="yes">lisa_log.h</includes>
+    <incdepgraph>
+      <node id="3">
+        <label>Driver_Common.h</label>
+        <link refid="Driver__Common_8h"/>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>Driver_GPIO.h</label>
+        <link refid="Driver__GPIO_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="8">
+        <label>Driver_GPT_Common.h</label>
+        <link refid="Driver__GPT__Common_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="7">
+        <label>Driver_GPT_PWM.h</label>
+        <link refid="Driver__GPT__PWM_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+      </node>
+      <node id="9">
+        <label>IOMuxManager.h</label>
+        <link refid="IOMuxManager_8h"/>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="13">
+        <label>log_print.h</label>
+        <link refid="log__print_8h"/>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="14" relation="include">
+        </childnode>
+      </node>
+      <node id="1">
+        <label>components/display/common/display_brightness.c</label>
+        <link refid="display__brightness_8c"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="9" relation="include">
+        </childnode>
+        <childnode refid="10" relation="include">
+        </childnode>
+        <childnode refid="12" relation="include">
+        </childnode>
+      </node>
+      <node id="10">
+        <label>lisa_display.h</label>
+        <link refid="lisa__display_8h"/>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="11" relation="include">
+        </childnode>
+      </node>
+      <node id="12">
+        <label>lisa_log.h</label>
+        <link refid="lisa__log_8h"/>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="13" relation="include">
+        </childnode>
+        <childnode refid="15" relation="include">
+        </childnode>
+        <childnode refid="16" relation="include">
+        </childnode>
+      </node>
+      <node id="16">
+        <label>assert.h</label>
+      </node>
+      <node id="14">
+        <label>stdarg.h</label>
+      </node>
+      <node id="6">
+        <label>stdbool.h</label>
+      </node>
+      <node id="4">
+        <label>stddef.h</label>
+      </node>
+      <node id="5">
+        <label>stdint.h</label>
+      </node>
+      <node id="11">
+        <label>stdlib.h</label>
+      </node>
+      <node id="15">
+        <label>syslog.h</label>
+      </node>
+    </incdepgraph>
+    <sectiondef kind="var">
+      <memberdef kind="variable" id="display__brightness_8c_1a98d9c06313a02558a1a4ab6188c801a0" prot="public" static="no" mutable="no">
+        <type>uint8_t</type>
+        <definition>uint8_t disp_brightness_channel</definition>
+        <argsstring></argsstring>
+        <name>disp_brightness_channel</name>
+        <initializer>= 0</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="components/display/common/display_brightness.c" line="20" column="9" bodyfile="components/display/common/display_brightness.c" bodystart="20" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="display__brightness_8c_1a8229bbc0f47ac2652c099106218b8995" prot="public" static="no" mutable="no">
+        <type>uint8_t</type>
+        <definition>uint8_t brightness_freq</definition>
+        <argsstring></argsstring>
+        <name>brightness_freq</name>
+        <initializer>= 0</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="components/display/common/display_brightness.c" line="21" column="9" bodyfile="components/display/common/display_brightness.c" bodystart="21" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="display__brightness_8c_1a57874bdefb7836596c290afd6e322ef0" prot="public" static="no" mutable="no">
+        <type>void *</type>
+        <definition>void* backlight_dev</definition>
+        <argsstring></argsstring>
+        <name>backlight_dev</name>
+        <initializer>= <ref refid="ic__message_8c_1a070d2ce7b6bb7e5c05602aa8c308d0c4" kindref="member">NULL</ref></initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="components/display/common/display_brightness.c" line="23" column="6" bodyfile="components/display/common/display_brightness.c" bodystart="23" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="func">
+      <memberdef kind="function" id="display__brightness_8c_1a344f3b423a5bf66b4bdb542e3f841417" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void disp_comm_brightness_init</definition>
+        <argsstring>(struct blacklight_config *config)</argsstring>
+        <name>disp_comm_brightness_init</name>
+        <param>
+          <type>struct <ref refid="structblacklight__config" kindref="compound">blacklight_config</ref> *</type>
+          <declname>config</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="components/display/common/display_brightness.c" line="25" column="6" bodyfile="components/display/common/display_brightness.c" bodystart="25" bodyend="45"/>
+      </memberdef>
+      <memberdef kind="function" id="display__brightness_8c_1a171938c16aaf548956b1a70f6704b1b2" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void disp_comm_brightness_set</definition>
+        <argsstring>(uint8_t value)</argsstring>
+        <name>disp_comm_brightness_set</name>
+        <param>
+          <type>uint8_t</type>
+          <declname>value</declname>
+        </param>
+        <briefdescription>
+<para>Set display brightness. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>value</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Brightness value (0-100) </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="components/display/common/display_brightness.c" line="47" column="6" bodyfile="components/display/common/display_brightness.c" bodystart="47" bodyend="102"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="preprocessor">#include<sp/>&quot;<ref refid="Driver__GPIO_8h" kindref="compound">Driver_GPIO.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="2"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="Driver__GPT__PWM_8h" kindref="compound">Driver_GPT_PWM.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="3"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="IOMuxManager_8h" kindref="compound">IOMuxManager.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="4"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="lisa__display_8h" kindref="compound">lisa_display.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="5"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="lisa__log_8h" kindref="compound">lisa_log.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="6"><highlight class="normal"></highlight></codeline>
+<codeline lineno="7"><highlight class="normal"></highlight></codeline>
+<codeline lineno="8"><highlight class="normal"></highlight><highlight class="preprocessor">#if<sp/>CONFIG_LISA_DISPLAY_BRIGHTNESS_TYPE_WIRE_DIMMING</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="9"><highlight class="normal"></highlight></codeline>
+<codeline lineno="10"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>DISPLAY_BRIGHTNESS_STEPS<sp/>16</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="11"><highlight class="normal"></highlight></codeline>
+<codeline lineno="12"><highlight class="normal"></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal">display_brightness_ctx<sp/>{</highlight></codeline>
+<codeline lineno="13"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>uint8_t<sp/>level;</highlight></codeline>
+<codeline lineno="14"><highlight class="normal"><sp/><sp/><sp/><sp/>uint8_t<sp/>steps;</highlight></codeline>
+<codeline lineno="15"><highlight class="normal"><sp/><sp/><sp/><sp/>uint8_t<sp/>pin;</highlight></codeline>
+<codeline lineno="16"><highlight class="normal">};</highlight></codeline>
+<codeline lineno="17"><highlight class="normal"></highlight></codeline>
+<codeline lineno="18"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal">display_brightness_ctx<sp/>g_display_brightness_ctx;</highlight></codeline>
+<codeline lineno="19"><highlight class="normal"></highlight><highlight class="preprocessor">#else</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="20"><highlight class="normal">uint8_t<sp/><ref refid="display__brightness_8c_1a98d9c06313a02558a1a4ab6188c801a0" kindref="member">disp_brightness_channel</ref><sp/>=<sp/>0;</highlight></codeline>
+<codeline lineno="21"><highlight class="normal">uint8_t<sp/><ref refid="display__brightness_8c_1a8229bbc0f47ac2652c099106218b8995" kindref="member">brightness_freq</ref><sp/>=<sp/>0;</highlight></codeline>
+<codeline lineno="22"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="23"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*<ref refid="display__brightness_8c_1a57874bdefb7836596c290afd6e322ef0" kindref="member">backlight_dev</ref><sp/>=<sp/><ref refid="ic__message_8c_1a070d2ce7b6bb7e5c05602aa8c308d0c4" kindref="member">NULL</ref>;</highlight></codeline>
+<codeline lineno="24"><highlight class="normal"></highlight></codeline>
+<codeline lineno="25"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="display__brightness_8c_1a344f3b423a5bf66b4bdb542e3f841417" kindref="member">disp_comm_brightness_init</ref>(</highlight><highlight class="keyword">struct</highlight><highlight class="normal"><sp/><ref refid="structblacklight__config" kindref="compound">blacklight_config</ref><sp/>*config)</highlight></codeline>
+<codeline lineno="26"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="27"><highlight class="normal"></highlight><highlight class="preprocessor">#ifdef<sp/>CONFIG_LISA_DISPLAY_BRIGHTNESS_TYPE_PWM</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="28"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="display__brightness_8c_1a57874bdefb7836596c290afd6e322ef0" kindref="member">backlight_dev</ref><sp/>=<sp/>config-&gt;<ref refid="structblacklight__config_1a6484597fd4a0aff7bd459cc0eab9e772" kindref="member">dev</ref>;</highlight></codeline>
+<codeline lineno="29"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="display__brightness_8c_1a8229bbc0f47ac2652c099106218b8995" kindref="member">brightness_freq</ref><sp/>=<sp/>config-&gt;<ref refid="structblacklight__config_1adaf2e05c256929d1cb1c8d02d4735ced" kindref="member">freq</ref>;</highlight></codeline>
+<codeline lineno="30"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="display__brightness_8c_1a98d9c06313a02558a1a4ab6188c801a0" kindref="member">disp_brightness_channel</ref><sp/>=<sp/>config-&gt;<ref refid="structblacklight__config_1ac707669e4308c5908146d2b96c30479f" kindref="member">channel</ref>;</highlight></codeline>
+<codeline lineno="31"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="IOMuxManager_8h_1a643dc58044dd6f4bde6c10a30cbb815d" kindref="member">IOMuxManager_PinConfigure</ref>(config-&gt;<ref refid="structblacklight__config_1ad927fa7a5380a50710b299649c83cbcd" kindref="member">pin</ref>.<ref refid="structpin__info__t_1a75527a8def9660e0f9533b50ac10612c" kindref="member">pad</ref>,<sp/>config-&gt;<ref refid="structblacklight__config_1ad927fa7a5380a50710b299649c83cbcd" kindref="member">pin</ref>.<ref refid="structpin__info__t_1ac08513b798848f4caa111f55d06a5614" kindref="member">pin</ref>,<sp/>config-&gt;<ref refid="structblacklight__config_1ad927fa7a5380a50710b299649c83cbcd" kindref="member">pin</ref>.<ref refid="structpin__info__t_1a814f2c323f42231a0fdb0de9ea7275c0" kindref="member">func</ref>);</highlight></codeline>
+<codeline lineno="32"><highlight class="normal"></highlight></codeline>
+<codeline lineno="33"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="group__PWM__Exported__Functions__Group1_1gad0c5aaeb9427c1b8fd9fad622f8218ae" kindref="member">HAL_GPT_PWMInitialize</ref>(config-&gt;<ref refid="structblacklight__config_1a6484597fd4a0aff7bd459cc0eab9e772" kindref="member">dev</ref>,<sp/><ref refid="ic__message_8c_1a070d2ce7b6bb7e5c05602aa8c308d0c4" kindref="member">NULL</ref>);</highlight></codeline>
+<codeline lineno="34"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="group__PWM__Exported__Functions__Group1_1ga3f648e733c10e4cb753c81d77638b0f0" kindref="member">HAL_GPT_PWMPowerControl</ref>(config-&gt;<ref refid="structblacklight__config_1a6484597fd4a0aff7bd459cc0eab9e772" kindref="member">dev</ref>,<sp/><ref refid="Driver__Common_8h_1a9c9af9a8976cd15fdb602b03dc10b5bd" kindref="member">CSK_POWER_FULL</ref>);</highlight></codeline>
+<codeline lineno="35"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="group__PWM__Exported__Functions__Group1_1ga2bd04bb9735a5001af2556040dc8251d" kindref="member">HAL_GPT_PWMControl</ref>(config-&gt;<ref refid="structblacklight__config_1a6484597fd4a0aff7bd459cc0eab9e772" kindref="member">dev</ref>,<sp/><ref refid="group__PWM__Exported__Constants_1gaaea9fbacbec20bf2dfef4a827c37c5ea" kindref="member">CSK_GPT_PWM_MODE</ref><sp/>|<sp/><ref refid="group__PWM__Exported__Constants_1ga2410231f913e7b952c562f81226db3af" kindref="member">CSK_GPT_PWM_CLKSRC_PCLK</ref><sp/>|<sp/><ref refid="group__PWM__Exported__Constants_1gad8193460b8298a0bbf130699b3ae33d9" kindref="member">CSK_GPT_PWM_OUTMODE_EDGE_ALIGNED</ref><sp/>|<sp/><ref refid="group__PWM__Exported__Constants_1ga4ca0b292e758d075dcbf9a6179a5ac9e" kindref="member">CSK_GPT_PWM_OUTPOLARITY_LOW</ref><sp/>|</highlight></codeline>
+<codeline lineno="36"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="group__PWM__Exported__Constants_1ga6b4805d32a8913b302e47002d6340f4e" kindref="member">CSK_GPT_PWM_CLKDIV_16</ref><sp/>|<sp/><ref refid="group__PWM__Exported__Constants_1ga74c625643e6870e5af285f88fd5d4dc9" kindref="member">CSK_GPT_PWM_OPERATION_MODE_PWM</ref>,<sp/><ref refid="display__brightness_8c_1a98d9c06313a02558a1a4ab6188c801a0" kindref="member">disp_brightness_channel</ref>);</highlight></codeline>
+<codeline lineno="37"><highlight class="normal"></highlight><highlight class="preprocessor">#elif<sp/>CONFIG_LISA_DISPLAY_BRIGHTNESS_TYPE_WIRE_DIMMING</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="38"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="display__brightness_8c_1a57874bdefb7836596c290afd6e322ef0" kindref="member">backlight_dev</ref><sp/>=<sp/>config-&gt;<ref refid="structblacklight__config_1ad927fa7a5380a50710b299649c83cbcd" kindref="member">pin</ref>.<ref refid="structpin__info__t_1a75527a8def9660e0f9533b50ac10612c" kindref="member">pad</ref><sp/>==<sp/><ref refid="IOMuxManager_8h_1a19838c64afa01545df54204955ad3295" kindref="member">CSK_IOMUX_PAD_A</ref><sp/>?<sp/><ref refid="Driver__GPIO_8h_1a892497a287ed707636ea2269712d0aae" kindref="member">GPIOA</ref>()<sp/>:<sp/><ref refid="Driver__GPIO_8h_1a2804330820beee1602b123e07de087b8" kindref="member">GPIOB</ref>();</highlight></codeline>
+<codeline lineno="39"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="IOMuxManager_8h_1a643dc58044dd6f4bde6c10a30cbb815d" kindref="member">IOMuxManager_PinConfigure</ref>(config-&gt;<ref refid="structblacklight__config_1ad927fa7a5380a50710b299649c83cbcd" kindref="member">pin</ref>.<ref refid="structpin__info__t_1a75527a8def9660e0f9533b50ac10612c" kindref="member">pad</ref>,<sp/>config-&gt;<ref refid="structblacklight__config_1ad927fa7a5380a50710b299649c83cbcd" kindref="member">pin</ref>.<ref refid="structpin__info__t_1ac08513b798848f4caa111f55d06a5614" kindref="member">pin</ref>,<sp/>config-&gt;<ref refid="structblacklight__config_1ad927fa7a5380a50710b299649c83cbcd" kindref="member">pin</ref>.<ref refid="structpin__info__t_1a814f2c323f42231a0fdb0de9ea7275c0" kindref="member">func</ref>);</highlight></codeline>
+<codeline lineno="40"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__GPIO_8h_1a2a90bbba2f7786331e427ef91132e72f" kindref="member">GPIO_SetDir</ref>(<ref refid="display__brightness_8c_1a57874bdefb7836596c290afd6e322ef0" kindref="member">backlight_dev</ref>,<sp/>(1UL<sp/>&lt;&lt;<sp/>config-&gt;<ref refid="structblacklight__config_1ad927fa7a5380a50710b299649c83cbcd" kindref="member">pin</ref>.<ref refid="structpin__info__t_1ac08513b798848f4caa111f55d06a5614" kindref="member">pin</ref>),<sp/><ref refid="Driver__GPIO_8h_1a65f43ba7c777151219223780bf557bea" kindref="member">CSK_GPIO_DIR_OUTPUT</ref>);</highlight></codeline>
+<codeline lineno="41"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__GPIO_8h_1a66553130fd71127313b16326df6e5738" kindref="member">GPIO_PinWrite</ref>(<ref refid="display__brightness_8c_1a57874bdefb7836596c290afd6e322ef0" kindref="member">backlight_dev</ref>,<sp/>(1UL<sp/>&lt;&lt;<sp/>config-&gt;<ref refid="structblacklight__config_1ad927fa7a5380a50710b299649c83cbcd" kindref="member">pin</ref>.<ref refid="structpin__info__t_1ac08513b798848f4caa111f55d06a5614" kindref="member">pin</ref>),<sp/>0);</highlight></codeline>
+<codeline lineno="42"><highlight class="normal"><sp/><sp/><sp/><sp/>g_display_brightness_ctx.steps<sp/>=<sp/>DISPLAY_BRIGHTNESS_STEPS;</highlight></codeline>
+<codeline lineno="43"><highlight class="normal"><sp/><sp/><sp/><sp/>g_display_brightness_ctx.pin<sp/>=<sp/>config-&gt;<ref refid="structblacklight__config_1ad927fa7a5380a50710b299649c83cbcd" kindref="member">pin</ref>.<ref refid="structpin__info__t_1ac08513b798848f4caa111f55d06a5614" kindref="member">pin</ref>;</highlight></codeline>
+<codeline lineno="44"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="45"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="46"><highlight class="normal"></highlight></codeline>
+<codeline lineno="47"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="display__brightness_8c_1a171938c16aaf548956b1a70f6704b1b2" kindref="member">disp_comm_brightness_set</ref>(uint8_t<sp/>value)</highlight></codeline>
+<codeline lineno="48"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="49"><highlight class="normal"></highlight><highlight class="preprocessor">#ifdef<sp/>CONFIG_LISA_DISPLAY_BRIGHTNESS_TYPE_PWM</highlight></codeline>
+<codeline lineno="53"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal">(value<sp/>==<sp/>0){</highlight></codeline>
+<codeline lineno="54"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="group__PWM__Exported__Functions__Group2_1ga245460ea341e3d2c11fb1ec5e989c284" kindref="member">HAL_GPT_DisablePWM</ref>(<ref refid="display__brightness_8c_1a57874bdefb7836596c290afd6e322ef0" kindref="member">backlight_dev</ref>,<sp/><ref refid="display__brightness_8c_1a98d9c06313a02558a1a4ab6188c801a0" kindref="member">disp_brightness_channel</ref>);</highlight></codeline>
+<codeline lineno="55"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="56"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight><highlight class="keywordflow">else</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal">(value<sp/>&gt;=<sp/>100){</highlight></codeline>
+<codeline lineno="57"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>value<sp/>=<sp/>99;</highlight></codeline>
+<codeline lineno="58"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="59"><highlight class="normal"></highlight></codeline>
+<codeline lineno="60"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="group__PWM__Exported__Functions__Group2_1ga514d2e7945675b7557c17bc4ea5a45cf" kindref="member">HAL_GPT_SetPWMFreqDuty</ref>(<ref refid="display__brightness_8c_1a57874bdefb7836596c290afd6e322ef0" kindref="member">backlight_dev</ref>,<sp/><ref refid="display__brightness_8c_1a98d9c06313a02558a1a4ab6188c801a0" kindref="member">disp_brightness_channel</ref>,<sp/><ref refid="display__brightness_8c_1a8229bbc0f47ac2652c099106218b8995" kindref="member">brightness_freq</ref>,<sp/>value);</highlight></codeline>
+<codeline lineno="61"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="group__PWM__Exported__Functions__Group2_1ga4af128b2d28fde02a1d76ac5abef2d8c" kindref="member">HAL_GPT_EnablePWM</ref>(<ref refid="display__brightness_8c_1a57874bdefb7836596c290afd6e322ef0" kindref="member">backlight_dev</ref>,<sp/><ref refid="display__brightness_8c_1a98d9c06313a02558a1a4ab6188c801a0" kindref="member">disp_brightness_channel</ref>);</highlight></codeline>
+<codeline lineno="62"><highlight class="normal"></highlight><highlight class="preprocessor">#elif<sp/>CONFIG_LISA_DISPLAY_BRIGHTNESS_TYPE_WIRE_DIMMING</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="63"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal">(value<sp/>&gt;<sp/>100){</highlight></codeline>
+<codeline lineno="64"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>value<sp/>=<sp/>100;<sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="65"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="66"><highlight class="normal"></highlight></codeline>
+<codeline lineno="67"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>level<sp/>=<sp/>value<sp/>*<sp/>g_display_brightness_ctx.steps<sp/>/<sp/>100;</highlight></codeline>
+<codeline lineno="68"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(level<sp/>==<sp/>g_display_brightness_ctx.level)<sp/>{</highlight></codeline>
+<codeline lineno="69"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="70"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="71"><highlight class="normal"></highlight></codeline>
+<codeline lineno="72"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lisa__log_8h_1a92abf411d2087c8985085d430336626c" kindref="member">LOGI</ref>(</highlight><highlight class="stringliteral">&quot;brightness<sp/>set<sp/>to<sp/>%d&quot;</highlight><highlight class="normal">,<sp/>level);</highlight></codeline>
+<codeline lineno="73"><highlight class="normal"></highlight></codeline>
+<codeline lineno="74"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal">(level<sp/>==<sp/>0){</highlight></codeline>
+<codeline lineno="75"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>shut<sp/>down</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="76"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="Driver__GPIO_8h_1a66553130fd71127313b16326df6e5738" kindref="member">GPIO_PinWrite</ref>(<ref refid="display__brightness_8c_1a57874bdefb7836596c290afd6e322ef0" kindref="member">backlight_dev</ref>,<sp/>(1UL<sp/>&lt;&lt;<sp/>g_display_brightness_ctx.pin),<sp/>0);</highlight></codeline>
+<codeline lineno="77"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="systick_8h_1afe29dbe3fd4f039b3bbbdb02a4d42c2a" kindref="member">SysTick_Delay_Ms</ref>(3);</highlight></codeline>
+<codeline lineno="78"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight><highlight class="keywordflow">else</highlight><highlight class="normal">{</highlight></codeline>
+<codeline lineno="79"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>如果是shut<sp/>down状态，需要先打开</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="80"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal">(g_display_brightness_ctx.level<sp/>==<sp/>0){</highlight></codeline>
+<codeline lineno="81"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>g_display_brightness_ctx.level<sp/>=<sp/>g_display_brightness_ctx.steps;</highlight></codeline>
+<codeline lineno="82"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="Driver__GPIO_8h_1a66553130fd71127313b16326df6e5738" kindref="member">GPIO_PinWrite</ref>(<ref refid="display__brightness_8c_1a57874bdefb7836596c290afd6e322ef0" kindref="member">backlight_dev</ref>,<sp/>(1UL<sp/>&lt;&lt;<sp/>g_display_brightness_ctx.pin),<sp/>1);</highlight></codeline>
+<codeline lineno="83"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="systick_8h_1a5cb96ef5ba7d3102c68417d0f33f0338" kindref="member">SysTick_Delay_Us</ref>(30);</highlight></codeline>
+<codeline lineno="84"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="85"><highlight class="normal"></highlight></codeline>
+<codeline lineno="86"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>pulses_start<sp/>=<sp/>g_display_brightness_ctx.steps<sp/>-<sp/>g_display_brightness_ctx.level;</highlight></codeline>
+<codeline lineno="87"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>pulses_end<sp/>=<sp/>g_display_brightness_ctx.steps<sp/>-<sp/>level;</highlight></codeline>
+<codeline lineno="88"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>pulses<sp/>=<sp/>(g_display_brightness_ctx.steps<sp/>+<sp/>pulses_end<sp/>-<sp/>pulses_start)<sp/>%<sp/>g_display_brightness_ctx.steps;</highlight></codeline>
+<codeline lineno="89"><highlight class="normal"></highlight></codeline>
+<codeline lineno="90"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">for</highlight><highlight class="normal"><sp/>(</highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>i<sp/>=<sp/>0;<sp/>i<sp/>&lt;<sp/>pulses;<sp/>i++)<sp/>{</highlight></codeline>
+<codeline lineno="91"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="Driver__GPIO_8h_1a66553130fd71127313b16326df6e5738" kindref="member">GPIO_PinWrite</ref>(<ref refid="display__brightness_8c_1a57874bdefb7836596c290afd6e322ef0" kindref="member">backlight_dev</ref>,<sp/>(1UL<sp/>&lt;&lt;<sp/>g_display_brightness_ctx.pin),<sp/>0);</highlight></codeline>
+<codeline lineno="92"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="systick_8h_1a5cb96ef5ba7d3102c68417d0f33f0338" kindref="member">SysTick_Delay_Us</ref>(1);</highlight></codeline>
+<codeline lineno="93"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="Driver__GPIO_8h_1a66553130fd71127313b16326df6e5738" kindref="member">GPIO_PinWrite</ref>(<ref refid="display__brightness_8c_1a57874bdefb7836596c290afd6e322ef0" kindref="member">backlight_dev</ref>,<sp/>(1UL<sp/>&lt;&lt;<sp/>g_display_brightness_ctx.pin),<sp/>1);</highlight></codeline>
+<codeline lineno="94"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="systick_8h_1a5cb96ef5ba7d3102c68417d0f33f0338" kindref="member">SysTick_Delay_Us</ref>(1);</highlight></codeline>
+<codeline lineno="95"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="96"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="97"><highlight class="normal"></highlight></codeline>
+<codeline lineno="98"><highlight class="normal"><sp/><sp/><sp/><sp/>g_display_brightness_ctx.level<sp/>=<sp/>level;</highlight></codeline>
+<codeline lineno="99"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="100"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="101"><highlight class="normal"></highlight></codeline>
+<codeline lineno="102"><highlight class="normal">}</highlight></codeline>
+    </programlisting>
+    <location file="components/display/common/display_brightness.c"/>
+  </compounddef>
+</doxygen>

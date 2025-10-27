@@ -1,0 +1,26 @@
+var structAPC__REG__APC__I2S0__CFG0__BITS =
+[
+    [ "I2S0_BCK_FORCE_ON", "structAPC__REG__APC__I2S0__CFG0__BITS.html#ab915c7fa776956b177766e9afc114a32", null ],
+    [ "I2S0_BCK_LRCK", "structAPC__REG__APC__I2S0__CFG0__BITS.html#a4d66118b25d153563866e37e64f1671b", null ],
+    [ "I2S0_BCK_POL", "structAPC__REG__APC__I2S0__CFG0__BITS.html#a394b130f951ed46330d55414aa5ed216", null ],
+    [ "I2S0_BCKOUT_GATE", "structAPC__REG__APC__I2S0__CFG0__BITS.html#adb9d8e572f6529ad589932da73ce9baa", null ],
+    [ "I2S0_BYPASS_FIFOVLD", "structAPC__REG__APC__I2S0__CFG0__BITS.html#a2a0c930ee646017b6a61a079f5a07268", null ],
+    [ "I2S0_EN_FORCE_ON", "structAPC__REG__APC__I2S0__CFG0__BITS.html#ab201acb4cfedccc6f225782e73ffd466", null ],
+    [ "I2S0_ENABLE", "structAPC__REG__APC__I2S0__CFG0__BITS.html#a527723b342043d2d872b15a0aa6a048a", null ],
+    [ "I2S0_LOOP_BACK", "structAPC__REG__APC__I2S0__CFG0__BITS.html#a6f00a416b9c7aff8b1734002d1993696", null ],
+    [ "I2S0_LRCK_POL", "structAPC__REG__APC__I2S0__CFG0__BITS.html#a5bc7d858575e6f995ddb0f5cf05231db", null ],
+    [ "I2S0_LSB", "structAPC__REG__APC__I2S0__CFG0__BITS.html#ad3bdbe8ac69832fd0e9f0ef5278437c3", null ],
+    [ "I2S0_MASTER_MODE", "structAPC__REG__APC__I2S0__CFG0__BITS.html#a4513e59fa28aefd1841de5a0451b55d3", null ],
+    [ "I2S0_RIGHT_JUSTIFIED", "structAPC__REG__APC__I2S0__CFG0__BITS.html#a2485ff301dde6c9424d6b20689312469", null ],
+    [ "I2S0_RSTN_BYPASS", "structAPC__REG__APC__I2S0__CFG0__BITS.html#a3167f86a58b62347fe623837ad490d94", null ],
+    [ "I2S0_RX_DLY", "structAPC__REG__APC__I2S0__CFG0__BITS.html#ae0c2a093986517687f41e2404f23a3c8", null ],
+    [ "I2S0_RX_HALF_CYCLE_DLY", "structAPC__REG__APC__I2S0__CFG0__BITS.html#adfc77cdec885d43a0d772b98c4711ed8", null ],
+    [ "I2S0_SERIAL_MODE", "structAPC__REG__APC__I2S0__CFG0__BITS.html#a06baf197855eaf5621a78ab813e7df38", null ],
+    [ "I2S0_SW_RESET", "structAPC__REG__APC__I2S0__CFG0__BITS.html#a9d5068813b210f1a0db591ff742f0dac", null ],
+    [ "I2S0_SWAP_CHLR", "structAPC__REG__APC__I2S0__CFG0__BITS.html#a9e1e3a55a4ef9b41dcc79ff8803b247e", null ],
+    [ "I2S0_TX_DLY", "structAPC__REG__APC__I2S0__CFG0__BITS.html#a14f2017f3aa9223abca63887a8e1e4ab", null ],
+    [ "I2S0_TX_HALF_CYCLE_DLY", "structAPC__REG__APC__I2S0__CFG0__BITS.html#a37b9bb0f65ef9eb05f4dfacb775dca2f", null ],
+    [ "I2S0_TX_MODE", "structAPC__REG__APC__I2S0__CFG0__BITS.html#aa04e8fa2ea439742de65e6ed25bf3dce", null ],
+    [ "I2S0_TX_RX_DLY_S", "structAPC__REG__APC__I2S0__CFG0__BITS.html#ac144d985ce9150609526cb08ae4eae72", null ],
+    [ "I2S0_WLEN", "structAPC__REG__APC__I2S0__CFG0__BITS.html#aaac180670c94f4445f4d93e7aac00179", null ]
+];

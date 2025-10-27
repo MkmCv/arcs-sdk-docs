@@ -1,0 +1,6 @@
+var structBLE__REG__BLE__CLKNCNTCORR__BITS =
+[
+    [ "BLE_ABS_DELTA", "structBLE__REG__BLE__CLKNCNTCORR__BITS.html#aff5e73971d108846ce21fc9929889e75", null ],
+    [ "BLE_CLKNCNTCORR", "structBLE__REG__BLE__CLKNCNTCORR__BITS.html#a809ca1d6d7c2c5557f32de8819742ac6", null ],
+    [ "RESV_28_30", "structBLE__REG__BLE__CLKNCNTCORR__BITS.html#a0dd86391d58980443e4428c66554de74", null ]
+];

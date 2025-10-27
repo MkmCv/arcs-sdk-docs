@@ -1,0 +1,4 @@
+var structWIFI__MDMCFG__REG__RXCTRL2__BITS =
+[
+    [ "RXFRAMEVIOLATIONMASK", "structWIFI__MDMCFG__REG__RXCTRL2__BITS.html#a4283fe60046d2004a2107a3fbb2c16c6", null ]
+];

@@ -1,0 +1,27 @@
+var structCRYPTO__ECC__RegDef =
+[
+    [ "REG_ELP_CLUE_BANK_SWITCH_A", "structCRYPTO__ECC__RegDef.html#a67c0f0dfe973bc0f582dc7000f1e539c", null ],
+    [ "REG_ELP_CLUE_BANK_SWITCH_B", "structCRYPTO__ECC__RegDef.html#ae8b3ffc8cef281f052d47d9320f3ee51", null ],
+    [ "REG_ELP_CLUE_BANK_SWITCH_C", "structCRYPTO__ECC__RegDef.html#a439743e45a25424c5641a4058adc8fb9", null ],
+    [ "REG_ELP_CLUE_BANK_SWITCH_D", "structCRYPTO__ECC__RegDef.html#aafca87395cfade85a68e97982afe5fe4", null ],
+    [ "REG_ELP_CLUE_BUILD_CFG", "structCRYPTO__ECC__RegDef.html#a252be5014a01e10db53dae2b02d66281", null ],
+    [ "REG_ELP_CLUE_CNTL", "structCRYPTO__ECC__RegDef.html#ac3ea6396c6e36f675d084e2865337009", null ],
+    [ "REG_ELP_CLUE_CONFIG", "structCRYPTO__ECC__RegDef.html#ac2f118737c689da41bced23afb86928e", null ],
+    [ "REG_ELP_CLUE_CYCLES_SINCE_GO", "structCRYPTO__ECC__RegDef.html#a6a96ffbf2a7fa06d1d2c27ee6ab0b8bd", null ],
+    [ "REG_ELP_CLUE_CYCLES_UNTIL_HALT", "structCRYPTO__ECC__RegDef.html#aa63e8c98d9244cd166068b2da187f52c", null ],
+    [ "REG_ELP_CLUE_FLAGS", "structCRYPTO__ECC__RegDef.html#a6c5e6e382a30ffd8f186f298f1691a62", null ],
+    [ "REG_ELP_CLUE_IDX_I", "structCRYPTO__ECC__RegDef.html#a1c3fc4f41ddc1d8bb5e8d10a6020b6b9", null ],
+    [ "REG_ELP_CLUE_IDX_J", "structCRYPTO__ECC__RegDef.html#a4d44fada481757e2274aaf2d939c4a74", null ],
+    [ "REG_ELP_CLUE_IDX_K", "structCRYPTO__ECC__RegDef.html#ad1222541f352bf80e5d2fdd434eefa74", null ],
+    [ "REG_ELP_CLUE_IDX_L", "structCRYPTO__ECC__RegDef.html#a096b7ff17c4a9046c643e55ac5a66e23", null ],
+    [ "REG_ELP_CLUE_IE", "structCRYPTO__ECC__RegDef.html#ae7c83f17fc06cfd93941f80ff858accb", null ],
+    [ "REG_ELP_CLUE_INSTRUCTIONS_SINCE_GO", "structCRYPTO__ECC__RegDef.html#a9c784ad919f87c1b59a12ea1be6d656b", null ],
+    [ "REG_ELP_CLUE_NEXT_FETCH", "structCRYPTO__ECC__RegDef.html#ab99eec016b984d7d437661fecaee14c8", null ],
+    [ "REG_ELP_CLUE_PROBABILITY_SEED", "structCRYPTO__ECC__RegDef.html#a41ecbba8f647817b7c018d7c755db4ef", null ],
+    [ "REG_ELP_CLUE_PROBABILITY_VALUE", "structCRYPTO__ECC__RegDef.html#a5bd86448c2c8d4c602d807e9827b0739", null ],
+    [ "REG_ELP_CLUE_PSTACK", "structCRYPTO__ECC__RegDef.html#a0ef6b76b52517a6fc380aee833d6693c", null ],
+    [ "REG_ELP_CLUE_RET_CODE", "structCRYPTO__ECC__RegDef.html#a79be461726050b353227d18917ed2508", null ],
+    [ "REG_ELP_CLUE_STACK", "structCRYPTO__ECC__RegDef.html#a90a312f9b317581edca79ccf2b2a86c5", null ],
+    [ "REG_ELP_CLUE_STAT", "structCRYPTO__ECC__RegDef.html#a70e74692d433835c4bae81d0fc4764d3", null ],
+    [ "REG_RESV_0X4C_0X4C", "structCRYPTO__ECC__RegDef.html#af9f68e35e1d4dea9022b31e4c205c9bf", null ]
+];

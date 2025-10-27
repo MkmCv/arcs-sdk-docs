@@ -1,0 +1,91 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="lsf__client_2ic__mutex_2ic_8h" kind="file" language="C++">
+    <compoundname>ic.h</compoundname>
+    <includes local="yes">ic_common.h</includes>
+    <incdepgraph>
+      <node id="1">
+        <label>arcs-base/hal/chip/arcs/include/lsf_client/ic_mutex/ic.h</label>
+        <link refid="lsf__client_2ic__mutex_2ic_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>ic_common.h</label>
+      </node>
+    </incdepgraph>
+    <sectiondef kind="func">
+      <memberdef kind="function" id="lsf__client_2ic__mutex_2ic_8h_1a358d6238eeb9dde10bb71f9f377565fb" prot="public" static="no" extern="yes" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int IC_System_initialize</definition>
+        <argsstring>(void)</argsstring>
+        <name>IC_System_initialize</name>
+        <param>
+          <type>void</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Top level multi-core system initialization routine.</para>
+<para>This function needs to be called prior to creating all the inter-cores primitives. It initializes the <emphasis>inter-cores</emphasis> interrupt handlers.</para>
+<para><simplesect kind="return"><para>IC_OK if successful, else returns error code </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/lsf_client/ic_mutex/ic.h" line="22" column="12" declfile="arcs-base/hal/chip/arcs/include/lsf_client/ic_mutex/ic.h" declline="22" declcolumn="12"/>
+      </memberdef>
+      <memberdef kind="function" id="lsf__client_2ic__mutex_2ic_8h_1a7fdf50ef87c18348d3235c644cc856f7" prot="public" static="no" extern="yes" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int IC_System_sync</definition>
+        <argsstring>(void)</argsstring>
+        <name>IC_System_sync</name>
+        <param>
+          <type>void</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Top level multi-core system syncing routine.</para>
+<para>This is a barrier call that allows for all cores in the system to synchronize. All cores are synchronized after this call. This function needs to be called prior to using all the inter-cores primitives.</para>
+<para><simplesect kind="return"><para>IC_OK if successful, else returns error code </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/lsf_client/ic_mutex/ic.h" line="34" column="12" declfile="arcs-base/hal/chip/arcs/include/lsf_client/ic_mutex/ic.h" declline="34" declcolumn="12"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="comment">/*</highlight></codeline>
+<codeline lineno="2"><highlight class="comment"><sp/>*<sp/>Inter-cores<sp/>synchronization<sp/>primitives<sp/>for<sp/>multiprocessor<sp/>system.</highlight></codeline>
+<codeline lineno="3"><highlight class="comment"><sp/>*<sp/>Copyright<sp/>2024<sp/>ListenAI</highlight></codeline>
+<codeline lineno="4"><highlight class="comment"><sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="5"><highlight class="normal"></highlight><highlight class="preprocessor">#ifndef<sp/>__IC_H__</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="6"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>__IC_H__</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="7"><highlight class="normal"></highlight></codeline>
+<codeline lineno="8"><highlight class="normal"></highlight><highlight class="preprocessor">#ifdef<sp/>__cplusplus</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="9"><highlight class="normal"></highlight><highlight class="keyword">extern</highlight><highlight class="normal"><sp/></highlight><highlight class="stringliteral">&quot;C&quot;</highlight><highlight class="normal"><sp/>{</highlight></codeline>
+<codeline lineno="10"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="11"><highlight class="normal"></highlight></codeline>
+<codeline lineno="12"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;ic_common.h&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="13"><highlight class="normal"></highlight></codeline>
+<codeline lineno="22" refid="lsf__client_2ic__mutex_2ic_8h_1a358d6238eeb9dde10bb71f9f377565fb" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">extern</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="lsf__client_2ic__mutex_2ic_8h_1a358d6238eeb9dde10bb71f9f377565fb" kindref="member">IC_System_initialize</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="23"><highlight class="normal"></highlight></codeline>
+<codeline lineno="34" refid="lsf__client_2ic__mutex_2ic_8h_1a7fdf50ef87c18348d3235c644cc856f7" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">extern</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="lsf__client_2ic__mutex_2ic_8h_1a7fdf50ef87c18348d3235c644cc856f7" kindref="member">IC_System_sync</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="35"><highlight class="normal"></highlight></codeline>
+<codeline lineno="36"><highlight class="normal"></highlight><highlight class="preprocessor">#ifdef<sp/>__cplusplus</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="37"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="38"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="39"><highlight class="normal"></highlight></codeline>
+<codeline lineno="40"><highlight class="normal"></highlight><highlight class="preprocessor">#endif<sp/></highlight><highlight class="comment">/*<sp/>__IC_H__<sp/>*/</highlight><highlight class="preprocessor"></highlight></codeline>
+    </programlisting>
+    <location file="arcs-base/hal/chip/arcs/include/lsf_client/ic_mutex/ic.h"/>
+  </compounddef>
+</doxygen>

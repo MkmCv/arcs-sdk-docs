@@ -1,0 +1,654 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="group__ls__api__event" kind="group">
+    <compoundname>ls_api_event</compoundname>
+    <title>LS EVENT API</title>
+    <sectiondef kind="user-defined">
+      <memberdef kind="enum" id="group__ls__api__event_1ga8e1aa07a2a4e5fb9275943d957c3480d" prot="public" static="no" strong="no">
+        <type></type>
+        <name>event_module_t</name>
+        <enumvalue id="group__ls__api__event_1gga8e1aa07a2a4e5fb9275943d957c3480daaea0aedda9233422102a2fce63725d50" prot="public">
+          <name>EVENT_WIFI</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+<para>WiFi event </para>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__ls__api__event_1gga8e1aa07a2a4e5fb9275943d957c3480da301d80e4a9e7b233312d39bba6dc13e5" prot="public">
+          <name>EVENT_BT</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+<para>bt event <linebreak/>
+ </para>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__ls__api__event_1gga8e1aa07a2a4e5fb9275943d957c3480da9c12119055eb138755bd487220f47fba" prot="public">
+          <name>EVENT_APP_NETCFG</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+<para>app event <linebreak/>
+ other event </para>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__ls__api__event_1gga8e1aa07a2a4e5fb9275943d957c3480daf66ca241c2a2e3ef806d69cb9fd7c339" prot="public">
+          <name>EVENT_MAX</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+<para>Event MAX </para>
+          </detaileddescription>
+        </enumvalue>
+        <briefdescription>
+<para>LS EVENT typedefs. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/ls_event.h" line="37" column="1" bodyfile="arcs-base/hal/chip/arcs/include/ls_event.h" bodystart="37" bodyend="43"/>
+      </memberdef>
+      <memberdef kind="typedef" id="group__ls__api__event_1ga885278099ddb799014485194aa115fe0" prot="public" static="no">
+        <type><ref refid="ls__err_8h_1aae19b3413a94f08b408300bef1b40d88" kindref="member">ls_err_t</ref>(*</type>
+        <definition>typedef ls_err_t(* event_cb_t) (void *arg, event_module_t event_module, int event_id, void *event_data)</definition>
+        <argsstring>)(void *arg, event_module_t event_module, int event_id, void *event_data)</argsstring>
+        <name>event_cb_t</name>
+        <briefdescription>
+<para>Event callback. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>The event callback get called when related event dispatched. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/ls_event.h" line="82" column="9" bodyfile="arcs-base/hal/chip/arcs/include/ls_event.h" bodystart="82" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="function" id="group__ls__api__event_1ga067494fb83c7530d4db34b43b5d9b8c2" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="ls__err_8h_1aae19b3413a94f08b408300bef1b40d88" kindref="member">ls_err_t</ref></type>
+        <definition>ls_err_t ls_event_register_cb</definition>
+        <argsstring>(event_module_t event_module_id, int event_id, event_cb_t event_cb, void *event_cb_arg)</argsstring>
+        <name>ls_event_register_cb</name>
+        <param>
+          <type><ref refid="group__ls__api__event_1ga8e1aa07a2a4e5fb9275943d957c3480d" kindref="member">event_module_t</ref></type>
+          <declname>event_module_id</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>event_id</declname>
+        </param>
+        <param>
+          <type><ref refid="group__ls__api__event_1ga885278099ddb799014485194aa115fe0" kindref="member">event_cb_t</ref></type>
+          <declname>event_cb</declname>
+        </param>
+        <param>
+          <type>void *</type>
+          <declname>event_cb_arg</declname>
+        </param>
+        <briefdescription>
+<para>Register event callback. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>event_module_id</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>the module ID of the event to register the callback for </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>event_id</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>the id of the event to register the callback for </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>event_cb</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>the callback which gets called when the event is dispatched </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>event_cb_arg</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>data, aside from event data, that is passed to the handler when it is called</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para><itemizedlist>
+<listitem><para>BK_OK: succeed</para>
+</listitem><listitem><para>BK_ERR_EVENT_NOT_INIT: the event module is not initialized</para>
+</listitem><listitem><para>BK_ERR_EVENT_MOD_OR_ID: the event module ID or event ID is invalid</para>
+</listitem><listitem><para>BK_ERR_EVENT_NO_MEM: out of memory</para>
+</listitem><listitem><para>BK_ERR_EVENT_INIT_SEM: failed to init the internal event semaphore</para>
+</listitem><listitem><para>BK_ERR_EVENT_POST_QUEUE: failed to post the event to event queue</para>
+</listitem><listitem><para>BK_ERR_EVENT_CB_EXIST: the event callback already unregistered</para>
+</listitem><listitem><para>Others: Fail </para>
+</listitem></itemizedlist>
+</para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/ls_event.h" line="103" column="10" declfile="arcs-base/hal/chip/arcs/include/ls_event.h" declline="103" declcolumn="10"/>
+      </memberdef>
+      <memberdef kind="function" id="group__ls__api__event_1ga231d92178e69c0dba427a5eb7aee2d6a" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="ls__err_8h_1aae19b3413a94f08b408300bef1b40d88" kindref="member">ls_err_t</ref></type>
+        <definition>ls_err_t ls_event_unregister_cb</definition>
+        <argsstring>(event_module_t event_module_id, int event_id, event_cb_t event_cb)</argsstring>
+        <name>ls_event_unregister_cb</name>
+        <param>
+          <type><ref refid="group__ls__api__event_1ga8e1aa07a2a4e5fb9275943d957c3480d" kindref="member">event_module_t</ref></type>
+          <declname>event_module_id</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>event_id</declname>
+        </param>
+        <param>
+          <type><ref refid="group__ls__api__event_1ga885278099ddb799014485194aa115fe0" kindref="member">event_cb_t</ref></type>
+          <declname>event_cb</declname>
+        </param>
+        <briefdescription>
+<para>Unregister a callback. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>This function can be used to unregister a callback so that it no longer gets called during dispatch.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>event_module_id</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>the ID of the module with which to unregister the callback </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>event_id</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>the ID of the event with which to unregister the callback </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>event_cb</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>the callback to be unregistered</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para><itemizedlist>
+<listitem><para>BK_OK: Success</para>
+</listitem><listitem><para>BK_ERR_EVENT_NOT_INIT: the event module is not initialized</para>
+</listitem><listitem><para>BK_ERR_EVENT_MOD_OR_ID: the event module ID or event ID is invalid</para>
+</listitem><listitem><para>BK_ERR_EVENT_NO_MEM: out of memory</para>
+</listitem><listitem><para>BK_ERR_EVENT_INIT_SEM: failed to init the internal event semaphore</para>
+</listitem><listitem><para>BK_ERR_EVENT_POST_QUEUE: failed to post the event to event queue</para>
+</listitem><listitem><para>BK_ERR_EVENT_NO_CB: the event callback already unregistered</para>
+</listitem><listitem><para>Others: Fail </para>
+</listitem></itemizedlist>
+</para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/ls_event.h" line="126" column="10" declfile="arcs-base/hal/chip/arcs/include/ls_event.h" declline="126" declcolumn="10"/>
+      </memberdef>
+      <memberdef kind="function" id="group__ls__api__event_1ga20cb44c70387c10a14b7dde6d4629e25" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="ls__err_8h_1aae19b3413a94f08b408300bef1b40d88" kindref="member">ls_err_t</ref></type>
+        <definition>ls_err_t ls_event_post</definition>
+        <argsstring>(event_module_t event_module_id, int event_id, void *event_data, size_t event_data_size, uint32_t timeout, bool sync)</argsstring>
+        <name>ls_event_post</name>
+        <param>
+          <type><ref refid="group__ls__api__event_1ga8e1aa07a2a4e5fb9275943d957c3480d" kindref="member">event_module_t</ref></type>
+          <declname>event_module_id</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>event_id</declname>
+        </param>
+        <param>
+          <type>void *</type>
+          <declname>event_data</declname>
+        </param>
+        <param>
+          <type>size_t</type>
+          <declname>event_data_size</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>timeout</declname>
+        </param>
+        <param>
+          <type>bool</type>
+          <declname>sync</declname>
+        </param>
+        <briefdescription>
+<para>Posts an event to the event task using synchronization mode. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>event_module_id</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The ID of the module that generates the event </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>event_id</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>the event id that identifies the event </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>event_data</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>the data, specific to the event occurence, that gets passed to the callback </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>event_data_size</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>the size of the event data </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>timeout</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>number of milliseconds to block on a full event queue </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>sync</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>: post event using synchronization mode or asynchronization mode</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para><itemizedlist>
+<listitem><para>BK_OK: Success</para>
+</listitem><listitem><para>BK_ERR_EVENT_NOT_INIT: the event module is not initialized</para>
+</listitem><listitem><para>BK_ERR_EVENT_MOD_OR_ID: the event module ID or event ID is not invalid</para>
+</listitem><listitem><para>BK_ERR_EVENT_NO_MEM: out of memory</para>
+</listitem><listitem><para>BK_ERR_EVENT_INIT_SEM: failed to init the internal event semaphore</para>
+</listitem><listitem><para>BK_ERR_EVENT_POST_QUEUE: failed to post the event to event queue</para>
+</listitem><listitem><para>Others: Fail </para>
+</listitem></itemizedlist>
+</para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/ls_event.h" line="148" column="10" declfile="arcs-base/hal/chip/arcs/include/ls_event.h" declline="148" declcolumn="10"/>
+      </memberdef>
+      <memberdef kind="function" id="group__ls__api__event_1ga3a6bd302254868e90a456f7c81870b04" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="ls__err_8h_1aae19b3413a94f08b408300bef1b40d88" kindref="member">ls_err_t</ref></type>
+        <definition>ls_err_t ls_event_init</definition>
+        <argsstring>(void)</argsstring>
+        <name>ls_event_init</name>
+        <param>
+          <type>void</type>
+        </param>
+        <briefdescription>
+<para>Init the event module. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>This API initializes the event queue and create the event task.</para>
+<para>This API should be called before any event API is called, generally it should be called before WiFi/BLE is initialized.</para>
+<para><simplesect kind="return"><para><itemizedlist>
+<listitem><para>LS_OK: succeed</para>
+</listitem><listitem><para>LS_ERR_EVENT_CREATE_QUEUE: failed to create event queue</para>
+</listitem><listitem><para>LS_ERR_EVENT_CREATE_TASK: failed to create event task</para>
+</listitem><listitem><para>Others: Fail </para>
+</listitem></itemizedlist>
+</para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/ls_event.h" line="165" column="10" declfile="arcs-base/hal/chip/arcs/include/ls_event.h" declline="165" declcolumn="10"/>
+      </memberdef>
+      <memberdef kind="function" id="group__ls__api__event_1ga9e94cae316ff2dc420a7ab6596e5ced9" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="ls__err_8h_1aae19b3413a94f08b408300bef1b40d88" kindref="member">ls_err_t</ref></type>
+        <definition>ls_err_t ls_event_deinit</definition>
+        <argsstring>(void)</argsstring>
+        <name>ls_event_deinit</name>
+        <param>
+          <type>void</type>
+        </param>
+        <briefdescription>
+<para>Deinit the event module. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>This API destroy the event queue and delete the event task.</para>
+<para><simplesect kind="return"><para><itemizedlist>
+<listitem><para>LS_OK: succeed</para>
+</listitem><listitem><para>LS_ERR_NO_MEM: out of memory</para>
+</listitem><listitem><para>Others: Fail </para>
+</listitem></itemizedlist>
+</para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/ls_event.h" line="177" column="10" declfile="arcs-base/hal/chip/arcs/include/ls_event.h" declline="177" declcolumn="10"/>
+      </memberdef>
+      <memberdef kind="function" id="group__ls__api__event_1ga6f97dfcc0bec3c7c2324f63781c4f7e8" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="ls__err_8h_1aae19b3413a94f08b408300bef1b40d88" kindref="member">ls_err_t</ref></type>
+        <definition>ls_err_t ls_event_wait</definition>
+        <argsstring>(event_module_t event_module_id, int event_id, uint32_t timeout_ms)</argsstring>
+        <name>ls_event_wait</name>
+        <param>
+          <type><ref refid="group__ls__api__event_1ga8e1aa07a2a4e5fb9275943d957c3480d" kindref="member">event_module_t</ref></type>
+          <declname>event_module_id</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>event_id</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>timeout_ms</declname>
+        </param>
+        <briefdescription>
+<para>event wait func </para>
+        </briefdescription>
+        <detaileddescription>
+<para>This API would wait until specified event happen or timeout</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>event_module_id</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The ID of the module that generates the event </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>event_id</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>the event id that identifies the event </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>timeout_ms</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>number of milliseconds to block on a full event queue</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para><itemizedlist>
+<listitem><para>LS_OK: succeed</para>
+</listitem><listitem><para>Others: Fail </para>
+</listitem></itemizedlist>
+</para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/ls_event.h" line="192" column="10" declfile="arcs-base/hal/chip/arcs/include/ls_event.h" declline="192" declcolumn="10"/>
+      </memberdef>
+      <memberdef kind="function" id="group__ls__api__event_1ga58761cb9129dba91037d857226379cd3" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="ls__err_8h_1aae19b3413a94f08b408300bef1b40d88" kindref="member">ls_err_t</ref></type>
+        <definition>ls_err_t ls_event_clear</definition>
+        <argsstring>(event_module_t event_module_id, int event_id)</argsstring>
+        <name>ls_event_clear</name>
+        <param>
+          <type><ref refid="group__ls__api__event_1ga8e1aa07a2a4e5fb9275943d957c3480d" kindref="member">event_module_t</ref></type>
+          <declname>event_module_id</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>event_id</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/ls_event.h" line="195" column="10" declfile="arcs-base/hal/chip/arcs/include/ls_event.h" declline="195" declcolumn="10"/>
+      </memberdef>
+      <memberdef kind="define" id="group__ls__api__event_1ga906c9f10cb4ffd214f64ebd015dadfdf" prot="public" static="no">
+        <name>LS_ERR_EVENT_MOD</name>
+        <initializer>(<ref refid="ls__err_8h_1acbeddd4cda7484c3af1ddb8e5162a877" kindref="member">LS_ERR_EVENT_BASE</ref> - 1)</initializer>
+        <briefdescription>
+<para>WiFi event typedefs. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>LS EVENT error typedefs Event module is not supported </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/ls_event.h" line="57" column="9" bodyfile="arcs-base/hal/chip/arcs/include/ls_event.h" bodystart="57" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="group__ls__api__event_1ga5215c42c06fba95cb805cfc6099a69ab" prot="public" static="no">
+        <name>LS_ERR_EVENT_ID</name>
+        <initializer>(<ref refid="ls__err_8h_1acbeddd4cda7484c3af1ddb8e5162a877" kindref="member">LS_ERR_EVENT_BASE</ref> - 2)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Event ID is not supported </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/ls_event.h" line="58" column="9" bodyfile="arcs-base/hal/chip/arcs/include/ls_event.h" bodystart="58" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="group__ls__api__event_1gab7990e396e13fa95bdac18d06d668ce8" prot="public" static="no">
+        <name>LS_ERR_EVENT_MOD_OR_ID</name>
+        <initializer>(<ref refid="ls__err_8h_1acbeddd4cda7484c3af1ddb8e5162a877" kindref="member">LS_ERR_EVENT_BASE</ref> - 3)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Event ID or Module is invalid </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/ls_event.h" line="59" column="9" bodyfile="arcs-base/hal/chip/arcs/include/ls_event.h" bodystart="59" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="group__ls__api__event_1gac85366ecb510e708ce907c4451e2d5f2" prot="public" static="no">
+        <name>LS_ERR_EVENT_CB_EXIST</name>
+        <initializer>(<ref refid="ls__err_8h_1acbeddd4cda7484c3af1ddb8e5162a877" kindref="member">LS_ERR_EVENT_BASE</ref> - 4)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Event cb already registered </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/ls_event.h" line="60" column="9" bodyfile="arcs-base/hal/chip/arcs/include/ls_event.h" bodystart="60" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="group__ls__api__event_1ga0ebfc1ded37332cc2cc89b77119250da" prot="public" static="no">
+        <name>LS_ERR_EVENT_NO_CB</name>
+        <initializer>(<ref refid="ls__err_8h_1acbeddd4cda7484c3af1ddb8e5162a877" kindref="member">LS_ERR_EVENT_BASE</ref> - 5)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>No event cb is registered </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/ls_event.h" line="61" column="9" bodyfile="arcs-base/hal/chip/arcs/include/ls_event.h" bodystart="61" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="group__ls__api__event_1ga75236152c21b6a768ea07fe5bd3ef263" prot="public" static="no">
+        <name>LS_ERR_EVENT_CREATE_QUEUE</name>
+        <initializer>(<ref refid="ls__err_8h_1acbeddd4cda7484c3af1ddb8e5162a877" kindref="member">LS_ERR_EVENT_BASE</ref> - 6)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Failed to create event message queue </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/ls_event.h" line="62" column="9" bodyfile="arcs-base/hal/chip/arcs/include/ls_event.h" bodystart="62" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="group__ls__api__event_1ga17e1f983be11e2995a82a400370e65f0" prot="public" static="no">
+        <name>LS_ERR_EVENT_CREATE_MUTEX</name>
+        <initializer>(<ref refid="ls__err_8h_1acbeddd4cda7484c3af1ddb8e5162a877" kindref="member">LS_ERR_EVENT_BASE</ref> - 7)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Failed to create event mutex </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/ls_event.h" line="63" column="9" bodyfile="arcs-base/hal/chip/arcs/include/ls_event.h" bodystart="63" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="group__ls__api__event_1gadffde1eb7d666000d9a9d8396063f4a7" prot="public" static="no">
+        <name>LS_ERR_EVENT_CREATE_TASK</name>
+        <initializer>(<ref refid="ls__err_8h_1acbeddd4cda7484c3af1ddb8e5162a877" kindref="member">LS_ERR_EVENT_BASE</ref> - 8)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Failed to create event task </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/ls_event.h" line="64" column="9" bodyfile="arcs-base/hal/chip/arcs/include/ls_event.h" bodystart="64" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="group__ls__api__event_1ga613d8f924a04bb54333e5854325458cb" prot="public" static="no">
+        <name>LS_ERR_EVENT_NULL_MSG</name>
+        <initializer>(<ref refid="ls__err_8h_1acbeddd4cda7484c3af1ddb8e5162a877" kindref="member">LS_ERR_EVENT_BASE</ref> - 9)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Event message is NULL </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/ls_event.h" line="65" column="9" bodyfile="arcs-base/hal/chip/arcs/include/ls_event.h" bodystart="65" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="group__ls__api__event_1ga374581938129d055d01119a40773b51b" prot="public" static="no">
+        <name>LS_ERR_EVENT_INIT_SEM</name>
+        <initializer>(<ref refid="ls__err_8h_1acbeddd4cda7484c3af1ddb8e5162a877" kindref="member">LS_ERR_EVENT_BASE</ref> - 10)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Failed to init RTOS semaphore </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/ls_event.h" line="66" column="9" bodyfile="arcs-base/hal/chip/arcs/include/ls_event.h" bodystart="66" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="group__ls__api__event_1ga535911379d9f37d69da77355c3c0236d" prot="public" static="no">
+        <name>LS_ERR_EVENT_NOT_INIT</name>
+        <initializer>(<ref refid="ls__err_8h_1acbeddd4cda7484c3af1ddb8e5162a877" kindref="member">LS_ERR_EVENT_BASE</ref> - 11)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Event module not init </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/ls_event.h" line="67" column="9" bodyfile="arcs-base/hal/chip/arcs/include/ls_event.h" bodystart="67" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="group__ls__api__event_1ga5e14694fb821fb5d06d8b15fa209f745" prot="public" static="no">
+        <name>LS_ERR_EVENT_POST_QUEUE</name>
+        <initializer>(<ref refid="ls__err_8h_1acbeddd4cda7484c3af1ddb8e5162a877" kindref="member">LS_ERR_EVENT_BASE</ref> - 12)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Failed to post event request to event queue </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/ls_event.h" line="68" column="9" bodyfile="arcs-base/hal/chip/arcs/include/ls_event.h" bodystart="68" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="group__ls__api__event_1gac73dfbe7f7f4efeb69b0a26f95733451" prot="public" static="no">
+        <name>LS_ERR_EVENT_UNKNOWN_MSG</name>
+        <initializer>(<ref refid="ls__err_8h_1acbeddd4cda7484c3af1ddb8e5162a877" kindref="member">LS_ERR_EVENT_BASE</ref> - 13)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Not supported event message </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/ls_event.h" line="69" column="9" bodyfile="arcs-base/hal/chip/arcs/include/ls_event.h" bodystart="69" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="group__ls__api__event_1ga8b11c538f7663d160d373b4cb05e84c9" prot="public" static="no">
+        <name>EVENT_ID_ALL</name>
+        <initializer>(-1)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>All events in a event module </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/ls_event.h" line="71" column="9" bodyfile="arcs-base/hal/chip/arcs/include/ls_event.h" bodystart="71" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="group__ls__api__event_1ga329e46d710c3b7e23c4e2194228b92a9" prot="public" static="no">
+        <name>LS_NEVER_TIMEOUT</name>
+        <initializer>(0xFFFFFFFF)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Never Timeout </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/ls_event.h" line="73" column="9" bodyfile="arcs-base/hal/chip/arcs/include/ls_event.h" bodystart="73" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="group__ls__api__event_1gaff013f4564e9a9a0f9c7edbb16ad27e7" prot="public" static="no">
+        <name>LS_WAIT_FOREVER</name>
+        <initializer>(0xFFFFFFFF)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Wait Forever </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/ls_event.h" line="74" column="9" bodyfile="arcs-base/hal/chip/arcs/include/ls_event.h" bodystart="74" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="group__ls__api__event_1gaf6c76d01229e596840cf07a329dac501" prot="public" static="no">
+        <name>LS_NO_WAIT</name>
+        <initializer>(0)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>No Wait </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/ls_event.h" line="75" column="9" bodyfile="arcs-base/hal/chip/arcs/include/ls_event.h" bodystart="75" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>LS EVENT API. </para>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+  </compounddef>
+</doxygen>

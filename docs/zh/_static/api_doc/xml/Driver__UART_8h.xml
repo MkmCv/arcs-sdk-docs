@@ -1,0 +1,1363 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="Driver__UART_8h" kind="file" language="C++">
+    <compoundname>Driver_UART.h</compoundname>
+    <includes refid="Driver__Common_8h" local="yes">Driver_Common.h</includes>
+    <includedby refid="uart_8h" local="yes">arcs-base/hal/chip/arcs/driver/uart/uart.h</includedby>
+    <incdepgraph>
+      <node id="2">
+        <label>Driver_Common.h</label>
+        <link refid="Driver__Common_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+      </node>
+      <node id="1">
+        <label>arcs-base/hal/chip/arcs/include/Driver_UART.h</label>
+        <link refid="Driver__UART_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+      <node id="5">
+        <label>stdbool.h</label>
+      </node>
+      <node id="3">
+        <label>stddef.h</label>
+      </node>
+      <node id="4">
+        <label>stdint.h</label>
+      </node>
+    </incdepgraph>
+    <invincdepgraph>
+      <node id="3">
+        <label>arcs-base/hal/chip/arcs/driver/uart/uart.c</label>
+        <link refid="uart_8c"/>
+      </node>
+      <node id="2">
+        <label>arcs-base/hal/chip/arcs/driver/uart/uart.h</label>
+        <link refid="uart_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="1">
+        <label>arcs-base/hal/chip/arcs/include/Driver_UART.h</label>
+        <link refid="Driver__UART_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+    </invincdepgraph>
+    <sectiondef kind="define">
+      <memberdef kind="define" id="Driver__UART_8h_1aa548120844f55dd38e282692a27d9454" prot="public" static="no">
+        <name>CSK_UART_API_VERSION</name>
+        <initializer><ref refid="Driver__Common_8h_1ad534cba282ac5abf1c7b51aa313cc971" kindref="member">CSK_DRIVER_VERSION_MAJOR_MINOR</ref>(1,0)  /* API version */</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_UART.h" line="7" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_UART.h" bodystart="7" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__UART_8h_1adcc60cc34521546baac8483a4bf55301" prot="public" static="no">
+        <name>CSK_UART_CONTROL_Pos</name>
+        <initializer>0</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_UART.h" line="11" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_UART.h" bodystart="11" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__UART_8h_1a6920ff7731387f17e74fbd55bc88a4ce" prot="public" static="no">
+        <name>CSK_UART_CONTROL_Msk</name>
+        <initializer>(0xFFUL &lt;&lt; <ref refid="Driver__UART_8h_1adcc60cc34521546baac8483a4bf55301" kindref="member">CSK_UART_CONTROL_Pos</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_UART.h" line="12" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_UART.h" bodystart="12" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__UART_8h_1a93ec6bc4d251086d1d2828f440e139bf" prot="public" static="no">
+        <name>CSK_UART_MODE_ASYNCHRONOUS</name>
+        <initializer>(0x01UL &lt;&lt; <ref refid="Driver__UART_8h_1adcc60cc34521546baac8483a4bf55301" kindref="member">CSK_UART_CONTROL_Pos</ref>)</initializer>
+        <briefdescription>
+<para>UART (Asynchronous); arg = Baudrate. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_UART.h" line="15" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_UART.h" bodystart="15" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__UART_8h_1a59f90cbb85b35677f600877f101f7cad" prot="public" static="no">
+        <name>CSK_UART_MODE_ASYNCHRONOUS_TIMEOUT</name>
+        <initializer>(0x02UL &lt;&lt; <ref refid="Driver__UART_8h_1adcc60cc34521546baac8483a4bf55301" kindref="member">CSK_UART_CONTROL_Pos</ref>)</initializer>
+        <briefdescription>
+<para>UART (Asynchronous); arg = Baudrate. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_UART.h" line="16" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_UART.h" bodystart="16" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__UART_8h_1a095092a0604959c36ba6426dc15b2c40" prot="public" static="no">
+        <name>CSK_UART_SET_DEFAULT_TX_VALUE</name>
+        <initializer>(0x04UL &lt;&lt; <ref refid="Driver__UART_8h_1adcc60cc34521546baac8483a4bf55301" kindref="member">CSK_UART_CONTROL_Pos</ref>)</initializer>
+        <briefdescription>
+<para>Set default Transmit value; arg = value. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_UART.h" line="17" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_UART.h" bodystart="17" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__UART_8h_1a3fc69d5e0a5d276e3ae81e2e36db9ef6" prot="public" static="no">
+        <name>CSK_UART_MODE_HALF_DUPLEX</name>
+        <initializer>(0x08UL &lt;&lt; <ref refid="Driver__UART_8h_1adcc60cc34521546baac8483a4bf55301" kindref="member">CSK_UART_CONTROL_Pos</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_UART.h" line="18" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_UART.h" bodystart="18" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__UART_8h_1a480adc37840c7cc942644c3c8d1a8f8f" prot="public" static="no">
+        <name>CSK_UART_MODE_HALF_DUPLEX_TIMEOUT</name>
+        <initializer>(0x10UL &lt;&lt; <ref refid="Driver__UART_8h_1adcc60cc34521546baac8483a4bf55301" kindref="member">CSK_UART_CONTROL_Pos</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_UART.h" line="19" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_UART.h" bodystart="19" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__UART_8h_1a2123699b0b3091cd1ea8d1a9e4592b4b" prot="public" static="no">
+        <name>CSK_UART_DATA_BITS_Pos</name>
+        <initializer>8</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_UART.h" line="22" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_UART.h" bodystart="22" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__UART_8h_1adbb47c74cfeb9e854e7ba3a8e59ec4e9" prot="public" static="no">
+        <name>CSK_UART_DATA_BITS_Msk</name>
+        <initializer>(7UL &lt;&lt; <ref refid="Driver__UART_8h_1a2123699b0b3091cd1ea8d1a9e4592b4b" kindref="member">CSK_UART_DATA_BITS_Pos</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_UART.h" line="23" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_UART.h" bodystart="23" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__UART_8h_1a8d06adac0aab3708021730969d4a3bbe" prot="public" static="no">
+        <name>CSK_UART_DATA_BITS_5</name>
+        <initializer>(5UL &lt;&lt; <ref refid="Driver__UART_8h_1a2123699b0b3091cd1ea8d1a9e4592b4b" kindref="member">CSK_UART_DATA_BITS_Pos</ref>)</initializer>
+        <briefdescription>
+<para>5 Data bits </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_UART.h" line="24" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_UART.h" bodystart="24" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__UART_8h_1a6e89fae6169246412e953b68b5396d79" prot="public" static="no">
+        <name>CSK_UART_DATA_BITS_6</name>
+        <initializer>(6UL &lt;&lt; <ref refid="Driver__UART_8h_1a2123699b0b3091cd1ea8d1a9e4592b4b" kindref="member">CSK_UART_DATA_BITS_Pos</ref>)</initializer>
+        <briefdescription>
+<para>6 Data bit </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_UART.h" line="25" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_UART.h" bodystart="25" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__UART_8h_1a98c3328ee7a13090faad341cf819e672" prot="public" static="no">
+        <name>CSK_UART_DATA_BITS_7</name>
+        <initializer>(7UL &lt;&lt; <ref refid="Driver__UART_8h_1a2123699b0b3091cd1ea8d1a9e4592b4b" kindref="member">CSK_UART_DATA_BITS_Pos</ref>)</initializer>
+        <briefdescription>
+<para>7 Data bits </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_UART.h" line="26" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_UART.h" bodystart="26" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__UART_8h_1a8117f054b4f34eb8c2ff4acfd6599bbc" prot="public" static="no">
+        <name>CSK_UART_DATA_BITS_8</name>
+        <initializer>(0UL &lt;&lt; <ref refid="Driver__UART_8h_1a2123699b0b3091cd1ea8d1a9e4592b4b" kindref="member">CSK_UART_DATA_BITS_Pos</ref>)</initializer>
+        <briefdescription>
+<para>8 Data bits (default) </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_UART.h" line="27" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_UART.h" bodystart="27" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__UART_8h_1adf468355e50d8a50cc1ddfd48496bc35" prot="public" static="no">
+        <name>CSK_UART_PARITY_Pos</name>
+        <initializer>12</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_UART.h" line="30" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_UART.h" bodystart="30" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__UART_8h_1a1ba81839672d8af4f12d1d1aee9b0424" prot="public" static="no">
+        <name>CSK_UART_PARITY_Msk</name>
+        <initializer>(3UL &lt;&lt; <ref refid="Driver__UART_8h_1adf468355e50d8a50cc1ddfd48496bc35" kindref="member">CSK_UART_PARITY_Pos</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_UART.h" line="31" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_UART.h" bodystart="31" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__UART_8h_1aec8c6797530a86737eb0b00dc58cb616" prot="public" static="no">
+        <name>CSK_UART_PARITY_NONE</name>
+        <initializer>(0UL &lt;&lt; <ref refid="Driver__UART_8h_1adf468355e50d8a50cc1ddfd48496bc35" kindref="member">CSK_UART_PARITY_Pos</ref>)</initializer>
+        <briefdescription>
+<para>No Parity (default) </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_UART.h" line="32" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_UART.h" bodystart="32" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__UART_8h_1aaea3dc14c20e5320f2f7250c61578069" prot="public" static="no">
+        <name>CSK_UART_PARITY_EVEN</name>
+        <initializer>(1UL &lt;&lt; <ref refid="Driver__UART_8h_1adf468355e50d8a50cc1ddfd48496bc35" kindref="member">CSK_UART_PARITY_Pos</ref>)</initializer>
+        <briefdescription>
+<para>Even Parity. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_UART.h" line="33" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_UART.h" bodystart="33" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__UART_8h_1a23592c742183fa98784ac1e9ab0c6596" prot="public" static="no">
+        <name>CSK_UART_PARITY_ODD</name>
+        <initializer>(2UL &lt;&lt; <ref refid="Driver__UART_8h_1adf468355e50d8a50cc1ddfd48496bc35" kindref="member">CSK_UART_PARITY_Pos</ref>)</initializer>
+        <briefdescription>
+<para>Odd Parity. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_UART.h" line="34" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_UART.h" bodystart="34" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__UART_8h_1addfba0e85c46f5d9a15945acee21f062" prot="public" static="no">
+        <name>CSK_UART_STOP_BITS_Pos</name>
+        <initializer>14</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_UART.h" line="37" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_UART.h" bodystart="37" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__UART_8h_1af76edebcd4ea2de979fc5e909e422181" prot="public" static="no">
+        <name>CSK_UART_STOP_BITS_Msk</name>
+        <initializer>(3UL &lt;&lt; <ref refid="Driver__UART_8h_1addfba0e85c46f5d9a15945acee21f062" kindref="member">CSK_UART_STOP_BITS_Pos</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_UART.h" line="38" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_UART.h" bodystart="38" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__UART_8h_1afd0185a72829b22d428935d9da4cb019" prot="public" static="no">
+        <name>CSK_UART_STOP_BITS_1</name>
+        <initializer>(0UL &lt;&lt; <ref refid="Driver__UART_8h_1addfba0e85c46f5d9a15945acee21f062" kindref="member">CSK_UART_STOP_BITS_Pos</ref>)</initializer>
+        <briefdescription>
+<para>1 Stop bit (default) </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_UART.h" line="39" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_UART.h" bodystart="39" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__UART_8h_1a5b4604f1128fb821cadbf2b8c71ecf67" prot="public" static="no">
+        <name>CSK_UART_STOP_BITS_2</name>
+        <initializer>(1UL &lt;&lt; <ref refid="Driver__UART_8h_1addfba0e85c46f5d9a15945acee21f062" kindref="member">CSK_UART_STOP_BITS_Pos</ref>)</initializer>
+        <briefdescription>
+<para>2 Stop bits </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_UART.h" line="40" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_UART.h" bodystart="40" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__UART_8h_1a5a4c498a116aeb2ee5175d1d749d0c3c" prot="public" static="no">
+        <name>CSK_UART_STOP_BITS_1_5</name>
+        <initializer>(2UL &lt;&lt; <ref refid="Driver__UART_8h_1addfba0e85c46f5d9a15945acee21f062" kindref="member">CSK_UART_STOP_BITS_Pos</ref>)</initializer>
+        <briefdescription>
+<para>1.5 Stop bits </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_UART.h" line="41" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_UART.h" bodystart="41" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__UART_8h_1ae2b56d72e931b6f394f04db37194d75c" prot="public" static="no">
+        <name>CSK_UART_FLOW_CONTROL_Pos</name>
+        <initializer>16</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_UART.h" line="44" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_UART.h" bodystart="44" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__UART_8h_1a4208b8ac4cbe145248fc2fa28d54822c" prot="public" static="no">
+        <name>CSK_UART_FLOW_CONTROL_Msk</name>
+        <initializer>(3UL &lt;&lt; <ref refid="Driver__UART_8h_1ae2b56d72e931b6f394f04db37194d75c" kindref="member">CSK_UART_FLOW_CONTROL_Pos</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_UART.h" line="45" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_UART.h" bodystart="45" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__UART_8h_1aa73acae5f038f74d7f17a7800358b3a2" prot="public" static="no">
+        <name>CSK_UART_FLOW_CONTROL_NONE</name>
+        <initializer>(0UL &lt;&lt; <ref refid="Driver__UART_8h_1ae2b56d72e931b6f394f04db37194d75c" kindref="member">CSK_UART_FLOW_CONTROL_Pos</ref>)</initializer>
+        <briefdescription>
+<para>No Flow Control (default) </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_UART.h" line="46" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_UART.h" bodystart="46" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__UART_8h_1a5904f2861d804962211f58ac821b9ab2" prot="public" static="no">
+        <name>CSK_UART_FLOW_CONTROL_RTS</name>
+        <initializer>(1UL &lt;&lt; <ref refid="Driver__UART_8h_1ae2b56d72e931b6f394f04db37194d75c" kindref="member">CSK_UART_FLOW_CONTROL_Pos</ref>)</initializer>
+        <briefdescription>
+<para>RTS Flow Control. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_UART.h" line="47" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_UART.h" bodystart="47" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__UART_8h_1a870485d3b1eba2260d595084c3cb7b44" prot="public" static="no">
+        <name>CSK_UART_FLOW_CONTROL_CTS</name>
+        <initializer>(2UL &lt;&lt; <ref refid="Driver__UART_8h_1ae2b56d72e931b6f394f04db37194d75c" kindref="member">CSK_UART_FLOW_CONTROL_Pos</ref>)</initializer>
+        <briefdescription>
+<para>CTS Flow Control. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_UART.h" line="48" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_UART.h" bodystart="48" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__UART_8h_1acebeed89ad1684f635b17e788a4dc7ab" prot="public" static="no">
+        <name>CSK_UART_FLOW_CONTROL_RTS_CTS</name>
+        <initializer>(3UL &lt;&lt; <ref refid="Driver__UART_8h_1ae2b56d72e931b6f394f04db37194d75c" kindref="member">CSK_UART_FLOW_CONTROL_Pos</ref>)</initializer>
+        <briefdescription>
+<para>RTS/CTS Flow Control. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_UART.h" line="49" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_UART.h" bodystart="49" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__UART_8h_1a680f256109fb66e1a6789eb889533a4b" prot="public" static="no">
+        <name>CSK_UART_Function_CONTROL_Pos</name>
+        <initializer>18</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_UART.h" line="53" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_UART.h" bodystart="53" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__UART_8h_1a23301aa9ca03cb6d2c584402cb183eb4" prot="public" static="no">
+        <name>CSK_UART_Function_CONTROL_Msk</name>
+        <initializer>(1UL &lt;&lt; <ref refid="Driver__UART_8h_1a680f256109fb66e1a6789eb889533a4b" kindref="member">CSK_UART_Function_CONTROL_Pos</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_UART.h" line="54" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_UART.h" bodystart="54" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__UART_8h_1a628845117d532982626903d3de67c4f1" prot="public" static="no">
+        <name>CSK_UART_Function_CONTROL_Int</name>
+        <initializer>(1UL &lt;&lt; <ref refid="Driver__UART_8h_1a680f256109fb66e1a6789eb889533a4b" kindref="member">CSK_UART_Function_CONTROL_Pos</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_UART.h" line="55" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_UART.h" bodystart="55" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__UART_8h_1adc2a7359fabac55f656dc0c3d2505487" prot="public" static="no">
+        <name>CSK_UART_Function_CONTROL_Dma</name>
+        <initializer>(0UL &lt;&lt; <ref refid="Driver__UART_8h_1a680f256109fb66e1a6789eb889533a4b" kindref="member">CSK_UART_Function_CONTROL_Pos</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_UART.h" line="56" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_UART.h" bodystart="56" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__UART_8h_1a52ada1216572da3cc0cafe03f07420b1" prot="public" static="no">
+        <name>CSK_UART_GPIO_CONTROL_Pos</name>
+        <initializer>19</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_UART.h" line="60" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_UART.h" bodystart="60" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__UART_8h_1aa0c25d3636bcaf18480b79527302cf02" prot="public" static="no">
+        <name>CSK_UART_GPIO_CONTROL_Msk</name>
+        <initializer>(1UL &lt;&lt; <ref refid="Driver__UART_8h_1a52ada1216572da3cc0cafe03f07420b1" kindref="member">CSK_UART_GPIO_CONTROL_Pos</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_UART.h" line="61" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_UART.h" bodystart="61" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__UART_8h_1a9c063dd85d1bfdd94d4045c7c2fec7c2" prot="public" static="no">
+        <name>CSK_UART_GPIO_CONTROL_CUSTOM</name>
+        <initializer>(1UL &lt;&lt; <ref refid="Driver__UART_8h_1a52ada1216572da3cc0cafe03f07420b1" kindref="member">CSK_UART_GPIO_CONTROL_Pos</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_UART.h" line="62" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_UART.h" bodystart="62" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__UART_8h_1a88e7b0b3bfcc239bc65cdbf56139a4c0" prot="public" static="no">
+        <name>CSK_UART_GPIO_CONTROL_DEFAULT</name>
+        <initializer>(0UL &lt;&lt; <ref refid="Driver__UART_8h_1a52ada1216572da3cc0cafe03f07420b1" kindref="member">CSK_UART_GPIO_CONTROL_Pos</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_UART.h" line="63" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_UART.h" bodystart="63" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__UART_8h_1a496ef8d5f9765322c874b9b30c4beae9" prot="public" static="no">
+        <name>CSK_UART_CONTROL_TX</name>
+        <initializer>(0x15UL &lt;&lt; <ref refid="Driver__UART_8h_1adcc60cc34521546baac8483a4bf55301" kindref="member">CSK_UART_CONTROL_Pos</ref>)</initializer>
+        <briefdescription>
+<para>Transmitter; arg: 0=disabled, 1=enabled. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_UART.h" line="67" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_UART.h" bodystart="67" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__UART_8h_1a2a9695bc8dae5c8f8ae889c98c19e161" prot="public" static="no">
+        <name>CSK_UART_CONTROL_RX</name>
+        <initializer>(0x16UL &lt;&lt; <ref refid="Driver__UART_8h_1adcc60cc34521546baac8483a4bf55301" kindref="member">CSK_UART_CONTROL_Pos</ref>)</initializer>
+        <briefdescription>
+<para>Receiver; arg: 0=disabled, 1=enabled. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_UART.h" line="68" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_UART.h" bodystart="68" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__UART_8h_1ac8bd2bdb9ea9f6c93b073599829d2f45" prot="public" static="no">
+        <name>CSK_UART_CONTROL_BREAK</name>
+        <initializer>(0x17UL &lt;&lt; <ref refid="Driver__UART_8h_1adcc60cc34521546baac8483a4bf55301" kindref="member">CSK_UART_CONTROL_Pos</ref>)</initializer>
+        <briefdescription>
+<para>Continuous Break transmission; arg: 0=disabled, 1=enabled. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_UART.h" line="69" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_UART.h" bodystart="69" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__UART_8h_1ac076af70dff8a67ec5a32f81f4ac862c" prot="public" static="no">
+        <name>CSK_UART_ABORT_SEND</name>
+        <initializer>(0x18UL &lt;&lt; <ref refid="Driver__UART_8h_1adcc60cc34521546baac8483a4bf55301" kindref="member">CSK_UART_CONTROL_Pos</ref>)</initializer>
+        <briefdescription>
+<para>Abort CSK_UART_Send. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_UART.h" line="70" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_UART.h" bodystart="70" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__UART_8h_1a87d443f624422c5fdc58dc2c81b18ebd" prot="public" static="no">
+        <name>CSK_UART_ABORT_RECEIVE</name>
+        <initializer>(0x19UL &lt;&lt; <ref refid="Driver__UART_8h_1adcc60cc34521546baac8483a4bf55301" kindref="member">CSK_UART_CONTROL_Pos</ref>)</initializer>
+        <briefdescription>
+<para>Abort CSK_UART_Receive. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_UART.h" line="71" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_UART.h" bodystart="71" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__UART_8h_1a3ea8ed8ea243de146bb6407c4c3ed7ad" prot="public" static="no">
+        <name>CSK_UART_DISABLE_TX_INT</name>
+        <initializer>(0x20UL &lt;&lt; <ref refid="Driver__UART_8h_1adcc60cc34521546baac8483a4bf55301" kindref="member">CSK_UART_CONTROL_Pos</ref>)</initializer>
+        <briefdescription>
+<para>Disable TX interrupt. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_UART.h" line="72" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_UART.h" bodystart="72" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__UART_8h_1a124256a11c85ee5a7fc17136ff79b863" prot="public" static="no">
+        <name>CSK_UART_ERROR_MODE</name>
+        <initializer>(<ref refid="Driver__Common_8h_1ac896598d5b16628436914bc6fa295259" kindref="member">CSK_DRIVER_ERROR_SPECIFIC</ref> - 1)</initializer>
+        <briefdescription>
+<para>Specified Mode not supported. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_UART.h" line="77" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_UART.h" bodystart="77" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__UART_8h_1aec8cfdf3a6e7919eba7977645669a1f3" prot="public" static="no">
+        <name>CSK_UART_ERROR_BAUDRATE</name>
+        <initializer>(<ref refid="Driver__Common_8h_1ac896598d5b16628436914bc6fa295259" kindref="member">CSK_DRIVER_ERROR_SPECIFIC</ref> - 2)</initializer>
+        <briefdescription>
+<para>Specified baudrate not supported. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_UART.h" line="78" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_UART.h" bodystart="78" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__UART_8h_1a9c4c2cb545ece1d79d6d723a4bb4c990" prot="public" static="no">
+        <name>CSK_UART_ERROR_DATA_BITS</name>
+        <initializer>(<ref refid="Driver__Common_8h_1ac896598d5b16628436914bc6fa295259" kindref="member">CSK_DRIVER_ERROR_SPECIFIC</ref> - 3)</initializer>
+        <briefdescription>
+<para>Specified number of Data bits not supported. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_UART.h" line="79" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_UART.h" bodystart="79" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__UART_8h_1a750c0f03f0886f318dd5a7ca50b7f124" prot="public" static="no">
+        <name>CSK_UART_ERROR_PARITY</name>
+        <initializer>(<ref refid="Driver__Common_8h_1ac896598d5b16628436914bc6fa295259" kindref="member">CSK_DRIVER_ERROR_SPECIFIC</ref> - 4)</initializer>
+        <briefdescription>
+<para>Specified Parity not supported. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_UART.h" line="80" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_UART.h" bodystart="80" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__UART_8h_1a371921d04f5d9209e0991dc4c7a44f53" prot="public" static="no">
+        <name>CSK_UART_ERROR_STOP_BITS</name>
+        <initializer>(<ref refid="Driver__Common_8h_1ac896598d5b16628436914bc6fa295259" kindref="member">CSK_DRIVER_ERROR_SPECIFIC</ref> - 5)</initializer>
+        <briefdescription>
+<para>Specified number of Stop bits not supported. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_UART.h" line="81" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_UART.h" bodystart="81" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__UART_8h_1ab616d4bd6a032996600948b5c7a2c97a" prot="public" static="no">
+        <name>CSK_UART_ERROR_FLOW_CONTROL</name>
+        <initializer>(<ref refid="Driver__Common_8h_1ac896598d5b16628436914bc6fa295259" kindref="member">CSK_DRIVER_ERROR_SPECIFIC</ref> - 6)</initializer>
+        <briefdescription>
+<para>Specified Flow Control not supported. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_UART.h" line="82" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_UART.h" bodystart="82" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__UART_8h_1ab5d75eb0c936a917689297132f2c7839" prot="public" static="no">
+        <name>CSK_UART_EVENT_SEND_COMPLETE</name>
+        <initializer>(1UL &lt;&lt; 0)</initializer>
+        <briefdescription>
+<para>Send completed; however UART may still transmit data. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_UART.h" line="100" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_UART.h" bodystart="100" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__UART_8h_1a0e0cc746ade886ce28cd5b88fa163240" prot="public" static="no">
+        <name>CSK_UART_EVENT_RECEIVE_COMPLETE</name>
+        <initializer>(1UL &lt;&lt; 1)</initializer>
+        <briefdescription>
+<para>Receive completed. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_UART.h" line="101" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_UART.h" bodystart="101" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__UART_8h_1a7c24ebfcc811f4db8c5169f546df7c07" prot="public" static="no">
+        <name>CSK_UART_EVENT_TX_OVERFLOW</name>
+        <initializer>(1UL &lt;&lt; 2)</initializer>
+        <briefdescription>
+<para>Transmit data overflow. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_UART.h" line="102" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_UART.h" bodystart="102" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__UART_8h_1a92ac63f633f334a8745666033d1098a7" prot="public" static="no">
+        <name>CSK_UART_EVENT_TX_COMPLETE</name>
+        <initializer>(1UL &lt;&lt; 3)</initializer>
+        <briefdescription>
+<para>Transmit completed (optional) </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_UART.h" line="103" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_UART.h" bodystart="103" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__UART_8h_1a09794998d57a63ce7a5ea5987195ce12" prot="public" static="no">
+        <name>CSK_UART_EVENT_TX_UNDERFLOW</name>
+        <initializer>(1UL &lt;&lt; 4)</initializer>
+        <briefdescription>
+<para>Transmit data not available (Synchronous Slave) </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_UART.h" line="104" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_UART.h" bodystart="104" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__UART_8h_1a060f2bd964c56813153e90f0d6cb3fa0" prot="public" static="no">
+        <name>CSK_UART_EVENT_RX_OVERFLOW</name>
+        <initializer>(1UL &lt;&lt; 5)</initializer>
+        <briefdescription>
+<para>Receive data overflow. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_UART.h" line="105" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_UART.h" bodystart="105" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__UART_8h_1a8ad69a84efe8cc79034f3a63fbc6b434" prot="public" static="no">
+        <name>CSK_UART_EVENT_RX_TIMEOUT</name>
+        <initializer>(1UL &lt;&lt; 6)</initializer>
+        <briefdescription>
+<para>Receive character timeout (optional) </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_UART.h" line="106" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_UART.h" bodystart="106" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__UART_8h_1ac4e029fc3bc16c4efaaed98dbcb5c073" prot="public" static="no">
+        <name>CSK_UART_EVENT_RX_BREAK</name>
+        <initializer>(1UL &lt;&lt; 7)</initializer>
+        <briefdescription>
+<para>Break detected on receive. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_UART.h" line="107" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_UART.h" bodystart="107" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__UART_8h_1a902a63816e60d2e040b309e558e33450" prot="public" static="no">
+        <name>CSK_UART_EVENT_RX_FRAMING_ERROR</name>
+        <initializer>(1UL &lt;&lt; 8)</initializer>
+        <briefdescription>
+<para>Framing error detected on receive. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_UART.h" line="108" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_UART.h" bodystart="108" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__UART_8h_1a861c4b30e4a7f8202b2e1db78a34dfdf" prot="public" static="no">
+        <name>CSK_UART_EVENT_RX_PARITY_ERROR</name>
+        <initializer>(1UL &lt;&lt; 9)</initializer>
+        <briefdescription>
+<para>Parity error detected on receive. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_UART.h" line="109" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_UART.h" bodystart="109" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__UART_8h_1a41f9d0d552a26baa17ac1f7d46ffac69" prot="public" static="no">
+        <name>CSK_UART_EVENT_CTS</name>
+        <initializer>(1UL &lt;&lt; 10)</initializer>
+        <briefdescription>
+<para>CTS state changed (optional) </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_UART.h" line="110" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_UART.h" bodystart="110" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="typedef">
+      <memberdef kind="typedef" id="Driver__UART_8h_1ac3fecc00219e874a55615a5009365089" prot="public" static="no">
+        <type>struct _CSK_UART_STATUS</type>
+        <definition>typedef struct _CSK_UART_STATUS CSK_UART_STATUS</definition>
+        <argsstring></argsstring>
+        <name>CSK_UART_STATUS</name>
+        <briefdescription>
+<para>UART Status. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_UART.h" line="97" column="17"/>
+      </memberdef>
+      <memberdef kind="typedef" id="Driver__UART_8h_1a6a64a05ad47d88369ede2417dc01bf4b" prot="public" static="no">
+        <type>void(*</type>
+        <definition>typedef void(* CSK_UART_SignalEvent_t) (uint32_t event, void *workspace)</definition>
+        <argsstring>)(uint32_t event, void *workspace)</argsstring>
+        <name>CSK_UART_SignalEvent_t</name>
+        <briefdescription>
+<para>Pointer to CSK_UART_SignalEvent : Signal UART Event. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_UART.h" line="115" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_UART.h" bodystart="115" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="func">
+      <memberdef kind="function" id="Driver__UART_8h_1a3e5d92d2cce6d18ee06c0db8cb1379b5" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="Driver__Common_8h_1a5bb0cc88f57371dda97b753ecd447a99" kindref="member">CSK_DRIVER_VERSION</ref></type>
+        <definition>CSK_DRIVER_VERSION UART_GetVersion</definition>
+        <argsstring>(void)</argsstring>
+        <name>UART_GetVersion</name>
+        <param>
+          <type>void</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_UART.h" line="125" column="20" bodyfile="arcs-base/hal/chip/arcs/driver/uart/uart.c" bodystart="277" bodyend="280" declfile="arcs-base/hal/chip/arcs/include/Driver_UART.h" declline="125" declcolumn="20"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__UART_8h_1a81c9f77deef70fd20394e62760fdd5c2" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t UART_Initialize</definition>
+        <argsstring>(void *res, CSK_UART_SignalEvent_t cb_event, void *workspace)</argsstring>
+        <name>UART_Initialize</name>
+        <param>
+          <type>void *</type>
+          <declname>res</declname>
+        </param>
+        <param>
+          <type><ref refid="Driver__UART_8h_1a6a64a05ad47d88369ede2417dc01bf4b" kindref="member">CSK_UART_SignalEvent_t</ref></type>
+          <declname>cb_event</declname>
+        </param>
+        <param>
+          <type>void *</type>
+          <declname>workspace</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_UART.h" line="139" column="10" bodyfile="arcs-base/hal/chip/arcs/driver/uart/uart.c" bodystart="282" bodyend="325" declfile="arcs-base/hal/chip/arcs/include/Driver_UART.h" declline="139" declcolumn="10"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__UART_8h_1a11e1358ab8141842fe8b2d571bb71464" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t UART_Uninitialize</definition>
+        <argsstring>(void *res)</argsstring>
+        <name>UART_Uninitialize</name>
+        <param>
+          <type>void *</type>
+          <declname>res</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_UART.h" line="151" column="10" bodyfile="arcs-base/hal/chip/arcs/driver/uart/uart.c" bodystart="327" bodyend="373" declfile="arcs-base/hal/chip/arcs/include/Driver_UART.h" declline="151" declcolumn="10"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__UART_8h_1a5a9a5d7c717ce98fbccb37a49971180a" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t UART_PowerControl</definition>
+        <argsstring>(void *res, CSK_POWER_STATE state)</argsstring>
+        <name>UART_PowerControl</name>
+        <param>
+          <type>void *</type>
+          <declname>res</declname>
+        </param>
+        <param>
+          <type><ref refid="Driver__Common_8h_1acbec325fbdaf2e9c14bb4ddcef23d224" kindref="member">CSK_POWER_STATE</ref></type>
+          <declname>state</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_UART.h" line="164" column="10" bodyfile="arcs-base/hal/chip/arcs/driver/uart/uart.c" bodystart="375" bodyend="449" declfile="arcs-base/hal/chip/arcs/include/Driver_UART.h" declline="164" declcolumn="10"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__UART_8h_1ad008130280c6b60564d5e11b2cab57ba" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t UART_Control</definition>
+        <argsstring>(void *res, uint32_t control, uint32_t arg)</argsstring>
+        <name>UART_Control</name>
+        <param>
+          <type>void *</type>
+          <declname>res</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>control</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>arg</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_UART.h" line="178" column="10" bodyfile="arcs-base/hal/chip/arcs/driver/uart/uart.c" bodystart="775" bodyend="985" declfile="arcs-base/hal/chip/arcs/include/Driver_UART.h" declline="178" declcolumn="10"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__UART_8h_1a18e10c66f08438853b9173fefe1bb642" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t UART_Send</definition>
+        <argsstring>(void *res, const void *data, uint32_t num)</argsstring>
+        <name>UART_Send</name>
+        <param>
+          <type>void *</type>
+          <declname>res</declname>
+        </param>
+        <param>
+          <type>const void *</type>
+          <declname>data</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>num</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_UART.h" line="192" column="10" bodyfile="arcs-base/hal/chip/arcs/driver/uart/uart.c" bodystart="497" bodyend="577" declfile="arcs-base/hal/chip/arcs/include/Driver_UART.h" declline="192" declcolumn="10"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__UART_8h_1a25a58446c113921ecd33e93c8dd93a6d" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t UART_Send_IT</definition>
+        <argsstring>(void *res, const void *data, uint32_t num)</argsstring>
+        <name>UART_Send_IT</name>
+        <param>
+          <type>void *</type>
+          <declname>res</declname>
+        </param>
+        <param>
+          <type>const void *</type>
+          <declname>data</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>num</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_UART.h" line="195" column="10" bodyfile="arcs-base/hal/chip/arcs/driver/uart/uart.c" bodystart="579" bodyend="621" declfile="arcs-base/hal/chip/arcs/include/Driver_UART.h" declline="195" declcolumn="10"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__UART_8h_1ad48e48c1b3ea8deab997cd0b2cc2071e" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t UART_Receive</definition>
+        <argsstring>(void *res, void *data, uint32_t num)</argsstring>
+        <name>UART_Receive</name>
+        <param>
+          <type>void *</type>
+          <declname>res</declname>
+        </param>
+        <param>
+          <type>void *</type>
+          <declname>data</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>num</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_UART.h" line="207" column="10" bodyfile="arcs-base/hal/chip/arcs/driver/uart/uart.c" bodystart="623" bodyend="698" declfile="arcs-base/hal/chip/arcs/include/Driver_UART.h" declline="207" declcolumn="10"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__UART_8h_1a7fc98889fa6988ef9e14c7933251fc26" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t UART_Receive_IT</definition>
+        <argsstring>(void *res, void *data, uint32_t num)</argsstring>
+        <name>UART_Receive_IT</name>
+        <param>
+          <type>void *</type>
+          <declname>res</declname>
+        </param>
+        <param>
+          <type>void *</type>
+          <declname>data</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>num</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_UART.h" line="209" column="10" bodyfile="arcs-base/hal/chip/arcs/driver/uart/uart.c" bodystart="700" bodyend="746" declfile="arcs-base/hal/chip/arcs/include/Driver_UART.h" declline="209" declcolumn="10"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__UART_8h_1a97f2066ebd064d9a7f247e7a34b62103" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>uint32_t</type>
+        <definition>uint32_t UART_GetTxCount</definition>
+        <argsstring>(void *res)</argsstring>
+        <name>UART_GetTxCount</name>
+        <param>
+          <type>void *</type>
+          <declname>res</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_UART.h" line="219" column="10" bodyfile="arcs-base/hal/chip/arcs/driver/uart/uart.c" bodystart="749" bodyend="760" declfile="arcs-base/hal/chip/arcs/include/Driver_UART.h" declline="219" declcolumn="10"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__UART_8h_1ae344e1893c6208dfe81a0887fa808280" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>uint32_t</type>
+        <definition>uint32_t UART_GetRxCount</definition>
+        <argsstring>(void *res)</argsstring>
+        <name>UART_GetRxCount</name>
+        <param>
+          <type>void *</type>
+          <declname>res</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_UART.h" line="231" column="10" bodyfile="arcs-base/hal/chip/arcs/driver/uart/uart.c" bodystart="762" bodyend="773" declfile="arcs-base/hal/chip/arcs/include/Driver_UART.h" declline="231" declcolumn="10"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__UART_8h_1a392c542d517dbad4b08006afc5bea9aa" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t UART_GetStatus</definition>
+        <argsstring>(void *res, CSK_UART_STATUS *stat)</argsstring>
+        <name>UART_GetStatus</name>
+        <param>
+          <type>void *</type>
+          <declname>res</declname>
+        </param>
+        <param>
+          <type><ref refid="Driver__UART_8h_1ac3fecc00219e874a55615a5009365089" kindref="member">CSK_UART_STATUS</ref> *</type>
+          <declname>stat</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_UART.h" line="244" column="10" bodyfile="arcs-base/hal/chip/arcs/driver/uart/uart.c" bodystart="987" bodyend="1002" declfile="arcs-base/hal/chip/arcs/include/Driver_UART.h" declline="244" declcolumn="10"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__UART_8h_1a96c0611cb637fe74873104c79a3bb03b" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void *</type>
+        <definition>void * UART0</definition>
+        <argsstring>(void)</argsstring>
+        <name>UART0</name>
+        <param>
+          <type>void</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_UART.h" line="250" column="6" bodyfile="arcs-base/hal/chip/arcs/driver/uart/uart.c" bodystart="144" bodyend="146" declfile="arcs-base/hal/chip/arcs/include/Driver_UART.h" declline="250" declcolumn="6"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__UART_8h_1a5dcf7015fc5aaef75d6e75caf8a85625" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void *</type>
+        <definition>void * UART1</definition>
+        <argsstring>(void)</argsstring>
+        <name>UART1</name>
+        <param>
+          <type>void</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_UART.h" line="251" column="6" bodyfile="arcs-base/hal/chip/arcs/driver/uart/uart.c" bodystart="148" bodyend="150" declfile="arcs-base/hal/chip/arcs/include/Driver_UART.h" declline="251" declcolumn="6"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__UART_8h_1ab88cec00728ac85937d64e22c874e6fb" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void *</type>
+        <definition>void * UART2</definition>
+        <argsstring>(void)</argsstring>
+        <name>UART2</name>
+        <param>
+          <type>void</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_UART.h" line="252" column="6" bodyfile="arcs-base/hal/chip/arcs/driver/uart/uart.c" bodystart="152" bodyend="154" declfile="arcs-base/hal/chip/arcs/include/Driver_UART.h" declline="252" declcolumn="6"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="preprocessor">#ifndef<sp/>DRIVER_UART_H_</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="2"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>DRIVER_UART_H_</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="3"><highlight class="normal"></highlight></codeline>
+<codeline lineno="4"><highlight class="normal"></highlight></codeline>
+<codeline lineno="5"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="Driver__Common_8h" kindref="compound">Driver_Common.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="6"><highlight class="normal"></highlight></codeline>
+<codeline lineno="7" refid="Driver__UART_8h_1aa548120844f55dd38e282692a27d9454" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_UART_API_VERSION<sp/>CSK_DRIVER_VERSION_MAJOR_MINOR(1,0)<sp/><sp/></highlight><highlight class="comment">/*<sp/>API<sp/>version<sp/>*/</highlight><highlight class="preprocessor"></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="8"><highlight class="normal"></highlight></codeline>
+<codeline lineno="9"><highlight class="normal"></highlight><highlight class="comment">/******<sp/>UART<sp/>Control<sp/>Codes<sp/>*****/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="10"><highlight class="normal"></highlight></codeline>
+<codeline lineno="11" refid="Driver__UART_8h_1adcc60cc34521546baac8483a4bf55301" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_UART_CONTROL_Pos<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>0</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="12" refid="Driver__UART_8h_1a6920ff7731387f17e74fbd55bc88a4ce" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_UART_CONTROL_Msk<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0xFFUL<sp/>&lt;&lt;<sp/>CSK_UART_CONTROL_Pos)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="13"><highlight class="normal"></highlight></codeline>
+<codeline lineno="14"><highlight class="normal"></highlight><highlight class="comment">/*-----<sp/>UART<sp/>Control<sp/>Codes:<sp/>Mode<sp/>-----*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="15" refid="Driver__UART_8h_1a93ec6bc4d251086d1d2828f440e139bf" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_UART_MODE_ASYNCHRONOUS<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x01UL<sp/>&lt;&lt;<sp/>CSK_UART_CONTROL_Pos)<sp/><sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="16" refid="Driver__UART_8h_1a59f90cbb85b35677f600877f101f7cad" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_UART_MODE_ASYNCHRONOUS_TIMEOUT<sp/>(0x02UL<sp/>&lt;&lt;<sp/>CSK_UART_CONTROL_Pos)<sp/><sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="17" refid="Driver__UART_8h_1a095092a0604959c36ba6426dc15b2c40" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_UART_SET_DEFAULT_TX_VALUE<sp/><sp/><sp/><sp/><sp/><sp/>(0x04UL<sp/>&lt;&lt;<sp/>CSK_UART_CONTROL_Pos)<sp/><sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="18" refid="Driver__UART_8h_1a3fc69d5e0a5d276e3ae81e2e36db9ef6" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_UART_MODE_HALF_DUPLEX<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x08UL<sp/>&lt;&lt;<sp/>CSK_UART_CONTROL_Pos)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="19" refid="Driver__UART_8h_1a480adc37840c7cc942644c3c8d1a8f8f" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_UART_MODE_HALF_DUPLEX_TIMEOUT<sp/><sp/>(0x10UL<sp/>&lt;&lt;<sp/>CSK_UART_CONTROL_Pos)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="20"><highlight class="normal"></highlight></codeline>
+<codeline lineno="21"><highlight class="normal"></highlight><highlight class="comment">/*-----<sp/>UART<sp/>Control<sp/>Codes:<sp/>Mode<sp/>Parameters:<sp/>Data<sp/>Bits<sp/>-----*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="22" refid="Driver__UART_8h_1a2123699b0b3091cd1ea8d1a9e4592b4b" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_UART_DATA_BITS_Pos<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>8</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="23" refid="Driver__UART_8h_1adbb47c74cfeb9e854e7ba3a8e59ec4e9" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_UART_DATA_BITS_Msk<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(7UL<sp/>&lt;&lt;<sp/>CSK_UART_DATA_BITS_Pos)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="24" refid="Driver__UART_8h_1a8d06adac0aab3708021730969d4a3bbe" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_UART_DATA_BITS_5<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(5UL<sp/>&lt;&lt;<sp/>CSK_UART_DATA_BITS_Pos)<sp/><sp/><sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="25" refid="Driver__UART_8h_1a6e89fae6169246412e953b68b5396d79" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_UART_DATA_BITS_6<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(6UL<sp/>&lt;&lt;<sp/>CSK_UART_DATA_BITS_Pos)<sp/><sp/><sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="26" refid="Driver__UART_8h_1a98c3328ee7a13090faad341cf819e672" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_UART_DATA_BITS_7<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(7UL<sp/>&lt;&lt;<sp/>CSK_UART_DATA_BITS_Pos)<sp/><sp/><sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="27" refid="Driver__UART_8h_1a8117f054b4f34eb8c2ff4acfd6599bbc" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_UART_DATA_BITS_8<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0UL<sp/>&lt;&lt;<sp/>CSK_UART_DATA_BITS_Pos)<sp/><sp/><sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="28"><highlight class="normal"></highlight></codeline>
+<codeline lineno="29"><highlight class="normal"></highlight><highlight class="comment">/*-----<sp/>UART<sp/>Control<sp/>Codes:<sp/>Mode<sp/>Parameters:<sp/>Parity<sp/>-----*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="30" refid="Driver__UART_8h_1adf468355e50d8a50cc1ddfd48496bc35" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_UART_PARITY_Pos<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>12</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="31" refid="Driver__UART_8h_1a1ba81839672d8af4f12d1d1aee9b0424" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_UART_PARITY_Msk<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(3UL<sp/>&lt;&lt;<sp/>CSK_UART_PARITY_Pos)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="32" refid="Driver__UART_8h_1aec8c6797530a86737eb0b00dc58cb616" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_UART_PARITY_NONE<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0UL<sp/>&lt;&lt;<sp/>CSK_UART_PARITY_Pos)<sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="33" refid="Driver__UART_8h_1aaea3dc14c20e5320f2f7250c61578069" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_UART_PARITY_EVEN<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(1UL<sp/>&lt;&lt;<sp/>CSK_UART_PARITY_Pos)<sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="34" refid="Driver__UART_8h_1a23592c742183fa98784ac1e9ab0c6596" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_UART_PARITY_ODD<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(2UL<sp/>&lt;&lt;<sp/>CSK_UART_PARITY_Pos)<sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="35"><highlight class="normal"></highlight></codeline>
+<codeline lineno="36"><highlight class="normal"></highlight><highlight class="comment">/*-----<sp/>UART<sp/>Control<sp/>Codes:<sp/>Mode<sp/>Parameters:<sp/>Stop<sp/>Bits<sp/>-----*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="37" refid="Driver__UART_8h_1addfba0e85c46f5d9a15945acee21f062" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_UART_STOP_BITS_Pos<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>14</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="38" refid="Driver__UART_8h_1af76edebcd4ea2de979fc5e909e422181" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_UART_STOP_BITS_Msk<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(3UL<sp/>&lt;&lt;<sp/>CSK_UART_STOP_BITS_Pos)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="39" refid="Driver__UART_8h_1afd0185a72829b22d428935d9da4cb019" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_UART_STOP_BITS_1<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0UL<sp/>&lt;&lt;<sp/>CSK_UART_STOP_BITS_Pos)<sp/><sp/><sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="40" refid="Driver__UART_8h_1a5b4604f1128fb821cadbf2b8c71ecf67" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_UART_STOP_BITS_2<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(1UL<sp/>&lt;&lt;<sp/>CSK_UART_STOP_BITS_Pos)<sp/><sp/><sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="41" refid="Driver__UART_8h_1a5a4c498a116aeb2ee5175d1d749d0c3c" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_UART_STOP_BITS_1_5<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(2UL<sp/>&lt;&lt;<sp/>CSK_UART_STOP_BITS_Pos)<sp/><sp/><sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="42"><highlight class="normal"></highlight></codeline>
+<codeline lineno="43"><highlight class="normal"></highlight><highlight class="comment">/*-----<sp/>UART<sp/>Control<sp/>Codes:<sp/>Mode<sp/>Parameters:<sp/>Flow<sp/>Control<sp/>-----*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="44" refid="Driver__UART_8h_1ae2b56d72e931b6f394f04db37194d75c" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_UART_FLOW_CONTROL_Pos<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>16</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="45" refid="Driver__UART_8h_1a4208b8ac4cbe145248fc2fa28d54822c" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_UART_FLOW_CONTROL_Msk<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(3UL<sp/>&lt;&lt;<sp/>CSK_UART_FLOW_CONTROL_Pos)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="46" refid="Driver__UART_8h_1aa73acae5f038f74d7f17a7800358b3a2" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_UART_FLOW_CONTROL_NONE<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0UL<sp/>&lt;&lt;<sp/>CSK_UART_FLOW_CONTROL_Pos)<sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="47" refid="Driver__UART_8h_1a5904f2861d804962211f58ac821b9ab2" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_UART_FLOW_CONTROL_RTS<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(1UL<sp/>&lt;&lt;<sp/>CSK_UART_FLOW_CONTROL_Pos)<sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="48" refid="Driver__UART_8h_1a870485d3b1eba2260d595084c3cb7b44" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_UART_FLOW_CONTROL_CTS<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(2UL<sp/>&lt;&lt;<sp/>CSK_UART_FLOW_CONTROL_Pos)<sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="49" refid="Driver__UART_8h_1acebeed89ad1684f635b17e788a4dc7ab" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_UART_FLOW_CONTROL_RTS_CTS<sp/><sp/><sp/><sp/><sp/><sp/>(3UL<sp/>&lt;&lt;<sp/>CSK_UART_FLOW_CONTROL_Pos)<sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="50"><highlight class="normal"></highlight></codeline>
+<codeline lineno="51"><highlight class="normal"></highlight></codeline>
+<codeline lineno="52"><highlight class="normal"></highlight><highlight class="comment">/*-----<sp/>UART<sp/>Control<sp/>Codes:<sp/>Function<sp/>Parameters:<sp/>Interrupt<sp/>&amp;<sp/>DMA<sp/>-----*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="53" refid="Driver__UART_8h_1a680f256109fb66e1a6789eb889533a4b" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_UART_Function_CONTROL_Pos<sp/><sp/><sp/><sp/><sp/><sp/>18</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="54" refid="Driver__UART_8h_1a23301aa9ca03cb6d2c584402cb183eb4" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_UART_Function_CONTROL_Msk<sp/><sp/><sp/><sp/><sp/>(1UL<sp/>&lt;&lt;<sp/>CSK_UART_Function_CONTROL_Pos)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="55" refid="Driver__UART_8h_1a628845117d532982626903d3de67c4f1" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_UART_Function_CONTROL_Int<sp/><sp/><sp/><sp/><sp/>(1UL<sp/>&lt;&lt;<sp/>CSK_UART_Function_CONTROL_Pos)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="56" refid="Driver__UART_8h_1adc2a7359fabac55f656dc0c3d2505487" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_UART_Function_CONTROL_Dma<sp/><sp/><sp/><sp/><sp/>(0UL<sp/>&lt;&lt;<sp/>CSK_UART_Function_CONTROL_Pos)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="57"><highlight class="normal"></highlight></codeline>
+<codeline lineno="58"><highlight class="normal"></highlight></codeline>
+<codeline lineno="59"><highlight class="normal"></highlight><highlight class="comment">/*-----<sp/>UART<sp/>Control<sp/>Codes:<sp/>GPIO<sp/>Parameters:<sp/>Custom<sp/>GPIO<sp/>&amp;<sp/>Default<sp/>GPIO<sp/>-----*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="60" refid="Driver__UART_8h_1a52ada1216572da3cc0cafe03f07420b1" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_UART_GPIO_CONTROL_Pos<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>19</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="61" refid="Driver__UART_8h_1aa0c25d3636bcaf18480b79527302cf02" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_UART_GPIO_CONTROL_Msk<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(1UL<sp/>&lt;&lt;<sp/>CSK_UART_GPIO_CONTROL_Pos)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="62" refid="Driver__UART_8h_1a9c063dd85d1bfdd94d4045c7c2fec7c2" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_UART_GPIO_CONTROL_CUSTOM<sp/><sp/><sp/><sp/><sp/><sp/>(1UL<sp/>&lt;&lt;<sp/>CSK_UART_GPIO_CONTROL_Pos)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="63" refid="Driver__UART_8h_1a88e7b0b3bfcc239bc65cdbf56139a4c0" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_UART_GPIO_CONTROL_DEFAULT<sp/><sp/><sp/><sp/><sp/>(0UL<sp/>&lt;&lt;<sp/>CSK_UART_GPIO_CONTROL_Pos)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="64"><highlight class="normal"></highlight></codeline>
+<codeline lineno="65"><highlight class="normal"></highlight></codeline>
+<codeline lineno="66"><highlight class="normal"></highlight><highlight class="comment">/*-----<sp/>UART<sp/>Control<sp/>Codes:<sp/>Miscellaneous<sp/>Controls<sp/><sp/>-----*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="67" refid="Driver__UART_8h_1a496ef8d5f9765322c874b9b30c4beae9" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_UART_CONTROL_TX<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x15UL<sp/>&lt;&lt;<sp/>CSK_UART_CONTROL_Pos)<sp/><sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="68" refid="Driver__UART_8h_1a2a9695bc8dae5c8f8ae889c98c19e161" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_UART_CONTROL_RX<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x16UL<sp/>&lt;&lt;<sp/>CSK_UART_CONTROL_Pos)<sp/><sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="69" refid="Driver__UART_8h_1ac8bd2bdb9ea9f6c93b073599829d2f45" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_UART_CONTROL_BREAK<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x17UL<sp/>&lt;&lt;<sp/>CSK_UART_CONTROL_Pos)<sp/><sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="70" refid="Driver__UART_8h_1ac076af70dff8a67ec5a32f81f4ac862c" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_UART_ABORT_SEND<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x18UL<sp/>&lt;&lt;<sp/>CSK_UART_CONTROL_Pos)<sp/><sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="71" refid="Driver__UART_8h_1a87d443f624422c5fdc58dc2c81b18ebd" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_UART_ABORT_RECEIVE<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x19UL<sp/>&lt;&lt;<sp/>CSK_UART_CONTROL_Pos)<sp/><sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="72" refid="Driver__UART_8h_1a3ea8ed8ea243de146bb6407c4c3ed7ad" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_UART_DISABLE_TX_INT<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x20UL<sp/>&lt;&lt;<sp/>CSK_UART_CONTROL_Pos)<sp/><sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="73"><highlight class="normal"></highlight></codeline>
+<codeline lineno="74"><highlight class="normal"></highlight></codeline>
+<codeline lineno="75"><highlight class="normal"></highlight></codeline>
+<codeline lineno="76"><highlight class="normal"></highlight><highlight class="comment">/******<sp/>UART<sp/>specific<sp/>error<sp/>codes<sp/>*****/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="77" refid="Driver__UART_8h_1a124256a11c85ee5a7fc17136ff79b863" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_UART_ERROR_MODE<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(CSK_DRIVER_ERROR_SPECIFIC<sp/>-<sp/>1)<sp/><sp/><sp/><sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="78" refid="Driver__UART_8h_1aec8cfdf3a6e7919eba7977645669a1f3" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_UART_ERROR_BAUDRATE<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(CSK_DRIVER_ERROR_SPECIFIC<sp/>-<sp/>2)<sp/><sp/><sp/><sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="79" refid="Driver__UART_8h_1a9c4c2cb545ece1d79d6d723a4bb4c990" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_UART_ERROR_DATA_BITS<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(CSK_DRIVER_ERROR_SPECIFIC<sp/>-<sp/>3)<sp/><sp/><sp/><sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="80" refid="Driver__UART_8h_1a750c0f03f0886f318dd5a7ca50b7f124" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_UART_ERROR_PARITY<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(CSK_DRIVER_ERROR_SPECIFIC<sp/>-<sp/>4)<sp/><sp/><sp/><sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="81" refid="Driver__UART_8h_1a371921d04f5d9209e0991dc4c7a44f53" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_UART_ERROR_STOP_BITS<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(CSK_DRIVER_ERROR_SPECIFIC<sp/>-<sp/>5)<sp/><sp/><sp/><sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="82" refid="Driver__UART_8h_1ab616d4bd6a032996600948b5c7a2c97a" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_UART_ERROR_FLOW_CONTROL<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(CSK_DRIVER_ERROR_SPECIFIC<sp/>-<sp/>6)<sp/><sp/><sp/><sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="83"><highlight class="normal"></highlight></codeline>
+<codeline lineno="84"><highlight class="normal"></highlight></codeline>
+<codeline lineno="88"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal">_CSK_UART_STATUS<sp/>{</highlight></codeline>
+<codeline lineno="89"><highlight class="normal"><sp/><sp/>uint32_t<sp/>tx_busy<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>:<sp/>1;<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="90"><highlight class="normal"><sp/><sp/>uint32_t<sp/>rx_busy<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>:<sp/>1;<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="91"><highlight class="normal"><sp/><sp/>uint32_t<sp/>tx_underflow<sp/><sp/><sp/><sp/><sp/>:<sp/>1;<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="92"><highlight class="normal"><sp/><sp/>uint32_t<sp/>rx_overflow<sp/><sp/><sp/><sp/><sp/><sp/>:<sp/>1;<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="93"><highlight class="normal"><sp/><sp/>uint32_t<sp/>rx_break<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>:<sp/>1;<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="94"><highlight class="normal"><sp/><sp/>uint32_t<sp/>rx_framing_error<sp/>:<sp/>1;<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="95"><highlight class="normal"><sp/><sp/>uint32_t<sp/>rx_parity_error<sp/><sp/>:<sp/>1;<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="96"><highlight class="normal"><sp/><sp/>uint32_t<sp/><ref refid="client_2disk__mem_8h_1aa43c4c21b173ada1b6b7568956f0d650" kindref="member">reserved</ref><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>:<sp/>25;</highlight></codeline>
+<codeline lineno="97" refid="Driver__UART_8h_1ac3fecc00219e874a55615a5009365089" refkind="member"><highlight class="normal">}<sp/><ref refid="Driver__UART_8h_1ac3fecc00219e874a55615a5009365089" kindref="member">CSK_UART_STATUS</ref>;</highlight></codeline>
+<codeline lineno="98"><highlight class="normal"></highlight></codeline>
+<codeline lineno="99"><highlight class="normal"></highlight><highlight class="comment">/******<sp/>UART<sp/>Event<sp/>*****/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="100" refid="Driver__UART_8h_1ab5d75eb0c936a917689297132f2c7839" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_UART_EVENT_SEND_COMPLETE<sp/><sp/><sp/><sp/><sp/><sp/><sp/>(1UL<sp/>&lt;&lt;<sp/>0)<sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="101" refid="Driver__UART_8h_1a0e0cc746ade886ce28cd5b88fa163240" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_UART_EVENT_RECEIVE_COMPLETE<sp/><sp/><sp/><sp/>(1UL<sp/>&lt;&lt;<sp/>1)<sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="102" refid="Driver__UART_8h_1a7c24ebfcc811f4db8c5169f546df7c07" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_UART_EVENT_TX_OVERFLOW<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(1UL<sp/>&lt;&lt;<sp/>2)<sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="103" refid="Driver__UART_8h_1a92ac63f633f334a8745666033d1098a7" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_UART_EVENT_TX_COMPLETE<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(1UL<sp/>&lt;&lt;<sp/>3)<sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="104" refid="Driver__UART_8h_1a09794998d57a63ce7a5ea5987195ce12" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_UART_EVENT_TX_UNDERFLOW<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(1UL<sp/>&lt;&lt;<sp/>4)<sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="105" refid="Driver__UART_8h_1a060f2bd964c56813153e90f0d6cb3fa0" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_UART_EVENT_RX_OVERFLOW<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(1UL<sp/>&lt;&lt;<sp/>5)<sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="106" refid="Driver__UART_8h_1a8ad69a84efe8cc79034f3a63fbc6b434" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_UART_EVENT_RX_TIMEOUT<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(1UL<sp/>&lt;&lt;<sp/>6)<sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="107" refid="Driver__UART_8h_1ac4e029fc3bc16c4efaaed98dbcb5c073" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_UART_EVENT_RX_BREAK<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(1UL<sp/>&lt;&lt;<sp/>7)<sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="108" refid="Driver__UART_8h_1a902a63816e60d2e040b309e558e33450" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_UART_EVENT_RX_FRAMING_ERROR<sp/><sp/><sp/><sp/>(1UL<sp/>&lt;&lt;<sp/>8)<sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="109" refid="Driver__UART_8h_1a861c4b30e4a7f8202b2e1db78a34dfdf" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_UART_EVENT_RX_PARITY_ERROR<sp/><sp/><sp/><sp/><sp/>(1UL<sp/>&lt;&lt;<sp/>9)<sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="110" refid="Driver__UART_8h_1a41f9d0d552a26baa17ac1f7d46ffac69" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_UART_EVENT_CTS<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(1UL<sp/>&lt;&lt;<sp/>10)<sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="111"><highlight class="normal"></highlight></codeline>
+<codeline lineno="112"><highlight class="normal"></highlight></codeline>
+<codeline lineno="113"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Function<sp/>documentation</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="114"><highlight class="normal"></highlight></codeline>
+<codeline lineno="115" refid="Driver__UART_8h_1a6a64a05ad47d88369ede2417dc01bf4b" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/>void<sp/>(*<ref refid="Driver__UART_8h_1a6a64a05ad47d88369ede2417dc01bf4b" kindref="member">CSK_UART_SignalEvent_t</ref>)<sp/>(uint32_t<sp/>event,<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/>workspace);<sp/><sp/></highlight></codeline>
+<codeline lineno="116"><highlight class="normal"></highlight></codeline>
+<codeline lineno="117"><highlight class="normal"></highlight></codeline>
+<codeline lineno="118"><highlight class="normal"></highlight><highlight class="comment">/*</highlight></codeline>
+<codeline lineno="119"><highlight class="comment"><sp/>*<sp/>Function<sp/>name:<sp/>CSK_UART_GetVersion</highlight></codeline>
+<codeline lineno="120"><highlight class="comment"><sp/>*<sp/>Function<sp/>description:<sp/>获取设备和API的版本信息</highlight></codeline>
+<codeline lineno="121"><highlight class="comment"><sp/>*<sp/>Parameter<sp/>list:</highlight></codeline>
+<codeline lineno="122"><highlight class="comment"><sp/>*<sp/>Return:</highlight></codeline>
+<codeline lineno="123"><highlight class="comment"><sp/>*<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>返回版本信息，详见Driver_Common.h</highlight></codeline>
+<codeline lineno="124"><highlight class="comment"><sp/>*<sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="125"><highlight class="normal"><ref refid="Driver__Common_8h_1a5bb0cc88f57371dda97b753ecd447a99" kindref="member">CSK_DRIVER_VERSION</ref><sp/><ref refid="Driver__UART_8h_1a3e5d92d2cce6d18ee06c0db8cb1379b5" kindref="member">UART_GetVersion</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="126"><highlight class="normal"></highlight></codeline>
+<codeline lineno="127"><highlight class="normal"></highlight></codeline>
+<codeline lineno="128"><highlight class="normal"></highlight></codeline>
+<codeline lineno="129"><highlight class="normal"></highlight><highlight class="comment">/*</highlight></codeline>
+<codeline lineno="130"><highlight class="comment"><sp/>*<sp/>Function<sp/>name:<sp/>UART_Initialize</highlight></codeline>
+<codeline lineno="131"><highlight class="comment"><sp/>*<sp/>Function<sp/>description:<sp/>注册回调函数和用户空间，初始化软件内部运行状态</highlight></codeline>
+<codeline lineno="132"><highlight class="comment"><sp/>*<sp/>Parameter<sp/>list:</highlight></codeline>
+<codeline lineno="133"><highlight class="comment"><sp/>*<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>res:<sp/><sp/><sp/><sp/><sp/><sp/><sp/>设备描述符，可以通过UARTX()函数获取该实例</highlight></codeline>
+<codeline lineno="134"><highlight class="comment"><sp/>*<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>cb_event:<sp/><sp/>用户回调函数</highlight></codeline>
+<codeline lineno="135"><highlight class="comment"><sp/>*<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>workspace:<sp/>用户可传入参数，程序内部不会更改该参数，会在回调函数中传出该指针</highlight></codeline>
+<codeline lineno="136"><highlight class="comment"><sp/>*<sp/>Return:</highlight></codeline>
+<codeline lineno="137"><highlight class="comment"><sp/>*<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>通用返回代码，详见Driver_Common.h</highlight></codeline>
+<codeline lineno="138"><highlight class="comment"><sp/>*<sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="139"><highlight class="normal">int32_t<sp/><sp/><ref refid="Driver__UART_8h_1a81c9f77deef70fd20394e62760fdd5c2" kindref="member">UART_Initialize</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*res,<sp/><ref refid="Driver__UART_8h_1a6a64a05ad47d88369ede2417dc01bf4b" kindref="member">CSK_UART_SignalEvent_t</ref><sp/>cb_event,<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/>workspace);</highlight></codeline>
+<codeline lineno="140"><highlight class="normal"></highlight></codeline>
+<codeline lineno="141"><highlight class="normal"></highlight></codeline>
+<codeline lineno="142"><highlight class="normal"></highlight></codeline>
+<codeline lineno="143"><highlight class="normal"></highlight><highlight class="comment">/*</highlight></codeline>
+<codeline lineno="144"><highlight class="comment"><sp/>*<sp/>Function<sp/>name:<sp/>UART_Uninitialize</highlight></codeline>
+<codeline lineno="145"><highlight class="comment"><sp/>*<sp/>Function<sp/>description:<sp/>注销回调函数和用户空间，初始化软件内部运行状态</highlight></codeline>
+<codeline lineno="146"><highlight class="comment"><sp/>*<sp/>Parameter<sp/>list:</highlight></codeline>
+<codeline lineno="147"><highlight class="comment"><sp/>*<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>res:<sp/><sp/><sp/><sp/><sp/><sp/><sp/>设备描述符，可以通过UARTX()函数获取该实例</highlight></codeline>
+<codeline lineno="148"><highlight class="comment"><sp/>*<sp/>Return:</highlight></codeline>
+<codeline lineno="149"><highlight class="comment"><sp/>*<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>通用返回代码，详见Driver_Common.h</highlight></codeline>
+<codeline lineno="150"><highlight class="comment"><sp/>*<sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="151"><highlight class="normal">int32_t<sp/><sp/><ref refid="Driver__UART_8h_1a11e1358ab8141842fe8b2d571bb71464" kindref="member">UART_Uninitialize</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*res);</highlight></codeline>
+<codeline lineno="152"><highlight class="normal"></highlight></codeline>
+<codeline lineno="153"><highlight class="normal"></highlight></codeline>
+<codeline lineno="154"><highlight class="normal"></highlight></codeline>
+<codeline lineno="155"><highlight class="normal"></highlight><highlight class="comment">/*</highlight></codeline>
+<codeline lineno="156"><highlight class="comment"><sp/>*<sp/>Function<sp/>name:<sp/>UART_Initialize</highlight></codeline>
+<codeline lineno="157"><highlight class="comment"><sp/>*<sp/>Function<sp/>description:<sp/>使能和失能UART设备，配置软件中断</highlight></codeline>
+<codeline lineno="158"><highlight class="comment"><sp/>*<sp/>Parameter<sp/>list:</highlight></codeline>
+<codeline lineno="159"><highlight class="comment"><sp/>*<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>res:<sp/><sp/><sp/><sp/><sp/><sp/><sp/>设备描述符，可以通过UARTX()函数获取该实例</highlight></codeline>
+<codeline lineno="160"><highlight class="comment"><sp/>*<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>state:<sp/><sp/><sp/><sp/><sp/>具体参数详见Driver_Common.h</highlight></codeline>
+<codeline lineno="161"><highlight class="comment"><sp/>*<sp/>Return:</highlight></codeline>
+<codeline lineno="162"><highlight class="comment"><sp/>*<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>通用返回代码，详见Driver_Common.h</highlight></codeline>
+<codeline lineno="163"><highlight class="comment"><sp/>*<sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="164"><highlight class="normal">int32_t<sp/><sp/><ref refid="Driver__UART_8h_1a5a9a5d7c717ce98fbccb37a49971180a" kindref="member">UART_PowerControl</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*res,<sp/><ref refid="Driver__Common_8h_1acbec325fbdaf2e9c14bb4ddcef23d224" kindref="member">CSK_POWER_STATE</ref><sp/>state);</highlight></codeline>
+<codeline lineno="165"><highlight class="normal"></highlight></codeline>
+<codeline lineno="166"><highlight class="normal"></highlight></codeline>
+<codeline lineno="167"><highlight class="normal"></highlight></codeline>
+<codeline lineno="168"><highlight class="normal"></highlight><highlight class="comment">/*</highlight></codeline>
+<codeline lineno="169"><highlight class="comment"><sp/>*<sp/>Function<sp/>name:<sp/>UART_Control</highlight></codeline>
+<codeline lineno="170"><highlight class="comment"><sp/>*<sp/>Function<sp/>description:<sp/>配置UART设备参数，可选参数详见Driver_UART.h</highlight></codeline>
+<codeline lineno="171"><highlight class="comment"><sp/>*<sp/>Parameter<sp/>list:</highlight></codeline>
+<codeline lineno="172"><highlight class="comment"><sp/>*<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>res:<sp/><sp/><sp/><sp/><sp/><sp/><sp/>设备描述符，可以通过UARTX()函数获取该实例</highlight></codeline>
+<codeline lineno="173"><highlight class="comment"><sp/>*<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>control:<sp/><sp/><sp/>配置参数</highlight></codeline>
+<codeline lineno="174"><highlight class="comment"><sp/>*<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>arg:<sp/><sp/><sp/><sp/><sp/><sp/><sp/>可选择参数</highlight></codeline>
+<codeline lineno="175"><highlight class="comment"><sp/>*<sp/>Return:</highlight></codeline>
+<codeline lineno="176"><highlight class="comment"><sp/>*<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>通用返回代码，详见Driver_Common.h</highlight></codeline>
+<codeline lineno="177"><highlight class="comment"><sp/>*<sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="178"><highlight class="normal">int32_t<sp/><sp/><ref refid="Driver__UART_8h_1ad008130280c6b60564d5e11b2cab57ba" kindref="member">UART_Control</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*res,<sp/>uint32_t<sp/>control,<sp/>uint32_t<sp/>arg);</highlight></codeline>
+<codeline lineno="179"><highlight class="normal"></highlight></codeline>
+<codeline lineno="180"><highlight class="normal"></highlight></codeline>
+<codeline lineno="181"><highlight class="normal"></highlight></codeline>
+<codeline lineno="182"><highlight class="normal"></highlight><highlight class="comment">/*</highlight></codeline>
+<codeline lineno="183"><highlight class="comment"><sp/>*<sp/>Function<sp/>name:<sp/>UART_Send</highlight></codeline>
+<codeline lineno="184"><highlight class="comment"><sp/>*<sp/>Function<sp/>description:<sp/>UART传输函数</highlight></codeline>
+<codeline lineno="185"><highlight class="comment"><sp/>*<sp/>Parameter<sp/>list:</highlight></codeline>
+<codeline lineno="186"><highlight class="comment"><sp/>*<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>res:<sp/><sp/><sp/><sp/><sp/><sp/><sp/>设备描述符，可以通过UARTX()函数获取该实例</highlight></codeline>
+<codeline lineno="187"><highlight class="comment"><sp/>*<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>data:<sp/><sp/><sp/><sp/><sp/><sp/>需要传输的缓冲区</highlight></codeline>
+<codeline lineno="188"><highlight class="comment"><sp/>*<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>num:<sp/><sp/><sp/><sp/><sp/><sp/><sp/>data缓冲区的大小</highlight></codeline>
+<codeline lineno="189"><highlight class="comment"><sp/>*<sp/>Return:</highlight></codeline>
+<codeline lineno="190"><highlight class="comment"><sp/>*<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>通用返回代码，详见Driver_Common.h</highlight></codeline>
+<codeline lineno="191"><highlight class="comment"><sp/>*<sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="192"><highlight class="normal">int32_t<sp/><sp/><ref refid="Driver__UART_8h_1a18e10c66f08438853b9173fefe1bb642" kindref="member">UART_Send</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*res,<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*data,<sp/>uint32_t<sp/>num);</highlight></codeline>
+<codeline lineno="193"><highlight class="normal"></highlight></codeline>
+<codeline lineno="194"><highlight class="normal"></highlight></codeline>
+<codeline lineno="195"><highlight class="normal">int32_t<sp/><sp/><ref refid="Driver__UART_8h_1a25a58446c113921ecd33e93c8dd93a6d" kindref="member">UART_Send_IT</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*res,<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*data,<sp/>uint32_t<sp/>num);</highlight></codeline>
+<codeline lineno="196"><highlight class="normal"></highlight></codeline>
+<codeline lineno="197"><highlight class="normal"></highlight><highlight class="comment">/*</highlight></codeline>
+<codeline lineno="198"><highlight class="comment"><sp/>*<sp/>Function<sp/>name:<sp/>UART_Receive</highlight></codeline>
+<codeline lineno="199"><highlight class="comment"><sp/>*<sp/>Function<sp/>description:<sp/>UART接收函数</highlight></codeline>
+<codeline lineno="200"><highlight class="comment"><sp/>*<sp/>Parameter<sp/>list:</highlight></codeline>
+<codeline lineno="201"><highlight class="comment"><sp/>*<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>res:<sp/><sp/><sp/><sp/><sp/><sp/><sp/>设备描述符，可以通过UARTX()函数获取该实例</highlight></codeline>
+<codeline lineno="202"><highlight class="comment"><sp/>*<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>data:<sp/><sp/><sp/><sp/><sp/><sp/>需要接收的缓冲区</highlight></codeline>
+<codeline lineno="203"><highlight class="comment"><sp/>*<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>num:<sp/><sp/><sp/><sp/><sp/><sp/><sp/>data缓冲区的大小</highlight></codeline>
+<codeline lineno="204"><highlight class="comment"><sp/>*<sp/>Return:</highlight></codeline>
+<codeline lineno="205"><highlight class="comment"><sp/>*<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>通用返回代码，详见Driver_Common.h</highlight></codeline>
+<codeline lineno="206"><highlight class="comment"><sp/>*<sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="207"><highlight class="normal">int32_t<sp/><sp/><ref refid="Driver__UART_8h_1ad48e48c1b3ea8deab997cd0b2cc2071e" kindref="member">UART_Receive</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*res,<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*data,<sp/>uint32_t<sp/>num);</highlight></codeline>
+<codeline lineno="208"><highlight class="normal"></highlight></codeline>
+<codeline lineno="209"><highlight class="normal">int32_t<sp/><sp/><ref refid="Driver__UART_8h_1a7fc98889fa6988ef9e14c7933251fc26" kindref="member">UART_Receive_IT</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*res,<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*data,<sp/>uint32_t<sp/>num);</highlight></codeline>
+<codeline lineno="210"><highlight class="normal"></highlight></codeline>
+<codeline lineno="211"><highlight class="normal"></highlight><highlight class="comment">/*</highlight></codeline>
+<codeline lineno="212"><highlight class="comment"><sp/>*<sp/>Function<sp/>name:<sp/>UART_GetTxCount</highlight></codeline>
+<codeline lineno="213"><highlight class="comment"><sp/>*<sp/>Function<sp/>description:<sp/>获取已经传输的大小</highlight></codeline>
+<codeline lineno="214"><highlight class="comment"><sp/>*<sp/>Parameter<sp/>list:</highlight></codeline>
+<codeline lineno="215"><highlight class="comment"><sp/>*<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>res:<sp/><sp/><sp/><sp/><sp/><sp/><sp/>设备描述符，可以通过UARTX()函数获取该实例</highlight></codeline>
+<codeline lineno="216"><highlight class="comment"><sp/>*<sp/>Return:</highlight></codeline>
+<codeline lineno="217"><highlight class="comment"><sp/>*<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>通用返回代码，详见Driver_Common.h</highlight></codeline>
+<codeline lineno="218"><highlight class="comment"><sp/>*<sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="219"><highlight class="normal">uint32_t<sp/><ref refid="Driver__UART_8h_1a97f2066ebd064d9a7f247e7a34b62103" kindref="member">UART_GetTxCount</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*res);</highlight></codeline>
+<codeline lineno="220"><highlight class="normal"></highlight></codeline>
+<codeline lineno="221"><highlight class="normal"></highlight></codeline>
+<codeline lineno="222"><highlight class="normal"></highlight></codeline>
+<codeline lineno="223"><highlight class="normal"></highlight><highlight class="comment">/*</highlight></codeline>
+<codeline lineno="224"><highlight class="comment"><sp/>*<sp/>Function<sp/>name:<sp/>UART_GetRxCount</highlight></codeline>
+<codeline lineno="225"><highlight class="comment"><sp/>*<sp/>Function<sp/>description:<sp/>获取已经接收的大小</highlight></codeline>
+<codeline lineno="226"><highlight class="comment"><sp/>*<sp/>Parameter<sp/>list:</highlight></codeline>
+<codeline lineno="227"><highlight class="comment"><sp/>*<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>res:<sp/><sp/><sp/><sp/><sp/><sp/><sp/>设备描述符，可以通过UARTX()函数获取该实例</highlight></codeline>
+<codeline lineno="228"><highlight class="comment"><sp/>*<sp/>Return:</highlight></codeline>
+<codeline lineno="229"><highlight class="comment"><sp/>*<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>通用返回代码，详见Driver_Common.h</highlight></codeline>
+<codeline lineno="230"><highlight class="comment"><sp/>*<sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="231"><highlight class="normal">uint32_t<sp/><ref refid="Driver__UART_8h_1ae344e1893c6208dfe81a0887fa808280" kindref="member">UART_GetRxCount</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*res);</highlight></codeline>
+<codeline lineno="232"><highlight class="normal"></highlight></codeline>
+<codeline lineno="233"><highlight class="normal"></highlight></codeline>
+<codeline lineno="234"><highlight class="normal"></highlight></codeline>
+<codeline lineno="235"><highlight class="normal"></highlight><highlight class="comment">/*</highlight></codeline>
+<codeline lineno="236"><highlight class="comment"><sp/>*<sp/>Function<sp/>name:<sp/>UART_GetStatus</highlight></codeline>
+<codeline lineno="237"><highlight class="comment"><sp/>*<sp/>Function<sp/>description:<sp/>获取UART运行状态</highlight></codeline>
+<codeline lineno="238"><highlight class="comment"><sp/>*<sp/>Parameter<sp/>list:</highlight></codeline>
+<codeline lineno="239"><highlight class="comment"><sp/>*<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>res:<sp/><sp/><sp/><sp/><sp/><sp/><sp/>设备描述符，可以通过UARTX()函数获取该实例</highlight></codeline>
+<codeline lineno="240"><highlight class="comment"><sp/>*<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>stat:<sp/><sp/><sp/><sp/><sp/><sp/>运行状态指针</highlight></codeline>
+<codeline lineno="241"><highlight class="comment"><sp/>*<sp/>Return:</highlight></codeline>
+<codeline lineno="242"><highlight class="comment"><sp/>*<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>通用返回代码，详见Driver_Common.h</highlight></codeline>
+<codeline lineno="243"><highlight class="comment"><sp/>*<sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="244"><highlight class="normal">int32_t<sp/><sp/><ref refid="Driver__UART_8h_1a392c542d517dbad4b08006afc5bea9aa" kindref="member">UART_GetStatus</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*res,<sp/><ref refid="Driver__UART_8h_1ac3fecc00219e874a55615a5009365089" kindref="member">CSK_UART_STATUS</ref>*<sp/><ref refid="lite__dac_8c_1a13f740fb341276bbd4f6e6a399b52e50" kindref="member">stat</ref>);</highlight></codeline>
+<codeline lineno="245"><highlight class="normal"></highlight></codeline>
+<codeline lineno="246"><highlight class="normal"></highlight></codeline>
+<codeline lineno="247"><highlight class="normal"></highlight><highlight class="comment">/*</highlight></codeline>
+<codeline lineno="248"><highlight class="comment"><sp/>*<sp/>获取设备实例函数</highlight></codeline>
+<codeline lineno="249"><highlight class="comment"><sp/>*<sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="250"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/><ref refid="Driver__UART_8h_1a96c0611cb637fe74873104c79a3bb03b" kindref="member">UART0</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="251"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/><ref refid="Driver__UART_8h_1a5dcf7015fc5aaef75d6e75caf8a85625" kindref="member">UART1</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="252"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/><ref refid="Driver__UART_8h_1ab88cec00728ac85937d64e22c874e6fb" kindref="member">UART2</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="253"><highlight class="normal"></highlight></codeline>
+<codeline lineno="254"><highlight class="normal"></highlight><highlight class="preprocessor">#endif<sp/></highlight><highlight class="comment">/*<sp/>DRIVER_UART_H_<sp/>*/</highlight><highlight class="preprocessor"></highlight></codeline>
+    </programlisting>
+    <location file="arcs-base/hal/chip/arcs/include/Driver_UART.h"/>
+  </compounddef>
+</doxygen>

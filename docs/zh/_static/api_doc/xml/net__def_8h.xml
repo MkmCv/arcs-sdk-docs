@@ -1,0 +1,128 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="net__def_8h" kind="file" language="C++">
+    <compoundname>net_def.h</compoundname>
+    <includes local="yes">lwip/tcpip.h</includes>
+    <includedby refid="net__al_8h" local="yes">arcs-base/hal/chip/arcs/include/net/net_al.h</includedby>
+    <includedby refid="wlif_8h" local="yes">arcs-base/hal/chip/arcs/include/net/wlif.h</includedby>
+    <incdepgraph>
+      <node id="1">
+        <label>arcs-base/hal/chip/arcs/include/net/net_def.h</label>
+        <link refid="net__def_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>lwip/tcpip.h</label>
+      </node>
+    </incdepgraph>
+    <invincdepgraph>
+      <node id="2">
+        <label>arcs-base/hal/chip/arcs/include/net/net_al.h</label>
+        <link refid="net__al_8h"/>
+      </node>
+      <node id="1">
+        <label>arcs-base/hal/chip/arcs/include/net/net_def.h</label>
+        <link refid="net__def_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="3">
+        <label>arcs-base/hal/chip/arcs/include/net/wlif.h</label>
+        <link refid="wlif_8h"/>
+      </node>
+    </invincdepgraph>
+    <sectiondef kind="define">
+      <memberdef kind="define" id="net__def_8h_1a9d57b80b8d5891f01418424cd2d6f7e3" prot="public" static="no">
+        <name>NET_AL_MAX_IFNAME</name>
+        <initializer>4</initializer>
+        <briefdescription>
+<para>Maximum size of a interface name (including null character) </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_def.h" line="36" column="9" bodyfile="arcs-base/hal/chip/arcs/include/net/net_def.h" bodystart="36" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="typedef">
+      <memberdef kind="typedef" id="net__def_8h_1a2fccafddd2d0e288c0d811f67847861e" prot="public" static="no">
+        <type>struct netif</type>
+        <definition>typedef struct netif net_if_t</definition>
+        <argsstring></argsstring>
+        <name>net_if_t</name>
+        <briefdescription>
+<para>Net interface. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_def.h" line="27" column="20" bodyfile="arcs-base/hal/chip/arcs/include/net/net_def.h" bodystart="27" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="typedef" id="net__def_8h_1a494c8e5bfa0f8cff213f4d085d85815d" prot="public" static="no">
+        <type>struct pbuf_custom</type>
+        <definition>typedef struct pbuf_custom net_buf_rx_t</definition>
+        <argsstring></argsstring>
+        <name>net_buf_rx_t</name>
+        <briefdescription>
+<para>Net buffer. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_def.h" line="30" column="26" bodyfile="arcs-base/hal/chip/arcs/include/net/net_def.h" bodystart="30" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="typedef" id="net__def_8h_1aa82db040d9768ea6354a09b849301aff" prot="public" static="no">
+        <type>struct pbuf</type>
+        <definition>typedef struct pbuf net_buf_tx_t</definition>
+        <argsstring></argsstring>
+        <name>net_buf_tx_t</name>
+        <briefdescription>
+<para>Net TX buffer. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_def.h" line="33" column="19" bodyfile="arcs-base/hal/chip/arcs/include/net/net_def.h" bodystart="33" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>Definitions related to the networking stack. </para>
+    </briefdescription>
+    <detaileddescription>
+<para>Copyright (C) ListenAI 2024-2025 </para>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="normal"></highlight></codeline>
+<codeline lineno="13"><highlight class="normal"></highlight><highlight class="preprocessor">#ifndef<sp/>NET_DEF_H_</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="14"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>NET_DEF_H_</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="15"><highlight class="normal"></highlight></codeline>
+<codeline lineno="16"><highlight class="normal"></highlight><highlight class="comment">/*</highlight></codeline>
+<codeline lineno="17"><highlight class="comment"><sp/>*<sp/>INCLUDE<sp/>FILES</highlight></codeline>
+<codeline lineno="18"><highlight class="comment"><sp/>****************************************************************************************</highlight></codeline>
+<codeline lineno="19"><highlight class="comment"><sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="20"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;lwip/tcpip.h&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="21"><highlight class="normal"></highlight></codeline>
+<codeline lineno="22"><highlight class="normal"></highlight><highlight class="comment">/*</highlight></codeline>
+<codeline lineno="23"><highlight class="comment"><sp/>*<sp/>DEFINITIONS</highlight></codeline>
+<codeline lineno="24"><highlight class="comment"><sp/>****************************************************************************************</highlight></codeline>
+<codeline lineno="25"><highlight class="comment"><sp/>*/</highlight></codeline>
+<codeline lineno="27" refid="net__def_8h_1a2fccafddd2d0e288c0d811f67847861e" refkind="member"><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal">netif<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="net__def_8h_1a2fccafddd2d0e288c0d811f67847861e" kindref="member">net_if_t</ref>;</highlight></codeline>
+<codeline lineno="28"><highlight class="normal"></highlight></codeline>
+<codeline lineno="30" refid="net__def_8h_1a494c8e5bfa0f8cff213f4d085d85815d" refkind="member"><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal">pbuf_custom<sp/><sp/><ref refid="net__def_8h_1a494c8e5bfa0f8cff213f4d085d85815d" kindref="member">net_buf_rx_t</ref>;</highlight></codeline>
+<codeline lineno="31"><highlight class="normal"></highlight></codeline>
+<codeline lineno="33" refid="net__def_8h_1aa82db040d9768ea6354a09b849301aff" refkind="member"><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal">pbuf<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="net__def_8h_1aa82db040d9768ea6354a09b849301aff" kindref="member">net_buf_tx_t</ref>;</highlight></codeline>
+<codeline lineno="34"><highlight class="normal"></highlight></codeline>
+<codeline lineno="36" refid="net__def_8h_1a9d57b80b8d5891f01418424cd2d6f7e3" refkind="member"><highlight class="preprocessor">#define<sp/>NET_AL_MAX_IFNAME<sp/>4</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="37"><highlight class="normal"></highlight></codeline>
+<codeline lineno="38"><highlight class="normal"></highlight><highlight class="preprocessor">#endif<sp/></highlight><highlight class="comment">//<sp/>NET_DEF_H_</highlight><highlight class="normal"></highlight></codeline>
+    </programlisting>
+    <location file="arcs-base/hal/chip/arcs/include/net/net_def.h"/>
+  </compounddef>
+</doxygen>

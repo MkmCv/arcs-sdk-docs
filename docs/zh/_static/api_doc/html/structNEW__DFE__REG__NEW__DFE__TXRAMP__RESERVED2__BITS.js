@@ -1,0 +1,4 @@
+var structNEW__DFE__REG__NEW__DFE__TXRAMP__RESERVED2__BITS =
+[
+    [ "RESV_0_31", "structNEW__DFE__REG__NEW__DFE__TXRAMP__RESERVED2__BITS.html#a0ef09e634e696c08a83e83e48152764d", null ]
+];

@@ -1,0 +1,4 @@
+var structBT__REG__RFTESTTXSTAT__BITS =
+[
+    [ "TXPKTCNT", "structBT__REG__RFTESTTXSTAT__BITS.html#a2e12b2b8b4488f55179dfa007f543784", null ]
+];

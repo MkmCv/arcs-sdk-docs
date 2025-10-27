@@ -1,0 +1,5 @@
+var structWIFI__MAC__PL__REG__MACCNTRL2REG__BITS =
+[
+    [ "RESV_1_31", "structWIFI__MAC__PL__REG__MACCNTRL2REG__BITS.html#aa9624de9860b93f2931d756859fbc218", null ],
+    [ "SOFTRESET", "structWIFI__MAC__PL__REG__MACCNTRL2REG__BITS.html#ad3a982d8017a1ac9e00a7d8954146f0c", null ]
+];

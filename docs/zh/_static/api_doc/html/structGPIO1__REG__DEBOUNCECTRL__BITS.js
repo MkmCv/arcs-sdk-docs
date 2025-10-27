@@ -1,0 +1,6 @@
+var structGPIO1__REG__DEBOUNCECTRL__BITS =
+[
+    [ "DBCLKSEL", "structGPIO1__REG__DEBOUNCECTRL__BITS.html#a6c02a702523cb6c2eb37e725fc1a08d2", null ],
+    [ "DBPRESCALE", "structGPIO1__REG__DEBOUNCECTRL__BITS.html#a3c0593d2944d38c419470f03b857355f", null ],
+    [ "RESV_8_30", "structGPIO1__REG__DEBOUNCECTRL__BITS.html#a9e2186215d1f96918cfb53ebaefdda21", null ]
+];

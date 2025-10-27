@@ -1,0 +1,6 @@
+var structBLE__REG__BLE__ISOGPIOCNTL__BITS =
+[
+    [ "BLE_ISOGPIOBEH", "structBLE__REG__BLE__ISOGPIOCNTL__BITS.html#a3ba6362530b949df1255047d2ff0a049", null ],
+    [ "BLE_ISOGPIOMSK", "structBLE__REG__BLE__ISOGPIOCNTL__BITS.html#a22ef92c1215355aaa7b3f1e0010680ec", null ],
+    [ "RESV_8_30", "structBLE__REG__BLE__ISOGPIOCNTL__BITS.html#a0e259e0da06460da188ab4a6baa3566f", null ]
+];

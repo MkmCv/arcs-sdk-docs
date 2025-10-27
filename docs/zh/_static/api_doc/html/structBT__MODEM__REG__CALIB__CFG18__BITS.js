@@ -1,0 +1,6 @@
+var structBT__MODEM__REG__CALIB__CFG18__BITS =
+[
+    [ "CALIBR_TESTVECTOR_30", "structBT__MODEM__REG__CALIB__CFG18__BITS.html#a199a16f8b5e13c90dc6e822305eceb24", null ],
+    [ "CALIBR_TESTVECTOR_31", "structBT__MODEM__REG__CALIB__CFG18__BITS.html#a6dcac78ba583a907e645e4f609203750", null ],
+    [ "RESV_24_31", "structBT__MODEM__REG__CALIB__CFG18__BITS.html#a0890b5ef57a5096826d8789987feba0f", null ]
+];

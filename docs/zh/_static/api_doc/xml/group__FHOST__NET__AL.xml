@@ -1,0 +1,1718 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="group__FHOST__NET__AL" kind="group">
+    <compoundname>FHOST_NET_AL</compoundname>
+    <title>FHOST_NET_AL</title>
+    <innerclass refid="structnetif__handle" prot="public">netif_handle</innerclass>
+    <innerclass refid="structnet__if__call__fun__t" prot="public">net_if_call_fun_t</innerclass>
+    <innerclass refid="structnet__tx__buf__head" prot="public">net_tx_buf_head</innerclass>
+    <innerclass refid="structnet__tx__buf__tag" prot="public">net_tx_buf_tag</innerclass>
+    <innerclass refid="structnet__short__tx__buf__tag" prot="public">net_short_tx_buf_tag</innerclass>
+    <innerclass refid="structnet__simsoc__tx__buf__tag" prot="public">net_simsoc_tx_buf_tag</innerclass>
+    <sectiondef kind="typedef">
+      <memberdef kind="typedef" id="group__FHOST__NET__AL_1ga09a156cc89944191260fed6bf8f02683" prot="public" static="no">
+        <type>struct <ref refid="structnetif__handle" kindref="compound">netif_handle</ref></type>
+        <definition>typedef struct netif_handle netif_handle_t</definition>
+        <argsstring></argsstring>
+        <name>netif_handle_t</name>
+        <briefdescription>
+<para>netif handle </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_al.h" line="102" column="16"/>
+      </memberdef>
+      <memberdef kind="typedef" id="group__FHOST__NET__AL_1ga1174bb05fd2196d24c6b461a4c4f7a73" prot="public" static="no">
+        <type>void(*</type>
+        <definition>typedef void(* net_buf_free_fn) (void *net_buf)</definition>
+        <argsstring>)(void *net_buf)</argsstring>
+        <name>net_buf_free_fn</name>
+        <briefdescription>
+<para>Prototype for a function to free a network buffer *<zwj/>/. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_al.h" line="104" column="9" bodyfile="arcs-base/hal/chip/arcs/include/net/net_al.h" bodystart="104" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="typedef" id="group__FHOST__NET__AL_1gae01949823a19ebc58241b37aff9b64e7" prot="public" static="no">
+        <type>void(*</type>
+        <definition>typedef void(* cb_fhost_tx) (uint32_t frame_id, bool acknowledged, void *arg)</definition>
+        <argsstring>)(uint32_t frame_id, bool acknowledged, void *arg)</argsstring>
+        <name>cb_fhost_tx</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_al.h" line="106" column="9" bodyfile="arcs-base/hal/chip/arcs/include/net/net_al.h" bodystart="106" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="typedef" id="group__FHOST__NET__AL_1ga4e29e727494bb458841bedd1d8f3d394" prot="public" static="no">
+        <type>struct <ref refid="structnet__if__call__fun__t" kindref="compound">net_if_call_fun_t</ref></type>
+        <definition>typedef struct net_if_call_fun_t net_if_call_fun</definition>
+        <argsstring></argsstring>
+        <name>net_if_call_fun</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_al.h" line="115" column="17"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="func">
+      <memberdef kind="function" id="group__FHOST__NET__AL_1gaca2433489aa40c652ea4f6ffb3493ffb" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>uint16_t</type>
+        <definition>uint16_t net_ip_chksum</definition>
+        <argsstring>(const void *dataptr, int len)</argsstring>
+        <name>net_ip_chksum</name>
+        <param>
+          <type>const void *</type>
+          <declname>dataptr</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>len</declname>
+        </param>
+        <briefdescription>
+<para>Call the checksum computation function of the TCP/IP stack. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">dataptr</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pointer to the data buffer on which the checksum is computed </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="in">len</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Length of the data buffer</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>The computed checksum </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_al.h" line="168" column="10" declfile="arcs-base/hal/chip/arcs/include/net/net_al.h" declline="168" declcolumn="10"/>
+      </memberdef>
+      <memberdef kind="function" id="group__FHOST__NET__AL_1gaeaabafb7da3e099d0125f74ee1df58bf" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int net_if_add</definition>
+        <argsstring>(net_if_t *net_if, const uint8_t *mac_addr, const uint32_t *ipaddr, const uint32_t *netmask, const uint32_t *gw, void *vif_priv)</argsstring>
+        <name>net_if_add</name>
+        <param>
+          <type><ref refid="net__def_8h_1a2fccafddd2d0e288c0d811f67847861e" kindref="member">net_if_t</ref> *</type>
+          <declname>net_if</declname>
+        </param>
+        <param>
+          <type>const uint8_t *</type>
+          <declname>mac_addr</declname>
+        </param>
+        <param>
+          <type>const uint32_t *</type>
+          <declname>ipaddr</declname>
+        </param>
+        <param>
+          <type>const uint32_t *</type>
+          <declname>netmask</declname>
+        </param>
+        <param>
+          <type>const uint32_t *</type>
+          <declname>gw</declname>
+        </param>
+        <param>
+          <type>void *</type>
+          <declname>vif_priv</declname>
+        </param>
+        <briefdescription>
+<para>Add a network interface. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>This function must initialize the provided net_if_t structure. The private VIF structure must be the one returned by <ref refid="group__FHOST__NET__AL_1ga663804c47921cb7c0a6e67e3e9a3b2c4" kindref="member">net_if_vif_info</ref></para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">net_if</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pointer to the net_if structure to add </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="in"><ref refid="structmac__addr" kindref="compound">mac_addr</ref></parametername>
+</parameternamelist>
+<parameterdescription>
+<para>MAC address of the interface </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="in">ipaddr</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>IPv4 address of the interface (NULL if not available) </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="in">netmask</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Net mask of the interface (NULL if not available) </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="in">gw</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Gateway address of the interface (NULL if not available) </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="in">vif_priv</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pointer to the VIF private structure</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>0 on success and != 0 if error occurred </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_al.h" line="187" column="5" declfile="arcs-base/hal/chip/arcs/include/net/net_al.h" declline="187" declcolumn="5"/>
+      </memberdef>
+      <memberdef kind="function" id="group__FHOST__NET__AL_1gaa70eb912b3f701d4ed6ce876f9902cc3" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>const uint8_t *</type>
+        <definition>const uint8_t * net_if_get_mac_addr</definition>
+        <argsstring>(net_if_t *net_if)</argsstring>
+        <name>net_if_get_mac_addr</name>
+        <param>
+          <type><ref refid="net__def_8h_1a2fccafddd2d0e288c0d811f67847861e" kindref="member">net_if_t</ref> *</type>
+          <declname>net_if</declname>
+        </param>
+        <briefdescription>
+<para>Get network interface MAC address. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">net_if</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pointer to the net_if structure</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>Pointer to interface MAC address </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_al.h" line="199" column="15" declfile="arcs-base/hal/chip/arcs/include/net/net_al.h" declline="199" declcolumn="15"/>
+      </memberdef>
+      <memberdef kind="function" id="group__FHOST__NET__AL_1ga40d6ada9be31916345191c9081845050" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="net__def_8h_1a2fccafddd2d0e288c0d811f67847861e" kindref="member">net_if_t</ref> *</type>
+        <definition>net_if_t * net_if_find_from_name</definition>
+        <argsstring>(const char *name)</argsstring>
+        <name>net_if_find_from_name</name>
+        <param>
+          <type>const char *</type>
+          <declname>name</declname>
+        </param>
+        <briefdescription>
+<para>Get pointer to network interface from its name. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">name</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Name of the interface</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>pointer to the net_if structure and NULL if such interface doesn&apos;t exist. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_al.h" line="210" column="10" declfile="arcs-base/hal/chip/arcs/include/net/net_al.h" declline="210" declcolumn="10"/>
+      </memberdef>
+      <memberdef kind="function" id="group__FHOST__NET__AL_1gab58d48328547fc59e50526f44dad773e" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int net_if_get_name</definition>
+        <argsstring>(net_if_t *net_if, char *buf, int len)</argsstring>
+        <name>net_if_get_name</name>
+        <param>
+          <type><ref refid="net__def_8h_1a2fccafddd2d0e288c0d811f67847861e" kindref="member">net_if_t</ref> *</type>
+          <declname>net_if</declname>
+        </param>
+        <param>
+          <type>char *</type>
+          <declname>buf</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>len</declname>
+        </param>
+        <briefdescription>
+<para>Get name of network interface. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>Copy the name on the interface (including a terminating a null byte) in the given buffer. If buffer is not big enough then the interface name is truncated and no null byte is written in the buffer.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">net_if</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pointer to the net_if structure </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="in">buf</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Buffer to write the interface name </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="in">len</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Length of the buffer.</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>&lt; 0 if error occurred, otherwise the number of characters (excluding the terminating null byte) needed to write the interface name. If return value is greater or equal to <computeroutput>len</computeroutput>, it means that the interface name has been truncated </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_al.h" line="229" column="5" declfile="arcs-base/hal/chip/arcs/include/net/net_al.h" declline="229" declcolumn="5"/>
+      </memberdef>
+      <memberdef kind="function" id="group__FHOST__NET__AL_1gaf5f7a93c0d13e2e5727bfe58763ecbd7" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void net_if_up</definition>
+        <argsstring>(net_if_t *net_if)</argsstring>
+        <name>net_if_up</name>
+        <param>
+          <type><ref refid="net__def_8h_1a2fccafddd2d0e288c0d811f67847861e" kindref="member">net_if_t</ref> *</type>
+          <declname>net_if</declname>
+        </param>
+        <briefdescription>
+<para>Indicate that the network interface is now up (i.e. able to do traffic) </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">net_if</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pointer to the net_if structure </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_al.h" line="238" column="6" declfile="arcs-base/hal/chip/arcs/include/net/net_al.h" declline="238" declcolumn="6"/>
+      </memberdef>
+      <memberdef kind="function" id="group__FHOST__NET__AL_1ga5599e8b209719b824b7ceaf9d28df6f1" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void net_if_down</definition>
+        <argsstring>(net_if_t *net_if)</argsstring>
+        <name>net_if_down</name>
+        <param>
+          <type><ref refid="net__def_8h_1a2fccafddd2d0e288c0d811f67847861e" kindref="member">net_if_t</ref> *</type>
+          <declname>net_if</declname>
+        </param>
+        <briefdescription>
+<para>Indicate that the network interface is now down. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">net_if</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pointer to the net_if structure </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_al.h" line="247" column="6" declfile="arcs-base/hal/chip/arcs/include/net/net_al.h" declline="247" declcolumn="6"/>
+      </memberdef>
+      <memberdef kind="function" id="group__FHOST__NET__AL_1gae158b5a62000097a420e1d991dc86504" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int net_if_input</definition>
+        <argsstring>(net_buf_rx_t *buf, net_if_t *net_if, void *addr, uint16_t len, net_buf_free_fn free_fn)</argsstring>
+        <name>net_if_input</name>
+        <param>
+          <type><ref refid="net__def_8h_1a494c8e5bfa0f8cff213f4d085d85815d" kindref="member">net_buf_rx_t</ref> *</type>
+          <declname>buf</declname>
+        </param>
+        <param>
+          <type><ref refid="net__def_8h_1a2fccafddd2d0e288c0d811f67847861e" kindref="member">net_if_t</ref> *</type>
+          <declname>net_if</declname>
+        </param>
+        <param>
+          <type>void *</type>
+          <declname>addr</declname>
+        </param>
+        <param>
+          <type>uint16_t</type>
+          <declname>len</declname>
+        </param>
+        <param>
+          <type><ref refid="group__FHOST__NET__AL_1ga1174bb05fd2196d24c6b461a4c4f7a73" kindref="member">net_buf_free_fn</ref></type>
+          <declname>free_fn</declname>
+        </param>
+        <briefdescription>
+<para>Call the networking stack input function. This function is supposed to link the payload data and length to the RX buffer structure passed as parameter. The free_fn function shall be called when the networking stack is not using the buffer anymore. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">buf</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pointer to the RX buffer structure </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="in">net_if</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pointer to the net_if structure that receives the packet </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="in">addr</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pointer to the payload data </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="in">len</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Length of the data available at payload address </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="in">free_fn</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pointer to buffer freeing function to be called after use</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>0 on success and != 0 if packet is not accepted </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_al.h" line="265" column="5" declfile="arcs-base/hal/chip/arcs/include/net/net_al.h" declline="265" declcolumn="5"/>
+      </memberdef>
+      <memberdef kind="function" id="group__FHOST__NET__AL_1ga663804c47921cb7c0a6e67e3e9a3b2c4" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void *</type>
+        <definition>void * net_if_vif_info</definition>
+        <argsstring>(net_if_t *net_if)</argsstring>
+        <name>net_if_vif_info</name>
+        <param>
+          <type><ref refid="net__def_8h_1a2fccafddd2d0e288c0d811f67847861e" kindref="member">net_if_t</ref> *</type>
+          <declname>net_if</declname>
+        </param>
+        <briefdescription>
+<para>Get the pointer to the VIF private structure attached to a net interface. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">net_if</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pointer to the net_if structure</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>The pointer to the VIF private structure attached to the net interface when it has been initialized (<ref refid="group__FHOST__NET__AL_1gaeaabafb7da3e099d0125f74ee1df58bf" kindref="member">net_if_add</ref>) </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_al.h" line="278" column="6" declfile="arcs-base/hal/chip/arcs/include/net/net_al.h" declline="278" declcolumn="6"/>
+      </memberdef>
+      <memberdef kind="function" id="group__FHOST__NET__AL_1ga60540e0c51a57e7479fd6ac446482e3a" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="net__def_8h_1aa82db040d9768ea6354a09b849301aff" kindref="member">net_buf_tx_t</ref> *</type>
+        <definition>net_buf_tx_t * net_buf_tx_alloc</definition>
+        <argsstring>(uint32_t length)</argsstring>
+        <name>net_buf_tx_alloc</name>
+        <param>
+          <type>uint32_t</type>
+          <declname>length</declname>
+        </param>
+        <briefdescription>
+<para>Allocate a buffer for TX. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>This function is used to transmit buffer that do not originate from the Network Stack. (e.g. a management frame sent by wpa_supplicant) This function allocates a buffer for transmission. The buffer must still reserve <ref refid="group__FHOST__NET__AL_1ga636a28faf9462cc01fdb1ec11ad0475a" kindref="member">NET_AL_TX_HEADROOM</ref> headroom space like for regular TX buffers.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">length</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Size, in bytes, of the payload</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>The pointer to the allocated TX buffer and NULL if allocation failed </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_al.h" line="294" column="14" declfile="arcs-base/hal/chip/arcs/include/net/net_al.h" declline="294" declcolumn="14"/>
+      </memberdef>
+      <memberdef kind="function" id="group__FHOST__NET__AL_1ga8a5171a39edb11f8aa052c592a02b99d" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="net__def_8h_1aa82db040d9768ea6354a09b849301aff" kindref="member">net_buf_tx_t</ref> *</type>
+        <definition>net_buf_tx_t * net_buf_tx_alloc_ref</definition>
+        <argsstring>(uint32_t length)</argsstring>
+        <name>net_buf_tx_alloc_ref</name>
+        <param>
+          <type>uint32_t</type>
+          <declname>length</declname>
+        </param>
+        <briefdescription>
+<para>Allocate a buffer for TX with a reference to a payload. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>This function allocates a buffer for transmission. It only allocates memory for the TX buffer structure. The pointer to the payload is set to NULL and should be updated</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">length</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Size, in bytes, of the payload</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>The pointer to the allocated TX buffer and NULL if allocation failed </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_al.h" line="307" column="14" declfile="arcs-base/hal/chip/arcs/include/net/net_al.h" declline="307" declcolumn="14"/>
+      </memberdef>
+      <memberdef kind="function" id="group__FHOST__NET__AL_1gaff93b2546fa9c9f623f3ba7c7892f794" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void *</type>
+        <definition>void * net_buf_tx_info</definition>
+        <argsstring>(net_buf_tx_t *buf, uint16_t *tot_len, int *seg_cnt, uint32_t seg_addr[], uint16_t seg_len[])</argsstring>
+        <name>net_buf_tx_info</name>
+        <param>
+          <type><ref refid="net__def_8h_1aa82db040d9768ea6354a09b849301aff" kindref="member">net_buf_tx_t</ref> *</type>
+          <declname>buf</declname>
+        </param>
+        <param>
+          <type>uint16_t *</type>
+          <declname>tot_len</declname>
+        </param>
+        <param>
+          <type>int *</type>
+          <declname>seg_cnt</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>seg_addr</declname>
+          <array>[]</array>
+        </param>
+        <param>
+          <type>uint16_t</type>
+          <declname>seg_len</declname>
+          <array>[]</array>
+        </param>
+        <briefdescription>
+<para>Provides information on a TX buffer. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>This function is used by the FHOST module before queuing the buffer for transmission. This function must returns information (pointer and length) on all data segments that compose the buffer. Each buffer must at least have one data segment. It must also return a pointer to the headroom (of size <ref refid="group__FHOST__NET__AL_1ga636a28faf9462cc01fdb1ec11ad0475a" kindref="member">NET_AL_TX_HEADROOM</ref>) which must be reserved for each TX buffer on their first data segment.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">buf</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pointer to the TX buffer structure </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="in">tot_len</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Total size in bytes on the buffer (includes size of all data segment) </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="inout">seg_cnt</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Contains the maximum number of data segment supported (i.e. the size of <computeroutput>seg_addr</computeroutput> and <computeroutput>seg_len</computeroutput> parameter) and must be updated with the actual number of segment in this buffer. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="out">seg_addr</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Table to retrieve the address of each segment. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="out">seg_len</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Table to retrieve the length, in bytes, of each segment.</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>The pointer to the headroom reserved at the beginning of the first data segment </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_al.h" line="331" column="6" declfile="arcs-base/hal/chip/arcs/include/net/net_al.h" declline="331" declcolumn="6"/>
+      </memberdef>
+      <memberdef kind="function" id="group__FHOST__NET__AL_1gac4354da30eef95ab74bd27a9360f077b" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void net_buf_tx_free</definition>
+        <argsstring>(net_buf_tx_t *buf)</argsstring>
+        <name>net_buf_tx_free</name>
+        <param>
+          <type><ref refid="net__def_8h_1aa82db040d9768ea6354a09b849301aff" kindref="member">net_buf_tx_t</ref> *</type>
+          <declname>buf</declname>
+        </param>
+        <briefdescription>
+<para>Free a TX buffer that was involved in a transmission. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">buf</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pointer to the TX buffer structure </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_al.h" line="341" column="6" declfile="arcs-base/hal/chip/arcs/include/net/net_al.h" declline="341" declcolumn="6"/>
+      </memberdef>
+      <memberdef kind="function" id="group__FHOST__NET__AL_1gaea9d396872da4d427b1c3359b4e89a9a" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int net_init</definition>
+        <argsstring>(net_if_call_fun *net_cb)</argsstring>
+        <name>net_init</name>
+        <param>
+          <type><ref refid="group__FHOST__NET__AL_1ga4e29e727494bb458841bedd1d8f3d394" kindref="member">net_if_call_fun</ref> *</type>
+          <declname>net_cb</declname>
+        </param>
+        <briefdescription>
+<para>Initialize the networking stack. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>Once the initialization is complete (i.e. the associated RTOS has started) the function fhost_task_ready must be called with <computeroutput>IP_TASK</computeroutput> as parameter.</para>
+<para><simplesect kind="return"><para>0 on success and != 0 if packet is not accepted </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_al.h" line="353" column="5" declfile="arcs-base/hal/chip/arcs/include/net/net_al.h" declline="353" declcolumn="5"/>
+      </memberdef>
+      <memberdef kind="function" id="group__FHOST__NET__AL_1ga47c68040d679b42468aec735ef837d12" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int net_l2_send</definition>
+        <argsstring>(net_if_t *net_if, const uint8_t *data, int data_len, uint16_t ethertype, const uint8_t *dst_addr, bool *ack)</argsstring>
+        <name>net_l2_send</name>
+        <param>
+          <type><ref refid="net__def_8h_1a2fccafddd2d0e288c0d811f67847861e" kindref="member">net_if_t</ref> *</type>
+          <declname>net_if</declname>
+        </param>
+        <param>
+          <type>const uint8_t *</type>
+          <declname>data</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>data_len</declname>
+        </param>
+        <param>
+          <type>uint16_t</type>
+          <declname>ethertype</declname>
+        </param>
+        <param>
+          <type>const uint8_t *</type>
+          <declname>dst_addr</declname>
+        </param>
+        <param>
+          <type>bool *</type>
+          <declname>ack</declname>
+        </param>
+        <briefdescription>
+<para>Send a L2 (aka ethernet) packet. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>Send data on the link layer (L2). If destination address is not NULL, Ethernet header will be added (using ethertype parameter) and MAC address of the sending interface is used as source address. If destination address is NULL, it means that ethernet header is already present and frame should be send as is. The data buffer will be copied by this function, and must then be freed by the caller.</para>
+<para>The primary purpose of this function is to allow the supplicant sending EAPOL frames. As these frames are often followed by addition/deletion of crypto keys, that can cause encryption to be enabled/disabled in the MAC, it is required to ensure that the packet transmission is completed before proceeding to the key setting. This function shall therefore be blocking until the frame has been transmitted by the MAC.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">net_if</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pointer to the net_if structure. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="in">data</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Data buffer to send. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="in">data_len</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Buffer size, in bytes. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="in">ethertype</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Ethernet type to set in the ethernet header. (in host endianess) </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="in">dst_addr</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Ethernet address of the destination. If NULL then it means that ethernet header is already present in the frame (and in this case ethertype should be ignored) </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="out">ack</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Optional to get transmission status. If not NULL, the value pointed is set to true if peer acknowledged the transmission and false in all other cases.</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>0 on success and != 0 if packet hasn&apos;t been sent </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_al.h" line="386" column="5" declfile="arcs-base/hal/chip/arcs/include/net/net_al.h" declline="386" declcolumn="5"/>
+      </memberdef>
+      <memberdef kind="function" id="group__FHOST__NET__AL_1ga5b062e092424181db266bddf82638bf0" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int net_l2_socket_create</definition>
+        <argsstring>(net_if_t *net_if, uint16_t ethertype)</argsstring>
+        <name>net_l2_socket_create</name>
+        <param>
+          <type><ref refid="net__def_8h_1a2fccafddd2d0e288c0d811f67847861e" kindref="member">net_if_t</ref> *</type>
+          <declname>net_if</declname>
+        </param>
+        <param>
+          <type>uint16_t</type>
+          <declname>ethertype</declname>
+        </param>
+        <briefdescription>
+<para>Create a L2 (aka ethernet) socket for specific packet. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>Create a L2 socket that will receive specified frames: a given ethertype on a given interface. It is expected to fail if a L2 socket for the same ethertype/interface couple already exists.</para>
+<para><simplesect kind="note"><para>As L2 sockets are not specified in POSIX standard, the implementation of such function may be impossible in some network stack.</para>
+</simplesect>
+<parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">net_if</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pointer to the net_if structure. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="in">ethertype</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Ethernet type to filter. (in host endianess)</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>&lt;0 if error occurred and the socket descriptor otherwise. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_al.h" line="407" column="5" declfile="arcs-base/hal/chip/arcs/include/net/net_al.h" declline="407" declcolumn="5"/>
+      </memberdef>
+      <memberdef kind="function" id="group__FHOST__NET__AL_1gae821f843d1eb6e4a9701204473b0d235" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int net_l2_socket_delete</definition>
+        <argsstring>(int sock)</argsstring>
+        <name>net_l2_socket_delete</name>
+        <param>
+          <type>int</type>
+          <declname>sock</declname>
+        </param>
+        <briefdescription>
+<para>Delete a L2 (aka ethernet) socket. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">sock</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Socket descriptor returned by <ref refid="group__FHOST__NET__AL_1ga5b062e092424181db266bddf82638bf0" kindref="member">net_l2_socket_create</ref></para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>0 on success and != 0 if error occurred. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_al.h" line="418" column="5" declfile="arcs-base/hal/chip/arcs/include/net/net_al.h" declline="418" declcolumn="5"/>
+      </memberdef>
+      <memberdef kind="function" id="group__FHOST__NET__AL_1ga7ad2b45d2ab0441b3a5bccec73c271c2" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void net_if_set_default</definition>
+        <argsstring>(net_if_t *net_if)</argsstring>
+        <name>net_if_set_default</name>
+        <param>
+          <type><ref refid="net__def_8h_1a2fccafddd2d0e288c0d811f67847861e" kindref="member">net_if_t</ref> *</type>
+          <declname>net_if</declname>
+        </param>
+        <briefdescription>
+<para>Set a network interface as the default output interface. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>If IP routing failed to select an output interface solely based on interface and destination addresses then this interface will be selected. Use a NULL parameter to reset the default interface.</para>
+<para><simplesect kind="note"><para>Not needed if NET_AL_NO_IP is defined</para>
+</simplesect>
+<parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">net_if</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pointer to the net_if structure </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_al.h" line="433" column="6" declfile="arcs-base/hal/chip/arcs/include/net/net_al.h" declline="433" declcolumn="6"/>
+      </memberdef>
+      <memberdef kind="function" id="group__FHOST__NET__AL_1ga968a598e6ee6144f30b5f3a21e150363" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void net_if_set_ip</definition>
+        <argsstring>(net_if_t *net_if, uint32_t ip, uint32_t mask, uint32_t gw)</argsstring>
+        <name>net_if_set_ip</name>
+        <param>
+          <type><ref refid="net__def_8h_1a2fccafddd2d0e288c0d811f67847861e" kindref="member">net_if_t</ref> *</type>
+          <declname>net_if</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>ip</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>mask</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>gw</declname>
+        </param>
+        <briefdescription>
+<para>Set IPv4 address of an interface. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>It is assumed that only one address can be configured on the interface and then setting a new address can be used to replace/delete the current address.</para>
+<para><simplesect kind="note"><para>Not needed if NET_AL_NO_IP is defined</para>
+</simplesect>
+<parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">net_if</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pointer to the net_if structure </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="in">ip</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>IPv4 address </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="in">mask</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>IPv4 network mask </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="in">gw</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>IPv4 gateway address </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_al.h" line="450" column="6" declfile="arcs-base/hal/chip/arcs/include/net/net_al.h" declline="450" declcolumn="6"/>
+      </memberdef>
+      <memberdef kind="function" id="group__FHOST__NET__AL_1ga61fe7bbf8f1c36c8f5d457abc770766b" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int net_if_get_ip</definition>
+        <argsstring>(net_if_t *net_if, uint32_t *ip, uint32_t *mask, uint32_t *gw)</argsstring>
+        <name>net_if_get_ip</name>
+        <param>
+          <type><ref refid="net__def_8h_1a2fccafddd2d0e288c0d811f67847861e" kindref="member">net_if_t</ref> *</type>
+          <declname>net_if</declname>
+        </param>
+        <param>
+          <type>uint32_t *</type>
+          <declname>ip</declname>
+        </param>
+        <param>
+          <type>uint32_t *</type>
+          <declname>mask</declname>
+        </param>
+        <param>
+          <type>uint32_t *</type>
+          <declname>gw</declname>
+        </param>
+        <briefdescription>
+<para>Get IPv4 address of an interface. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>Set to NULL parameter you&apos;re not interested in.</para>
+<para><simplesect kind="note"><para>Not needed if NET_AL_NO_IP is defined</para>
+</simplesect>
+<parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">net_if</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pointer to the net_if structure </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="out">ip</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>IPv4 address </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="out">mask</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>IPv4 network mask </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="out">gw</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>IPv4 gateway address </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>0 if requested parameters have been updated successfully and !=0 otherwise. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_al.h" line="467" column="5" declfile="arcs-base/hal/chip/arcs/include/net/net_al.h" declline="467" declcolumn="5"/>
+      </memberdef>
+      <memberdef kind="function" id="group__FHOST__NET__AL_1ga0fba9de76d49a30a636f6a9c42272dcd" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int net_dhcp_start</definition>
+        <argsstring>(net_if_t *net_if)</argsstring>
+        <name>net_dhcp_start</name>
+        <param>
+          <type><ref refid="net__def_8h_1a2fccafddd2d0e288c0d811f67847861e" kindref="member">net_if_t</ref> *</type>
+          <declname>net_if</declname>
+        </param>
+        <briefdescription>
+<para>Start DHCP procedure on a given interface. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="note"><para>Not need if NET_AL_NO_IP is defined</para>
+</simplesect>
+<parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">net_if</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pointer to the interface on which DHCP must be started</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>0 if DHCP procedure successfully started and != 0 if an error occurred </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_al.h" line="480" column="5" declfile="arcs-base/hal/chip/arcs/include/net/net_al.h" declline="480" declcolumn="5"/>
+      </memberdef>
+      <memberdef kind="function" id="group__FHOST__NET__AL_1gafbbbad3d0aad2580862e526b435339de" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void net_dhcp_stop</definition>
+        <argsstring>(net_if_t *net_if)</argsstring>
+        <name>net_dhcp_stop</name>
+        <param>
+          <type><ref refid="net__def_8h_1a2fccafddd2d0e288c0d811f67847861e" kindref="member">net_if_t</ref> *</type>
+          <declname>net_if</declname>
+        </param>
+        <briefdescription>
+<para>Stop DHCP procedure on a given interface. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="note"><para>Not needed if NET_AL_NO_IP is defined</para>
+</simplesect>
+<parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">net_if</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pointer to the interface on which DHCP must be stopped </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_al.h" line="491" column="6" declfile="arcs-base/hal/chip/arcs/include/net/net_al.h" declline="491" declcolumn="6"/>
+      </memberdef>
+      <memberdef kind="function" id="group__FHOST__NET__AL_1gaada1f10aeb0829b87ba30e7e2e8a7f29" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int net_dhcp_release</definition>
+        <argsstring>(net_if_t *net_if)</argsstring>
+        <name>net_dhcp_release</name>
+        <param>
+          <type><ref refid="net__def_8h_1a2fccafddd2d0e288c0d811f67847861e" kindref="member">net_if_t</ref> *</type>
+          <declname>net_if</declname>
+        </param>
+        <briefdescription>
+<para>Release DHCP lease on a given interface. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="note"><para>Not needed if NET_AL_NO_IP is defined</para>
+</simplesect>
+<parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">net_if</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pointer to the interface on which DHCP must be released </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>0 if DHCP lease has been released and != 0 if an error occurred </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_al.h" line="503" column="5" declfile="arcs-base/hal/chip/arcs/include/net/net_al.h" declline="503" declcolumn="5"/>
+      </memberdef>
+      <memberdef kind="function" id="group__FHOST__NET__AL_1ga06ebd0ff9dde3f26a6620744df666eff" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int net_dhcp_address_obtained</definition>
+        <argsstring>(net_if_t *net_if)</argsstring>
+        <name>net_dhcp_address_obtained</name>
+        <param>
+          <type><ref refid="net__def_8h_1a2fccafddd2d0e288c0d811f67847861e" kindref="member">net_if_t</ref> *</type>
+          <declname>net_if</declname>
+        </param>
+        <briefdescription>
+<para>Check if an IP has been assigned with DHCP. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="note"><para>Not needed if NET_AL_NO_IP is defined</para>
+</simplesect>
+<parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">net_if</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pointer to the interface to test</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>0 if ip address assigned to the interface has been obtained via DHCP and != 0 otherwise </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_al.h" line="517" column="5" declfile="arcs-base/hal/chip/arcs/include/net/net_al.h" declline="517" declcolumn="5"/>
+      </memberdef>
+      <memberdef kind="function" id="group__FHOST__NET__AL_1ga842dc742c633e97e3d71a14f374e8e43" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int net_set_dns</definition>
+        <argsstring>(uint32_t dns_server)</argsstring>
+        <name>net_set_dns</name>
+        <param>
+          <type>uint32_t</type>
+          <declname>dns_server</declname>
+        </param>
+        <briefdescription>
+<para>Configure DNS server IP address. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="note"><para>Not needed if NET_AL_NO_IP is defined</para>
+</simplesect>
+<parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">dns_server</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>DNS server IPv4 address </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>0 on success and != 0 if error occurred. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_al.h" line="529" column="5" declfile="arcs-base/hal/chip/arcs/include/net/net_al.h" declline="529" declcolumn="5"/>
+      </memberdef>
+      <memberdef kind="function" id="group__FHOST__NET__AL_1ga54abaa2364bfb6f34440865d80f6ffdc" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int net_get_dns</definition>
+        <argsstring>(uint32_t *dns_server)</argsstring>
+        <name>net_get_dns</name>
+        <param>
+          <type>uint32_t *</type>
+          <declname>dns_server</declname>
+        </param>
+        <briefdescription>
+<para>Get DNS server IP address. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="note"><para>Not needed if NET_AL_NO_IP is defined</para>
+</simplesect>
+<parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="out">dns_server</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>DNS server IPv4 address </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>0 on success and != 0 if error occurred. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_al.h" line="541" column="5" declfile="arcs-base/hal/chip/arcs/include/net/net_al.h" declline="541" declcolumn="5"/>
+      </memberdef>
+      <memberdef kind="function" id="group__FHOST__NET__AL_1ga2c3425c1eea65233958ea2591b4610b8" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void net_buf_tx_cat</definition>
+        <argsstring>(net_buf_tx_t *buf1, net_buf_tx_t *buf2)</argsstring>
+        <name>net_buf_tx_cat</name>
+        <param>
+          <type><ref refid="net__def_8h_1aa82db040d9768ea6354a09b849301aff" kindref="member">net_buf_tx_t</ref> *</type>
+          <declname>buf1</declname>
+        </param>
+        <param>
+          <type><ref refid="net__def_8h_1aa82db040d9768ea6354a09b849301aff" kindref="member">net_buf_tx_t</ref> *</type>
+          <declname>buf2</declname>
+        </param>
+        <briefdescription>
+<para>Concatenate 2 Tx buffers. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">buf1</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pointer to the TX buffer structure 1 </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="in">buf2</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pointer to the TX buffer structure 2 </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_al.h" line="551" column="6" declfile="arcs-base/hal/chip/arcs/include/net/net_al.h" declline="551" declcolumn="6"/>
+      </memberdef>
+      <memberdef kind="function" id="group__FHOST__NET__AL_1gae6fb998b0290434d038a47731e059940" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t net_ipc_rx_cfm</definition>
+        <argsstring>(void *ecb, void *param)</argsstring>
+        <name>net_ipc_rx_cfm</name>
+        <param>
+          <type>void *</type>
+          <declname>ecb</declname>
+        </param>
+        <param>
+          <type>void *</type>
+          <declname>param</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_al.h" line="552" column="9" declfile="arcs-base/hal/chip/arcs/include/net/net_al.h" declline="552" declcolumn="9"/>
+      </memberdef>
+      <memberdef kind="function" id="group__FHOST__NET__AL_1ga718257032b77325d501b5f2763301851" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t net_ipc_send</definition>
+        <argsstring>(void *ecb, void *param)</argsstring>
+        <name>net_ipc_send</name>
+        <param>
+          <type>void *</type>
+          <declname>ecb</declname>
+        </param>
+        <param>
+          <type>void *</type>
+          <declname>param</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_al.h" line="553" column="9" declfile="arcs-base/hal/chip/arcs/include/net/net_al.h" declline="553" declcolumn="9"/>
+      </memberdef>
+      <memberdef kind="function" id="group__FHOST__NET__AL_1ga201c2f23e7992374f43645ee29b6fc9f" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void net_ipc_send_cfm</definition>
+        <argsstring>(uint32_t frame_id, bool acknowledged, void *arg)</argsstring>
+        <name>net_ipc_send_cfm</name>
+        <param>
+          <type>uint32_t</type>
+          <declname>frame_id</declname>
+        </param>
+        <param>
+          <type>bool</type>
+          <declname>acknowledged</declname>
+        </param>
+        <param>
+          <type>void *</type>
+          <declname>arg</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_al.h" line="554" column="6" declfile="arcs-base/hal/chip/arcs/include/net/net_al.h" declline="554" declcolumn="6"/>
+      </memberdef>
+      <memberdef kind="function" id="group__FHOST__NET__AL_1gabbccf532052d6cca2ad1c3707b141abf" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="net__def_8h_1a2fccafddd2d0e288c0d811f67847861e" kindref="member">net_if_t</ref> *</type>
+        <definition>net_if_t * netif_alloc</definition>
+        <argsstring>(void)</argsstring>
+        <name>netif_alloc</name>
+        <param>
+          <type>void</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_al.h" line="555" column="10" declfile="arcs-base/hal/chip/arcs/include/net/net_al.h" declline="555" declcolumn="10"/>
+      </memberdef>
+      <memberdef kind="function" id="group__FHOST__NET__AL_1ga49326292ebdc7f3e50aa38b56ae0ced8" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="net__def_8h_1a2fccafddd2d0e288c0d811f67847861e" kindref="member">net_if_t</ref> *</type>
+        <definition>net_if_t * net_if_get</definition>
+        <argsstring>(int wifi_idx)</argsstring>
+        <name>net_if_get</name>
+        <param>
+          <type>int</type>
+          <declname>wifi_idx</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_al.h" line="556" column="10" declfile="arcs-base/hal/chip/arcs/include/net/net_al.h" declline="556" declcolumn="10"/>
+      </memberdef>
+      <memberdef kind="function" id="group__FHOST__NET__AL_1ga3877e50ff0dc5c5c8ccb332e5386782d" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int16_t</type>
+        <definition>int16_t net_if_to_idx</definition>
+        <argsstring>(net_if_t *net_if)</argsstring>
+        <name>net_if_to_idx</name>
+        <param>
+          <type><ref refid="net__def_8h_1a2fccafddd2d0e288c0d811f67847861e" kindref="member">net_if_t</ref> *</type>
+          <declname>net_if</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_al.h" line="557" column="9" declfile="arcs-base/hal/chip/arcs/include/net/net_al.h" declline="557" declcolumn="9"/>
+      </memberdef>
+      <memberdef kind="function" id="group__FHOST__NET__AL_1ga715e015c184f101026423074ca4f8989" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool net_ip_task_avail</definition>
+        <argsstring>(void)</argsstring>
+        <name>net_ip_task_avail</name>
+        <param>
+          <type>void</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_al.h" line="558" column="6" declfile="arcs-base/hal/chip/arcs/include/net/net_al.h" declline="558" declcolumn="6"/>
+      </memberdef>
+      <memberdef kind="function" id="group__FHOST__NET__AL_1gaa8327ce110b5675e8b2bdd2c34e43637" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void net_tx_cfm</definition>
+        <argsstring>(uint32_t frame_id, bool acknowledged, void *arg)</argsstring>
+        <name>net_tx_cfm</name>
+        <param>
+          <type>uint32_t</type>
+          <declname>frame_id</declname>
+        </param>
+        <param>
+          <type>bool</type>
+          <declname>acknowledged</declname>
+        </param>
+        <param>
+          <type>void *</type>
+          <declname>arg</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_al.h" line="559" column="6" declfile="arcs-base/hal/chip/arcs/include/net/net_al.h" declline="559" declcolumn="6"/>
+      </memberdef>
+      <memberdef kind="function" id="group__FHOST__NET__AL_1ga7040c9d230310928b2d5302beb731a8d" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void net_dhcps_start</definition>
+        <argsstring>(struct netif *netif)</argsstring>
+        <name>net_dhcps_start</name>
+        <param>
+          <type>struct netif *</type>
+          <declname>netif</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_al.h" line="560" column="6" declfile="arcs-base/hal/chip/arcs/include/net/net_al.h" declline="560" declcolumn="6"/>
+      </memberdef>
+      <memberdef kind="function" id="group__FHOST__NET__AL_1gaba5a67ed97c9f2d9c8e894f051248372" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void net_dhcps_stop</definition>
+        <argsstring>(void)</argsstring>
+        <name>net_dhcps_stop</name>
+        <param>
+          <type>void</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_al.h" line="561" column="6" declfile="arcs-base/hal/chip/arcs/include/net/net_al.h" declline="561" declcolumn="6"/>
+      </memberdef>
+      <memberdef kind="function" id="group__FHOST__NET__AL_1gafe3964f55389b2a3d20a07e00e6ae08d" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void net_wifi_init_done</definition>
+        <argsstring>(void)</argsstring>
+        <name>net_wifi_init_done</name>
+        <param>
+          <type>void</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_al.h" line="562" column="6" declfile="arcs-base/hal/chip/arcs/include/net/net_al.h" declline="562" declcolumn="6"/>
+      </memberdef>
+      <memberdef kind="function" id="group__FHOST__NET__AL_1ga5112f011159538f42140be0515f40116" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="ls__err_8h_1aae19b3413a94f08b408300bef1b40d88" kindref="member">ls_err_t</ref></type>
+        <definition>ls_err_t lwip_pbuf_alloc</definition>
+        <argsstring>(const struct pbuf **pbuf, pbuf_layer layer, u16_t length, pbuf_type type)</argsstring>
+        <name>lwip_pbuf_alloc</name>
+        <param>
+          <type>const struct pbuf **</type>
+          <declname>pbuf</declname>
+        </param>
+        <param>
+          <type>pbuf_layer</type>
+          <declname>layer</declname>
+        </param>
+        <param>
+          <type>u16_t</type>
+          <declname>length</declname>
+        </param>
+        <param>
+          <type>pbuf_type</type>
+          <declname>type</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_al.h" line="563" column="10" declfile="arcs-base/hal/chip/arcs/include/net/net_al.h" declline="563" declcolumn="10"/>
+      </memberdef>
+      <memberdef kind="function" id="group__FHOST__NET__AL_1ga04bec68998aa512dea25c35b84f73238" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="ls__err_8h_1aae19b3413a94f08b408300bef1b40d88" kindref="member">ls_err_t</ref></type>
+        <definition>ls_err_t lwip_pbuf_free</definition>
+        <argsstring>(struct pbuf *p, uint8_t *count)</argsstring>
+        <name>lwip_pbuf_free</name>
+        <param>
+          <type>struct pbuf *</type>
+          <declname>p</declname>
+        </param>
+        <param>
+          <type>uint8_t *</type>
+          <declname>count</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_al.h" line="564" column="10" declfile="arcs-base/hal/chip/arcs/include/net/net_al.h" declline="564" declcolumn="10"/>
+      </memberdef>
+      <memberdef kind="function" id="group__FHOST__NET__AL_1gad8c6e2bc2a11ca2adab554a8c1c72720" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void net_tx_release_mac_buf</definition>
+        <argsstring>(void *tx_buf, bool acknowledged)</argsstring>
+        <name>net_tx_release_mac_buf</name>
+        <param>
+          <type>void *</type>
+          <declname>tx_buf</declname>
+        </param>
+        <param>
+          <type>bool</type>
+          <declname>acknowledged</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_al.h" line="566" column="6" declfile="arcs-base/hal/chip/arcs/include/net/net_al.h" declline="566" declcolumn="6"/>
+      </memberdef>
+      <memberdef kind="function" id="group__FHOST__NET__AL_1ga74d394a4193f9a1cba4a8f112888dd66" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void *</type>
+        <definition>void * net_tx_alloc_mac_buf</definition>
+        <argsstring>(net_buf_tx_t *buf, uint16_t rsv_head_len)</argsstring>
+        <name>net_tx_alloc_mac_buf</name>
+        <param>
+          <type><ref refid="net__def_8h_1aa82db040d9768ea6354a09b849301aff" kindref="member">net_buf_tx_t</ref> *</type>
+          <declname>buf</declname>
+        </param>
+        <param>
+          <type>uint16_t</type>
+          <declname>rsv_head_len</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_al.h" line="567" column="6" declfile="arcs-base/hal/chip/arcs/include/net/net_al.h" declline="567" declcolumn="6"/>
+      </memberdef>
+      <memberdef kind="function" id="group__FHOST__NET__AL_1gaa037e4d7539065355ff1d74f16c25993" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool net_is_tx_buf_copy</definition>
+        <argsstring>(void)</argsstring>
+        <name>net_is_tx_buf_copy</name>
+        <param>
+          <type>void</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_al.h" line="568" column="6" declfile="arcs-base/hal/chip/arcs/include/net/net_al.h" declline="568" declcolumn="6"/>
+      </memberdef>
+      <memberdef kind="function" id="group__FHOST__NET__AL_1gacd4c3920c5e0369182706be19db1025b" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>char *</type>
+        <definition>char * net_get_monitor_name</definition>
+        <argsstring>(void)</argsstring>
+        <name>net_get_monitor_name</name>
+        <param>
+          <type>void</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_al.h" line="570" column="6" declfile="arcs-base/hal/chip/arcs/include/net/net_al.h" declline="570" declcolumn="6"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="define">
+      <memberdef kind="define" id="group__FHOST__NET__AL_1ga636a28faf9462cc01fdb1ec11ad0475a" prot="public" static="no">
+        <name>NET_AL_TX_HEADROOM</name>
+        <initializer>392</initializer>
+        <briefdescription>
+<para>Minimum headroom to include in all TX buffer. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_al.h" line="94" column="11" bodyfile="arcs-base/hal/chip/arcs/include/net/net_al.h" bodystart="94" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="group__FHOST__NET__AL_1ga24b88ea94277a70fe4b24b3f47f9eb25" prot="public" static="no">
+        <name>NET_TX_BUF_DESC_LEN</name>
+        <initializer>388</initializer>
+        <briefdescription>
+<para>NET TX buf. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_al.h" line="118" column="9" bodyfile="arcs-base/hal/chip/arcs/include/net/net_al.h" bodystart="118" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="group__FHOST__NET__AL_1ga66cf5b4c7f570a831103aaa26455331a" prot="public" static="no">
+        <name>NET_TX_BUF_UNIT_SIZE</name>
+        <initializer>1536</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_al.h" line="128" column="9" bodyfile="arcs-base/hal/chip/arcs/include/net/net_al.h" bodystart="128" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="group__FHOST__NET__AL_1ga5c5c5df0f594937065ea13a471cac035" prot="public" static="no">
+        <name>NET_TX_BUF_CNT</name>
+        <initializer>10</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_al.h" line="129" column="9" bodyfile="arcs-base/hal/chip/arcs/include/net/net_al.h" bodystart="129" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="group__FHOST__NET__AL_1ga77d3ce1a9015bf450c99a27f86ef5a56" prot="public" static="no">
+        <name>NET_SHORT_TX_BUF_UNIT_SIZE</name>
+        <initializer>128</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_al.h" line="136" column="9" bodyfile="arcs-base/hal/chip/arcs/include/net/net_al.h" bodystart="136" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="group__FHOST__NET__AL_1gae0d27b5d72fe90d919d2e749c15caba2" prot="public" static="no">
+        <name>NET_SHORT_TX_BUF_CNT</name>
+        <initializer>6</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_al.h" line="137" column="9" bodyfile="arcs-base/hal/chip/arcs/include/net/net_al.h" bodystart="137" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="group__FHOST__NET__AL_1ga981266d0d5982e317b4970503b148649" prot="public" static="no">
+        <name>NET_SIMSOC_TX_BUF_UNIT_SIZE</name>
+        <initializer>256</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_al.h" line="144" column="9" bodyfile="arcs-base/hal/chip/arcs/include/net/net_al.h" bodystart="144" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="group__FHOST__NET__AL_1ga5b666745d257864507a8087d134c0acc" prot="public" static="no">
+        <name>NET_SIMSOC_TX_BUF_CNT</name>
+        <initializer>6</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_al.h" line="145" column="9" bodyfile="arcs-base/hal/chip/arcs/include/net/net_al.h" bodystart="145" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="group__FHOST__NET__AL_1gaa773ef5258e6ff55357aa02fde3e1bc9" prot="public" static="no">
+        <name>TX_BUF_COPY_RETRY_TIMES</name>
+        <initializer>3</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_al.h" line="152" column="9" bodyfile="arcs-base/hal/chip/arcs/include/net/net_al.h" bodystart="152" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="group__FHOST__NET__AL_1ga1e74881673a16d0562d9beb29887b03c" prot="public" static="no">
+        <name>TX_BUF_COPY_RETRY_DELAY_MS</name>
+        <initializer>2</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_al.h" line="153" column="9" bodyfile="arcs-base/hal/chip/arcs/include/net/net_al.h" bodystart="153" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>Network stack interface. </para>
+    </briefdescription>
+    <detaileddescription>
+<para>The Fully Hosted firmware requires an implementation of the functions described here.</para>
+<para>A file <ref refid="net__def_8h" kindref="compound">net_def.h</ref> must also be provided and include definition of the following types:<itemizedlist>
+<listitem><para><bold>net_if_t:</bold> Network stack internal representation of a interface. FHOST module simply keep a reference to such structure it is never dereferenced and as such doesn&apos;t need to be fully defined.</para>
+</listitem><listitem><para><bold>net_buf_rx_t:</bold> Network stack header for a RX buffer (i.e. doesn&apos;t contains data, just a pointer to it). It is allocated (but not initialized) by the FHOST module and must then be fully defined.</para>
+</listitem><listitem><para><bold>net_buf_tx_t:</bold> Network stack header for a TX buffer (i.e. doesn&apos;t contains data, just a pointer to it). It is never dereferenced (<ref refid="group__FHOST__NET__AL_1gaff93b2546fa9c9f623f3ba7c7892f794" kindref="member">net_buf_tx_info</ref> is used to read it) and as such doesn&apos;t need to be fully defined in <ref refid="net__def_8h" kindref="compound">net_def.h</ref></para>
+</listitem></itemizedlist>
+</para>
+<para><bold>TX path: </bold><linebreak/>
+The network stack should push buffer to the FHOST firmware using the function fhost_tx_start. The buffers pushed should contains a IEEE 802.3 (aka ethernet) MAC header. The FHOST module will take care to replace it by a IEEE 802.11 MAC header.<linebreak/>
+Each buffer allocated for TX shall be allocated with at least <ref refid="group__FHOST__NET__AL_1ga636a28faf9462cc01fdb1ec11ad0475a" kindref="member">NET_AL_TX_HEADROOM</ref> bytes available in the buffer headroom. <linebreak/>
+The payload of a TX buffer may be split on several segments (up to 3) but the first segment must at least contains the full IEEE 802.3 header and the headroom.<linebreak/>
+Each data segment allocated for TX shall also be allocated in SHARED memory. Indeed The FHOST module uses <ref refid="group__FHOST__NET__AL_1gaff93b2546fa9c9f623f3ba7c7892f794" kindref="member">net_buf_tx_info</ref> to retrieve data segment addresses and length and passes this information &apos;directly&apos; to the MACHW for transmission.</para>
+<para><bold>RX path: </bold><linebreak/>
+When a buffer is received by the FHOST module, the IEEE 802.11 MAC header is replaced by a IEEE 802.3 MAC header and then the buffer is pushed to the Network stack using <ref refid="group__FHOST__NET__AL_1gae158b5a62000097a420e1d991dc86504" kindref="member">net_if_input</ref>.</para>
+<para><bold>IP related functions: </bold><linebreak/>
+There are a few functions that are only needed if fhost_set_vif_ip or fhost_get_vif_ip function of fhost_api will be used by the integration layer. If this is not the case then there is no need to implemment them and the macro <computeroutput>NET_AL_NO_IP</computeroutput> should be defined in <ref refid="net__def_8h" kindref="compound">net_def.h</ref>.</para>
+<para>The optional functions are:<itemizedlist>
+<listitem><para>net_if_set_default</para>
+</listitem><listitem><para>net_if_set_ip</para>
+</listitem><listitem><para>net_if_get_ip</para>
+</listitem><listitem><para>net_dhcp_start</para>
+</listitem><listitem><para>net_dhcp_stop</para>
+</listitem><listitem><para>net_dhcp_release</para>
+</listitem><listitem><para>net_dhcp_address_obtained</para>
+</listitem><listitem><para>net_set_dns</para>
+</listitem><listitem><para>net_get_dns </para>
+</listitem></itemizedlist>
+</para>
+    </detaileddescription>
+  </compounddef>
+</doxygen>

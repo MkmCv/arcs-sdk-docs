@@ -1,0 +1,5 @@
+var structWIFI__RIU__REG__RWNXFEFIQSTATCOEFF__BITS =
+[
+    [ "FIQSTATCOEFF", "structWIFI__RIU__REG__RWNXFEFIQSTATCOEFF__BITS.html#aca13da36bfd5d0a4dbefa3913b5ded68", null ],
+    [ "RESV_16_31", "structWIFI__RIU__REG__RWNXFEFIQSTATCOEFF__BITS.html#a78d563d1080e4f77a17bbbb759c0cfd6", null ]
+];

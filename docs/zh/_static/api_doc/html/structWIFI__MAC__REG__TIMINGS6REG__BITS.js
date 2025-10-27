@@ -1,0 +1,6 @@
+var structWIFI__MAC__REG__TIMINGS6REG__BITS =
+[
+    [ "RESV_24_31", "structWIFI__MAC__REG__TIMINGS6REG__BITS.html#ad7e2343482f9ef59c43f85d8809e4d04", null ],
+    [ "SIFSA", "structWIFI__MAC__REG__TIMINGS6REG__BITS.html#ab097f46e7a5f7e75909a65ad9e5686e4", null ],
+    [ "SIFSAINMACCLK", "structWIFI__MAC__REG__TIMINGS6REG__BITS.html#a9d6519cc359545e9c8896e88c9d02358", null ]
+];

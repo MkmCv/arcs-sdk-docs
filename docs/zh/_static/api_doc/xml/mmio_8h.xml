@@ -1,0 +1,272 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="mmio_8h" kind="file" language="C++">
+    <compoundname>mmio.h</compoundname>
+    <includes local="no">stdint.h</includes>
+    <incdepgraph>
+      <node id="1">
+        <label>arcs-base/hal/chip/arcs/include/register/mmio.h</label>
+        <link refid="mmio_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>stdint.h</label>
+      </node>
+    </incdepgraph>
+    <sectiondef kind="func">
+      <memberdef kind="function" id="mmio_8h_1a31e70226064039e834aecaec413f1d2b" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>static void mmio_write32</definition>
+        <argsstring>(uint32_t addr, uint32_t value)</argsstring>
+        <name>mmio_write32</name>
+        <param>
+          <type>uint32_t</type>
+          <declname>addr</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>value</declname>
+        </param>
+        <briefdescription>
+<para>Write mcu&apos;s register or ram. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">addr</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>mcu&apos;s address </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="in">value</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The value to be written </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>void </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/mmio.h" line="13" column="20" bodyfile="arcs-base/hal/chip/arcs/include/register/mmio.h" bodystart="13" bodyend="16"/>
+      </memberdef>
+      <memberdef kind="function" id="mmio_8h_1a09a256b728836e4141c3e518b2620b3a" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>uint32_t</type>
+        <definition>static uint32_t mmio_read32</definition>
+        <argsstring>(uint32_t addr)</argsstring>
+        <name>mmio_read32</name>
+        <param>
+          <type>uint32_t</type>
+          <declname>addr</declname>
+        </param>
+        <briefdescription>
+<para>Read mcu&apos;s register or ram. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">addr</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>mcu&apos;s address </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>The value of the mcu&apos;s address </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/mmio.h" line="24" column="24" bodyfile="arcs-base/hal/chip/arcs/include/register/mmio.h" bodystart="24" bodyend="27"/>
+      </memberdef>
+      <memberdef kind="function" id="mmio_8h_1a57d7db7b26fb61808aa1f09fd32afcf7" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>static void mmio_write32_field</definition>
+        <argsstring>(uint32_t addr, uint32_t value, uint8_t bit_width, uint8_t shift)</argsstring>
+        <name>mmio_write32_field</name>
+        <param>
+          <type>uint32_t</type>
+          <declname>addr</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>value</declname>
+        </param>
+        <param>
+          <type>uint8_t</type>
+          <declname>bit_width</declname>
+        </param>
+        <param>
+          <type>uint8_t</type>
+          <declname>shift</declname>
+        </param>
+        <briefdescription>
+<para>Write some bits of the mcu&apos;s register or ram. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">addr</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>mcu&apos;s address </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="in">value</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The value to be written </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="in">bit_width</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The width bits of the value to be written </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="in">shift</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The number of bits that need to be left shifted for the value to be written </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>void </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/mmio.h" line="38" column="20" bodyfile="arcs-base/hal/chip/arcs/include/register/mmio.h" bodystart="38" bodyend="51"/>
+      </memberdef>
+      <memberdef kind="function" id="mmio_8h_1a515c45fb37f2959bac88bdbef4f51004" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>uint32_t</type>
+        <definition>static uint32_t mmio_read32_field</definition>
+        <argsstring>(uint32_t addr, uint8_t bit_width, uint8_t shift)</argsstring>
+        <name>mmio_read32_field</name>
+        <param>
+          <type>uint32_t</type>
+          <declname>addr</declname>
+        </param>
+        <param>
+          <type>uint8_t</type>
+          <declname>bit_width</declname>
+        </param>
+        <param>
+          <type>uint8_t</type>
+          <declname>shift</declname>
+        </param>
+        <briefdescription>
+<para>Read some bits of the mcu&apos;s register or ram. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">addr</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>mcu&apos;s address </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="in">bit_width</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The width bits of the value to be read out </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="in">shift</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The number of bits that need to be left shifted for the value to be read out </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>The value to be read out </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/mmio.h" line="61" column="24" bodyfile="arcs-base/hal/chip/arcs/include/register/mmio.h" bodystart="61" bodyend="74"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="preprocessor">#ifndef<sp/>__MMIO_H</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="2"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>__MMIO_H</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="3"><highlight class="normal"></highlight></codeline>
+<codeline lineno="4"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;stdint.h&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="5"><highlight class="normal"></highlight></codeline>
+<codeline lineno="6"><highlight class="normal"></highlight></codeline>
+<codeline lineno="13" refid="mmio_8h_1a31e70226064039e834aecaec413f1d2b" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">inline</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="mmio_8h_1a31e70226064039e834aecaec413f1d2b" kindref="member">mmio_write32</ref>(uint32_t<sp/><ref refid="img__stream_8h_1ab439e3a90339e2e8ca8f82d4557a34e5" kindref="member">addr</ref>,<sp/>uint32_t<sp/>value)</highlight></codeline>
+<codeline lineno="14"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="15"><highlight class="normal"><sp/><sp/><sp/><sp/>*(</highlight><highlight class="keyword">volatile</highlight><highlight class="normal"><sp/>uint32_t<sp/>*)(<ref refid="img__stream_8h_1ab439e3a90339e2e8ca8f82d4557a34e5" kindref="member">addr</ref>)<sp/>=<sp/>value;</highlight></codeline>
+<codeline lineno="16"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="17"><highlight class="normal"></highlight></codeline>
+<codeline lineno="18"><highlight class="normal"></highlight></codeline>
+<codeline lineno="24" refid="mmio_8h_1a09a256b728836e4141c3e518b2620b3a" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">inline</highlight><highlight class="normal"><sp/>uint32_t<sp/><ref refid="mmio_8h_1a09a256b728836e4141c3e518b2620b3a" kindref="member">mmio_read32</ref>(uint32_t<sp/><ref refid="img__stream_8h_1ab439e3a90339e2e8ca8f82d4557a34e5" kindref="member">addr</ref>)</highlight></codeline>
+<codeline lineno="25"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="26"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>*(</highlight><highlight class="keyword">volatile</highlight><highlight class="normal"><sp/>uint32_t<sp/>*)(<ref refid="img__stream_8h_1ab439e3a90339e2e8ca8f82d4557a34e5" kindref="member">addr</ref>);</highlight></codeline>
+<codeline lineno="27"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="28"><highlight class="normal"></highlight></codeline>
+<codeline lineno="29"><highlight class="normal"></highlight></codeline>
+<codeline lineno="38" refid="mmio_8h_1a57d7db7b26fb61808aa1f09fd32afcf7" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">inline</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="mmio_8h_1a57d7db7b26fb61808aa1f09fd32afcf7" kindref="member">mmio_write32_field</ref>(uint32_t<sp/><ref refid="img__stream_8h_1ab439e3a90339e2e8ca8f82d4557a34e5" kindref="member">addr</ref>,<sp/>uint32_t<sp/>value,<sp/>uint8_t<sp/>bit_width,<sp/>uint8_t<sp/>shift)</highlight></codeline>
+<codeline lineno="39"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="40"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/>reg_value;</highlight></codeline>
+<codeline lineno="41"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/>field_mask;</highlight></codeline>
+<codeline lineno="42"><highlight class="normal"></highlight></codeline>
+<codeline lineno="43"><highlight class="normal"><sp/><sp/><sp/><sp/>reg_value<sp/>=<sp/><ref refid="mmio_8h_1a09a256b728836e4141c3e518b2620b3a" kindref="member">mmio_read32</ref>(<ref refid="img__stream_8h_1ab439e3a90339e2e8ca8f82d4557a34e5" kindref="member">addr</ref>);</highlight></codeline>
+<codeline lineno="44"><highlight class="normal"></highlight></codeline>
+<codeline lineno="45"><highlight class="normal"><sp/><sp/><sp/><sp/>field_mask<sp/>=<sp/>(1L<sp/>&lt;&lt;<sp/>bit_width)<sp/>-<sp/>1;</highlight></codeline>
+<codeline lineno="46"><highlight class="normal"></highlight></codeline>
+<codeline lineno="47"><highlight class="normal"><sp/><sp/><sp/><sp/>reg_value<sp/>&amp;=<sp/>~(field_mask<sp/>&lt;&lt;<sp/>shift);</highlight></codeline>
+<codeline lineno="48"><highlight class="normal"><sp/><sp/><sp/><sp/>reg_value<sp/>|=<sp/>(value<sp/>&amp;<sp/>field_mask)<sp/>&lt;&lt;<sp/>shift;</highlight></codeline>
+<codeline lineno="49"><highlight class="normal"></highlight></codeline>
+<codeline lineno="50"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="mmio_8h_1a31e70226064039e834aecaec413f1d2b" kindref="member">mmio_write32</ref>(<ref refid="img__stream_8h_1ab439e3a90339e2e8ca8f82d4557a34e5" kindref="member">addr</ref>,<sp/>reg_value);</highlight></codeline>
+<codeline lineno="51"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="52"><highlight class="normal"></highlight></codeline>
+<codeline lineno="53"><highlight class="normal"></highlight></codeline>
+<codeline lineno="61" refid="mmio_8h_1a515c45fb37f2959bac88bdbef4f51004" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">inline</highlight><highlight class="normal"><sp/>uint32_t<sp/><ref refid="mmio_8h_1a515c45fb37f2959bac88bdbef4f51004" kindref="member">mmio_read32_field</ref>(uint32_t<sp/><ref refid="img__stream_8h_1ab439e3a90339e2e8ca8f82d4557a34e5" kindref="member">addr</ref>,<sp/>uint8_t<sp/>bit_width,<sp/>uint8_t<sp/>shift)</highlight></codeline>
+<codeline lineno="62"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="63"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/>reg_value;</highlight></codeline>
+<codeline lineno="64"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/>field_mask;</highlight></codeline>
+<codeline lineno="65"><highlight class="normal"></highlight></codeline>
+<codeline lineno="66"><highlight class="normal"><sp/><sp/><sp/><sp/>reg_value<sp/>=<sp/><ref refid="mmio_8h_1a09a256b728836e4141c3e518b2620b3a" kindref="member">mmio_read32</ref>(<ref refid="img__stream_8h_1ab439e3a90339e2e8ca8f82d4557a34e5" kindref="member">addr</ref>);</highlight></codeline>
+<codeline lineno="67"><highlight class="normal"></highlight></codeline>
+<codeline lineno="68"><highlight class="normal"><sp/><sp/><sp/><sp/>field_mask<sp/>=<sp/>(1L<sp/>&lt;&lt;<sp/>bit_width)<sp/>-<sp/>1;</highlight></codeline>
+<codeline lineno="69"><highlight class="normal"></highlight></codeline>
+<codeline lineno="70"><highlight class="normal"><sp/><sp/><sp/><sp/>reg_value<sp/>&gt;&gt;=<sp/>shift;</highlight></codeline>
+<codeline lineno="71"><highlight class="normal"><sp/><sp/><sp/><sp/>reg_value<sp/>&amp;=<sp/>field_mask;</highlight></codeline>
+<codeline lineno="72"><highlight class="normal"></highlight></codeline>
+<codeline lineno="73"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>reg_value;</highlight></codeline>
+<codeline lineno="74"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="75"><highlight class="normal"></highlight></codeline>
+<codeline lineno="76"><highlight class="normal"></highlight></codeline>
+<codeline lineno="77"><highlight class="normal"></highlight><highlight class="preprocessor">#endif<sp/></highlight><highlight class="comment">/*<sp/>__MMIO_H<sp/>*/</highlight><highlight class="preprocessor"></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="78"><highlight class="normal"></highlight></codeline>
+<codeline lineno="79"><highlight class="normal"></highlight></codeline>
+    </programlisting>
+    <location file="arcs-base/hal/chip/arcs/include/register/mmio.h"/>
+  </compounddef>
+</doxygen>

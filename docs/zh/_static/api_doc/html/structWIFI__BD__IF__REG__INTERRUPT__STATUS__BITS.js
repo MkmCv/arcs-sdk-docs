@@ -1,0 +1,5 @@
+var structWIFI__BD__IF__REG__INTERRUPT__STATUS__BITS =
+[
+    [ "DOORBELL_INT_STATUS", "structWIFI__BD__IF__REG__INTERRUPT__STATUS__BITS.html#a73f2354f7dfd06fae7f98c0c88086d8a", null ],
+    [ "RESV_1_31", "structWIFI__BD__IF__REG__INTERRUPT__STATUS__BITS.html#a928d194150676f463bead4ff695f96b0", null ]
+];

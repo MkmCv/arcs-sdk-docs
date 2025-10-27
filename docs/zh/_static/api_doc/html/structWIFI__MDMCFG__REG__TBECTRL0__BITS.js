@@ -1,0 +1,5 @@
+var structWIFI__MDMCFG__REG__TBECTRL0__BITS =
+[
+    [ "RESV_8_31", "structWIFI__MDMCFG__REG__TBECTRL0__BITS.html#a4d4e40762d4735dc75196fcbe90ab968", null ],
+    [ "TBECOUNTADJUST20", "structWIFI__MDMCFG__REG__TBECTRL0__BITS.html#a778885c81ff7022b9a43f0091ad7af0c", null ]
+];

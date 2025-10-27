@@ -1,0 +1,4 @@
+var structSDIOD__REG__SMID__CARD__SIZE__REG__BITS =
+[
+    [ "CARD_SIZE", "structSDIOD__REG__SMID__CARD__SIZE__REG__BITS.html#ad91001927645863f776eae2615f1b0f4", null ]
+];

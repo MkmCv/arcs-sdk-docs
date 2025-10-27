@@ -1,0 +1,8 @@
+var structAUDIO__CODEC__REG__AUD__R25__STATUS0__BITS =
+[
+    [ "ADC_CAP_CALI_DONE", "structAUDIO__CODEC__REG__AUD__R25__STATUS0__BITS.html#a4716793d3cbb417fd2d64cbe861bd59b", null ],
+    [ "ADC_CAP_CALI_FAIL", "structAUDIO__CODEC__REG__AUD__R25__STATUS0__BITS.html#a838a2d644a79605b47a067ae647fe5f1", null ],
+    [ "AUD_ADC_CAP_CALI", "structAUDIO__CODEC__REG__AUD__R25__STATUS0__BITS.html#a4303938b34b69ca41a7e46d11f24f77d", null ],
+    [ "AUD_ADC_CAP_CALI_FLAG_INST", "structAUDIO__CODEC__REG__AUD__R25__STATUS0__BITS.html#a09ecfb56f9abffdb785b78d592f7923b", null ],
+    [ "RESV_8_31", "structAUDIO__CODEC__REG__AUD__R25__STATUS0__BITS.html#a9c6ae1d890935222160a5cce9438433b", null ]
+];

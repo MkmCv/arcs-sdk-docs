@@ -1,0 +1,5 @@
+var structWIFI__MAC__REG__BSSIDHIMASKREG__BITS =
+[
+    [ "BSSIDHIGHMASK", "structWIFI__MAC__REG__BSSIDHIMASKREG__BITS.html#a5404ce6c9bc793dd46fa1611e9b3eb77", null ],
+    [ "RESV_16_31", "structWIFI__MAC__REG__BSSIDHIMASKREG__BITS.html#ada7756a50ff369d9b6b0874e9d4065bb", null ]
+];

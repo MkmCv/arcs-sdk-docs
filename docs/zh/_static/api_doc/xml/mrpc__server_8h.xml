@@ -1,0 +1,202 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="mrpc__server_8h" kind="file" language="C++">
+    <compoundname>mrpc_server.h</compoundname>
+    <includes local="yes">ls_err.h</includes>
+    <includes refid="mrpc_8h" local="yes">mrpc.h</includes>
+    <includedby refid="mrpc__flash__if__api__server_8h" local="yes">arcs-base/hal/chip/arcs/include/ipc/mrpc_flash_if_api_server.h</includedby>
+    <includedby refid="mrpc__lwip__api__server_8h" local="yes">arcs-base/hal/chip/arcs/include/ipc/mrpc_lwip_api_server.h</includedby>
+    <includedby refid="mrpc__nvs__api__server_8h" local="yes">arcs-base/hal/chip/arcs/include/ipc/mrpc_nvs_api_server.h</includedby>
+    <includedby refid="mrpc__otp__api__server_8h" local="yes">arcs-base/hal/chip/arcs/include/ipc/mrpc_otp_api_server.h</includedby>
+    <includedby refid="mrpc__utils__api__server_8h" local="yes">arcs-base/hal/chip/arcs/include/ipc/mrpc_utils_api_server.h</includedby>
+    <includedby refid="mrpc__wifi__api__server_8h" local="yes">arcs-base/hal/chip/arcs/include/ipc/mrpc_wifi_api_server.h</includedby>
+    <incdepgraph>
+      <node id="3">
+        <label>mrpc.h</label>
+        <link refid="mrpc_8h"/>
+      </node>
+      <node id="1">
+        <label>arcs-base/hal/chip/arcs/include/ipc/mrpc_server.h</label>
+        <link refid="mrpc__server_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>ls_err.h</label>
+      </node>
+    </incdepgraph>
+    <invincdepgraph>
+      <node id="2">
+        <label>arcs-base/hal/chip/arcs/include/ipc/mrpc_flash_if_api_server.h</label>
+        <link refid="mrpc__flash__if__api__server_8h"/>
+      </node>
+      <node id="3">
+        <label>arcs-base/hal/chip/arcs/include/ipc/mrpc_lwip_api_server.h</label>
+        <link refid="mrpc__lwip__api__server_8h"/>
+      </node>
+      <node id="4">
+        <label>arcs-base/hal/chip/arcs/include/ipc/mrpc_nvs_api_server.h</label>
+        <link refid="mrpc__nvs__api__server_8h"/>
+      </node>
+      <node id="5">
+        <label>arcs-base/hal/chip/arcs/include/ipc/mrpc_otp_api_server.h</label>
+        <link refid="mrpc__otp__api__server_8h"/>
+      </node>
+      <node id="1">
+        <label>arcs-base/hal/chip/arcs/include/ipc/mrpc_server.h</label>
+        <link refid="mrpc__server_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+      </node>
+      <node id="6">
+        <label>arcs-base/hal/chip/arcs/include/ipc/mrpc_utils_api_server.h</label>
+        <link refid="mrpc__utils__api__server_8h"/>
+      </node>
+      <node id="7">
+        <label>arcs-base/hal/chip/arcs/include/ipc/mrpc_wifi_api_server.h</label>
+        <link refid="mrpc__wifi__api__server_8h"/>
+      </node>
+    </invincdepgraph>
+    <innerclass refid="structmrpc__service__entry" prot="public">mrpc_service_entry</innerclass>
+    <innerclass refid="structmrpc__server__env" prot="public">mrpc_server_env</innerclass>
+    <sectiondef kind="define">
+      <memberdef kind="define" id="mrpc__server_8h_1aab7d938e0de8fe0689df54384576a6d1" prot="public" static="no">
+        <name>MRPC_SERV_QUEUE_SIZE</name>
+        <initializer>5</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/ipc/mrpc_server.h" line="18" column="9" bodyfile="arcs-base/hal/chip/arcs/include/ipc/mrpc_server.h" bodystart="18" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="typedef">
+      <memberdef kind="typedef" id="mrpc__server_8h_1ac7f6e892b9a3eeba9c992700be661025" prot="public" static="no">
+        <type>void(*</type>
+        <definition>typedef void(* mrpc_msg_handler_t) (void *msg, struct mrpc_resp_msg *resp_msg)</definition>
+        <argsstring>)(void *msg, struct mrpc_resp_msg *resp_msg)</argsstring>
+        <name>mrpc_msg_handler_t</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/ipc/mrpc_server.h" line="23" column="9" bodyfile="arcs-base/hal/chip/arcs/include/ipc/mrpc_server.h" bodystart="23" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="func">
+      <memberdef kind="function" id="mrpc__server_8h_1a97167eb5916c14732b56bf6a6b743314" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>struct <ref refid="structmrpc__server__env" kindref="compound">mrpc_server_env</ref> *</type>
+        <definition>struct mrpc_server_env * mrpc_server_init</definition>
+        <argsstring>(uint32_t ipc_chan_local, uint32_t server_eid)</argsstring>
+        <name>mrpc_server_init</name>
+        <param>
+          <type>uint32_t</type>
+          <declname>ipc_chan_local</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>server_eid</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/ipc/mrpc_server.h" line="45" column="23" declfile="arcs-base/hal/chip/arcs/include/ipc/mrpc_server.h" declline="45" declcolumn="23"/>
+      </memberdef>
+      <memberdef kind="function" id="mrpc__server_8h_1a27a83d3ca72b0963999a4c3495096ffa" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t mrpc_service_register</definition>
+        <argsstring>(struct mrpc_server_env *env, int32_t service_id, mrpc_msg_handler_t *mrpc_services, int32_t total)</argsstring>
+        <name>mrpc_service_register</name>
+        <param>
+          <type>struct <ref refid="structmrpc__server__env" kindref="compound">mrpc_server_env</ref> *</type>
+          <declname>env</declname>
+        </param>
+        <param>
+          <type>int32_t</type>
+          <declname>service_id</declname>
+        </param>
+        <param>
+          <type><ref refid="mrpc__server_8h_1ac7f6e892b9a3eeba9c992700be661025" kindref="member">mrpc_msg_handler_t</ref> *</type>
+          <declname>mrpc_services</declname>
+        </param>
+        <param>
+          <type>int32_t</type>
+          <declname>total</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/ipc/mrpc_server.h" line="46" column="9" declfile="arcs-base/hal/chip/arcs/include/ipc/mrpc_server.h" declline="46" declcolumn="9"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>Copyright (C) ListenAI 2024 </para>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="normal"></highlight></codeline>
+<codeline lineno="11"><highlight class="normal"></highlight><highlight class="preprocessor">#ifndef<sp/>_MRPC_SERVER_H_</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="12"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>_MRPC_SERVER_H_</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="13"><highlight class="normal"></highlight></codeline>
+<codeline lineno="14"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;ls_err.h&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="15"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="mrpc_8h" kindref="compound">mrpc.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="16"><highlight class="normal"></highlight></codeline>
+<codeline lineno="17"><highlight class="normal"></highlight></codeline>
+<codeline lineno="18" refid="mrpc__server_8h_1aab7d938e0de8fe0689df54384576a6d1" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>MRPC_SERV_QUEUE_SIZE<sp/><sp/>5</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="19"><highlight class="normal"></highlight></codeline>
+<codeline lineno="20"><highlight class="normal"></highlight></codeline>
+<codeline lineno="21"><highlight class="normal"></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="structmrpc__resp__msg" kindref="compound">mrpc_resp_msg</ref>;</highlight></codeline>
+<codeline lineno="22"><highlight class="normal"></highlight></codeline>
+<codeline lineno="23" refid="mrpc__server_8h_1ac7f6e892b9a3eeba9c992700be661025" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/>void<sp/>(*<ref refid="mrpc__server_8h_1ac7f6e892b9a3eeba9c992700be661025" kindref="member">mrpc_msg_handler_t</ref>)(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*<ref refid="client_2disk__mem__urpc_8c_1a251291bdd63168bfdeaa6192aa31c2b3" kindref="member">msg</ref>,<sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="structmrpc__resp__msg" kindref="compound">mrpc_resp_msg</ref><sp/>*resp_msg);</highlight></codeline>
+<codeline lineno="24"><highlight class="normal"></highlight></codeline>
+<codeline lineno="25" refid="structmrpc__service__entry" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="structmrpc__service__entry" kindref="compound">mrpc_service_entry</ref></highlight></codeline>
+<codeline lineno="26"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="27" refid="structmrpc__service__entry_1a120ad035e49e7bb08c53b8645646ba9e" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>int32_t<sp/><ref refid="structmrpc__service__entry_1a120ad035e49e7bb08c53b8645646ba9e" kindref="member">type</ref>;</highlight></codeline>
+<codeline lineno="28" refid="structmrpc__service__entry_1a2cd56fe56eca6c549181bdd8168d9f9a" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>int32_t<sp/><ref refid="structmrpc__service__entry_1a2cd56fe56eca6c549181bdd8168d9f9a" kindref="member">total</ref>;</highlight></codeline>
+<codeline lineno="29" refid="structmrpc__service__entry_1aa2d8e2d39d17878ea06caa360b43ae9b" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="mrpc__server_8h_1ac7f6e892b9a3eeba9c992700be661025" kindref="member">mrpc_msg_handler_t</ref><sp/>*<ref refid="structmrpc__service__entry_1aa2d8e2d39d17878ea06caa360b43ae9b" kindref="member">handler</ref>;</highlight></codeline>
+<codeline lineno="30" refid="structmrpc__service__entry_1a065195b106eafc9f284676ca4067bd3b" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="structmrpc__service__entry" kindref="compound">mrpc_service_entry</ref><sp/>*<ref refid="structmrpc__service__entry_1a065195b106eafc9f284676ca4067bd3b" kindref="member">next</ref>;</highlight></codeline>
+<codeline lineno="31"><highlight class="normal">};</highlight></codeline>
+<codeline lineno="32"><highlight class="normal"></highlight></codeline>
+<codeline lineno="33" refid="structmrpc__server__env" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="structmrpc__server__env" kindref="compound">mrpc_server_env</ref></highlight></codeline>
+<codeline lineno="34"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="35" refid="structmrpc__server__env_1ab7734942fde8e5d75de42cbb946be6f4" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/><ref refid="structmrpc__server__env_1ab7734942fde8e5d75de42cbb946be6f4" kindref="member">ipc_chan_local</ref>;</highlight></codeline>
+<codeline lineno="36" refid="structmrpc__server__env_1a21b203a802d3f7f17f5875ee5d19aecc" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/><ref refid="structmrpc__server__env_1a21b203a802d3f7f17f5875ee5d19aecc" kindref="member">server_eid</ref>;</highlight></codeline>
+<codeline lineno="37" refid="structmrpc__server__env_1a0a48116297cde83122650535d4543f70" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>rtos_queue<sp/><ref refid="structmrpc__server__env_1a0a48116297cde83122650535d4543f70" kindref="member">queue</ref>;</highlight></codeline>
+<codeline lineno="38" refid="structmrpc__server__env_1aa31e1e27b7ba3ec1025833ce84cbebb6" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="structmrpc__req__msg" kindref="compound">mrpc_req_msg</ref><sp/>*<ref refid="structmrpc__server__env_1aa31e1e27b7ba3ec1025833ce84cbebb6" kindref="member">req_buffer</ref>;</highlight></codeline>
+<codeline lineno="39" refid="structmrpc__server__env_1ae354ffdde6a10e21fe63681f88d8ae61" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="structmrpc__resp__msg" kindref="compound">mrpc_resp_msg</ref><sp/>*<ref refid="structmrpc__server__env_1ae354ffdde6a10e21fe63681f88d8ae61" kindref="member">resp_buffer</ref>;</highlight></codeline>
+<codeline lineno="40" refid="structmrpc__server__env_1aadbfe73cbdeaebfe33f365578820b037" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="structmrpc__service__entry" kindref="compound">mrpc_service_entry</ref><sp/>*<ref refid="structmrpc__server__env_1aadbfe73cbdeaebfe33f365578820b037" kindref="member">services</ref>;</highlight></codeline>
+<codeline lineno="41"><highlight class="normal">};</highlight></codeline>
+<codeline lineno="42"><highlight class="normal"></highlight></codeline>
+<codeline lineno="43"><highlight class="normal"></highlight></codeline>
+<codeline lineno="44"><highlight class="normal"></highlight></codeline>
+<codeline lineno="45" refid="mrpc__server_8h_1a97167eb5916c14732b56bf6a6b743314" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="structmrpc__server__env" kindref="compound">mrpc_server_env</ref>*<sp/><ref refid="mrpc__server_8h_1a97167eb5916c14732b56bf6a6b743314" kindref="member">mrpc_server_init</ref>(uint32_t<sp/><ref refid="structmrpc__server__env_1ab7734942fde8e5d75de42cbb946be6f4" kindref="member">ipc_chan_local</ref>,<sp/>uint32_t<sp/><ref refid="structmrpc__server__env_1a21b203a802d3f7f17f5875ee5d19aecc" kindref="member">server_eid</ref>);</highlight></codeline>
+<codeline lineno="46" refid="mrpc__server_8h_1a27a83d3ca72b0963999a4c3495096ffa" refkind="member"><highlight class="normal">int32_t<sp/><ref refid="mrpc__server_8h_1a27a83d3ca72b0963999a4c3495096ffa" kindref="member">mrpc_service_register</ref>(</highlight><highlight class="keyword">struct</highlight><highlight class="normal"><sp/><ref refid="structmrpc__server__env" kindref="compound">mrpc_server_env</ref><sp/>*env,<sp/>int32_t<sp/>service_id,<sp/><ref refid="mrpc__server_8h_1ac7f6e892b9a3eeba9c992700be661025" kindref="member">mrpc_msg_handler_t</ref><sp/>*mrpc_services,<sp/>int32_t<sp/>total);</highlight></codeline>
+<codeline lineno="47"><highlight class="normal"></highlight></codeline>
+<codeline lineno="48"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight></codeline>
+    </programlisting>
+    <location file="arcs-base/hal/chip/arcs/include/ipc/mrpc_server.h"/>
+  </compounddef>
+</doxygen>

@@ -1,0 +1,8 @@
+var structWIFI__MDMCFG__REG__TBECTRL2__BITS =
+[
+    [ "PEAKSEARCHDELTA", "structWIFI__MDMCFG__REG__TBECTRL2__BITS.html#a7872ae15d50d79f6e135b0f33c797ee7", null ],
+    [ "PEAKSEARCHNDLEN", "structWIFI__MDMCFG__REG__TBECTRL2__BITS.html#aac46820960c4848fe147659508bb82cf", null ],
+    [ "PEAKSEARCHNDLINDEX", "structWIFI__MDMCFG__REG__TBECTRL2__BITS.html#a6874d48af0618a1fb05e6da2a011f654", null ],
+    [ "RESV_17_31", "structWIFI__MDMCFG__REG__TBECTRL2__BITS.html#add7af84f746a30c1cf8c98acf9cfc64f", null ],
+    [ "TBEBIAS", "structWIFI__MDMCFG__REG__TBECTRL2__BITS.html#a3300a58994d6807eb56c5c4a28fc1afd", null ]
+];

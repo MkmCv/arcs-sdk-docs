@@ -1,0 +1,27 @@
+var structCMN__SYSCFG__REG__SW__RESET__CP2__BITS =
+[
+    [ "BT_CTRL_HRESETN_BYPASS", "structCMN__SYSCFG__REG__SW__RESET__CP2__BITS.html#a77f091ef6ecf59c3388f6dbf95230937", null ],
+    [ "DMA_RESET", "structCMN__SYSCFG__REG__SW__RESET__CP2__BITS.html#a8540d0b177efcf638122868391a92ff9", null ],
+    [ "FLASH_CTRL_RESET", "structCMN__SYSCFG__REG__SW__RESET__CP2__BITS.html#a60df9cf97396a5fd9c9957ce687fb312", null ],
+    [ "GPADC_RESET", "structCMN__SYSCFG__REG__SW__RESET__CP2__BITS.html#afb0220a731c228b55010bd6786e7513a", null ],
+    [ "GPIO0_RESET", "structCMN__SYSCFG__REG__SW__RESET__CP2__BITS.html#a629d58b053d86839369b9d906cfc8b29", null ],
+    [ "GPIO1_RESET", "structCMN__SYSCFG__REG__SW__RESET__CP2__BITS.html#ace7376a2b69d117ea5a579d5aaa62748", null ],
+    [ "GPT_RESET", "structCMN__SYSCFG__REG__SW__RESET__CP2__BITS.html#ace9271011b02994d460394282d8a51a2", null ],
+    [ "I2C0_RESET", "structCMN__SYSCFG__REG__SW__RESET__CP2__BITS.html#ac55743a8b33a32c7730e066d2fd852de", null ],
+    [ "I2C1_RESET", "structCMN__SYSCFG__REG__SW__RESET__CP2__BITS.html#a14908a9075a5515302f98894ba544a1f", null ],
+    [ "IR_RESET", "structCMN__SYSCFG__REG__SW__RESET__CP2__BITS.html#ad8c4ffae0d3b21325e984f0a66a76e02", null ],
+    [ "PSRAM_CTRL_RESET", "structCMN__SYSCFG__REG__SW__RESET__CP2__BITS.html#a9bea05f6afc026d79f5104a282769762", null ],
+    [ "QDEC_RESET", "structCMN__SYSCFG__REG__SW__RESET__CP2__BITS.html#a7fefe375ae71b1cd02745e8405acfadb", null ],
+    [ "RESV_23_31", "structCMN__SYSCFG__REG__SW__RESET__CP2__BITS.html#a9dd24a4b281d340307a3c9aa21ae1a2d", null ],
+    [ "SMID_RESET", "structCMN__SYSCFG__REG__SW__RESET__CP2__BITS.html#ab5ad14b7e19ea2fd1813c5007e2c0151", null ],
+    [ "SPI0_RESET", "structCMN__SYSCFG__REG__SW__RESET__CP2__BITS.html#abe98d396357305f0d27063518ee9d478", null ],
+    [ "SPI1_RESET", "structCMN__SYSCFG__REG__SW__RESET__CP2__BITS.html#a86f73e840b7a112a09d96c19b88f83ca", null ],
+    [ "SPI2_RESET", "structCMN__SYSCFG__REG__SW__RESET__CP2__BITS.html#ae4f3c4ed78eb43f96cf1e83b0bfbf261", null ],
+    [ "TRNG_RESET", "structCMN__SYSCFG__REG__SW__RESET__CP2__BITS.html#a28735cd500243b2af33cb52a7b23d135", null ],
+    [ "UART0_RESET", "structCMN__SYSCFG__REG__SW__RESET__CP2__BITS.html#a15e5eae15c7998815f142578f16007f4", null ],
+    [ "UART1_RESET", "structCMN__SYSCFG__REG__SW__RESET__CP2__BITS.html#a91853a4f2fdc6e35685ec81620f16401", null ],
+    [ "UART2_RESET", "structCMN__SYSCFG__REG__SW__RESET__CP2__BITS.html#a07cd035703a299dd63b8545bdc3b0075", null ],
+    [ "USBC_RESET", "structCMN__SYSCFG__REG__SW__RESET__CP2__BITS.html#a1e6a60505e7c56dacb140b71005b5b7a", null ],
+    [ "USBD_RESET", "structCMN__SYSCFG__REG__SW__RESET__CP2__BITS.html#a247a474076b492c24898801fdaef0cae", null ],
+    [ "WIFI_SUB_HRESETN_BYPASS", "structCMN__SYSCFG__REG__SW__RESET__CP2__BITS.html#a87c77a2378cc8fd3be88d03d827244ef", null ]
+];

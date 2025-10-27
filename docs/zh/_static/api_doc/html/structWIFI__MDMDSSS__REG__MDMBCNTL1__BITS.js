@@ -1,0 +1,6 @@
+var structWIFI__MDMDSSS__REG__MDMBCNTL1__BITS =
+[
+    [ "RESV_13_31", "structWIFI__MDMDSSS__REG__MDMBCNTL1__BITS.html#a4010a36b7be887ef0cabce22963abf4e", null ],
+    [ "RXLENCHKEN", "structWIFI__MDMDSSS__REG__MDMBCNTL1__BITS.html#afae1d459049052bb18848f9ca01865b1", null ],
+    [ "RXMAXLENGTH", "structWIFI__MDMDSSS__REG__MDMBCNTL1__BITS.html#aef202a37af98ba54a4d26a797200a1f2", null ]
+];

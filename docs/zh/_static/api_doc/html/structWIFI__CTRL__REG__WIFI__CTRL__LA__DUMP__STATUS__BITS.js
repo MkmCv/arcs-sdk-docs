@@ -1,0 +1,7 @@
+var structWIFI__CTRL__REG__WIFI__CTRL__LA__DUMP__STATUS__BITS =
+[
+    [ "LA_DUMP_AHB_ERROR", "structWIFI__CTRL__REG__WIFI__CTRL__LA__DUMP__STATUS__BITS.html#a7e28ddbd1117c728db6c474c0c5c8b06", null ],
+    [ "LA_DUMP_DONE", "structWIFI__CTRL__REG__WIFI__CTRL__LA__DUMP__STATUS__BITS.html#a2e1d7b4236c40804ffbd2793236890a2", null ],
+    [ "LA_DUMP_OVERFLOW", "structWIFI__CTRL__REG__WIFI__CTRL__LA__DUMP__STATUS__BITS.html#a57135b42a595d550de774bf5ef6d2a96", null ],
+    [ "RESV_3_31", "structWIFI__CTRL__REG__WIFI__CTRL__LA__DUMP__STATUS__BITS.html#ade5bb5028e5a1990d67217b1d09b67ae", null ]
+];

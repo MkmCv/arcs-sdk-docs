@@ -1,0 +1,4 @@
+var structEFUSE__CTRL__REG__DIRECT__RD__127__BITS =
+[
+    [ "DIRECT_RD_DATA", "structEFUSE__CTRL__REG__DIRECT__RD__127__BITS.html#a0f2982166328f8c2095225c5ba7f2414", null ]
+];

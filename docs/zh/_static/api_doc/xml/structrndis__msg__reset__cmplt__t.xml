@@ -1,0 +1,82 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="structrndis__msg__reset__cmplt__t" kind="struct" language="C++" prot="public">
+    <compoundname>rndis_msg_reset_cmplt_t</compoundname>
+    <includes refid="cdc__rndis_8h" local="no">cdc_rndis.h</includes>
+    <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structrndis__msg__reset__cmplt__t_1a12544947a4a400d9dfada5bb076a0efb" prot="public" static="no" mutable="no">
+        <type>uint32_t</type>
+        <definition>uint32_t rndis_msg_reset_cmplt_t::type</definition>
+        <argsstring></argsstring>
+        <name>type</name>
+        <qualifiedname>rndis_msg_reset_cmplt_t::type</qualifiedname>
+        <briefdescription>
+<para>Message Type, must be <ref refid="group__CDC__RNDIS__Common_1ggaa16227b27f1dd78363fe6d7b7a4d521aa69307a8330008c3cbcdfe9afcd6d148a" kindref="member">RNDIS_MSG_RESET_CMPLT</ref>. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/class/cdc/cdc_rndis.h" line="161" column="12" bodyfile="arcs-base/hal/chip/arcs/driver/usb_subsys/class/cdc/cdc_rndis.h" bodystart="161" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structrndis__msg__reset__cmplt__t_1a3e1cdd149498d325ca20b8290db3afe0" prot="public" static="no" mutable="no">
+        <type>uint32_t</type>
+        <definition>uint32_t rndis_msg_reset_cmplt_t::length</definition>
+        <argsstring></argsstring>
+        <name>length</name>
+        <qualifiedname>rndis_msg_reset_cmplt_t::length</qualifiedname>
+        <briefdescription>
+<para>Message length in bytes, MUST be 0x10. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/class/cdc/cdc_rndis.h" line="162" column="12" bodyfile="arcs-base/hal/chip/arcs/driver/usb_subsys/class/cdc/cdc_rndis.h" bodystart="162" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structrndis__msg__reset__cmplt__t_1ab73b5a2614cd30f176af728d803c1df2" prot="public" static="no" mutable="no">
+        <type>uint32_t</type>
+        <definition>uint32_t rndis_msg_reset_cmplt_t::status</definition>
+        <argsstring></argsstring>
+        <name>status</name>
+        <qualifiedname>rndis_msg_reset_cmplt_t::status</qualifiedname>
+        <briefdescription>
+<para>The status of processing for the <ref refid="structrndis__msg__reset__t" kindref="compound">rndis_msg_reset_t</ref>, has value from <ref refid="group__CDC__RNDIS__Common_1ga68258ea157c329f651e9e539eb1b268d" kindref="member">rndis_msg_status_t</ref>. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/class/cdc/cdc_rndis.h" line="163" column="12" bodyfile="arcs-base/hal/chip/arcs/driver/usb_subsys/class/cdc/cdc_rndis.h" bodystart="163" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structrndis__msg__reset__cmplt__t_1ac52331aec8fe047d2130385ffdfac69c" prot="public" static="no" mutable="no">
+        <type>uint32_t</type>
+        <definition>uint32_t rndis_msg_reset_cmplt_t::addressing_reset</definition>
+        <argsstring></argsstring>
+        <name>addressing_reset</name>
+        <qualifiedname>rndis_msg_reset_cmplt_t::addressing_reset</qualifiedname>
+        <briefdescription>
+<para>This field indicates whether the addressing information, which is the multicast address list or packet filter, has been lost during the reset operation. This MUST be set to 0x00000001 if the device requires that the host to resend addressing information or MUST be set to zero otherwise. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/class/cdc/cdc_rndis.h" line="164" column="12" bodyfile="arcs-base/hal/chip/arcs/driver/usb_subsys/class/cdc/cdc_rndis.h" bodystart="164" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>Reset Complete Message. </para>
+    </briefdescription>
+    <detaileddescription>
+<para>This message MUST be sent by the device in response to a reset message. </para>
+    </detaileddescription>
+    <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/class/cdc/cdc_rndis.h" line="160" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/usb_subsys/class/cdc/cdc_rndis.h" bodystart="160" bodyend="165"/>
+    <listofallmembers>
+      <member refid="structrndis__msg__reset__cmplt__t_1ac52331aec8fe047d2130385ffdfac69c" prot="public" virt="non-virtual"><scope>rndis_msg_reset_cmplt_t</scope><name>addressing_reset</name></member>
+      <member refid="structrndis__msg__reset__cmplt__t_1a3e1cdd149498d325ca20b8290db3afe0" prot="public" virt="non-virtual"><scope>rndis_msg_reset_cmplt_t</scope><name>length</name></member>
+      <member refid="structrndis__msg__reset__cmplt__t_1ab73b5a2614cd30f176af728d803c1df2" prot="public" virt="non-virtual"><scope>rndis_msg_reset_cmplt_t</scope><name>status</name></member>
+      <member refid="structrndis__msg__reset__cmplt__t_1a12544947a4a400d9dfada5bb076a0efb" prot="public" virt="non-virtual"><scope>rndis_msg_reset_cmplt_t</scope><name>type</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

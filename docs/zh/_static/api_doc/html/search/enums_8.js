@@ -1,0 +1,23 @@
+var searchData=
+[
+  ['i2s_5fprotocol_0',['I2S_PROTOCOL',['../Driver__I2S_8h.html#a5bf5827716d1bb985bd8cd2b37fbf077',1,'Driver_I2S.h']]],
+  ['ic_5fmessage_5fmsg_5ftype_5ft_1',['ic_message_msg_type_t',['../ic__message_8h.html#af6172be2d030194033d0ab8336334902',1,'ic_message.h']]],
+  ['ic_5fmutex_5fstatus_5ft_2',['ic_mutex_status_t',['../ic__mutex_8h.html#aab6298c45c3d813f45aaad57dfba3ab8',1,'ic_mutex.h']]],
+  ['ic_5fmutex_5ftype_3',['ic_mutex_type',['../ic__mutex_8h.html#a77b42aa46f92b9bcc70b9af7cabd5312',1,'ic_mutex.h']]],
+  ['ic_5fmutex_5fwait_5fkind_4',['ic_mutex_wait_kind',['../ic__mutex_8h.html#a7ffe1de233bae30657894bf19f4be1a8',1,'ic_mutex.h']]],
+  ['ic_5fstream_5fid_5fe_5',['ic_stream_id_e',['../algo__lsf__client_8h.html#ac4a8e56743849aaabe36565eb35e1d0c',1,'algo_lsf_client.h']]],
+  ['image_5fformat_6',['image_format',['../lis__ocr_8h.html#ad565bf1de5c3f16558b6e3a823338d20',1,'lis_ocr.h']]],
+  ['image_5ftype_7',['image_type',['../lis__ocr_8h.html#af039c7afe08a5eb2cff06e357227cdb8',1,'lis_ocr.h']]],
+  ['img_5ftype_8',['img_type',['../img__stream_8h.html#a1c7d6d969c1d067da182ce83d8baeb8b',1,'img_stream.h']]],
+  ['ip_5faddr_5fmode_9',['ip_addr_mode',['../net__ip_8h.html#a0c9cb9c176bf7584781f679b695168a6',1,'net_ip.h']]],
+  ['ipc_5fconfig_5fid_10',['ipc_config_id',['../ipc__config_8h.html#a3893dbe102a04c3e111cd3bf109129b3',1,'ipc_config.h']]],
+  ['ipc_5fmsg_5fid_5fflash_5fif_5ft_11',['ipc_msg_id_flash_if_t',['../mrpc__flash__if__api__server_8h.html#a761dc4dca81f32307c90a212a451804f',1,'mrpc_flash_if_api_server.h']]],
+  ['ipc_5fmsg_5fid_5flwip_5ft_12',['ipc_msg_id_lwip_t',['../mrpc__lwip__api__server_8h.html#aa3d70ed580682dd87baa435e4dc4c6fd',1,'mrpc_lwip_api_server.h']]],
+  ['ipc_5fmsg_5fid_5fnvs_5ft_13',['ipc_msg_id_nvs_t',['../mrpc__nvs__api__server_8h.html#a5fcd302ebabbb835ca71e1eb418d4084',1,'mrpc_nvs_api_server.h']]],
+  ['ipc_5fmsg_5fid_5fotp_5ft_14',['ipc_msg_id_otp_t',['../mrpc__otp__api__server_8h.html#a182353d446ed1fde0f417bb4744ff7f7',1,'mrpc_otp_api_server.h']]],
+  ['ipc_5fmsg_5fid_5futils_5ft_15',['ipc_msg_id_utils_t',['../mrpc__utils__api__server_8h.html#a30e1499055490b14db2a7ed4db2717f3',1,'mrpc_utils_api_server.h']]],
+  ['ipc_5fmsg_5fid_5fwifi_5ft_16',['ipc_msg_id_wifi_t',['../mrpc__wifi__api__server_8h.html#a20232622495dae917d105ba674c098e1',1,'mrpc_wifi_api_server.h']]],
+  ['ir_5fmode_17',['IR_MODE',['../Driver__IR_8h.html#ae9b85ca6cdb4039d56cbd72c2d80ea62',1,'Driver_IR.h']]],
+  ['irq_5fproxy_5fchannel_5ft_18',['irq_proxy_channel_t',['../irq__proxy_8h.html#a5fd607f33735d67cea67af2ab3ff260b',1,'irq_proxy.h']]],
+  ['irqn_19',['IRQn',['../arcs__ap__base_8h.html#a666eb0caeb12ec0e281415592ae89083',1,'arcs_ap_base.h']]]
+];

@@ -1,0 +1,467 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="lsf__client_2ic__common_8h" kind="file" language="C++">
+    <compoundname>ic_common.h</compoundname>
+    <includes local="no">stdint.h</includes>
+    <includes local="no">stddef.h</includes>
+    <includes local="no">stdbool.h</includes>
+    <includedby refid="lsf__client_2ic__allocator_8h" local="yes">arcs-base/hal/chip/arcs/include/lsf_client/ic_allocator.h</includedby>
+    <includedby refid="lsf__client_2ic__stream_8h" local="yes">arcs-base/hal/chip/arcs/include/lsf_client/ic_stream.h</includedby>
+    <incdepgraph>
+      <node id="1">
+        <label>arcs-base/hal/chip/arcs/include/lsf_client/ic_common.h</label>
+        <link refid="lsf__client_2ic__common_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+      </node>
+      <node id="4">
+        <label>stdbool.h</label>
+      </node>
+      <node id="3">
+        <label>stddef.h</label>
+      </node>
+      <node id="2">
+        <label>stdint.h</label>
+      </node>
+    </incdepgraph>
+    <invincdepgraph>
+      <node id="2">
+        <label>arcs-base/hal/chip/arcs/include/lsf_client/ic_allocator.h</label>
+        <link refid="lsf__client_2ic__allocator_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="1">
+        <label>arcs-base/hal/chip/arcs/include/lsf_client/ic_common.h</label>
+        <link refid="lsf__client_2ic__common_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+      </node>
+      <node id="3">
+        <label>arcs-base/hal/chip/arcs/include/lsf_client/ic_proxy.h</label>
+        <link refid="ic__proxy_8h"/>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+      </node>
+      <node id="6">
+        <label>arcs-base/hal/chip/arcs/include/lsf_client/ic_stream.h</label>
+        <link refid="lsf__client_2ic__stream_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="4">
+        <label>components/lis_algo/algo/xttsservice/xtts_app.c</label>
+        <link refid="xtts__app_8c"/>
+      </node>
+      <node id="5">
+        <label>components/lis_algo/algo/xttsservice/xtts_service.c</label>
+        <link refid="xtts__service_8c"/>
+      </node>
+    </invincdepgraph>
+    <sectiondef kind="define">
+      <memberdef kind="define" id="lsf__client_2ic__common_8h_1a420969edf73e765a50390fb213ad9fba" prot="public" static="no">
+        <name>IC_MAX_DCACHE_LINESIZE</name>
+        <initializer>32</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/lsf_client/ic_common.h" line="13" column="9" bodyfile="arcs-base/hal/chip/arcs/include/lsf_client/ic_common.h" bodystart="13" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="lsf__client_2ic__common_8h_1a49fbbf71dd5ef2d880a6c1d7ebf2ee05" prot="public" static="no">
+        <name>IC_DCACHELINE_ROUNDDOWN</name>
+        <param><defname>N</defname></param>
+        <initializer>((uintptr_t)<ref refid="regcomp_8c_1a0240ac851181b84ac374872dc5434ee4" kindref="member">N</ref> &amp; ~(<ref refid="lsf__client_2ic__common_8h_1a420969edf73e765a50390fb213ad9fba" kindref="member">IC_MAX_DCACHE_LINESIZE</ref> - 1))</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/lsf_client/ic_common.h" line="16" column="9" bodyfile="arcs-base/hal/chip/arcs/include/lsf_client/ic_common.h" bodystart="16" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="lsf__client_2ic__common_8h_1a868a391f162050756ef0e435992dffcb" prot="public" static="no">
+        <name>IC_DCACHELINE_ROUNDUP_SIZE</name>
+        <param><defname>N</defname></param>
+        <initializer>(((<ref refid="regcomp_8c_1a0240ac851181b84ac374872dc5434ee4" kindref="member">N</ref>) + <ref refid="lsf__client_2ic__common_8h_1a420969edf73e765a50390fb213ad9fba" kindref="member">IC_MAX_DCACHE_LINESIZE</ref>-1) &amp; -<ref refid="lsf__client_2ic__common_8h_1a420969edf73e765a50390fb213ad9fba" kindref="member">IC_MAX_DCACHE_LINESIZE</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/lsf_client/ic_common.h" line="19" column="9" bodyfile="arcs-base/hal/chip/arcs/include/lsf_client/ic_common.h" bodystart="19" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="lsf__client_2ic__common_8h_1af31530b025cd234e7883bb1c89c3a61f" prot="public" static="no">
+        <name>IC_ASSERT</name>
+        <param><defname>a</defname></param>
+        <param><defname>...</defname></param>
+        <initializer>    if ((a) != <ref refid="lisa__typedef_8h_1a41f9c5fb8b08eb5dc3edce4dcb37fee7" kindref="member">true</ref>) { \
+        <ref refid="log__print_8h_1af30993283014d4e5d3eddbab2bcee479" kindref="member">CLOGD</ref>(&quot;IC_ASSERT: %s: &quot; _STRIZE(a) &quot;\n&quot;, __FUNCTION__); \
+        __VA_OPT__(<ref refid="log__print_8h_1af30993283014d4e5d3eddbab2bcee479" kindref="member">CLOGD</ref>(__VA_ARGS__);) \
+        while(1); \
+    }</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/lsf_client/ic_common.h" line="23" column="9" bodyfile="arcs-base/hal/chip/arcs/include/lsf_client/ic_common.h" bodystart="23" bodyend="28"/>
+      </memberdef>
+      <memberdef kind="define" id="lsf__client_2ic__common_8h_1a82a3b037410ef15804bf44bab4903e81" prot="public" static="no">
+        <name>REMOTE_GROUP_ID</name>
+        <param><defname>remote_and_vartype_u16</defname></param>
+        <initializer>(((uint32_t)(remote_and_vartype_u16) &gt;&gt; 10) &amp; 0x3F)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/lsf_client/ic_common.h" line="42" column="9" bodyfile="arcs-base/hal/chip/arcs/include/lsf_client/ic_common.h" bodystart="42" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="lsf__client_2ic__common_8h_1af0bd53c8bd64570ad5f149c9a6fa4a39" prot="public" static="no">
+        <name>REMOTE_PROPERTY_ID</name>
+        <param><defname>remote_and_vartype_u16</defname></param>
+        <initializer>(((uint32_t)(remote_and_vartype_u16) &gt;&gt; 4) &amp; 0x3F)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/lsf_client/ic_common.h" line="43" column="9" bodyfile="arcs-base/hal/chip/arcs/include/lsf_client/ic_common.h" bodystart="43" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="lsf__client_2ic__common_8h_1a2ff2c206934dd6fc90711e922cefdd6a" prot="public" static="no">
+        <name>REMOTE_VARTYPE</name>
+        <param><defname>remote_and_vartype_u16</defname></param>
+        <initializer>((uint32_t)(remote_and_vartype_u16) &amp; 0xF)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/lsf_client/ic_common.h" line="44" column="9" bodyfile="arcs-base/hal/chip/arcs/include/lsf_client/ic_common.h" bodystart="44" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="lsf__client_2ic__common_8h_1ae7637b157b1768c08060cd3a2172f896" prot="public" static="no">
+        <name>REMOTE_AND_VARTYPE_U16</name>
+        <param><defname>group_id</defname></param>
+        <param><defname>property_id</defname></param>
+        <param><defname>variant_type</defname></param>
+        <initializer>            ((((uint16_t)(group_id) &amp; 0x3F) &lt;&lt; 10) \
+             | (((uint16_t)(property_id) &amp; 0x3F) &lt;&lt; 4) \
+             | ((uint16_t)(variant_type) &amp; 0xF))</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/lsf_client/ic_common.h" line="47" column="9" bodyfile="arcs-base/hal/chip/arcs/include/lsf_client/ic_common.h" bodystart="47" bodyend="50"/>
+      </memberdef>
+      <memberdef kind="define" id="lsf__client_2ic__common_8h_1a369ecd38b3ab077fc235f892354bb46f" prot="public" static="no">
+        <name>BITS_PER_BYTE</name>
+        <initializer>8</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/lsf_client/ic_common.h" line="55" column="9" bodyfile="arcs-base/hal/chip/arcs/include/lsf_client/ic_common.h" bodystart="55" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="lsf__client_2ic__common_8h_1a79c55c43c26e656d98cd2302644e4b75" prot="public" static="no">
+        <name>ALIGN_MASK_32BITS</name>
+        <initializer>(4-1)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/lsf_client/ic_common.h" line="56" column="9" bodyfile="arcs-base/hal/chip/arcs/include/lsf_client/ic_common.h" bodystart="56" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="lsf__client_2ic__common_8h_1a0d0bf878aeaa3709396629121115f064" prot="public" static="no">
+        <name>ALIGN_MASK_16BITS</name>
+        <initializer>(2-1)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/lsf_client/ic_common.h" line="97" column="9" bodyfile="arcs-base/hal/chip/arcs/include/lsf_client/ic_common.h" bodystart="97" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="enum">
+      <memberdef kind="enum" id="lsf__client_2ic__common_8h_1a1b70d876770ccff427513794d6b0b2a7" prot="public" static="no" strong="no">
+        <type></type>
+        <name></name>
+        <enumvalue id="lsf__client_2ic__common_8h_1a1b70d876770ccff427513794d6b0b2a7af1300d11fe5fadea88f9e1386e60f662" prot="public">
+          <name>IC_OK</name>
+          <initializer>=  0</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+<para>No Error </para>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="lsf__client_2ic__common_8h_1a1b70d876770ccff427513794d6b0b2a7a40cd6ea89a10602486a20a604dfaa8f2" prot="public">
+          <name>IC_ERROR</name>
+          <initializer>=  -1</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+<para>General Error </para>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="lsf__client_2ic__common_8h_1a1b70d876770ccff427513794d6b0b2a7ab8826bf9d09c6c08dfb8822d4204d21b" prot="public">
+          <name>IC_ERROR_RPC</name>
+          <initializer>= -2</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+<para>Arguments to the API functions are not valid <linebreak/>
+ </para>
+          </detaileddescription>
+        </enumvalue>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/lsf_client/ic_common.h" line="30" column="1" bodyfile="arcs-base/hal/chip/arcs/include/lsf_client/ic_common.h" bodystart="30" bodyend="37"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="func">
+      <memberdef kind="function" id="lsf__client_2ic__common_8h_1a77b417fcfbcf323662596db461ca3a12" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>uint32_t</type>
+        <definition>static uint32_t read_u32</definition>
+        <argsstring>(uint8_t *array)</argsstring>
+        <name>read_u32</name>
+        <param>
+          <type>uint8_t *</type>
+          <declname>array</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/lsf_client/ic_common.h" line="58" column="25" bodyfile="arcs-base/hal/chip/arcs/include/lsf_client/ic_common.h" bodystart="58" bodyend="74"/>
+      </memberdef>
+      <memberdef kind="function" id="lsf__client_2ic__common_8h_1a6bd29cb4514ff1d0764a46d28e108241" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>static void write_u32</definition>
+        <argsstring>(uint8_t *array, uint32_t value)</argsstring>
+        <name>write_u32</name>
+        <param>
+          <type>uint8_t *</type>
+          <declname>array</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>value</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/lsf_client/ic_common.h" line="76" column="20" bodyfile="arcs-base/hal/chip/arcs/include/lsf_client/ic_common.h" bodystart="76" bodyend="92"/>
+      </memberdef>
+      <memberdef kind="function" id="lsf__client_2ic__common_8h_1ad28767f43951a0c765466092aa77efb0" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>uint16_t</type>
+        <definition>static uint16_t read_u16</definition>
+        <argsstring>(uint8_t *array)</argsstring>
+        <name>read_u16</name>
+        <param>
+          <type>uint8_t *</type>
+          <declname>array</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/lsf_client/ic_common.h" line="99" column="25" bodyfile="arcs-base/hal/chip/arcs/include/lsf_client/ic_common.h" bodystart="99" bodyend="113"/>
+      </memberdef>
+      <memberdef kind="function" id="lsf__client_2ic__common_8h_1a12cf35505fd6ae0a397c1856ee6f2552" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>static void write_u16</definition>
+        <argsstring>(uint8_t *array, uint16_t value)</argsstring>
+        <name>write_u16</name>
+        <param>
+          <type>uint8_t *</type>
+          <declname>array</declname>
+        </param>
+        <param>
+          <type>uint16_t</type>
+          <declname>value</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/lsf_client/ic_common.h" line="115" column="20" bodyfile="arcs-base/hal/chip/arcs/include/lsf_client/ic_common.h" bodystart="115" bodyend="129"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="preprocessor">#ifndef<sp/>__IC_COMMON_H__</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="2"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>__IC_COMMON_H__</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="3"><highlight class="normal"></highlight></codeline>
+<codeline lineno="4"><highlight class="normal"></highlight><highlight class="preprocessor">#ifdef<sp/>__cplusplus</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="5"><highlight class="normal"></highlight><highlight class="keyword">extern</highlight><highlight class="normal"><sp/></highlight><highlight class="stringliteral">&quot;C&quot;</highlight><highlight class="normal"><sp/>{</highlight></codeline>
+<codeline lineno="6"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="7"><highlight class="normal"></highlight></codeline>
+<codeline lineno="8"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;stdint.h&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="9"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;stddef.h&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="10"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;stdbool.h&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="11"><highlight class="normal"></highlight></codeline>
+<codeline lineno="12"><highlight class="normal"></highlight><highlight class="comment">//<sp/>取两个核dcache_linesize的最大值.<sp/>hifi4:<sp/>XCHAL_DCACHE_LINESIZE<sp/>=<sp/>32.<sp/>arm:<sp/>32.</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="13" refid="lsf__client_2ic__common_8h_1a420969edf73e765a50390fb213ad9fba" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>IC_MAX_DCACHE_LINESIZE<sp/>32</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="14"><highlight class="normal"></highlight></codeline>
+<codeline lineno="15"><highlight class="normal"></highlight><highlight class="comment">//<sp/>对(N)按(dcacheline<sp/>size)向下对齐</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="16" refid="lsf__client_2ic__common_8h_1a49fbbf71dd5ef2d880a6c1d7ebf2ee05" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>IC_DCACHELINE_ROUNDDOWN(N)<sp/><sp/><sp/>((uintptr_t)N<sp/>&amp;<sp/>~(IC_MAX_DCACHE_LINESIZE<sp/>-<sp/>1))</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="17"><highlight class="normal"></highlight></codeline>
+<codeline lineno="18"><highlight class="normal"></highlight><highlight class="comment">//<sp/>对(N)按(dcacheline<sp/>size)向上取整数倍,<sp/>单位:<sp/>bytes</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="19" refid="lsf__client_2ic__common_8h_1a868a391f162050756ef0e435992dffcb" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>IC_DCACHELINE_ROUNDUP_SIZE(N)<sp/><sp/><sp/>(((N)<sp/>+<sp/>IC_MAX_DCACHE_LINESIZE-1)<sp/>&amp;<sp/>-IC_MAX_DCACHE_LINESIZE)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="20"><highlight class="normal"></highlight></codeline>
+<codeline lineno="21"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>_STRIZE(x)<sp/>#x</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="22"><highlight class="normal"></highlight></codeline>
+<codeline lineno="23" refid="lsf__client_2ic__common_8h_1af31530b025cd234e7883bb1c89c3a61f" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>IC_ASSERT(a,<sp/>...)<sp/>\</highlight></codeline>
+<codeline lineno="24"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>if<sp/>((a)<sp/>!=<sp/>true)<sp/>{<sp/>\</highlight></codeline>
+<codeline lineno="25"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>CLOGD(&quot;IC_ASSERT:<sp/>%s:<sp/>&quot;<sp/>_STRIZE(a)<sp/>&quot;\n&quot;,<sp/>__FUNCTION__);<sp/>\</highlight></codeline>
+<codeline lineno="26"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>__VA_OPT__(CLOGD(__VA_ARGS__);)<sp/>\</highlight></codeline>
+<codeline lineno="27"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>while(1);<sp/>\</highlight></codeline>
+<codeline lineno="28"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>}</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="29"><highlight class="normal"></highlight></codeline>
+<codeline lineno="30"><highlight class="normal"></highlight><highlight class="keyword">enum</highlight><highlight class="normal"><sp/>{</highlight></codeline>
+<codeline lineno="32" refid="lsf__client_2ic__common_8h_1a1b70d876770ccff427513794d6b0b2a7af1300d11fe5fadea88f9e1386e60f662" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lsf__client_2ic__common_8h_1a1b70d876770ccff427513794d6b0b2a7af1300d11fe5fadea88f9e1386e60f662" kindref="member">IC_OK</ref><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>=<sp/><sp/>0,</highlight></codeline>
+<codeline lineno="34" refid="lsf__client_2ic__common_8h_1a1b70d876770ccff427513794d6b0b2a7a40cd6ea89a10602486a20a604dfaa8f2" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lsf__client_2ic__common_8h_1a1b70d876770ccff427513794d6b0b2a7a40cd6ea89a10602486a20a604dfaa8f2" kindref="member">IC_ERROR</ref><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>=<sp/><sp/>-1,</highlight></codeline>
+<codeline lineno="36" refid="lsf__client_2ic__common_8h_1a1b70d876770ccff427513794d6b0b2a7ab8826bf9d09c6c08dfb8822d4204d21b" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lsf__client_2ic__common_8h_1a1b70d876770ccff427513794d6b0b2a7ab8826bf9d09c6c08dfb8822d4204d21b" kindref="member">IC_ERROR_RPC</ref><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>=<sp/>-2,</highlight></codeline>
+<codeline lineno="37"><highlight class="normal">};</highlight></codeline>
+<codeline lineno="38"><highlight class="normal"></highlight></codeline>
+<codeline lineno="39"><highlight class="normal"></highlight><highlight class="comment">//<sp/>transaction:<sp/>remote,<sp/>variant_type<sp/>-------------------------------------------</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="40"><highlight class="normal"></highlight></codeline>
+<codeline lineno="41"><highlight class="normal"></highlight><highlight class="comment">//<sp/>0x3F<sp/>-<sp/>6<sp/>bits</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="42" refid="lsf__client_2ic__common_8h_1a82a3b037410ef15804bf44bab4903e81" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>REMOTE_GROUP_ID(remote_and_vartype_u16)<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(((uint32_t)(remote_and_vartype_u16)<sp/>&gt;&gt;<sp/>10)<sp/>&amp;<sp/>0x3F)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="43" refid="lsf__client_2ic__common_8h_1af0bd53c8bd64570ad5f149c9a6fa4a39" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>REMOTE_PROPERTY_ID(remote_and_vartype_u16)<sp/><sp/><sp/><sp/><sp/><sp/>(((uint32_t)(remote_and_vartype_u16)<sp/>&gt;&gt;<sp/>4)<sp/>&amp;<sp/>0x3F)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="44" refid="lsf__client_2ic__common_8h_1a2ff2c206934dd6fc90711e922cefdd6a" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>REMOTE_VARTYPE(remote_and_vartype_u16)<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>((uint32_t)(remote_and_vartype_u16)<sp/>&amp;<sp/>0xF)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="45"><highlight class="normal"></highlight></codeline>
+<codeline lineno="46"><highlight class="normal"></highlight><highlight class="comment">//<sp/>6<sp/>bit<sp/>groupID<sp/>+<sp/>6<sp/>bit<sp/>propertyID<sp/>+<sp/>4<sp/>bit<sp/>variant_type</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="47" refid="lsf__client_2ic__common_8h_1ae7637b157b1768c08060cd3a2172f896" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>REMOTE_AND_VARTYPE_U16(group_id,<sp/>property_id,<sp/>variant_type)<sp/>\</highlight></codeline>
+<codeline lineno="48"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>((((uint16_t)(group_id)<sp/>&amp;<sp/>0x3F)<sp/>&lt;&lt;<sp/>10)<sp/>\</highlight></codeline>
+<codeline lineno="49"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>|<sp/>(((uint16_t)(property_id)<sp/>&amp;<sp/>0x3F)<sp/>&lt;&lt;<sp/>4)<sp/>\</highlight></codeline>
+<codeline lineno="50"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>|<sp/>((uint16_t)(variant_type)<sp/>&amp;<sp/>0xF))</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="51"><highlight class="normal"></highlight></codeline>
+<codeline lineno="52"><highlight class="normal"></highlight><highlight class="comment">//------------------------------------------------</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="53"><highlight class="normal"></highlight><highlight class="comment">//<sp/>uint32<sp/>read<sp/>&amp;<sp/>write</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="54"><highlight class="normal"></highlight></codeline>
+<codeline lineno="55" refid="lsf__client_2ic__common_8h_1a369ecd38b3ab077fc235f892354bb46f" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BITS_PER_BYTE<sp/>8</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="56" refid="lsf__client_2ic__common_8h_1a79c55c43c26e656d98cd2302644e4b75" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>ALIGN_MASK_32BITS<sp/>(4-1)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="57"><highlight class="normal"></highlight></codeline>
+<codeline lineno="58" refid="lsf__client_2ic__common_8h_1a77b417fcfbcf323662596db461ca3a12" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">inline</highlight><highlight class="normal"><sp/><sp/>uint32_t<sp/><ref refid="lsf__client_2ic__common_8h_1a77b417fcfbcf323662596db461ca3a12" kindref="member">read_u32</ref>(uint8_t<sp/>*array)</highlight></codeline>
+<codeline lineno="59"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="60"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>The<sp/>address<sp/>is<sp/>4-byte<sp/>aligned<sp/>here</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="61"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(!(((uint32_t)<sp/>array)<sp/>&amp;<sp/><ref refid="lsf__client_2ic__common_8h_1a79c55c43c26e656d98cd2302644e4b75" kindref="member">ALIGN_MASK_32BITS</ref>))<sp/>{</highlight></codeline>
+<codeline lineno="62"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>load<sp/>32bit</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="63"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>*((uint32_t<sp/>*)(array));</highlight></codeline>
+<codeline lineno="64"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="65"><highlight class="normal"></highlight></codeline>
+<codeline lineno="66"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/><ref refid="lib__sdc_8h_1a332ccd83dfe2973e6cb2b61e4f3ab7e6" kindref="member">u32</ref>;</highlight></codeline>
+<codeline lineno="67"><highlight class="normal"></highlight></codeline>
+<codeline lineno="68"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lib__sdc_8h_1a332ccd83dfe2973e6cb2b61e4f3ab7e6" kindref="member">u32</ref><sp/>=<sp/><sp/>array[0]</highlight></codeline>
+<codeline lineno="69"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>|<sp/>(array[1]<sp/>&lt;&lt;<sp/>(1*<ref refid="lsf__client_2ic__common_8h_1a369ecd38b3ab077fc235f892354bb46f" kindref="member">BITS_PER_BYTE</ref>))</highlight></codeline>
+<codeline lineno="70"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>|<sp/>(array[2]<sp/>&lt;&lt;<sp/>(2*<ref refid="lsf__client_2ic__common_8h_1a369ecd38b3ab077fc235f892354bb46f" kindref="member">BITS_PER_BYTE</ref>))</highlight></codeline>
+<codeline lineno="71"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>|<sp/>(array[3]<sp/>&lt;&lt;<sp/>(3*<ref refid="lsf__client_2ic__common_8h_1a369ecd38b3ab077fc235f892354bb46f" kindref="member">BITS_PER_BYTE</ref>));</highlight></codeline>
+<codeline lineno="72"><highlight class="normal"></highlight></codeline>
+<codeline lineno="73"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="lib__sdc_8h_1a332ccd83dfe2973e6cb2b61e4f3ab7e6" kindref="member">u32</ref>;</highlight></codeline>
+<codeline lineno="74"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="75"><highlight class="normal"></highlight></codeline>
+<codeline lineno="76" refid="lsf__client_2ic__common_8h_1a6bd29cb4514ff1d0764a46d28e108241" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">inline</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="lsf__client_2ic__common_8h_1a6bd29cb4514ff1d0764a46d28e108241" kindref="member">write_u32</ref>(uint8_t<sp/>*array,<sp/>uint32_t<sp/>value)</highlight></codeline>
+<codeline lineno="77"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="78"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>The<sp/>address<sp/>is<sp/>4-byte<sp/>aligned<sp/>here</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="79"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(!(((uint32_t)<sp/>array)<sp/>&amp;<sp/><ref refid="lsf__client_2ic__common_8h_1a79c55c43c26e656d98cd2302644e4b75" kindref="member">ALIGN_MASK_32BITS</ref>))<sp/>{</highlight></codeline>
+<codeline lineno="80"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>store<sp/>32bit</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="81"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>*((uint32_t<sp/>*)(array))<sp/>=<sp/>value;</highlight></codeline>
+<codeline lineno="82"><highlight class="normal"></highlight></codeline>
+<codeline lineno="83"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="84"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="85"><highlight class="normal"></highlight></codeline>
+<codeline lineno="86"><highlight class="normal"><sp/><sp/><sp/><sp/>array[0]<sp/>=<sp/>value<sp/>&amp;<sp/>0xff;</highlight></codeline>
+<codeline lineno="87"><highlight class="normal"><sp/><sp/><sp/><sp/>array[1]<sp/>=<sp/>(value<sp/>&gt;&gt;<sp/>(1*<ref refid="lsf__client_2ic__common_8h_1a369ecd38b3ab077fc235f892354bb46f" kindref="member">BITS_PER_BYTE</ref>))<sp/>&amp;<sp/>0xff;</highlight></codeline>
+<codeline lineno="88"><highlight class="normal"><sp/><sp/><sp/><sp/>array[2]<sp/>=<sp/>(value<sp/>&gt;&gt;<sp/>(2*<ref refid="lsf__client_2ic__common_8h_1a369ecd38b3ab077fc235f892354bb46f" kindref="member">BITS_PER_BYTE</ref>))<sp/>&amp;<sp/>0xff;</highlight></codeline>
+<codeline lineno="89"><highlight class="normal"><sp/><sp/><sp/><sp/>array[3]<sp/>=<sp/>(value<sp/>&gt;&gt;<sp/>(3*<ref refid="lsf__client_2ic__common_8h_1a369ecd38b3ab077fc235f892354bb46f" kindref="member">BITS_PER_BYTE</ref>))<sp/>&amp;<sp/>0xff;</highlight></codeline>
+<codeline lineno="90"><highlight class="normal"></highlight></codeline>
+<codeline lineno="91"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="92"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="93"><highlight class="normal"></highlight></codeline>
+<codeline lineno="94"><highlight class="normal"></highlight><highlight class="comment">//------------------------------------------------</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="95"><highlight class="normal"></highlight><highlight class="comment">//<sp/>uint16<sp/>read<sp/>&amp;<sp/>write</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="96"><highlight class="normal"></highlight></codeline>
+<codeline lineno="97" refid="lsf__client_2ic__common_8h_1a0d0bf878aeaa3709396629121115f064" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>ALIGN_MASK_16BITS<sp/>(2-1)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="98"><highlight class="normal"></highlight></codeline>
+<codeline lineno="99" refid="lsf__client_2ic__common_8h_1ad28767f43951a0c765466092aa77efb0" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">inline</highlight><highlight class="normal"><sp/><sp/>uint16_t<sp/><ref refid="lsf__client_2ic__common_8h_1ad28767f43951a0c765466092aa77efb0" kindref="member">read_u16</ref>(uint8_t<sp/>*array)</highlight></codeline>
+<codeline lineno="100"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="101"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>The<sp/>address<sp/>is<sp/>2-byte<sp/>aligned<sp/>here</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="102"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(!(((uint32_t)<sp/>array)<sp/>&amp;<sp/><ref refid="lsf__client_2ic__common_8h_1a0d0bf878aeaa3709396629121115f064" kindref="member">ALIGN_MASK_16BITS</ref>))<sp/>{</highlight></codeline>
+<codeline lineno="103"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>load<sp/>16bit</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="104"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>*((uint16_t<sp/>*)(array));</highlight></codeline>
+<codeline lineno="105"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="106"><highlight class="normal"></highlight></codeline>
+<codeline lineno="107"><highlight class="normal"><sp/><sp/><sp/><sp/>uint16_t<sp/><ref refid="lib__sdc_8h_1a2b19d553290a8d4a083d3c03280ea800" kindref="member">u16</ref>;</highlight></codeline>
+<codeline lineno="108"><highlight class="normal"></highlight></codeline>
+<codeline lineno="109"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lib__sdc_8h_1a2b19d553290a8d4a083d3c03280ea800" kindref="member">u16</ref><sp/>=<sp/><sp/>array[0]</highlight></codeline>
+<codeline lineno="110"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>|<sp/>(array[1]<sp/>&lt;&lt;<sp/>(<ref refid="lsf__client_2ic__common_8h_1a369ecd38b3ab077fc235f892354bb46f" kindref="member">BITS_PER_BYTE</ref>));</highlight></codeline>
+<codeline lineno="111"><highlight class="normal"></highlight></codeline>
+<codeline lineno="112"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="lib__sdc_8h_1a2b19d553290a8d4a083d3c03280ea800" kindref="member">u16</ref>;</highlight></codeline>
+<codeline lineno="113"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="114"><highlight class="normal"></highlight></codeline>
+<codeline lineno="115" refid="lsf__client_2ic__common_8h_1a12cf35505fd6ae0a397c1856ee6f2552" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">inline</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="lsf__client_2ic__common_8h_1a12cf35505fd6ae0a397c1856ee6f2552" kindref="member">write_u16</ref>(uint8_t<sp/>*array,<sp/>uint16_t<sp/>value)</highlight></codeline>
+<codeline lineno="116"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="117"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>The<sp/>address<sp/>is<sp/>2-byte<sp/>aligned<sp/>here</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="118"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(!(((uint32_t)<sp/>array)<sp/>&amp;<sp/><ref refid="lsf__client_2ic__common_8h_1a0d0bf878aeaa3709396629121115f064" kindref="member">ALIGN_MASK_16BITS</ref>))<sp/>{</highlight></codeline>
+<codeline lineno="119"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>store<sp/>16bit</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="120"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>*((uint16_t<sp/>*)(array))<sp/>=<sp/>value;</highlight></codeline>
+<codeline lineno="121"><highlight class="normal"></highlight></codeline>
+<codeline lineno="122"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="123"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="124"><highlight class="normal"></highlight></codeline>
+<codeline lineno="125"><highlight class="normal"><sp/><sp/><sp/><sp/>array[0]<sp/>=<sp/>value<sp/>&amp;<sp/>0xff;</highlight></codeline>
+<codeline lineno="126"><highlight class="normal"><sp/><sp/><sp/><sp/>array[1]<sp/>=<sp/>(value<sp/>&gt;&gt;<sp/>(<ref refid="lsf__client_2ic__common_8h_1a369ecd38b3ab077fc235f892354bb46f" kindref="member">BITS_PER_BYTE</ref>))<sp/>&amp;<sp/>0xff;</highlight></codeline>
+<codeline lineno="127"><highlight class="normal"></highlight></codeline>
+<codeline lineno="128"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="129"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="130"><highlight class="normal"></highlight></codeline>
+<codeline lineno="131"><highlight class="normal"></highlight><highlight class="preprocessor">#ifdef<sp/>__cplusplus</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="132"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="133"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="134"><highlight class="normal"></highlight></codeline>
+<codeline lineno="135"><highlight class="normal"></highlight><highlight class="preprocessor">#endif<sp/></highlight><highlight class="comment">/*<sp/>__IC_COMMON_H__<sp/>*/</highlight><highlight class="preprocessor"></highlight></codeline>
+    </programlisting>
+    <location file="arcs-base/hal/chip/arcs/include/lsf_client/ic_common.h"/>
+  </compounddef>
+</doxygen>

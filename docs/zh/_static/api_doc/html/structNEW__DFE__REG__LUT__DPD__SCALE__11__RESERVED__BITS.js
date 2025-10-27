@@ -1,0 +1,4 @@
+var structNEW__DFE__REG__LUT__DPD__SCALE__11__RESERVED__BITS =
+[
+    [ "RESV_0_31", "structNEW__DFE__REG__LUT__DPD__SCALE__11__RESERVED__BITS.html#aec4b9d2c7d180c6f0123464157a3a700", null ]
+];

@@ -1,0 +1,6 @@
+var structNEW__DFE__REG__RXIQ__BANK1__CFG0__BITS =
+[
+    [ "RESV_26_31", "structNEW__DFE__REG__RXIQ__BANK1__CFG0__BITS.html#a500bf3c665e558a2f71b7baa4eb2e3a8", null ],
+    [ "RX_IQ_COMPS_DATA_I_BANK1_HIGH", "structNEW__DFE__REG__RXIQ__BANK1__CFG0__BITS.html#a54bc5654e29c4e8445af4131a556ae8f", null ],
+    [ "RX_IQ_COMPS_DATA_Q_BANK1_HIGH", "structNEW__DFE__REG__RXIQ__BANK1__CFG0__BITS.html#aa2436d1244bd4c663547917cd3deb717", null ]
+];

@@ -1,0 +1,716 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="Driver__JPEG_8h" kind="file" language="C++">
+    <compoundname>Driver_JPEG.h</compoundname>
+    <includes refid="Driver__Common_8h" local="yes">Driver_Common.h</includes>
+    <includedby refid="jpeg_8h" local="yes">arcs-base/hal/chip/arcs/driver/jpeg/jpeg.h</includedby>
+    <incdepgraph>
+      <node id="2">
+        <label>Driver_Common.h</label>
+        <link refid="Driver__Common_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+      </node>
+      <node id="1">
+        <label>arcs-base/hal/chip/arcs/include/Driver_JPEG.h</label>
+        <link refid="Driver__JPEG_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+      <node id="5">
+        <label>stdbool.h</label>
+      </node>
+      <node id="3">
+        <label>stddef.h</label>
+      </node>
+      <node id="4">
+        <label>stdint.h</label>
+      </node>
+    </incdepgraph>
+    <invincdepgraph>
+      <node id="3">
+        <label>arcs-base/hal/chip/arcs/driver/jpeg/jpeg.c</label>
+        <link refid="jpeg_8c"/>
+      </node>
+      <node id="2">
+        <label>arcs-base/hal/chip/arcs/driver/jpeg/jpeg.h</label>
+        <link refid="jpeg_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="1">
+        <label>arcs-base/hal/chip/arcs/include/Driver_JPEG.h</label>
+        <link refid="Driver__JPEG_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+    </invincdepgraph>
+    <innerclass refid="structJpeg__InitTypeDef" prot="public">Jpeg_InitTypeDef</innerclass>
+    <sectiondef kind="define">
+      <memberdef kind="define" id="Driver__JPEG_8h_1a3e75fd5b009c88adeb666a35af147a98" prot="public" static="no">
+        <name>CSK_JPEG_API_VERSION</name>
+        <initializer><ref refid="Driver__Common_8h_1ad534cba282ac5abf1c7b51aa313cc971" kindref="member">CSK_DRIVER_VERSION_MAJOR_MINOR</ref>(1,0)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>API version </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_JPEG.h" line="6" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_JPEG.h" bodystart="6" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="enum">
+      <memberdef kind="enum" id="Driver__JPEG_8h_1a84682c939650a2ce14a24275d8966ea2" prot="public" static="no" strong="no">
+        <type></type>
+        <name>Jpeg_emMode</name>
+        <enumvalue id="Driver__JPEG_8h_1a84682c939650a2ce14a24275d8966ea2aee4fa3add1915f252c6eaa024b6018eb" prot="public">
+          <name>JPEG_MODE_ENCODE</name>
+          <initializer>= 0x00U</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="Driver__JPEG_8h_1a84682c939650a2ce14a24275d8966ea2a4a9e72c8788c05310d75d7e0f5cf2591" prot="public">
+          <name>JPEG_MODE_DECODE</name>
+          <initializer>= 0x01U</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="Driver__JPEG_8h_1a84682c939650a2ce14a24275d8966ea2aa92d3e2b44cba8d8afe8317edeb0322d" prot="public">
+          <name>JPEG_MODE_BUTT</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_JPEG.h" line="8" column="1" bodyfile="arcs-base/hal/chip/arcs/include/Driver_JPEG.h" bodystart="9" bodyend="13"/>
+      </memberdef>
+      <memberdef kind="enum" id="Driver__JPEG_8h_1aa942d4421c9299105f7ff71672fb7d2e" prot="public" static="no" strong="no">
+        <type></type>
+        <name>Jpeg_emFormatIn</name>
+        <enumvalue id="Driver__JPEG_8h_1aa942d4421c9299105f7ff71672fb7d2eafc644189f709e4c9b2fbaf62435a3691" prot="public">
+          <name>JPEG_DECODE_IN_FORMAT_YUV422</name>
+          <initializer>= 0x00U</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="Driver__JPEG_8h_1aa942d4421c9299105f7ff71672fb7d2ea7050c68879ae14a20eccc305697788f3" prot="public">
+          <name>JPEG_DECODE_IN_FORMAT_YUV420</name>
+          <initializer>= 0x01U</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="Driver__JPEG_8h_1aa942d4421c9299105f7ff71672fb7d2ea2969ac086eb99218dc9309770ce62b5f" prot="public">
+          <name>JPEG_DECODE_IN_FORMAT_YUV444</name>
+          <initializer>= 0x02U</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="Driver__JPEG_8h_1aa942d4421c9299105f7ff71672fb7d2ea28f2ce3c656ea7b438a4b26953b5005d" prot="public">
+          <name>JPEG_DECODE_IN_FORMAT_YUV411</name>
+          <initializer>= 0x03U</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="Driver__JPEG_8h_1aa942d4421c9299105f7ff71672fb7d2ea7cb53cea58899dbb3d8341d5547e7ab5" prot="public">
+          <name>JPEG_DECODE_IN_FORMAT_GRAY</name>
+          <initializer>= 0x04U</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="Driver__JPEG_8h_1aa942d4421c9299105f7ff71672fb7d2ea33187958d9cf3e891623561d4493e131" prot="public">
+          <name>JPEG_DECODE_IN_FORMAT_BUTT</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_JPEG.h" line="15" column="1" bodyfile="arcs-base/hal/chip/arcs/include/Driver_JPEG.h" bodystart="16" bodyend="23"/>
+      </memberdef>
+      <memberdef kind="enum" id="Driver__JPEG_8h_1a4bf751d6bd3f89e10ec31568318f0b98" prot="public" static="no" strong="no">
+        <type></type>
+        <name>Jpeg_emtFormatOut</name>
+        <enumvalue id="Driver__JPEG_8h_1a4bf751d6bd3f89e10ec31568318f0b98a0c4bdc261806a2c996d3b688a1e0f8b7" prot="public">
+          <name>JPEG_DECODE_OUT_FORMAT_YUV422</name>
+          <initializer>= 0x00U</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="Driver__JPEG_8h_1a4bf751d6bd3f89e10ec31568318f0b98a916e89ad9957f56251416a89615d80bc" prot="public">
+          <name>JPEG_DECODE_OUT_FORMAT_RGB</name>
+          <initializer>= 0x01U</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="Driver__JPEG_8h_1a4bf751d6bd3f89e10ec31568318f0b98a6a8df6024ad28770f88dac5837b0021b" prot="public">
+          <name>JPEG_DECODE_OUT_FORMAT_BUTT</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_JPEG.h" line="25" column="1" bodyfile="arcs-base/hal/chip/arcs/include/Driver_JPEG.h" bodystart="26" bodyend="30"/>
+      </memberdef>
+      <memberdef kind="enum" id="Driver__JPEG_8h_1af12b5d3a6a78e80459ffc6c09c595fa7" prot="public" static="no" strong="no">
+        <type></type>
+        <name>Jpeg_emIrqEvent</name>
+        <enumvalue id="Driver__JPEG_8h_1af12b5d3a6a78e80459ffc6c09c595fa7aaa3675b2cc0e21b585226bba37fcd69c" prot="public">
+          <name>JPEG_IRQ_EVENT_CODEC_DONE</name>
+          <initializer>= 0x00U</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+<para>JPEG dma_vic_single <linebreak/>
+ </para>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="Driver__JPEG_8h_1af12b5d3a6a78e80459ffc6c09c595fa7aab115ed1046e9b4c97d746dd2d536619" prot="public">
+          <name>JPEG_IRQ_EVENT_PDMA_DONE</name>
+          <initializer>= 0x01U</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+<para>JPEG dma_vic_req <linebreak/>
+ </para>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="Driver__JPEG_8h_1af12b5d3a6a78e80459ffc6c09c595fa7a19c373b6617cf38eb6c011fc5e61207c" prot="public">
+          <name>JPEG_IRQ_EVENT_EDMA_DONE</name>
+          <initializer>= 0x02U</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+<para>JPEG fifo_unflow <linebreak/>
+ </para>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="Driver__JPEG_8h_1af12b5d3a6a78e80459ffc6c09c595fa7a4fabfd6b04ff44348dd769f514feb44a" prot="public">
+          <name>JPEG_IRQ_EVENT_BUTT</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <briefdescription>
+<para>DVP interrupt status enum definition. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_JPEG.h" line="35" column="1" bodyfile="arcs-base/hal/chip/arcs/include/Driver_JPEG.h" bodystart="36" bodyend="41"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="typedef">
+      <memberdef kind="typedef" id="Driver__JPEG_8h_1a078d0c6d6e044b6affa563f85e6691ec" prot="public" static="no">
+        <type>void(*</type>
+        <definition>void Jpeg_SignalEvent_t</definition>
+        <argsstring>)(Jpeg_emIrqEvent event, uint32_t param)</argsstring>
+        <name>Jpeg_SignalEvent_t</name>
+        <briefdescription>
+<para>Signal JPEG Events. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">event</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>JPEG event notification mask </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="in">usr_param</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>user parameter </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>none </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_JPEG.h" line="71" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_JPEG.h" bodystart="71" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="func">
+      <memberdef kind="function" id="Driver__JPEG_8h_1adbafd958c2f4177ebafeb0106ea67192" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="Driver__Common_8h_1a5bb0cc88f57371dda97b753ecd447a99" kindref="member">CSK_DRIVER_VERSION</ref></type>
+        <definition>CSK_DRIVER_VERSION Jpeg_GetVersion</definition>
+        <argsstring>(void)</argsstring>
+        <name>Jpeg_GetVersion</name>
+        <param>
+          <type>void</type>
+        </param>
+        <briefdescription>
+<para>Return Jpeg driver version. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="return"><para>CSK_DRIVER_VERSION </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_JPEG.h" line="81" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/jpeg/jpeg.c" bodystart="122" bodyend="125" declfile="arcs-base/hal/chip/arcs/include/Driver_JPEG.h" declline="81" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__JPEG_8h_1a72d2a228cef8bcc7e99b16b1ebc58e42" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t Jpeg_Initialize</definition>
+        <argsstring>(void *pJpegDev, void *pCallback, Jpeg_InitTypeDef *pCfg)</argsstring>
+        <name>Jpeg_Initialize</name>
+        <param>
+          <type>void *</type>
+          <declname>pJpegDev</declname>
+        </param>
+        <param>
+          <type>void *</type>
+          <declname>pCallback</declname>
+        </param>
+        <param>
+          <type><ref refid="structJpeg__InitTypeDef" kindref="compound">Jpeg_InitTypeDef</ref> *</type>
+          <declname>pCfg</declname>
+        </param>
+        <briefdescription>
+<para>Initialize the Jpeg device. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>pJpegDev</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>A pointer to the Jpeg device structure. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>pCallback</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The callback function for Jpeg events. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>pCfg</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The configuration structure for the Jpeg device. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>int32_t Returns CSK_DRIVER_OK if initialization is successful, otherwise returns an error code. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_JPEG.h" line="92" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/jpeg/jpeg.c" bodystart="217" bodyend="362" declfile="arcs-base/hal/chip/arcs/include/Driver_JPEG.h" declline="92" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__JPEG_8h_1ae11c71bd36652cf6d16a0838fa9c47eb" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t Jpeg_Uninitialize</definition>
+        <argsstring>(void *pJpegDev)</argsstring>
+        <name>Jpeg_Uninitialize</name>
+        <param>
+          <type>void *</type>
+          <declname>pJpegDev</declname>
+        </param>
+        <briefdescription>
+<para>Uninitializes the Jpeg device. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>This function uninitializes the Jpeg device by performing a reset and disabling the VI.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>pJpegDev</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>A pointer to the Jpeg device structure. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>CSK_DRIVER_OK if the operation is successful, otherwise returns an error code. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_JPEG.h" line="104" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/jpeg/jpeg.c" bodystart="373" bodyend="394" declfile="arcs-base/hal/chip/arcs/include/Driver_JPEG.h" declline="104" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__JPEG_8h_1ad00109535896294f80b1650d2bd6a089" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t Jpeg_Start</definition>
+        <argsstring>(void *pJpegDev)</argsstring>
+        <name>Jpeg_Start</name>
+        <param>
+          <type>void *</type>
+          <declname>pJpegDev</declname>
+        </param>
+        <briefdescription>
+<para>Start the Jpeg to capture video frames. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>pJpegDev</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>A pointer to the Jpeg device structure. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>int32_t Returns CSK_DRIVER_OK if successful, otherwise returns an error code. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_JPEG.h" line="113" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/jpeg/jpeg.c" bodystart="403" bodyend="423" declfile="arcs-base/hal/chip/arcs/include/Driver_JPEG.h" declline="113" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__JPEG_8h_1aa9475306b2f2bfc6a981297ce1ddceec" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t Jpeg_Stop</definition>
+        <argsstring>(void *pJpegDev)</argsstring>
+        <name>Jpeg_Stop</name>
+        <param>
+          <type>void *</type>
+          <declname>pJpegDev</declname>
+        </param>
+        <briefdescription>
+<para>Stops the Jpeg and releases its resources. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>pJpegDev</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>A pointer to the Jpeg device structure. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>int32_t Returns CSK_DRIVER_OK if successful, otherwise returns an error code. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_JPEG.h" line="122" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/jpeg/jpeg.c" bodystart="432" bodyend="447" declfile="arcs-base/hal/chip/arcs/include/Driver_JPEG.h" declline="122" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__JPEG_8h_1a188c2c9bfe492c82e3a426321591a169" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void *</type>
+        <definition>void * Jpeg0</definition>
+        <argsstring>(void)</argsstring>
+        <name>Jpeg0</name>
+        <param>
+          <type>void</type>
+        </param>
+        <briefdescription>
+<para>Return Jpeg instance. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="return"><para>Instance of Jpeg </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_JPEG.h" line="130" column="6" bodyfile="arcs-base/hal/chip/arcs/driver/jpeg/jpeg.c" bodystart="133" bodyend="136" declfile="arcs-base/hal/chip/arcs/include/Driver_JPEG.h" declline="130" declcolumn="6"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__JPEG_8h_1a4e25b56a71f59069d8935efd6d5d39fc" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>uint32_t</type>
+        <definition>uint32_t Jpeg0_PixelBuf</definition>
+        <argsstring>(void)</argsstring>
+        <name>Jpeg0_PixelBuf</name>
+        <param>
+          <type>void</type>
+        </param>
+        <briefdescription>
+<para>Return addr: </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="return"><para>Jpeg_EncodeIn_DecodeOut_Address </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_JPEG.h" line="138" column="10" bodyfile="arcs-base/hal/chip/arcs/driver/jpeg/jpeg.c" bodystart="143" bodyend="146" declfile="arcs-base/hal/chip/arcs/include/Driver_JPEG.h" declline="138" declcolumn="10"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__JPEG_8h_1aa00568d28d00af7b63f1056b47a621fd" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>uint32_t</type>
+        <definition>uint32_t Jpeg0_ECSBuf</definition>
+        <argsstring>(void)</argsstring>
+        <name>Jpeg0_ECSBuf</name>
+        <param>
+          <type>void</type>
+        </param>
+        <briefdescription>
+<para>Return Addr: </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="return"><para>Jpeg_DecodeIn_EncodeOut_Address </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_JPEG.h" line="145" column="10" bodyfile="arcs-base/hal/chip/arcs/driver/jpeg/jpeg.c" bodystart="153" bodyend="156" declfile="arcs-base/hal/chip/arcs/include/Driver_JPEG.h" declline="145" declcolumn="10"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__JPEG_8h_1a1556e6d147e9b919ed19b71d9d4739fc" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>uint32_t</type>
+        <definition>uint32_t Jpeg0_EncodeQuanBuf</definition>
+        <argsstring>(void)</argsstring>
+        <name>Jpeg0_EncodeQuanBuf</name>
+        <param>
+          <type>void</type>
+        </param>
+        <briefdescription>
+<para>Return Addr: </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="return"><para>Jpeg_EncodeQuanTable_Address </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_JPEG.h" line="152" column="10" bodyfile="arcs-base/hal/chip/arcs/driver/jpeg/jpeg.c" bodystart="163" bodyend="166" declfile="arcs-base/hal/chip/arcs/include/Driver_JPEG.h" declline="152" declcolumn="10"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__JPEG_8h_1ae4b8daecce5fefe038491674c5ba4101" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>uint32_t</type>
+        <definition>uint32_t Jpeg0_EncodeHuffBuf</definition>
+        <argsstring>(void)</argsstring>
+        <name>Jpeg0_EncodeHuffBuf</name>
+        <param>
+          <type>void</type>
+        </param>
+        <briefdescription>
+<para>Return Addr: </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="return"><para>Jpeg_EncodeHuffTable_Address </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_JPEG.h" line="159" column="10" bodyfile="arcs-base/hal/chip/arcs/driver/jpeg/jpeg.c" bodystart="173" bodyend="176" declfile="arcs-base/hal/chip/arcs/include/Driver_JPEG.h" declline="159" declcolumn="10"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__JPEG_8h_1ac6fca4599b679800eebc69ca2e03fb9f" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>uint32_t</type>
+        <definition>uint32_t Jpeg0_DecodeMinBuf</definition>
+        <argsstring>(void)</argsstring>
+        <name>Jpeg0_DecodeMinBuf</name>
+        <param>
+          <type>void</type>
+        </param>
+        <briefdescription>
+<para>Return Addr: </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="return"><para>Jpeg_DecodeMinTable_Address </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_JPEG.h" line="166" column="10" bodyfile="arcs-base/hal/chip/arcs/driver/jpeg/jpeg.c" bodystart="183" bodyend="186" declfile="arcs-base/hal/chip/arcs/include/Driver_JPEG.h" declline="166" declcolumn="10"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__JPEG_8h_1aa795ea6314ed9167bf6ed28e360a47db" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>uint32_t</type>
+        <definition>uint32_t Jpeg0_DecodeBaseBuf</definition>
+        <argsstring>(void)</argsstring>
+        <name>Jpeg0_DecodeBaseBuf</name>
+        <param>
+          <type>void</type>
+        </param>
+        <briefdescription>
+<para>Return Addr: </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="return"><para>Jpeg_DecodeBaseTable_Address </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_JPEG.h" line="173" column="10" bodyfile="arcs-base/hal/chip/arcs/driver/jpeg/jpeg.c" bodystart="193" bodyend="196" declfile="arcs-base/hal/chip/arcs/include/Driver_JPEG.h" declline="173" declcolumn="10"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__JPEG_8h_1a227ec7aedc695bb5ff73bbb9908b79b7" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>uint32_t</type>
+        <definition>uint32_t Jpeg0_DecodeSymBuf</definition>
+        <argsstring>(void)</argsstring>
+        <name>Jpeg0_DecodeSymBuf</name>
+        <param>
+          <type>void</type>
+        </param>
+        <briefdescription>
+<para>Return Addr: </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="return"><para>Jpeg_DecodeSymTable_Address </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_JPEG.h" line="180" column="10" bodyfile="arcs-base/hal/chip/arcs/driver/jpeg/jpeg.c" bodystart="203" bodyend="206" declfile="arcs-base/hal/chip/arcs/include/Driver_JPEG.h" declline="180" declcolumn="10"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="preprocessor">#ifndef<sp/>__INCLUDE_DRIVER_JPEG_H</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="2"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>__INCLUDE_DRIVER_JPEG_H</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="3"><highlight class="normal"></highlight></codeline>
+<codeline lineno="4"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="Driver__Common_8h" kindref="compound">Driver_Common.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="5"><highlight class="normal"></highlight></codeline>
+<codeline lineno="6" refid="Driver__JPEG_8h_1a3e75fd5b009c88adeb666a35af147a98" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_JPEG_API_VERSION<sp/>CSK_DRIVER_VERSION_MAJOR_MINOR(1,0)<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="8" refid="Driver__JPEG_8h_1a84682c939650a2ce14a24275d8966ea2" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">enum</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="9"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="10" refid="Driver__JPEG_8h_1a84682c939650a2ce14a24275d8966ea2aee4fa3add1915f252c6eaa024b6018eb" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__JPEG_8h_1a84682c939650a2ce14a24275d8966ea2aee4fa3add1915f252c6eaa024b6018eb" kindref="member">JPEG_MODE_ENCODE</ref><sp/><sp/>=<sp/>0x00U,</highlight></codeline>
+<codeline lineno="11" refid="Driver__JPEG_8h_1a84682c939650a2ce14a24275d8966ea2a4a9e72c8788c05310d75d7e0f5cf2591" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__JPEG_8h_1a84682c939650a2ce14a24275d8966ea2a4a9e72c8788c05310d75d7e0f5cf2591" kindref="member">JPEG_MODE_DECODE</ref><sp/><sp/>=<sp/>0x01U,</highlight></codeline>
+<codeline lineno="12"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__JPEG_8h_1a84682c939650a2ce14a24275d8966ea2aa92d3e2b44cba8d8afe8317edeb0322d" kindref="member">JPEG_MODE_BUTT</ref></highlight></codeline>
+<codeline lineno="13" refid="Driver__JPEG_8h_1a84682c939650a2ce14a24275d8966ea2aa92d3e2b44cba8d8afe8317edeb0322d" refkind="member"><highlight class="normal">}<ref refid="Driver__JPEG_8h_1a84682c939650a2ce14a24275d8966ea2" kindref="member">Jpeg_emMode</ref>;</highlight></codeline>
+<codeline lineno="14"><highlight class="normal"></highlight></codeline>
+<codeline lineno="15" refid="Driver__JPEG_8h_1aa942d4421c9299105f7ff71672fb7d2e" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">enum</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="16"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="17" refid="Driver__JPEG_8h_1aa942d4421c9299105f7ff71672fb7d2eafc644189f709e4c9b2fbaf62435a3691" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__JPEG_8h_1aa942d4421c9299105f7ff71672fb7d2eafc644189f709e4c9b2fbaf62435a3691" kindref="member">JPEG_DECODE_IN_FORMAT_YUV422</ref><sp/><sp/>=<sp/>0x00U,</highlight></codeline>
+<codeline lineno="18" refid="Driver__JPEG_8h_1aa942d4421c9299105f7ff71672fb7d2ea7050c68879ae14a20eccc305697788f3" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__JPEG_8h_1aa942d4421c9299105f7ff71672fb7d2ea7050c68879ae14a20eccc305697788f3" kindref="member">JPEG_DECODE_IN_FORMAT_YUV420</ref><sp/><sp/>=<sp/>0x01U,</highlight></codeline>
+<codeline lineno="19" refid="Driver__JPEG_8h_1aa942d4421c9299105f7ff71672fb7d2ea2969ac086eb99218dc9309770ce62b5f" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__JPEG_8h_1aa942d4421c9299105f7ff71672fb7d2ea2969ac086eb99218dc9309770ce62b5f" kindref="member">JPEG_DECODE_IN_FORMAT_YUV444</ref><sp/><sp/>=<sp/>0x02U,</highlight></codeline>
+<codeline lineno="20" refid="Driver__JPEG_8h_1aa942d4421c9299105f7ff71672fb7d2ea28f2ce3c656ea7b438a4b26953b5005d" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__JPEG_8h_1aa942d4421c9299105f7ff71672fb7d2ea28f2ce3c656ea7b438a4b26953b5005d" kindref="member">JPEG_DECODE_IN_FORMAT_YUV411</ref><sp/><sp/>=<sp/>0x03U,</highlight></codeline>
+<codeline lineno="21" refid="Driver__JPEG_8h_1aa942d4421c9299105f7ff71672fb7d2ea7cb53cea58899dbb3d8341d5547e7ab5" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__JPEG_8h_1aa942d4421c9299105f7ff71672fb7d2ea7cb53cea58899dbb3d8341d5547e7ab5" kindref="member">JPEG_DECODE_IN_FORMAT_GRAY</ref><sp/><sp/><sp/><sp/>=<sp/>0x04U,</highlight></codeline>
+<codeline lineno="22"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__JPEG_8h_1aa942d4421c9299105f7ff71672fb7d2ea33187958d9cf3e891623561d4493e131" kindref="member">JPEG_DECODE_IN_FORMAT_BUTT</ref></highlight></codeline>
+<codeline lineno="23" refid="Driver__JPEG_8h_1aa942d4421c9299105f7ff71672fb7d2ea33187958d9cf3e891623561d4493e131" refkind="member"><highlight class="normal">}<ref refid="Driver__JPEG_8h_1aa942d4421c9299105f7ff71672fb7d2e" kindref="member">Jpeg_emFormatIn</ref>;</highlight></codeline>
+<codeline lineno="24"><highlight class="normal"></highlight></codeline>
+<codeline lineno="25" refid="Driver__JPEG_8h_1a4bf751d6bd3f89e10ec31568318f0b98" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">enum</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="26"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="27" refid="Driver__JPEG_8h_1a4bf751d6bd3f89e10ec31568318f0b98a0c4bdc261806a2c996d3b688a1e0f8b7" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__JPEG_8h_1a4bf751d6bd3f89e10ec31568318f0b98a0c4bdc261806a2c996d3b688a1e0f8b7" kindref="member">JPEG_DECODE_OUT_FORMAT_YUV422</ref><sp/><sp/>=<sp/>0x00U,</highlight></codeline>
+<codeline lineno="28" refid="Driver__JPEG_8h_1a4bf751d6bd3f89e10ec31568318f0b98a916e89ad9957f56251416a89615d80bc" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__JPEG_8h_1a4bf751d6bd3f89e10ec31568318f0b98a916e89ad9957f56251416a89615d80bc" kindref="member">JPEG_DECODE_OUT_FORMAT_RGB</ref><sp/><sp/><sp/><sp/><sp/>=<sp/>0x01U,</highlight></codeline>
+<codeline lineno="29"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__JPEG_8h_1a4bf751d6bd3f89e10ec31568318f0b98a6a8df6024ad28770f88dac5837b0021b" kindref="member">JPEG_DECODE_OUT_FORMAT_BUTT</ref></highlight></codeline>
+<codeline lineno="30" refid="Driver__JPEG_8h_1a4bf751d6bd3f89e10ec31568318f0b98a6a8df6024ad28770f88dac5837b0021b" refkind="member"><highlight class="normal">}<ref refid="Driver__JPEG_8h_1a4bf751d6bd3f89e10ec31568318f0b98" kindref="member">Jpeg_emtFormatOut</ref>;</highlight></codeline>
+<codeline lineno="31"><highlight class="normal"></highlight></codeline>
+<codeline lineno="35" refid="Driver__JPEG_8h_1af12b5d3a6a78e80459ffc6c09c595fa7" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">enum</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="36"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="37" refid="Driver__JPEG_8h_1af12b5d3a6a78e80459ffc6c09c595fa7aaa3675b2cc0e21b585226bba37fcd69c" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__JPEG_8h_1af12b5d3a6a78e80459ffc6c09c595fa7aaa3675b2cc0e21b585226bba37fcd69c" kindref="member">JPEG_IRQ_EVENT_CODEC_DONE</ref><sp/><sp/><sp/><sp/><sp/><sp/>=<sp/>0x00U,<sp/><sp/></highlight></codeline>
+<codeline lineno="38" refid="Driver__JPEG_8h_1af12b5d3a6a78e80459ffc6c09c595fa7aab115ed1046e9b4c97d746dd2d536619" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__JPEG_8h_1af12b5d3a6a78e80459ffc6c09c595fa7aab115ed1046e9b4c97d746dd2d536619" kindref="member">JPEG_IRQ_EVENT_PDMA_DONE</ref><sp/><sp/><sp/><sp/><sp/><sp/><sp/>=<sp/>0x01U,<sp/><sp/></highlight></codeline>
+<codeline lineno="39" refid="Driver__JPEG_8h_1af12b5d3a6a78e80459ffc6c09c595fa7a19c373b6617cf38eb6c011fc5e61207c" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__JPEG_8h_1af12b5d3a6a78e80459ffc6c09c595fa7a19c373b6617cf38eb6c011fc5e61207c" kindref="member">JPEG_IRQ_EVENT_EDMA_DONE</ref><sp/><sp/><sp/><sp/><sp/><sp/><sp/>=<sp/>0x02U,<sp/><sp/></highlight></codeline>
+<codeline lineno="40"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__JPEG_8h_1af12b5d3a6a78e80459ffc6c09c595fa7a4fabfd6b04ff44348dd769f514feb44a" kindref="member">JPEG_IRQ_EVENT_BUTT</ref></highlight></codeline>
+<codeline lineno="41" refid="Driver__JPEG_8h_1af12b5d3a6a78e80459ffc6c09c595fa7a4fabfd6b04ff44348dd769f514feb44a" refkind="member"><highlight class="normal">}<ref refid="Driver__JPEG_8h_1af12b5d3a6a78e80459ffc6c09c595fa7" kindref="member">Jpeg_emIrqEvent</ref>;</highlight></codeline>
+<codeline lineno="42"><highlight class="normal"></highlight></codeline>
+<codeline lineno="43" refid="structJpeg__InitTypeDef" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">struct</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="44"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="45" refid="structJpeg__InitTypeDef_1ab86e5df790071fde283a834947adc13c" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__JPEG_8h_1a84682c939650a2ce14a24275d8966ea2" kindref="member">Jpeg_emMode</ref><sp/><sp/><ref refid="structJpeg__InitTypeDef_1ab86e5df790071fde283a834947adc13c" kindref="member">mode</ref>;</highlight></codeline>
+<codeline lineno="46" refid="structJpeg__InitTypeDef_1ac9211336822167dcf1d2295756633eb6" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__JPEG_8h_1aa942d4421c9299105f7ff71672fb7d2e" kindref="member">Jpeg_emFormatIn</ref><sp/><sp/><ref refid="structJpeg__InitTypeDef_1ac9211336822167dcf1d2295756633eb6" kindref="member">format_in</ref>;</highlight></codeline>
+<codeline lineno="47" refid="structJpeg__InitTypeDef_1ac4766b21cbcaaac5fe2f785f043d3cb9" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__JPEG_8h_1a4bf751d6bd3f89e10ec31568318f0b98" kindref="member">Jpeg_emtFormatOut</ref><sp/><sp/><ref refid="structJpeg__InitTypeDef_1ac4766b21cbcaaac5fe2f785f043d3cb9" kindref="member">format_out</ref>;</highlight></codeline>
+<codeline lineno="48" refid="structJpeg__InitTypeDef_1a2d780adbdf051832f731e2f733bd7483" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/><ref refid="structJpeg__InitTypeDef_1a2d780adbdf051832f731e2f733bd7483" kindref="member">pixel_size</ref>;<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>byte</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="49" refid="structJpeg__InitTypeDef_1a9795184a6fc82a6cd2d2053eec7bbb8a" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/><ref refid="structJpeg__InitTypeDef_1a9795184a6fc82a6cd2d2053eec7bbb8a" kindref="member">ecs_size</ref>;<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>byte</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="50" refid="structJpeg__InitTypeDef_1aea189d022f08f6bceae703549725ffbb" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/><ref refid="structJpeg__InitTypeDef_1aea189d022f08f6bceae703549725ffbb" kindref="member">src_size</ref>;<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>byte</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="51" refid="structJpeg__InitTypeDef_1aa2714ac9425aff73c4ee9388b0519a1b" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint16_t<sp/><ref refid="structJpeg__InitTypeDef_1aa2714ac9425aff73c4ee9388b0519a1b" kindref="member">img_width</ref>;</highlight></codeline>
+<codeline lineno="52" refid="structJpeg__InitTypeDef_1a9b7e00992aaf687bfda27d6d7364876f" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint16_t<sp/><ref refid="structJpeg__InitTypeDef_1a9b7e00992aaf687bfda27d6d7364876f" kindref="member">img_height</ref>;</highlight></codeline>
+<codeline lineno="53" refid="structJpeg__InitTypeDef_1aebe160838ec613eec4538c98e66c9f0b" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint16_t<sp/><ref refid="structJpeg__InitTypeDef_1aebe160838ec613eec4538c98e66c9f0b" kindref="member">img_width_align</ref>;</highlight></codeline>
+<codeline lineno="54" refid="structJpeg__InitTypeDef_1a8f98fb5d6add57c63ef9160dbba188df" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint16_t<sp/><ref refid="structJpeg__InitTypeDef_1a8f98fb5d6add57c63ef9160dbba188df" kindref="member">img_height_align</ref>;</highlight></codeline>
+<codeline lineno="55" refid="structJpeg__InitTypeDef_1a0601241a70d8c13de64cf4bf22578494" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint8_t<sp/><ref refid="structJpeg__InitTypeDef_1a0601241a70d8c13de64cf4bf22578494" kindref="member">rst_enable</ref>;</highlight></codeline>
+<codeline lineno="56" refid="structJpeg__InitTypeDef_1ac3b60fcce67b245116df6b80b573eba6" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint8_t<sp/><ref refid="structJpeg__InitTypeDef_1ac3b60fcce67b245116df6b80b573eba6" kindref="member">rst_num</ref>;<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//number<sp/>of<sp/>MCUs<sp/>between<sp/>two<sp/>restart<sp/>markers</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="57" refid="structJpeg__InitTypeDef_1a79d5e698ad5cdf0bdc1b79fdb7b5e262" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint8_t<sp/><ref refid="structJpeg__InitTypeDef_1a79d5e698ad5cdf0bdc1b79fdb7b5e262" kindref="member">sampling_h</ref>;<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//y<sp/>horizontal<sp/>sampling<sp/>piexl<sp/>num<sp/>per<sp/>block(8/16)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="58" refid="structJpeg__InitTypeDef_1a032dd938ebb2cf60caca735d5585179b" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint8_t<sp/><ref refid="structJpeg__InitTypeDef_1a032dd938ebb2cf60caca735d5585179b" kindref="member">sampling_v</ref>;<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//y<sp/>vertical<sp/>sampling<sp/>piexl<sp/>num<sp/>per<sp/>block(8/16)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="59" refid="structJpeg__InitTypeDef_1ae35e480e63def6a190651ee4c83cb0e6" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint8_t<sp/>qt_index[4];<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//indicates<sp/>the<sp/>quantization<sp/>table<sp/>for<sp/>the<sp/>colour<sp/>coomponent(0/1)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="60" refid="structJpeg__InitTypeDef_1a368ad044583e3bc428284be6d7d652c3" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint8_t<sp/>ht_index[4];<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//indicates<sp/>the<sp/>huffman<sp/>table<sp/>DC&amp;AC<sp/>for<sp/>the<sp/>colour<sp/>coomponent(AC:0~3bit<sp/><sp/>DC:4~7bit)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="61"><highlight class="normal">}<ref refid="structJpeg__InitTypeDef" kindref="compound">Jpeg_InitTypeDef</ref>;</highlight></codeline>
+<codeline lineno="62"><highlight class="normal"></highlight></codeline>
+<codeline lineno="63"><highlight class="normal"></highlight></codeline>
+<codeline lineno="71" refid="Driver__JPEG_8h_1a078d0c6d6e044b6affa563f85e6691ec" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/>void<sp/>(*<ref refid="Driver__JPEG_8h_1a078d0c6d6e044b6affa563f85e6691ec" kindref="member">Jpeg_SignalEvent_t</ref>)(<ref refid="Driver__JPEG_8h_1af12b5d3a6a78e80459ffc6c09c595fa7" kindref="member">Jpeg_emIrqEvent</ref><sp/>event,<sp/>uint32_t<sp/><ref refid="structparam" kindref="compound">param</ref>);</highlight></codeline>
+<codeline lineno="72"><highlight class="normal"></highlight></codeline>
+<codeline lineno="73"><highlight class="normal"></highlight></codeline>
+<codeline lineno="74"><highlight class="normal"></highlight><highlight class="comment">//------------------------------------------------------------------------------------------</highlight></codeline>
+<codeline lineno="80"><highlight class="normal"><ref refid="Driver__Common_8h_1a5bb0cc88f57371dda97b753ecd447a99" kindref="member">CSK_DRIVER_VERSION</ref></highlight></codeline>
+<codeline lineno="81"><highlight class="normal"><ref refid="Driver__JPEG_8h_1adbafd958c2f4177ebafeb0106ea67192" kindref="member">Jpeg_GetVersion</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="82"><highlight class="normal"></highlight></codeline>
+<codeline lineno="91"><highlight class="normal">int32_t</highlight></codeline>
+<codeline lineno="92"><highlight class="normal"><ref refid="Driver__JPEG_8h_1a72d2a228cef8bcc7e99b16b1ebc58e42" kindref="member">Jpeg_Initialize</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*pJpegDev,<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*pCallback,<sp/><ref refid="structJpeg__InitTypeDef" kindref="compound">Jpeg_InitTypeDef</ref><sp/>*pCfg);</highlight></codeline>
+<codeline lineno="93"><highlight class="normal"></highlight></codeline>
+<codeline lineno="94"><highlight class="normal"></highlight></codeline>
+<codeline lineno="103"><highlight class="normal">int32_t</highlight></codeline>
+<codeline lineno="104"><highlight class="normal"><ref refid="Driver__JPEG_8h_1ae11c71bd36652cf6d16a0838fa9c47eb" kindref="member">Jpeg_Uninitialize</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*pJpegDev);</highlight></codeline>
+<codeline lineno="105"><highlight class="normal"></highlight></codeline>
+<codeline lineno="112"><highlight class="normal">int32_t</highlight></codeline>
+<codeline lineno="113"><highlight class="normal"><ref refid="Driver__JPEG_8h_1ad00109535896294f80b1650d2bd6a089" kindref="member">Jpeg_Start</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*pJpegDev);</highlight></codeline>
+<codeline lineno="114"><highlight class="normal"></highlight></codeline>
+<codeline lineno="121"><highlight class="normal">int32_t</highlight></codeline>
+<codeline lineno="122"><highlight class="normal"><ref refid="Driver__JPEG_8h_1aa9475306b2f2bfc6a981297ce1ddceec" kindref="member">Jpeg_Stop</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*pJpegDev);</highlight></codeline>
+<codeline lineno="123"><highlight class="normal"></highlight></codeline>
+<codeline lineno="124"><highlight class="normal"></highlight></codeline>
+<codeline lineno="130"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/><ref refid="Driver__JPEG_8h_1a188c2c9bfe492c82e3a426321591a169" kindref="member">Jpeg0</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="131"><highlight class="normal"></highlight></codeline>
+<codeline lineno="132"><highlight class="normal"></highlight></codeline>
+<codeline lineno="138"><highlight class="normal">uint32_t<sp/><ref refid="Driver__JPEG_8h_1a4e25b56a71f59069d8935efd6d5d39fc" kindref="member">Jpeg0_PixelBuf</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="139"><highlight class="normal"></highlight></codeline>
+<codeline lineno="145"><highlight class="normal">uint32_t<sp/><ref refid="Driver__JPEG_8h_1aa00568d28d00af7b63f1056b47a621fd" kindref="member">Jpeg0_ECSBuf</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="146"><highlight class="normal"></highlight></codeline>
+<codeline lineno="152"><highlight class="normal">uint32_t<sp/><ref refid="Driver__JPEG_8h_1a1556e6d147e9b919ed19b71d9d4739fc" kindref="member">Jpeg0_EncodeQuanBuf</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="153"><highlight class="normal"></highlight></codeline>
+<codeline lineno="159"><highlight class="normal">uint32_t<sp/><ref refid="Driver__JPEG_8h_1ae4b8daecce5fefe038491674c5ba4101" kindref="member">Jpeg0_EncodeHuffBuf</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="160"><highlight class="normal"></highlight></codeline>
+<codeline lineno="166"><highlight class="normal">uint32_t<sp/><ref refid="Driver__JPEG_8h_1ac6fca4599b679800eebc69ca2e03fb9f" kindref="member">Jpeg0_DecodeMinBuf</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="167"><highlight class="normal"></highlight></codeline>
+<codeline lineno="173"><highlight class="normal">uint32_t<sp/><ref refid="Driver__JPEG_8h_1aa795ea6314ed9167bf6ed28e360a47db" kindref="member">Jpeg0_DecodeBaseBuf</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="174"><highlight class="normal"></highlight></codeline>
+<codeline lineno="180"><highlight class="normal">uint32_t<sp/><ref refid="Driver__JPEG_8h_1a227ec7aedc695bb5ff73bbb9908b79b7" kindref="member">Jpeg0_DecodeSymBuf</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="181"><highlight class="normal"></highlight></codeline>
+<codeline lineno="182"><highlight class="normal"></highlight></codeline>
+<codeline lineno="183"><highlight class="normal"></highlight><highlight class="preprocessor">#endif<sp/></highlight><highlight class="comment">/*<sp/>__DRIVER_JPEG_H<sp/>*/</highlight><highlight class="preprocessor"></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="184"><highlight class="normal"></highlight></codeline>
+<codeline lineno="185"><highlight class="normal"></highlight></codeline>
+    </programlisting>
+    <location file="arcs-base/hal/chip/arcs/include/Driver_JPEG.h"/>
+  </compounddef>
+</doxygen>

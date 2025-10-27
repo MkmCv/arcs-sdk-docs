@@ -1,0 +1,5 @@
+var unionWIFI__CTRL__REG__WIFI__CTRL__TXRAMP__RESERVED7 =
+[
+    [ "all", "unionWIFI__CTRL__REG__WIFI__CTRL__TXRAMP__RESERVED7.html#a307b17334b98550b8309b0e4dbd9620e", null ],
+    [ "bit", "unionWIFI__CTRL__REG__WIFI__CTRL__TXRAMP__RESERVED7.html#a9d7a27de8318035573f9065cb39232b8", null ]
+];

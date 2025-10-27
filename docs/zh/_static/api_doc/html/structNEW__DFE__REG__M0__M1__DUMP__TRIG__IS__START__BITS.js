@@ -1,0 +1,6 @@
+var structNEW__DFE__REG__M0__M1__DUMP__TRIG__IS__START__BITS =
+[
+    [ "REG_M0_DUMP_TRIG_IS_START", "structNEW__DFE__REG__M0__M1__DUMP__TRIG__IS__START__BITS.html#a5f751538c1e4e97d471023048346269e", null ],
+    [ "REG_M1_DUMP_TRIG_IS_START", "structNEW__DFE__REG__M0__M1__DUMP__TRIG__IS__START__BITS.html#ae7db3322d5c62390f849ea690d0bd001", null ],
+    [ "RESV_2_31", "structNEW__DFE__REG__M0__M1__DUMP__TRIG__IS__START__BITS.html#a16b98a6da6d319bf2a930e059397129d", null ]
+];

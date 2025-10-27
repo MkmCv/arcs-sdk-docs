@@ -1,0 +1,955 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="Driver__DMA2D_8h" kind="file" language="C++">
+    <compoundname>Driver_DMA2D.h</compoundname>
+    <includes refid="Driver__Common_8h" local="yes">Driver_Common.h</includes>
+    <includes refid="Driver__GPDMA_8h" local="yes">Driver_GPDMA.h</includes>
+    <includedby refid="dma2d_8c" local="yes">arcs-base/hal/chip/arcs/driver/dma2d/dma2d.c</includedby>
+    <incdepgraph>
+      <node id="2">
+        <label>Driver_Common.h</label>
+        <link refid="Driver__Common_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+      </node>
+      <node id="1">
+        <label>arcs-base/hal/chip/arcs/include/Driver_DMA2D.h</label>
+        <link refid="Driver__DMA2D_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+      </node>
+      <node id="6">
+        <label>Driver_GPDMA.h</label>
+        <link refid="Driver__GPDMA_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+      <node id="5">
+        <label>stdbool.h</label>
+      </node>
+      <node id="3">
+        <label>stddef.h</label>
+      </node>
+      <node id="4">
+        <label>stdint.h</label>
+      </node>
+    </incdepgraph>
+    <invincdepgraph>
+      <node id="2">
+        <label>arcs-base/hal/chip/arcs/driver/dma2d/dma2d.c</label>
+        <link refid="dma2d_8c"/>
+      </node>
+      <node id="1">
+        <label>arcs-base/hal/chip/arcs/include/Driver_DMA2D.h</label>
+        <link refid="Driver__DMA2D_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+    </invincdepgraph>
+    <sectiondef kind="define">
+      <memberdef kind="define" id="Driver__DMA2D_8h_1a2189e4d520fe5a75cbe11d28e5e5b5fb" prot="public" static="no">
+        <name>CSK_DMA2D_MAX_CHANNEL_NUM</name>
+        <initializer>10</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DMA2D.h" line="7" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_DMA2D.h" bodystart="7" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__DMA2D_8h_1a1fd91dce43cd8d584b8d31d2087aaded" prot="public" static="no">
+        <name>CSK_GPDMA_MAX_CHANNEL_NUM</name>
+        <initializer>6</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DMA2D.h" line="8" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_DMA2D.h" bodystart="8" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__DMA2D_8h_1ad266c140bec87427daf59d6cccccf010" prot="public" static="no">
+        <name>CSK_DMA2D_EVENT_TRANSFER_DONE</name>
+        <initializer>(1UL &lt;&lt; 0)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DMA2D.h" line="107" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_DMA2D.h" bodystart="107" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__DMA2D_8h_1a5df21fa0bef49a8e2d2baa401d3476bd" prot="public" static="no">
+        <name>CSK_DMA2D_EVENT_PIPO0_DONE</name>
+        <initializer>(1UL &lt;&lt; 1)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DMA2D.h" line="108" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_DMA2D.h" bodystart="108" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__DMA2D_8h_1aacd12dee58a77b30d719887200c67a95" prot="public" static="no">
+        <name>CSK_DMA2D_EVENT_PIPO1_DONE</name>
+        <initializer>(1UL &lt;&lt; 2)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DMA2D.h" line="109" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_DMA2D.h" bodystart="109" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__DMA2D_8h_1a2ed3c030163bece1bf8d36d52e523b0a" prot="public" static="no">
+        <name>CSK_DMA2D_STATUS_ERROR</name>
+        <initializer>(<ref refid="Driver__Common_8h_1ac896598d5b16628436914bc6fa295259" kindref="member">CSK_DRIVER_ERROR_SPECIFIC</ref> - 1)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DMA2D.h" line="114" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_DMA2D.h" bodystart="114" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__DMA2D_8h_1abed78756c0a036dec46ea9727a0c6b58" prot="public" static="no">
+        <name>CSK_DMA2D_MODE_ERROR</name>
+        <initializer>(<ref refid="Driver__Common_8h_1ac896598d5b16628436914bc6fa295259" kindref="member">CSK_DRIVER_ERROR_SPECIFIC</ref> - 2)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DMA2D.h" line="115" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_DMA2D.h" bodystart="115" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__DMA2D_8h_1ae441a8a0005da6b7c15dc4c5335dae3d" prot="public" static="no">
+        <name>CSK_DMA2D_UNKNOWN_ERROR</name>
+        <initializer>(<ref refid="Driver__Common_8h_1ac896598d5b16628436914bc6fa295259" kindref="member">CSK_DRIVER_ERROR_SPECIFIC</ref> - 3)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DMA2D.h" line="116" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_DMA2D.h" bodystart="116" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="typedef">
+      <memberdef kind="typedef" id="Driver__DMA2D_8h_1a23272c9d1df72b3bb1454ce50eaeb6e9" prot="public" static="no">
+        <type>enum _csk_dma2d_status</type>
+        <definition>typedef enum _csk_dma2d_status csk_dma2d_status_t</definition>
+        <argsstring></argsstring>
+        <name>csk_dma2d_status_t</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DMA2D.h" line="18" column="20"/>
+      </memberdef>
+      <memberdef kind="typedef" id="Driver__DMA2D_8h_1a7a3c93d4a489c51ee8c19c849a69a702" prot="public" static="no">
+        <type>enum _csk_dma2d_ch</type>
+        <definition>typedef enum _csk_dma2d_ch csk_dma2d_ch_t</definition>
+        <argsstring></argsstring>
+        <name>csk_dma2d_ch_t</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DMA2D.h" line="25" column="16"/>
+      </memberdef>
+      <memberdef kind="typedef" id="Driver__DMA2D_8h_1a8cef1134cdc79fede51e90b013ffd490" prot="public" static="no">
+        <type>enum _csk_dma2d_burst_len</type>
+        <definition>typedef enum _csk_dma2d_burst_len csk_dma2d_burst_len_t</definition>
+        <argsstring></argsstring>
+        <name>csk_dma2d_burst_len_t</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DMA2D.h" line="32" column="23"/>
+      </memberdef>
+      <memberdef kind="typedef" id="Driver__DMA2D_8h_1ac1c3d2f8d2f4f72d6c6bae38522a9b8e" prot="public" static="no">
+        <type>enum _csk_dma2d_sample_unit</type>
+        <definition>typedef enum _csk_dma2d_sample_unit csk_dma2d_sample_unit_t</definition>
+        <argsstring></argsstring>
+        <name>csk_dma2d_sample_unit_t</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DMA2D.h" line="36" column="25"/>
+      </memberdef>
+      <memberdef kind="typedef" id="Driver__DMA2D_8h_1ab42fd35f2c88ca39c74af46ed961d94e" prot="public" static="no">
+        <type>enum _csk_read_done_ack</type>
+        <definition>typedef enum _csk_read_done_ack csk_read_done_ack_t</definition>
+        <argsstring></argsstring>
+        <name>csk_read_done_ack_t</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DMA2D.h" line="66" column="21"/>
+      </memberdef>
+      <memberdef kind="typedef" id="Driver__DMA2D_8h_1a018e0e7d802343ecf18e1a0dd5bf7817" prot="public" static="no">
+        <type>enum _csk_dma2d_flow_ctrl</type>
+        <definition>typedef enum _csk_dma2d_flow_ctrl csk_dma2d_flow_ctrl_t</definition>
+        <argsstring></argsstring>
+        <name>csk_dma2d_flow_ctrl_t</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DMA2D.h" line="105" column="23"/>
+      </memberdef>
+      <memberdef kind="typedef" id="Driver__DMA2D_8h_1a9248b5eafd05c7a267248545433737e0" prot="public" static="no">
+        <type>void(*</type>
+        <definition>typedef void(* CSK_DMA2D_SignalEvent_t) (uint32_t event, void *workspace)</definition>
+        <argsstring>)(uint32_t event, void *workspace)</argsstring>
+        <name>CSK_DMA2D_SignalEvent_t</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DMA2D.h" line="111" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_DMA2D.h" bodystart="112" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="typedef" id="Driver__DMA2D_8h_1a0186cbf15975cae5ad1c2ad2f5f36183" prot="public" static="no">
+        <type>struct _csk_dma2d_init</type>
+        <definition>typedef struct _csk_dma2d_init csk_dma2d_init_t</definition>
+        <argsstring></argsstring>
+        <name>csk_dma2d_init_t</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DMA2D.h" line="137" column="18"/>
+      </memberdef>
+      <memberdef kind="typedef" id="Driver__DMA2D_8h_1acb6a7804d1dbe5e17a162466ae0f1e73" prot="public" static="no">
+        <type>struct _csk_dma2d_info</type>
+        <definition>typedef struct _csk_dma2d_info csk_dma2d_info_t</definition>
+        <argsstring></argsstring>
+        <name>csk_dma2d_info_t</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DMA2D.h" line="143" column="18"/>
+      </memberdef>
+      <memberdef kind="typedef" id="Driver__DMA2D_8h_1a1fb79e0a0ca3244b98aad0614b286793" prot="public" static="no">
+        <type>enum _csk_image_zoom_scale</type>
+        <definition>typedef enum _csk_image_zoom_scale csk_image_zoom_scale_t</definition>
+        <argsstring></argsstring>
+        <name>csk_image_zoom_scale_t</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DMA2D.h" line="151" column="24"/>
+      </memberdef>
+      <memberdef kind="typedef" id="Driver__DMA2D_8h_1ad6056b89aa175470d691aa0a36a13f79" prot="public" static="no">
+        <type>enum _csk_image_input_format</type>
+        <definition>typedef enum _csk_image_input_format csk_image_input_format_t</definition>
+        <argsstring></argsstring>
+        <name>csk_image_input_format_t</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DMA2D.h" line="161" column="26"/>
+      </memberdef>
+      <memberdef kind="typedef" id="Driver__DMA2D_8h_1a5870f42a7220f4d15b0ca10410139752" prot="public" static="no">
+        <type>enum _csk_image_output_format_transfer</type>
+        <definition>typedef enum _csk_image_output_format_transfer csk_image_output_format_transfer_t</definition>
+        <argsstring></argsstring>
+        <name>csk_image_output_format_transfer_t</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DMA2D.h" line="199" column="36"/>
+      </memberdef>
+      <memberdef kind="typedef" id="Driver__DMA2D_8h_1a1d449ae8503c96646f6ae3cf80314e45" prot="public" static="no">
+        <type>enum _csk_image_yuv422_rotate_mode_t</type>
+        <definition>typedef enum _csk_image_yuv422_rotate_mode_t csk_image_yuv422_rotate_mode_t</definition>
+        <argsstring></argsstring>
+        <name>csk_image_yuv422_rotate_mode_t</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DMA2D.h" line="205" column="32"/>
+      </memberdef>
+      <memberdef kind="typedef" id="Driver__DMA2D_8h_1ac794c84d678429fc962f398cc408ac61" prot="public" static="no">
+        <type>enum _csk_image_yuv422_format</type>
+        <definition>typedef enum _csk_image_yuv422_format csk_image_yuv422_format_t</definition>
+        <argsstring></argsstring>
+        <name>csk_image_yuv422_format_t</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DMA2D.h" line="212" column="27"/>
+      </memberdef>
+      <memberdef kind="typedef" id="Driver__DMA2D_8h_1a0c14c5595ef4df615afe67538aea2cf9" prot="public" static="no">
+        <type>enum _csk_image_rgb888_format</type>
+        <definition>typedef enum _csk_image_rgb888_format csk_image_rgb888_format_t</definition>
+        <argsstring></argsstring>
+        <name>csk_image_rgb888_format_t</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DMA2D.h" line="217" column="27"/>
+      </memberdef>
+      <memberdef kind="typedef" id="Driver__DMA2D_8h_1a376d7907666c7a598a9a6b944b7a2380" prot="public" static="no">
+        <type>enum _csk_image_yuv420_format</type>
+        <definition>typedef enum _csk_image_yuv420_format csk_image_yuv420_format_t</definition>
+        <argsstring></argsstring>
+        <name>csk_image_yuv420_format_t</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DMA2D.h" line="223" column="27"/>
+      </memberdef>
+      <memberdef kind="typedef" id="Driver__DMA2D_8h_1adbfef7f674c01e4b8ac5a349a18f2593" prot="public" static="no">
+        <type>enum _csk_jpeg_2d_type</type>
+        <definition>typedef enum _csk_jpeg_2d_type csk_jpeg_2d_type_t</definition>
+        <argsstring></argsstring>
+        <name>csk_jpeg_2d_type_t</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DMA2D.h" line="231" column="20"/>
+      </memberdef>
+      <memberdef kind="typedef" id="Driver__DMA2D_8h_1ac5549ce85c56352d5f25b3ae2fd3f69f" prot="public" static="no">
+        <type>struct _csk_dma_2d_image_cfg</type>
+        <definition>typedef struct _csk_dma_2d_image_cfg csk_dma_2d_image_cfg_t</definition>
+        <argsstring></argsstring>
+        <name>csk_dma_2d_image_cfg_t</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DMA2D.h" line="253" column="24"/>
+      </memberdef>
+      <memberdef kind="typedef" id="Driver__DMA2D_8h_1aee6ce270ff417ea0229849df6aae98ea" prot="public" static="no">
+        <type>struct _csk_dma_2d_rotate_cfg</type>
+        <definition>typedef struct _csk_dma_2d_rotate_cfg csk_dma_2d_rotate_cfg_t</definition>
+        <argsstring></argsstring>
+        <name>csk_dma_2d_rotate_cfg_t</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DMA2D.h" line="258" column="25"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="func">
+      <memberdef kind="function" id="Driver__DMA2D_8h_1abfb12d5689908f530e0d3a438da18b57" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t DMA2D_Initialize</definition>
+        <argsstring>(void)</argsstring>
+        <name>DMA2D_Initialize</name>
+        <param>
+          <type>void</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DMA2D.h" line="261" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/dma2d/dma2d.c" bodystart="916" bodyend="953" declfile="arcs-base/hal/chip/arcs/include/Driver_DMA2D.h" declline="261" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__DMA2D_8h_1a526e5a0a1a5759a38ba6ae269e944495" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t DMA2D_Config</definition>
+        <argsstring>(csk_dma2d_init_t *res, CSK_DMA2D_SignalEvent_t cb_event, void *workspace)</argsstring>
+        <name>DMA2D_Config</name>
+        <param>
+          <type><ref refid="Driver__DMA2D_8h_1a0186cbf15975cae5ad1c2ad2f5f36183" kindref="member">csk_dma2d_init_t</ref> *</type>
+          <declname>res</declname>
+        </param>
+        <param>
+          <type><ref refid="Driver__DMA2D_8h_1a9248b5eafd05c7a267248545433737e0" kindref="member">CSK_DMA2D_SignalEvent_t</ref></type>
+          <declname>cb_event</declname>
+        </param>
+        <param>
+          <type>void *</type>
+          <declname>workspace</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DMA2D.h" line="264" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/dma2d/dma2d.c" bodystart="122" bodyend="229" declfile="arcs-base/hal/chip/arcs/include/Driver_DMA2D.h" declline="264" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__DMA2D_8h_1ab9e871b3da36afbc7baa728395703ca5" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t DMA2D_Start_Normal</definition>
+        <argsstring>(csk_dma2d_ch_t ch, void *src, void *dst, uint32_t img_in_len)</argsstring>
+        <name>DMA2D_Start_Normal</name>
+        <param>
+          <type><ref refid="Driver__DMA2D_8h_1a7a3c93d4a489c51ee8c19c849a69a702" kindref="member">csk_dma2d_ch_t</ref></type>
+          <declname>ch</declname>
+        </param>
+        <param>
+          <type>void *</type>
+          <declname>src</declname>
+        </param>
+        <param>
+          <type>void *</type>
+          <declname>dst</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>img_in_len</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DMA2D.h" line="267" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/dma2d/dma2d.c" bodystart="416" bodyend="562" declfile="arcs-base/hal/chip/arcs/include/Driver_DMA2D.h" declline="267" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__DMA2D_8h_1a27a459ca979c5aac1fb246a10a9158a3" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t DMA2D_Rotate_Config</definition>
+        <argsstring>(csk_dma_2d_rotate_cfg_t *res0, csk_dma_2d_rotate_cfg_t *res1, CSK_DMA2D_SignalEvent_t cb_event_res0, CSK_DMA2D_SignalEvent_t cb_event_res1, void *workspace_res0, void *workspace_res1)</argsstring>
+        <name>DMA2D_Rotate_Config</name>
+        <param>
+          <type><ref refid="Driver__DMA2D_8h_1aee6ce270ff417ea0229849df6aae98ea" kindref="member">csk_dma_2d_rotate_cfg_t</ref> *</type>
+          <declname>res0</declname>
+        </param>
+        <param>
+          <type><ref refid="Driver__DMA2D_8h_1aee6ce270ff417ea0229849df6aae98ea" kindref="member">csk_dma_2d_rotate_cfg_t</ref> *</type>
+          <declname>res1</declname>
+        </param>
+        <param>
+          <type><ref refid="Driver__DMA2D_8h_1a9248b5eafd05c7a267248545433737e0" kindref="member">CSK_DMA2D_SignalEvent_t</ref></type>
+          <declname>cb_event_res0</declname>
+        </param>
+        <param>
+          <type><ref refid="Driver__DMA2D_8h_1a9248b5eafd05c7a267248545433737e0" kindref="member">CSK_DMA2D_SignalEvent_t</ref></type>
+          <declname>cb_event_res1</declname>
+        </param>
+        <param>
+          <type>void *</type>
+          <declname>workspace_res0</declname>
+        </param>
+        <param>
+          <type>void *</type>
+          <declname>workspace_res1</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DMA2D.h" line="270" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/dma2d/dma2d.c" bodystart="232" bodyend="411" declfile="arcs-base/hal/chip/arcs/include/Driver_DMA2D.h" declline="270" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__DMA2D_8h_1a051dc81a0a46b9d190fe684acd3a0249" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t DMA2D_Image_Rotate_Config_Extend</definition>
+        <argsstring>(csk_dma_2d_rotate_cfg_t *res0, csk_dma_2d_rotate_cfg_t *res1)</argsstring>
+        <name>DMA2D_Image_Rotate_Config_Extend</name>
+        <param>
+          <type><ref refid="Driver__DMA2D_8h_1aee6ce270ff417ea0229849df6aae98ea" kindref="member">csk_dma_2d_rotate_cfg_t</ref> *</type>
+          <declname>res0</declname>
+        </param>
+        <param>
+          <type><ref refid="Driver__DMA2D_8h_1aee6ce270ff417ea0229849df6aae98ea" kindref="member">csk_dma_2d_rotate_cfg_t</ref> *</type>
+          <declname>res1</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DMA2D.h" line="273" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/dma2d/dma2d.c" bodystart="1463" bodyend="1738" declfile="arcs-base/hal/chip/arcs/include/Driver_DMA2D.h" declline="273" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__DMA2D_8h_1a0030f169220066fabc543dbc2ebc89a4" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t DMA2D_Start_Rotate</definition>
+        <argsstring>(csk_dma_2d_rotate_cfg_t *res0, csk_dma_2d_rotate_cfg_t *res01, void *src0, void *dst1, uint32_t img_in_len)</argsstring>
+        <name>DMA2D_Start_Rotate</name>
+        <param>
+          <type><ref refid="Driver__DMA2D_8h_1aee6ce270ff417ea0229849df6aae98ea" kindref="member">csk_dma_2d_rotate_cfg_t</ref> *</type>
+          <declname>res0</declname>
+        </param>
+        <param>
+          <type><ref refid="Driver__DMA2D_8h_1aee6ce270ff417ea0229849df6aae98ea" kindref="member">csk_dma_2d_rotate_cfg_t</ref> *</type>
+          <declname>res01</declname>
+        </param>
+        <param>
+          <type>void *</type>
+          <declname>src0</declname>
+        </param>
+        <param>
+          <type>void *</type>
+          <declname>dst1</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>img_in_len</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DMA2D.h" line="276" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/dma2d/dma2d.c" bodystart="565" bodyend="764" declfile="arcs-base/hal/chip/arcs/include/Driver_DMA2D.h" declline="276" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__DMA2D_8h_1a7e7deb7b8a4be95cbc7b26ac7aa24dd1" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t DMA2D_Stop</definition>
+        <argsstring>(csk_dma2d_ch_t ch)</argsstring>
+        <name>DMA2D_Stop</name>
+        <param>
+          <type><ref refid="Driver__DMA2D_8h_1a7a3c93d4a489c51ee8c19c849a69a702" kindref="member">csk_dma2d_ch_t</ref></type>
+          <declname>ch</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DMA2D.h" line="279" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/dma2d/dma2d.c" bodystart="95" bodyend="119" declfile="arcs-base/hal/chip/arcs/include/Driver_DMA2D.h" declline="279" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__DMA2D_8h_1a7741ee2999184a1dc3bc42f13dd9f00b" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t DMA2D_Start_PiPo</definition>
+        <argsstring>(csk_dma2d_ch_t ch, void *src0, void *src1, void *dst0, void *dst1, uint32_t img_in_len, uint32_t img_out_len)</argsstring>
+        <name>DMA2D_Start_PiPo</name>
+        <param>
+          <type><ref refid="Driver__DMA2D_8h_1a7a3c93d4a489c51ee8c19c849a69a702" kindref="member">csk_dma2d_ch_t</ref></type>
+          <declname>ch</declname>
+        </param>
+        <param>
+          <type>void *</type>
+          <declname>src0</declname>
+        </param>
+        <param>
+          <type>void *</type>
+          <declname>src1</declname>
+        </param>
+        <param>
+          <type>void *</type>
+          <declname>dst0</declname>
+        </param>
+        <param>
+          <type>void *</type>
+          <declname>dst1</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>img_in_len</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>img_out_len</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DMA2D.h" line="282" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/dma2d/dma2d.c" bodystart="770" bodyend="872" declfile="arcs-base/hal/chip/arcs/include/Driver_DMA2D.h" declline="282" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__DMA2D_8h_1adc2aa49401352df44e44e6e9c30cfc2e" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t DMA2D_Image_Config_Extend</definition>
+        <argsstring>(csk_dma2d_ch_t ch, csk_dma_2d_image_cfg_t *img_cfg)</argsstring>
+        <name>DMA2D_Image_Config_Extend</name>
+        <param>
+          <type><ref refid="Driver__DMA2D_8h_1a7a3c93d4a489c51ee8c19c849a69a702" kindref="member">csk_dma2d_ch_t</ref></type>
+          <declname>ch</declname>
+        </param>
+        <param>
+          <type><ref refid="Driver__DMA2D_8h_1ac5549ce85c56352d5f25b3ae2fd3f69f" kindref="member">csk_dma_2d_image_cfg_t</ref> *</type>
+          <declname>img_cfg</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DMA2D.h" line="285" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/dma2d/dma2d.c" bodystart="956" bodyend="1460" declfile="arcs-base/hal/chip/arcs/include/Driver_DMA2D.h" declline="285" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__DMA2D_8h_1a51a8fb5b6a5cef13bf3373d3e9a18b8a" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t DMA2D_GetCnt</definition>
+        <argsstring>(csk_dma2d_ch_t ch, uint32_t *sample_len)</argsstring>
+        <name>DMA2D_GetCnt</name>
+        <param>
+          <type><ref refid="Driver__DMA2D_8h_1a7a3c93d4a489c51ee8c19c849a69a702" kindref="member">csk_dma2d_ch_t</ref></type>
+          <declname>ch</declname>
+        </param>
+        <param>
+          <type>uint32_t *</type>
+          <declname>sample_len</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DMA2D.h" line="288" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/dma2d/dma2d.c" bodystart="875" bodyend="912" declfile="arcs-base/hal/chip/arcs/include/Driver_DMA2D.h" declline="288" declcolumn="1"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="preprocessor">#ifndef<sp/>CHIP_ARCS_INCLUDE_DRIVER_DMA2D_H_</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="2"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CHIP_ARCS_INCLUDE_DRIVER_DMA2D_H_</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="3"><highlight class="normal"></highlight></codeline>
+<codeline lineno="4"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="Driver__Common_8h" kindref="compound">Driver_Common.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="5"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="Driver__GPDMA_8h" kindref="compound">Driver_GPDMA.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="6"><highlight class="normal"></highlight></codeline>
+<codeline lineno="7" refid="Driver__DMA2D_8h_1a2189e4d520fe5a75cbe11d28e5e5b5fb" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_DMA2D_MAX_CHANNEL_NUM<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>10</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="8" refid="Driver__DMA2D_8h_1a1fd91dce43cd8d584b8d31d2087aaded" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_GPDMA_MAX_CHANNEL_NUM<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>6</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="9"><highlight class="normal"></highlight></codeline>
+<codeline lineno="10"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">enum</highlight><highlight class="normal"><sp/>_csk_dma2d_status<sp/>{</highlight></codeline>
+<codeline lineno="11" refid="Driver__DMA2D_8h_1a995b2416fe4475d8ef96da1706dd1adf" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__DMA2D_8h_1a995b2416fe4475d8ef96da1706dd1adf" kindref="member">dma2d_status_none</ref><sp/>=<sp/>0UL,</highlight></codeline>
+<codeline lineno="12" refid="Driver__DMA2D_8h_1a4ac197567de9ea1b501a0344d5bc0fc4" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__DMA2D_8h_1a4ac197567de9ea1b501a0344d5bc0fc4" kindref="member">dma2d_status_init</ref><sp/>=<sp/>1UL,</highlight></codeline>
+<codeline lineno="13" refid="Driver__DMA2D_8h_1a4da65240c2a03b95a17f43f3af62e920" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__DMA2D_8h_1a4da65240c2a03b95a17f43f3af62e920" kindref="member">dma2d_status_config</ref>,</highlight></codeline>
+<codeline lineno="14" refid="Driver__DMA2D_8h_1aae3b265058ce995b7f09b4650942f8f7" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="Driver__DMA2D_8h_1aae3b265058ce995b7f09b4650942f8f7" kindref="member">dma2d_status_config_img</ref>,</highlight></codeline>
+<codeline lineno="15" refid="Driver__DMA2D_8h_1a98402914555c5bddeec4406d810986d7" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__DMA2D_8h_1a98402914555c5bddeec4406d810986d7" kindref="member">dma2d_status_busy</ref>,</highlight></codeline>
+<codeline lineno="16" refid="Driver__DMA2D_8h_1a360cb9e2a2e83017e92ff1fea21752f2" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__DMA2D_8h_1a360cb9e2a2e83017e92ff1fea21752f2" kindref="member">dma2d_status_stopped</ref>,</highlight></codeline>
+<codeline lineno="17" refid="Driver__DMA2D_8h_1ac7784b1a6ec5fc8ec1e8fd5584c21443" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="Driver__DMA2D_8h_1ac7784b1a6ec5fc8ec1e8fd5584c21443" kindref="member">dma2d_status_err</ref>,</highlight></codeline>
+<codeline lineno="18" refid="Driver__DMA2D_8h_1a23272c9d1df72b3bb1454ce50eaeb6e9" refkind="member"><highlight class="normal">}<sp/><ref refid="Driver__DMA2D_8h_1a23272c9d1df72b3bb1454ce50eaeb6e9" kindref="member">csk_dma2d_status_t</ref>;</highlight></codeline>
+<codeline lineno="19"><highlight class="normal"></highlight></codeline>
+<codeline lineno="20"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">enum</highlight><highlight class="normal"><sp/>_csk_dma2d_ch<sp/>{</highlight></codeline>
+<codeline lineno="21" refid="Driver__DMA2D_8h_1a85ef134b533c1721ebfe11c06159e5fc" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__DMA2D_8h_1a85ef134b533c1721ebfe11c06159e5fc" kindref="member">dma_2d_ch6</ref><sp/>=<sp/>6UL,</highlight></codeline>
+<codeline lineno="22" refid="Driver__DMA2D_8h_1a3bcd336235fed355c359bfdd0aa058a9" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__DMA2D_8h_1a3bcd336235fed355c359bfdd0aa058a9" kindref="member">dma_2d_ch7</ref>,</highlight></codeline>
+<codeline lineno="23" refid="Driver__DMA2D_8h_1aec7a7c28021465409ffa5e303332c47b" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__DMA2D_8h_1aec7a7c28021465409ffa5e303332c47b" kindref="member">dma_2d_ch8</ref>,</highlight></codeline>
+<codeline lineno="24" refid="Driver__DMA2D_8h_1a33e4439fd58e621dc2dd7c183f426bdc" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__DMA2D_8h_1a33e4439fd58e621dc2dd7c183f426bdc" kindref="member">dma_2d_ch9</ref>,</highlight></codeline>
+<codeline lineno="25" refid="Driver__DMA2D_8h_1a7a3c93d4a489c51ee8c19c849a69a702" refkind="member"><highlight class="normal">}<sp/><ref refid="Driver__DMA2D_8h_1a7a3c93d4a489c51ee8c19c849a69a702" kindref="member">csk_dma2d_ch_t</ref>;</highlight></codeline>
+<codeline lineno="26"><highlight class="normal"></highlight></codeline>
+<codeline lineno="27"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">enum</highlight><highlight class="normal"><sp/>_csk_dma2d_burst_len<sp/>{</highlight></codeline>
+<codeline lineno="28" refid="Driver__DMA2D_8h_1ae29ce7ae811a25fddbfefdfd6982207f" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__DMA2D_8h_1ae29ce7ae811a25fddbfefdfd6982207f" kindref="member">dma2d_burst_len_1spl</ref><sp/>=<sp/>0UL,</highlight></codeline>
+<codeline lineno="29" refid="Driver__DMA2D_8h_1ae54733dc7aed2a757568a06225796782" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__DMA2D_8h_1ae54733dc7aed2a757568a06225796782" kindref="member">dma2d_burst_len_2spl</ref>,</highlight></codeline>
+<codeline lineno="30" refid="Driver__DMA2D_8h_1ae28bdfeb1f6896c1c22a39986d90be9f" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__DMA2D_8h_1ae28bdfeb1f6896c1c22a39986d90be9f" kindref="member">dma2d_burst_len_4spl</ref>,</highlight></codeline>
+<codeline lineno="31" refid="Driver__DMA2D_8h_1a5ef4b465edae95521341b927cb54c1a8" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__DMA2D_8h_1a5ef4b465edae95521341b927cb54c1a8" kindref="member">dma2d_burst_len_8spl</ref>,</highlight></codeline>
+<codeline lineno="32" refid="Driver__DMA2D_8h_1a8cef1134cdc79fede51e90b013ffd490" refkind="member"><highlight class="normal">}<sp/><ref refid="Driver__DMA2D_8h_1a8cef1134cdc79fede51e90b013ffd490" kindref="member">csk_dma2d_burst_len_t</ref>;</highlight></codeline>
+<codeline lineno="33"><highlight class="normal"></highlight></codeline>
+<codeline lineno="34"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">enum</highlight><highlight class="normal"><sp/>_csk_dma2d_sample_unit<sp/>{</highlight></codeline>
+<codeline lineno="35" refid="Driver__DMA2D_8h_1ac95d2d4195139ea0dade084592fe98f2" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__DMA2D_8h_1ac95d2d4195139ea0dade084592fe98f2" kindref="member">dma2d_sample_unit_word</ref><sp/>=<sp/>2UL,</highlight></codeline>
+<codeline lineno="36" refid="Driver__DMA2D_8h_1ac1c3d2f8d2f4f72d6c6bae38522a9b8e" refkind="member"><highlight class="normal">}<sp/><ref refid="Driver__DMA2D_8h_1ac1c3d2f8d2f4f72d6c6bae38522a9b8e" kindref="member">csk_dma2d_sample_unit_t</ref>;</highlight></codeline>
+<codeline lineno="37"><highlight class="normal"></highlight></codeline>
+<codeline lineno="38"><highlight class="normal"></highlight><highlight class="preprocessor">#if<sp/>0</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="39"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">enum</highlight><highlight class="normal"><sp/>_csk_tfr_mode<sp/>{</highlight></codeline>
+<codeline lineno="40"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__GPDMA_8h_1a0a2139227f2bf788988a88f0e93d9aaa" kindref="member">tfr_mode_p2m</ref><sp/>=<sp/>0UL,</highlight></codeline>
+<codeline lineno="41"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__GPDMA_8h_1a3f9fea985ee118b13b8fd696e0e6827e" kindref="member">tfr_mode_m2p</ref>,</highlight></codeline>
+<codeline lineno="42"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__GPDMA_8h_1aa865705614492c521150fd28363cadfb" kindref="member">tfr_mode_m2m</ref>,</highlight></codeline>
+<codeline lineno="43"><highlight class="normal">}<sp/><ref refid="Driver__GPDMA_8h_1a2f6f9e93b08918b917af0ab7d03c17c6" kindref="member">csk_tfr_mode_t</ref>;</highlight></codeline>
+<codeline lineno="44"><highlight class="normal"></highlight></codeline>
+<codeline lineno="45"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">enum</highlight><highlight class="normal"><sp/>_csk_inc_mode<sp/>{</highlight></codeline>
+<codeline lineno="46"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__GPDMA_8h_1a2e36e019058f3800929a75d9c279aab8" kindref="member">inc_mode_increase</ref><sp/>=<sp/>0UL,</highlight></codeline>
+<codeline lineno="47"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__GPDMA_8h_1a8722af17646fbaaf94b2666912ba5ee3" kindref="member">inc_mode_fix</ref>,</highlight></codeline>
+<codeline lineno="48"><highlight class="normal">}<sp/><ref refid="Driver__GPDMA_8h_1a8e32e8c2016aeed0a68381745e5cee9d" kindref="member">csk_inc_mode_t</ref>;</highlight></codeline>
+<codeline lineno="49"><highlight class="normal"></highlight></codeline>
+<codeline lineno="50"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">enum</highlight><highlight class="normal"><sp/>_csk_address_mode<sp/>{</highlight></codeline>
+<codeline lineno="51"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__GPDMA_8h_1a9a03af6ff486977debe4b177ad918e46" kindref="member">address_mode_normal</ref><sp/>=<sp/>0UL,</highlight></codeline>
+<codeline lineno="52"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__GPDMA_8h_1a8828436227cfaa256ad4d6546fcbd7fc" kindref="member">address_mode_pipo</ref>,</highlight></codeline>
+<codeline lineno="53"><highlight class="normal">}<sp/><ref refid="Driver__GPDMA_8h_1a0a0cd2463a495d333e9b49ed0513b630" kindref="member">csk_address_mode_t</ref>;</highlight></codeline>
+<codeline lineno="54"><highlight class="normal"></highlight></codeline>
+<codeline lineno="55"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">enum</highlight><highlight class="normal"><sp/>_csk_prio_mode<sp/>{</highlight></codeline>
+<codeline lineno="56"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__GPDMA_8h_1ae3bc25c4befbe481aafe79990f570380" kindref="member">prio_mode_vhigh</ref><sp/>=<sp/>0UL,</highlight></codeline>
+<codeline lineno="57"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__GPDMA_8h_1a83b5cfb5dee30b817aabad7a92749515" kindref="member">prio_mode_high</ref>,</highlight></codeline>
+<codeline lineno="58"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__GPDMA_8h_1a55eec33a7599450e521df149d89a75ec" kindref="member">prio_mode_normal</ref>,</highlight></codeline>
+<codeline lineno="59"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__GPDMA_8h_1add8f4d0eddb0f1bdcf70a6145fc736ce" kindref="member">prio_mode_low</ref>,</highlight></codeline>
+<codeline lineno="60"><highlight class="normal">}<sp/><ref refid="Driver__GPDMA_8h_1a141ab0b775a32ed4e1a0748d2323cd3a" kindref="member">csk_prio_mode_t</ref>;</highlight></codeline>
+<codeline lineno="61"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="62"><highlight class="normal"></highlight></codeline>
+<codeline lineno="63"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">enum</highlight><highlight class="normal"><sp/>_csk_read_done_ack<sp/>{</highlight></codeline>
+<codeline lineno="64" refid="Driver__DMA2D_8h_1a5d9261f6727ba3658b8d33b8567e1fca" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="Driver__DMA2D_8h_1a5d9261f6727ba3658b8d33b8567e1fca" kindref="member">read_done_ack_disable</ref><sp/>=<sp/>0UL,</highlight></codeline>
+<codeline lineno="65" refid="Driver__DMA2D_8h_1aac9a0cc6472b3218ef1d50f6014e6615" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="Driver__DMA2D_8h_1aac9a0cc6472b3218ef1d50f6014e6615" kindref="member">read_done_ack_enable</ref><sp/>=<sp/>1UL,</highlight></codeline>
+<codeline lineno="66" refid="Driver__DMA2D_8h_1ab42fd35f2c88ca39c74af46ed961d94e" refkind="member"><highlight class="normal">}<sp/><ref refid="Driver__DMA2D_8h_1ab42fd35f2c88ca39c74af46ed961d94e" kindref="member">csk_read_done_ack_t</ref>;</highlight></codeline>
+<codeline lineno="67"><highlight class="normal"></highlight></codeline>
+<codeline lineno="68"><highlight class="normal"></highlight><highlight class="preprocessor">#if<sp/>0</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="69"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">enum</highlight><highlight class="normal"><sp/>_csk_handshake_num<sp/>{</highlight></codeline>
+<codeline lineno="70"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__GPDMA_8h_1aef30d3488e8e4aa79e9e337674d32f34" kindref="member">hs_none</ref><sp/>=<sp/>0xff,</highlight></codeline>
+<codeline lineno="71"><highlight class="normal"></highlight></codeline>
+<codeline lineno="72"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>dma<sp/>select<sp/>0</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="73"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__GPDMA_8h_1ae1eab8b41a9d2d9f8533e049c4c5f62f" kindref="member">qspi_hs_num0</ref><sp/>=<sp/>0x0,</highlight></codeline>
+<codeline lineno="74"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__GPDMA_8h_1a9be4137028c172a0b8104ccf6c4210ed" kindref="member">d2out_hs_num1</ref>,</highlight></codeline>
+<codeline lineno="75"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__GPDMA_8h_1aa1a4b4301ede901517bf9264bce1302d" kindref="member">d2mask_hs_num2</ref>,</highlight></codeline>
+<codeline lineno="76"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__GPDMA_8h_1a01a0aefd81b5ad253978bcddd3d99d41" kindref="member">d2back_hs_num3</ref>,</highlight></codeline>
+<codeline lineno="77"><highlight class="normal"><sp/><sp/><sp/><sp/>d2force_hs_num4,</highlight></codeline>
+<codeline lineno="78"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__GPDMA_8h_1a7fdc7ac54110bc6462e0ff59345298f3" kindref="member">dvp_hs_num5</ref>,</highlight></codeline>
+<codeline lineno="79"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__GPDMA_8h_1a0d6435d4292a14b4f4fe22b9d7914f04" kindref="member">jpg_e_hs_num6</ref>,</highlight></codeline>
+<codeline lineno="80"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__GPDMA_8h_1a2c163392e2336915e783fe39dcdc7215" kindref="member">jpg_p_hs_num7</ref>,</highlight></codeline>
+<codeline lineno="81"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__GPDMA_8h_1a4fd19eb98c8628e84bd3132e20f8e94d" kindref="member">apc_tx0_hs_num8</ref>,</highlight></codeline>
+<codeline lineno="82"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__GPDMA_8h_1acad5617e45dcf426a87835114f5c370e" kindref="member">apc_tx1_hs_num9</ref>,</highlight></codeline>
+<codeline lineno="83"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__GPDMA_8h_1a8142c95a49ef59ee45f13f786ca64721" kindref="member">apc_tx2_hs_num10</ref>,</highlight></codeline>
+<codeline lineno="84"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__GPDMA_8h_1af5d58631d436f15877480adc6bb06dd3" kindref="member">apc_rx0_hs_num11</ref>,</highlight></codeline>
+<codeline lineno="85"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__GPDMA_8h_1a17a0317bbbe6401d623940466d5a5eb1" kindref="member">apc_rx1_hs_num12</ref>,</highlight></codeline>
+<codeline lineno="86"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__GPDMA_8h_1a2bb5ceb6b4490a3e47e144acb612f770" kindref="member">apc_rx2_hs_num13</ref>,</highlight></codeline>
+<codeline lineno="87"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__GPDMA_8h_1ac5c6af6ba4fdad1668e97036d0bcb1a5" kindref="member">apc_rx3_hs_num14</ref>,</highlight></codeline>
+<codeline lineno="88"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__GPDMA_8h_1a9d592dde3c614381e96fb5ca90ede114" kindref="member">apc_tx3_hs_num15</ref>,</highlight></codeline>
+<codeline lineno="89"><highlight class="normal"></highlight></codeline>
+<codeline lineno="90"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>dma<sp/>select<sp/>1</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="91"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__GPDMA_8h_1ab0f4f3e7c6e545fa1ffedd74cd17d308" kindref="member">aes_ingress_hs_num6</ref><sp/>=<sp/>0x16,</highlight></codeline>
+<codeline lineno="92"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__GPDMA_8h_1a97c415b68a9647ca983631e5666f08de" kindref="member">aes_engress_hs_num7</ref><sp/>=<sp/>0x17,</highlight></codeline>
+<codeline lineno="93"><highlight class="normal"></highlight></codeline>
+<codeline lineno="94"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>dma<sp/>select<sp/>2</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="95"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__GPDMA_8h_1a2c419398ebdcc55b78c03d11a9e2f56e" kindref="member">aes_ingress_hs_num14</ref><sp/>=<sp/>0x2E,</highlight></codeline>
+<codeline lineno="96"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__GPDMA_8h_1a300d1bc490909da95e92a1391c37e409" kindref="member">aes_engress_hs_num15</ref><sp/>=<sp/>0x2F,</highlight></codeline>
+<codeline lineno="97"><highlight class="normal"></highlight></codeline>
+<codeline lineno="98"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__GPDMA_8h_1a113093522580da7f84c3c788848b0cfa" kindref="member">hs_max</ref><sp/>=<sp/>0x30,</highlight></codeline>
+<codeline lineno="99"><highlight class="normal">}<sp/><ref refid="Driver__GPDMA_8h_1a7ca95e28310bf54ecc63bab306ca0df0" kindref="member">csk_handshake_num_t</ref>;</highlight></codeline>
+<codeline lineno="100"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="101"><highlight class="normal"></highlight></codeline>
+<codeline lineno="102"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">enum</highlight><highlight class="normal"><sp/>_csk_dma2d_flow_ctrl<sp/>{</highlight></codeline>
+<codeline lineno="103" refid="Driver__DMA2D_8h_1a12c1594b645369b1fdb7f8b323aab045" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__DMA2D_8h_1a12c1594b645369b1fdb7f8b323aab045" kindref="member">dma2d_flow_ctrl_dma</ref><sp/>=<sp/>0UL,</highlight></codeline>
+<codeline lineno="104" refid="Driver__DMA2D_8h_1ae5d999f2065396c5ea57b42b4c495a2d" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__DMA2D_8h_1ae5d999f2065396c5ea57b42b4c495a2d" kindref="member">dma2d_flow_ctrl_peripheral</ref>,</highlight></codeline>
+<codeline lineno="105" refid="Driver__DMA2D_8h_1a018e0e7d802343ecf18e1a0dd5bf7817" refkind="member"><highlight class="normal">}<sp/><ref refid="Driver__DMA2D_8h_1a018e0e7d802343ecf18e1a0dd5bf7817" kindref="member">csk_dma2d_flow_ctrl_t</ref>;</highlight></codeline>
+<codeline lineno="106"><highlight class="normal"></highlight></codeline>
+<codeline lineno="107" refid="Driver__DMA2D_8h_1ad266c140bec87427daf59d6cccccf010" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_DMA2D_EVENT_TRANSFER_DONE<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(1UL<sp/>&lt;&lt;<sp/>0)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="108" refid="Driver__DMA2D_8h_1a5df21fa0bef49a8e2d2baa401d3476bd" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_DMA2D_EVENT_PIPO0_DONE<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(1UL<sp/>&lt;&lt;<sp/>1)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="109" refid="Driver__DMA2D_8h_1aacd12dee58a77b30d719887200c67a95" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_DMA2D_EVENT_PIPO1_DONE<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(1UL<sp/>&lt;&lt;<sp/>2)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="110"><highlight class="normal"></highlight></codeline>
+<codeline lineno="111" refid="Driver__DMA2D_8h_1a9248b5eafd05c7a267248545433737e0" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/>void</highlight></codeline>
+<codeline lineno="112"><highlight class="normal">(*<ref refid="Driver__DMA2D_8h_1a9248b5eafd05c7a267248545433737e0" kindref="member">CSK_DMA2D_SignalEvent_t</ref>)(uint32_t<sp/>event,<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/>workspace);</highlight></codeline>
+<codeline lineno="113"><highlight class="normal"></highlight></codeline>
+<codeline lineno="114" refid="Driver__DMA2D_8h_1a2ed3c030163bece1bf8d36d52e523b0a" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_DMA2D_STATUS_ERROR<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(CSK_DRIVER_ERROR_SPECIFIC<sp/>-<sp/>1)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="115" refid="Driver__DMA2D_8h_1abed78756c0a036dec46ea9727a0c6b58" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_DMA2D_MODE_ERROR<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(CSK_DRIVER_ERROR_SPECIFIC<sp/>-<sp/>2)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="116" refid="Driver__DMA2D_8h_1ae441a8a0005da6b7c15dc4c5335dae3d" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_DMA2D_UNKNOWN_ERROR<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(CSK_DRIVER_ERROR_SPECIFIC<sp/>-<sp/>3)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="117"><highlight class="normal"></highlight></codeline>
+<codeline lineno="118"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal">_csk_dma2d_init<sp/>{</highlight></codeline>
+<codeline lineno="119"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__DMA2D_8h_1a7a3c93d4a489c51ee8c19c849a69a702" kindref="member">csk_dma2d_ch_t</ref><sp/>dma_ch;</highlight></codeline>
+<codeline lineno="120"><highlight class="normal"></highlight></codeline>
+<codeline lineno="121"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__DMA2D_8h_1a8cef1134cdc79fede51e90b013ffd490" kindref="member">csk_dma2d_burst_len_t</ref><sp/>burst_len;</highlight></codeline>
+<codeline lineno="122"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__DMA2D_8h_1ac1c3d2f8d2f4f72d6c6bae38522a9b8e" kindref="member">csk_dma2d_sample_unit_t</ref><sp/>sample_unit;</highlight></codeline>
+<codeline lineno="123"><highlight class="normal"></highlight></codeline>
+<codeline lineno="124"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__GPDMA_8h_1a0a0cd2463a495d333e9b49ed0513b630" kindref="member">csk_address_mode_t</ref><sp/>src_mode;</highlight></codeline>
+<codeline lineno="125"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__GPDMA_8h_1a0a0cd2463a495d333e9b49ed0513b630" kindref="member">csk_address_mode_t</ref><sp/>dst_mode;</highlight></codeline>
+<codeline lineno="126"><highlight class="normal"></highlight></codeline>
+<codeline lineno="127"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__GPDMA_8h_1a2f6f9e93b08918b917af0ab7d03c17c6" kindref="member">csk_tfr_mode_t</ref><sp/>tfr_mode;</highlight></codeline>
+<codeline lineno="128"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__GPDMA_8h_1a8e32e8c2016aeed0a68381745e5cee9d" kindref="member">csk_inc_mode_t</ref><sp/>src_inc_mode;</highlight></codeline>
+<codeline lineno="129"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__GPDMA_8h_1a8e32e8c2016aeed0a68381745e5cee9d" kindref="member">csk_inc_mode_t</ref><sp/>dst_inc_mode;</highlight></codeline>
+<codeline lineno="130"><highlight class="normal"></highlight></codeline>
+<codeline lineno="131"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__GPDMA_8h_1a141ab0b775a32ed4e1a0748d2323cd3a" kindref="member">csk_prio_mode_t</ref><sp/>prio_lvl;</highlight></codeline>
+<codeline lineno="132"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__DMA2D_8h_1ab42fd35f2c88ca39c74af46ed961d94e" kindref="member">csk_read_done_ack_t</ref><sp/>rd_done_ack;</highlight></codeline>
+<codeline lineno="133"><highlight class="normal"></highlight></codeline>
+<codeline lineno="134"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__GPDMA_8h_1a7ca95e28310bf54ecc63bab306ca0df0" kindref="member">csk_handshake_num_t</ref><sp/>handshake;</highlight></codeline>
+<codeline lineno="135"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__DMA2D_8h_1a018e0e7d802343ecf18e1a0dd5bf7817" kindref="member">csk_dma2d_flow_ctrl_t</ref><sp/>flow_ctrl;</highlight></codeline>
+<codeline lineno="136"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__DMA2D_8h_1a7a3c93d4a489c51ee8c19c849a69a702" kindref="member">csk_dma2d_ch_t</ref><sp/>trigger_ch;</highlight></codeline>
+<codeline lineno="137" refid="Driver__DMA2D_8h_1a0186cbf15975cae5ad1c2ad2f5f36183" refkind="member"><highlight class="normal">}<sp/><ref refid="Driver__DMA2D_8h_1a0186cbf15975cae5ad1c2ad2f5f36183" kindref="member">csk_dma2d_init_t</ref>;</highlight></codeline>
+<codeline lineno="138"><highlight class="normal"></highlight></codeline>
+<codeline lineno="139"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal">_csk_dma2d_info<sp/>{</highlight></codeline>
+<codeline lineno="140"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__DMA2D_8h_1a23272c9d1df72b3bb1454ce50eaeb6e9" kindref="member">csk_dma2d_status_t</ref><sp/>status;</highlight></codeline>
+<codeline lineno="141"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/>cur_src_addr;</highlight></codeline>
+<codeline lineno="142"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/>cur_dst_addr;</highlight></codeline>
+<codeline lineno="143" refid="Driver__DMA2D_8h_1acb6a7804d1dbe5e17a162466ae0f1e73" refkind="member"><highlight class="normal">}<sp/><ref refid="Driver__DMA2D_8h_1acb6a7804d1dbe5e17a162466ae0f1e73" kindref="member">csk_dma2d_info_t</ref>;</highlight></codeline>
+<codeline lineno="144"><highlight class="normal"></highlight></codeline>
+<codeline lineno="145"><highlight class="normal"></highlight><highlight class="comment">/*Image<sp/>Function*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="146"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">enum</highlight><highlight class="normal"><sp/>_csk_image_zoom_scale<sp/>{</highlight></codeline>
+<codeline lineno="147" refid="Driver__DMA2D_8h_1a13992944f864d96c7a3c00af3c38c601" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__DMA2D_8h_1a13992944f864d96c7a3c00af3c38c601" kindref="member">csk_image_zoom_scale_1_to_1</ref><sp/>=<sp/>0x0,<sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>1:1<sp/>scale</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="148" refid="Driver__DMA2D_8h_1ab73460a5af527b781e59fd314e4e8068" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="Driver__DMA2D_8h_1ab73460a5af527b781e59fd314e4e8068" kindref="member">csk_image_zoom_scale_1_to_2</ref>,<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>1:2<sp/>scale</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="149" refid="Driver__DMA2D_8h_1a94ac083b532e5513c24690e176883bb5" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="Driver__DMA2D_8h_1a94ac083b532e5513c24690e176883bb5" kindref="member">csk_image_zoom_scale_1_to_3</ref>,<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>1:3<sp/>scale</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="150" refid="Driver__DMA2D_8h_1ab012d70b9044026b6f36d8eb3771f68f" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__DMA2D_8h_1ab012d70b9044026b6f36d8eb3771f68f" kindref="member">csk_image_zoom_scale_1_to_4</ref>,<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>1:4<sp/>scale</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="151" refid="Driver__DMA2D_8h_1a1fb79e0a0ca3244b98aad0614b286793" refkind="member"><highlight class="normal">}<sp/><ref refid="Driver__DMA2D_8h_1a1fb79e0a0ca3244b98aad0614b286793" kindref="member">csk_image_zoom_scale_t</ref>;</highlight></codeline>
+<codeline lineno="152"><highlight class="normal"><sp/></highlight></codeline>
+<codeline lineno="153"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">enum</highlight><highlight class="normal"><sp/>_csk_image_input_format<sp/>{</highlight></codeline>
+<codeline lineno="154" refid="Driver__DMA2D_8h_1af59cea699811c4dd6311e23ba0743b92" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__DMA2D_8h_1af59cea699811c4dd6311e23ba0743b92" kindref="member">csk_image_format_yuv422</ref><sp/>=<sp/>0x0,</highlight></codeline>
+<codeline lineno="155" refid="Driver__DMA2D_8h_1a2f765d34c0b716c5fc45503fc85a5026" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__DMA2D_8h_1a2f765d34c0b716c5fc45503fc85a5026" kindref="member">csk_image_format_yuv420</ref>,</highlight></codeline>
+<codeline lineno="156" refid="Driver__DMA2D_8h_1a0bc44bb06da49a50884df0e88dd22ef7" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__DMA2D_8h_1a0bc44bb06da49a50884df0e88dd22ef7" kindref="member">csk_image_format_yuv444</ref>,</highlight></codeline>
+<codeline lineno="157" refid="Driver__DMA2D_8h_1a0f133a232a41cd9afc95e5981a75c110" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="Driver__DMA2D_8h_1a0f133a232a41cd9afc95e5981a75c110" kindref="member">csk_image_format_xbgr</ref>,</highlight></codeline>
+<codeline lineno="158" refid="Driver__DMA2D_8h_1af177c3892bd5e885c5a34291e3d60bc6" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__DMA2D_8h_1af177c3892bd5e885c5a34291e3d60bc6" kindref="member">csk_image_format_xrgb</ref>,</highlight></codeline>
+<codeline lineno="159" refid="Driver__DMA2D_8h_1a1430fb7a0c70287c5cba0f587d4ea239" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="Driver__DMA2D_8h_1a1430fb7a0c70287c5cba0f587d4ea239" kindref="member">csk_image_format_argb</ref>,</highlight></codeline>
+<codeline lineno="160" refid="Driver__DMA2D_8h_1a6809d104bbbdafffdc14129f118dd3f8" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="Driver__DMA2D_8h_1a6809d104bbbdafffdc14129f118dd3f8" kindref="member">csk_image_format_abgr</ref>,</highlight></codeline>
+<codeline lineno="161" refid="Driver__DMA2D_8h_1ad6056b89aa175470d691aa0a36a13f79" refkind="member"><highlight class="normal">}<sp/><ref refid="Driver__DMA2D_8h_1ad6056b89aa175470d691aa0a36a13f79" kindref="member">csk_image_input_format_t</ref>;</highlight></codeline>
+<codeline lineno="162"><highlight class="normal"></highlight></codeline>
+<codeline lineno="163"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">enum</highlight><highlight class="normal"><sp/>_csk_image_output_format_transfer<sp/>{</highlight></codeline>
+<codeline lineno="164" refid="Driver__DMA2D_8h_1ae28a8b16b2de747f5c0f81af4a7fefd7" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__DMA2D_8h_1ae28a8b16b2de747f5c0f81af4a7fefd7" kindref="member">csk_image_format_transfer_bypass</ref><sp/>=<sp/>0x0,</highlight></codeline>
+<codeline lineno="165"><highlight class="normal"></highlight></codeline>
+<codeline lineno="166" refid="Driver__DMA2D_8h_1aeaf655cce8615a1f93795e4df182a76c" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="Driver__DMA2D_8h_1aeaf655cce8615a1f93795e4df182a76c" kindref="member">csk_image_format_transfer_yuv422_argb</ref>,</highlight></codeline>
+<codeline lineno="167" refid="Driver__DMA2D_8h_1a1f9e59bf7a7cfd288134b8d51cf96aa4" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__DMA2D_8h_1a1f9e59bf7a7cfd288134b8d51cf96aa4" kindref="member">csk_image_format_transfer_yuv422_xrgb</ref>,</highlight></codeline>
+<codeline lineno="168"><highlight class="normal"></highlight></codeline>
+<codeline lineno="169" refid="Driver__DMA2D_8h_1a1372afa5ff0f93146496d2c7cfa7ab9a" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__DMA2D_8h_1a1372afa5ff0f93146496d2c7cfa7ab9a" kindref="member">csk_image_format_transfer_yuv444_argb</ref>,</highlight></codeline>
+<codeline lineno="170" refid="Driver__DMA2D_8h_1a6ffb4aa0a308f9b44db170bae1c6e67d" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__DMA2D_8h_1a6ffb4aa0a308f9b44db170bae1c6e67d" kindref="member">csk_image_format_transfer_yuv444_xrgb</ref>,</highlight></codeline>
+<codeline lineno="171" refid="Driver__DMA2D_8h_1a415de62fb2f493b05cc507220cc4eac2" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__DMA2D_8h_1a415de62fb2f493b05cc507220cc4eac2" kindref="member">csk_image_format_transfer_yuv444_yuv422</ref>,</highlight></codeline>
+<codeline lineno="172"><highlight class="normal"></highlight></codeline>
+<codeline lineno="173" refid="Driver__DMA2D_8h_1a0114b6b34699b78d0eaee13e9b2cf610" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__DMA2D_8h_1a0114b6b34699b78d0eaee13e9b2cf610" kindref="member">csk_image_format_transfer_yuv420_argb</ref>,</highlight></codeline>
+<codeline lineno="174" refid="Driver__DMA2D_8h_1a58288109942d781d36708c08b15b6b1b" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__DMA2D_8h_1a58288109942d781d36708c08b15b6b1b" kindref="member">csk_image_format_transfer_yuv420_xrgb</ref>,</highlight></codeline>
+<codeline lineno="175" refid="Driver__DMA2D_8h_1a0c431fce08e91a38d6e9728acdd76d86" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__DMA2D_8h_1a0c431fce08e91a38d6e9728acdd76d86" kindref="member">csk_image_format_transfer_yuv420_yuv422</ref>,</highlight></codeline>
+<codeline lineno="176"><highlight class="normal"></highlight></codeline>
+<codeline lineno="177" refid="Driver__DMA2D_8h_1ad17392bf80185d6a516f93a943bb97a3" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="Driver__DMA2D_8h_1ad17392bf80185d6a516f93a943bb97a3" kindref="member">csk_image_format_transfer_yuv422_xbgr</ref>,</highlight></codeline>
+<codeline lineno="178" refid="Driver__DMA2D_8h_1aa2b646d55dfa5776c9dab09ac1097869" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="Driver__DMA2D_8h_1aa2b646d55dfa5776c9dab09ac1097869" kindref="member">csk_image_format_transfer_yuv422_abgr</ref>,</highlight></codeline>
+<codeline lineno="179" refid="Driver__DMA2D_8h_1a7f710dcbb5af6784c3f54b37d67d2fc9" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="Driver__DMA2D_8h_1a7f710dcbb5af6784c3f54b37d67d2fc9" kindref="member">csk_image_format_transfer_yuv444_abgr</ref>,</highlight></codeline>
+<codeline lineno="180" refid="Driver__DMA2D_8h_1ac7347037c8ddf1e16dd2ca4ceece36c7" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="Driver__DMA2D_8h_1ac7347037c8ddf1e16dd2ca4ceece36c7" kindref="member">csk_image_format_transfer_yuv444_xbgr</ref>,</highlight></codeline>
+<codeline lineno="181"><highlight class="normal"></highlight></codeline>
+<codeline lineno="182" refid="Driver__DMA2D_8h_1a7d4d01460218f045af28159c4cec037e" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="Driver__DMA2D_8h_1a7d4d01460218f045af28159c4cec037e" kindref="member">csk_image_format_transfer_yuv422_y8</ref>,</highlight></codeline>
+<codeline lineno="183" refid="Driver__DMA2D_8h_1acd5772529a865edfbc67526aed0e01b7" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="Driver__DMA2D_8h_1acd5772529a865edfbc67526aed0e01b7" kindref="member">csk_image_format_transfer_xbgr_y8</ref>,</highlight></codeline>
+<codeline lineno="184" refid="Driver__DMA2D_8h_1a0fd85e55e06c61af57f335f3f1122fb6" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="Driver__DMA2D_8h_1a0fd85e55e06c61af57f335f3f1122fb6" kindref="member">csk_image_format_transfer_xrgb_y8</ref>,</highlight></codeline>
+<codeline lineno="185"><highlight class="normal"></highlight></codeline>
+<codeline lineno="186" refid="Driver__DMA2D_8h_1aee9e3b8942e93e3c32cd2d9f28faf418" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="Driver__DMA2D_8h_1aee9e3b8942e93e3c32cd2d9f28faf418" kindref="member">csk_image_format_transfer_yuv422_crop</ref>,</highlight></codeline>
+<codeline lineno="187" refid="Driver__DMA2D_8h_1ad2f05f8f6c3856ac9dcf6af456c9c680" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="Driver__DMA2D_8h_1ad2f05f8f6c3856ac9dcf6af456c9c680" kindref="member">csk_image_format_transfer_xrgb_crop</ref>,</highlight></codeline>
+<codeline lineno="188" refid="Driver__DMA2D_8h_1ade79b8b16b211a0690f6fa8c033be51e" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="Driver__DMA2D_8h_1ade79b8b16b211a0690f6fa8c033be51e" kindref="member">csk_image_format_transfer_xbgr_crop</ref>,</highlight></codeline>
+<codeline lineno="189" refid="Driver__DMA2D_8h_1a2f2e34c14938903865c0ce65f8fe82db" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="Driver__DMA2D_8h_1a2f2e34c14938903865c0ce65f8fe82db" kindref="member">csk_image_format_transfer_argb_crop</ref>,</highlight></codeline>
+<codeline lineno="190" refid="Driver__DMA2D_8h_1a9693c5d77f3b2d10f04bae8df97abbe4" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="Driver__DMA2D_8h_1a9693c5d77f3b2d10f04bae8df97abbe4" kindref="member">csk_image_fromat_transfer_abgr_crop</ref>,</highlight></codeline>
+<codeline lineno="191"><highlight class="normal"></highlight></codeline>
+<codeline lineno="192" refid="Driver__DMA2D_8h_1a3644d95a891be667ed83ebea8a5cdc23" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="Driver__DMA2D_8h_1a3644d95a891be667ed83ebea8a5cdc23" kindref="member">csk_image_format_transfer_xrgb_crop_and_scale</ref>,</highlight></codeline>
+<codeline lineno="193" refid="Driver__DMA2D_8h_1ade47ae327bef0a6e0770a3ec704d68e6" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="Driver__DMA2D_8h_1ade47ae327bef0a6e0770a3ec704d68e6" kindref="member">csk_image_format_transfer_argb_crop_and_scale</ref>,</highlight></codeline>
+<codeline lineno="194"><highlight class="normal"></highlight></codeline>
+<codeline lineno="195" refid="Driver__DMA2D_8h_1aba088db451565871098548f76a3baea9" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="Driver__DMA2D_8h_1aba088db451565871098548f76a3baea9" kindref="member">csk_image_format_transfer_yuv422_cw_90</ref>,</highlight></codeline>
+<codeline lineno="196" refid="Driver__DMA2D_8h_1ad6471d8e8b2dd937fb41c7c193304329" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="Driver__DMA2D_8h_1ad6471d8e8b2dd937fb41c7c193304329" kindref="member">csk_image_format_transfer_yuv422_ccw_90</ref>,</highlight></codeline>
+<codeline lineno="197" refid="Driver__DMA2D_8h_1ae2874449963247dd91531fbd31555d11" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="Driver__DMA2D_8h_1ae2874449963247dd91531fbd31555d11" kindref="member">csk_image_fromat_transfer_yuv422_cw90_to_rgb</ref>,</highlight></codeline>
+<codeline lineno="198" refid="Driver__DMA2D_8h_1ab4913a4f723c6bf7554e88ec77540baa" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="Driver__DMA2D_8h_1ab4913a4f723c6bf7554e88ec77540baa" kindref="member">csk_image_fromat_transfer_yuv422_ccw90_to_rgb</ref>,</highlight></codeline>
+<codeline lineno="199" refid="Driver__DMA2D_8h_1a5870f42a7220f4d15b0ca10410139752" refkind="member"><highlight class="normal">}<sp/><ref refid="Driver__DMA2D_8h_1a5870f42a7220f4d15b0ca10410139752" kindref="member">csk_image_output_format_transfer_t</ref>;</highlight></codeline>
+<codeline lineno="200"><highlight class="normal"></highlight></codeline>
+<codeline lineno="201"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">enum</highlight><highlight class="normal"><sp/>_csk_image_yuv422_rotate_mode_t<sp/>{</highlight></codeline>
+<codeline lineno="202" refid="Driver__DMA2D_8h_1a3f78c53c16a2757b80251efb04b9d7a7" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__DMA2D_8h_1a3f78c53c16a2757b80251efb04b9d7a7" kindref="member">csk_image_yuv422_no_rotate</ref><sp/>=<sp/>0x0,</highlight></codeline>
+<codeline lineno="203" refid="Driver__DMA2D_8h_1a3837f24b29d98c87bcf0a46e7cadc399" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__DMA2D_8h_1a3837f24b29d98c87bcf0a46e7cadc399" kindref="member">csk_image_yuv422_clockwise_rotate</ref>,</highlight></codeline>
+<codeline lineno="204" refid="Driver__DMA2D_8h_1a68751127ed007b7d14b0a524eaab7018" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__DMA2D_8h_1a68751127ed007b7d14b0a524eaab7018" kindref="member">csk_image_yuv422_counterclockwise_rotate</ref>,</highlight></codeline>
+<codeline lineno="205" refid="Driver__DMA2D_8h_1a1d449ae8503c96646f6ae3cf80314e45" refkind="member"><highlight class="normal">}<sp/><ref refid="Driver__DMA2D_8h_1a1d449ae8503c96646f6ae3cf80314e45" kindref="member">csk_image_yuv422_rotate_mode_t</ref>;</highlight></codeline>
+<codeline lineno="206"><highlight class="normal"></highlight></codeline>
+<codeline lineno="207"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">enum</highlight><highlight class="normal"><sp/>_csk_image_yuv422_format<sp/>{</highlight></codeline>
+<codeline lineno="208" refid="Driver__DMA2D_8h_1ac8f368186353a937d10b17b5cccb534f" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__DMA2D_8h_1ac8f368186353a937d10b17b5cccb534f" kindref="member">csk_image_yuv422_format_y0cby1cr</ref><sp/>=<sp/>0x0,</highlight></codeline>
+<codeline lineno="209" refid="Driver__DMA2D_8h_1a5b307f20c76f71a36af8563573b6c338" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__DMA2D_8h_1a5b307f20c76f71a36af8563573b6c338" kindref="member">csk_image_yuv422_format_cby0cry1</ref>,</highlight></codeline>
+<codeline lineno="210" refid="Driver__DMA2D_8h_1a161a81b69550401764744a70739d47fa" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__DMA2D_8h_1a161a81b69550401764744a70739d47fa" kindref="member">csk_image_yuv422_format_y0cry1cb</ref>,</highlight></codeline>
+<codeline lineno="211" refid="Driver__DMA2D_8h_1a35cb41a4279ff409ef44c1c8523076c7" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__DMA2D_8h_1a35cb41a4279ff409ef44c1c8523076c7" kindref="member">csk_image_yuv422_format_cry0cby1</ref>,</highlight></codeline>
+<codeline lineno="212" refid="Driver__DMA2D_8h_1ac794c84d678429fc962f398cc408ac61" refkind="member"><highlight class="normal">}<sp/><ref refid="Driver__DMA2D_8h_1ac794c84d678429fc962f398cc408ac61" kindref="member">csk_image_yuv422_format_t</ref>;</highlight></codeline>
+<codeline lineno="213"><highlight class="normal"></highlight></codeline>
+<codeline lineno="214"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">enum</highlight><highlight class="normal"><sp/>_csk_image_rgb888_format<sp/>{</highlight></codeline>
+<codeline lineno="215" refid="Driver__DMA2D_8h_1a3a7d526a56262991e6a9b3f0bd89f84a" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="Driver__DMA2D_8h_1a3a7d526a56262991e6a9b3f0bd89f84a" kindref="member">csk_image_bgr888_format</ref><sp/>=<sp/>0x0,</highlight></codeline>
+<codeline lineno="216" refid="Driver__DMA2D_8h_1a46d90ee02ba5a1fae2786c1a449182ed" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="Driver__DMA2D_8h_1a46d90ee02ba5a1fae2786c1a449182ed" kindref="member">csk_image_rgb888_format</ref>,</highlight></codeline>
+<codeline lineno="217" refid="Driver__DMA2D_8h_1a0c14c5595ef4df615afe67538aea2cf9" refkind="member"><highlight class="normal">}<sp/><ref refid="Driver__DMA2D_8h_1a0c14c5595ef4df615afe67538aea2cf9" kindref="member">csk_image_rgb888_format_t</ref>;</highlight></codeline>
+<codeline lineno="218"><highlight class="normal"></highlight></codeline>
+<codeline lineno="219"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">enum</highlight><highlight class="normal"><sp/>_csk_image_yuv420_format<sp/>{</highlight></codeline>
+<codeline lineno="220" refid="Driver__DMA2D_8h_1afb272ebf8d0deb747e275ce529073b38" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__DMA2D_8h_1afb272ebf8d0deb747e275ce529073b38" kindref="member">csk_image_yuv420_format_y0cby1</ref><sp/>=<sp/>0x0,</highlight></codeline>
+<codeline lineno="221" refid="Driver__DMA2D_8h_1a4bb09837e58e9e8e0b74b07492e45dfc" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__DMA2D_8h_1a4bb09837e58e9e8e0b74b07492e45dfc" kindref="member">csk_image_yuv420_format_cby0y1</ref>,</highlight></codeline>
+<codeline lineno="222" refid="Driver__DMA2D_8h_1aeac1b14e7258d1e7872c5b2074e8ca86" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__DMA2D_8h_1aeac1b14e7258d1e7872c5b2074e8ca86" kindref="member">csk_image_yuv420_format_y0y1cb</ref>,</highlight></codeline>
+<codeline lineno="223" refid="Driver__DMA2D_8h_1a376d7907666c7a598a9a6b944b7a2380" refkind="member"><highlight class="normal">}<sp/><ref refid="Driver__DMA2D_8h_1a376d7907666c7a598a9a6b944b7a2380" kindref="member">csk_image_yuv420_format_t</ref>;</highlight></codeline>
+<codeline lineno="224"><highlight class="normal"></highlight></codeline>
+<codeline lineno="225"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">enum</highlight><highlight class="normal"><sp/>_csk_jpeg_2d_type<sp/>{</highlight></codeline>
+<codeline lineno="226" refid="Driver__DMA2D_8h_1a0c3d0a7f293af5a205b4b31960beaf8f" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__DMA2D_8h_1a0c3d0a7f293af5a205b4b31960beaf8f" kindref="member">csk_jpeg_enc_bypass</ref><sp/>=<sp/>0x0,</highlight></codeline>
+<codeline lineno="227" refid="Driver__DMA2D_8h_1a11ff3639e2bc85fc0117b4f31e395337" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__DMA2D_8h_1a11ff3639e2bc85fc0117b4f31e395337" kindref="member">csk_jpeg_enc_unpack</ref>,</highlight></codeline>
+<codeline lineno="228" refid="Driver__DMA2D_8h_1a0ca41bafba746ccd6ed4ee612f7f4d4f" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__DMA2D_8h_1a0ca41bafba746ccd6ed4ee612f7f4d4f" kindref="member">csk_jpeg_enc_2d_transfer</ref>,</highlight></codeline>
+<codeline lineno="229" refid="Driver__DMA2D_8h_1ab28b0eeaa868a9b0627946cb72ee6a6d" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__DMA2D_8h_1ab28b0eeaa868a9b0627946cb72ee6a6d" kindref="member">csk_jpeg_dec_pack</ref>,</highlight></codeline>
+<codeline lineno="230" refid="Driver__DMA2D_8h_1a68006dfe3a0c53ec9f81ae1daa22fa95" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__DMA2D_8h_1a68006dfe3a0c53ec9f81ae1daa22fa95" kindref="member">csk_jpeg_dec_2d_transfer</ref>,</highlight></codeline>
+<codeline lineno="231" refid="Driver__DMA2D_8h_1adbfef7f674c01e4b8ac5a349a18f2593" refkind="member"><highlight class="normal">}<sp/><ref refid="Driver__DMA2D_8h_1adbfef7f674c01e4b8ac5a349a18f2593" kindref="member">csk_jpeg_2d_type_t</ref>;</highlight></codeline>
+<codeline lineno="232"><highlight class="normal"></highlight></codeline>
+<codeline lineno="233"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal">_csk_dma_2d_image_cfg<sp/>{</highlight></codeline>
+<codeline lineno="234"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//Base<sp/>information</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="235"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__DMA2D_8h_1ad6056b89aa175470d691aa0a36a13f79" kindref="member">csk_image_input_format_t</ref><sp/>img_input_format;<sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Format<sp/>of<sp/>the<sp/>image<sp/>(e.g.,<sp/>YUV422,<sp/>ARGB)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="236"><highlight class="normal"><sp/><sp/><sp/><sp/>uint16_t<sp/>img_height;<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Height<sp/>of<sp/>the<sp/>image<sp/>in<sp/>pixels</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="237"><highlight class="normal"><sp/><sp/><sp/><sp/>uint16_t<sp/>img_width;<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Width<sp/>of<sp/>the<sp/>image<sp/>in<sp/>pixels</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="238"><highlight class="normal"></highlight></codeline>
+<codeline lineno="239"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//Format<sp/>transfer</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="240"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__DMA2D_8h_1ac794c84d678429fc962f398cc408ac61" kindref="member">csk_image_yuv422_format_t</ref><sp/>img_yuv422_format;<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Specific<sp/>format<sp/>for<sp/>YUV422</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="241"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__DMA2D_8h_1a376d7907666c7a598a9a6b944b7a2380" kindref="member">csk_image_yuv420_format_t</ref><sp/>img_yuv420_format;<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Specific<sp/>format<sp/>for<sp/>YUV420</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="242"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__DMA2D_8h_1a0c14c5595ef4df615afe67538aea2cf9" kindref="member">csk_image_rgb888_format_t</ref><sp/>img_rgb888_format;</highlight></codeline>
+<codeline lineno="243"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__DMA2D_8h_1a5870f42a7220f4d15b0ca10410139752" kindref="member">csk_image_output_format_transfer_t</ref><sp/><sp/>img_output_fromat_transfer;<sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Transfer<sp/>format<sp/>for<sp/>image<sp/>processing</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="244"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__DMA2D_8h_1a1d449ae8503c96646f6ae3cf80314e45" kindref="member">csk_image_yuv422_rotate_mode_t</ref><sp/>image_yuv422_rotate_mode;</highlight></codeline>
+<codeline lineno="245"><highlight class="normal"></highlight></codeline>
+<codeline lineno="246"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//Zoom<sp/>setting</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="247"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__DMA2D_8h_1a1fb79e0a0ca3244b98aad0614b286793" kindref="member">csk_image_zoom_scale_t</ref><sp/>img_zoom_scale;<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Scale<sp/>of<sp/>image<sp/>zoom<sp/>(e.g.,<sp/>1:1,<sp/>1:2,<sp/>1:3,<sp/>1:4)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="248"><highlight class="normal"><sp/><sp/><sp/><sp/>uint16_t<sp/>start_col;<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Starting<sp/>column<sp/>for<sp/>zoom/crop</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="249"><highlight class="normal"><sp/><sp/><sp/><sp/>uint16_t<sp/>start_row;<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Starting<sp/>row<sp/>for<sp/>zoom/crop</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="250"><highlight class="normal"><sp/><sp/><sp/><sp/>uint16_t<sp/>end_col;</highlight></codeline>
+<codeline lineno="251"><highlight class="normal"><sp/><sp/><sp/><sp/>uint16_t<sp/>end_row;</highlight></codeline>
+<codeline lineno="252"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__DMA2D_8h_1adbfef7f674c01e4b8ac5a349a18f2593" kindref="member">csk_jpeg_2d_type_t</ref><sp/>img_jpeg_2d_type;<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>JPEG<sp/>processing<sp/>type<sp/>(e.g.,<sp/>bypass,<sp/>unpack)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="253" refid="Driver__DMA2D_8h_1ac5549ce85c56352d5f25b3ae2fd3f69f" refkind="member"><highlight class="normal">}<sp/><ref refid="Driver__DMA2D_8h_1ac5549ce85c56352d5f25b3ae2fd3f69f" kindref="member">csk_dma_2d_image_cfg_t</ref>;</highlight></codeline>
+<codeline lineno="254"><highlight class="normal"></highlight></codeline>
+<codeline lineno="255"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal">_csk_dma_2d_rotate_cfg<sp/>{</highlight></codeline>
+<codeline lineno="256"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__DMA2D_8h_1a0186cbf15975cae5ad1c2ad2f5f36183" kindref="member">csk_dma2d_init_t</ref><sp/>dma2d_init;</highlight></codeline>
+<codeline lineno="257"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__DMA2D_8h_1ac5549ce85c56352d5f25b3ae2fd3f69f" kindref="member">csk_dma_2d_image_cfg_t</ref><sp/>dma2d_img_cfg;</highlight></codeline>
+<codeline lineno="258" refid="Driver__DMA2D_8h_1aee6ce270ff417ea0229849df6aae98ea" refkind="member"><highlight class="normal">}<sp/><ref refid="Driver__DMA2D_8h_1aee6ce270ff417ea0229849df6aae98ea" kindref="member">csk_dma_2d_rotate_cfg_t</ref>;</highlight></codeline>
+<codeline lineno="259"><highlight class="normal"></highlight></codeline>
+<codeline lineno="260"><highlight class="normal">int32_t</highlight></codeline>
+<codeline lineno="261"><highlight class="normal"><ref refid="Driver__DMA2D_8h_1abfb12d5689908f530e0d3a438da18b57" kindref="member">DMA2D_Initialize</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="262"><highlight class="normal"></highlight></codeline>
+<codeline lineno="263"><highlight class="normal">int32_t</highlight></codeline>
+<codeline lineno="264"><highlight class="normal"><ref refid="Driver__DMA2D_8h_1a526e5a0a1a5759a38ba6ae269e944495" kindref="member">DMA2D_Config</ref>(<ref refid="Driver__DMA2D_8h_1a0186cbf15975cae5ad1c2ad2f5f36183" kindref="member">csk_dma2d_init_t</ref>*<sp/>res,<sp/><ref refid="Driver__DMA2D_8h_1a9248b5eafd05c7a267248545433737e0" kindref="member">CSK_DMA2D_SignalEvent_t</ref><sp/>cb_event,<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/>workspace);</highlight></codeline>
+<codeline lineno="265"><highlight class="normal"></highlight></codeline>
+<codeline lineno="266"><highlight class="normal">int32_t</highlight></codeline>
+<codeline lineno="267"><highlight class="normal"><ref refid="Driver__DMA2D_8h_1ab9e871b3da36afbc7baa728395703ca5" kindref="member">DMA2D_Start_Normal</ref>(<ref refid="Driver__DMA2D_8h_1a7a3c93d4a489c51ee8c19c849a69a702" kindref="member">csk_dma2d_ch_t</ref><sp/>ch,<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/>src,<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/>dst,<sp/>uint32_t<sp/>img_in_len);</highlight></codeline>
+<codeline lineno="268"><highlight class="normal"></highlight></codeline>
+<codeline lineno="269"><highlight class="normal">int32_t</highlight></codeline>
+<codeline lineno="270"><highlight class="normal"><ref refid="Driver__DMA2D_8h_1a27a459ca979c5aac1fb246a10a9158a3" kindref="member">DMA2D_Rotate_Config</ref>(<ref refid="Driver__DMA2D_8h_1aee6ce270ff417ea0229849df6aae98ea" kindref="member">csk_dma_2d_rotate_cfg_t</ref>*<sp/>res0,<sp/><ref refid="Driver__DMA2D_8h_1aee6ce270ff417ea0229849df6aae98ea" kindref="member">csk_dma_2d_rotate_cfg_t</ref>*<sp/>res1,<sp/><ref refid="Driver__DMA2D_8h_1a9248b5eafd05c7a267248545433737e0" kindref="member">CSK_DMA2D_SignalEvent_t</ref><sp/>cb_event_res0,<sp/><ref refid="Driver__DMA2D_8h_1a9248b5eafd05c7a267248545433737e0" kindref="member">CSK_DMA2D_SignalEvent_t</ref><sp/>cb_event_res1,<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/>workspace_res0,<sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/>workspace_res1);</highlight></codeline>
+<codeline lineno="271"><highlight class="normal"></highlight></codeline>
+<codeline lineno="272"><highlight class="normal">int32_t</highlight></codeline>
+<codeline lineno="273"><highlight class="normal"><ref refid="Driver__DMA2D_8h_1a051dc81a0a46b9d190fe684acd3a0249" kindref="member">DMA2D_Image_Rotate_Config_Extend</ref>(<ref refid="Driver__DMA2D_8h_1aee6ce270ff417ea0229849df6aae98ea" kindref="member">csk_dma_2d_rotate_cfg_t</ref><sp/>*res0,<sp/><ref refid="Driver__DMA2D_8h_1aee6ce270ff417ea0229849df6aae98ea" kindref="member">csk_dma_2d_rotate_cfg_t</ref><sp/>*res1);</highlight></codeline>
+<codeline lineno="274"><highlight class="normal"></highlight></codeline>
+<codeline lineno="275"><highlight class="normal">int32_t</highlight></codeline>
+<codeline lineno="276"><highlight class="normal"><ref refid="Driver__DMA2D_8h_1a0030f169220066fabc543dbc2ebc89a4" kindref="member">DMA2D_Start_Rotate</ref>(<ref refid="Driver__DMA2D_8h_1aee6ce270ff417ea0229849df6aae98ea" kindref="member">csk_dma_2d_rotate_cfg_t</ref><sp/>*res0,<sp/><ref refid="Driver__DMA2D_8h_1aee6ce270ff417ea0229849df6aae98ea" kindref="member">csk_dma_2d_rotate_cfg_t</ref><sp/>*res01,<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/>src0,<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*dst1,<sp/>uint32_t<sp/>img_in_len);</highlight></codeline>
+<codeline lineno="277"><highlight class="normal"></highlight></codeline>
+<codeline lineno="278"><highlight class="normal">int32_t</highlight></codeline>
+<codeline lineno="279"><highlight class="normal"><ref refid="Driver__DMA2D_8h_1a7e7deb7b8a4be95cbc7b26ac7aa24dd1" kindref="member">DMA2D_Stop</ref>(<ref refid="Driver__DMA2D_8h_1a7a3c93d4a489c51ee8c19c849a69a702" kindref="member">csk_dma2d_ch_t</ref><sp/>ch);</highlight></codeline>
+<codeline lineno="280"><highlight class="normal"></highlight></codeline>
+<codeline lineno="281"><highlight class="normal">int32_t</highlight></codeline>
+<codeline lineno="282"><highlight class="normal"><ref refid="Driver__DMA2D_8h_1a7741ee2999184a1dc3bc42f13dd9f00b" kindref="member">DMA2D_Start_PiPo</ref>(<ref refid="Driver__DMA2D_8h_1a7a3c93d4a489c51ee8c19c849a69a702" kindref="member">csk_dma2d_ch_t</ref><sp/>ch,<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/>src0,<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/>src1,<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/>dst0,<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/>dst1,<sp/>uint32_t<sp/>img_in_len,<sp/>uint32_t<sp/>img_out_len);</highlight></codeline>
+<codeline lineno="283"><highlight class="normal"></highlight></codeline>
+<codeline lineno="284"><highlight class="normal">int32_t</highlight></codeline>
+<codeline lineno="285"><highlight class="normal"><ref refid="Driver__DMA2D_8h_1adc2aa49401352df44e44e6e9c30cfc2e" kindref="member">DMA2D_Image_Config_Extend</ref>(<ref refid="Driver__DMA2D_8h_1a7a3c93d4a489c51ee8c19c849a69a702" kindref="member">csk_dma2d_ch_t</ref><sp/>ch,<sp/><ref refid="Driver__DMA2D_8h_1ac5549ce85c56352d5f25b3ae2fd3f69f" kindref="member">csk_dma_2d_image_cfg_t</ref>*<sp/>img_cfg);</highlight></codeline>
+<codeline lineno="286"><highlight class="normal"></highlight></codeline>
+<codeline lineno="287"><highlight class="normal">int32_t</highlight></codeline>
+<codeline lineno="288"><highlight class="normal"><ref refid="Driver__DMA2D_8h_1a51a8fb5b6a5cef13bf3373d3e9a18b8a" kindref="member">DMA2D_GetCnt</ref>(<ref refid="Driver__DMA2D_8h_1a7a3c93d4a489c51ee8c19c849a69a702" kindref="member">csk_dma2d_ch_t</ref><sp/>ch,<sp/>uint32_t<sp/>*sample_len);</highlight></codeline>
+<codeline lineno="289"><highlight class="normal"></highlight></codeline>
+<codeline lineno="290"><highlight class="normal"></highlight><highlight class="preprocessor">#endif<sp/></highlight><highlight class="comment">/*<sp/>ListenAI_INCLUDE_DRIVER_DMA2D_H_<sp/>*/</highlight><highlight class="preprocessor"></highlight></codeline>
+    </programlisting>
+    <location file="arcs-base/hal/chip/arcs/include/Driver_DMA2D.h"/>
+  </compounddef>
+</doxygen>

@@ -1,0 +1,5 @@
+var structNEW__DFE__REG__ARB__SAMPL__SEND__LEN__BITS =
+[
+    [ "REG_ARB_SAMPL_SEND_LENGTH", "structNEW__DFE__REG__ARB__SAMPL__SEND__LEN__BITS.html#a581b1bac3029e663fbe76e47d7f1029a", null ],
+    [ "RESV_16_31", "structNEW__DFE__REG__ARB__SAMPL__SEND__LEN__BITS.html#abfb5613fe5766a174a74090a36b51563", null ]
+];

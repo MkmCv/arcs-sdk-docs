@@ -1,0 +1,5 @@
+var structWIFI__MDMCFG__REG__RXCTRL10__BITS =
+[
+    [ "RESV_11_31", "structWIFI__MDMCFG__REG__RXCTRL10__BITS.html#a590d03e5c7d699dfb06d3bc869c38e54", null ],
+    [ "RXLATENCYMAX", "structWIFI__MDMCFG__REG__RXCTRL10__BITS.html#a06c79f2ea8b79e5c9f3208752c3c4e27", null ]
+];

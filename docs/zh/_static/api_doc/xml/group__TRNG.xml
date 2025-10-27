@@ -1,0 +1,252 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="group__TRNG" kind="group">
+    <compoundname>TRNG</compoundname>
+    <title>TRNG</title>
+    <innerclass refid="structTRNG__RESOURCES" prot="public">TRNG_RESOURCES</innerclass>
+    <innergroup refid="group__TRNG__Exported__Constants">TRNG Exported Constants</innergroup>
+    <innergroup refid="group__TRNG__Exported__Functions">TRNG Exported Functions</innergroup>
+    <innergroup refid="group__TRNG__Exported__Macro">TRNG Exported Macro</innergroup>
+    <innergroup refid="group__TRNG__Exported__Types">TRNG Exported Types</innergroup>
+    <sectiondef kind="typedef">
+      <memberdef kind="typedef" id="group__TRNG_1gad7cc664f3754239254229e72ebf95f17" prot="public" static="no">
+        <type>struct _TRNG_INFO</type>
+        <definition>typedef struct _TRNG_INFO TRNG_INFO</definition>
+        <argsstring></argsstring>
+        <name>TRNG_INFO</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/trng/trng.c" line="57" column="11"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="var">
+      <memberdef kind="variable" id="group__TRNG_1ga2ac8eef87cada561ec770d64f75bb9d3" prot="public" static="yes" mutable="no">
+        <type>const <ref refid="Driver__Common_8h_1a5bb0cc88f57371dda97b753ecd447a99" kindref="member">CSK_DRIVER_VERSION</ref></type>
+        <definition>const CSK_DRIVER_VERSION trng_driver_version</definition>
+        <argsstring></argsstring>
+        <name>trng_driver_version</name>
+        <initializer>= {
+        <ref refid="group__TRNG__Exported__Constants_1ga3effca31035d4d6b1953a574cb92b3cf" kindref="member">CSK_TRNG_API_VERSION</ref>,
+         <ref refid="Driver__Common_8h_1ad534cba282ac5abf1c7b51aa313cc971" kindref="member">CSK_DRIVER_VERSION_MAJOR_MINOR</ref>(1,1) 
+}</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/trng/trng.c" line="85" column="33" bodyfile="arcs-base/hal/chip/arcs/driver/trng/trng.c" bodystart="85" bodyend="88"/>
+      </memberdef>
+      <memberdef kind="variable" id="group__TRNG_1ga227f84b76845a72b12f6e5155cdd9072" prot="public" static="no" mutable="no">
+        <type><ref refid="group__TRNG_1gad7cc664f3754239254229e72ebf95f17" kindref="member">TRNG_INFO</ref></type>
+        <definition>TRNG_INFO info_trng</definition>
+        <argsstring></argsstring>
+        <name>info_trng</name>
+        <initializer>= {
+        0,
+        (void*)0,
+		{0},
+		(void*)0,
+}</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/trng/trng.c" line="90" column="11" bodyfile="arcs-base/hal/chip/arcs/driver/trng/trng.c" bodystart="90" bodyend="95"/>
+      </memberdef>
+      <memberdef kind="variable" id="group__TRNG_1gaa103cf5247f914cd598e090bfdf1ded0" prot="public" static="yes" mutable="no">
+        <type>const <ref refid="structTRNG__RESOURCES" kindref="compound">TRNG_RESOURCES</ref></type>
+        <definition>const TRNG_RESOURCES trng_resources</definition>
+        <argsstring></argsstring>
+        <name>trng_resources</name>
+        <initializer>= {
+		<ref refid="group__Peripheral__declaration_1ga71fcc6a12b88945f91f73210cc24b824" kindref="member">IP_TRNG</ref>,
+		<ref refid="arcs__ap__base_8h_1a7a2cd128a168ff01fac1bacae3b89c0b" kindref="member">IRQ_TRNG_VECTOR</ref>,
+		<ref refid="group__TRNG_1ga41a97ea4247b921d2b93388b7f5ec335" kindref="member">TRNG0_IRQ_Handler</ref>,
+        &amp;<ref refid="group__TRNG_1ga227f84b76845a72b12f6e5155cdd9072" kindref="member">info_trng</ref>,
+}</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/trng/trng.c" line="97" column="29" bodyfile="arcs-base/hal/chip/arcs/driver/trng/trng.c" bodystart="97" bodyend="102"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="func">
+      <memberdef kind="function" id="group__TRNG_1ga41a97ea4247b921d2b93388b7f5ec335" prot="public" static="yes" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>static void TRNG0_IRQ_Handler</definition>
+        <argsstring>(void)</argsstring>
+        <name>TRNG0_IRQ_Handler</name>
+        <param>
+          <type>void</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/trng/trng.c" line="118" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/trng/trng.c" bodystart="118" bodyend="121" declfile="arcs-base/hal/chip/arcs/driver/trng/trng.c" declline="81" declcolumn="13"/>
+      </memberdef>
+      <memberdef kind="function" id="group__TRNG_1gad4171904e992cc0866357e02120a2978" prot="public" static="yes" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>static void trng_irq_handler</definition>
+        <argsstring>(TRNG_RESOURCES *htrng)</argsstring>
+        <name>trng_irq_handler</name>
+        <param>
+          <type><ref refid="structTRNG__RESOURCES" kindref="compound">TRNG_RESOURCES</ref> *</type>
+          <declname>htrng</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/trng/trng.c" line="106" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/trng/trng.c" bodystart="106" bodyend="115"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="define">
+      <memberdef kind="define" id="group__TRNG_1ga7583c01353e0d24355ef6847b5043f5b" prot="public" static="no">
+        <name>TRNG_FLAG_INITIALIZED</name>
+        <initializer>(1U &lt;&lt; 0)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/trng/trng.c" line="36" column="9" bodyfile="arcs-base/hal/chip/arcs/driver/trng/trng.c" bodystart="36" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="group__TRNG_1gada55f2d08d16ae0d559ee3208dd036cb" prot="public" static="no">
+        <name>TRNG_FLAG_POWERED</name>
+        <initializer>(1U &lt;&lt; 1)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/trng/trng.c" line="37" column="9" bodyfile="arcs-base/hal/chip/arcs/driver/trng/trng.c" bodystart="37" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="group__TRNG_1gaef616505ebad41788dc5500cda37e8ad" prot="public" static="no">
+        <name>TRNG_FLAG_CONFIGURED</name>
+        <initializer>(1U &lt;&lt; 2)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/trng/trng.c" line="38" column="9" bodyfile="arcs-base/hal/chip/arcs/driver/trng/trng.c" bodystart="38" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="group__TRNG_1gab096346d09bf89c0462b29c6191f98df" prot="public" static="no">
+        <name>TRNG_REG_PROTECK_KEY</name>
+        <initializer>0xF5000000</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/trng/trng.c" line="41" column="9" bodyfile="arcs-base/hal/chip/arcs/driver/trng/trng.c" bodystart="41" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="group__TRNG_1gaf21fdee90547f5417541003fd76af5d1" prot="public" static="no">
+        <name>CSK_TRNG_CONIFG_REG_DELAYTIME_Pos</name>
+        <initializer>0</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/trng/trng.c" line="43" column="9" bodyfile="arcs-base/hal/chip/arcs/driver/trng/trng.c" bodystart="43" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="group__TRNG_1gaf849bb9e2b88a92c880bbc0413ded564" prot="public" static="no">
+        <name>CSK_TRNG_CONIFG_REG_HOTTIME_Pos</name>
+        <initializer>4</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/trng/trng.c" line="44" column="9" bodyfile="arcs-base/hal/chip/arcs/driver/trng/trng.c" bodystart="44" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="group__TRNG_1ga51acdad8cfb705d00f2abee7a696534b" prot="public" static="no">
+        <name>CSK_TRNG_CONIFG_REG_COLDTIME_Pos</name>
+        <initializer>8</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/trng/trng.c" line="45" column="9" bodyfile="arcs-base/hal/chip/arcs/driver/trng/trng.c" bodystart="45" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="group__TRNG_1ga514ad415fb6125ba296793df7d1a468a" prot="public" static="no">
+        <name>ENABLE</name>
+        <initializer>1</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/trng/trng.c" line="47" column="9" bodyfile="arcs-base/hal/chip/arcs/driver/trng/trng.c" bodystart="47" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="group__TRNG_1ga99496f7308834e8b220f7894efa0b6ab" prot="public" static="no">
+        <name>DISABLE</name>
+        <initializer>0</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/trng/trng.c" line="48" column="9" bodyfile="arcs-base/hal/chip/arcs/driver/trng/trng.c" bodystart="48" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="group__TRNG_1ga2c468ab89047ad05b85e5479555d9dd2" prot="public" static="no">
+        <name>CSK_TRNG_DRV_VERSION</name>
+        <initializer><ref refid="Driver__Common_8h_1ad534cba282ac5abf1c7b51aa313cc971" kindref="member">CSK_DRIVER_VERSION_MAJOR_MINOR</ref>(1,1)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/trng/trng.c" line="71" column="9" bodyfile="arcs-base/hal/chip/arcs/driver/trng/trng.c" bodystart="71" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="group__TRNG_1gaa3f0b96f34483997fa22a3a1fa8b7306" prot="public" static="no">
+        <name>CHECK_RESOURCES</name>
+        <param><defname>res</defname></param>
+        <initializer>        do{\
+        if(res != &amp;<ref refid="group__TRNG_1gaa103cf5247f914cd598e090bfdf1ded0" kindref="member">trng_resources</ref>){\
+            return <ref refid="Driver__Common_8h_1aaaff51db58d7cbb1fe57868710a2560f" kindref="member">CSK_DRIVER_ERROR_PARAMETER</ref>;\
+        }\
+}while(0)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/trng/trng.c" line="73" column="9" bodyfile="arcs-base/hal/chip/arcs/driver/trng/trng.c" bodystart="73" bodyend="77"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>TRNG HAL module driver. </para>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+  </compounddef>
+</doxygen>

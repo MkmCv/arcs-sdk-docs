@@ -1,0 +1,233 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="group__KEYSENSE__Exported__Functions__Group1" kind="group">
+    <compoundname>KEYSENSE_Exported_Functions_Group1</compoundname>
+    <title>Initialization and de-initialization functions</title>
+    <sectiondef kind="func">
+      <memberdef kind="function" id="group__KEYSENSE__Exported__Functions__Group1_1ga771a419206021989c4b3efc5370a338b" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void *</type>
+        <definition>void * KEYSENSE0</definition>
+        <argsstring>(void)</argsstring>
+        <name>KEYSENSE0</name>
+        <param>
+          <type>void</type>
+        </param>
+        <briefdescription>
+<para>Get keysense resource structure. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>This function returns a pointer to the keysense resource structure.</para>
+<para><simplesect kind="note"><para>This function is typically used to retrieve the necessary resources for keysense operations.</para>
+</simplesect>
+<parameterlist kind="retval"><parameteritem>
+<parameternamelist>
+<parametername>void*</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pointer to keysense resource structure. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/keysense/keysense.c" line="167" column="6" bodyfile="arcs-base/hal/chip/arcs/driver/keysense/keysense.c" bodystart="167" bodyend="169" declfile="arcs-base/hal/chip/arcs/include/Driver_KEYSENSE.h" declline="127" declcolumn="6"/>
+      </memberdef>
+      <memberdef kind="function" id="group__KEYSENSE__Exported__Functions__Group1_1ga47f628d46cd4bdfd87368147d7af8c71" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void *</type>
+        <definition>void * KEYSENSE1</definition>
+        <argsstring>(void)</argsstring>
+        <name>KEYSENSE1</name>
+        <param>
+          <type>void</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/keysense/keysense.c" line="171" column="6" bodyfile="arcs-base/hal/chip/arcs/driver/keysense/keysense.c" bodystart="171" bodyend="173" declfile="arcs-base/hal/chip/arcs/include/Driver_KEYSENSE.h" declline="128" declcolumn="6"/>
+      </memberdef>
+      <memberdef kind="function" id="group__KEYSENSE__Exported__Functions__Group1_1ga085a3cb39afd531b2000b0dd8dae7498" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t HAL_KEYSENSE_Initialize</definition>
+        <argsstring>(void *res)</argsstring>
+        <name>HAL_KEYSENSE_Initialize</name>
+        <param>
+          <type>void *</type>
+          <declname>res</declname>
+        </param>
+        <briefdescription>
+<para>Initialize the keysense hardware. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>This function initializes the keysense hardware with the provided resources. It sets up the internal registers, enables the keysense IRQ and configures the necessary hardware parameters.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>res</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pointer to keysense resources.</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="note"><para>Ensure that the resources provided are valid and compatible with the keysense hardware.</para>
+</simplesect>
+<parameterlist kind="retval"><parameteritem>
+<parameternamelist>
+<parametername>int32_t</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Returns CSK_DRIVER_OK if successful, error code otherwise. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/keysense/keysense.c" line="204" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/keysense/keysense.c" bodystart="204" bodyend="222" declfile="arcs-base/hal/chip/arcs/include/Driver_KEYSENSE.h" declline="130" declcolumn="9"/>
+      </memberdef>
+      <memberdef kind="function" id="group__KEYSENSE__Exported__Functions__Group1_1ga43c31469695400a2db388cfb272e503d" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t HAL_KEYSENSE_Uninitialize</definition>
+        <argsstring>(void *res)</argsstring>
+        <name>HAL_KEYSENSE_Uninitialize</name>
+        <param>
+          <type>void *</type>
+          <declname>res</declname>
+        </param>
+        <briefdescription>
+<para>Uninitialize the keysense hardware. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>This function uninitializes the keysense hardware, disables the IRQ and clears any hardware configurations.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>res</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pointer to keysense resources.</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="note"><para>This function should be called to safely turn off or reset the keysense hardware.</para>
+</simplesect>
+<parameterlist kind="retval"><parameteritem>
+<parameternamelist>
+<parametername>int32_t</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Returns CSK_DRIVER_OK if successful, error code otherwise. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/keysense/keysense.c" line="238" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/keysense/keysense.c" bodystart="238" bodyend="250" declfile="arcs-base/hal/chip/arcs/include/Driver_KEYSENSE.h" declline="131" declcolumn="9"/>
+      </memberdef>
+      <memberdef kind="function" id="group__KEYSENSE__Exported__Functions__Group1_1ga8aa4ca1ddb98c2824d9fcc7f348300dc" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t HAL_KEYSENSE_Control</definition>
+        <argsstring>(void *res, uint32_t control)</argsstring>
+        <name>HAL_KEYSENSE_Control</name>
+        <param>
+          <type>void *</type>
+          <declname>res</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>control</declname>
+        </param>
+        <briefdescription>
+<para>Control keysense hardware settings. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>This function configures the keysense hardware based on the specified control parameters. It sets the ADC trigger threshold and the wakeup count threshold.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>res</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pointer to keysense resources. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>control</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Control flags combined using bitwise OR. These flags determine the settings to be applied to the keysense hardware.<itemizedlist>
+<listitem><para>CSK_KEYSENSE_ADC_TRIGGER_THD_Msk: Mask for ADC trigger threshold.</para>
+</listitem><listitem><para>CSK_KEYSENSE_ADC_TRIGGER_THD_Pos: Position for ADC trigger threshold.</para>
+</listitem><listitem><para>CSK_KEYSENSE_WAKEUP_CNT_THD_Msk: Mask for wakeup count threshold.</para>
+</listitem><listitem><para>CSK_KEYSENSE_WAKEUP_CNT_THD_Pos: Position for wakeup count threshold.</para>
+</listitem></itemizedlist>
+</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="note"><para>The keysense hardware must be powered on (KEYSENSE_FLAG_POWERED flag set) before calling this function.</para>
+</simplesect>
+<parameterlist kind="retval"><parameteritem>
+<parameternamelist>
+<parametername>int32_t</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Returns CSK_DRIVER_OK if successful, error code otherwise. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/keysense/keysense.c" line="273" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/keysense/keysense.c" bodystart="273" bodyend="291" declfile="arcs-base/hal/chip/arcs/include/Driver_KEYSENSE.h" declline="132" declcolumn="9"/>
+      </memberdef>
+      <memberdef kind="function" id="group__KEYSENSE__Exported__Functions__Group1_1ga27ef32fcd7f03bedbfb4e4f295713c22" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="Driver__Common_8h_1a5bb0cc88f57371dda97b753ecd447a99" kindref="member">CSK_DRIVER_VERSION</ref></type>
+        <definition>CSK_DRIVER_VERSION KEYSENSE_GetVersion</definition>
+        <argsstring>(void)</argsstring>
+        <name>KEYSENSE_GetVersion</name>
+        <param>
+          <type>void</type>
+        </param>
+        <briefdescription>
+<para>Get the keysense driver version. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>This function returns the version of the keysense driver.</para>
+<para><simplesect kind="note"><para>The returned version can be used to verify compatibility or diagnose issues with the keysense driver.</para>
+</simplesect>
+<parameterlist kind="retval"><parameteritem>
+<parameternamelist>
+<parametername>CSK_DRIVER_VERSION</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Version of the keysense driver. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/keysense/keysense.c" line="185" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/keysense/keysense.c" bodystart="185" bodyend="187"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>Initialization and de-initialization functions. </para>
+    </briefdescription>
+    <detaileddescription>
+<para><verbatim> ===============================================================================
+              ##### Initialization and de-initialization functions #####
+ ===============================================================================
+    [..]
+                KEYSENSE initialize functions</verbatim> </para>
+    </detaileddescription>
+  </compounddef>
+</doxygen>

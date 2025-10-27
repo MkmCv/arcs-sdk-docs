@@ -1,0 +1,22 @@
+var structCMN__BUSCFG__REG__BBPLL__FORCE__BITS =
+[
+    [ "BBPLL_ADDABUF_EN_FORCE", "structCMN__BUSCFG__REG__BBPLL__FORCE__BITS.html#a2862c799a4b84ede53c52b67f0ca05e4", null ],
+    [ "BBPLL_CP_EN_FORCE", "structCMN__BUSCFG__REG__BBPLL__FORCE__BITS.html#ad1452ed942d6d3756138ba1ce7a54706", null ],
+    [ "BBPLL_FBDIV_EN_FORCE", "structCMN__BUSCFG__REG__BBPLL__FORCE__BITS.html#ac95fb18c56c3ae0452c6975feee97780", null ],
+    [ "BBPLL_LDO_EN_FORCE", "structCMN__BUSCFG__REG__BBPLL__FORCE__BITS.html#a05bb02dd1c2b5ec7b0ff0663b162725f", null ],
+    [ "BBPLL_LDO_FC_EN_FORCE", "structCMN__BUSCFG__REG__BBPLL__FORCE__BITS.html#aecfc51d8c7cea73e3320118c9e1c5e12", null ],
+    [ "BBPLL_PFD_EN_FORCE", "structCMN__BUSCFG__REG__BBPLL__FORCE__BITS.html#ad1cdccf7e311c1ce5e8e1d7e2f3719c6", null ],
+    [ "BBPLL_VCO_EN_FORCE", "structCMN__BUSCFG__REG__BBPLL__FORCE__BITS.html#af7dd6eb6ae1f7a881d03f2a25e95790c", null ],
+    [ "BBPLL_VCO_LDO_EN_FORCE", "structCMN__BUSCFG__REG__BBPLL__FORCE__BITS.html#a7c01bb3510f7f2c5ef798cc19547c7aa", null ],
+    [ "BBPLL_VCO_LDO_FC_EN_FORCE", "structCMN__BUSCFG__REG__BBPLL__FORCE__BITS.html#a31bd717b638511ceb310c301d7fea37c", null ],
+    [ "REG_BBPLL_ADDABUF_EN", "structCMN__BUSCFG__REG__BBPLL__FORCE__BITS.html#a4d03e3b1a0fb0019c4a4fa43e95fd7ce", null ],
+    [ "REG_BBPLL_CP_EN", "structCMN__BUSCFG__REG__BBPLL__FORCE__BITS.html#a821311498708a63859b4728ddad8836c", null ],
+    [ "REG_BBPLL_FBDIV_EN", "structCMN__BUSCFG__REG__BBPLL__FORCE__BITS.html#a9b5ead04ac73588ea80f9fb5b7cfc75e", null ],
+    [ "REG_BBPLL_LDO_EN", "structCMN__BUSCFG__REG__BBPLL__FORCE__BITS.html#a62d03973339730bac9281939c7e603e9", null ],
+    [ "REG_BBPLL_LDO_FC_EN", "structCMN__BUSCFG__REG__BBPLL__FORCE__BITS.html#acd513a0901143ccfc3104f9955bac921", null ],
+    [ "REG_BBPLL_PFD_EN", "structCMN__BUSCFG__REG__BBPLL__FORCE__BITS.html#a43854367bc07bc3806986041f7cc99f1", null ],
+    [ "REG_BBPLL_VCO_EN", "structCMN__BUSCFG__REG__BBPLL__FORCE__BITS.html#ac7afb47c2a7f2526e6007363e41f8211", null ],
+    [ "REG_BBPLL_VCO_LDO_EN", "structCMN__BUSCFG__REG__BBPLL__FORCE__BITS.html#ab576b878bc176a48413538f9b98819dd", null ],
+    [ "REG_BBPLL_VCO_LDO_FC_EN", "structCMN__BUSCFG__REG__BBPLL__FORCE__BITS.html#a8ae8effa12a8344666a28c2562addf7a", null ],
+    [ "RESV_18_31", "structCMN__BUSCFG__REG__BBPLL__FORCE__BITS.html#a920f4b1accd6c5296d33ec81fa3503d8", null ]
+];

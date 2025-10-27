@@ -1,0 +1,6 @@
+var structWIFI__RIU__REG__RWNXFEFIQEST1__BITS =
+[
+    [ "FIQESTNITE", "structWIFI__RIU__REG__RWNXFEFIQEST1__BITS.html#a312781a1311c0ee1afb5eba02a6d750e", null ],
+    [ "FIQESTSTEP", "structWIFI__RIU__REG__RWNXFEFIQEST1__BITS.html#aedeb058218d0c305bb1ac7133fab9d62", null ],
+    [ "RESV_20_31", "structWIFI__RIU__REG__RWNXFEFIQEST1__BITS.html#a2d14abd12e56822a66afa9a63897e215", null ]
+];

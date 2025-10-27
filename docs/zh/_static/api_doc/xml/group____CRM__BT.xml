@@ -1,0 +1,66 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="group____CRM__BT" kind="group">
+    <compoundname>_CRM_BT</compoundname>
+    <title>BT_CLK_FUNC</title>
+    <sectiondef kind="func">
+      <memberdef kind="function" id="group____CRM__BT_1ga059a3ae70531d571e1ca399f02514f56" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>uint32_t</type>
+        <definition>static uint32_t HAL_CRM_BtClkIsEnabled</definition>
+        <argsstring>()</argsstring>
+        <name>HAL_CRM_BtClkIsEnabled</name>
+        <briefdescription>
+<para>Checks if the BT clock is enabled. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>This inline static function determines whether the clock for the BT module is currently enabled. It typically checks a specific bit in a control register and returns the status. This function can be used to verify the clock state of BT before performing operations that require the clock to be active.</para>
+<para><simplesect kind="return"><para>uint32_t Returns 1 if the BT clock is enabled, and 0 if it is disabled.</para>
+</simplesect>
+<simplesect kind="note"><para>Since this is an inline function, it is expanded at the point of each call, which can lead to increased code size if used frequently. However, inlining often results in faster execution, as the overhead of a function call is eliminated.</para>
+</simplesect>
+<simplesect kind="warning"><para>This function should be used with the understanding that the state of the clock could change immediately after the function call, especially in multi-threaded or interrupt-driven environments. Additional synchronization mechanisms may be needed in such cases. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/ClockManager.h" line="3332" column="24" bodyfile="arcs-base/hal/chip/arcs/include/ClockManager.h" bodystart="3332" bodyend="3334"/>
+      </memberdef>
+      <memberdef kind="function" id="group____CRM__BT_1ga272fc056b2580d415464163d9abf6b2e" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>uint32_t</type>
+        <definition>uint32_t CRM_GetBtFreq</definition>
+        <argsstring>()</argsstring>
+        <name>CRM_GetBtFreq</name>
+        <briefdescription>
+<para>Retrieves the current operating frequency of BT. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>This function returns the frequency (in Hz) at which the BT is currently operating. The frequency is calculated based on the current configuration of the system&apos;s clock sources and the BT clock divider settings.</para>
+<para><simplesect kind="return"><para>uint32_t The operating frequency of BT in Hertz. If the frequency cannot be determined, or if BT is not properly configured, the function may return 0.</para>
+</simplesect>
+<simplesect kind="note"><para>The returned frequency value is dependent on the current state of the system&apos;s clock configuration and the BT divider settings. Changes in these parameters can affect the BT frequency.</para>
+</simplesect>
+<simplesect kind="warning"><para>Ensure that BT and its clock sources are properly configured before calling this function. Calling this function without proper initialization may lead to undefined behavior or incorrect frequency values.</para>
+</simplesect>
+Retrieves the current operating frequency of BT.</para>
+<para>This function returns the frequency (in Hz) at which Bt is currently operating. The frequency is determined by the current configuration of the system&apos;s clock sources and the Bt clock divider settings. This value is important for setting up Bt communication parameters.</para>
+<para><simplesect kind="return"><para>uint32_t The operating frequency of Bt in Hertz. If the frequency cannot be determined or if Bt is not properly configured, the function may return 0.</para>
+</simplesect>
+<simplesect kind="note"><para>The returned frequency value is dependent on the current state of the system&apos;s clock configuration. Changes to the clock setup may affect the Bt frequency.</para>
+</simplesect>
+<simplesect kind="warning"><para>This function can call anywhere which get the Bt clock frequency. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/ClockManager.h" line="3353" column="10" bodyfile="arcs-base/hal/chip/arcs/driver/cmu/ClockManager.c" bodystart="1846" bodyend="1855" declfile="arcs-base/hal/chip/arcs/include/ClockManager.h" declline="3353" declcolumn="10"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>BT clock control function which can enable, disable or get status from corresponding device, set ip clock source, set ip clock divider, or get ip clock configuration, help you calculate the ip divider parameter when having ip reference clock and desire clock. </para>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+  </compounddef>
+</doxygen>

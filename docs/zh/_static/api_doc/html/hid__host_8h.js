@@ -1,0 +1,27 @@
+var hid__host_8h =
+[
+    [ "hidh_close", "group__ClassDriver__HID.html#ga7110dba6dd4e9a49435d0a9fa17d2aeb", null ],
+    [ "hidh_init", "group__ClassDriver__HID.html#ga8613f691fb2432217df3a2bbb246811b", null ],
+    [ "hidh_open_subtask", "group__ClassDriver__HID.html#gae6b360226c8016bf5cf3dc66b25fc613", null ],
+    [ "hidh_set_config", "group__ClassDriver__HID.html#ga863f18453b95ee8031189c8439a67198", null ],
+    [ "hidh_xfer_cb", "group__ClassDriver__HID.html#gaf61e2d4615666dc6fb6b72a31968e093", null ],
+    [ "tuh_hid_generic_get_report", "group__Generic__Host.html#ga4c1e5beabd9a931d3e8670507f50b362", null ],
+    [ "tuh_hid_generic_get_status", "group__Generic__Host.html#ga940fcbde42612dcbeda6b8589ce8e18a", null ],
+    [ "tuh_hid_generic_is_mounted", "group__Generic__Host.html#gaec412ebaf9c4daf3f1b6400d792e416f", null ],
+    [ "tuh_hid_generic_isr", "group__Generic__Host.html#ga8828d6d16e2b7af5c254b95ea15ce759", null ],
+    [ "tuh_hid_generic_set_report", "group__Generic__Host.html#gaa4e41e700ddb70fc9a5f9036b44ac72b", null ],
+    [ "tuh_hid_generic_set_status", "group__Generic__Host.html#ga8f9bbce1c89897cdbcb10a06c1b909d3", null ],
+    [ "tuh_hid_keyboard_get_report", "group__Keyboard__Host.html#ga5b4e99881894c8038618a9f779a3ad52", null ],
+    [ "tuh_hid_keyboard_is_busy", "group__Keyboard__Host.html#ga3d98b1effaa8f898b068644fa857050c", null ],
+    [ "tuh_hid_keyboard_is_mounted", "group__Keyboard__Host.html#gaccce581a219b4aa8f66f16fbdd62a9dc", null ],
+    [ "tuh_hid_keyboard_isr", "group__Keyboard__Host.html#ga70671e5209f7d8086048c57e2ff2a3ac", null ],
+    [ "tuh_hid_keyboard_mounted_cb", "group__Keyboard__Host.html#gab2a18ce6bc9c294753866d3b34fd6b7c", null ],
+    [ "tuh_hid_keyboard_unmounted_cb", "group__Keyboard__Host.html#gaf0cd196f262c04a6de324aefc4100d1e", null ],
+    [ "tuh_hid_mouse_get_report", "group__Mouse__Host.html#ga976c91da6652c3dab75d188de3eb3c8a", null ],
+    [ "tuh_hid_mouse_is_busy", "group__Mouse__Host.html#gaf6261cf36ceea298f38a6639ee99475a", null ],
+    [ "tuh_hid_mouse_is_mounted", "group__Mouse__Host.html#ga2c1726f9a59504608f4f047763727749", null ],
+    [ "tuh_hid_mouse_isr", "group__Mouse__Host.html#ga932cc401dec8170ee58a0ba773f12099", null ],
+    [ "tuh_hid_mouse_mounted_cb", "group__Mouse__Host.html#ga4e48f6db3c3f9e25f5b03a79e76d8556", null ],
+    [ "tuh_hid_mouse_unmounted_cb", "group__Mouse__Host.html#ga23a035532887bb6ce0728c0a98b7c648", null ],
+    [ "hid_keycode_to_ascii_tbl", "group__Keyboard__Host.html#gabe8bdde624ccb78a6eed65c7e8542f34", null ]
+];

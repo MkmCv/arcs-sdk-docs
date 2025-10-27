@@ -1,0 +1,4 @@
+var structWIFI__MAC__REG__ABSTIMERREG__BITS =
+[
+    [ "ABSTIMERVALUE", "structWIFI__MAC__REG__ABSTIMERREG__BITS.html#a2925c8963f3c8c9bd26b537e076fc223", null ]
+];

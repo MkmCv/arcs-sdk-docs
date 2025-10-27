@@ -1,0 +1,536 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="Driver__Blender_8h" kind="file" language="C++">
+    <compoundname>Driver_Blender.h</compoundname>
+    <includes refid="Driver__Common_8h" local="yes">Driver_Common.h</includes>
+    <includedby refid="blender_8h" local="yes">arcs-base/hal/chip/arcs/driver/blender/blender.h</includedby>
+    <incdepgraph>
+      <node id="1">
+        <label>arcs-base/hal/chip/arcs/include/Driver_Blender.h</label>
+        <link refid="Driver__Blender_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>Driver_Common.h</label>
+        <link refid="Driver__Common_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+      </node>
+      <node id="5">
+        <label>stdbool.h</label>
+      </node>
+      <node id="3">
+        <label>stddef.h</label>
+      </node>
+      <node id="4">
+        <label>stdint.h</label>
+      </node>
+    </incdepgraph>
+    <invincdepgraph>
+      <node id="3">
+        <label>arcs-base/hal/chip/arcs/driver/blender/blender.c</label>
+        <link refid="blender_8c"/>
+      </node>
+      <node id="2">
+        <label>arcs-base/hal/chip/arcs/driver/blender/blender.h</label>
+        <link refid="blender_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="1">
+        <label>arcs-base/hal/chip/arcs/include/Driver_Blender.h</label>
+        <link refid="Driver__Blender_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+    </invincdepgraph>
+    <innerclass refid="structBlender__InitTypeDef" prot="public">Blender_InitTypeDef</innerclass>
+    <sectiondef kind="define">
+      <memberdef kind="define" id="Driver__Blender_8h_1aef998ea64754aab0b297159c52c5558a" prot="public" static="no">
+        <name>CSK_BLENDER_API_VERSION</name>
+        <initializer><ref refid="Driver__Common_8h_1ad534cba282ac5abf1c7b51aa313cc971" kindref="member">CSK_DRIVER_VERSION_MAJOR_MINOR</ref>(1,0)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>API version </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_Blender.h" line="6" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_Blender.h" bodystart="6" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="enum">
+      <memberdef kind="enum" id="Driver__Blender_8h_1a30bcb70231cd6ac638ed80d4b7ac04d7" prot="public" static="no" strong="no">
+        <type></type>
+        <name>Blender_emMode</name>
+        <enumvalue id="Driver__Blender_8h_1a30bcb70231cd6ac638ed80d4b7ac04d7a16a5020d5b717eb4f2c5cc864a66d0c3" prot="public">
+          <name>BLENDER_MODE_FILL</name>
+          <initializer>= 0x00U</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+<para>fill mode(alpha_mode !=0 &amp;&amp; fore_color_mode invalid) the force is come from color_reg <linebreak/>
+ </para>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="Driver__Blender_8h_1a30bcb70231cd6ac638ed80d4b7ac04d7a52b7ba2337fa457eb84c877f5ecf6411" prot="public">
+          <name>BLENDER_MODE_MAP</name>
+          <initializer>= 0x01U</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+<para>map mode </para>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="Driver__Blender_8h_1a30bcb70231cd6ac638ed80d4b7ac04d7a211bc228d05cb9ae19c01b85b5697356" prot="public">
+          <name>BLENDER_MODE_BUTT</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_Blender.h" line="24" column="1" bodyfile="arcs-base/hal/chip/arcs/include/Driver_Blender.h" bodystart="25" bodyend="29"/>
+      </memberdef>
+      <memberdef kind="enum" id="Driver__Blender_8h_1a5eeebf2374e345019589550a2de64b58" prot="public" static="no" strong="no">
+        <type></type>
+        <name>Blender_emAlphaMode</name>
+        <enumvalue id="Driver__Blender_8h_1a5eeebf2374e345019589550a2de64b58a2d89e831f531bf36d4418556adcab374" prot="public">
+          <name>BLENDER_ALPHA_MODE_0</name>
+          <initializer>= 0x00U</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+<para>ALPHA_MODE=0 : alpha = (A * ALPHA_REG) &gt;&gt; 8 <linebreak/>
+ </para>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="Driver__Blender_8h_1a5eeebf2374e345019589550a2de64b58a77e160a12bc383d7a219d2c02c1d3f4f" prot="public">
+          <name>BLENDER_ALPHA_MODE_1</name>
+          <initializer>= 0x01U</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+<para>ALPHA_MODE=1 : alpha = (mask_buf * ALPHA_REG) &gt;&gt; 8 </para>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="Driver__Blender_8h_1a5eeebf2374e345019589550a2de64b58a045c8d1db1f89812ed44aa5db7f56bd2" prot="public">
+          <name>BLENDER_ALPHA_MODE_2</name>
+          <initializer>= 0x02U</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+<para>ALPHA_MODE=2 : alpha = ALPHA_REG </para>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="Driver__Blender_8h_1a5eeebf2374e345019589550a2de64b58af0ec2262e02b6efe5cbe55b362558166" prot="public">
+          <name>BLENDER_ALPHA_MODE_BUTT</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_Blender.h" line="31" column="1" bodyfile="arcs-base/hal/chip/arcs/include/Driver_Blender.h" bodystart="32" bodyend="37"/>
+      </memberdef>
+      <memberdef kind="enum" id="Driver__Blender_8h_1ab15ad8fad34323456160567855704b0d" prot="public" static="no" strong="no">
+        <type></type>
+        <name>Blender_emBackFormat</name>
+        <enumvalue id="Driver__Blender_8h_1ab15ad8fad34323456160567855704b0dadf9f970debb34b5af85569011822c9a4" prot="public">
+          <name>BLENDER_BACK_FORMAT_RGB565</name>
+          <initializer>= 0x00U</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="Driver__Blender_8h_1ab15ad8fad34323456160567855704b0da6b34178de574f694295a3a83171affe6" prot="public">
+          <name>BLENDER_BACK_FORMAT_RGB888</name>
+          <initializer>= 0x01U</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="Driver__Blender_8h_1ab15ad8fad34323456160567855704b0da3c592bc281470aaca38be86002dd35c4" prot="public">
+          <name>BLENDER_BACK_FORMAT_ARGB8888</name>
+          <initializer>= 0x02U</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="Driver__Blender_8h_1ab15ad8fad34323456160567855704b0da4e2027b0b9d59ce2636d3a6d4b3909ab" prot="public">
+          <name>BLENDER_BACK_FORMAT_BUTT</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_Blender.h" line="39" column="1" bodyfile="arcs-base/hal/chip/arcs/include/Driver_Blender.h" bodystart="40" bodyend="45"/>
+      </memberdef>
+      <memberdef kind="enum" id="Driver__Blender_8h_1acf2b3b62fc6466b9ecf0d40fd74bf8fb" prot="public" static="no" strong="no">
+        <type></type>
+        <name>Blender_emForeFormat</name>
+        <enumvalue id="Driver__Blender_8h_1acf2b3b62fc6466b9ecf0d40fd74bf8fba0810338016151385ca3c68acf0bcdf57" prot="public">
+          <name>BLENDER_FORE_FORMAT_ARGB8888</name>
+          <initializer>= 0x00U</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="Driver__Blender_8h_1acf2b3b62fc6466b9ecf0d40fd74bf8fba5e347fe5b82fbb389b814d4daa4989f0" prot="public">
+          <name>BLENDER_FORE_FORMAT_RGB888</name>
+          <initializer>= 0x01U</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="Driver__Blender_8h_1acf2b3b62fc6466b9ecf0d40fd74bf8fbaf80dafcb19d1aa6043fd99e381a5bfd9" prot="public">
+          <name>BLENDER_FORE_FORMAT_RGB565</name>
+          <initializer>= 0x02U</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="Driver__Blender_8h_1acf2b3b62fc6466b9ecf0d40fd74bf8fba485f5fb2b1d68ef64014a371b000c6ef" prot="public">
+          <name>BLENDER_FORE_FORMAT_ARGB1555</name>
+          <initializer>= 0x03U</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="Driver__Blender_8h_1acf2b3b62fc6466b9ecf0d40fd74bf8fba3028468c0ec131e05a56950fe02b6319" prot="public">
+          <name>BLENDER_FORE_FORMAT_ARGB4444</name>
+          <initializer>= 0x04U</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="Driver__Blender_8h_1acf2b3b62fc6466b9ecf0d40fd74bf8fba3230199b588b16e3bfc872b7bfbd4ab1" prot="public">
+          <name>BLENDER_FORE_FORMAT_L8</name>
+          <initializer>= 0x05U</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="Driver__Blender_8h_1acf2b3b62fc6466b9ecf0d40fd74bf8fbaf64ef423f5cc012a6b666c622380c252" prot="public">
+          <name>BLENDER_FORE_FORMAT_BUTT</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_Blender.h" line="47" column="1" bodyfile="arcs-base/hal/chip/arcs/include/Driver_Blender.h" bodystart="48" bodyend="56"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="func">
+      <memberdef kind="function" id="Driver__Blender_8h_1ac87c56c97e8912e7ae9b52a39e956228" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="Driver__Common_8h_1a5bb0cc88f57371dda97b753ecd447a99" kindref="member">CSK_DRIVER_VERSION</ref></type>
+        <definition>CSK_DRIVER_VERSION Blender_GetVersion</definition>
+        <argsstring>(void)</argsstring>
+        <name>Blender_GetVersion</name>
+        <param>
+          <type>void</type>
+        </param>
+        <briefdescription>
+<para>Return Blender driver version. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="return"><para>CSK_DRIVER_VERSION </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_Blender.h" line="80" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/blender/blender.c" bodystart="170" bodyend="173" declfile="arcs-base/hal/chip/arcs/include/Driver_Blender.h" declline="80" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__Blender_8h_1aa5d6f573feef554ef4749348e8467afe" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t Blender_Initialize</definition>
+        <argsstring>(void *pBlenderDev, Blender_InitTypeDef *pCfg)</argsstring>
+        <name>Blender_Initialize</name>
+        <param>
+          <type>void *</type>
+          <declname>pBlenderDev</declname>
+        </param>
+        <param>
+          <type><ref refid="structBlender__InitTypeDef" kindref="compound">Blender_InitTypeDef</ref> *</type>
+          <declname>pCfg</declname>
+        </param>
+        <briefdescription>
+<para>Initialize the Blender (Digital Video Processor) device. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>pBlenderDev</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>A pointer to the Blender device structure. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>pCfg</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The configuration structure for the Blender device. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>int32_t Returns CSK_DRIVER_OK if initialization is successful, otherwise returns an error code. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_Blender.h" line="90" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/blender/blender.c" bodystart="194" bodyend="259" declfile="arcs-base/hal/chip/arcs/include/Driver_Blender.h" declline="90" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__Blender_8h_1a095c11ea60609e84719139386671dd9b" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t Blender_Uninitialize</definition>
+        <argsstring>(void *pBlenderDev)</argsstring>
+        <name>Blender_Uninitialize</name>
+        <param>
+          <type>void *</type>
+          <declname>pBlenderDev</declname>
+        </param>
+        <briefdescription>
+<para>Uninitializes the Blender device. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>This function uninitializes the Blender device by performing a reset and disabling the VI.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>pBlenderDev</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>A pointer to the Blender device structure. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>CSK_DRIVER_OK if the operation is successful, otherwise returns an error code. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_Blender.h" line="101" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/blender/blender.c" bodystart="270" bodyend="288" declfile="arcs-base/hal/chip/arcs/include/Driver_Blender.h" declline="101" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__Blender_8h_1a8067c9a2ed955fd9acd0fb9973bb6019" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t Blender_Start</definition>
+        <argsstring>(void *pBlenderDev)</argsstring>
+        <name>Blender_Start</name>
+        <param>
+          <type>void *</type>
+          <declname>pBlenderDev</declname>
+        </param>
+        <briefdescription>
+<para>Start the Blender to capture video frames. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>pBlenderDev</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>A pointer to the Blender device structure. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>int32_t Returns CSK_DRIVER_OK if successful, otherwise returns an error code. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_Blender.h" line="110" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/blender/blender.c" bodystart="297" bodyend="312" declfile="arcs-base/hal/chip/arcs/include/Driver_Blender.h" declline="110" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__Blender_8h_1aed58931279ef8e5e67d932e38e59559c" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t Blender_Stop</definition>
+        <argsstring>(void *pBlenderDev)</argsstring>
+        <name>Blender_Stop</name>
+        <param>
+          <type>void *</type>
+          <declname>pBlenderDev</declname>
+        </param>
+        <briefdescription>
+<para>Stops the Blender and releases its resources. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>pBlenderDev</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>A pointer to the Blender device structure. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>int32_t Returns CSK_DRIVER_OK if successful, otherwise returns an error code. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_Blender.h" line="119" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/blender/blender.c" bodystart="321" bodyend="335" declfile="arcs-base/hal/chip/arcs/include/Driver_Blender.h" declline="119" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__Blender_8h_1a239e84bf69b8e1f86441eb1649ff0f16" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void *</type>
+        <definition>void * Blender0</definition>
+        <argsstring>(void)</argsstring>
+        <name>Blender0</name>
+        <param>
+          <type>void</type>
+        </param>
+        <briefdescription>
+<para>Return Blender instance. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="return"><para>Instance of Blender </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_Blender.h" line="127" column="6" bodyfile="arcs-base/hal/chip/arcs/driver/blender/blender.c" bodystart="181" bodyend="184" declfile="arcs-base/hal/chip/arcs/include/Driver_Blender.h" declline="127" declcolumn="6"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="preprocessor">#ifndef<sp/>__INCLUDE_DRIVER_BLENDER_H</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="2"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>__INCLUDE_DRIVER_BLENDER_H</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="3"><highlight class="normal"></highlight></codeline>
+<codeline lineno="4"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="Driver__Common_8h" kindref="compound">Driver_Common.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="5"><highlight class="normal"></highlight></codeline>
+<codeline lineno="6" refid="Driver__Blender_8h_1aef998ea64754aab0b297159c52c5558a" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_BLENDER_API_VERSION<sp/>CSK_DRIVER_VERSION_MAJOR_MINOR(1,0)<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="9"><highlight class="normal"></highlight><highlight class="comment">/*</highlight></codeline>
+<codeline lineno="10"><highlight class="comment">|<sp/>blender_mode<sp/>|<sp/>alpha_mode<sp/>|<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>parameter<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>|</highlight></codeline>
+<codeline lineno="11"><highlight class="comment">|<sp/>------------<sp/>|<sp/>----------<sp/>|<sp/>----------------------------<sp/>|</highlight></codeline>
+<codeline lineno="12"><highlight class="comment">|<sp/>0<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>|<sp/>0<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>|<sp/>error<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>|</highlight></codeline>
+<codeline lineno="13"><highlight class="comment">|<sp/>0<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>|<sp/>1<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>|<sp/>back<sp/>+<sp/>color<sp/>+<sp/>mask<sp/>+<sp/>alpha<sp/><sp/>|</highlight></codeline>
+<codeline lineno="14"><highlight class="comment">|<sp/>0<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>|<sp/>2<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>|<sp/>back<sp/>+<sp/>color<sp/>+<sp/>alpha<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>|</highlight></codeline>
+<codeline lineno="15"><highlight class="comment">|<sp/>1<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>|<sp/>0<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>|<sp/>back<sp/>+<sp/>fore<sp/>+<sp/>fore_A<sp/>+<sp/>alpha<sp/>|</highlight></codeline>
+<codeline lineno="16"><highlight class="comment">|<sp/>1<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>|<sp/>1<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>|<sp/>back<sp/>+<sp/>fore<sp/>+<sp/>mask<sp/>+<sp/>alpha<sp/><sp/><sp/>|</highlight></codeline>
+<codeline lineno="17"><highlight class="comment">|<sp/>1<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>|<sp/>2<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>|<sp/>back<sp/>+<sp/>fore<sp/>+<sp/>alpha<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>|</highlight></codeline>
+<codeline lineno="18"><highlight class="comment"></highlight></codeline>
+<codeline lineno="19"><highlight class="comment">back/fore/mask<sp/>is<sp/>come<sp/>from<sp/>mem</highlight></codeline>
+<codeline lineno="20"><highlight class="comment">color/alpha<sp/>is<sp/>come<sp/>from<sp/>register</highlight></codeline>
+<codeline lineno="21"><highlight class="comment">fore_A<sp/>is<sp/>come<sp/>from<sp/>ARGB8888/ARGB1555/ARGB4444</highlight></codeline>
+<codeline lineno="22"><highlight class="comment">*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="23"><highlight class="normal"></highlight></codeline>
+<codeline lineno="24" refid="Driver__Blender_8h_1a30bcb70231cd6ac638ed80d4b7ac04d7" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">enum</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="25"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="26" refid="Driver__Blender_8h_1a30bcb70231cd6ac638ed80d4b7ac04d7a16a5020d5b717eb4f2c5cc864a66d0c3" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__Blender_8h_1a30bcb70231cd6ac638ed80d4b7ac04d7a16a5020d5b717eb4f2c5cc864a66d0c3" kindref="member">BLENDER_MODE_FILL</ref><sp/><sp/><sp/><sp/><sp/><sp/><sp/>=<sp/>0x00U,<sp/><sp/></highlight></codeline>
+<codeline lineno="27" refid="Driver__Blender_8h_1a30bcb70231cd6ac638ed80d4b7ac04d7a52b7ba2337fa457eb84c877f5ecf6411" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__Blender_8h_1a30bcb70231cd6ac638ed80d4b7ac04d7a52b7ba2337fa457eb84c877f5ecf6411" kindref="member">BLENDER_MODE_MAP</ref><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>=<sp/>0x01U,<sp/><sp/></highlight></codeline>
+<codeline lineno="28"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__Blender_8h_1a30bcb70231cd6ac638ed80d4b7ac04d7a211bc228d05cb9ae19c01b85b5697356" kindref="member">BLENDER_MODE_BUTT</ref></highlight></codeline>
+<codeline lineno="29" refid="Driver__Blender_8h_1a30bcb70231cd6ac638ed80d4b7ac04d7a211bc228d05cb9ae19c01b85b5697356" refkind="member"><highlight class="normal">}<ref refid="Driver__Blender_8h_1a30bcb70231cd6ac638ed80d4b7ac04d7" kindref="member">Blender_emMode</ref>;</highlight></codeline>
+<codeline lineno="30"><highlight class="normal"></highlight></codeline>
+<codeline lineno="31" refid="Driver__Blender_8h_1a5eeebf2374e345019589550a2de64b58" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">enum</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="32"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="33" refid="Driver__Blender_8h_1a5eeebf2374e345019589550a2de64b58a2d89e831f531bf36d4418556adcab374" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__Blender_8h_1a5eeebf2374e345019589550a2de64b58a2d89e831f531bf36d4418556adcab374" kindref="member">BLENDER_ALPHA_MODE_0</ref><sp/><sp/><sp/><sp/>=<sp/>0x00U,<sp/><sp/></highlight></codeline>
+<codeline lineno="34" refid="Driver__Blender_8h_1a5eeebf2374e345019589550a2de64b58a77e160a12bc383d7a219d2c02c1d3f4f" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__Blender_8h_1a5eeebf2374e345019589550a2de64b58a77e160a12bc383d7a219d2c02c1d3f4f" kindref="member">BLENDER_ALPHA_MODE_1</ref><sp/><sp/><sp/><sp/>=<sp/>0x01U,<sp/><sp/></highlight></codeline>
+<codeline lineno="35" refid="Driver__Blender_8h_1a5eeebf2374e345019589550a2de64b58a045c8d1db1f89812ed44aa5db7f56bd2" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__Blender_8h_1a5eeebf2374e345019589550a2de64b58a045c8d1db1f89812ed44aa5db7f56bd2" kindref="member">BLENDER_ALPHA_MODE_2</ref><sp/><sp/><sp/><sp/>=<sp/>0x02U,<sp/><sp/></highlight></codeline>
+<codeline lineno="36"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__Blender_8h_1a5eeebf2374e345019589550a2de64b58af0ec2262e02b6efe5cbe55b362558166" kindref="member">BLENDER_ALPHA_MODE_BUTT</ref></highlight></codeline>
+<codeline lineno="37" refid="Driver__Blender_8h_1a5eeebf2374e345019589550a2de64b58af0ec2262e02b6efe5cbe55b362558166" refkind="member"><highlight class="normal">}<ref refid="Driver__Blender_8h_1a5eeebf2374e345019589550a2de64b58" kindref="member">Blender_emAlphaMode</ref>;</highlight></codeline>
+<codeline lineno="38"><highlight class="normal"></highlight></codeline>
+<codeline lineno="39" refid="Driver__Blender_8h_1ab15ad8fad34323456160567855704b0d" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">enum</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="40"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="41" refid="Driver__Blender_8h_1ab15ad8fad34323456160567855704b0dadf9f970debb34b5af85569011822c9a4" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__Blender_8h_1ab15ad8fad34323456160567855704b0dadf9f970debb34b5af85569011822c9a4" kindref="member">BLENDER_BACK_FORMAT_RGB565</ref><sp/><sp/><sp/><sp/>=<sp/>0x00U,</highlight></codeline>
+<codeline lineno="42" refid="Driver__Blender_8h_1ab15ad8fad34323456160567855704b0da6b34178de574f694295a3a83171affe6" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__Blender_8h_1ab15ad8fad34323456160567855704b0da6b34178de574f694295a3a83171affe6" kindref="member">BLENDER_BACK_FORMAT_RGB888</ref><sp/><sp/><sp/><sp/>=<sp/>0x01U,</highlight></codeline>
+<codeline lineno="43" refid="Driver__Blender_8h_1ab15ad8fad34323456160567855704b0da3c592bc281470aaca38be86002dd35c4" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__Blender_8h_1ab15ad8fad34323456160567855704b0da3c592bc281470aaca38be86002dd35c4" kindref="member">BLENDER_BACK_FORMAT_ARGB8888</ref><sp/><sp/>=<sp/>0x02U,</highlight></codeline>
+<codeline lineno="44"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__Blender_8h_1ab15ad8fad34323456160567855704b0da4e2027b0b9d59ce2636d3a6d4b3909ab" kindref="member">BLENDER_BACK_FORMAT_BUTT</ref></highlight></codeline>
+<codeline lineno="45" refid="Driver__Blender_8h_1ab15ad8fad34323456160567855704b0da4e2027b0b9d59ce2636d3a6d4b3909ab" refkind="member"><highlight class="normal">}<ref refid="Driver__Blender_8h_1ab15ad8fad34323456160567855704b0d" kindref="member">Blender_emBackFormat</ref>;</highlight></codeline>
+<codeline lineno="46"><highlight class="normal"></highlight></codeline>
+<codeline lineno="47" refid="Driver__Blender_8h_1acf2b3b62fc6466b9ecf0d40fd74bf8fb" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">enum</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="48"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="49" refid="Driver__Blender_8h_1acf2b3b62fc6466b9ecf0d40fd74bf8fba0810338016151385ca3c68acf0bcdf57" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__Blender_8h_1acf2b3b62fc6466b9ecf0d40fd74bf8fba0810338016151385ca3c68acf0bcdf57" kindref="member">BLENDER_FORE_FORMAT_ARGB8888</ref><sp/><sp/>=<sp/>0x00U,</highlight></codeline>
+<codeline lineno="50" refid="Driver__Blender_8h_1acf2b3b62fc6466b9ecf0d40fd74bf8fba5e347fe5b82fbb389b814d4daa4989f0" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__Blender_8h_1acf2b3b62fc6466b9ecf0d40fd74bf8fba5e347fe5b82fbb389b814d4daa4989f0" kindref="member">BLENDER_FORE_FORMAT_RGB888</ref><sp/><sp/><sp/><sp/>=<sp/>0x01U,</highlight></codeline>
+<codeline lineno="51" refid="Driver__Blender_8h_1acf2b3b62fc6466b9ecf0d40fd74bf8fbaf80dafcb19d1aa6043fd99e381a5bfd9" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__Blender_8h_1acf2b3b62fc6466b9ecf0d40fd74bf8fbaf80dafcb19d1aa6043fd99e381a5bfd9" kindref="member">BLENDER_FORE_FORMAT_RGB565</ref><sp/><sp/><sp/><sp/>=<sp/>0x02U,</highlight></codeline>
+<codeline lineno="52" refid="Driver__Blender_8h_1acf2b3b62fc6466b9ecf0d40fd74bf8fba485f5fb2b1d68ef64014a371b000c6ef" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__Blender_8h_1acf2b3b62fc6466b9ecf0d40fd74bf8fba485f5fb2b1d68ef64014a371b000c6ef" kindref="member">BLENDER_FORE_FORMAT_ARGB1555</ref><sp/><sp/>=<sp/>0x03U,</highlight></codeline>
+<codeline lineno="53" refid="Driver__Blender_8h_1acf2b3b62fc6466b9ecf0d40fd74bf8fba3028468c0ec131e05a56950fe02b6319" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__Blender_8h_1acf2b3b62fc6466b9ecf0d40fd74bf8fba3028468c0ec131e05a56950fe02b6319" kindref="member">BLENDER_FORE_FORMAT_ARGB4444</ref><sp/><sp/>=<sp/>0x04U,</highlight></codeline>
+<codeline lineno="54" refid="Driver__Blender_8h_1acf2b3b62fc6466b9ecf0d40fd74bf8fba3230199b588b16e3bfc872b7bfbd4ab1" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__Blender_8h_1acf2b3b62fc6466b9ecf0d40fd74bf8fba3230199b588b16e3bfc872b7bfbd4ab1" kindref="member">BLENDER_FORE_FORMAT_L8</ref><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>=<sp/>0x05U,</highlight></codeline>
+<codeline lineno="55"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__Blender_8h_1acf2b3b62fc6466b9ecf0d40fd74bf8fbaf64ef423f5cc012a6b666c622380c252" kindref="member">BLENDER_FORE_FORMAT_BUTT</ref></highlight></codeline>
+<codeline lineno="56" refid="Driver__Blender_8h_1acf2b3b62fc6466b9ecf0d40fd74bf8fbaf64ef423f5cc012a6b666c622380c252" refkind="member"><highlight class="normal">}<ref refid="Driver__Blender_8h_1acf2b3b62fc6466b9ecf0d40fd74bf8fb" kindref="member">Blender_emForeFormat</ref>;</highlight></codeline>
+<codeline lineno="57"><highlight class="normal"></highlight></codeline>
+<codeline lineno="58" refid="structBlender__InitTypeDef" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">struct</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="59"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="60" refid="structBlender__InitTypeDef_1ab6f670d0bb0b3080492731afb6c417c1" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__Blender_8h_1a30bcb70231cd6ac638ed80d4b7ac04d7" kindref="member">Blender_emMode</ref><sp/><sp/><ref refid="structBlender__InitTypeDef_1ab6f670d0bb0b3080492731afb6c417c1" kindref="member">blender_mode</ref>;</highlight></codeline>
+<codeline lineno="61" refid="structBlender__InitTypeDef_1a557ddffa6c96dbf4545d75e9f74e37a0" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__Blender_8h_1a5eeebf2374e345019589550a2de64b58" kindref="member">Blender_emAlphaMode</ref><sp/><sp/><ref refid="structBlender__InitTypeDef_1a557ddffa6c96dbf4545d75e9f74e37a0" kindref="member">alpha_mode</ref>;</highlight></codeline>
+<codeline lineno="62" refid="structBlender__InitTypeDef_1a33f014757a34ffa03063dd20beecf77d" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__Blender_8h_1ab15ad8fad34323456160567855704b0d" kindref="member">Blender_emBackFormat</ref><sp/><ref refid="structBlender__InitTypeDef_1a33f014757a34ffa03063dd20beecf77d" kindref="member">back_format</ref>;</highlight></codeline>
+<codeline lineno="63" refid="structBlender__InitTypeDef_1a5f4933b6f44989b351efd2d2ffc99d96" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__Blender_8h_1acf2b3b62fc6466b9ecf0d40fd74bf8fb" kindref="member">Blender_emForeFormat</ref><sp/><ref refid="structBlender__InitTypeDef_1a5f4933b6f44989b351efd2d2ffc99d96" kindref="member">fore_format</ref>;</highlight></codeline>
+<codeline lineno="64" refid="structBlender__InitTypeDef_1a0a38350e656d3d2737efed1bee67abaf" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint16_t<sp/><ref refid="structBlender__InitTypeDef_1a0a38350e656d3d2737efed1bee67abaf" kindref="member">img_width</ref>;</highlight></codeline>
+<codeline lineno="65" refid="structBlender__InitTypeDef_1a2de52baec60a9b32f1dd1aaf5811c647" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint16_t<sp/><ref refid="structBlender__InitTypeDef_1a2de52baec60a9b32f1dd1aaf5811c647" kindref="member">img_height</ref>;</highlight></codeline>
+<codeline lineno="66" refid="structBlender__InitTypeDef_1a5476ded88bf9a4468de1c157f35ba7d2" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/><ref refid="structBlender__InitTypeDef_1a5476ded88bf9a4468de1c157f35ba7d2" kindref="member">color</ref>;<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Blue:bit[23:16]<sp/><sp/>Green:bit[15:8]<sp/><sp/>Red:bit[7:0]</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="67" refid="structBlender__InitTypeDef_1af169e8912bb38fba955d84bc09bca528" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint8_t<sp/><ref refid="structBlender__InitTypeDef_1af169e8912bb38fba955d84bc09bca528" kindref="member">alpha</ref>;</highlight></codeline>
+<codeline lineno="68" refid="structBlender__InitTypeDef_1a69f8f5af7f8991bc64248313a29e00b1" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint8_t<sp/><ref refid="structBlender__InitTypeDef_1a69f8f5af7f8991bc64248313a29e00b1" kindref="member">burst_thd</ref>;<sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>word</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="69"><highlight class="normal">}<ref refid="structBlender__InitTypeDef" kindref="compound">Blender_InitTypeDef</ref>;</highlight></codeline>
+<codeline lineno="70"><highlight class="normal"></highlight></codeline>
+<codeline lineno="71"><highlight class="normal"></highlight></codeline>
+<codeline lineno="72"><highlight class="normal"></highlight></codeline>
+<codeline lineno="73"><highlight class="normal"></highlight><highlight class="comment">//------------------------------------------------------------------------------------------</highlight></codeline>
+<codeline lineno="79"><highlight class="normal"><ref refid="Driver__Common_8h_1a5bb0cc88f57371dda97b753ecd447a99" kindref="member">CSK_DRIVER_VERSION</ref></highlight></codeline>
+<codeline lineno="80"><highlight class="normal"><ref refid="Driver__Blender_8h_1ac87c56c97e8912e7ae9b52a39e956228" kindref="member">Blender_GetVersion</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="81"><highlight class="normal"></highlight></codeline>
+<codeline lineno="89"><highlight class="normal">int32_t</highlight></codeline>
+<codeline lineno="90"><highlight class="normal"><ref refid="Driver__Blender_8h_1aa5d6f573feef554ef4749348e8467afe" kindref="member">Blender_Initialize</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*pBlenderDev,<sp/><ref refid="structBlender__InitTypeDef" kindref="compound">Blender_InitTypeDef</ref><sp/>*pCfg);</highlight></codeline>
+<codeline lineno="91"><highlight class="normal"></highlight></codeline>
+<codeline lineno="100"><highlight class="normal">int32_t</highlight></codeline>
+<codeline lineno="101"><highlight class="normal"><ref refid="Driver__Blender_8h_1a095c11ea60609e84719139386671dd9b" kindref="member">Blender_Uninitialize</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*pBlenderDev);</highlight></codeline>
+<codeline lineno="102"><highlight class="normal"></highlight></codeline>
+<codeline lineno="109"><highlight class="normal">int32_t</highlight></codeline>
+<codeline lineno="110"><highlight class="normal"><ref refid="Driver__Blender_8h_1a8067c9a2ed955fd9acd0fb9973bb6019" kindref="member">Blender_Start</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*pBlenderDev);</highlight></codeline>
+<codeline lineno="111"><highlight class="normal"></highlight></codeline>
+<codeline lineno="118"><highlight class="normal">int32_t</highlight></codeline>
+<codeline lineno="119"><highlight class="normal"><ref refid="Driver__Blender_8h_1aed58931279ef8e5e67d932e38e59559c" kindref="member">Blender_Stop</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*pBlenderDev);</highlight></codeline>
+<codeline lineno="120"><highlight class="normal"></highlight></codeline>
+<codeline lineno="121"><highlight class="normal"></highlight></codeline>
+<codeline lineno="127"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/><ref refid="Driver__Blender_8h_1a239e84bf69b8e1f86441eb1649ff0f16" kindref="member">Blender0</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="128"><highlight class="normal"></highlight></codeline>
+<codeline lineno="129"><highlight class="normal"></highlight></codeline>
+<codeline lineno="130"><highlight class="normal"></highlight><highlight class="preprocessor">#endif<sp/></highlight><highlight class="comment">/*<sp/>__DRIVER_BLENDER_H<sp/>*/</highlight><highlight class="preprocessor"></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="131"><highlight class="normal"></highlight></codeline>
+<codeline lineno="132"><highlight class="normal"></highlight></codeline>
+    </programlisting>
+    <location file="arcs-base/hal/chip/arcs/include/Driver_Blender.h"/>
+  </compounddef>
+</doxygen>

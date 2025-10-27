@@ -1,0 +1,4 @@
+var structEFUSE__CTRL__REG__AUTO__LOAD__117__BITS =
+[
+    [ "AUTO_LOAD_WORD", "structEFUSE__CTRL__REG__AUTO__LOAD__117__BITS.html#a228d543a26f502f024e6f5178584d081", null ]
+];

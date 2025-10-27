@@ -1,0 +1,149 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="structwlif__tx__desc__tag__partial" kind="struct" language="C++" prot="public">
+    <compoundname>wlif_tx_desc_tag_partial</compoundname>
+    <includes refid="wlif_8h" local="no">wlif.h</includes>
+    <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structwlif__tx__desc__tag__partial_1ac4be3e74425aa73ad2bea339aa5ff576" prot="public" static="no" mutable="no">
+        <type>struct <ref refid="structls__list__hdr" kindref="compound">ls_list_hdr</ref></type>
+        <definition>struct ls_list_hdr wlif_tx_desc_tag_partial::hdr</definition>
+        <argsstring></argsstring>
+        <name>hdr</name>
+        <qualifiedname>wlif_tx_desc_tag_partial::hdr</qualifiedname>
+        <briefdescription>
+<para>Chained list element. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/wlif.h" line="377" column="22" bodyfile="arcs-base/hal/chip/arcs/include/net/wlif.h" bodystart="377" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structwlif__tx__desc__tag__partial_1a09f6a35cfcf8878e667f72884e343c7b" prot="public" static="no" mutable="no">
+        <type>struct <ref refid="structwlif__tx__ctrl__tag" kindref="compound">wlif_tx_ctrl_tag</ref></type>
+        <definition>struct wlif_tx_ctrl_tag wlif_tx_desc_tag_partial::ctrl</definition>
+        <argsstring></argsstring>
+        <name>ctrl</name>
+        <qualifiedname>wlif_tx_desc_tag_partial::ctrl</qualifiedname>
+        <briefdescription>
+<para>FHOST TX control information. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/wlif.h" line="379" column="27" bodyfile="arcs-base/hal/chip/arcs/include/net/wlif.h" bodystart="379" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>Structure mapped into the TX buffer for internal handling. </para>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <collaborationgraph>
+      <node id="2">
+        <label>ls_list_hdr</label>
+        <link refid="structls__list__hdr"/>
+        <childnode refid="2" relation="usage">
+          <edgelabel>next</edgelabel>
+        </childnode>
+      </node>
+      <node id="14">
+        <label>phy_channel_info</label>
+        <link refid="structphy__channel__info"/>
+      </node>
+      <node id="6">
+        <label>rx_info</label>
+        <link refid="structrx__info"/>
+        <childnode refid="7" relation="usage">
+          <edgelabel>vect</edgelabel>
+        </childnode>
+        <childnode refid="14" relation="usage">
+          <edgelabel>phy_info</edgelabel>
+        </childnode>
+      </node>
+      <node id="12">
+        <label>rx_vect_1_he</label>
+        <link refid="structrx__vect__1__he"/>
+      </node>
+      <node id="10">
+        <label>rx_vect_1_ht</label>
+        <link refid="structrx__vect__1__ht"/>
+      </node>
+      <node id="9">
+        <label>rx_vect_1_leg</label>
+        <link refid="structrx__vect__1__leg"/>
+      </node>
+      <node id="11">
+        <label>rx_vect_1_vht</label>
+        <link refid="structrx__vect__1__vht"/>
+      </node>
+      <node id="7">
+        <label>rx_vector</label>
+        <link refid="structrx__vector"/>
+        <childnode refid="8" relation="usage">
+          <edgelabel>rx_vec_1</edgelabel>
+        </childnode>
+        <childnode refid="13" relation="usage">
+          <edgelabel>rx_vec_2</edgelabel>
+        </childnode>
+      </node>
+      <node id="8">
+        <label>rx_vector_1</label>
+        <link refid="structrx__vector__1"/>
+        <childnode refid="9" relation="usage">
+          <edgelabel>leg</edgelabel>
+        </childnode>
+        <childnode refid="10" relation="usage">
+          <edgelabel>ht</edgelabel>
+        </childnode>
+        <childnode refid="11" relation="usage">
+          <edgelabel>vht</edgelabel>
+        </childnode>
+        <childnode refid="12" relation="usage">
+          <edgelabel>he</edgelabel>
+        </childnode>
+      </node>
+      <node id="13">
+        <label>rx_vector_2</label>
+        <link refid="structrx__vector__2"/>
+      </node>
+      <node id="5">
+        <label>tx_info</label>
+        <link refid="structtx__info"/>
+      </node>
+      <node id="4">
+        <label>wlif_rx_buf_tag</label>
+        <link refid="structwlif__rx__buf__tag"/>
+        <childnode refid="5" relation="usage">
+          <edgelabel>info_tx</edgelabel>
+        </childnode>
+        <childnode refid="6" relation="usage">
+          <edgelabel>info</edgelabel>
+        </childnode>
+      </node>
+      <node id="3">
+        <label>wlif_tx_ctrl_tag</label>
+        <link refid="structwlif__tx__ctrl__tag"/>
+        <childnode refid="4" relation="usage">
+          <edgelabel>buf_rx</edgelabel>
+        </childnode>
+      </node>
+      <node id="1">
+        <label>wlif_tx_desc_tag_partial</label>
+        <link refid="structwlif__tx__desc__tag__partial"/>
+        <childnode refid="2" relation="usage">
+          <edgelabel>hdr</edgelabel>
+        </childnode>
+        <childnode refid="3" relation="usage">
+          <edgelabel>ctrl</edgelabel>
+        </childnode>
+      </node>
+    </collaborationgraph>
+    <location file="arcs-base/hal/chip/arcs/include/net/wlif.h" line="374" column="1" bodyfile="arcs-base/hal/chip/arcs/include/net/wlif.h" bodystart="375" bodyend="381"/>
+    <listofallmembers>
+      <member refid="structwlif__tx__desc__tag__partial_1a09f6a35cfcf8878e667f72884e343c7b" prot="public" virt="non-virtual"><scope>wlif_tx_desc_tag_partial</scope><name>ctrl</name></member>
+      <member refid="structwlif__tx__desc__tag__partial_1ac4be3e74425aa73ad2bea339aa5ff576" prot="public" virt="non-virtual"><scope>wlif_tx_desc_tag_partial</scope><name>hdr</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

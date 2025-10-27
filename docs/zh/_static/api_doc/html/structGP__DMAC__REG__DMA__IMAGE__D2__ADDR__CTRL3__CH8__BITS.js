@@ -1,0 +1,7 @@
+var structGP__DMAC__REG__DMA__IMAGE__D2__ADDR__CTRL3__CH8__BITS =
+[
+    [ "CFG_D2_ADDR_BLK_NUM0_CH8", "structGP__DMAC__REG__DMA__IMAGE__D2__ADDR__CTRL3__CH8__BITS.html#a61929519d42252105c863f07468b748b", null ],
+    [ "CFG_D2_ADDR_BLK_NUM_CH8", "structGP__DMAC__REG__DMA__IMAGE__D2__ADDR__CTRL3__CH8__BITS.html#aa7a4162c1a0599bb52be1ae27a343010", null ],
+    [ "RESV_13_15", "structGP__DMAC__REG__DMA__IMAGE__D2__ADDR__CTRL3__CH8__BITS.html#aee9d69502e1c8a60f236cfab6cbb5b8e", null ],
+    [ "RESV_29_31", "structGP__DMAC__REG__DMA__IMAGE__D2__ADDR__CTRL3__CH8__BITS.html#abf21e836e9ba342b2f0c4b5115eb321d", null ]
+];

@@ -1,0 +1,114 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="group__Group__Compiler" kind="group">
+    <compoundname>Group_Compiler</compoundname>
+    <title>Compiler</title>
+    <sectiondef kind="define">
+      <memberdef kind="define" id="group__Group__Compiler_1gae206f3b323ea0bbdb81448fd891539d6" prot="public" static="no">
+        <name>TU_STRING</name>
+        <param><defname>x</defname></param>
+        <initializer>#x</initializer>
+        <briefdescription>
+<para>stringify without expand </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/common/tusb_compiler.h" line="35" column="9" bodyfile="arcs-base/hal/chip/arcs/driver/usb_subsys/common/tusb_compiler.h" bodystart="35" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="group__Group__Compiler_1gae7656c88099713fef0cc4fd87c5a6f3b" prot="public" static="no">
+        <name>TU_XSTRING</name>
+        <param><defname>x</defname></param>
+        <initializer><ref refid="group__Group__Compiler_1gae206f3b323ea0bbdb81448fd891539d6" kindref="member">TU_STRING</ref>(x)</initializer>
+        <briefdescription>
+<para>expand then stringify </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/common/tusb_compiler.h" line="36" column="9" bodyfile="arcs-base/hal/chip/arcs/driver/usb_subsys/common/tusb_compiler.h" bodystart="36" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="group__Group__Compiler_1gab6dde09a54171b6f9b3835c1754b2903" prot="public" static="no">
+        <name>TU_STRCAT</name>
+        <param><defname>a</defname></param>
+        <param><defname>b</defname></param>
+        <initializer>a##b</initializer>
+        <briefdescription>
+<para>concat without expand </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/common/tusb_compiler.h" line="37" column="9" bodyfile="arcs-base/hal/chip/arcs/driver/usb_subsys/common/tusb_compiler.h" bodystart="37" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="group__Group__Compiler_1ga8e09a063adf8a17d2785597bc99cb06a" prot="public" static="no">
+        <name>TU_XSTRCAT</name>
+        <param><defname>a</defname></param>
+        <param><defname>b</defname></param>
+        <initializer><ref refid="group__Group__Compiler_1gab6dde09a54171b6f9b3835c1754b2903" kindref="member">TU_STRCAT</ref>(a, b)</initializer>
+        <briefdescription>
+<para>expand then concat </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/common/tusb_compiler.h" line="38" column="9" bodyfile="arcs-base/hal/chip/arcs/driver/usb_subsys/common/tusb_compiler.h" bodystart="38" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="group__Group__Compiler_1ga7b34368ad790a9dfabbd736396fbe66c" prot="public" static="no">
+        <name>TU_VERIFY_STATIC</name>
+        <param><defname>const_expr</defname></param>
+        <param><defname>_mess</defname></param>
+        <initializer>enum { <ref refid="group__Group__Compiler_1ga8e09a063adf8a17d2785597bc99cb06a" kindref="member">TU_XSTRCAT</ref>(_verify_static_, _TU_COUNTER_) = 1/(!!(const_expr)) }</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/common/tusb_compiler.h" line="52" column="12" bodyfile="arcs-base/hal/chip/arcs/driver/usb_subsys/common/tusb_compiler.h" bodystart="52" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="group__Group__Compiler_1ga3742ad278cfc84b15099a2643efc1eb1" prot="public" static="no">
+        <name>TU_RESERVED</name>
+        <initializer><ref refid="group__Group__Compiler_1ga8e09a063adf8a17d2785597bc99cb06a" kindref="member">TU_XSTRCAT</ref>(<ref refid="client_2disk__mem_8h_1aa43c4c21b173ada1b6b7568956f0d650" kindref="member">reserved</ref>, _TU_COUNTER_)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/common/tusb_compiler.h" line="56" column="9" bodyfile="arcs-base/hal/chip/arcs/driver/usb_subsys/common/tusb_compiler.h" bodystart="56" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="group__Group__Compiler_1gac51c6f6b3c99fccdc20831f697f9aca1" prot="public" static="no">
+        <name>TU_LITTLE_ENDIAN</name>
+        <initializer>(0x12u)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/common/tusb_compiler.h" line="58" column="9" bodyfile="arcs-base/hal/chip/arcs/driver/usb_subsys/common/tusb_compiler.h" bodystart="58" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="group__Group__Compiler_1ga5688d6732267c467d4d211d246897107" prot="public" static="no">
+        <name>TU_BIG_ENDIAN</name>
+        <initializer>(0x21u)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/common/tusb_compiler.h" line="59" column="9" bodyfile="arcs-base/hal/chip/arcs/driver/usb_subsys/common/tusb_compiler.h" bodystart="59" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>Group_Compiler brief. </para>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+  </compounddef>
+</doxygen>

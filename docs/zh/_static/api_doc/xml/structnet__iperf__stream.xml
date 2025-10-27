@@ -1,0 +1,273 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="structnet__iperf__stream" kind="struct" language="C++" prot="public">
+    <compoundname>net_iperf_stream</compoundname>
+    <includes refid="net__iperf_8h" local="no">net_iperf.h</includes>
+    <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structnet__iperf__stream_1ac8642ea1940fcae95368ec0dbc5850a1" prot="public" static="no" mutable="no">
+        <type>uint32_t</type>
+        <definition>uint32_t net_iperf_stream::id</definition>
+        <argsstring></argsstring>
+        <name>id</name>
+        <qualifiedname>net_iperf_stream::id</qualifiedname>
+        <briefdescription>
+<para>Ping thread ID. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_iperf.h" line="180" column="14" bodyfile="arcs-base/hal/chip/arcs/include/net/net_iperf.h" bodystart="180" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structnet__iperf__stream_1a3a3dddd6e69fbc6349e727f77486eb6c" prot="public" static="no" mutable="no">
+        <type>bool</type>
+        <definition>bool net_iperf_stream::active</definition>
+        <argsstring></argsstring>
+        <name>active</name>
+        <qualifiedname>net_iperf_stream::active</qualifiedname>
+        <briefdescription>
+<para>State of ping thread (true for active, false for inactive) </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_iperf.h" line="182" column="10" bodyfile="arcs-base/hal/chip/arcs/include/net/net_iperf.h" bodystart="182" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structnet__iperf__stream_1a8a1975b080dd899a58e359a5511df81a" prot="public" static="no" mutable="no">
+        <type>bool</type>
+        <definition>bool net_iperf_stream::connected</definition>
+        <argsstring></argsstring>
+        <name>connected</name>
+        <qualifiedname>net_iperf_stream::connected</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_iperf.h" line="183" column="10" bodyfile="arcs-base/hal/chip/arcs/include/net/net_iperf.h" bodystart="183" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structnet__iperf__stream_1a57b310e2ee9de489d7eb2b7992aebb9c" prot="public" static="no" mutable="no">
+        <type>struct <ref refid="structnet__iperf__settings" kindref="compound">net_iperf_settings</ref></type>
+        <definition>struct net_iperf_settings net_iperf_stream::iperf_settings</definition>
+        <argsstring></argsstring>
+        <name>iperf_settings</name>
+        <qualifiedname>net_iperf_stream::iperf_settings</qualifiedname>
+        <briefdescription>
+<para>Iperf settings. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_iperf.h" line="185" column="29" bodyfile="arcs-base/hal/chip/arcs/include/net/net_iperf.h" bodystart="185" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structnet__iperf__stream_1a834da97eaeb10542458656fce9f403ad" prot="public" static="no" mutable="no">
+        <type>rtos_task_handle</type>
+        <definition>rtos_task_handle net_iperf_stream::iperf_handle</definition>
+        <argsstring></argsstring>
+        <name>iperf_handle</name>
+        <qualifiedname>net_iperf_stream::iperf_handle</qualifiedname>
+        <briefdescription>
+<para>Handle of iperf send task. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_iperf.h" line="187" column="22" bodyfile="arcs-base/hal/chip/arcs/include/net/net_iperf.h" bodystart="187" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structnet__iperf__stream_1a19ecac8796613b5ea035dfcb7d84377f" prot="public" static="no" mutable="no">
+        <type>rtos_semaphore</type>
+        <definition>rtos_semaphore net_iperf_stream::iperf_task_semaphore</definition>
+        <argsstring></argsstring>
+        <name>iperf_task_semaphore</name>
+        <qualifiedname>net_iperf_stream::iperf_task_semaphore</qualifiedname>
+        <briefdescription>
+<para>Iperf semaphore used to wake up the iperf thread to close the task. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_iperf.h" line="189" column="20" bodyfile="arcs-base/hal/chip/arcs/include/net/net_iperf.h" bodystart="189" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structnet__iperf__stream_1a8452dd6a9d7a86107de985dbab302fd0" prot="public" static="no" mutable="no">
+        <type>rtos_semaphore</type>
+        <definition>rtos_semaphore net_iperf_stream::send_buf_semaphore</definition>
+        <argsstring></argsstring>
+        <name>send_buf_semaphore</name>
+        <qualifiedname>net_iperf_stream::send_buf_semaphore</qualifiedname>
+        <briefdescription>
+<para>Semaphore used to protect Iperf buffer pool. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_iperf.h" line="191" column="20" bodyfile="arcs-base/hal/chip/arcs/include/net/net_iperf.h" bodystart="191" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structnet__iperf__stream_1af143bb4ca4fa7b887deba05059b3e3c7" prot="public" static="no" mutable="no">
+        <type>rtos_semaphore</type>
+        <definition>rtos_semaphore net_iperf_stream::to_semaphore</definition>
+        <argsstring></argsstring>
+        <name>to_semaphore</name>
+        <qualifiedname>net_iperf_stream::to_semaphore</qualifiedname>
+        <briefdescription>
+<para>Iperf timeout semaphore. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_iperf.h" line="193" column="20" bodyfile="arcs-base/hal/chip/arcs/include/net/net_iperf.h" bodystart="193" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structnet__iperf__stream_1a0d6c7ee609a1dd5bb496942d392d030b" prot="public" static="no" mutable="no">
+        <type>rtos_mutex</type>
+        <definition>rtos_mutex net_iperf_stream::iperf_mutex</definition>
+        <argsstring></argsstring>
+        <name>iperf_mutex</name>
+        <qualifiedname>net_iperf_stream::iperf_mutex</qualifiedname>
+        <briefdescription>
+<para>Iperf mutex used when we modify the credits for sending process. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_iperf.h" line="195" column="16" bodyfile="arcs-base/hal/chip/arcs/include/net/net_iperf.h" bodystart="195" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structnet__iperf__stream_1a1214c318ce55a9124be0bc76e4314786" prot="public" static="no" mutable="no">
+        <type>void *</type>
+        <definition>void* net_iperf_stream::arg</definition>
+        <argsstring></argsstring>
+        <name>arg</name>
+        <qualifiedname>net_iperf_stream::arg</qualifiedname>
+        <briefdescription>
+<para>Param pointer for NET IPERF AL. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_iperf.h" line="197" column="10" bodyfile="arcs-base/hal/chip/arcs/include/net/net_iperf.h" bodystart="197" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structnet__iperf__stream_1aab779136c5bb2b402eb37ab255904283" prot="public" static="no" mutable="no">
+        <type>rtos_timer</type>
+        <definition>rtos_timer net_iperf_stream::report_timer</definition>
+        <argsstring></argsstring>
+        <name>report_timer</name>
+        <qualifiedname>net_iperf_stream::report_timer</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_iperf.h" line="199" column="16" bodyfile="arcs-base/hal/chip/arcs/include/net/net_iperf.h" bodystart="199" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structnet__iperf__stream_1ab9bc91b6bd97cf4185d4107be3021c4c" prot="public" static="no" mutable="no">
+        <type>bool</type>
+        <definition>bool net_iperf_stream::done</definition>
+        <argsstring></argsstring>
+        <name>done</name>
+        <qualifiedname>net_iperf_stream::done</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_iperf.h" line="200" column="10" bodyfile="arcs-base/hal/chip/arcs/include/net/net_iperf.h" bodystart="200" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structnet__iperf__stream_1ae37d58cc74fa7613482fd3bfae6d2830" prot="public" static="no" mutable="no">
+        <type>struct <ref refid="structiperf__report" kindref="compound">iperf_report</ref></type>
+        <definition>struct iperf_report net_iperf_stream::report</definition>
+        <argsstring></argsstring>
+        <name>report</name>
+        <qualifiedname>net_iperf_stream::report</qualifiedname>
+        <briefdescription>
+<para>TCP/UDP report. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_iperf.h" line="203" column="23" bodyfile="arcs-base/hal/chip/arcs/include/net/net_iperf.h" bodystart="203" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>Iperf stream related info. </para>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <collaborationgraph>
+      <node id="5">
+        <label>iperf_report</label>
+        <link refid="structiperf__report"/>
+        <childnode refid="6" relation="usage">
+          <edgelabel>last_stats</edgelabel>
+          <edgelabel>stats</edgelabel>
+        </childnode>
+        <childnode refid="3" relation="usage">
+          <edgelabel>end_time</edgelabel>
+          <edgelabel>interval_target</edgelabel>
+          <edgelabel>last_interval</edgelabel>
+          <edgelabel>last_transit</edgelabel>
+          <edgelabel>packet_time</edgelabel>
+          <edgelabel>sent_time</edgelabel>
+          <edgelabel>start_time</edgelabel>
+        </childnode>
+      </node>
+      <node id="6">
+        <label>iperf_stats</label>
+        <link refid="structiperf__stats"/>
+      </node>
+      <node id="3">
+        <label>iperf_time</label>
+        <link refid="structiperf__time"/>
+      </node>
+      <node id="4">
+        <label>net_iperf_flags</label>
+        <link refid="structnet__iperf__flags"/>
+      </node>
+      <node id="2">
+        <label>net_iperf_settings</label>
+        <link refid="structnet__iperf__settings"/>
+        <childnode refid="3" relation="usage">
+          <edgelabel>interval</edgelabel>
+        </childnode>
+        <childnode refid="4" relation="usage">
+          <edgelabel>flags</edgelabel>
+        </childnode>
+      </node>
+      <node id="1">
+        <label>net_iperf_stream</label>
+        <link refid="structnet__iperf__stream"/>
+        <childnode refid="2" relation="usage">
+          <edgelabel>iperf_settings</edgelabel>
+        </childnode>
+        <childnode refid="5" relation="usage">
+          <edgelabel>report</edgelabel>
+        </childnode>
+      </node>
+    </collaborationgraph>
+    <location file="arcs-base/hal/chip/arcs/include/net/net_iperf.h" line="177" column="1" bodyfile="arcs-base/hal/chip/arcs/include/net/net_iperf.h" bodystart="178" bodyend="204"/>
+    <listofallmembers>
+      <member refid="structnet__iperf__stream_1a3a3dddd6e69fbc6349e727f77486eb6c" prot="public" virt="non-virtual"><scope>net_iperf_stream</scope><name>active</name></member>
+      <member refid="structnet__iperf__stream_1a1214c318ce55a9124be0bc76e4314786" prot="public" virt="non-virtual"><scope>net_iperf_stream</scope><name>arg</name></member>
+      <member refid="structnet__iperf__stream_1a8a1975b080dd899a58e359a5511df81a" prot="public" virt="non-virtual"><scope>net_iperf_stream</scope><name>connected</name></member>
+      <member refid="structnet__iperf__stream_1ab9bc91b6bd97cf4185d4107be3021c4c" prot="public" virt="non-virtual"><scope>net_iperf_stream</scope><name>done</name></member>
+      <member refid="structnet__iperf__stream_1ac8642ea1940fcae95368ec0dbc5850a1" prot="public" virt="non-virtual"><scope>net_iperf_stream</scope><name>id</name></member>
+      <member refid="structnet__iperf__stream_1a834da97eaeb10542458656fce9f403ad" prot="public" virt="non-virtual"><scope>net_iperf_stream</scope><name>iperf_handle</name></member>
+      <member refid="structnet__iperf__stream_1a0d6c7ee609a1dd5bb496942d392d030b" prot="public" virt="non-virtual"><scope>net_iperf_stream</scope><name>iperf_mutex</name></member>
+      <member refid="structnet__iperf__stream_1a57b310e2ee9de489d7eb2b7992aebb9c" prot="public" virt="non-virtual"><scope>net_iperf_stream</scope><name>iperf_settings</name></member>
+      <member refid="structnet__iperf__stream_1a19ecac8796613b5ea035dfcb7d84377f" prot="public" virt="non-virtual"><scope>net_iperf_stream</scope><name>iperf_task_semaphore</name></member>
+      <member refid="structnet__iperf__stream_1ae37d58cc74fa7613482fd3bfae6d2830" prot="public" virt="non-virtual"><scope>net_iperf_stream</scope><name>report</name></member>
+      <member refid="structnet__iperf__stream_1aab779136c5bb2b402eb37ab255904283" prot="public" virt="non-virtual"><scope>net_iperf_stream</scope><name>report_timer</name></member>
+      <member refid="structnet__iperf__stream_1a8452dd6a9d7a86107de985dbab302fd0" prot="public" virt="non-virtual"><scope>net_iperf_stream</scope><name>send_buf_semaphore</name></member>
+      <member refid="structnet__iperf__stream_1af143bb4ca4fa7b887deba05059b3e3c7" prot="public" virt="non-virtual"><scope>net_iperf_stream</scope><name>to_semaphore</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

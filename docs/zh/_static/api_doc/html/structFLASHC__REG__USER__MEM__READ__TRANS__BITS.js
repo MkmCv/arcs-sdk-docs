@@ -1,0 +1,5 @@
+var structFLASHC__REG__USER__MEM__READ__TRANS__BITS =
+[
+    [ "MEM_TRANS", "structFLASHC__REG__USER__MEM__READ__TRANS__BITS.html#ac323317f891a2e7042f4503c5076468a", null ],
+    [ "RESV_31_31", "structFLASHC__REG__USER__MEM__READ__TRANS__BITS.html#a788f5c1302f9de813c43cb356d76dc78", null ]
+];

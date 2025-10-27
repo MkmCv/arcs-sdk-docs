@@ -1,0 +1,5 @@
+var structWIFI__MDMCFG__REG__TDOFFSETSTAT1__BITS =
+[
+    [ "FINEFOANGLE", "structWIFI__MDMCFG__REG__TDOFFSETSTAT1__BITS.html#aed997dea4be94249dd603bfc589a4bd0", null ],
+    [ "RESV_21_31", "structWIFI__MDMCFG__REG__TDOFFSETSTAT1__BITS.html#a789ff0cb2e3a094a348479a9a1e75400", null ]
+];

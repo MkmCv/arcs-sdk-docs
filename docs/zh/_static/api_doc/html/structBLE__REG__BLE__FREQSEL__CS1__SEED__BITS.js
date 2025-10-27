@@ -1,0 +1,7 @@
+var structBLE__REG__BLE__FREQSEL__CS1__SEED__BITS =
+[
+    [ "BLE_FREQSEL_HOPINT", "structBLE__REG__BLE__FREQSEL__CS1__SEED__BITS.html#a950406bbe7dd71a31f25372fbc711656", null ],
+    [ "BLE_FREQSEL_LAST_CHIDX", "structBLE__REG__BLE__FREQSEL__CS1__SEED__BITS.html#a143f11d5319e3036cb3350147a1e2356", null ],
+    [ "RESV_22_31", "structBLE__REG__BLE__FREQSEL__CS1__SEED__BITS.html#ab0fd5692814b2e32542426408adb7715", null ],
+    [ "RESV_5_15", "structBLE__REG__BLE__FREQSEL__CS1__SEED__BITS.html#a6fb3651ceb4fce7d96a2ea73e7045778", null ]
+];

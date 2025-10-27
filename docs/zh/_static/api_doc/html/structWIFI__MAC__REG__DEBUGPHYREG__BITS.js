@@ -1,0 +1,6 @@
+var structWIFI__MAC__REG__DEBUGPHYREG__BITS =
+[
+    [ "RESV_2_31", "structWIFI__MAC__REG__DEBUGPHYREG__BITS.html#a8c2583005f655d76429927b06ade7d8e", null ],
+    [ "RXENDFORTIMINGERRREC", "structWIFI__MAC__REG__DEBUGPHYREG__BITS.html#a58df4ad50dbaf7d2844b03d31e76943e", null ],
+    [ "RXREQFORCEDEASSERTION", "structWIFI__MAC__REG__DEBUGPHYREG__BITS.html#a44daf7579f661bdcfbbc89c6b22a6b40", null ]
+];

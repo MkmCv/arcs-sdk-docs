@@ -1,0 +1,12 @@
+var structAUDIO__CODEC__REG__AUD__R1__GLOBAL0__BITS =
+[
+    [ "AUD_ADC_CLK_INV", "structAUDIO__CODEC__REG__AUD__R1__GLOBAL0__BITS.html#adea7e133d4388c39e44d89429be427fb", null ],
+    [ "AUD_ADC_CLK_LVL_SEL", "structAUDIO__CODEC__REG__AUD__R1__GLOBAL0__BITS.html#a6ad727f7251539bc1f8c8558cbf930ae", null ],
+    [ "AUD_DAC_CLK_INV", "structAUDIO__CODEC__REG__AUD__R1__GLOBAL0__BITS.html#a59d12d9545ec5358f81d042782c77ed4", null ],
+    [ "DEBUG_MODE", "structAUDIO__CODEC__REG__AUD__R1__GLOBAL0__BITS.html#addb04c2c11209bf57d8d8882b6a08660", null ],
+    [ "REG_ADC_ANACLK_INV", "structAUDIO__CODEC__REG__AUD__R1__GLOBAL0__BITS.html#a0736a0c748ca77c92201bea86bd247fc", null ],
+    [ "RESV_19_31", "structAUDIO__CODEC__REG__AUD__R1__GLOBAL0__BITS.html#a4128ad333c7726d1f725e28b5a45068d", null ],
+    [ "TEST_IN_SEL", "structAUDIO__CODEC__REG__AUD__R1__GLOBAL0__BITS.html#a2a6fd519f3218f2bd4604753bbf37b54", null ],
+    [ "TEST_OUT_SELA", "structAUDIO__CODEC__REG__AUD__R1__GLOBAL0__BITS.html#a077247e53f9dca72517c8566ec7c5bcd", null ],
+    [ "TEST_OUT_SELB", "structAUDIO__CODEC__REG__AUD__R1__GLOBAL0__BITS.html#a876ee639d63844a0eafd53933c188078", null ]
+];

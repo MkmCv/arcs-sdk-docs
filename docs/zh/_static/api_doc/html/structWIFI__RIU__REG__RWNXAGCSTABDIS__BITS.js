@@ -1,0 +1,11 @@
+var structWIFI__RIU__REG__RWNXAGCSTABDIS__BITS =
+[
+    [ "ADCPOWDISNDL", "structWIFI__RIU__REG__RWNXAGCSTABDIS__BITS.html#a3d824d5c8a0ccb0afd1a88aec450161e", null ],
+    [ "ADCPOWDISTHRDBV", "structWIFI__RIU__REG__RWNXAGCSTABDIS__BITS.html#a94d85ad119d8670786fbcb780de2f868", null ],
+    [ "PLATDPQDB", "structWIFI__RIU__REG__RWNXAGCSTABDIS__BITS.html#aac74b699b75e84c1ff2acc43a6e3d054", null ],
+    [ "PLATNDLINDEX", "structWIFI__RIU__REG__RWNXAGCSTABDIS__BITS.html#a59a2de4770175fc8d4726c88080eed52", null ],
+    [ "RESV_11_15", "structWIFI__RIU__REG__RWNXAGCSTABDIS__BITS.html#a058780aeba5dc2594874e166641721a3", null ],
+    [ "RESV_23_23", "structWIFI__RIU__REG__RWNXAGCSTABDIS__BITS.html#a82fe9d1de5864d0e1ac9a5b5da47d672", null ],
+    [ "RESV_28_31", "structWIFI__RIU__REG__RWNXAGCSTABDIS__BITS.html#a120eae734c515bb64524833b0f961761", null ],
+    [ "RESV_5_7", "structWIFI__RIU__REG__RWNXAGCSTABDIS__BITS.html#a05bf2bdfc62ec85c66bd45bdd3856bf9", null ]
+];

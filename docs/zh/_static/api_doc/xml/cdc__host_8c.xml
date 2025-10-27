@@ -1,0 +1,277 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="cdc__host_8c" kind="file" language="C++">
+    <compoundname>cdc_host.c</compoundname>
+    <includes refid="tusb__option_8h" local="yes">tusb_option.h</includes>
+    <incdepgraph>
+      <node id="1">
+        <label>arcs-base/hal/chip/arcs/driver/usb_subsys/class/cdc/cdc_host.c</label>
+        <link refid="cdc__host_8c"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+      <node id="3">
+        <label>tusb_config.h</label>
+        <link refid="tusb__config_8h"/>
+      </node>
+      <node id="2">
+        <label>tusb_option.h</label>
+        <link refid="tusb__option_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+    </incdepgraph>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="comment">/*<sp/></highlight></codeline>
+<codeline lineno="2"><highlight class="comment"><sp/>*<sp/>The<sp/>MIT<sp/>License<sp/>(MIT)</highlight></codeline>
+<codeline lineno="3"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="4"><highlight class="comment"><sp/>*<sp/>Copyright<sp/>(c)<sp/>2019<sp/>Ha<sp/>Thach<sp/>(tinyusb.org)</highlight></codeline>
+<codeline lineno="5"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="6"><highlight class="comment"><sp/>*<sp/>Permission<sp/>is<sp/>hereby<sp/>granted,<sp/>free<sp/>of<sp/>charge,<sp/>to<sp/>any<sp/>person<sp/>obtaining<sp/>a<sp/>copy</highlight></codeline>
+<codeline lineno="7"><highlight class="comment"><sp/>*<sp/>of<sp/>this<sp/>software<sp/>and<sp/>associated<sp/>documentation<sp/>files<sp/>(the<sp/>&quot;Software&quot;),<sp/>to<sp/>deal</highlight></codeline>
+<codeline lineno="8"><highlight class="comment"><sp/>*<sp/>in<sp/>the<sp/>Software<sp/>without<sp/>restriction,<sp/>including<sp/>without<sp/>limitation<sp/>the<sp/>rights</highlight></codeline>
+<codeline lineno="9"><highlight class="comment"><sp/>*<sp/>to<sp/>use,<sp/>copy,<sp/>modify,<sp/>merge,<sp/>publish,<sp/>distribute,<sp/>sublicense,<sp/>and/or<sp/>sell</highlight></codeline>
+<codeline lineno="10"><highlight class="comment"><sp/>*<sp/>copies<sp/>of<sp/>the<sp/>Software,<sp/>and<sp/>to<sp/>permit<sp/>persons<sp/>to<sp/>whom<sp/>the<sp/>Software<sp/>is</highlight></codeline>
+<codeline lineno="11"><highlight class="comment"><sp/>*<sp/>furnished<sp/>to<sp/>do<sp/>so,<sp/>subject<sp/>to<sp/>the<sp/>following<sp/>conditions:</highlight></codeline>
+<codeline lineno="12"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="13"><highlight class="comment"><sp/>*<sp/>The<sp/>above<sp/>copyright<sp/>notice<sp/>and<sp/>this<sp/>permission<sp/>notice<sp/>shall<sp/>be<sp/>included<sp/>in</highlight></codeline>
+<codeline lineno="14"><highlight class="comment"><sp/>*<sp/>all<sp/>copies<sp/>or<sp/>substantial<sp/>portions<sp/>of<sp/>the<sp/>Software.</highlight></codeline>
+<codeline lineno="15"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="16"><highlight class="comment"><sp/>*<sp/>THE<sp/>SOFTWARE<sp/>IS<sp/>PROVIDED<sp/>&quot;AS<sp/>IS&quot;,<sp/>WITHOUT<sp/>WARRANTY<sp/>OF<sp/>ANY<sp/>KIND,<sp/>EXPRESS<sp/>OR</highlight></codeline>
+<codeline lineno="17"><highlight class="comment"><sp/>*<sp/>IMPLIED,<sp/>INCLUDING<sp/>BUT<sp/>NOT<sp/>LIMITED<sp/>TO<sp/>THE<sp/>WARRANTIES<sp/>OF<sp/>MERCHANTABILITY,</highlight></codeline>
+<codeline lineno="18"><highlight class="comment"><sp/>*<sp/>FITNESS<sp/>FOR<sp/>A<sp/>PARTICULAR<sp/>PURPOSE<sp/>AND<sp/>NONINFRINGEMENT.<sp/>IN<sp/>NO<sp/>EVENT<sp/>SHALL<sp/>THE</highlight></codeline>
+<codeline lineno="19"><highlight class="comment"><sp/>*<sp/>AUTHORS<sp/>OR<sp/>COPYRIGHT<sp/>HOLDERS<sp/>BE<sp/>LIABLE<sp/>FOR<sp/>ANY<sp/>CLAIM,<sp/>DAMAGES<sp/>OR<sp/>OTHER</highlight></codeline>
+<codeline lineno="20"><highlight class="comment"><sp/>*<sp/>LIABILITY,<sp/>WHETHER<sp/>IN<sp/>AN<sp/>ACTION<sp/>OF<sp/>CONTRACT,<sp/>TORT<sp/>OR<sp/>OTHERWISE,<sp/>ARISING<sp/>FROM,</highlight></codeline>
+<codeline lineno="21"><highlight class="comment"><sp/>*<sp/>OUT<sp/>OF<sp/>OR<sp/>IN<sp/>CONNECTION<sp/>WITH<sp/>THE<sp/>SOFTWARE<sp/>OR<sp/>THE<sp/>USE<sp/>OR<sp/>OTHER<sp/>DEALINGS<sp/>IN</highlight></codeline>
+<codeline lineno="22"><highlight class="comment"><sp/>*<sp/>THE<sp/>SOFTWARE.</highlight></codeline>
+<codeline lineno="23"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="24"><highlight class="comment"><sp/>*<sp/>This<sp/>file<sp/>is<sp/>part<sp/>of<sp/>the<sp/>TinyUSB<sp/>stack.</highlight></codeline>
+<codeline lineno="25"><highlight class="comment"><sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="26"><highlight class="normal"></highlight></codeline>
+<codeline lineno="27"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="tusb__option_8h" kindref="compound">tusb_option.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="28"><highlight class="normal"></highlight></codeline>
+<codeline lineno="29"><highlight class="normal"></highlight><highlight class="preprocessor">#if<sp/>(TUSB_OPT_HOST_ENABLED<sp/>&amp;&amp;<sp/>CFG_TUH_CDC)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="30"><highlight class="normal"></highlight></codeline>
+<codeline lineno="31"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="tusb__common_8h" kindref="compound">common/tusb_common.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="32"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="cdc__host_8h" kindref="compound">cdc_host.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="33"><highlight class="normal"></highlight></codeline>
+<codeline lineno="34"><highlight class="normal"></highlight><highlight class="comment">//--------------------------------------------------------------------+</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="35"><highlight class="normal"></highlight><highlight class="comment">//<sp/>MACRO<sp/>CONSTANT<sp/>TYPEDEF</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="36"><highlight class="normal"></highlight><highlight class="comment">//--------------------------------------------------------------------+</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="37"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal">{</highlight></codeline>
+<codeline lineno="38"><highlight class="normal"><sp/><sp/>uint8_t<sp/>itf_num;</highlight></codeline>
+<codeline lineno="39"><highlight class="normal"><sp/><sp/>uint8_t<sp/>itf_protocol;</highlight></codeline>
+<codeline lineno="40"><highlight class="normal"></highlight></codeline>
+<codeline lineno="41"><highlight class="normal"><sp/><sp/>uint8_t<sp/>ep_notif;</highlight></codeline>
+<codeline lineno="42"><highlight class="normal"><sp/><sp/>uint8_t<sp/>ep_in;</highlight></codeline>
+<codeline lineno="43"><highlight class="normal"><sp/><sp/>uint8_t<sp/>ep_out;</highlight></codeline>
+<codeline lineno="44"><highlight class="normal"></highlight></codeline>
+<codeline lineno="45"><highlight class="normal"><sp/><sp/><ref refid="structTU__ATTR__PACKED" kindref="compound">cdc_acm_capability_t</ref><sp/>acm_capability;</highlight></codeline>
+<codeline lineno="46"><highlight class="normal"></highlight></codeline>
+<codeline lineno="47"><highlight class="normal">}<sp/>cdch_data_t;</highlight></codeline>
+<codeline lineno="48"><highlight class="normal"></highlight></codeline>
+<codeline lineno="49"><highlight class="normal"></highlight><highlight class="comment">//--------------------------------------------------------------------+</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="50"><highlight class="normal"></highlight><highlight class="comment">//<sp/>INTERNAL<sp/>OBJECT<sp/>&amp;<sp/>FUNCTION<sp/>DECLARATION</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="51"><highlight class="normal"></highlight><highlight class="comment">//--------------------------------------------------------------------+</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="52"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/>cdch_data_t<sp/>cdch_data[CFG_TUSB_HOST_DEVICE_MAX];</highlight></codeline>
+<codeline lineno="53"><highlight class="normal"></highlight></codeline>
+<codeline lineno="54"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">inline</highlight><highlight class="normal"><sp/>cdch_data_t*<sp/>get_itf(uint8_t<sp/>dev_addr)</highlight></codeline>
+<codeline lineno="55"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="56"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>&amp;cdch_data[dev_addr-1];</highlight></codeline>
+<codeline lineno="57"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="58"><highlight class="normal"></highlight></codeline>
+<codeline lineno="59"><highlight class="normal"></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>tuh_cdc_mounted(uint8_t<sp/>dev_addr)</highlight></codeline>
+<codeline lineno="60"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="61"><highlight class="normal"><sp/><sp/>cdch_data_t*<sp/>cdc<sp/>=<sp/>get_itf(dev_addr);</highlight></codeline>
+<codeline lineno="62"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>cdc-&gt;ep_in<sp/>&amp;&amp;<sp/>cdc-&gt;ep_out;</highlight></codeline>
+<codeline lineno="63"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="64"><highlight class="normal"></highlight></codeline>
+<codeline lineno="65"><highlight class="normal"></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="group__CDC__Serial__Host_1ga2acb5a0f6b96a798e1164fdc0d26a818" kindref="member">tuh_cdc_is_busy</ref>(uint8_t<sp/>dev_addr,<sp/><ref refid="group__ClassDriver__CDC__Common_1ga8664e955870c947f08f6601901243b6f" kindref="member">cdc_pipeid_t</ref><sp/>pipeid)</highlight></codeline>
+<codeline lineno="66"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="67"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(<sp/>!tuh_cdc_mounted(dev_addr)<sp/>)<sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">false</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="68"><highlight class="normal"></highlight></codeline>
+<codeline lineno="69"><highlight class="normal"><sp/><sp/>cdch_data_t<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>*<sp/>p_cdc<sp/>=<sp/>get_itf(dev_addr);</highlight></codeline>
+<codeline lineno="70"><highlight class="normal"></highlight></codeline>
+<codeline lineno="71"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordflow">switch</highlight><highlight class="normal"><sp/>(pipeid)</highlight></codeline>
+<codeline lineno="72"><highlight class="normal"><sp/><sp/>{</highlight></codeline>
+<codeline lineno="73"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">case</highlight><highlight class="normal"><sp/><ref refid="group__ClassDriver__CDC__Common_1gga8664e955870c947f08f6601901243b6facfc9a1a0edff873a6bc0d44e7377683f" kindref="member">CDC_PIPE_NOTIFICATION</ref>:</highlight></codeline>
+<codeline lineno="74"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>hcd_edpt_busy(dev_addr,<sp/>p_cdc-&gt;ep_notif<sp/>);</highlight></codeline>
+<codeline lineno="75"><highlight class="normal"></highlight></codeline>
+<codeline lineno="76"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">case</highlight><highlight class="normal"><sp/><ref refid="group__ClassDriver__CDC__Common_1gga8664e955870c947f08f6601901243b6fa65c6ea721ead66bcb523223790461f91" kindref="member">CDC_PIPE_DATA_IN</ref>:</highlight></codeline>
+<codeline lineno="77"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>hcd_edpt_busy(dev_addr,<sp/>p_cdc-&gt;ep_in<sp/>);</highlight></codeline>
+<codeline lineno="78"><highlight class="normal"></highlight></codeline>
+<codeline lineno="79"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">case</highlight><highlight class="normal"><sp/><ref refid="group__ClassDriver__CDC__Common_1gga8664e955870c947f08f6601901243b6fa2a843cd2b7aa1687945794b190eecb5e" kindref="member">CDC_PIPE_DATA_OUT</ref>:</highlight></codeline>
+<codeline lineno="80"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>hcd_edpt_busy(dev_addr,<sp/>p_cdc-&gt;ep_out<sp/>);</highlight></codeline>
+<codeline lineno="81"><highlight class="normal"></highlight></codeline>
+<codeline lineno="82"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">default</highlight><highlight class="normal">:</highlight></codeline>
+<codeline lineno="83"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">false</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="84"><highlight class="normal"><sp/><sp/>}</highlight></codeline>
+<codeline lineno="85"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="86"><highlight class="normal"></highlight></codeline>
+<codeline lineno="87"><highlight class="normal"></highlight><highlight class="comment">//--------------------------------------------------------------------+</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="88"><highlight class="normal"></highlight><highlight class="comment">//<sp/>APPLICATION<sp/>API<sp/>(parameter<sp/>validation<sp/>needed)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="89"><highlight class="normal"></highlight><highlight class="comment">//--------------------------------------------------------------------+</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="90"><highlight class="normal"></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="group__CDC__Serial__Host_1ga27adc2258733e2294da30aa68978b455" kindref="member">tuh_cdc_serial_is_mounted</ref>(uint8_t<sp/>dev_addr)</highlight></codeline>
+<codeline lineno="91"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="92"><highlight class="normal"><sp/><sp/></highlight><highlight class="comment">//<sp/>TODO<sp/>consider<sp/>all<sp/>AT<sp/>Command<sp/>as<sp/>serial<sp/>candidate</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="93"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>tuh_cdc_mounted(dev_addr)<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&amp;&amp;</highlight></codeline>
+<codeline lineno="94"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/>(cdch_data[dev_addr-1].itf_protocol<sp/>&lt;=<sp/><ref refid="group__ClassDriver__CDC__Common_1gga8925914b195491f5369642d68482ba8dadcc8abdb42b9b29d0213634b918d5c01" kindref="member">CDC_COMM_PROTOCOL_ATCOMMAND_CDMA</ref>);</highlight></codeline>
+<codeline lineno="95"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="96"><highlight class="normal"></highlight></codeline>
+<codeline lineno="97"><highlight class="normal"></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="group__CDC__Serial__Host_1gac7adacdc776abd5f6112ff565679415a" kindref="member">tuh_cdc_send</ref>(uint8_t<sp/>dev_addr,<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>*<sp/>p_data,<sp/>uint32_t<sp/><ref refid="crypto__rsa_8c_1ab2b3adeb2a67e656ff030b56727fd0ac" kindref="member">length</ref>,<sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>is_notify)</highlight></codeline>
+<codeline lineno="98"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="99"><highlight class="normal"><sp/><sp/><ref refid="tusb__verify_8h_1afb6b8e4dd651848b2c84cc0e5013ca27" kindref="member">TU_VERIFY</ref>(<sp/>tuh_cdc_mounted(dev_addr)<sp/>);</highlight></codeline>
+<codeline lineno="100"><highlight class="normal"><sp/><sp/><ref refid="tusb__verify_8h_1afb6b8e4dd651848b2c84cc0e5013ca27" kindref="member">TU_VERIFY</ref>(<sp/>p_data<sp/>!=<sp/><ref refid="ic__message_8c_1a070d2ce7b6bb7e5c05602aa8c308d0c4" kindref="member">NULL</ref><sp/>&amp;&amp;<sp/><ref refid="crypto__rsa_8c_1ab2b3adeb2a67e656ff030b56727fd0ac" kindref="member">length</ref>,<sp/><ref refid="group__Group__Error_1gga225612897c510054ef4026586562f716a9c9045a5fa7d061251cf8db1b279503f" kindref="member">TUSB_ERROR_INVALID_PARA</ref>);</highlight></codeline>
+<codeline lineno="101"><highlight class="normal"></highlight></codeline>
+<codeline lineno="102"><highlight class="normal"><sp/><sp/>uint8_t<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>ep_out<sp/>=<sp/>cdch_data[dev_addr-1].ep_out;</highlight></codeline>
+<codeline lineno="103"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(<sp/>hcd_edpt_busy(dev_addr,<sp/>ep_out)<sp/>)<sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">false</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="104"><highlight class="normal"></highlight></codeline>
+<codeline lineno="105"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>hcd_pipe_xfer(dev_addr,<sp/>ep_out,<sp/>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*)<sp/>p_data,<sp/><ref refid="crypto__rsa_8c_1ab2b3adeb2a67e656ff030b56727fd0ac" kindref="member">length</ref>,<sp/>is_notify);</highlight></codeline>
+<codeline lineno="106"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="107"><highlight class="normal"></highlight></codeline>
+<codeline lineno="108"><highlight class="normal"></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="group__CDC__Serial__Host_1gab1571efe460c62447b115b2fa63bcb8a" kindref="member">tuh_cdc_receive</ref>(uint8_t<sp/>dev_addr,<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*<sp/>p_buffer,<sp/>uint32_t<sp/><ref refid="crypto__rsa_8c_1ab2b3adeb2a67e656ff030b56727fd0ac" kindref="member">length</ref>,<sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>is_notify)</highlight></codeline>
+<codeline lineno="109"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="110"><highlight class="normal"><sp/><sp/><ref refid="tusb__verify_8h_1afb6b8e4dd651848b2c84cc0e5013ca27" kindref="member">TU_VERIFY</ref>(<sp/>tuh_cdc_mounted(dev_addr)<sp/>);</highlight></codeline>
+<codeline lineno="111"><highlight class="normal"><sp/><sp/><ref refid="tusb__verify_8h_1afb6b8e4dd651848b2c84cc0e5013ca27" kindref="member">TU_VERIFY</ref>(<sp/>p_buffer<sp/>!=<sp/><ref refid="ic__message_8c_1a070d2ce7b6bb7e5c05602aa8c308d0c4" kindref="member">NULL</ref><sp/>&amp;&amp;<sp/><ref refid="crypto__rsa_8c_1ab2b3adeb2a67e656ff030b56727fd0ac" kindref="member">length</ref>,<sp/><ref refid="group__Group__Error_1gga225612897c510054ef4026586562f716a9c9045a5fa7d061251cf8db1b279503f" kindref="member">TUSB_ERROR_INVALID_PARA</ref>);</highlight></codeline>
+<codeline lineno="112"><highlight class="normal"></highlight></codeline>
+<codeline lineno="113"><highlight class="normal"><sp/><sp/>uint8_t<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>ep_in<sp/>=<sp/>cdch_data[dev_addr-1].ep_in;</highlight></codeline>
+<codeline lineno="114"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(<sp/>hcd_edpt_busy(dev_addr,<sp/>ep_in)<sp/>)<sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">false</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="115"><highlight class="normal"></highlight></codeline>
+<codeline lineno="116"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>hcd_pipe_xfer(dev_addr,<sp/>ep_in,<sp/>p_buffer,<sp/><ref refid="crypto__rsa_8c_1ab2b3adeb2a67e656ff030b56727fd0ac" kindref="member">length</ref>,<sp/>is_notify);</highlight></codeline>
+<codeline lineno="117"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="118"><highlight class="normal"></highlight></codeline>
+<codeline lineno="119"><highlight class="normal"></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="group__CDC__Serial__Host_1gabcbcbffa0e9d2dafd6b613e2fb16d5b2" kindref="member">tuh_cdc_set_control_line_state</ref>(uint8_t<sp/>dev_addr,<sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>dtr,<sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>rts,<sp/>tuh_control_complete_cb_t<sp/>complete_cb)</highlight></codeline>
+<codeline lineno="120"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="121"><highlight class="normal"><sp/><sp/>cdch_data_t<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>*<sp/>p_cdc<sp/>=<sp/>get_itf(dev_addr);</highlight></codeline>
+<codeline lineno="122"><highlight class="normal"><sp/><sp/><ref refid="structTU__ATTR__PACKED" kindref="compound">tusb_control_request_t</ref><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>request<sp/>=</highlight></codeline>
+<codeline lineno="123"><highlight class="normal"><sp/><sp/>{</highlight></codeline>
+<codeline lineno="124"><highlight class="normal"><sp/><sp/><sp/><sp/>.<ref refid="structTU__ATTR__PACKED_1ae0961631af1bdd4bb3ac6fec7b5d15c0" kindref="member">bmRequestType_bit</ref><sp/>=</highlight></codeline>
+<codeline lineno="125"><highlight class="normal"><sp/><sp/><sp/><sp/>{</highlight></codeline>
+<codeline lineno="126"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/>.recipient<sp/>=<sp/><ref refid="group__USBDef__Type_1gga7edb52971e0f0a9fa25fbc3a55469a98ab7cd0143d8423e9520467d425ca88a7e" kindref="member">TUSB_REQ_RCPT_INTERFACE</ref>,</highlight></codeline>
+<codeline lineno="127"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/>.type<sp/><sp/><sp/><sp/><sp/><sp/>=<sp/><ref refid="group__USBDef__Type_1ggabbeae90d995af4a347e21ab82eec9456abe22791174a5bf81fd550e340aae7d12" kindref="member">TUSB_REQ_TYPE_CLASS</ref>,</highlight></codeline>
+<codeline lineno="128"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/>.direction<sp/>=<sp/><ref refid="group__USBDef__Type_1gga0c1b25b161b272f5f39e4ba49478289ca96d25fd7f8e59bc00cdfd0cbeaa285ae" kindref="member">TUSB_DIR_OUT</ref></highlight></codeline>
+<codeline lineno="129"><highlight class="normal"><sp/><sp/><sp/><sp/>},</highlight></codeline>
+<codeline lineno="130"><highlight class="normal"><sp/><sp/><sp/><sp/>.bRequest<sp/>=<sp/><ref refid="group__ClassDriver__CDC__Common_1gga2a389fb44d9e4275e44370e34303476faea81ac297a5bd26df302f28ebed218c0" kindref="member">CDC_REQUEST_SET_CONTROL_LINE_STATE</ref>,</highlight></codeline>
+<codeline lineno="131"><highlight class="normal"><sp/><sp/><sp/><sp/>.wValue<sp/><sp/><sp/>=<sp/>(rts<sp/>?<sp/>2<sp/>:<sp/>0)<sp/>|<sp/>(dtr<sp/>?<sp/>1<sp/>:<sp/>0),</highlight></codeline>
+<codeline lineno="132"><highlight class="normal"><sp/><sp/><sp/><sp/>.wIndex<sp/><sp/><sp/>=<sp/>p_cdc-&gt;itf_num,</highlight></codeline>
+<codeline lineno="133"><highlight class="normal"><sp/><sp/><sp/><sp/>.wLength<sp/><sp/>=<sp/>0</highlight></codeline>
+<codeline lineno="134"><highlight class="normal"><sp/><sp/>};</highlight></codeline>
+<codeline lineno="135"><highlight class="normal"></highlight></codeline>
+<codeline lineno="136"><highlight class="normal"><sp/><sp/><ref refid="tusb__verify_8h_1a1ead83e69ebb5cc4507317ea4613ac6a" kindref="member">TU_ASSERT</ref>(<sp/>tuh_control_xfer(dev_addr,<sp/>&amp;request,<sp/><ref refid="ic__message_8c_1a070d2ce7b6bb7e5c05602aa8c308d0c4" kindref="member">NULL</ref>,<sp/>complete_cb)<sp/>);</highlight></codeline>
+<codeline lineno="137"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">true</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="138"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="139"><highlight class="normal"></highlight></codeline>
+<codeline lineno="140"><highlight class="normal"></highlight><highlight class="comment">//--------------------------------------------------------------------+</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="141"><highlight class="normal"></highlight><highlight class="comment">//<sp/>USBH-CLASS<sp/>DRIVER<sp/>API</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="142"><highlight class="normal"></highlight><highlight class="comment">//--------------------------------------------------------------------+</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="143"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="cdc__host_8h_1a0ad2c710279205a3a355d85a3475de99" kindref="member">cdch_init</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">)</highlight></codeline>
+<codeline lineno="144"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="145"><highlight class="normal"><sp/><sp/><ref refid="group__Group__CommonH_1ga28df73e545a0328d76424dc7b52d776b" kindref="member">tu_memclr</ref>(cdch_data,<sp/></highlight><highlight class="keyword">sizeof</highlight><highlight class="normal">(cdch_data_t)*CFG_TUSB_HOST_DEVICE_MAX);</highlight></codeline>
+<codeline lineno="146"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="147"><highlight class="normal"></highlight></codeline>
+<codeline lineno="148"><highlight class="normal"></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="cdc__host_8h_1a4e9b45e49bb9ef458025c1fae5352b86" kindref="member">cdch_open</ref>(uint8_t<sp/>rhport,<sp/>uint8_t<sp/>dev_addr,<sp/><ref refid="structTU__ATTR__PACKED" kindref="compound">tusb_desc_interface_t</ref><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>*itf_desc,<sp/>uint16_t<sp/>*p_length)</highlight></codeline>
+<codeline lineno="149"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="150"><highlight class="normal"><sp/><sp/></highlight><highlight class="comment">//<sp/>Only<sp/>support<sp/>ACM</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="151"><highlight class="normal"><sp/><sp/><ref refid="tusb__verify_8h_1afb6b8e4dd651848b2c84cc0e5013ca27" kindref="member">TU_VERIFY</ref>(<sp/><ref refid="group__ClassDriver__CDC__Common_1gga48d58906ad33c9e53b2f7d6306ebced2a53661271012c020a3d2373044f0c319a" kindref="member">CDC_COMM_SUBCLASS_ABSTRACT_CONTROL_MODEL</ref><sp/>==<sp/>itf_desc-&gt;<ref refid="structTU__ATTR__PACKED_1ace0fdf8430d37ab5190b296d619432f2" kindref="member">bInterfaceSubClass</ref>);</highlight></codeline>
+<codeline lineno="152"><highlight class="normal"></highlight></codeline>
+<codeline lineno="153"><highlight class="normal"><sp/><sp/></highlight><highlight class="comment">//<sp/>Only<sp/>support<sp/>AT<sp/>commands,<sp/>no<sp/>protocol<sp/>and<sp/>vendor<sp/>specific<sp/>commands.</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="154"><highlight class="normal"><sp/><sp/><ref refid="tusb__verify_8h_1afb6b8e4dd651848b2c84cc0e5013ca27" kindref="member">TU_VERIFY</ref>(<ref refid="group__Group__CommonH_1gaaa0a06b697ad4278135859686b5b6bab" kindref="member">tu_within</ref>(<ref refid="group__ClassDriver__CDC__Common_1gga8925914b195491f5369642d68482ba8da03a827dfa703e070e55d464b1bf9f34b" kindref="member">CDC_COMM_PROTOCOL_NONE</ref>,<sp/>itf_desc-&gt;<ref refid="structTU__ATTR__PACKED_1ae547f66a4366cf0b4800c5f709b1568a" kindref="member">bInterfaceProtocol</ref>,<sp/><ref refid="group__ClassDriver__CDC__Common_1gga8925914b195491f5369642d68482ba8dadcc8abdb42b9b29d0213634b918d5c01" kindref="member">CDC_COMM_PROTOCOL_ATCOMMAND_CDMA</ref>)<sp/>||</highlight></codeline>
+<codeline lineno="155"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>0xff<sp/>==<sp/>itf_desc-&gt;<ref refid="structTU__ATTR__PACKED_1ae547f66a4366cf0b4800c5f709b1568a" kindref="member">bInterfaceProtocol</ref>);</highlight></codeline>
+<codeline lineno="156"><highlight class="normal"></highlight></codeline>
+<codeline lineno="157"><highlight class="normal"><sp/><sp/>uint8_t<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>*<sp/>p_desc;</highlight></codeline>
+<codeline lineno="158"><highlight class="normal"><sp/><sp/>cdch_data_t<sp/>*<sp/>p_cdc;</highlight></codeline>
+<codeline lineno="159"><highlight class="normal"></highlight></codeline>
+<codeline lineno="160"><highlight class="normal"><sp/><sp/>p_desc<sp/>=<sp/><ref refid="group__USBDef__Type_1ga6ac1b6104429ebe2494f49c6c65f6a30" kindref="member">tu_desc_next</ref>(itf_desc);</highlight></codeline>
+<codeline lineno="161"><highlight class="normal"><sp/><sp/>p_cdc<sp/><sp/>=<sp/>get_itf(dev_addr);</highlight></codeline>
+<codeline lineno="162"><highlight class="normal"></highlight></codeline>
+<codeline lineno="163"><highlight class="normal"><sp/><sp/>p_cdc-&gt;itf_num<sp/><sp/><sp/>=<sp/>itf_desc-&gt;<ref refid="structTU__ATTR__PACKED_1aefc5a62ae8d855b9c79bdba0d33374c6" kindref="member">bInterfaceNumber</ref>;</highlight></codeline>
+<codeline lineno="164"><highlight class="normal"><sp/><sp/>p_cdc-&gt;itf_protocol<sp/>=<sp/>itf_desc-&gt;<ref refid="structTU__ATTR__PACKED_1ae547f66a4366cf0b4800c5f709b1568a" kindref="member">bInterfaceProtocol</ref>;<sp/></highlight><highlight class="comment">//<sp/>TODO<sp/>0xff<sp/>is<sp/>consider<sp/>as<sp/>rndis<sp/>candidate,<sp/>other<sp/>is<sp/>virtual<sp/>Com</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="165"><highlight class="normal"></highlight></codeline>
+<codeline lineno="166"><highlight class="normal"><sp/><sp/></highlight><highlight class="comment">//-------------<sp/>Communication<sp/>Interface<sp/>-------------//</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="167"><highlight class="normal"><sp/><sp/>(*p_length)<sp/>=<sp/></highlight><highlight class="keyword">sizeof</highlight><highlight class="normal">(<ref refid="group__USBDef__Type_1gac4415f9c56f80b658137e35c14b58096" kindref="member">tusb_desc_interface_t</ref>);</highlight></codeline>
+<codeline lineno="168"><highlight class="normal"></highlight></codeline>
+<codeline lineno="169"><highlight class="normal"><sp/><sp/></highlight><highlight class="comment">//<sp/>Communication<sp/>Functional<sp/>Descriptors</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="170"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordflow">while</highlight><highlight class="normal">(<sp/><ref refid="group__USBDef__Type_1ggacb5e6c763fa4283e1be386759d1dfc13aa93d38e6ec7f35668b6c5223dc60f411" kindref="member">TUSB_DESC_CS_INTERFACE</ref><sp/>==<sp/>p_desc[<ref refid="group__USBDef__Type_1ggabc3975f01f66a098a347a8262ff103e5ae9b31577bb641dd4a39d6091be145bf6" kindref="member">DESC_OFFSET_TYPE</ref>]<sp/>)</highlight></codeline>
+<codeline lineno="171"><highlight class="normal"><sp/><sp/>{</highlight></codeline>
+<codeline lineno="172"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(<sp/><ref refid="group__ClassDriver__CDC__Common_1ggae6a80ac81974bf75a55eeda33f6abfbda39a0247cdc8ef3294d27b67d1f25af38" kindref="member">CDC_FUNC_DESC_ABSTRACT_CONTROL_MANAGEMENT</ref><sp/>==<sp/><ref refid="group__ClassDriver__CDC__Common_1gade837ca5a3595c03ce64204ab78b8f28" kindref="member">cdc_functional_desc_typeof</ref>(p_desc)<sp/>)</highlight></codeline>
+<codeline lineno="173"><highlight class="normal"><sp/><sp/><sp/><sp/>{</highlight></codeline>
+<codeline lineno="174"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>save<sp/>ACM<sp/>bmCapabilities</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="175"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/>p_cdc-&gt;acm_capability<sp/>=<sp/>((<ref refid="structTU__ATTR__PACKED" kindref="compound">cdc_desc_func_acm_t</ref><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>*)<sp/>p_desc)-&gt;bmCapabilities;</highlight></codeline>
+<codeline lineno="176"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="177"><highlight class="normal"></highlight></codeline>
+<codeline lineno="178"><highlight class="normal"><sp/><sp/><sp/><sp/>(*p_length)<sp/>+=<sp/>p_desc[<ref refid="group__USBDef__Type_1ggabc3975f01f66a098a347a8262ff103e5a7b0bfe73ad193a4aab08993e9fabf428" kindref="member">DESC_OFFSET_LEN</ref>];</highlight></codeline>
+<codeline lineno="179"><highlight class="normal"><sp/><sp/><sp/><sp/>p_desc<sp/>=<sp/><ref refid="group__USBDef__Type_1ga6ac1b6104429ebe2494f49c6c65f6a30" kindref="member">tu_desc_next</ref>(p_desc);</highlight></codeline>
+<codeline lineno="180"><highlight class="normal"><sp/><sp/>}</highlight></codeline>
+<codeline lineno="181"><highlight class="normal"></highlight></codeline>
+<codeline lineno="182"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(<sp/><ref refid="group__USBDef__Type_1ggacb5e6c763fa4283e1be386759d1dfc13abab5f4629d2d2bf0fb2bd3189c1f02f3" kindref="member">TUSB_DESC_ENDPOINT</ref><sp/>==<sp/>p_desc[<ref refid="group__USBDef__Type_1ggabc3975f01f66a098a347a8262ff103e5ae9b31577bb641dd4a39d6091be145bf6" kindref="member">DESC_OFFSET_TYPE</ref>])</highlight></codeline>
+<codeline lineno="183"><highlight class="normal"><sp/><sp/>{</highlight></codeline>
+<codeline lineno="184"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>notification<sp/>endpoint</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="185"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="structTU__ATTR__PACKED" kindref="compound">tusb_desc_endpoint_t</ref><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>*<sp/>ep_desc<sp/>=<sp/>(<ref refid="structTU__ATTR__PACKED" kindref="compound">tusb_desc_endpoint_t</ref><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>*)<sp/>p_desc;</highlight></codeline>
+<codeline lineno="186"><highlight class="normal"></highlight></codeline>
+<codeline lineno="187"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="tusb__verify_8h_1a1ead83e69ebb5cc4507317ea4613ac6a" kindref="member">TU_ASSERT</ref>(<sp/>usbh_edpt_open(rhport,<sp/>dev_addr,<sp/>ep_desc)<sp/>);</highlight></codeline>
+<codeline lineno="188"><highlight class="normal"><sp/><sp/><sp/><sp/>p_cdc-&gt;ep_notif<sp/>=<sp/>ep_desc-&gt;<ref refid="structTU__ATTR__PACKED_1acb4657509bfbb26aacf7c5f6fd8817b9" kindref="member">bEndpointAddress</ref>;</highlight></codeline>
+<codeline lineno="189"><highlight class="normal"></highlight></codeline>
+<codeline lineno="190"><highlight class="normal"><sp/><sp/><sp/><sp/>(*p_length)<sp/>+=<sp/>p_desc[<ref refid="group__USBDef__Type_1ggabc3975f01f66a098a347a8262ff103e5a7b0bfe73ad193a4aab08993e9fabf428" kindref="member">DESC_OFFSET_LEN</ref>];</highlight></codeline>
+<codeline lineno="191"><highlight class="normal"><sp/><sp/><sp/><sp/>p_desc<sp/>=<sp/><ref refid="group__USBDef__Type_1ga6ac1b6104429ebe2494f49c6c65f6a30" kindref="member">tu_desc_next</ref>(p_desc);</highlight></codeline>
+<codeline lineno="192"><highlight class="normal"><sp/><sp/>}</highlight></codeline>
+<codeline lineno="193"><highlight class="normal"></highlight></codeline>
+<codeline lineno="194"><highlight class="normal"><sp/><sp/></highlight><highlight class="comment">//-------------<sp/>Data<sp/>Interface<sp/>(if<sp/>any)<sp/>-------------//</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="195"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(<sp/>(<ref refid="group__USBDef__Type_1ggacb5e6c763fa4283e1be386759d1dfc13ae6894b69faf0ba905e3263cf93a999e4" kindref="member">TUSB_DESC_INTERFACE</ref><sp/>==<sp/>p_desc[<ref refid="group__USBDef__Type_1ggabc3975f01f66a098a347a8262ff103e5ae9b31577bb641dd4a39d6091be145bf6" kindref="member">DESC_OFFSET_TYPE</ref>])<sp/>&amp;&amp;</highlight></codeline>
+<codeline lineno="196"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(<ref refid="group__USBDef__Type_1gga163997b8e3d823786be70e2f192e87f6a301df22dd69b0a6ae4b6724657822fa3" kindref="member">TUSB_CLASS_CDC_DATA</ref><sp/>==<sp/>((<ref refid="structTU__ATTR__PACKED" kindref="compound">tusb_desc_interface_t</ref><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>*)<sp/>p_desc)-&gt;bInterfaceClass)<sp/>)</highlight></codeline>
+<codeline lineno="197"><highlight class="normal"><sp/><sp/>{</highlight></codeline>
+<codeline lineno="198"><highlight class="normal"><sp/><sp/><sp/><sp/>(*p_length)<sp/>+=<sp/>p_desc[<ref refid="group__USBDef__Type_1ggabc3975f01f66a098a347a8262ff103e5a7b0bfe73ad193a4aab08993e9fabf428" kindref="member">DESC_OFFSET_LEN</ref>];</highlight></codeline>
+<codeline lineno="199"><highlight class="normal"><sp/><sp/><sp/><sp/>p_desc<sp/>=<sp/><ref refid="group__USBDef__Type_1ga6ac1b6104429ebe2494f49c6c65f6a30" kindref="member">tu_desc_next</ref>(p_desc);</highlight></codeline>
+<codeline lineno="200"><highlight class="normal"></highlight></codeline>
+<codeline lineno="201"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>data<sp/>endpoints<sp/>expected<sp/>to<sp/>be<sp/>in<sp/>pairs</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="202"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">for</highlight><highlight class="normal">(uint32_t<sp/>i=0;<sp/>i&lt;2;<sp/>i++)</highlight></codeline>
+<codeline lineno="203"><highlight class="normal"><sp/><sp/><sp/><sp/>{</highlight></codeline>
+<codeline lineno="204"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="structTU__ATTR__PACKED" kindref="compound">tusb_desc_endpoint_t</ref><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>*ep_desc<sp/>=<sp/>(<ref refid="structTU__ATTR__PACKED" kindref="compound">tusb_desc_endpoint_t</ref><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>*)<sp/>p_desc;</highlight></codeline>
+<codeline lineno="205"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="tusb__verify_8h_1a1ead83e69ebb5cc4507317ea4613ac6a" kindref="member">TU_ASSERT</ref>(<ref refid="group__USBDef__Type_1ggacb5e6c763fa4283e1be386759d1dfc13abab5f4629d2d2bf0fb2bd3189c1f02f3" kindref="member">TUSB_DESC_ENDPOINT</ref><sp/>==<sp/>ep_desc-&gt;<ref refid="structTU__ATTR__PACKED_1a9e26bc4754a94ae795bb9ec14cf5300d" kindref="member">bDescriptorType</ref>);</highlight></codeline>
+<codeline lineno="206"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="tusb__verify_8h_1a1ead83e69ebb5cc4507317ea4613ac6a" kindref="member">TU_ASSERT</ref>(<ref refid="group__USBDef__Type_1gga8c13f148c474fa734f69772ebfd102b7af5e955c612396de53dccaf9fdab8398b" kindref="member">TUSB_XFER_BULK</ref><sp/>==<sp/>ep_desc-&gt;<ref refid="structTU__ATTR__PACKED_1a601c6645688288a10492023fac13ddc9" kindref="member">bmAttributes</ref>.xfer);</highlight></codeline>
+<codeline lineno="207"><highlight class="normal"></highlight></codeline>
+<codeline lineno="208"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="tusb__verify_8h_1a1ead83e69ebb5cc4507317ea4613ac6a" kindref="member">TU_ASSERT</ref>(usbh_edpt_open(rhport,<sp/>dev_addr,<sp/>ep_desc));</highlight></codeline>
+<codeline lineno="209"><highlight class="normal"></highlight></codeline>
+<codeline lineno="210"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(<sp/><ref refid="group__USBDef__Type_1gaaa353f2da73c8d7c4dda783341e4c681" kindref="member">tu_edpt_dir</ref>(ep_desc-&gt;<ref refid="structTU__ATTR__PACKED_1acb4657509bfbb26aacf7c5f6fd8817b9" kindref="member">bEndpointAddress</ref>)<sp/>==<sp/><sp/><ref refid="group__USBDef__Type_1gga0c1b25b161b272f5f39e4ba49478289ca29e402c2558d1a97a08294c5d1837444" kindref="member">TUSB_DIR_IN</ref><sp/>)</highlight></codeline>
+<codeline lineno="211"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/>{</highlight></codeline>
+<codeline lineno="212"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>p_cdc-&gt;ep_in<sp/>=<sp/>ep_desc-&gt;<ref refid="structTU__ATTR__PACKED_1acb4657509bfbb26aacf7c5f6fd8817b9" kindref="member">bEndpointAddress</ref>;</highlight></codeline>
+<codeline lineno="213"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight><highlight class="keywordflow">else</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="214"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/>{</highlight></codeline>
+<codeline lineno="215"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>p_cdc-&gt;ep_out<sp/>=<sp/>ep_desc-&gt;<ref refid="structTU__ATTR__PACKED_1acb4657509bfbb26aacf7c5f6fd8817b9" kindref="member">bEndpointAddress</ref>;</highlight></codeline>
+<codeline lineno="216"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="217"><highlight class="normal"></highlight></codeline>
+<codeline lineno="218"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/>(*p_length)<sp/>+=<sp/>p_desc[<ref refid="group__USBDef__Type_1ggabc3975f01f66a098a347a8262ff103e5a7b0bfe73ad193a4aab08993e9fabf428" kindref="member">DESC_OFFSET_LEN</ref>];</highlight></codeline>
+<codeline lineno="219"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/>p_desc<sp/>=<sp/><ref refid="group__USBDef__Type_1ga6ac1b6104429ebe2494f49c6c65f6a30" kindref="member">tu_desc_next</ref>(<sp/>p_desc<sp/>);</highlight></codeline>
+<codeline lineno="220"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="221"><highlight class="normal"><sp/><sp/>}</highlight></codeline>
+<codeline lineno="222"><highlight class="normal"></highlight></codeline>
+<codeline lineno="223"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">true</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="224"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="225"><highlight class="normal"></highlight></codeline>
+<codeline lineno="226"><highlight class="normal"></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="cdc__host_8h_1a79799a90074a6cbaa3f51775433398ed" kindref="member">cdch_set_config</ref>(uint8_t<sp/>dev_addr,<sp/>uint8_t<sp/>itf_num)</highlight></codeline>
+<codeline lineno="227"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="228"><highlight class="normal"><sp/><sp/>(void)<sp/>dev_addr;<sp/>(void)<sp/>itf_num;</highlight></codeline>
+<codeline lineno="229"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">true</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="230"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="231"><highlight class="normal"></highlight></codeline>
+<codeline lineno="232"><highlight class="normal"></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="cdc__host_8h_1a7eef9fd395ec24d48d55d2ec1609a2bf" kindref="member">cdch_xfer_cb</ref>(uint8_t<sp/>dev_addr,<sp/>uint8_t<sp/>ep_addr,<sp/><ref refid="group__USBDef__Type_1ga6a3b3a4d6801fd9b02feb0510c84e5f9" kindref="member">xfer_result_t</ref><sp/>event,<sp/>uint32_t<sp/>xferred_bytes)</highlight></codeline>
+<codeline lineno="233"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="234"><highlight class="normal"><sp/><sp/>(void)<sp/>ep_addr;</highlight></codeline>
+<codeline lineno="235"><highlight class="normal"><sp/><sp/><ref refid="group__CDC__Serial__Host_1ga57261973c29682e4edfddb40e8f9c6e3" kindref="member">tuh_cdc_xfer_isr</ref>(<sp/>dev_addr,<sp/>event,<sp/>0,<sp/>xferred_bytes<sp/>);</highlight></codeline>
+<codeline lineno="236"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">true</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="237"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="238"><highlight class="normal"></highlight></codeline>
+<codeline lineno="239"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="cdc__host_8h_1a0eb1cad53666d126d9f1f2c589934cb4" kindref="member">cdch_close</ref>(uint8_t<sp/>dev_addr)</highlight></codeline>
+<codeline lineno="240"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="241"><highlight class="normal"><sp/><sp/>cdch_data_t<sp/>*<sp/>p_cdc<sp/>=<sp/>get_itf(dev_addr);</highlight></codeline>
+<codeline lineno="242"><highlight class="normal"><sp/><sp/><ref refid="group__Group__CommonH_1ga28df73e545a0328d76424dc7b52d776b" kindref="member">tu_memclr</ref>(p_cdc,<sp/></highlight><highlight class="keyword">sizeof</highlight><highlight class="normal">(cdch_data_t));</highlight></codeline>
+<codeline lineno="243"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="244"><highlight class="normal"></highlight></codeline>
+<codeline lineno="245"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight></codeline>
+    </programlisting>
+    <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/class/cdc/cdc_host.c"/>
+  </compounddef>
+</doxygen>

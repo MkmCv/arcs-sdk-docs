@@ -1,0 +1,8 @@
+var structCRYPTO__HSU__REG__REMAINING__CHK__BITS =
+[
+    [ "REMAINING_BYTE0_CHK", "structCRYPTO__HSU__REG__REMAINING__CHK__BITS.html#adf15c8bec002fc5937a3b7ef3c704aa3", null ],
+    [ "REMAINING_BYTE1_CHK", "structCRYPTO__HSU__REG__REMAINING__CHK__BITS.html#a73e80be836e73543233a4c0968c7ba47", null ],
+    [ "REMAINING_BYTE2_CHK", "structCRYPTO__HSU__REG__REMAINING__CHK__BITS.html#af6faff99cbe2a6e9ead0c2a25f3673af", null ],
+    [ "REMAINING_LENGTH_CHK", "structCRYPTO__HSU__REG__REMAINING__CHK__BITS.html#a7492652e3e033114d0d522a7a26f4fce", null ],
+    [ "RESV_26_31", "structCRYPTO__HSU__REG__REMAINING__CHK__BITS.html#a000ac01a5fcefd5435a83f8ecf85c6fd", null ]
+];

@@ -1,0 +1,11 @@
+var structBT__DM__REG__DM__DFANTCNTL__BITS =
+[
+    [ "DM_BTRXPRIMANTID", "structBT__DM__REG__DM__DFANTCNTL__BITS.html#ae32726360b8b27859ebf65cf33ae674f", null ],
+    [ "DM_BTRXPRIMIDCNTLEN", "structBT__DM__REG__DM__DFANTCNTL__BITS.html#ad929aa30637b9be5b7294ef306ad6c0b", null ],
+    [ "DM_BTTXPRIMANTID", "structBT__DM__REG__DM__DFANTCNTL__BITS.html#afed162daa99509e78619b4631552b68f", null ],
+    [ "DM_BTTXPRIMIDCNTLEN", "structBT__DM__REG__DM__DFANTCNTL__BITS.html#ad37952810f7526e4a49db6f05ff56b47", null ],
+    [ "DM_LERXPRIMANTID", "structBT__DM__REG__DM__DFANTCNTL__BITS.html#a5c00a652ba995d28618032863fb6fb9a", null ],
+    [ "DM_LERXPRIMIDCNTLEN", "structBT__DM__REG__DM__DFANTCNTL__BITS.html#a262f44ee8d76b4b3edca61ce6b90dafa", null ],
+    [ "DM_LETXPRIMANTID", "structBT__DM__REG__DM__DFANTCNTL__BITS.html#a4af758ea6050aaa2516090d5d364fbbb", null ],
+    [ "DM_LETXPRIMIDCNTLEN", "structBT__DM__REG__DM__DFANTCNTL__BITS.html#af6f44a28bf0399ab7f9f150e90e53853", null ]
+];

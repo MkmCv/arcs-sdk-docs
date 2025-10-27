@@ -1,0 +1,4 @@
+var structCRYPTO__ECC__REG__ELP__CLUE__CYCLES__SINCE__GO__BITS =
+[
+    [ "CYCLES_SINCE_GO", "structCRYPTO__ECC__REG__ELP__CLUE__CYCLES__SINCE__GO__BITS.html#a522ba7958365fcaa4a4d71ae68e41724", null ]
+];

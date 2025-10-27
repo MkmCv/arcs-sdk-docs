@@ -1,0 +1,4 @@
+var structWIFI__PTA__REG__WIFI__PTA__STAT__WLAN__TX__ABORT__BITS =
+[
+    [ "STAT_WLAN_TX_ABORT", "structWIFI__PTA__REG__WIFI__PTA__STAT__WLAN__TX__ABORT__BITS.html#a3ba0c7359cb4bc36d95242a63582c959", null ]
+];

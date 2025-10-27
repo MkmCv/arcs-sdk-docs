@@ -1,0 +1,8 @@
+var structWIFI__RIU__REG__RWNXMACINTACK__BITS =
+[
+    [ "IRQMACCCATIMEOUTACK", "structWIFI__RIU__REG__RWNXMACINTACK__BITS.html#a2fcb009f8856fcfd60ef69c9e8acf427", null ],
+    [ "IRQMACRADARDETACK", "structWIFI__RIU__REG__RWNXMACINTACK__BITS.html#af097a95032f6378b0d049a3cf8565615", null ],
+    [ "RESV_0_7", "structWIFI__RIU__REG__RWNXMACINTACK__BITS.html#a932fdce381a2967a1fa14ed44bf80675", null ],
+    [ "RESV_13_31", "structWIFI__RIU__REG__RWNXMACINTACK__BITS.html#a62e5d47fe415b4d1394c3c9820b71edd", null ],
+    [ "RESV_9_11", "structWIFI__RIU__REG__RWNXMACINTACK__BITS.html#a1ce08a1a1bd2ed01156aa2d96fbe0c32", null ]
+];

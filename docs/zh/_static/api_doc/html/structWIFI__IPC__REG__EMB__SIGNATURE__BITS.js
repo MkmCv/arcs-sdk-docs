@@ -1,0 +1,4 @@
+var structWIFI__IPC__REG__EMB__SIGNATURE__BITS =
+[
+    [ "EMB_SIGNATURE", "structWIFI__IPC__REG__EMB__SIGNATURE__BITS.html#a35d39d94b0ba392e0b792b42642de042", null ]
+];

@@ -1,0 +1,11 @@
+var structAUDIO__CODEC__REG__AUD__R2__GLOBAL1__BITS =
+[
+    [ "AUD_EN_IREF", "structAUDIO__CODEC__REG__AUD__R2__GLOBAL1__BITS.html#a823a2542c7906d348781e20430281566", null ],
+    [ "AUD_EN_VMID", "structAUDIO__CODEC__REG__AUD__R2__GLOBAL1__BITS.html#accdaf78ec9d139c84807027fc44fe51e", null ],
+    [ "EN_MIC_CAPLESS", "structAUDIO__CODEC__REG__AUD__R2__GLOBAL1__BITS.html#a9953554538239a36a17f1a75d654ec79", null ],
+    [ "EN_MIC_ILOAD", "structAUDIO__CODEC__REG__AUD__R2__GLOBAL1__BITS.html#af13f6aaecd7706072f37e7f1bfec93e5", null ],
+    [ "EN_MICBIAS", "structAUDIO__CODEC__REG__AUD__R2__GLOBAL1__BITS.html#a27e7b4fb105217124c2429d36078b0c5", null ],
+    [ "MIC_VOUT_SEL", "structAUDIO__CODEC__REG__AUD__R2__GLOBAL1__BITS.html#a1092c7504b89b8fb2c5f0b3a212cc867", null ],
+    [ "MIC_VOUT_TUNE", "structAUDIO__CODEC__REG__AUD__R2__GLOBAL1__BITS.html#a2168db61de12a589266c67c503add800", null ],
+    [ "RESV_9_31", "structAUDIO__CODEC__REG__AUD__R2__GLOBAL1__BITS.html#ae507b895ac8eaf45f8b3de39c6115625", null ]
+];

@@ -1,0 +1,27 @@
+var structI2S__CFG0__BITS =
+[
+    [ "BCK_FORCE_ON", "structI2S__CFG0__BITS.html#a02b6f784cec78dfcdcc38a1a6f3970aa", null ],
+    [ "BCK_LRCK", "structI2S__CFG0__BITS.html#af56e1cadbd76c856e67d918a540e94cb", null ],
+    [ "BCK_POL", "structI2S__CFG0__BITS.html#a6c6d2f39839e94fcc9ccfe2c9d453867", null ],
+    [ "BCKOUT_GATE", "structI2S__CFG0__BITS.html#a0e2de40c467d5c844291131efc02ec78", null ],
+    [ "BYPASS_FIFOVLD", "structI2S__CFG0__BITS.html#aa879de0b360cfbe4dc0e957848927235", null ],
+    [ "EN_FORCE_ON", "structI2S__CFG0__BITS.html#a06b8a1dc515501770896fb45cd6e1c01", null ],
+    [ "ENABLE", "structI2S__CFG0__BITS.html#ae51a5fe79bcb8de77e2df035ba6ec8b1", null ],
+    [ "LOOP_BACK", "structI2S__CFG0__BITS.html#a9c38fe61ae59e862c54555bb7a267c65", null ],
+    [ "LRCK_POL", "structI2S__CFG0__BITS.html#a0c4f2fac40a6935a47192cd56e55df43", null ],
+    [ "LSB", "structI2S__CFG0__BITS.html#a1bb41e2aec5b0c292b0c77e4b802de9a", null ],
+    [ "MASTER_MODE", "structI2S__CFG0__BITS.html#aa9b14b1045590871548ea84e5b9584a0", null ],
+    [ "RIGHT_JUSTIFIED", "structI2S__CFG0__BITS.html#a6df99a8cbb8e66b866c6569f8a93cc55", null ],
+    [ "RSTN_BYPASS", "structI2S__CFG0__BITS.html#a26b103dc7e680c10ba7acdf26645f7ac", null ],
+    [ "RX_DLY", "structI2S__CFG0__BITS.html#a2152e238f70ee76abdd6886d3c0d03a8", null ],
+    [ "RX_HALF_CYCLE_DLY", "structI2S__CFG0__BITS.html#a96d7dbfe8aa5de6423c5d26b8c4cb983", null ],
+    [ "SERIAL_MODE", "structI2S__CFG0__BITS.html#a03b242a027dd862aef02df60822b6635", null ],
+    [ "SW_RESET", "structI2S__CFG0__BITS.html#ad44ca871a9b891eed66ed18fad5415ff", null ],
+    [ "SWAP_CHLR_IN", "structI2S__CFG0__BITS.html#af9ed23d0596f868c4c4c352b666c3c79", null ],
+    [ "SWAP_CHLR_OUT", "structI2S__CFG0__BITS.html#af2fd238de0eafb3c3837faf0f3a9d506", null ],
+    [ "TX_DLY", "structI2S__CFG0__BITS.html#a73f1c89898e81c5c2dae7cc0c2c31627", null ],
+    [ "TX_HALF_CYCLE_DLY", "structI2S__CFG0__BITS.html#aa886995fe765958c7c311077a289314f", null ],
+    [ "TX_MODE", "structI2S__CFG0__BITS.html#a2f814f739e89080ad00ebbf23ea4ed4a", null ],
+    [ "TXRX_DLY_S", "structI2S__CFG0__BITS.html#a1d171f827b0d701d5b157173d7086d31", null ],
+    [ "WLEN", "structI2S__CFG0__BITS.html#a8841a46bb713b19070893d4263dd4bf6", null ]
+];

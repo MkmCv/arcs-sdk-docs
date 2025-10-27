@@ -1,0 +1,220 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="structnet__tg__stream" kind="struct" language="C++" prot="public">
+    <compoundname>net_tg_stream</compoundname>
+    <includes refid="net__tg_8h" local="no">net_tg.h</includes>
+    <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structnet__tg__stream_1a161ae64336c14dc3df9a158e4c2043e7" prot="public" static="no" mutable="no">
+        <type>uint32_t</type>
+        <definition>uint32_t net_tg_stream::id</definition>
+        <argsstring></argsstring>
+        <name>id</name>
+        <qualifiedname>net_tg_stream::id</qualifiedname>
+        <briefdescription>
+<para>Stream ID. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_tg.h" line="137" column="14" bodyfile="arcs-base/hal/chip/arcs/include/net/net_tg.h" bodystart="137" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structnet__tg__stream_1ae6da1743b072c023887bbfe9a8d23b01" prot="public" static="no" mutable="no">
+        <type>bool</type>
+        <definition>bool net_tg_stream::active</definition>
+        <argsstring></argsstring>
+        <name>active</name>
+        <qualifiedname>net_tg_stream::active</qualifiedname>
+        <briefdescription>
+<para>State of TG stream (true for active, false for inactive) </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_tg.h" line="139" column="10" bodyfile="arcs-base/hal/chip/arcs/include/net/net_tg.h" bodystart="139" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structnet__tg__stream_1af1126df4172661144b64cbaa879f0d1d" prot="public" static="no" mutable="no">
+        <type>rtos_semaphore</type>
+        <definition>rtos_semaphore net_tg_stream::tg_semaphore</definition>
+        <argsstring></argsstring>
+        <name>tg_semaphore</name>
+        <qualifiedname>net_tg_stream::tg_semaphore</qualifiedname>
+        <briefdescription>
+<para>TG semaphore used to synchronize the TG thread and the FHOST CLI one. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_tg.h" line="141" column="20" bodyfile="arcs-base/hal/chip/arcs/include/net/net_tg.h" bodystart="141" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structnet__tg__stream_1a591df4aa5b9177c3edb5a41b1bc8c6fa" prot="public" static="no" mutable="no">
+        <type>rtos_semaphore</type>
+        <definition>rtos_semaphore net_tg_stream::net_tg_semaphore</definition>
+        <argsstring></argsstring>
+        <name>net_tg_semaphore</name>
+        <qualifiedname>net_tg_stream::net_tg_semaphore</qualifiedname>
+        <briefdescription>
+<para>NET_TG Semaphore used to synchronize the process in the net_tg_al layer. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_tg.h" line="143" column="20" bodyfile="arcs-base/hal/chip/arcs/include/net/net_tg.h" bodystart="143" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structnet__tg__stream_1a73d816bd0de11c4642a13de8d828696d" prot="public" static="no" mutable="no">
+        <type>rtos_task_handle</type>
+        <definition>rtos_task_handle net_tg_stream::tg_handle</definition>
+        <argsstring></argsstring>
+        <name>tg_handle</name>
+        <qualifiedname>net_tg_stream::tg_handle</qualifiedname>
+        <briefdescription>
+<para>Handle of TG send task (not used yet) </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_tg.h" line="145" column="22" bodyfile="arcs-base/hal/chip/arcs/include/net/net_tg.h" bodystart="145" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structnet__tg__stream_1a41f8ff03ed04973026af44accaa9db3b" prot="public" static="no" mutable="no">
+        <type>rtos_mutex</type>
+        <definition>rtos_mutex net_tg_stream::tg_mutex</definition>
+        <argsstring></argsstring>
+        <name>tg_mutex</name>
+        <qualifiedname>net_tg_stream::tg_mutex</qualifiedname>
+        <briefdescription>
+<para>TG mutex used when we modify the credits for sending process. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_tg.h" line="147" column="16" bodyfile="arcs-base/hal/chip/arcs/include/net/net_tg.h" bodystart="147" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structnet__tg__stream_1a69b249847deaff9fffe3daad990a9da2" prot="public" static="no" mutable="no">
+        <type>void *</type>
+        <definition>void* net_tg_stream::arg</definition>
+        <argsstring></argsstring>
+        <name>arg</name>
+        <qualifiedname>net_tg_stream::arg</qualifiedname>
+        <briefdescription>
+<para>Param pointer for NET TG AL. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_tg.h" line="149" column="10" bodyfile="arcs-base/hal/chip/arcs/include/net/net_tg.h" bodystart="149" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structnet__tg__stream_1a89f55108287f810180c770e8b0032eb7" prot="public" static="no" mutable="no">
+        <type>int8_t</type>
+        <definition>int8_t net_tg_stream::credits</definition>
+        <argsstring></argsstring>
+        <name>credits</name>
+        <qualifiedname>net_tg_stream::credits</qualifiedname>
+        <briefdescription>
+<para>Credits for TG sending buffer. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_tg.h" line="151" column="12" bodyfile="arcs-base/hal/chip/arcs/include/net/net_tg.h" bodystart="151" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structnet__tg__stream_1aedefab7dba51b0b14146cb4e03d6dd27" prot="public" static="no" mutable="no">
+        <type>struct <ref refid="structnet__tg__time" kindref="compound">net_tg_time</ref></type>
+        <definition>struct net_tg_time net_tg_stream::transc_timestamp</definition>
+        <argsstring></argsstring>
+        <name>transc_timestamp</name>
+        <qualifiedname>net_tg_stream::transc_timestamp</qualifiedname>
+        <briefdescription>
+<para>Timestamp used for transaction. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_tg.h" line="153" column="22" bodyfile="arcs-base/hal/chip/arcs/include/net/net_tg.h" bodystart="153" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structnet__tg__stream_1ada3c820d75e6c32e4952def48f73a276" prot="public" static="no" mutable="no">
+        <type>struct <ref refid="structnet__tg__profile" kindref="compound">net_tg_profile</ref></type>
+        <definition>struct net_tg_profile net_tg_stream::prof</definition>
+        <argsstring></argsstring>
+        <name>prof</name>
+        <qualifiedname>net_tg_stream::prof</qualifiedname>
+        <briefdescription>
+<para>TG profile. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_tg.h" line="155" column="25" bodyfile="arcs-base/hal/chip/arcs/include/net/net_tg.h" bodystart="155" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structnet__tg__stream_1a24a098e1868a1a21d5c8e45e1da3bf65" prot="public" static="no" mutable="no">
+        <type>struct <ref refid="structnet__tg__stats" kindref="compound">net_tg_stats</ref></type>
+        <definition>struct net_tg_stats net_tg_stream::stats</definition>
+        <argsstring></argsstring>
+        <name>stats</name>
+        <qualifiedname>net_tg_stream::stats</qualifiedname>
+        <briefdescription>
+<para>TG statistics. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_tg.h" line="157" column="23" bodyfile="arcs-base/hal/chip/arcs/include/net/net_tg.h" bodystart="157" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>TG stream. </para>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <collaborationgraph>
+      <node id="3">
+        <label>net_tg_profile</label>
+        <link refid="structnet__tg__profile"/>
+      </node>
+      <node id="4">
+        <label>net_tg_stats</label>
+        <link refid="structnet__tg__stats"/>
+      </node>
+      <node id="1">
+        <label>net_tg_stream</label>
+        <link refid="structnet__tg__stream"/>
+        <childnode refid="2" relation="usage">
+          <edgelabel>transc_timestamp</edgelabel>
+        </childnode>
+        <childnode refid="3" relation="usage">
+          <edgelabel>prof</edgelabel>
+        </childnode>
+        <childnode refid="4" relation="usage">
+          <edgelabel>stats</edgelabel>
+        </childnode>
+      </node>
+      <node id="2">
+        <label>net_tg_time</label>
+        <link refid="structnet__tg__time"/>
+      </node>
+    </collaborationgraph>
+    <location file="arcs-base/hal/chip/arcs/include/net/net_tg.h" line="134" column="1" bodyfile="arcs-base/hal/chip/arcs/include/net/net_tg.h" bodystart="135" bodyend="158"/>
+    <listofallmembers>
+      <member refid="structnet__tg__stream_1ae6da1743b072c023887bbfe9a8d23b01" prot="public" virt="non-virtual"><scope>net_tg_stream</scope><name>active</name></member>
+      <member refid="structnet__tg__stream_1a69b249847deaff9fffe3daad990a9da2" prot="public" virt="non-virtual"><scope>net_tg_stream</scope><name>arg</name></member>
+      <member refid="structnet__tg__stream_1a89f55108287f810180c770e8b0032eb7" prot="public" virt="non-virtual"><scope>net_tg_stream</scope><name>credits</name></member>
+      <member refid="structnet__tg__stream_1a161ae64336c14dc3df9a158e4c2043e7" prot="public" virt="non-virtual"><scope>net_tg_stream</scope><name>id</name></member>
+      <member refid="structnet__tg__stream_1a591df4aa5b9177c3edb5a41b1bc8c6fa" prot="public" virt="non-virtual"><scope>net_tg_stream</scope><name>net_tg_semaphore</name></member>
+      <member refid="structnet__tg__stream_1ada3c820d75e6c32e4952def48f73a276" prot="public" virt="non-virtual"><scope>net_tg_stream</scope><name>prof</name></member>
+      <member refid="structnet__tg__stream_1a24a098e1868a1a21d5c8e45e1da3bf65" prot="public" virt="non-virtual"><scope>net_tg_stream</scope><name>stats</name></member>
+      <member refid="structnet__tg__stream_1a73d816bd0de11c4642a13de8d828696d" prot="public" virt="non-virtual"><scope>net_tg_stream</scope><name>tg_handle</name></member>
+      <member refid="structnet__tg__stream_1a41f8ff03ed04973026af44accaa9db3b" prot="public" virt="non-virtual"><scope>net_tg_stream</scope><name>tg_mutex</name></member>
+      <member refid="structnet__tg__stream_1af1126df4172661144b64cbaa879f0d1d" prot="public" virt="non-virtual"><scope>net_tg_stream</scope><name>tg_semaphore</name></member>
+      <member refid="structnet__tg__stream_1aedefab7dba51b0b14146cb4e03d6dd27" prot="public" virt="non-virtual"><scope>net_tg_stream</scope><name>transc_timestamp</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

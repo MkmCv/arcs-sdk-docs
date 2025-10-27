@@ -1,0 +1,4 @@
+var structWIFI__RIU__REG__RWNXAGCCCATIMEOUT__BITS =
+[
+    [ "CCATIMEOUT", "structWIFI__RIU__REG__RWNXAGCCCATIMEOUT__BITS.html#aa49abe629c4cd8ecdc09be6df02ffc51", null ]
+];

@@ -1,0 +1,5 @@
+var structAON__CTRL__REG__RAM__RETENTION__MODE__BITS =
+[
+    [ "RAM_RETENTION_MODE", "structAON__CTRL__REG__RAM__RETENTION__MODE__BITS.html#ae510620c2060a9b754948448808f5e9c", null ],
+    [ "RESV_12_31", "structAON__CTRL__REG__RAM__RETENTION__MODE__BITS.html#affea91bdf403a99919ba5fa728a668db", null ]
+];

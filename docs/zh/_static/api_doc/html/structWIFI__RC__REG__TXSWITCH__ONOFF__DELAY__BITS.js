@@ -1,0 +1,7 @@
+var structWIFI__RC__REG__TXSWITCH__ONOFF__DELAY__BITS =
+[
+    [ "RESV_10_15", "structWIFI__RC__REG__TXSWITCH__ONOFF__DELAY__BITS.html#a6ed52f86e714c330e68ab44e177f334e", null ],
+    [ "RESV_26_31", "structWIFI__RC__REG__TXSWITCH__ONOFF__DELAY__BITS.html#a7671d7e9271f9b9d1b0e044e413a30f3", null ],
+    [ "TXSWITCH_OFF_DELAY", "structWIFI__RC__REG__TXSWITCH__ONOFF__DELAY__BITS.html#a173210ffeeba9d9827888fd2b020b890", null ],
+    [ "TXSWITCH_ON_DELAY", "structWIFI__RC__REG__TXSWITCH__ONOFF__DELAY__BITS.html#a13bb0a095c49e488bfb8d60b05ef6c03", null ]
+];

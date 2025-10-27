@@ -1,0 +1,5 @@
+var structWIFI__CTRL__REG__WIFI__CTRL__BCMC__SA__FILTER__CTRL__BITS =
+[
+    [ "BCMC_SA_FILTER_EN", "structWIFI__CTRL__REG__WIFI__CTRL__BCMC__SA__FILTER__CTRL__BITS.html#a03796e6730303dc2cbe0a9f3d1b90e03", null ],
+    [ "RESV_1_31", "structWIFI__CTRL__REG__WIFI__CTRL__BCMC__SA__FILTER__CTRL__BITS.html#acdab36825ed8c39596306058bba6e58e", null ]
+];

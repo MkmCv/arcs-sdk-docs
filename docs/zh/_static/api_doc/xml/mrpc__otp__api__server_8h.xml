@@ -1,0 +1,102 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="mrpc__otp__api__server_8h" kind="file" language="C++">
+    <compoundname>mrpc_otp_api_server.h</compoundname>
+    <includes refid="mrpc__server_8h" local="yes">mrpc_server.h</includes>
+    <incdepgraph>
+      <node id="4">
+        <label>mrpc.h</label>
+        <link refid="mrpc_8h"/>
+      </node>
+      <node id="1">
+        <label>arcs-base/hal/chip/arcs/include/ipc/mrpc_otp_api_server.h</label>
+        <link refid="mrpc__otp__api__server_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>mrpc_server.h</label>
+        <link refid="mrpc__server_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+      </node>
+      <node id="3">
+        <label>ls_err.h</label>
+      </node>
+    </incdepgraph>
+    <sectiondef kind="enum">
+      <memberdef kind="enum" id="mrpc__otp__api__server_8h_1a182353d446ed1fde0f417bb4744ff7f7" prot="public" static="no" strong="no">
+        <type></type>
+        <name>ipc_msg_id_otp_t</name>
+        <enumvalue id="mrpc__otp__api__server_8h_1a182353d446ed1fde0f417bb4744ff7f7a27314572a92d60b2ea806bf5ed13f44e" prot="public">
+          <name>MRPC_MSG_ID_OTP_START</name>
+          <initializer>= MRPC_SERVICE_TYPE_OTP &lt;&lt; 24</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="mrpc__otp__api__server_8h_1a182353d446ed1fde0f417bb4744ff7f7a3dc42010827b8012b63d6a9d2dc39201" prot="public">
+          <name>MRPC_MSG_ID_NV_SELFCALI_ERASE_OTP</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="mrpc__otp__api__server_8h_1a182353d446ed1fde0f417bb4744ff7f7a5f905fd80f99f6de67d94ed97f837a1a" prot="public">
+          <name>MRPC_MSG_ID_OTP_MAX</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/ipc/mrpc_otp_api_server.h" line="6" column="1" bodyfile="arcs-base/hal/chip/arcs/include/ipc/mrpc_otp_api_server.h" bodystart="7" bodyend="11"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="var">
+      <memberdef kind="variable" id="mrpc__otp__api__server_8h_1a38e84d1aa15f7fbf3c2361623ca3fc1d" prot="public" static="no" extern="yes" mutable="no">
+        <type><ref refid="mrpc__server_8h_1ac7f6e892b9a3eeba9c992700be661025" kindref="member">mrpc_msg_handler_t</ref></type>
+        <definition>mrpc_msg_handler_t mrpc_msg_otp_handlers[MRPC_MSG_ID_OTP_MAX - MRPC_MSG_ID_OTP_START]</definition>
+        <argsstring>[MRPC_MSG_ID_OTP_MAX - MRPC_MSG_ID_OTP_START]</argsstring>
+        <name>mrpc_msg_otp_handlers</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/ipc/mrpc_otp_api_server.h" line="13" column="27" declfile="arcs-base/hal/chip/arcs/include/ipc/mrpc_otp_api_server.h" declline="13" declcolumn="27"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="preprocessor">#ifndef<sp/>__MRPC_OTP_API_SERVER_H__</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="2"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>__MRPC_OTP_API_SERVER_H__</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="3"><highlight class="normal"></highlight></codeline>
+<codeline lineno="4"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="mrpc__server_8h" kindref="compound">mrpc_server.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="5"><highlight class="normal"></highlight></codeline>
+<codeline lineno="6" refid="mrpc__otp__api__server_8h_1a182353d446ed1fde0f417bb4744ff7f7" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">enum</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="7"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="8" refid="mrpc__otp__api__server_8h_1a182353d446ed1fde0f417bb4744ff7f7a27314572a92d60b2ea806bf5ed13f44e" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="mrpc__otp__api__server_8h_1a182353d446ed1fde0f417bb4744ff7f7a27314572a92d60b2ea806bf5ed13f44e" kindref="member">MRPC_MSG_ID_OTP_START</ref><sp/>=<sp/><ref refid="mrpc_8h_1a83e8bc15645f9d99ab91a152bb3dc8ceab3b6ebac1ac9b65e559236c820c9c07c" kindref="member">MRPC_SERVICE_TYPE_OTP</ref><sp/>&lt;&lt;<sp/>24,</highlight></codeline>
+<codeline lineno="9" refid="mrpc__otp__api__server_8h_1a182353d446ed1fde0f417bb4744ff7f7a3dc42010827b8012b63d6a9d2dc39201" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="mrpc__otp__api__server_8h_1a182353d446ed1fde0f417bb4744ff7f7a3dc42010827b8012b63d6a9d2dc39201" kindref="member">MRPC_MSG_ID_NV_SELFCALI_ERASE_OTP</ref>,</highlight></codeline>
+<codeline lineno="10"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="mrpc__otp__api__server_8h_1a182353d446ed1fde0f417bb4744ff7f7a5f905fd80f99f6de67d94ed97f837a1a" kindref="member">MRPC_MSG_ID_OTP_MAX</ref></highlight></codeline>
+<codeline lineno="11" refid="mrpc__otp__api__server_8h_1a182353d446ed1fde0f417bb4744ff7f7a5f905fd80f99f6de67d94ed97f837a1a" refkind="member"><highlight class="normal">}<sp/><ref refid="mrpc__otp__api__server_8h_1a182353d446ed1fde0f417bb4744ff7f7" kindref="member">ipc_msg_id_otp_t</ref>;</highlight></codeline>
+<codeline lineno="12"><highlight class="normal"></highlight></codeline>
+<codeline lineno="13"><highlight class="normal"></highlight><highlight class="keyword">extern</highlight><highlight class="normal"><sp/><ref refid="mrpc__server_8h_1ac7f6e892b9a3eeba9c992700be661025" kindref="member">mrpc_msg_handler_t</ref><sp/><ref refid="mrpc__otp__api__server_8h_1a38e84d1aa15f7fbf3c2361623ca3fc1d" kindref="member">mrpc_msg_otp_handlers</ref>[<ref refid="mrpc__otp__api__server_8h_1a182353d446ed1fde0f417bb4744ff7f7a5f905fd80f99f6de67d94ed97f837a1a" kindref="member">MRPC_MSG_ID_OTP_MAX</ref><sp/>-<sp/><ref refid="mrpc__otp__api__server_8h_1a182353d446ed1fde0f417bb4744ff7f7a27314572a92d60b2ea806bf5ed13f44e" kindref="member">MRPC_MSG_ID_OTP_START</ref>];</highlight></codeline>
+<codeline lineno="14"><highlight class="normal"></highlight></codeline>
+<codeline lineno="15"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight></codeline>
+    </programlisting>
+    <location file="arcs-base/hal/chip/arcs/include/ipc/mrpc_otp_api_server.h"/>
+  </compounddef>
+</doxygen>

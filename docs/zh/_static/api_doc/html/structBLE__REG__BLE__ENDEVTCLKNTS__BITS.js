@@ -1,0 +1,5 @@
+var structBLE__REG__BLE__ENDEVTCLKNTS__BITS =
+[
+    [ "BLE_ENDEVTCLKNTS", "structBLE__REG__BLE__ENDEVTCLKNTS__BITS.html#a810609446193537d024660124cf3fe1a", null ],
+    [ "RESV_28_31", "structBLE__REG__BLE__ENDEVTCLKNTS__BITS.html#afa8e4128e516f234fdd26492793bfdc1", null ]
+];

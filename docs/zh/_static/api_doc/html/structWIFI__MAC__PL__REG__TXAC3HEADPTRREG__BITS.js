@@ -1,0 +1,4 @@
+var structWIFI__MAC__PL__REG__TXAC3HEADPTRREG__BITS =
+[
+    [ "TXAC3HEADPTR", "structWIFI__MAC__PL__REG__TXAC3HEADPTRREG__BITS.html#a7b979144213afac0cf0db6963aec9708", null ]
+];

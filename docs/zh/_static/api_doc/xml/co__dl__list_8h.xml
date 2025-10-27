@@ -1,0 +1,352 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="co__dl__list_8h" kind="file" language="C++">
+    <compoundname>co_dl_list.h</compoundname>
+    <includes local="no">stdio.h</includes>
+    <incdepgraph>
+      <node id="1">
+        <label>arcs-base/hal/chip/arcs/include/utils/co_dl_list.h</label>
+        <link refid="co__dl__list_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>stdio.h</label>
+      </node>
+    </incdepgraph>
+    <innerclass refid="structdl__list" prot="public">dl_list</innerclass>
+    <sectiondef kind="define">
+      <memberdef kind="define" id="co__dl__list_8h_1a454aba4d25ab4a2c90d3bf2f91e32bb4" prot="public" static="no">
+        <name>DL_LIST_HEAD_INIT</name>
+        <param><defname>l</defname></param>
+        <initializer>{ &amp;(<ref refid="lsf__client_2fifo_2fifo_8h_1a566211fd6c58af48345153125247a0ec" kindref="member">l</ref>), &amp;(<ref refid="lsf__client_2fifo_2fifo_8h_1a566211fd6c58af48345153125247a0ec" kindref="member">l</ref>) }</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/utils/co_dl_list.h" line="21" column="9" bodyfile="arcs-base/hal/chip/arcs/include/utils/co_dl_list.h" bodystart="21" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="co__dl__list_8h_1a70f0db94023bbe2508bf1be77b036373" prot="public" static="no">
+        <name>dl_list_entry</name>
+        <param><defname>item</defname></param>
+        <param><defname>type</defname></param>
+        <param><defname>member</defname></param>
+        <initializer>	((<ref refid="img__stream_8h_1a1d127017fb298b889f4ba24752d08b8e" kindref="member">type</ref> *) ((char *) item - <ref refid="ls__list_8h_1a276e8a32e0bbf024aadd9420b8f2d3b3" kindref="member">offsetof</ref>(<ref refid="img__stream_8h_1a1d127017fb298b889f4ba24752d08b8e" kindref="member">type</ref>, member)))</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/utils/co_dl_list.h" line="64" column="9" bodyfile="arcs-base/hal/chip/arcs/include/utils/co_dl_list.h" bodystart="64" bodyend="65"/>
+      </memberdef>
+      <memberdef kind="define" id="co__dl__list_8h_1a8ce925d0931f33a694c7b8d97be15f83" prot="public" static="no">
+        <name>dl_list_first</name>
+        <param><defname>list</defname></param>
+        <param><defname>type</defname></param>
+        <param><defname>member</defname></param>
+        <initializer>	(<ref refid="co__dl__list_8h_1a90559accfc34fde53040f1adcacef87f" kindref="member">dl_list_empty</ref>((list)) ? <ref refid="ic__message_8c_1a070d2ce7b6bb7e5c05602aa8c308d0c4" kindref="member">NULL</ref> : \
+	 <ref refid="co__dl__list_8h_1a70f0db94023bbe2508bf1be77b036373" kindref="member">dl_list_entry</ref>((list)-&gt;next, <ref refid="img__stream_8h_1a1d127017fb298b889f4ba24752d08b8e" kindref="member">type</ref>, member))</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/utils/co_dl_list.h" line="67" column="9" bodyfile="arcs-base/hal/chip/arcs/include/utils/co_dl_list.h" bodystart="67" bodyend="69"/>
+      </memberdef>
+      <memberdef kind="define" id="co__dl__list_8h_1ad3ec952dc218648003cd71e9cd1a26a6" prot="public" static="no">
+        <name>dl_list_last</name>
+        <param><defname>list</defname></param>
+        <param><defname>type</defname></param>
+        <param><defname>member</defname></param>
+        <initializer>	(<ref refid="co__dl__list_8h_1a90559accfc34fde53040f1adcacef87f" kindref="member">dl_list_empty</ref>((list)) ? <ref refid="ic__message_8c_1a070d2ce7b6bb7e5c05602aa8c308d0c4" kindref="member">NULL</ref> : \
+	 <ref refid="co__dl__list_8h_1a70f0db94023bbe2508bf1be77b036373" kindref="member">dl_list_entry</ref>((list)-&gt;prev, <ref refid="img__stream_8h_1a1d127017fb298b889f4ba24752d08b8e" kindref="member">type</ref>, member))</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/utils/co_dl_list.h" line="71" column="9" bodyfile="arcs-base/hal/chip/arcs/include/utils/co_dl_list.h" bodystart="71" bodyend="73"/>
+      </memberdef>
+      <memberdef kind="define" id="co__dl__list_8h_1a77396de7cd653c23197d415f82f34def" prot="public" static="no">
+        <name>dl_list_for_each</name>
+        <param><defname>item</defname></param>
+        <param><defname>list</defname></param>
+        <param><defname>type</defname></param>
+        <param><defname>member</defname></param>
+        <initializer>	for (item = <ref refid="co__dl__list_8h_1a70f0db94023bbe2508bf1be77b036373" kindref="member">dl_list_entry</ref>((list)-&gt;next, <ref refid="img__stream_8h_1a1d127017fb298b889f4ba24752d08b8e" kindref="member">type</ref>, member); \
+	     &amp;item-&gt;member != (list); \
+	     item = <ref refid="co__dl__list_8h_1a70f0db94023bbe2508bf1be77b036373" kindref="member">dl_list_entry</ref>(item-&gt;member.next, <ref refid="img__stream_8h_1a1d127017fb298b889f4ba24752d08b8e" kindref="member">type</ref>, member))</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/utils/co_dl_list.h" line="75" column="9" bodyfile="arcs-base/hal/chip/arcs/include/utils/co_dl_list.h" bodystart="75" bodyend="78"/>
+      </memberdef>
+      <memberdef kind="define" id="co__dl__list_8h_1a18714979efbb5e00672f33900f6462cb" prot="public" static="no">
+        <name>dl_list_for_each_safe</name>
+        <param><defname>item</defname></param>
+        <param><defname>n</defname></param>
+        <param><defname>list</defname></param>
+        <param><defname>type</defname></param>
+        <param><defname>member</defname></param>
+        <initializer>	for (item = <ref refid="co__dl__list_8h_1a70f0db94023bbe2508bf1be77b036373" kindref="member">dl_list_entry</ref>((list)-&gt;next, <ref refid="img__stream_8h_1a1d127017fb298b889f4ba24752d08b8e" kindref="member">type</ref>, member), \
+		     n = <ref refid="co__dl__list_8h_1a70f0db94023bbe2508bf1be77b036373" kindref="member">dl_list_entry</ref>(item-&gt;member.next, <ref refid="img__stream_8h_1a1d127017fb298b889f4ba24752d08b8e" kindref="member">type</ref>, member); \
+	     &amp;item-&gt;member != (list); \
+	     item = n, n = <ref refid="co__dl__list_8h_1a70f0db94023bbe2508bf1be77b036373" kindref="member">dl_list_entry</ref>(n-&gt;member.next, <ref refid="img__stream_8h_1a1d127017fb298b889f4ba24752d08b8e" kindref="member">type</ref>, member))</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/utils/co_dl_list.h" line="80" column="9" bodyfile="arcs-base/hal/chip/arcs/include/utils/co_dl_list.h" bodystart="80" bodyend="84"/>
+      </memberdef>
+      <memberdef kind="define" id="co__dl__list_8h_1aaba024cdd6d7c280937bafe63082d69c" prot="public" static="no">
+        <name>dl_list_for_each_reverse</name>
+        <param><defname>item</defname></param>
+        <param><defname>list</defname></param>
+        <param><defname>type</defname></param>
+        <param><defname>member</defname></param>
+        <initializer>	for (item = <ref refid="co__dl__list_8h_1a70f0db94023bbe2508bf1be77b036373" kindref="member">dl_list_entry</ref>((list)-&gt;prev, <ref refid="img__stream_8h_1a1d127017fb298b889f4ba24752d08b8e" kindref="member">type</ref>, member); \
+	     &amp;item-&gt;member != (list); \
+	     item = <ref refid="co__dl__list_8h_1a70f0db94023bbe2508bf1be77b036373" kindref="member">dl_list_entry</ref>(item-&gt;member.prev, <ref refid="img__stream_8h_1a1d127017fb298b889f4ba24752d08b8e" kindref="member">type</ref>, member))</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/utils/co_dl_list.h" line="86" column="9" bodyfile="arcs-base/hal/chip/arcs/include/utils/co_dl_list.h" bodystart="86" bodyend="89"/>
+      </memberdef>
+      <memberdef kind="define" id="co__dl__list_8h_1a11c3f290d911ebf93e42fc75c0560d10" prot="public" static="no">
+        <name>DEFINE_DL_LIST</name>
+        <param><defname>name</defname></param>
+        <initializer>	struct <ref refid="structdl__list" kindref="compound">dl_list</ref> name = { &amp;(name), &amp;(name) }</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/utils/co_dl_list.h" line="91" column="9" bodyfile="arcs-base/hal/chip/arcs/include/utils/co_dl_list.h" bodystart="91" bodyend="92"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="func">
+      <memberdef kind="function" id="co__dl__list_8h_1aac1e6fad90b7f05461bb7d7e431c9732" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>static void dl_list_init</definition>
+        <argsstring>(struct dl_list *list)</argsstring>
+        <name>dl_list_init</name>
+        <param>
+          <type>struct <ref refid="structdl__list" kindref="compound">dl_list</ref> *</type>
+          <declname>list</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/utils/co_dl_list.h" line="23" column="20" bodyfile="arcs-base/hal/chip/arcs/include/utils/co_dl_list.h" bodystart="23" bodyend="27"/>
+      </memberdef>
+      <memberdef kind="function" id="co__dl__list_8h_1a510b1149f1ad575a37188210f8cd2258" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>static void dl_list_add</definition>
+        <argsstring>(struct dl_list *list, struct dl_list *item)</argsstring>
+        <name>dl_list_add</name>
+        <param>
+          <type>struct <ref refid="structdl__list" kindref="compound">dl_list</ref> *</type>
+          <declname>list</declname>
+        </param>
+        <param>
+          <type>struct <ref refid="structdl__list" kindref="compound">dl_list</ref> *</type>
+          <declname>item</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/utils/co_dl_list.h" line="29" column="20" bodyfile="arcs-base/hal/chip/arcs/include/utils/co_dl_list.h" bodystart="29" bodyend="35"/>
+      </memberdef>
+      <memberdef kind="function" id="co__dl__list_8h_1a0db0a094a1fdf240ff962a247f78f49a" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>static void dl_list_add_tail</definition>
+        <argsstring>(struct dl_list *list, struct dl_list *item)</argsstring>
+        <name>dl_list_add_tail</name>
+        <param>
+          <type>struct <ref refid="structdl__list" kindref="compound">dl_list</ref> *</type>
+          <declname>list</declname>
+        </param>
+        <param>
+          <type>struct <ref refid="structdl__list" kindref="compound">dl_list</ref> *</type>
+          <declname>item</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/utils/co_dl_list.h" line="37" column="20" bodyfile="arcs-base/hal/chip/arcs/include/utils/co_dl_list.h" bodystart="37" bodyend="40"/>
+      </memberdef>
+      <memberdef kind="function" id="co__dl__list_8h_1a79500a9a354d9540b4075fa52116a87e" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>static void dl_list_del</definition>
+        <argsstring>(struct dl_list *item)</argsstring>
+        <name>dl_list_del</name>
+        <param>
+          <type>struct <ref refid="structdl__list" kindref="compound">dl_list</ref> *</type>
+          <declname>item</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/utils/co_dl_list.h" line="42" column="20" bodyfile="arcs-base/hal/chip/arcs/include/utils/co_dl_list.h" bodystart="42" bodyend="48"/>
+      </memberdef>
+      <memberdef kind="function" id="co__dl__list_8h_1a90559accfc34fde53040f1adcacef87f" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>int</type>
+        <definition>static int dl_list_empty</definition>
+        <argsstring>(const struct dl_list *list)</argsstring>
+        <name>dl_list_empty</name>
+        <param>
+          <type>const struct <ref refid="structdl__list" kindref="compound">dl_list</ref> *</type>
+          <declname>list</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/utils/co_dl_list.h" line="50" column="19" bodyfile="arcs-base/hal/chip/arcs/include/utils/co_dl_list.h" bodystart="50" bodyend="53"/>
+      </memberdef>
+      <memberdef kind="function" id="co__dl__list_8h_1a2a2762a1455b527ea993ac0f2b83a130" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>unsigned int</type>
+        <definition>static unsigned int dl_list_len</definition>
+        <argsstring>(const struct dl_list *list)</argsstring>
+        <name>dl_list_len</name>
+        <param>
+          <type>const struct <ref refid="structdl__list" kindref="compound">dl_list</ref> *</type>
+          <declname>list</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/utils/co_dl_list.h" line="55" column="28" bodyfile="arcs-base/hal/chip/arcs/include/utils/co_dl_list.h" bodystart="55" bodyend="62"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="comment">/*</highlight></codeline>
+<codeline lineno="2"><highlight class="comment"><sp/>*<sp/>Doubly-linked<sp/>list</highlight></codeline>
+<codeline lineno="3"><highlight class="comment"><sp/>*<sp/>Copyright<sp/>(c)<sp/>2009-2019,<sp/>Jouni<sp/>Malinen<sp/>&lt;j@w1.fi&gt;</highlight></codeline>
+<codeline lineno="4"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="5"><highlight class="comment"><sp/>*<sp/>This<sp/>software<sp/>may<sp/>be<sp/>distributed<sp/>under<sp/>the<sp/>terms<sp/>of<sp/>the<sp/>BSD<sp/>license.</highlight></codeline>
+<codeline lineno="6"><highlight class="comment"><sp/>*<sp/>See<sp/>README<sp/>for<sp/>more<sp/>details.</highlight></codeline>
+<codeline lineno="7"><highlight class="comment"><sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="8"><highlight class="normal"></highlight><highlight class="preprocessor">#ifndef<sp/>DL_LIST_H</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="9"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>DL_LIST_H</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="10"><highlight class="normal"></highlight></codeline>
+<codeline lineno="11"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;stdio.h&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="12"><highlight class="normal"></highlight></codeline>
+<codeline lineno="16" refid="structdl__list" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="structdl__list" kindref="compound">dl_list</ref><sp/>{</highlight></codeline>
+<codeline lineno="17" refid="structdl__list_1ac79fda13622c575daa1596a8434b270d" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="structdl__list" kindref="compound">dl_list</ref><sp/>*<ref refid="structdl__list_1ac79fda13622c575daa1596a8434b270d" kindref="member">next</ref>;</highlight></codeline>
+<codeline lineno="18" refid="structdl__list_1afca3d6ddb75c1892430ea0000fa419e9" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="structdl__list" kindref="compound">dl_list</ref><sp/>*<ref refid="structdl__list_1afca3d6ddb75c1892430ea0000fa419e9" kindref="member">prev</ref>;</highlight></codeline>
+<codeline lineno="19"><highlight class="normal">};</highlight></codeline>
+<codeline lineno="20"><highlight class="normal"></highlight></codeline>
+<codeline lineno="21" refid="co__dl__list_8h_1a454aba4d25ab4a2c90d3bf2f91e32bb4" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>DL_LIST_HEAD_INIT(l)<sp/>{<sp/>&amp;(l),<sp/>&amp;(l)<sp/>}</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="22"><highlight class="normal"></highlight></codeline>
+<codeline lineno="23" refid="co__dl__list_8h_1aac1e6fad90b7f05461bb7d7e431c9732" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">inline</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="co__dl__list_8h_1aac1e6fad90b7f05461bb7d7e431c9732" kindref="member">dl_list_init</ref>(</highlight><highlight class="keyword">struct</highlight><highlight class="normal"><sp/><ref refid="structdl__list" kindref="compound">dl_list</ref><sp/>*list)</highlight></codeline>
+<codeline lineno="24"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="25"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>list-&gt;<ref refid="structdl__list_1ac79fda13622c575daa1596a8434b270d" kindref="member">next</ref><sp/>=<sp/>list;</highlight></codeline>
+<codeline lineno="26"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>list-&gt;<ref refid="structdl__list_1afca3d6ddb75c1892430ea0000fa419e9" kindref="member">prev</ref><sp/>=<sp/>list;</highlight></codeline>
+<codeline lineno="27"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="28"><highlight class="normal"></highlight></codeline>
+<codeline lineno="29" refid="co__dl__list_8h_1a510b1149f1ad575a37188210f8cd2258" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">inline</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="co__dl__list_8h_1a510b1149f1ad575a37188210f8cd2258" kindref="member">dl_list_add</ref>(</highlight><highlight class="keyword">struct</highlight><highlight class="normal"><sp/><ref refid="structdl__list" kindref="compound">dl_list</ref><sp/>*list,<sp/></highlight><highlight class="keyword">struct</highlight><highlight class="normal"><sp/><ref refid="structdl__list" kindref="compound">dl_list</ref><sp/>*item)</highlight></codeline>
+<codeline lineno="30"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="31"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>item-&gt;<ref refid="structdl__list_1ac79fda13622c575daa1596a8434b270d" kindref="member">next</ref><sp/>=<sp/>list-&gt;<ref refid="structdl__list_1ac79fda13622c575daa1596a8434b270d" kindref="member">next</ref>;</highlight></codeline>
+<codeline lineno="32"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>item-&gt;<ref refid="structdl__list_1afca3d6ddb75c1892430ea0000fa419e9" kindref="member">prev</ref><sp/>=<sp/>list;</highlight></codeline>
+<codeline lineno="33"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>list-&gt;<ref refid="structdl__list_1ac79fda13622c575daa1596a8434b270d" kindref="member">next</ref>-&gt;<ref refid="structdl__list_1afca3d6ddb75c1892430ea0000fa419e9" kindref="member">prev</ref><sp/>=<sp/>item;</highlight></codeline>
+<codeline lineno="34"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>list-&gt;<ref refid="structdl__list_1ac79fda13622c575daa1596a8434b270d" kindref="member">next</ref><sp/>=<sp/>item;</highlight></codeline>
+<codeline lineno="35"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="36"><highlight class="normal"></highlight></codeline>
+<codeline lineno="37" refid="co__dl__list_8h_1a0db0a094a1fdf240ff962a247f78f49a" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">inline</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="co__dl__list_8h_1a0db0a094a1fdf240ff962a247f78f49a" kindref="member">dl_list_add_tail</ref>(</highlight><highlight class="keyword">struct</highlight><highlight class="normal"><sp/><ref refid="structdl__list" kindref="compound">dl_list</ref><sp/>*list,<sp/></highlight><highlight class="keyword">struct</highlight><highlight class="normal"><sp/><ref refid="structdl__list" kindref="compound">dl_list</ref><sp/>*item)</highlight></codeline>
+<codeline lineno="38"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="39"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="co__dl__list_8h_1a510b1149f1ad575a37188210f8cd2258" kindref="member">dl_list_add</ref>(list-&gt;<ref refid="structdl__list_1afca3d6ddb75c1892430ea0000fa419e9" kindref="member">prev</ref>,<sp/>item);</highlight></codeline>
+<codeline lineno="40"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="41"><highlight class="normal"></highlight></codeline>
+<codeline lineno="42" refid="co__dl__list_8h_1a79500a9a354d9540b4075fa52116a87e" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">inline</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="co__dl__list_8h_1a79500a9a354d9540b4075fa52116a87e" kindref="member">dl_list_del</ref>(</highlight><highlight class="keyword">struct</highlight><highlight class="normal"><sp/><ref refid="structdl__list" kindref="compound">dl_list</ref><sp/>*item)</highlight></codeline>
+<codeline lineno="43"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="44"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>item-&gt;<ref refid="structdl__list_1ac79fda13622c575daa1596a8434b270d" kindref="member">next</ref>-&gt;<ref refid="structdl__list_1afca3d6ddb75c1892430ea0000fa419e9" kindref="member">prev</ref><sp/>=<sp/>item-&gt;<ref refid="structdl__list_1afca3d6ddb75c1892430ea0000fa419e9" kindref="member">prev</ref>;</highlight></codeline>
+<codeline lineno="45"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>item-&gt;<ref refid="structdl__list_1afca3d6ddb75c1892430ea0000fa419e9" kindref="member">prev</ref>-&gt;<ref refid="structdl__list_1ac79fda13622c575daa1596a8434b270d" kindref="member">next</ref><sp/>=<sp/>item-&gt;<ref refid="structdl__list_1ac79fda13622c575daa1596a8434b270d" kindref="member">next</ref>;</highlight></codeline>
+<codeline lineno="46"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>item-&gt;<ref refid="structdl__list_1ac79fda13622c575daa1596a8434b270d" kindref="member">next</ref><sp/>=<sp/><ref refid="ic__message_8c_1a070d2ce7b6bb7e5c05602aa8c308d0c4" kindref="member">NULL</ref>;</highlight></codeline>
+<codeline lineno="47"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>item-&gt;<ref refid="structdl__list_1afca3d6ddb75c1892430ea0000fa419e9" kindref="member">prev</ref><sp/>=<sp/><ref refid="ic__message_8c_1a070d2ce7b6bb7e5c05602aa8c308d0c4" kindref="member">NULL</ref>;</highlight></codeline>
+<codeline lineno="48"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="49"><highlight class="normal"></highlight></codeline>
+<codeline lineno="50" refid="co__dl__list_8h_1a90559accfc34fde53040f1adcacef87f" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">inline</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="co__dl__list_8h_1a90559accfc34fde53040f1adcacef87f" kindref="member">dl_list_empty</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">struct</highlight><highlight class="normal"><sp/><ref refid="structdl__list" kindref="compound">dl_list</ref><sp/>*list)</highlight></codeline>
+<codeline lineno="51"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="52"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>list-&gt;<ref refid="structdl__list_1ac79fda13622c575daa1596a8434b270d" kindref="member">next</ref><sp/>==<sp/>list;</highlight></codeline>
+<codeline lineno="53"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="54"><highlight class="normal"></highlight></codeline>
+<codeline lineno="55" refid="co__dl__list_8h_1a2a2762a1455b527ea993ac0f2b83a130" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">inline</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">unsigned</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="co__dl__list_8h_1a2a2762a1455b527ea993ac0f2b83a130" kindref="member">dl_list_len</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">struct</highlight><highlight class="normal"><sp/><ref refid="structdl__list" kindref="compound">dl_list</ref><sp/>*list)</highlight></codeline>
+<codeline lineno="56"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="57"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="structdl__list" kindref="compound">dl_list</ref><sp/>*item;</highlight></codeline>
+<codeline lineno="58"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>count<sp/>=<sp/>0;</highlight></codeline>
+<codeline lineno="59"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">for</highlight><highlight class="normal"><sp/>(item<sp/>=<sp/>list-&gt;<ref refid="structdl__list_1ac79fda13622c575daa1596a8434b270d" kindref="member">next</ref>;<sp/>item<sp/>!=<sp/>list;<sp/>item<sp/>=<sp/>item-&gt;<ref refid="structdl__list_1ac79fda13622c575daa1596a8434b270d" kindref="member">next</ref>)</highlight></codeline>
+<codeline lineno="60"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>count++;</highlight></codeline>
+<codeline lineno="61"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>count;</highlight></codeline>
+<codeline lineno="62"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="63"><highlight class="normal"></highlight></codeline>
+<codeline lineno="64" refid="co__dl__list_8h_1a70f0db94023bbe2508bf1be77b036373" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>dl_list_entry(item,<sp/>type,<sp/>member)<sp/>\</highlight></codeline>
+<codeline lineno="65"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>((type<sp/>*)<sp/>((char<sp/>*)<sp/>item<sp/>-<sp/>offsetof(type,<sp/>member)))</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="66"><highlight class="normal"></highlight></codeline>
+<codeline lineno="67" refid="co__dl__list_8h_1a8ce925d0931f33a694c7b8d97be15f83" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>dl_list_first(list,<sp/>type,<sp/>member)<sp/>\</highlight></codeline>
+<codeline lineno="68"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(dl_list_empty((list))<sp/>?<sp/>NULL<sp/>:<sp/>\</highlight></codeline>
+<codeline lineno="69"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>dl_list_entry((list)-&gt;next,<sp/>type,<sp/>member))</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="70"><highlight class="normal"></highlight></codeline>
+<codeline lineno="71" refid="co__dl__list_8h_1ad3ec952dc218648003cd71e9cd1a26a6" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>dl_list_last(list,<sp/>type,<sp/>member)<sp/>\</highlight></codeline>
+<codeline lineno="72"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(dl_list_empty((list))<sp/>?<sp/>NULL<sp/>:<sp/>\</highlight></codeline>
+<codeline lineno="73"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>dl_list_entry((list)-&gt;prev,<sp/>type,<sp/>member))</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="74"><highlight class="normal"></highlight></codeline>
+<codeline lineno="75" refid="co__dl__list_8h_1a77396de7cd653c23197d415f82f34def" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>dl_list_for_each(item,<sp/>list,<sp/>type,<sp/>member)<sp/>\</highlight></codeline>
+<codeline lineno="76"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>for<sp/>(item<sp/>=<sp/>dl_list_entry((list)-&gt;next,<sp/>type,<sp/>member);<sp/>\</highlight></codeline>
+<codeline lineno="77"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&amp;item-&gt;member<sp/>!=<sp/>(list);<sp/>\</highlight></codeline>
+<codeline lineno="78"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>item<sp/>=<sp/>dl_list_entry(item-&gt;member.next,<sp/>type,<sp/>member))</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="79"><highlight class="normal"></highlight></codeline>
+<codeline lineno="80" refid="co__dl__list_8h_1a18714979efbb5e00672f33900f6462cb" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>dl_list_for_each_safe(item,<sp/>n,<sp/>list,<sp/>type,<sp/>member)<sp/>\</highlight></codeline>
+<codeline lineno="81"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>for<sp/>(item<sp/>=<sp/>dl_list_entry((list)-&gt;next,<sp/>type,<sp/>member),<sp/>\</highlight></codeline>
+<codeline lineno="82"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>n<sp/>=<sp/>dl_list_entry(item-&gt;member.next,<sp/>type,<sp/>member);<sp/>\</highlight></codeline>
+<codeline lineno="83"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&amp;item-&gt;member<sp/>!=<sp/>(list);<sp/>\</highlight></codeline>
+<codeline lineno="84"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>item<sp/>=<sp/>n,<sp/>n<sp/>=<sp/>dl_list_entry(n-&gt;member.next,<sp/>type,<sp/>member))</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="85"><highlight class="normal"></highlight></codeline>
+<codeline lineno="86" refid="co__dl__list_8h_1aaba024cdd6d7c280937bafe63082d69c" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>dl_list_for_each_reverse(item,<sp/>list,<sp/>type,<sp/>member)<sp/>\</highlight></codeline>
+<codeline lineno="87"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>for<sp/>(item<sp/>=<sp/>dl_list_entry((list)-&gt;prev,<sp/>type,<sp/>member);<sp/>\</highlight></codeline>
+<codeline lineno="88"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&amp;item-&gt;member<sp/>!=<sp/>(list);<sp/>\</highlight></codeline>
+<codeline lineno="89"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>item<sp/>=<sp/>dl_list_entry(item-&gt;member.prev,<sp/>type,<sp/>member))</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="90"><highlight class="normal"></highlight></codeline>
+<codeline lineno="91" refid="co__dl__list_8h_1a11c3f290d911ebf93e42fc75c0560d10" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>DEFINE_DL_LIST(name)<sp/>\</highlight></codeline>
+<codeline lineno="92"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>struct<sp/>dl_list<sp/>name<sp/>=<sp/>{<sp/>&amp;(name),<sp/>&amp;(name)<sp/>}</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="93"><highlight class="normal"></highlight></codeline>
+<codeline lineno="94"><highlight class="normal"></highlight><highlight class="preprocessor">#endif<sp/></highlight><highlight class="comment">/*<sp/>DL_LIST_H<sp/>*/</highlight><highlight class="preprocessor"></highlight></codeline>
+    </programlisting>
+    <location file="arcs-base/hal/chip/arcs/include/utils/co_dl_list.h"/>
+  </compounddef>
+</doxygen>

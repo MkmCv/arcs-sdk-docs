@@ -1,0 +1,10 @@
+var structBT__MODEM__REG__BT__RX__DEMOD__VITERBI__BITS =
+[
+    [ "RESV_27_31", "structBT__MODEM__REG__BT__RX__DEMOD__VITERBI__BITS.html#a5297ab96e6c272e1be4946106dda22b1", null ],
+    [ "RX_DEMOD_IQ", "structBT__MODEM__REG__BT__RX__DEMOD__VITERBI__BITS.html#a6fc1231829c5d29de73d3eba28710a30", null ],
+    [ "RX_VITERBI_SAMPLE_TRACK_ON", "structBT__MODEM__REG__BT__RX__DEMOD__VITERBI__BITS.html#afce6b85d74c5f74211e7ab7e015b83c1", null ],
+    [ "RX_VITERBI_TIME_TRACK_THD", "structBT__MODEM__REG__BT__RX__DEMOD__VITERBI__BITS.html#ab14863ad1f723108881a595f9f07137d", null ],
+    [ "RX_VITERBI_U_DC", "structBT__MODEM__REG__BT__RX__DEMOD__VITERBI__BITS.html#a99cc56648970bf7d8120bc08741e8b7c", null ],
+    [ "RX_VITERBI_U_ERR", "structBT__MODEM__REG__BT__RX__DEMOD__VITERBI__BITS.html#ae2f937b6ce4df5bf0f9c067d48d8c966", null ],
+    [ "RX_VITERBI_U_SAM", "structBT__MODEM__REG__BT__RX__DEMOD__VITERBI__BITS.html#ac43240101099ac3241224bfa2f206ee4", null ]
+];

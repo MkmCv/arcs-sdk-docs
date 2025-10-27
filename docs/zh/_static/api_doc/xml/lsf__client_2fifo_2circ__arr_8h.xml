@@ -1,0 +1,581 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="lsf__client_2fifo_2circ__arr_8h" kind="file" language="C++">
+    <compoundname>circ_arr.h</compoundname>
+    <includedby refid="lsf__client_2fifo_2fifo_8h" local="yes">arcs-base/hal/chip/arcs/include/lsf_client/fifo/fifo.h</includedby>
+    <invincdepgraph>
+      <node id="1">
+        <label>arcs-base/hal/chip/arcs/include/lsf_client/fifo/circ_arr.h</label>
+        <link refid="lsf__client_2fifo_2circ__arr_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>arcs-base/hal/chip/arcs/include/lsf_client/fifo/fifo.h</label>
+        <link refid="lsf__client_2fifo_2fifo_8h"/>
+      </node>
+    </invincdepgraph>
+    <sectiondef kind="user-defined">
+      <header>Wrapping macros</header>
+      <description><para>Macros that wrap pointers in circular arrays </para>
+</description>
+      <memberdef kind="define" id="lsf__client_2fifo_2circ__arr_8h_1a514a4caf9ce228ac859fa6b49eb322f9" prot="public" static="no">
+        <name>CIRC_ARR_WRAP_END</name>
+        <param><defname>ptr</defname></param>
+        <param><defname>base</defname></param>
+        <param><defname>end</defname></param>
+        <initializer>    ((ptr) == (end) ? (base) : (ptr))</initializer>
+        <briefdescription>
+<para>wraps a ptr that may have reached the boundary </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/lsf_client/fifo/circ_arr.h" line="52" column="11" bodyfile="arcs-base/hal/chip/arcs/include/lsf_client/fifo/circ_arr.h" bodystart="52" bodyend="53"/>
+      </memberdef>
+      <memberdef kind="define" id="lsf__client_2fifo_2circ__arr_8h_1a67766b36015dc3214d5a8bbbd991c61f" prot="public" static="no">
+        <name>CIRC_ARR_WRAP_FWD</name>
+        <param><defname>ptr</defname></param>
+        <param><defname>end</defname></param>
+        <param><defname>sz</defname></param>
+        <initializer>    ((ptr) &gt;= (end) ? (ptr) - (sz) : (ptr))</initializer>
+        <briefdescription>
+<para>wraps a ptr that may have reached or gone beyond boundary </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/lsf_client/fifo/circ_arr.h" line="56" column="11" bodyfile="arcs-base/hal/chip/arcs/include/lsf_client/fifo/circ_arr.h" bodystart="56" bodyend="57"/>
+      </memberdef>
+      <memberdef kind="define" id="lsf__client_2fifo_2circ__arr_8h_1aa43472bb37d77e7af6cd67ebb2667af7" prot="public" static="no">
+        <name>CIRC_ARR_WRAP_REV</name>
+        <param><defname>ptr</defname></param>
+        <param><defname>base</defname></param>
+        <param><defname>sz</defname></param>
+        <initializer>    ((ptr) &lt; (base) ? (ptr) + (sz) : (ptr))</initializer>
+        <briefdescription>
+<para>reverse-wraps a pointer that has underflowed below the base address </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/lsf_client/fifo/circ_arr.h" line="60" column="11" bodyfile="arcs-base/hal/chip/arcs/include/lsf_client/fifo/circ_arr.h" bodystart="60" bodyend="61"/>
+      </memberdef>
+      <memberdef kind="define" id="lsf__client_2fifo_2circ__arr_8h_1abe906e9a1b8d2eb6fd43a1498f9db487" prot="public" static="no">
+        <name>CIRC_ARR_WRAP</name>
+        <param><defname>ptr</defname></param>
+        <param><defname>base</defname></param>
+        <param><defname>end</defname></param>
+        <param><defname>sz</defname></param>
+        <initializer>    ((ptr) &lt; (base) ? (ptr) + (sz) : ((ptr) &gt;= (end) ? (ptr) - (sz) : (ptr)))</initializer>
+        <briefdescription>
+<para>adjusts for both overflow and underflow </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/lsf_client/fifo/circ_arr.h" line="64" column="11" bodyfile="arcs-base/hal/chip/arcs/include/lsf_client/fifo/circ_arr.h" bodystart="64" bodyend="65"/>
+      </memberdef>
+      <memberdef kind="define" id="lsf__client_2fifo_2circ__arr_8h_1a66252b58722a8b4fbb7899b61e0acbb8" prot="public" static="no">
+        <name>CIRC_ARR_ADV_PTR</name>
+        <param><defname>ptr</defname></param>
+        <param><defname>base</defname></param>
+        <param><defname>end</defname></param>
+        <initializer>    <ref refid="lsf__client_2fifo_2circ__arr_8h_1a514a4caf9ce228ac859fa6b49eb322f9" kindref="member">CIRC_ARR_WRAP_END</ref> (ptr + 1, base, end)</initializer>
+        <briefdescription>
+<para>advances a ptr, wraps around if necessary </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/lsf_client/fifo/circ_arr.h" line="68" column="11" bodyfile="arcs-base/hal/chip/arcs/include/lsf_client/fifo/circ_arr.h" bodystart="68" bodyend="69"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="user-defined">
+      <header>Counting macros</header>
+      <memberdef kind="define" id="lsf__client_2fifo_2circ__arr_8h_1a445fda78838aa09b939c6eead21f1425" prot="public" static="no">
+        <name>CIRC_ARR_EMPTY</name>
+        <param><defname>head</defname></param>
+        <param><defname>tail</defname></param>
+        <initializer>    ((head) == (tail))</initializer>
+        <briefdescription>
+<para>checks whether whether the circular array is empty </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/lsf_client/fifo/circ_arr.h" line="75" column="11" bodyfile="arcs-base/hal/chip/arcs/include/lsf_client/fifo/circ_arr.h" bodystart="75" bodyend="76"/>
+      </memberdef>
+      <memberdef kind="define" id="lsf__client_2fifo_2circ__arr_8h_1a91640642e1f70953c9af539f5a77ff14" prot="public" static="no">
+        <name>CIRC_ARR_NO_DS_USED</name>
+        <param><defname>head_index</defname></param>
+        <param><defname>tail_index</defname></param>
+        <param><defname>index_sz</defname></param>
+        <initializer>    (<ref refid="lsf__client_2fifo_2circ__arr_8h_1abe906e9a1b8d2eb6fd43a1498f9db487" kindref="member">CIRC_ARR_WRAP</ref>((tail_index)-(head_index), 0, index_sz, index_sz))</initializer>
+        <briefdescription>
+<para>counts used slots </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/lsf_client/fifo/circ_arr.h" line="79" column="11" bodyfile="arcs-base/hal/chip/arcs/include/lsf_client/fifo/circ_arr.h" bodystart="79" bodyend="80"/>
+      </memberdef>
+      <memberdef kind="define" id="lsf__client_2fifo_2circ__arr_8h_1af933507ed28807cf9488b735ce9d3ddb" prot="public" static="no">
+        <name>CIRC_ARR_USED</name>
+        <param><defname>head</defname></param>
+        <param><defname>tail</defname></param>
+        <param><defname>sz</defname></param>
+        <initializer>    <ref refid="lsf__client_2fifo_2circ__arr_8h_1aa43472bb37d77e7af6cd67ebb2667af7" kindref="member">CIRC_ARR_WRAP_REV</ref> ((tail) - (head), 0, sz)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/lsf_client/fifo/circ_arr.h" line="82" column="11" bodyfile="arcs-base/hal/chip/arcs/include/lsf_client/fifo/circ_arr.h" bodystart="82" bodyend="83"/>
+      </memberdef>
+      <memberdef kind="define" id="lsf__client_2fifo_2circ__arr_8h_1a22df285f79d90f984161a109f6ff852d" prot="public" static="no">
+        <name>CIRC_ARR_LUSED</name>
+        <param><defname>head</defname></param>
+        <param><defname>tail</defname></param>
+        <param><defname>end</defname></param>
+        <initializer>    ((tail) &gt;= (head) ? (tail) - (head) : (end) - (head))</initializer>
+        <briefdescription>
+<para>counts the number of contiguous slots available starting at <computeroutput>head</computeroutput> </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/lsf_client/fifo/circ_arr.h" line="100" column="11" bodyfile="arcs-base/hal/chip/arcs/include/lsf_client/fifo/circ_arr.h" bodystart="100" bodyend="101"/>
+      </memberdef>
+      <memberdef kind="define" id="lsf__client_2fifo_2circ__arr_8h_1a70933961b27327307571408237064adc" prot="public" static="no">
+        <name>CIRC_ARR_NO_DS_FULL</name>
+        <param><defname>head_index</defname></param>
+        <param><defname>tail_index</defname></param>
+        <param><defname>index_sz</defname></param>
+        <param><defname>sz</defname></param>
+        <initializer>    ((<ref refid="lsf__client_2fifo_2circ__arr_8h_1abe906e9a1b8d2eb6fd43a1498f9db487" kindref="member">CIRC_ARR_WRAP</ref>((tail_index)-(head_index), 0, index_sz, index_sz)) == (sz))</initializer>
+        <briefdescription>
+<para>checks for fullness under NO dummy slot convention </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/lsf_client/fifo/circ_arr.h" line="105" column="11" bodyfile="arcs-base/hal/chip/arcs/include/lsf_client/fifo/circ_arr.h" bodystart="105" bodyend="106"/>
+      </memberdef>
+      <memberdef kind="define" id="lsf__client_2fifo_2circ__arr_8h_1a0338522df550296ad1dfc28344e33073" prot="public" static="no">
+        <name>CIRC_ARR_DS_FULL</name>
+        <param><defname>head</defname></param>
+        <param><defname>tail</defname></param>
+        <param><defname>sz</defname></param>
+        <initializer>    (((tail) + 1 - (head) == 0) || ((tail) + 1 - (head) == (sz)))</initializer>
+        <briefdescription>
+<para>checks for fullness under dummy slot convention </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/lsf_client/fifo/circ_arr.h" line="109" column="11" bodyfile="arcs-base/hal/chip/arcs/include/lsf_client/fifo/circ_arr.h" bodystart="109" bodyend="110"/>
+      </memberdef>
+      <memberdef kind="define" id="lsf__client_2fifo_2circ__arr_8h_1a24ba103d038d64356da961b3e069d92e" prot="public" static="no">
+        <name>CIRC_ARR_NO_DS_AVAIL</name>
+        <param><defname>head_index</defname></param>
+        <param><defname>tail_index</defname></param>
+        <param><defname>index_sz</defname></param>
+        <param><defname>sz</defname></param>
+        <initializer>    (sz - (<ref refid="lsf__client_2fifo_2circ__arr_8h_1abe906e9a1b8d2eb6fd43a1498f9db487" kindref="member">CIRC_ARR_WRAP</ref>((tail_index) - (head_index), 0, index_sz, index_sz)))</initializer>
+        <briefdescription>
+<para>counts available slots (excluding dummy slot) under No dummy slot convention </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/lsf_client/fifo/circ_arr.h" line="113" column="11" bodyfile="arcs-base/hal/chip/arcs/include/lsf_client/fifo/circ_arr.h" bodystart="113" bodyend="114"/>
+      </memberdef>
+      <memberdef kind="define" id="lsf__client_2fifo_2circ__arr_8h_1a56dc36ad4b276be6b5afaed90fb47059" prot="public" static="no">
+        <name>CIRC_ARR_DS_AVAIL</name>
+        <param><defname>head</defname></param>
+        <param><defname>tail</defname></param>
+        <param><defname>sz</defname></param>
+        <initializer>    <ref refid="lsf__client_2fifo_2circ__arr_8h_1aa43472bb37d77e7af6cd67ebb2667af7" kindref="member">CIRC_ARR_WRAP_REV</ref> (head - 1 - tail, 0, sz)</initializer>
+        <briefdescription>
+<para>counts available slots (excluding dummy slot) </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/lsf_client/fifo/circ_arr.h" line="132" column="11" bodyfile="arcs-base/hal/chip/arcs/include/lsf_client/fifo/circ_arr.h" bodystart="132" bodyend="133"/>
+      </memberdef>
+      <memberdef kind="define" id="lsf__client_2fifo_2circ__arr_8h_1ad83193b86e63c4dcaf83d7f8ca44f541" prot="public" static="no">
+        <name>CIRC_ARR_DS_LAVAIL</name>
+        <param><defname>base</defname></param>
+        <param><defname>end</defname></param>
+        <param><defname>head</defname></param>
+        <param><defname>tail</defname></param>
+        <param><defname>sz</defname></param>
+        <initializer>    ((head) &lt;= (tail) \
+     ? (end) - (tail) - ((head) == (base) ? 1 : 0) \
+     : <ref refid="lsf__client_2fifo_2circ__arr_8h_1a56dc36ad4b276be6b5afaed90fb47059" kindref="member">CIRC_ARR_DS_AVAIL</ref> (head, tail, sz) \
+    )</initializer>
+        <briefdescription>
+<para>counts available contiguous slots (no wrap-around) </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/lsf_client/fifo/circ_arr.h" line="136" column="11" bodyfile="arcs-base/hal/chip/arcs/include/lsf_client/fifo/circ_arr.h" bodystart="136" bodyend="140"/>
+      </memberdef>
+      <memberdef kind="function" id="lsf__client_2fifo_2circ__arr_8h_1abd1f72d05ab626fd1271d52775419443" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>int</type>
+        <definition>static int CIRC_ARR_NO_DS_LUSED</definition>
+        <argsstring>(int head_index, int tail_index, int index_sz, int sz)</argsstring>
+        <name>CIRC_ARR_NO_DS_LUSED</name>
+        <param>
+          <type>int</type>
+          <declname>head_index</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>tail_index</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>index_sz</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>sz</declname>
+        </param>
+        <briefdescription>
+<para>counts the number of contiguous slots available starting at head under No dummy slot convention </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/lsf_client/fifo/circ_arr.h" line="86" column="23" bodyfile="arcs-base/hal/chip/arcs/include/lsf_client/fifo/circ_arr.h" bodystart="86" bodyend="97"/>
+      </memberdef>
+      <memberdef kind="function" id="lsf__client_2fifo_2circ__arr_8h_1a1c281c13a18fad9a270c8de1c4628fea" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>int</type>
+        <definition>static int CIRC_ARR_NO_DS_LAVAIL</definition>
+        <argsstring>(int head_index, int tail_index, int index_sz, int sz)</argsstring>
+        <name>CIRC_ARR_NO_DS_LAVAIL</name>
+        <param>
+          <type>int</type>
+          <declname>head_index</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>tail_index</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>index_sz</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>sz</declname>
+        </param>
+        <briefdescription>
+<para>counts available contiguous slots (no wrap-around) under No dummy slot convention </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/lsf_client/fifo/circ_arr.h" line="117" column="23" bodyfile="arcs-base/hal/chip/arcs/include/lsf_client/fifo/circ_arr.h" bodystart="117" bodyend="129"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="user-defined">
+      <header>&quot;Power of 2&quot; macros</header>
+      <description><para>Special versions of counting and wrapping macros that assume <computeroutput>size</computeroutput> is a power of 2 and <computeroutput>mask == size - 1</computeroutput> </para>
+</description>
+      <memberdef kind="define" id="lsf__client_2fifo_2circ__arr_8h_1ae1008dfa1e39d083906503ebfd0201a7" prot="public" static="no">
+        <name>CIRC_ARR_P2_OFFSET</name>
+        <param><defname>ptr</defname></param>
+        <param><defname>base</defname></param>
+        <param><defname>mask</defname></param>
+        <initializer>    (((ptr) - (base)) &amp; (mask))</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/lsf_client/fifo/circ_arr.h" line="147" column="11" bodyfile="arcs-base/hal/chip/arcs/include/lsf_client/fifo/circ_arr.h" bodystart="147" bodyend="148"/>
+      </memberdef>
+      <memberdef kind="define" id="lsf__client_2fifo_2circ__arr_8h_1a65b6627676b4a27fdef615f88e0d2b02" prot="public" static="no">
+        <name>CIRC_ARR_P2_WRAP</name>
+        <param><defname>ptr</defname></param>
+        <param><defname>base</defname></param>
+        <param><defname>mask</defname></param>
+        <initializer>    ((base) + <ref refid="lsf__client_2fifo_2circ__arr_8h_1ae1008dfa1e39d083906503ebfd0201a7" kindref="member">CIRC_ARR_P2_OFFSET</ref> (ptr, base, mask))</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/lsf_client/fifo/circ_arr.h" line="150" column="11" bodyfile="arcs-base/hal/chip/arcs/include/lsf_client/fifo/circ_arr.h" bodystart="150" bodyend="151"/>
+      </memberdef>
+      <memberdef kind="define" id="lsf__client_2fifo_2circ__arr_8h_1a41773f3eac4cea0a2fd47596315abb0b" prot="public" static="no">
+        <name>CIRC_ARR_P2_ADV_PTR</name>
+        <param><defname>ptr</defname></param>
+        <param><defname>base</defname></param>
+        <param><defname>mask</defname></param>
+        <initializer>    <ref refid="lsf__client_2fifo_2circ__arr_8h_1a65b6627676b4a27fdef615f88e0d2b02" kindref="member">CIRC_ARR_P2_WRAP</ref> (ptr + 1, base, mask)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/lsf_client/fifo/circ_arr.h" line="153" column="11" bodyfile="arcs-base/hal/chip/arcs/include/lsf_client/fifo/circ_arr.h" bodystart="153" bodyend="154"/>
+      </memberdef>
+      <memberdef kind="define" id="lsf__client_2fifo_2circ__arr_8h_1acb750cf244ecdd8db9f082226dab227f" prot="public" static="no">
+        <name>CIRC_ARR_P2_USED</name>
+        <param><defname>head</defname></param>
+        <param><defname>tail</defname></param>
+        <param><defname>mask</defname></param>
+        <initializer>    <ref refid="lsf__client_2fifo_2circ__arr_8h_1ae1008dfa1e39d083906503ebfd0201a7" kindref="member">CIRC_ARR_P2_OFFSET</ref> (tail, head, mask)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/lsf_client/fifo/circ_arr.h" line="156" column="11" bodyfile="arcs-base/hal/chip/arcs/include/lsf_client/fifo/circ_arr.h" bodystart="156" bodyend="157"/>
+      </memberdef>
+      <memberdef kind="define" id="lsf__client_2fifo_2circ__arr_8h_1ad64ff365e6c3b3a034da84272da675d4" prot="public" static="no">
+        <name>CIRC_ARR_P2_DS_FULL</name>
+        <param><defname>head</defname></param>
+        <param><defname>tail</defname></param>
+        <param><defname>mask</defname></param>
+        <initializer>    (<ref refid="lsf__client_2fifo_2circ__arr_8h_1ae1008dfa1e39d083906503ebfd0201a7" kindref="member">CIRC_ARR_P2_OFFSET</ref> (head, tail, mask) == 1)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/lsf_client/fifo/circ_arr.h" line="159" column="11" bodyfile="arcs-base/hal/chip/arcs/include/lsf_client/fifo/circ_arr.h" bodystart="159" bodyend="160"/>
+      </memberdef>
+      <memberdef kind="define" id="lsf__client_2fifo_2circ__arr_8h_1a8f10db6b793df87e228dcda48eebe95d" prot="public" static="no">
+        <name>CIRC_ARR_P2_DS_AVAIL</name>
+        <param><defname>head</defname></param>
+        <param><defname>tail</defname></param>
+        <param><defname>mask</defname></param>
+        <initializer>    <ref refid="lsf__client_2fifo_2circ__arr_8h_1ae1008dfa1e39d083906503ebfd0201a7" kindref="member">CIRC_ARR_P2_OFFSET</ref> (tail - 1, head, mask)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/lsf_client/fifo/circ_arr.h" line="162" column="11" bodyfile="arcs-base/hal/chip/arcs/include/lsf_client/fifo/circ_arr.h" bodystart="162" bodyend="163"/>
+      </memberdef>
+      <memberdef kind="define" id="lsf__client_2fifo_2circ__arr_8h_1a9c41368ad271e15d63e1eec9851edb7f" prot="public" static="no">
+        <name>CIRC_ARR_P2_DS_LAVAIL</name>
+        <param><defname>base</defname></param>
+        <param><defname>end</defname></param>
+        <param><defname>head</defname></param>
+        <param><defname>tail</defname></param>
+        <param><defname>mask</defname></param>
+        <initializer>    ((head) &lt;= (tail) \
+     ? (end) - (tail) - ((head) == (base) ? 1 : 0) \
+     : <ref refid="lsf__client_2fifo_2circ__arr_8h_1a8f10db6b793df87e228dcda48eebe95d" kindref="member">CIRC_ARR_P2_DS_AVAIL</ref> (head, tail, mask) \
+    )</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/lsf_client/fifo/circ_arr.h" line="165" column="11" bodyfile="arcs-base/hal/chip/arcs/include/lsf_client/fifo/circ_arr.h" bodystart="165" bodyend="169"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="define">
+      <memberdef kind="define" id="lsf__client_2fifo_2circ__arr_8h_1a718749e18d63ca0d6b0d1b918efb41d6" prot="public" static="no">
+        <name>STATIC_INLINE</name>
+        <initializer>static inline</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Qualifier for inline functions declared in FifoEmbed headers. Defaults to &apos;static inline&apos; if not predefined. If the C compiler does not support &apos;inline&apos;, define to &apos;static&apos; </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/lsf_client/fifo/circ_arr.h" line="45" column="11" bodyfile="arcs-base/hal/chip/arcs/include/lsf_client/fifo/circ_arr.h" bodystart="45" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>Primitive operations on circular arrays. <simplesect kind="author"><para>Dan A. Muresan </para>
+</simplesect>
+<simplesect kind="date"><para>July - September 2003 </para>
+</simplesect>
+</para>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="comment">/*</highlight></codeline>
+<codeline lineno="2"><highlight class="comment">Copyright<sp/>(c)<sp/>2004-2006,<sp/>Dan<sp/>Muresan</highlight></codeline>
+<codeline lineno="3"><highlight class="comment">All<sp/>rights<sp/>reserved.</highlight></codeline>
+<codeline lineno="4"><highlight class="comment"></highlight></codeline>
+<codeline lineno="5"><highlight class="comment">Redistribution<sp/>and<sp/>use<sp/>in<sp/>source<sp/>and<sp/>binary<sp/>forms,<sp/>with<sp/>or<sp/>without</highlight></codeline>
+<codeline lineno="6"><highlight class="comment">modification,<sp/>are<sp/>permitted<sp/>provided<sp/>that<sp/>the<sp/>following<sp/>conditions<sp/>are</highlight></codeline>
+<codeline lineno="7"><highlight class="comment">met:</highlight></codeline>
+<codeline lineno="8"><highlight class="comment"></highlight></codeline>
+<codeline lineno="9"><highlight class="comment">*<sp/>Redistributions<sp/>of<sp/>source<sp/>code<sp/>must<sp/>retain<sp/>the<sp/>above<sp/>copyright<sp/>notice,</highlight></codeline>
+<codeline lineno="10"><highlight class="comment">this<sp/>list<sp/>of<sp/>conditions<sp/>and<sp/>the<sp/>following<sp/>disclaimer.</highlight></codeline>
+<codeline lineno="11"><highlight class="comment"></highlight></codeline>
+<codeline lineno="12"><highlight class="comment">*<sp/>Redistributions<sp/>in<sp/>binary<sp/>form<sp/>must<sp/>reproduce<sp/>the<sp/>above<sp/>copyright</highlight></codeline>
+<codeline lineno="13"><highlight class="comment">notice,<sp/>this<sp/>list<sp/>of<sp/>conditions<sp/>and<sp/>the<sp/>following<sp/>disclaimer<sp/>in<sp/>the</highlight></codeline>
+<codeline lineno="14"><highlight class="comment">documentation<sp/>and/or<sp/>other<sp/>materials<sp/>provided<sp/>with<sp/>the<sp/>distribution.</highlight></codeline>
+<codeline lineno="15"><highlight class="comment"></highlight></codeline>
+<codeline lineno="16"><highlight class="comment">*<sp/>The<sp/>names<sp/>of<sp/>the<sp/>copyright<sp/>holders<sp/>may<sp/>be<sp/>used<sp/>to<sp/>endorse<sp/>or<sp/>promote</highlight></codeline>
+<codeline lineno="17"><highlight class="comment">products<sp/>derived<sp/>from<sp/>this<sp/>software<sp/>without<sp/>specific<sp/>prior<sp/>written</highlight></codeline>
+<codeline lineno="18"><highlight class="comment">permission.</highlight></codeline>
+<codeline lineno="19"><highlight class="comment"></highlight></codeline>
+<codeline lineno="20"><highlight class="comment">THIS<sp/>SOFTWARE<sp/>IS<sp/>PROVIDED<sp/>BY<sp/>THE<sp/>COPYRIGHT<sp/>HOLDERS<sp/>AND<sp/>CONTRIBUTORS<sp/>&quot;AS</highlight></codeline>
+<codeline lineno="21"><highlight class="comment">IS&quot;<sp/>AND<sp/>ANY<sp/>EXPRESS<sp/>OR<sp/>IMPLIED<sp/>WARRANTIES,<sp/>INCLUDING,<sp/>BUT<sp/>NOT<sp/>LIMITED</highlight></codeline>
+<codeline lineno="22"><highlight class="comment">TO,<sp/>THE<sp/>IMPLIED<sp/>WARRANTIES<sp/>OF<sp/>MERCHANTABILITY<sp/>AND<sp/>FITNESS<sp/>FOR<sp/>A</highlight></codeline>
+<codeline lineno="23"><highlight class="comment">PARTICULAR<sp/>PURPOSE<sp/>ARE<sp/>DISCLAIMED.<sp/>IN<sp/>NO<sp/>EVENT<sp/>SHALL<sp/>THE<sp/>COPYRIGHT<sp/>OWNER</highlight></codeline>
+<codeline lineno="24"><highlight class="comment">OR<sp/>CONTRIBUTORS<sp/>BE<sp/>LIABLE<sp/>FOR<sp/>ANY<sp/>DIRECT,<sp/>INDIRECT,<sp/>INCIDENTAL,<sp/>SPECIAL,</highlight></codeline>
+<codeline lineno="25"><highlight class="comment">EXEMPLARY,<sp/>OR<sp/>CONSEQUENTIAL<sp/>DAMAGES<sp/>(INCLUDING,<sp/>BUT<sp/>NOT<sp/>LIMITED<sp/>TO,</highlight></codeline>
+<codeline lineno="26"><highlight class="comment">PROCUREMENT<sp/>OF<sp/>SUBSTITUTE<sp/>GOODS<sp/>OR<sp/>SERVICES;<sp/>LOSS<sp/>OF<sp/>USE,<sp/>DATA,<sp/>OR</highlight></codeline>
+<codeline lineno="27"><highlight class="comment">PROFITS;<sp/>OR<sp/>BUSINESS<sp/>INTERRUPTION)<sp/>HOWEVER<sp/>CAUSED<sp/>AND<sp/>ON<sp/>ANY<sp/>THEORY<sp/>OF</highlight></codeline>
+<codeline lineno="28"><highlight class="comment">LIABILITY,<sp/>WHETHER<sp/>IN<sp/>CONTRACT,<sp/>STRICT<sp/>LIABILITY,<sp/>OR<sp/>TORT<sp/>(INCLUDING</highlight></codeline>
+<codeline lineno="29"><highlight class="comment">NEGLIGENCE<sp/>OR<sp/>OTHERWISE)<sp/>ARISING<sp/>IN<sp/>ANY<sp/>WAY<sp/>OUT<sp/>OF<sp/>THE<sp/>USE<sp/>OF<sp/>THIS</highlight></codeline>
+<codeline lineno="30"><highlight class="comment">SOFTWARE,<sp/>EVEN<sp/>IF<sp/>ADVISED<sp/>OF<sp/>THE<sp/>POSSIBILITY<sp/>OF<sp/>SUCH<sp/>DAMAGE.</highlight></codeline>
+<codeline lineno="31"><highlight class="comment">*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="32"><highlight class="normal"></highlight></codeline>
+<codeline lineno="37"><highlight class="normal"></highlight></codeline>
+<codeline lineno="38"><highlight class="normal"></highlight><highlight class="preprocessor">#ifndef<sp/>__CIRC_ARR_H</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="39"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>__CIRC_ARR_H</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="40"><highlight class="normal"></highlight></codeline>
+<codeline lineno="41"><highlight class="normal"></highlight><highlight class="preprocessor">#ifndef<sp/>STATIC_INLINE</highlight></codeline>
+<codeline lineno="45" refid="lsf__client_2fifo_2circ__arr_8h_1a718749e18d63ca0d6b0d1b918efb41d6" refkind="member"><highlight class="preprocessor"><sp/><sp/>#define<sp/>STATIC_INLINE<sp/>static<sp/>inline</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="46"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="47"><highlight class="normal"></highlight></codeline>
+<codeline lineno="50"><highlight class="comment">//<sp/>@{</highlight></codeline>
+<codeline lineno="52" refid="lsf__client_2fifo_2circ__arr_8h_1a514a4caf9ce228ac859fa6b49eb322f9" refkind="member"><highlight class="preprocessor"><sp/><sp/>#define<sp/>CIRC_ARR_WRAP_END(<sp/>ptr,<sp/>base,<sp/>end<sp/>)<sp/>\</highlight></codeline>
+<codeline lineno="53"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>((ptr)<sp/>==<sp/>(end)<sp/>?<sp/>(base)<sp/>:<sp/>(ptr))</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="54"><highlight class="normal"></highlight></codeline>
+<codeline lineno="56" refid="lsf__client_2fifo_2circ__arr_8h_1a67766b36015dc3214d5a8bbbd991c61f" refkind="member"><highlight class="preprocessor"><sp/><sp/>#define<sp/>CIRC_ARR_WRAP_FWD(<sp/>ptr,<sp/>end,<sp/>sz<sp/>)<sp/>\</highlight></codeline>
+<codeline lineno="57"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>((ptr)<sp/>&gt;=<sp/>(end)<sp/>?<sp/>(ptr)<sp/>-<sp/>(sz)<sp/>:<sp/>(ptr))</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="58"><highlight class="normal"></highlight></codeline>
+<codeline lineno="60" refid="lsf__client_2fifo_2circ__arr_8h_1aa43472bb37d77e7af6cd67ebb2667af7" refkind="member"><highlight class="preprocessor"><sp/><sp/>#define<sp/>CIRC_ARR_WRAP_REV(<sp/>ptr,<sp/>base,<sp/>sz<sp/>)<sp/>\</highlight></codeline>
+<codeline lineno="61"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>((ptr)<sp/>&lt;<sp/>(base)<sp/>?<sp/>(ptr)<sp/>+<sp/>(sz)<sp/>:<sp/>(ptr))</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="62"><highlight class="normal"></highlight></codeline>
+<codeline lineno="64" refid="lsf__client_2fifo_2circ__arr_8h_1abe906e9a1b8d2eb6fd43a1498f9db487" refkind="member"><highlight class="preprocessor"><sp/><sp/>#define<sp/>CIRC_ARR_WRAP(<sp/>ptr,<sp/>base,<sp/>end,<sp/>sz<sp/>)<sp/>\</highlight></codeline>
+<codeline lineno="65"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>((ptr)<sp/>&lt;<sp/>(base)<sp/>?<sp/>(ptr)<sp/>+<sp/>(sz)<sp/>:<sp/>((ptr)<sp/>&gt;=<sp/>(end)<sp/>?<sp/>(ptr)<sp/>-<sp/>(sz)<sp/>:<sp/>(ptr)))</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="66"><highlight class="normal"></highlight></codeline>
+<codeline lineno="68" refid="lsf__client_2fifo_2circ__arr_8h_1a66252b58722a8b4fbb7899b61e0acbb8" refkind="member"><highlight class="preprocessor"><sp/><sp/>#define<sp/>CIRC_ARR_ADV_PTR(<sp/>ptr,<sp/>base,<sp/>end<sp/>)<sp/>\</highlight></codeline>
+<codeline lineno="69"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>CIRC_ARR_WRAP_END<sp/>(ptr<sp/>+<sp/>1,<sp/>base,<sp/>end)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="70"><highlight class="normal"></highlight><highlight class="comment">//<sp/>@}</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="71"><highlight class="normal"></highlight></codeline>
+<codeline lineno="73"><highlight class="comment">//<sp/>@{</highlight></codeline>
+<codeline lineno="75" refid="lsf__client_2fifo_2circ__arr_8h_1a445fda78838aa09b939c6eead21f1425" refkind="member"><highlight class="preprocessor"><sp/><sp/>#define<sp/>CIRC_ARR_EMPTY(<sp/>head,<sp/>tail<sp/>)<sp/>\</highlight></codeline>
+<codeline lineno="76"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>((head)<sp/>==<sp/>(tail))</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="77"><highlight class="normal"></highlight></codeline>
+<codeline lineno="79" refid="lsf__client_2fifo_2circ__arr_8h_1a91640642e1f70953c9af539f5a77ff14" refkind="member"><highlight class="preprocessor"><sp/><sp/>#define<sp/>CIRC_ARR_NO_DS_USED(<sp/>head_index,<sp/>tail_index,<sp/>index_sz<sp/>)<sp/>\</highlight></codeline>
+<codeline lineno="80"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>(CIRC_ARR_WRAP((tail_index)-(head_index),<sp/>0,<sp/>index_sz,<sp/>index_sz))</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="81"><highlight class="normal"></highlight></codeline>
+<codeline lineno="82" refid="lsf__client_2fifo_2circ__arr_8h_1af933507ed28807cf9488b735ce9d3ddb" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor"><sp/><sp/>#define<sp/>CIRC_ARR_USED(<sp/>head,<sp/>tail,<sp/>sz<sp/>)<sp/>\</highlight></codeline>
+<codeline lineno="83"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>CIRC_ARR_WRAP_REV<sp/>((tail)<sp/>-<sp/>(head),<sp/>0,<sp/>sz)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="84"><highlight class="normal"></highlight></codeline>
+<codeline lineno="86" refid="lsf__client_2fifo_2circ__arr_8h_1abd1f72d05ab626fd1271d52775419443" refkind="member"><highlight class="normal"><sp/><sp/><ref refid="lsf__client_2fifo_2circ__arr_8h_1a718749e18d63ca0d6b0d1b918efb41d6" kindref="member">STATIC_INLINE</ref><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="lsf__client_2fifo_2circ__arr_8h_1abd1f72d05ab626fd1271d52775419443" kindref="member">CIRC_ARR_NO_DS_LUSED</ref>(</highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>head_index,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>tail_index,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>index_sz,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>sz)<sp/>{</highlight></codeline>
+<codeline lineno="87"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>total<sp/>data<sp/>slots<sp/>=<sp/>(((tail_index)<sp/>-<sp/>(head_index)<sp/>+<sp/>(index_sz))<sp/>%<sp/>(index_sz))</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="88"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>gap<sp/>between<sp/>head<sp/>and<sp/>end:</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="89"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/><sp/><sp/><sp/>when<sp/>right<sp/>half<sp/>circle,<sp/>head<sp/>to<sp/>half<sp/>end;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="90"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/><sp/><sp/><sp/>when<sp/>left<sp/>half<sp/>circle,<sp/>head<sp/>to<sp/>whole<sp/>end.</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="91"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>contiguous<sp/>data<sp/>slots<sp/>from<sp/>head<sp/>=<sp/>min(total<sp/>data<sp/>slots,<sp/>gap<sp/>between<sp/>head<sp/>and<sp/>end)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="92"><highlight class="normal"></highlight></codeline>
+<codeline lineno="93"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>data_slots<sp/>=<sp/><ref refid="lsf__client_2fifo_2circ__arr_8h_1abe906e9a1b8d2eb6fd43a1498f9db487" kindref="member">CIRC_ARR_WRAP</ref>(tail_index<sp/>-<sp/>head_index,<sp/>0,<sp/>index_sz,<sp/>index_sz);</highlight></codeline>
+<codeline lineno="94"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>gap_head2end<sp/>=<sp/>(head_index<sp/>&lt;<sp/>sz)<sp/>?<sp/>(sz<sp/>-<sp/>head_index)<sp/>:<sp/>(index_sz<sp/>-<sp/>head_index);</highlight></codeline>
+<codeline lineno="95"><highlight class="normal"></highlight></codeline>
+<codeline lineno="96"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>((data_slots<sp/>&lt;=<sp/>gap_head2end)<sp/>?<sp/>data_slots<sp/>:<sp/>gap_head2end);</highlight></codeline>
+<codeline lineno="97"><highlight class="normal"><sp/><sp/>}</highlight></codeline>
+<codeline lineno="98"><highlight class="normal"></highlight></codeline>
+<codeline lineno="100" refid="lsf__client_2fifo_2circ__arr_8h_1a22df285f79d90f984161a109f6ff852d" refkind="member"><highlight class="preprocessor"><sp/><sp/>#define<sp/>CIRC_ARR_LUSED(<sp/>head,<sp/>tail,<sp/>end<sp/>)<sp/>\</highlight></codeline>
+<codeline lineno="101"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>((tail)<sp/>&gt;=<sp/>(head)<sp/>?<sp/>(tail)<sp/>-<sp/>(head)<sp/>:<sp/>(end)<sp/>-<sp/>(head))</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="102"><highlight class="normal"></highlight></codeline>
+<codeline lineno="103"><highlight class="normal"><sp/><sp/></highlight><highlight class="comment">//<sp/>data<sp/>slots<sp/>=<sp/>(CIRC_ARR_WRAP((tail_index)-(head_index),<sp/>0,<sp/>index_sz,<sp/>index_sz))</highlight></codeline>
+<codeline lineno="105" refid="lsf__client_2fifo_2circ__arr_8h_1a70933961b27327307571408237064adc" refkind="member"><highlight class="preprocessor"><sp/><sp/>#define<sp/>CIRC_ARR_NO_DS_FULL(<sp/>head_index,<sp/>tail_index,<sp/>index_sz,<sp/>sz<sp/>)<sp/>\</highlight></codeline>
+<codeline lineno="106"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>((CIRC_ARR_WRAP((tail_index)-(head_index),<sp/>0,<sp/>index_sz,<sp/>index_sz))<sp/>==<sp/>(sz))</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="107"><highlight class="normal"></highlight></codeline>
+<codeline lineno="109" refid="lsf__client_2fifo_2circ__arr_8h_1a0338522df550296ad1dfc28344e33073" refkind="member"><highlight class="preprocessor"><sp/><sp/>#define<sp/>CIRC_ARR_DS_FULL(<sp/>head,<sp/>tail,<sp/>sz<sp/>)<sp/>\</highlight></codeline>
+<codeline lineno="110"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>(((tail)<sp/>+<sp/>1<sp/>-<sp/>(head)<sp/>==<sp/>0)<sp/>||<sp/>((tail)<sp/>+<sp/>1<sp/>-<sp/>(head)<sp/>==<sp/>(sz)))</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="111"><highlight class="normal"></highlight></codeline>
+<codeline lineno="113" refid="lsf__client_2fifo_2circ__arr_8h_1a24ba103d038d64356da961b3e069d92e" refkind="member"><highlight class="preprocessor"><sp/><sp/>#define<sp/>CIRC_ARR_NO_DS_AVAIL(<sp/>head_index,<sp/>tail_index,<sp/>index_sz,<sp/>sz<sp/>)<sp/>\</highlight></codeline>
+<codeline lineno="114"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>(sz<sp/>-<sp/>(CIRC_ARR_WRAP((tail_index)<sp/>-<sp/>(head_index),<sp/>0,<sp/>index_sz,<sp/>index_sz)))</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="115"><highlight class="normal"></highlight></codeline>
+<codeline lineno="117" refid="lsf__client_2fifo_2circ__arr_8h_1a1c281c13a18fad9a270c8de1c4628fea" refkind="member"><highlight class="normal"><sp/><sp/><ref refid="lsf__client_2fifo_2circ__arr_8h_1a718749e18d63ca0d6b0d1b918efb41d6" kindref="member">STATIC_INLINE</ref><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="lsf__client_2fifo_2circ__arr_8h_1a1c281c13a18fad9a270c8de1c4628fea" kindref="member">CIRC_ARR_NO_DS_LAVAIL</ref>(</highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>head_index,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>tail_index,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>index_sz,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>sz)<sp/>{</highlight></codeline>
+<codeline lineno="118"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>total<sp/>data<sp/>slots<sp/>=<sp/>(((tail_index)<sp/>-<sp/>(head_index)<sp/>+<sp/>(index_sz))<sp/>%<sp/>(index_sz))</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="119"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>total<sp/>empty<sp/>slots<sp/>=<sp/>sz<sp/>-<sp/>total<sp/>data<sp/>slots</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="120"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>gap<sp/>between<sp/>tail<sp/>and<sp/>end:</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="121"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/><sp/><sp/><sp/>when<sp/>right<sp/>half<sp/>circle,<sp/>tail<sp/>to<sp/>half<sp/>end;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="122"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/><sp/><sp/><sp/>when<sp/>left<sp/>half<sp/>circle,<sp/>tail<sp/>to<sp/>whole<sp/>end.</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="123"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>contiguous<sp/>slots<sp/>from<sp/>tail<sp/>=<sp/>min(total<sp/>empty<sp/>slots,<sp/>gap<sp/>between<sp/>tail<sp/>and<sp/>end)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="124"><highlight class="normal"></highlight></codeline>
+<codeline lineno="125"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>empty_slots<sp/>=<sp/>sz<sp/>-<sp/>(<ref refid="lsf__client_2fifo_2circ__arr_8h_1abe906e9a1b8d2eb6fd43a1498f9db487" kindref="member">CIRC_ARR_WRAP</ref>(tail_index<sp/>-<sp/>head_index,<sp/>0,<sp/>index_sz,<sp/>index_sz));</highlight></codeline>
+<codeline lineno="126"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>gap_tail2end<sp/>=<sp/>(tail_index<sp/>&lt;<sp/>sz)<sp/>?<sp/>(sz<sp/>-<sp/>tail_index)<sp/>:<sp/>(index_sz<sp/>-<sp/>tail_index);</highlight></codeline>
+<codeline lineno="127"><highlight class="normal"></highlight></codeline>
+<codeline lineno="128"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>((empty_slots<sp/>&lt;=<sp/>gap_tail2end)<sp/>?<sp/>empty_slots<sp/>:<sp/>gap_tail2end);</highlight></codeline>
+<codeline lineno="129"><highlight class="normal"><sp/><sp/>}</highlight></codeline>
+<codeline lineno="130"><highlight class="normal"></highlight></codeline>
+<codeline lineno="132" refid="lsf__client_2fifo_2circ__arr_8h_1a56dc36ad4b276be6b5afaed90fb47059" refkind="member"><highlight class="preprocessor"><sp/><sp/>#define<sp/>CIRC_ARR_DS_AVAIL(<sp/>head,<sp/>tail,<sp/>sz<sp/>)<sp/>\</highlight></codeline>
+<codeline lineno="133"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>CIRC_ARR_WRAP_REV<sp/>(head<sp/>-<sp/>1<sp/>-<sp/>tail,<sp/>0,<sp/>sz)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="134"><highlight class="normal"></highlight></codeline>
+<codeline lineno="136" refid="lsf__client_2fifo_2circ__arr_8h_1ad83193b86e63c4dcaf83d7f8ca44f541" refkind="member"><highlight class="preprocessor"><sp/><sp/>#define<sp/>CIRC_ARR_DS_LAVAIL(<sp/>base,<sp/>end,<sp/>head,<sp/>tail,<sp/>sz<sp/>)<sp/>\</highlight></codeline>
+<codeline lineno="137"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>((head)<sp/>&lt;=<sp/>(tail)<sp/>\</highlight></codeline>
+<codeline lineno="138"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/>?<sp/>(end)<sp/>-<sp/>(tail)<sp/>-<sp/>((head)<sp/>==<sp/>(base)<sp/>?<sp/>1<sp/>:<sp/>0)<sp/>\</highlight></codeline>
+<codeline lineno="139"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/>:<sp/>CIRC_ARR_DS_AVAIL<sp/>(head,<sp/>tail,<sp/>sz)<sp/>\</highlight></codeline>
+<codeline lineno="140"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="141"><highlight class="normal"></highlight><highlight class="comment">//<sp/>@}</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="142"><highlight class="normal"></highlight></codeline>
+<codeline lineno="146"><highlight class="comment">//<sp/>@{</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="147" refid="lsf__client_2fifo_2circ__arr_8h_1ae1008dfa1e39d083906503ebfd0201a7" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor"><sp/><sp/>#define<sp/>CIRC_ARR_P2_OFFSET(<sp/>ptr,<sp/>base,<sp/>mask<sp/>)<sp/>\</highlight></codeline>
+<codeline lineno="148"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>(((ptr)<sp/>-<sp/>(base))<sp/>&amp;<sp/>(mask))</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="149"><highlight class="normal"></highlight></codeline>
+<codeline lineno="150" refid="lsf__client_2fifo_2circ__arr_8h_1a65b6627676b4a27fdef615f88e0d2b02" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor"><sp/><sp/>#define<sp/>CIRC_ARR_P2_WRAP(<sp/>ptr,<sp/>base,<sp/>mask<sp/>)<sp/>\</highlight></codeline>
+<codeline lineno="151"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>((base)<sp/>+<sp/>CIRC_ARR_P2_OFFSET<sp/>(ptr,<sp/>base,<sp/>mask))</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="152"><highlight class="normal"></highlight></codeline>
+<codeline lineno="153" refid="lsf__client_2fifo_2circ__arr_8h_1a41773f3eac4cea0a2fd47596315abb0b" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor"><sp/><sp/>#define<sp/>CIRC_ARR_P2_ADV_PTR(<sp/>ptr,<sp/>base,<sp/>mask<sp/>)<sp/>\</highlight></codeline>
+<codeline lineno="154"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>CIRC_ARR_P2_WRAP<sp/>(ptr<sp/>+<sp/>1,<sp/>base,<sp/>mask)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="155"><highlight class="normal"></highlight></codeline>
+<codeline lineno="156" refid="lsf__client_2fifo_2circ__arr_8h_1acb750cf244ecdd8db9f082226dab227f" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor"><sp/><sp/>#define<sp/>CIRC_ARR_P2_USED(<sp/>head,<sp/>tail,<sp/>mask<sp/>)<sp/>\</highlight></codeline>
+<codeline lineno="157"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>CIRC_ARR_P2_OFFSET<sp/>(tail,<sp/>head,<sp/>mask)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="158"><highlight class="normal"></highlight></codeline>
+<codeline lineno="159" refid="lsf__client_2fifo_2circ__arr_8h_1ad64ff365e6c3b3a034da84272da675d4" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor"><sp/><sp/>#define<sp/>CIRC_ARR_P2_DS_FULL(<sp/>head,<sp/>tail,<sp/>mask<sp/>)<sp/>\</highlight></codeline>
+<codeline lineno="160"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>(CIRC_ARR_P2_OFFSET<sp/>(head,<sp/>tail,<sp/>mask)<sp/>==<sp/>1)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="161"><highlight class="normal"></highlight></codeline>
+<codeline lineno="162" refid="lsf__client_2fifo_2circ__arr_8h_1a8f10db6b793df87e228dcda48eebe95d" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor"><sp/><sp/>#define<sp/>CIRC_ARR_P2_DS_AVAIL(<sp/>head,<sp/>tail,<sp/>mask<sp/>)<sp/>\</highlight></codeline>
+<codeline lineno="163"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>CIRC_ARR_P2_OFFSET<sp/>(tail<sp/>-<sp/>1,<sp/>head,<sp/>mask)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="164"><highlight class="normal"></highlight></codeline>
+<codeline lineno="165" refid="lsf__client_2fifo_2circ__arr_8h_1a9c41368ad271e15d63e1eec9851edb7f" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor"><sp/><sp/>#define<sp/>CIRC_ARR_P2_DS_LAVAIL(<sp/>base,<sp/>end,<sp/>head,<sp/>tail,<sp/>mask<sp/>)<sp/>\</highlight></codeline>
+<codeline lineno="166"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>((head)<sp/>&lt;=<sp/>(tail)<sp/>\</highlight></codeline>
+<codeline lineno="167"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/>?<sp/>(end)<sp/>-<sp/>(tail)<sp/>-<sp/>((head)<sp/>==<sp/>(base)<sp/>?<sp/>1<sp/>:<sp/>0)<sp/>\</highlight></codeline>
+<codeline lineno="168"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/>:<sp/>CIRC_ARR_P2_DS_AVAIL<sp/>(head,<sp/>tail,<sp/>mask)<sp/>\</highlight></codeline>
+<codeline lineno="169"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="170"><highlight class="normal"></highlight><highlight class="comment">//<sp/>@}</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="171"><highlight class="normal"></highlight></codeline>
+<codeline lineno="172"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight></codeline>
+    </programlisting>
+    <location file="arcs-base/hal/chip/arcs/include/lsf_client/fifo/circ_arr.h"/>
+  </compounddef>
+</doxygen>

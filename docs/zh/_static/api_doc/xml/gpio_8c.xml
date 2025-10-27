@@ -1,0 +1,1360 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="gpio_8c" kind="file" language="C++">
+    <compoundname>gpio.c</compoundname>
+    <includes refid="ClockManager_8h" local="yes">ClockManager.h</includes>
+    <includes refid="gpio_8h" local="yes">gpio.h</includes>
+    <incdepgraph>
+      <node id="1">
+        <label>arcs-base/hal/chip/arcs/driver/gpio/gpio.c</label>
+        <link refid="gpio_8c"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="60" relation="include">
+        </childnode>
+      </node>
+      <node id="60">
+        <label>gpio.h</label>
+        <link refid="gpio_8h"/>
+        <childnode refid="61" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>ClockManager.h</label>
+        <link refid="ClockManager_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+      </node>
+      <node id="3">
+        <label>Driver_Common.h</label>
+        <link refid="Driver__Common_8h"/>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+      </node>
+      <node id="61">
+        <label>Driver_GPIO.h</label>
+        <link refid="Driver__GPIO_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="8">
+        <label>arcs_ap.h</label>
+        <link refid="arcs__ap_8h"/>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="9" relation="include">
+        </childnode>
+        <childnode refid="10" relation="include">
+        </childnode>
+        <childnode refid="11" relation="include">
+        </childnode>
+        <childnode refid="12" relation="include">
+        </childnode>
+        <childnode refid="13" relation="include">
+        </childnode>
+        <childnode refid="14" relation="include">
+        </childnode>
+        <childnode refid="15" relation="include">
+        </childnode>
+        <childnode refid="16" relation="include">
+        </childnode>
+        <childnode refid="17" relation="include">
+        </childnode>
+        <childnode refid="18" relation="include">
+        </childnode>
+        <childnode refid="19" relation="include">
+        </childnode>
+        <childnode refid="20" relation="include">
+        </childnode>
+        <childnode refid="21" relation="include">
+        </childnode>
+        <childnode refid="22" relation="include">
+        </childnode>
+        <childnode refid="23" relation="include">
+        </childnode>
+        <childnode refid="24" relation="include">
+        </childnode>
+        <childnode refid="25" relation="include">
+        </childnode>
+        <childnode refid="26" relation="include">
+        </childnode>
+        <childnode refid="27" relation="include">
+        </childnode>
+        <childnode refid="28" relation="include">
+        </childnode>
+        <childnode refid="29" relation="include">
+        </childnode>
+        <childnode refid="30" relation="include">
+        </childnode>
+        <childnode refid="31" relation="include">
+        </childnode>
+        <childnode refid="32" relation="include">
+        </childnode>
+        <childnode refid="33" relation="include">
+        </childnode>
+        <childnode refid="34" relation="include">
+        </childnode>
+        <childnode refid="35" relation="include">
+        </childnode>
+        <childnode refid="36" relation="include">
+        </childnode>
+        <childnode refid="37" relation="include">
+        </childnode>
+        <childnode refid="38" relation="include">
+        </childnode>
+        <childnode refid="39" relation="include">
+        </childnode>
+        <childnode refid="40" relation="include">
+        </childnode>
+        <childnode refid="41" relation="include">
+        </childnode>
+        <childnode refid="42" relation="include">
+        </childnode>
+        <childnode refid="43" relation="include">
+        </childnode>
+        <childnode refid="44" relation="include">
+        </childnode>
+        <childnode refid="45" relation="include">
+        </childnode>
+        <childnode refid="46" relation="include">
+        </childnode>
+        <childnode refid="47" relation="include">
+        </childnode>
+        <childnode refid="48" relation="include">
+        </childnode>
+        <childnode refid="49" relation="include">
+        </childnode>
+        <childnode refid="50" relation="include">
+        </childnode>
+        <childnode refid="51" relation="include">
+        </childnode>
+        <childnode refid="52" relation="include">
+        </childnode>
+        <childnode refid="53" relation="include">
+        </childnode>
+        <childnode refid="54" relation="include">
+        </childnode>
+        <childnode refid="55" relation="include">
+        </childnode>
+        <childnode refid="56" relation="include">
+        </childnode>
+        <childnode refid="57" relation="include">
+        </childnode>
+        <childnode refid="58" relation="include">
+        </childnode>
+        <childnode refid="59" relation="include">
+        </childnode>
+      </node>
+      <node id="9">
+        <label>arcs_ap_base.h</label>
+        <link refid="arcs__ap__base_8h"/>
+      </node>
+      <node id="7">
+        <label>clock_config.h</label>
+        <link refid="clock__config_8h"/>
+      </node>
+      <node id="10">
+        <label>aon_ctrl_reg.h</label>
+        <link refid="aon__ctrl__reg_8h"/>
+        <childnode refid="5" relation="include">
+        </childnode>
+      </node>
+      <node id="11">
+        <label>aon_iomux_reg.h</label>
+        <link refid="aon__iomux__reg_8h"/>
+        <childnode refid="5" relation="include">
+        </childnode>
+      </node>
+      <node id="21">
+        <label>aon_timer_reg.h</label>
+        <link refid="aon__timer__reg_8h"/>
+        <childnode refid="5" relation="include">
+        </childnode>
+      </node>
+      <node id="46">
+        <label>aon_wdt_reg.h</label>
+        <link refid="aon__wdt__reg_8h"/>
+        <childnode refid="5" relation="include">
+        </childnode>
+      </node>
+      <node id="20">
+        <label>ap_cfg_reg.h</label>
+        <link refid="ap__cfg__reg_8h"/>
+        <childnode refid="5" relation="include">
+        </childnode>
+      </node>
+      <node id="37">
+        <label>apc_reg.h</label>
+        <link refid="apc__reg_8h"/>
+        <childnode refid="5" relation="include">
+        </childnode>
+      </node>
+      <node id="38">
+        <label>audio_codec_reg.h</label>
+        <link refid="audio__codec__reg_8h"/>
+        <childnode refid="5" relation="include">
+        </childnode>
+      </node>
+      <node id="41">
+        <label>bt_ctrl_top_reg.h</label>
+        <link refid="bt__ctrl__top__reg_8h"/>
+        <childnode refid="5" relation="include">
+        </childnode>
+      </node>
+      <node id="40">
+        <label>bt_modem_reg.h</label>
+        <link refid="bt__modem__reg_8h"/>
+        <childnode refid="5" relation="include">
+        </childnode>
+      </node>
+      <node id="53">
+        <label>calendar_reg.h</label>
+        <link refid="calendar__reg_8h"/>
+        <childnode refid="5" relation="include">
+        </childnode>
+      </node>
+      <node id="14">
+        <label>cmn_buscfg_reg.h</label>
+        <link refid="cmn__buscfg__reg_8h"/>
+        <childnode refid="5" relation="include">
+        </childnode>
+      </node>
+      <node id="49">
+        <label>cmn_mailbox_reg.h</label>
+        <link refid="cmn__mailbox__reg_8h"/>
+        <childnode refid="5" relation="include">
+        </childnode>
+      </node>
+      <node id="13">
+        <label>cmn_syscfg_reg.h</label>
+        <link refid="cmn__syscfg__reg_8h"/>
+        <childnode refid="5" relation="include">
+        </childnode>
+      </node>
+      <node id="12">
+        <label>core_iomux_reg.h</label>
+        <link refid="core__iomux__reg_8h"/>
+        <childnode refid="5" relation="include">
+        </childnode>
+      </node>
+      <node id="42">
+        <label>crypto_aes_reg.h</label>
+        <link refid="crypto__aes__reg_8h"/>
+        <childnode refid="5" relation="include">
+        </childnode>
+      </node>
+      <node id="43">
+        <label>crypto_ecc_reg.h</label>
+        <link refid="crypto__ecc__reg_8h"/>
+        <childnode refid="5" relation="include">
+        </childnode>
+      </node>
+      <node id="44">
+        <label>crypto_hsu_reg.h</label>
+        <link refid="crypto__hsu__reg_8h"/>
+        <childnode refid="5" relation="include">
+        </childnode>
+      </node>
+      <node id="15">
+        <label>dual_timer_reg.h</label>
+        <link refid="dual__timer__reg_8h"/>
+        <childnode refid="5" relation="include">
+        </childnode>
+      </node>
+      <node id="47">
+        <label>efuse_ctrl_reg.h</label>
+        <link refid="efuse__ctrl__reg_8h"/>
+        <childnode refid="5" relation="include">
+        </childnode>
+      </node>
+      <node id="39">
+        <label>flashc_reg.h</label>
+        <link refid="flashc__reg_8h"/>
+        <childnode refid="5" relation="include">
+        </childnode>
+      </node>
+      <node id="48">
+        <label>gp_dmac_reg.h</label>
+        <link refid="gp__dmac__reg_8h"/>
+        <childnode refid="5" relation="include">
+        </childnode>
+      </node>
+      <node id="27">
+        <label>gpadc_reg.h</label>
+        <link refid="gpadc__reg_8h"/>
+        <childnode refid="5" relation="include">
+        </childnode>
+      </node>
+      <node id="16">
+        <label>gpio_reg.h</label>
+        <link refid="gpio__reg_8h"/>
+        <childnode refid="5" relation="include">
+        </childnode>
+      </node>
+      <node id="25">
+        <label>gpt_reg.h</label>
+        <link refid="gpt__reg_8h"/>
+      </node>
+      <node id="28">
+        <label>i2c_reg.h</label>
+        <link refid="i2c__reg_8h"/>
+        <childnode refid="5" relation="include">
+        </childnode>
+      </node>
+      <node id="35">
+        <label>image_d2blender_reg.h</label>
+        <link refid="image__d2blender__reg_8h"/>
+        <childnode refid="5" relation="include">
+        </childnode>
+      </node>
+      <node id="33">
+        <label>image_vic_reg.h</label>
+        <link refid="image__vic__reg_8h"/>
+        <childnode refid="5" relation="include">
+        </childnode>
+      </node>
+      <node id="29">
+        <label>ir_reg.h</label>
+        <link refid="ir__reg_8h"/>
+        <childnode refid="5" relation="include">
+        </childnode>
+      </node>
+      <node id="34">
+        <label>jpeg_reg.h</label>
+        <link refid="jpeg__reg_8h"/>
+        <childnode refid="5" relation="include">
+        </childnode>
+      </node>
+      <node id="45">
+        <label>keysense_reg.h</label>
+        <link refid="keysense__reg_8h"/>
+        <childnode refid="5" relation="include">
+        </childnode>
+      </node>
+      <node id="50">
+        <label>new_dfe_reg.h</label>
+        <link refid="new__dfe__reg_8h"/>
+        <childnode refid="5" relation="include">
+        </childnode>
+      </node>
+      <node id="17">
+        <label>psram_mc_reg.h</label>
+        <link refid="psram__mc__reg_8h"/>
+        <childnode refid="5" relation="include">
+        </childnode>
+      </node>
+      <node id="31">
+        <label>qspi_lcd_reg.h</label>
+        <link refid="qspi__lcd__reg_8h"/>
+        <childnode refid="5" relation="include">
+        </childnode>
+      </node>
+      <node id="32">
+        <label>qspi_sensor_in_reg.h</label>
+        <link refid="qspi__sensor__in__reg_8h"/>
+        <childnode refid="5" relation="include">
+        </childnode>
+      </node>
+      <node id="18">
+        <label>rfif_reg.h</label>
+        <link refid="rfif__reg_8h"/>
+        <childnode refid="5" relation="include">
+        </childnode>
+      </node>
+      <node id="36">
+        <label>rgb_interface_reg.h</label>
+        <link refid="rgb__interface__reg_8h"/>
+        <childnode refid="5" relation="include">
+        </childnode>
+      </node>
+      <node id="24">
+        <label>sdiod_reg.h</label>
+        <link refid="sdiod__reg_8h"/>
+        <childnode refid="5" relation="include">
+        </childnode>
+      </node>
+      <node id="23">
+        <label>sdioh_reg.h</label>
+        <link refid="sdioh__reg_8h"/>
+        <childnode refid="5" relation="include">
+        </childnode>
+      </node>
+      <node id="30">
+        <label>spi_reg.h</label>
+        <link refid="spi__reg_8h"/>
+        <childnode refid="5" relation="include">
+        </childnode>
+      </node>
+      <node id="26">
+        <label>trng_reg.h</label>
+        <link refid="trng__reg_8h"/>
+        <childnode refid="5" relation="include">
+        </childnode>
+      </node>
+      <node id="19">
+        <label>uart_reg.h</label>
+        <link refid="uart__reg_8h"/>
+        <childnode refid="5" relation="include">
+        </childnode>
+      </node>
+      <node id="22">
+        <label>usb_reg.h</label>
+        <link refid="usb__reg_8h"/>
+      </node>
+      <node id="52">
+        <label>wdt_reg.h</label>
+        <link refid="wdt__reg_8h"/>
+        <childnode refid="5" relation="include">
+        </childnode>
+      </node>
+      <node id="54">
+        <label>wifi_crm_reg.h</label>
+        <link refid="wifi__crm__reg_8h"/>
+        <childnode refid="5" relation="include">
+        </childnode>
+      </node>
+      <node id="51">
+        <label>wifi_ctrl_reg.h</label>
+        <link refid="wifi__ctrl__reg_8h"/>
+        <childnode refid="5" relation="include">
+        </childnode>
+      </node>
+      <node id="57">
+        <label>wifi_la_reg.h</label>
+        <link refid="wifi__la__reg_8h"/>
+        <childnode refid="5" relation="include">
+        </childnode>
+      </node>
+      <node id="56">
+        <label>wifi_mac_pl_reg.h</label>
+        <link refid="wifi__mac__pl__reg_8h"/>
+        <childnode refid="5" relation="include">
+        </childnode>
+      </node>
+      <node id="55">
+        <label>wifi_mac_reg.h</label>
+        <link refid="wifi__mac__reg_8h"/>
+        <childnode refid="5" relation="include">
+        </childnode>
+      </node>
+      <node id="58">
+        <label>nmsis_core.h</label>
+      </node>
+      <node id="6">
+        <label>stdbool.h</label>
+      </node>
+      <node id="4">
+        <label>stddef.h</label>
+      </node>
+      <node id="5">
+        <label>stdint.h</label>
+      </node>
+      <node id="59">
+        <label>system_RISCVN300.h</label>
+      </node>
+    </incdepgraph>
+    <sectiondef kind="define">
+      <memberdef kind="define" id="gpio_8c_1adc1ea23c7b342b84a60637386f9fd69d" prot="public" static="no">
+        <name>CSK_GPIO_DRV_VERSION</name>
+        <initializer><ref refid="Driver__Common_8h_1ad534cba282ac5abf1c7b51aa313cc971" kindref="member">CSK_DRIVER_VERSION_MAJOR_MINOR</ref>(1,1)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/gpio/gpio.c" line="4" column="9" bodyfile="arcs-base/hal/chip/arcs/driver/gpio/gpio.c" bodystart="4" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="gpio_8c_1aa3f0b96f34483997fa22a3a1fa8b7306" prot="public" static="no">
+        <name>CHECK_RESOURCES</name>
+        <param><defname>res</defname></param>
+        <initializer>        do{\
+        if((res != &amp;<ref refid="gpio_8c_1a35e259895caf839f59e9df6f392615ae" kindref="member">gpioa_resources</ref>) &amp;&amp; (res != &amp;<ref refid="gpio_8c_1af489ce6f5b4f70a1ca1f37eb4b17ad08" kindref="member">gpiob_resources</ref>)){\
+            return <ref refid="Driver__Common_8h_1aaaff51db58d7cbb1fe57868710a2560f" kindref="member">CSK_DRIVER_ERROR_PARAMETER</ref>;\
+        }\
+}while(0)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/gpio/gpio.c" line="12" column="9" bodyfile="arcs-base/hal/chip/arcs/driver/gpio/gpio.c" bodystart="12" bodyend="16"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="var">
+      <memberdef kind="variable" id="gpio_8c_1a7dea3a5fdfe60495f38aa494de3f4ad0" prot="public" static="yes" mutable="no">
+        <type>const <ref refid="Driver__Common_8h_1a5bb0cc88f57371dda97b753ecd447a99" kindref="member">CSK_DRIVER_VERSION</ref></type>
+        <definition>const CSK_DRIVER_VERSION gpio_driver_version</definition>
+        <argsstring></argsstring>
+        <name>gpio_driver_version</name>
+        <initializer>= {
+        <ref refid="Driver__GPIO_8h_1a0c1872bf2a570ccf51938e8368dc8cbf" kindref="member">CSK_GPIO_API_VERSION</ref>,
+         <ref refid="Driver__Common_8h_1ad534cba282ac5abf1c7b51aa313cc971" kindref="member">CSK_DRIVER_VERSION_MAJOR_MINOR</ref>(1,1) 
+}</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/gpio/gpio.c" line="7" column="33" bodyfile="arcs-base/hal/chip/arcs/driver/gpio/gpio.c" bodystart="7" bodyend="10"/>
+      </memberdef>
+      <memberdef kind="variable" id="gpio_8c_1ae03058323934090b9b0a073133127a89" prot="public" static="yes" mutable="no">
+        <type>_GPIO_</type>
+        <definition>_GPIO_ gpioa_info[(32)]</definition>
+        <argsstring>[(32)]</argsstring>
+        <name>gpioa_info</name>
+        <initializer>= {0}</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/gpio/gpio.c" line="24" column="15" bodyfile="arcs-base/hal/chip/arcs/driver/gpio/gpio.c" bodystart="24" bodyend="24"/>
+      </memberdef>
+      <memberdef kind="variable" id="gpio_8c_1a6759161e37b36cb39e973418608700f2" prot="public" static="yes" mutable="no">
+        <type>_GPIO_INFO</type>
+        <definition>_GPIO_INFO info_a</definition>
+        <argsstring></argsstring>
+        <name>info_a</name>
+        <initializer>= {
+        <ref refid="ic__message_8c_1a070d2ce7b6bb7e5c05602aa8c308d0c4" kindref="member">NULL</ref>,
+        <ref refid="ic__message_8c_1a070d2ce7b6bb7e5c05602aa8c308d0c4" kindref="member">NULL</ref>,
+        <ref refid="gpio_8c_1ae03058323934090b9b0a073133127a89" kindref="member">gpioa_info</ref>,
+}</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/gpio/gpio.c" line="26" column="19" bodyfile="arcs-base/hal/chip/arcs/driver/gpio/gpio.c" bodystart="26" bodyend="30"/>
+      </memberdef>
+      <memberdef kind="variable" id="gpio_8c_1a35e259895caf839f59e9df6f392615ae" prot="public" static="yes" mutable="no">
+        <type>const <ref refid="structGPIO__RESOURCES" kindref="compound">GPIO_RESOURCES</ref></type>
+        <definition>const GPIO_RESOURCES gpioa_resources</definition>
+        <argsstring></argsstring>
+        <name>gpioa_resources</name>
+        <initializer>= {
+        <ref refid="group__Peripheral__declaration_1ga180424431be294d3553b3937cb283f5b" kindref="member">IP_GPIOA</ref>,
+		<ref refid="arcs__ap__base_8h_1a294726ab1fd06f1d877fe0f5ccaab0a7" kindref="member">IRQ_GPIOA_VECTOR</ref>,
+        <ref refid="gpio_8c_1adf81e382d1ec88c24b60e6bf138f9c73" kindref="member">GPIOA_IRQ_Handler</ref>,
+         (32) ,
+        &amp;<ref refid="gpio_8c_1a6759161e37b36cb39e973418608700f2" kindref="member">info_a</ref>,
+}</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/gpio/gpio.c" line="32" column="29" bodyfile="arcs-base/hal/chip/arcs/driver/gpio/gpio.c" bodystart="32" bodyend="38"/>
+      </memberdef>
+      <memberdef kind="variable" id="gpio_8c_1a5b369630ce80aaff482c104497a41fe4" prot="public" static="yes" mutable="no">
+        <type>_GPIO_</type>
+        <definition>_GPIO_ gpiob_info[(10)]</definition>
+        <argsstring>[(10)]</argsstring>
+        <name>gpiob_info</name>
+        <initializer>= {0}</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/gpio/gpio.c" line="45" column="15" bodyfile="arcs-base/hal/chip/arcs/driver/gpio/gpio.c" bodystart="45" bodyend="45"/>
+      </memberdef>
+      <memberdef kind="variable" id="gpio_8c_1a4e1d6f0216b0ad9f96206d0623b053cc" prot="public" static="yes" mutable="no">
+        <type>_GPIO_INFO</type>
+        <definition>_GPIO_INFO info_b</definition>
+        <argsstring></argsstring>
+        <name>info_b</name>
+        <initializer>= {
+        <ref refid="ic__message_8c_1a070d2ce7b6bb7e5c05602aa8c308d0c4" kindref="member">NULL</ref>,
+        <ref refid="ic__message_8c_1a070d2ce7b6bb7e5c05602aa8c308d0c4" kindref="member">NULL</ref>,
+        <ref refid="gpio_8c_1a5b369630ce80aaff482c104497a41fe4" kindref="member">gpiob_info</ref>,
+}</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/gpio/gpio.c" line="47" column="19" bodyfile="arcs-base/hal/chip/arcs/driver/gpio/gpio.c" bodystart="47" bodyend="51"/>
+      </memberdef>
+      <memberdef kind="variable" id="gpio_8c_1af489ce6f5b4f70a1ca1f37eb4b17ad08" prot="public" static="yes" mutable="no">
+        <type>const <ref refid="structGPIO__RESOURCES" kindref="compound">GPIO_RESOURCES</ref></type>
+        <definition>const GPIO_RESOURCES gpiob_resources</definition>
+        <argsstring></argsstring>
+        <name>gpiob_resources</name>
+        <initializer>= {
+        <ref refid="group__Peripheral__declaration_1gae585205e4a4979673885f5509b18e72e" kindref="member">IP_GPIOB</ref>,
+        <ref refid="arcs__ap__base_8h_1a65efb2c05a6241753489f003f2e17837" kindref="member">IRQ_GPIOB_VECTOR</ref>,
+        <ref refid="gpio_8c_1a47a192d1f80c5addad35866451435d8d" kindref="member">GPIOB_IRQ_Handler</ref>,
+         (10) ,
+        &amp;<ref refid="gpio_8c_1a4e1d6f0216b0ad9f96206d0623b053cc" kindref="member">info_b</ref>,
+}</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/gpio/gpio.c" line="53" column="29" bodyfile="arcs-base/hal/chip/arcs/driver/gpio/gpio.c" bodystart="53" bodyend="59"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="func">
+      <memberdef kind="function" id="gpio_8c_1adf81e382d1ec88c24b60e6bf138f9c73" prot="public" static="yes" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>static void GPIOA_IRQ_Handler</definition>
+        <argsstring>(void)</argsstring>
+        <name>GPIOA_IRQ_Handler</name>
+        <param>
+          <type>void</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/gpio/gpio.c" line="359" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/gpio/gpio.c" bodystart="359" bodyend="361" declfile="arcs-base/hal/chip/arcs/driver/gpio/gpio.c" declline="22" declcolumn="13"/>
+      </memberdef>
+      <memberdef kind="function" id="gpio_8c_1a47a192d1f80c5addad35866451435d8d" prot="public" static="yes" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>static void GPIOB_IRQ_Handler</definition>
+        <argsstring>(void)</argsstring>
+        <name>GPIOB_IRQ_Handler</name>
+        <param>
+          <type>void</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/gpio/gpio.c" line="364" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/gpio/gpio.c" bodystart="364" bodyend="366" declfile="arcs-base/hal/chip/arcs/driver/gpio/gpio.c" declline="43" declcolumn="13"/>
+      </memberdef>
+      <memberdef kind="function" id="gpio_8c_1a5cba162a5e497f833f3f6242eb202a0a" prot="public" static="yes" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void _FAST_FUNC_SRAM</type>
+        <definition>static void _FAST_FUNC_SRAM gpio_set_intr_mode</definition>
+        <argsstring>(GPIO_RESOURCES *gpio, uint32_t intr_mode, uint32_t pin_mask)</argsstring>
+        <name>gpio_set_intr_mode</name>
+        <param>
+          <type><ref refid="structGPIO__RESOURCES" kindref="compound">GPIO_RESOURCES</ref> *</type>
+          <declname>gpio</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>intr_mode</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>pin_mask</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/gpio/gpio.c" line="64" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/gpio/gpio.c" bodystart="64" bodyend="92"/>
+      </memberdef>
+      <memberdef kind="function" id="gpio_8c_1a0b8202bc4b00479652ceb9c83d8d9740" prot="public" static="yes" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>static void gpio_set_pull_mode</definition>
+        <argsstring>(GPIO_RESOURCES *gpio, uint32_t pull_mode, uint32_t pin_mask)</argsstring>
+        <name>gpio_set_pull_mode</name>
+        <param>
+          <type><ref refid="structGPIO__RESOURCES" kindref="compound">GPIO_RESOURCES</ref> *</type>
+          <declname>gpio</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>pull_mode</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>pin_mask</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/gpio/gpio.c" line="95" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/gpio/gpio.c" bodystart="95" bodyend="102"/>
+      </memberdef>
+      <memberdef kind="function" id="gpio_8c_1acc0b442b5e3aeb4d156e7e76a99f13bb" prot="public" static="yes" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>static void gpio_set_dir</definition>
+        <argsstring>(GPIO_RESOURCES *gpio, uint32_t dir, uint32_t pin_mask)</argsstring>
+        <name>gpio_set_dir</name>
+        <param>
+          <type><ref refid="structGPIO__RESOURCES" kindref="compound">GPIO_RESOURCES</ref> *</type>
+          <declname>gpio</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>dir</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>pin_mask</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/gpio/gpio.c" line="105" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/gpio/gpio.c" bodystart="105" bodyend="112"/>
+      </memberdef>
+      <memberdef kind="function" id="gpio_8c_1a892497a287ed707636ea2269712d0aae" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void *</type>
+        <definition>void * GPIOA</definition>
+        <argsstring>(void)</argsstring>
+        <name>GPIOA</name>
+        <param>
+          <type>void</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/gpio/gpio.c" line="114" column="6" bodyfile="arcs-base/hal/chip/arcs/driver/gpio/gpio.c" bodystart="114" bodyend="116"/>
+      </memberdef>
+      <memberdef kind="function" id="gpio_8c_1a2804330820beee1602b123e07de087b8" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void *</type>
+        <definition>void * GPIOB</definition>
+        <argsstring>(void)</argsstring>
+        <name>GPIOB</name>
+        <param>
+          <type>void</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/gpio/gpio.c" line="118" column="6" bodyfile="arcs-base/hal/chip/arcs/driver/gpio/gpio.c" bodystart="118" bodyend="120"/>
+      </memberdef>
+      <memberdef kind="function" id="gpio_8c_1a742622dbfba5bb114bb77ca08eee9611" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="Driver__Common_8h_1a5bb0cc88f57371dda97b753ecd447a99" kindref="member">CSK_DRIVER_VERSION</ref></type>
+        <definition>CSK_DRIVER_VERSION GPIO_GetVersion</definition>
+        <argsstring>(void)</argsstring>
+        <name>GPIO_GetVersion</name>
+        <param>
+          <type>void</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/gpio/gpio.c" line="123" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/gpio/gpio.c" bodystart="123" bodyend="125"/>
+      </memberdef>
+      <memberdef kind="function" id="gpio_8c_1a0f12f6a43862aabf633fa26c09e395aa" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t GPIO_Initialize</definition>
+        <argsstring>(void *res, CSK_GPIO_SignalEvent_t cb_event, void *workspace)</argsstring>
+        <name>GPIO_Initialize</name>
+        <param>
+          <type>void *</type>
+          <declname>res</declname>
+        </param>
+        <param>
+          <type><ref refid="Driver__GPIO_8h_1adcf58dcc5bc0cf55799e0b2079229cbe" kindref="member">CSK_GPIO_SignalEvent_t</ref></type>
+          <declname>cb_event</declname>
+        </param>
+        <param>
+          <type>void *</type>
+          <declname>workspace</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/gpio/gpio.c" line="128" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/gpio/gpio.c" bodystart="128" bodyend="157"/>
+      </memberdef>
+      <memberdef kind="function" id="gpio_8c_1a6e08f478ad87e20ecdcb7d8c9376952e" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t GPIO_Uninitialize</definition>
+        <argsstring>(void *res)</argsstring>
+        <name>GPIO_Uninitialize</name>
+        <param>
+          <type>void *</type>
+          <declname>res</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/gpio/gpio.c" line="160" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/gpio/gpio.c" bodystart="160" bodyend="188"/>
+      </memberdef>
+      <memberdef kind="function" id="gpio_8c_1a905ce896e8218003e11aa11d254dab28" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t GPIO_Control</definition>
+        <argsstring>(void *res, uint32_t control, uint32_t arg)</argsstring>
+        <name>GPIO_Control</name>
+        <param>
+          <type>void *</type>
+          <declname>res</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>control</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>arg</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/gpio/gpio.c" line="191" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/gpio/gpio.c" bodystart="191" bodyend="270"/>
+      </memberdef>
+      <memberdef kind="function" id="gpio_8c_1a66553130fd71127313b16326df6e5738" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t GPIO_PinWrite</definition>
+        <argsstring>(void *res, uint32_t pin_mask, uint32_t val)</argsstring>
+        <name>GPIO_PinWrite</name>
+        <param>
+          <type>void *</type>
+          <declname>res</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>pin_mask</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>val</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/gpio/gpio.c" line="273" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/gpio/gpio.c" bodystart="273" bodyend="284"/>
+      </memberdef>
+      <memberdef kind="function" id="gpio_8c_1abe620c162eb522c50826a2f53f1aa97b" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t GPIO_PinRead</definition>
+        <argsstring>(void *res, uint32_t pin_mask)</argsstring>
+        <name>GPIO_PinRead</name>
+        <param>
+          <type>void *</type>
+          <declname>res</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>pin_mask</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/gpio/gpio.c" line="287" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/gpio/gpio.c" bodystart="287" bodyend="292"/>
+      </memberdef>
+      <memberdef kind="function" id="gpio_8c_1a2a90bbba2f7786331e427ef91132e72f" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t GPIO_SetDir</definition>
+        <argsstring>(void *res, uint32_t pin_mask, uint32_t dir)</argsstring>
+        <name>GPIO_SetDir</name>
+        <param>
+          <type>void *</type>
+          <declname>res</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>pin_mask</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>dir</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/gpio/gpio.c" line="295" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/gpio/gpio.c" bodystart="295" bodyend="304"/>
+      </memberdef>
+      <memberdef kind="function" id="gpio_8c_1a9832a2504c086bca6e3c3b7f95293290" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t GPIO_Status</definition>
+        <argsstring>(void *res, _GPIO_ **status, uint32_t *size)</argsstring>
+        <name>GPIO_Status</name>
+        <param>
+          <type>void *</type>
+          <declname>res</declname>
+        </param>
+        <param>
+          <type>_GPIO_ **</type>
+          <declname>status</declname>
+        </param>
+        <param>
+          <type>uint32_t *</type>
+          <declname>size</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/gpio/gpio.c" line="307" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/gpio/gpio.c" bodystart="307" bodyend="315"/>
+      </memberdef>
+      <memberdef kind="function" id="gpio_8c_1a4e93adfce0d80ac8ee5a02dcf21aceac" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t GPIO_SetCallback</definition>
+        <argsstring>(void *res, uint32_t pin_mask, CSK_GPIO_SignalEvent_t cb_event, void *usr)</argsstring>
+        <name>GPIO_SetCallback</name>
+        <param>
+          <type>void *</type>
+          <declname>res</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>pin_mask</declname>
+        </param>
+        <param>
+          <type><ref refid="Driver__GPIO_8h_1adcf58dcc5bc0cf55799e0b2079229cbe" kindref="member">CSK_GPIO_SignalEvent_t</ref></type>
+          <declname>cb_event</declname>
+        </param>
+        <param>
+          <type>void *</type>
+          <declname>usr</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/gpio/gpio.c" line="318" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/gpio/gpio.c" bodystart="318" bodyend="334"/>
+      </memberdef>
+      <memberdef kind="function" id="gpio_8c_1a045a6bf200c715e9c627e96d0c551b11" prot="public" static="yes" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void _FAST_FUNC_SRAM</type>
+        <definition>static void _FAST_FUNC_SRAM GPIO_IRQ_Handler</definition>
+        <argsstring>(GPIO_RESOURCES *gpio)</argsstring>
+        <name>GPIO_IRQ_Handler</name>
+        <param>
+          <type><ref refid="structGPIO__RESOURCES" kindref="compound">GPIO_RESOURCES</ref> *</type>
+          <declname>gpio</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/gpio/gpio.c" line="337" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/gpio/gpio.c" bodystart="337" bodyend="356"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="preprocessor">#include<sp/>&quot;<ref refid="ClockManager_8h" kindref="compound">ClockManager.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="2"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="gpio_8h" kindref="compound">gpio.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="3"><highlight class="normal"></highlight></codeline>
+<codeline lineno="4"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_GPIO_DRV_VERSION<sp/>CSK_DRIVER_VERSION_MAJOR_MINOR(1,1)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="5"><highlight class="normal"></highlight></codeline>
+<codeline lineno="6"><highlight class="normal"></highlight><highlight class="comment">//<sp/>driver<sp/>version</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="7"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/><ref refid="Driver__Common_8h_1a5bb0cc88f57371dda97b753ecd447a99" kindref="member">CSK_DRIVER_VERSION</ref><sp/><ref refid="gpio_8c_1a7dea3a5fdfe60495f38aa494de3f4ad0" kindref="member">gpio_driver_version</ref><sp/>=<sp/>{</highlight></codeline>
+<codeline lineno="8"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="Driver__GPIO_8h_1a0c1872bf2a570ccf51938e8368dc8cbf" kindref="member">CSK_GPIO_API_VERSION</ref>,</highlight></codeline>
+<codeline lineno="9"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="gpio_8c_1adc1ea23c7b342b84a60637386f9fd69d" kindref="member">CSK_GPIO_DRV_VERSION</ref></highlight></codeline>
+<codeline lineno="10"><highlight class="normal">};</highlight></codeline>
+<codeline lineno="11"><highlight class="normal"></highlight></codeline>
+<codeline lineno="12"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CHECK_RESOURCES(res)<sp/><sp/>do{\</highlight></codeline>
+<codeline lineno="13"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>if((res<sp/>!=<sp/>&amp;gpioa_resources)<sp/>&amp;&amp;<sp/>(res<sp/>!=<sp/>&amp;gpiob_resources)){\</highlight></codeline>
+<codeline lineno="14"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>return<sp/>CSK_DRIVER_ERROR_PARAMETER;\</highlight></codeline>
+<codeline lineno="15"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}\</highlight></codeline>
+<codeline lineno="16"><highlight class="preprocessor">}while(0)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="17"><highlight class="normal"></highlight></codeline>
+<codeline lineno="18"><highlight class="normal"></highlight><highlight class="comment">/*</highlight></codeline>
+<codeline lineno="19"><highlight class="comment"><sp/>*<sp/>GPIOA<sp/>RESOURCES</highlight></codeline>
+<codeline lineno="20"><highlight class="comment"><sp/>*<sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="21"><highlight class="normal"></highlight></codeline>
+<codeline lineno="22"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="gpio_8c_1adf81e382d1ec88c24b60e6bf138f9c73" kindref="member">GPIOA_IRQ_Handler</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="23"><highlight class="normal"></highlight></codeline>
+<codeline lineno="24"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/>_GPIO_<sp/><ref refid="gpio_8c_1ae03058323934090b9b0a073133127a89" kindref="member">gpioa_info</ref>[<ref refid="gpio_8h_1a1753550b9cc2d2403bd7c4db705130e5" kindref="member">ARCS_MAX_GPIOA</ref>]<sp/>=<sp/>{0};</highlight></codeline>
+<codeline lineno="25"><highlight class="normal"></highlight></codeline>
+<codeline lineno="26"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/>_GPIO_INFO<sp/><ref refid="gpio_8c_1a6759161e37b36cb39e973418608700f2" kindref="member">info_a</ref><sp/>=<sp/>{</highlight></codeline>
+<codeline lineno="27"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="ic__message_8c_1a070d2ce7b6bb7e5c05602aa8c308d0c4" kindref="member">NULL</ref>,</highlight></codeline>
+<codeline lineno="28"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="ic__message_8c_1a070d2ce7b6bb7e5c05602aa8c308d0c4" kindref="member">NULL</ref>,</highlight></codeline>
+<codeline lineno="29"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="gpio_8c_1ae03058323934090b9b0a073133127a89" kindref="member">gpioa_info</ref>,</highlight></codeline>
+<codeline lineno="30"><highlight class="normal">};</highlight></codeline>
+<codeline lineno="31"><highlight class="normal"></highlight></codeline>
+<codeline lineno="32"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/><ref refid="structGPIO__RESOURCES" kindref="compound">GPIO_RESOURCES</ref><sp/><ref refid="gpio_8c_1a35e259895caf839f59e9df6f392615ae" kindref="member">gpioa_resources</ref><sp/>=<sp/>{</highlight></codeline>
+<codeline lineno="33"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="group__Peripheral__declaration_1ga180424431be294d3553b3937cb283f5b" kindref="member">IP_GPIOA</ref>,</highlight></codeline>
+<codeline lineno="34"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="arcs__ap__base_8h_1a294726ab1fd06f1d877fe0f5ccaab0a7" kindref="member">IRQ_GPIOA_VECTOR</ref>,</highlight></codeline>
+<codeline lineno="35"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="gpio_8c_1adf81e382d1ec88c24b60e6bf138f9c73" kindref="member">GPIOA_IRQ_Handler</ref>,</highlight></codeline>
+<codeline lineno="36"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="gpio_8h_1a1753550b9cc2d2403bd7c4db705130e5" kindref="member">ARCS_MAX_GPIOA</ref>,</highlight></codeline>
+<codeline lineno="37"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&amp;<ref refid="gpio_8c_1a6759161e37b36cb39e973418608700f2" kindref="member">info_a</ref>,</highlight></codeline>
+<codeline lineno="38"><highlight class="normal">};</highlight></codeline>
+<codeline lineno="39"><highlight class="normal"></highlight></codeline>
+<codeline lineno="40"><highlight class="normal"></highlight><highlight class="comment">/*</highlight></codeline>
+<codeline lineno="41"><highlight class="comment"><sp/>*<sp/>GPIOB<sp/>RESOURCES</highlight></codeline>
+<codeline lineno="42"><highlight class="comment"><sp/>*<sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="43"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="gpio_8c_1a47a192d1f80c5addad35866451435d8d" kindref="member">GPIOB_IRQ_Handler</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="44"><highlight class="normal"></highlight></codeline>
+<codeline lineno="45"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/>_GPIO_<sp/><ref refid="gpio_8c_1a5b369630ce80aaff482c104497a41fe4" kindref="member">gpiob_info</ref>[<ref refid="gpio_8h_1ae37886248031df16deed359518eca3e7" kindref="member">ARCS_MAX_GPIOB</ref>]<sp/>=<sp/>{0};</highlight></codeline>
+<codeline lineno="46"><highlight class="normal"></highlight></codeline>
+<codeline lineno="47"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/>_GPIO_INFO<sp/><ref refid="gpio_8c_1a4e1d6f0216b0ad9f96206d0623b053cc" kindref="member">info_b</ref><sp/>=<sp/>{</highlight></codeline>
+<codeline lineno="48"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="ic__message_8c_1a070d2ce7b6bb7e5c05602aa8c308d0c4" kindref="member">NULL</ref>,</highlight></codeline>
+<codeline lineno="49"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="ic__message_8c_1a070d2ce7b6bb7e5c05602aa8c308d0c4" kindref="member">NULL</ref>,</highlight></codeline>
+<codeline lineno="50"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="gpio_8c_1a5b369630ce80aaff482c104497a41fe4" kindref="member">gpiob_info</ref>,</highlight></codeline>
+<codeline lineno="51"><highlight class="normal">};</highlight></codeline>
+<codeline lineno="52"><highlight class="normal"></highlight></codeline>
+<codeline lineno="53"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/><ref refid="structGPIO__RESOURCES" kindref="compound">GPIO_RESOURCES</ref><sp/><ref refid="gpio_8c_1af489ce6f5b4f70a1ca1f37eb4b17ad08" kindref="member">gpiob_resources</ref><sp/>=<sp/>{</highlight></codeline>
+<codeline lineno="54"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="group__Peripheral__declaration_1gae585205e4a4979673885f5509b18e72e" kindref="member">IP_GPIOB</ref>,</highlight></codeline>
+<codeline lineno="55"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="arcs__ap__base_8h_1a65efb2c05a6241753489f003f2e17837" kindref="member">IRQ_GPIOB_VECTOR</ref>,</highlight></codeline>
+<codeline lineno="56"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="gpio_8c_1a47a192d1f80c5addad35866451435d8d" kindref="member">GPIOB_IRQ_Handler</ref>,</highlight></codeline>
+<codeline lineno="57"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="gpio_8h_1ae37886248031df16deed359518eca3e7" kindref="member">ARCS_MAX_GPIOB</ref>,</highlight></codeline>
+<codeline lineno="58"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&amp;<ref refid="gpio_8c_1a4e1d6f0216b0ad9f96206d0623b053cc" kindref="member">info_b</ref>,</highlight></codeline>
+<codeline lineno="59"><highlight class="normal">};</highlight></codeline>
+<codeline lineno="60"><highlight class="normal"></highlight></codeline>
+<codeline lineno="61"><highlight class="normal"></highlight><highlight class="comment">//<sp/>**************************************************</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="62"><highlight class="normal"></highlight></codeline>
+<codeline lineno="63"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>_FAST_FUNC_SRAM</highlight></codeline>
+<codeline lineno="64"><highlight class="normal"><ref refid="gpio_8c_1a5cba162a5e497f833f3f6242eb202a0a" kindref="member">gpio_set_intr_mode</ref>(<ref refid="structGPIO__RESOURCES" kindref="compound">GPIO_RESOURCES</ref>*<sp/>gpio,<sp/>uint32_t<sp/>intr_mode,<sp/>uint32_t<sp/>pin_mask){</highlight></codeline>
+<codeline lineno="65"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/>i<sp/>=<sp/>0;</highlight></codeline>
+<codeline lineno="66"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">for</highlight><highlight class="normal">(i<sp/>=<sp/>0;<sp/>i<sp/>&lt;<sp/>gpio-&gt;<ref refid="structGPIO__RESOURCES_1ad3267e6834e64b9efb9ee40c3651a2fe" kindref="member">max_num</ref>;<sp/>i++){</highlight></codeline>
+<codeline lineno="67"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal">(pin_mask<sp/>&amp;<sp/>(0x1<sp/>&lt;&lt;<sp/>i)){</highlight></codeline>
+<codeline lineno="68"><highlight class="normal"></highlight></codeline>
+<codeline lineno="69"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal">((i<sp/>&gt;=<sp/>0)<sp/>&amp;&amp;<sp/>(i<sp/>&lt;<sp/>8)){</highlight></codeline>
+<codeline lineno="70"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>gpio-&gt;<ref refid="structGPIO__RESOURCES_1a88d2462cedc0ab552d1e58a598ff2a29" kindref="member">reg</ref>-&gt;<ref refid="structGPIO__RegDef_1aeeefebd0918bc83ba34edea59caa389d" kindref="member">REG_INTRMODE0</ref>.<ref refid="unionGPIO__REG__INTRMODE0_1aee3615f2e0a6cd3cc6fabab3119639c6" kindref="member">all</ref><sp/>&amp;=<sp/>~(7<sp/>&lt;&lt;<sp/>(i<sp/>*<sp/>4));</highlight></codeline>
+<codeline lineno="71"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>gpio-&gt;<ref refid="structGPIO__RESOURCES_1a88d2462cedc0ab552d1e58a598ff2a29" kindref="member">reg</ref>-&gt;<ref refid="structGPIO__RegDef_1aeeefebd0918bc83ba34edea59caa389d" kindref="member">REG_INTRMODE0</ref>.<ref refid="unionGPIO__REG__INTRMODE0_1aee3615f2e0a6cd3cc6fabab3119639c6" kindref="member">all</ref><sp/>|=<sp/>(intr_mode<sp/>&lt;&lt;<sp/>(i<sp/>*<sp/>4));</highlight></codeline>
+<codeline lineno="72"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="73"><highlight class="normal"></highlight></codeline>
+<codeline lineno="74"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">else</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal">((i<sp/>&gt;=<sp/>8)<sp/>&amp;&amp;<sp/>(i<sp/>&lt;<sp/>16)){</highlight></codeline>
+<codeline lineno="75"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>gpio-&gt;<ref refid="structGPIO__RESOURCES_1a88d2462cedc0ab552d1e58a598ff2a29" kindref="member">reg</ref>-&gt;<ref refid="structGPIO__RegDef_1a09ba1aa8f9c706bc41c136655aac6d99" kindref="member">REG_INTRMODE1</ref>.<ref refid="unionGPIO__REG__INTRMODE1_1aa8f13e942a2330ae7f9b0cab10cc272d" kindref="member">all</ref><sp/>&amp;=<sp/>~(7<sp/>&lt;&lt;<sp/>((i-8)<sp/>*<sp/>4));</highlight></codeline>
+<codeline lineno="76"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>gpio-&gt;<ref refid="structGPIO__RESOURCES_1a88d2462cedc0ab552d1e58a598ff2a29" kindref="member">reg</ref>-&gt;<ref refid="structGPIO__RegDef_1a09ba1aa8f9c706bc41c136655aac6d99" kindref="member">REG_INTRMODE1</ref>.<ref refid="unionGPIO__REG__INTRMODE1_1aa8f13e942a2330ae7f9b0cab10cc272d" kindref="member">all</ref><sp/>|=<sp/>(intr_mode<sp/>&lt;&lt;<sp/>((i-8)<sp/>*<sp/>4));</highlight></codeline>
+<codeline lineno="77"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="78"><highlight class="normal"></highlight></codeline>
+<codeline lineno="79"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">else</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal">((i<sp/>&gt;=<sp/>16)<sp/>&amp;&amp;<sp/>(i<sp/>&lt;<sp/>24)){</highlight></codeline>
+<codeline lineno="80"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>gpio-&gt;<ref refid="structGPIO__RESOURCES_1a88d2462cedc0ab552d1e58a598ff2a29" kindref="member">reg</ref>-&gt;<ref refid="structGPIO__RegDef_1a1a2a860eac17a02b86a24843e635e943" kindref="member">REG_INTRMODE2</ref>.<ref refid="unionGPIO__REG__INTRMODE2_1ae6bab6190f2ee579a9cb6aba1c906769" kindref="member">all</ref><sp/>&amp;=<sp/>~(7<sp/>&lt;&lt;<sp/>((i-16)<sp/>*<sp/>4));</highlight></codeline>
+<codeline lineno="81"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>gpio-&gt;<ref refid="structGPIO__RESOURCES_1a88d2462cedc0ab552d1e58a598ff2a29" kindref="member">reg</ref>-&gt;<ref refid="structGPIO__RegDef_1a1a2a860eac17a02b86a24843e635e943" kindref="member">REG_INTRMODE2</ref>.<ref refid="unionGPIO__REG__INTRMODE2_1ae6bab6190f2ee579a9cb6aba1c906769" kindref="member">all</ref><sp/>|=<sp/>(intr_mode<sp/>&lt;&lt;<sp/>((i-16)<sp/>*<sp/>4));</highlight></codeline>
+<codeline lineno="82"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="83"><highlight class="normal"></highlight></codeline>
+<codeline lineno="84"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">else</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal">((i<sp/>&gt;=<sp/>24)<sp/>&amp;&amp;<sp/>(i<sp/>&lt;<sp/>32)){</highlight></codeline>
+<codeline lineno="85"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>gpio-&gt;<ref refid="structGPIO__RESOURCES_1a88d2462cedc0ab552d1e58a598ff2a29" kindref="member">reg</ref>-&gt;<ref refid="structGPIO__RegDef_1ab844ec571e2dbb446ef881f75ac6acaa" kindref="member">REG_INTRMODE3</ref>.<ref refid="unionGPIO__REG__INTRMODE3_1a87593c1fdadd4ce5d8f0bc26d2900c61" kindref="member">all</ref><sp/>&amp;=<sp/>~(7<sp/>&lt;&lt;<sp/>((i-24)<sp/>*<sp/>4));</highlight></codeline>
+<codeline lineno="86"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>gpio-&gt;<ref refid="structGPIO__RESOURCES_1a88d2462cedc0ab552d1e58a598ff2a29" kindref="member">reg</ref>-&gt;<ref refid="structGPIO__RegDef_1ab844ec571e2dbb446ef881f75ac6acaa" kindref="member">REG_INTRMODE3</ref>.<ref refid="unionGPIO__REG__INTRMODE3_1a87593c1fdadd4ce5d8f0bc26d2900c61" kindref="member">all</ref><sp/>|=<sp/>(intr_mode<sp/>&lt;&lt;<sp/>((i-24)<sp/>*<sp/>4));</highlight></codeline>
+<codeline lineno="87"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="88"><highlight class="normal"></highlight></codeline>
+<codeline lineno="89"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>((_GPIO_*)gpio-&gt;<ref refid="structGPIO__RESOURCES_1acbd1f7b1cad3be348b97993511afba8a" kindref="member">info</ref>-&gt;gpio_info<sp/>+<sp/>i)-&gt;int_mode<sp/>=<sp/>intr_mode;</highlight></codeline>
+<codeline lineno="90"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="91"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="92"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="93"><highlight class="normal"></highlight></codeline>
+<codeline lineno="94"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="95"><highlight class="normal"><ref refid="gpio_8c_1a0b8202bc4b00479652ceb9c83d8d9740" kindref="member">gpio_set_pull_mode</ref>(<ref refid="structGPIO__RESOURCES" kindref="compound">GPIO_RESOURCES</ref>*<sp/>gpio,<sp/>uint32_t<sp/>pull_mode,<sp/>uint32_t<sp/>pin_mask){</highlight></codeline>
+<codeline lineno="96"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/>i<sp/>=<sp/>0;</highlight></codeline>
+<codeline lineno="97"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">for</highlight><highlight class="normal">(i<sp/>=<sp/>0;<sp/>i<sp/>&lt;<sp/>gpio-&gt;<ref refid="structGPIO__RESOURCES_1ad3267e6834e64b9efb9ee40c3651a2fe" kindref="member">max_num</ref>;<sp/>i++){</highlight></codeline>
+<codeline lineno="98"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal">(pin_mask<sp/>&amp;<sp/>(0x1<sp/>&lt;&lt;<sp/>i)){</highlight></codeline>
+<codeline lineno="99"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>gpio-&gt;<ref refid="structGPIO__RESOURCES_1acbd1f7b1cad3be348b97993511afba8a" kindref="member">info</ref>-&gt;gpio_info[i].mode<sp/>=<sp/>pull_mode;</highlight></codeline>
+<codeline lineno="100"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="101"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="102"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="103"><highlight class="normal"></highlight></codeline>
+<codeline lineno="104"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="105"><highlight class="normal"><ref refid="gpio_8c_1acc0b442b5e3aeb4d156e7e76a99f13bb" kindref="member">gpio_set_dir</ref>(<ref refid="structGPIO__RESOURCES" kindref="compound">GPIO_RESOURCES</ref>*<sp/>gpio,<sp/>uint32_t<sp/>dir,<sp/>uint32_t<sp/>pin_mask){</highlight></codeline>
+<codeline lineno="106"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/>i<sp/>=<sp/>0;</highlight></codeline>
+<codeline lineno="107"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">for</highlight><highlight class="normal">(i<sp/>=<sp/>0;<sp/>i<sp/>&lt;<sp/>gpio-&gt;<ref refid="structGPIO__RESOURCES_1ad3267e6834e64b9efb9ee40c3651a2fe" kindref="member">max_num</ref>;<sp/>i++){</highlight></codeline>
+<codeline lineno="108"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal">(pin_mask<sp/>&amp;<sp/>(0x1<sp/>&lt;&lt;<sp/>i)){</highlight></codeline>
+<codeline lineno="109"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>gpio-&gt;<ref refid="structGPIO__RESOURCES_1acbd1f7b1cad3be348b97993511afba8a" kindref="member">info</ref>-&gt;gpio_info[i].dir<sp/>=<sp/>dir;</highlight></codeline>
+<codeline lineno="110"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="111"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="112"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="113"><highlight class="normal"></highlight></codeline>
+<codeline lineno="114"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/><ref refid="gpio_8c_1a892497a287ed707636ea2269712d0aae" kindref="member">GPIOA</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">){</highlight></codeline>
+<codeline lineno="115"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*)&amp;<ref refid="gpio_8c_1a35e259895caf839f59e9df6f392615ae" kindref="member">gpioa_resources</ref>;</highlight></codeline>
+<codeline lineno="116"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="117"><highlight class="normal"></highlight></codeline>
+<codeline lineno="118"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/><ref refid="gpio_8c_1a2804330820beee1602b123e07de087b8" kindref="member">GPIOB</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">){</highlight></codeline>
+<codeline lineno="119"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*)&amp;<ref refid="gpio_8c_1af489ce6f5b4f70a1ca1f37eb4b17ad08" kindref="member">gpiob_resources</ref>;</highlight></codeline>
+<codeline lineno="120"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="121"><highlight class="normal"></highlight></codeline>
+<codeline lineno="122"><highlight class="normal"><ref refid="Driver__Common_8h_1a5bb0cc88f57371dda97b753ecd447a99" kindref="member">CSK_DRIVER_VERSION</ref></highlight></codeline>
+<codeline lineno="123"><highlight class="normal"><ref refid="gpio_8c_1a742622dbfba5bb114bb77ca08eee9611" kindref="member">GPIO_GetVersion</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">){</highlight></codeline>
+<codeline lineno="124"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="gpio_8c_1a7dea3a5fdfe60495f38aa494de3f4ad0" kindref="member">gpio_driver_version</ref>;</highlight></codeline>
+<codeline lineno="125"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="126"><highlight class="normal"></highlight></codeline>
+<codeline lineno="127"><highlight class="normal">int32_t</highlight></codeline>
+<codeline lineno="128"><highlight class="normal"><ref refid="gpio_8c_1a0f12f6a43862aabf633fa26c09e395aa" kindref="member">GPIO_Initialize</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*res,<sp/><ref refid="Driver__GPIO_8h_1adcf58dcc5bc0cf55799e0b2079229cbe" kindref="member">CSK_GPIO_SignalEvent_t</ref><sp/>cb_event,<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/>workspace){</highlight></codeline>
+<codeline lineno="129"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="gpio_8c_1aa3f0b96f34483997fa22a3a1fa8b7306" kindref="member">CHECK_RESOURCES</ref>(res);</highlight></codeline>
+<codeline lineno="130"><highlight class="normal"></highlight></codeline>
+<codeline lineno="131"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="structGPIO__RESOURCES" kindref="compound">GPIO_RESOURCES</ref>*<sp/>gpio<sp/>=<sp/>(<ref refid="structGPIO__RESOURCES" kindref="compound">GPIO_RESOURCES</ref>*)res;</highlight></codeline>
+<codeline lineno="132"><highlight class="normal"></highlight></codeline>
+<codeline lineno="133"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(gpio<sp/>==<sp/>&amp;<ref refid="gpio_8c_1a35e259895caf839f59e9df6f392615ae" kindref="member">gpioa_resources</ref>)<sp/>{</highlight></codeline>
+<codeline lineno="134"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>__HAL_CRM_GPIO0_CLK_ENABLE();</highlight></codeline>
+<codeline lineno="135"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="136"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">else</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(gpio<sp/>==<sp/>&amp;<ref refid="gpio_8c_1af489ce6f5b4f70a1ca1f37eb4b17ad08" kindref="member">gpiob_resources</ref>)<sp/>{</highlight></codeline>
+<codeline lineno="137"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>__HAL_CRM_GPIO1_CLK_ENABLE();</highlight></codeline>
+<codeline lineno="138"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="139"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">else</highlight><highlight class="normal"><sp/>{</highlight></codeline>
+<codeline lineno="140"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="Driver__Common_8h_1aaaff51db58d7cbb1fe57868710a2560f" kindref="member">CSK_DRIVER_ERROR_PARAMETER</ref>;</highlight></codeline>
+<codeline lineno="141"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="142"><highlight class="normal"></highlight></codeline>
+<codeline lineno="143"><highlight class="normal"><sp/><sp/><sp/><sp/>gpio-&gt;<ref refid="structGPIO__RESOURCES_1acbd1f7b1cad3be348b97993511afba8a" kindref="member">info</ref>-&gt;cb_event<sp/>=<sp/>cb_event;</highlight></codeline>
+<codeline lineno="144"><highlight class="normal"><sp/><sp/><sp/><sp/>gpio-&gt;<ref refid="structGPIO__RESOURCES_1acbd1f7b1cad3be348b97993511afba8a" kindref="member">info</ref>-&gt;workspace<sp/>=<sp/>workspace;</highlight></codeline>
+<codeline lineno="145"><highlight class="normal"></highlight></codeline>
+<codeline lineno="146"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="arcs__ap_8h_1a44584597521cf11c4f6c017ad79bc3b1" kindref="member">register_ISR</ref>(gpio-&gt;<ref refid="structGPIO__RESOURCES_1af96c66e1b49d5d3f6c9a74d8e71e140d" kindref="member">irq_num</ref>,<sp/>gpio-&gt;<ref refid="structGPIO__RESOURCES_1a6eb73df2d11a1b7df26fd1e504e194c7" kindref="member">irq_handler</ref>,<sp/><ref refid="ic__message_8c_1a070d2ce7b6bb7e5c05602aa8c308d0c4" kindref="member">NULL</ref>);</highlight></codeline>
+<codeline lineno="147"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="arcs__ap_8h_1adb89f47da1d0176270f34faa9058b589" kindref="member">enable_IRQ</ref>(gpio-&gt;<ref refid="structGPIO__RESOURCES_1af96c66e1b49d5d3f6c9a74d8e71e140d" kindref="member">irq_num</ref>);</highlight></codeline>
+<codeline lineno="148"><highlight class="normal"></highlight></codeline>
+<codeline lineno="149"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/>i<sp/>=<sp/>0;</highlight></codeline>
+<codeline lineno="150"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">for</highlight><highlight class="normal">(i<sp/>=<sp/>0;<sp/>i<sp/>&lt;<sp/>gpio-&gt;<ref refid="structGPIO__RESOURCES_1ad3267e6834e64b9efb9ee40c3651a2fe" kindref="member">max_num</ref>;<sp/>i++){</highlight></codeline>
+<codeline lineno="151"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>((_GPIO_*)gpio-&gt;<ref refid="structGPIO__RESOURCES_1acbd1f7b1cad3be348b97993511afba8a" kindref="member">info</ref>-&gt;gpio_info<sp/>+<sp/>i)-&gt;dir<sp/>=<sp/><ref refid="Driver__GPIO_8h_1afa5c0c77287bb53f4228f2a9e9d8d425" kindref="member">csk_gpio_dir_input</ref>;</highlight></codeline>
+<codeline lineno="152"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>((_GPIO_*)gpio-&gt;<ref refid="structGPIO__RESOURCES_1acbd1f7b1cad3be348b97993511afba8a" kindref="member">info</ref>-&gt;gpio_info<sp/>+<sp/>i)-&gt;mode<sp/>=<sp/><ref refid="Driver__GPIO_8h_1a855ec53fe66d282b114f4d843f263158" kindref="member">csk_gpio_mode_none_pull</ref>;</highlight></codeline>
+<codeline lineno="153"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>((_GPIO_*)gpio-&gt;<ref refid="structGPIO__RESOURCES_1acbd1f7b1cad3be348b97993511afba8a" kindref="member">info</ref>-&gt;gpio_info<sp/>+<sp/>i)-&gt;int_mode<sp/>=<sp/>_csk_gpio_int_mode_none_;</highlight></codeline>
+<codeline lineno="154"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="155"><highlight class="normal"></highlight></codeline>
+<codeline lineno="156"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="Driver__Common_8h_1a0efb6fb309163d946a4deeabf13f1e49" kindref="member">CSK_DRIVER_OK</ref>;</highlight></codeline>
+<codeline lineno="157"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="158"><highlight class="normal"></highlight></codeline>
+<codeline lineno="159"><highlight class="normal">int32_t</highlight></codeline>
+<codeline lineno="160"><highlight class="normal"><ref refid="gpio_8c_1a6e08f478ad87e20ecdcb7d8c9376952e" kindref="member">GPIO_Uninitialize</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*res){</highlight></codeline>
+<codeline lineno="161"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="gpio_8c_1aa3f0b96f34483997fa22a3a1fa8b7306" kindref="member">CHECK_RESOURCES</ref>(res);</highlight></codeline>
+<codeline lineno="162"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="structGPIO__RESOURCES" kindref="compound">GPIO_RESOURCES</ref>*<sp/>gpio<sp/>=<sp/>(<ref refid="structGPIO__RESOURCES" kindref="compound">GPIO_RESOURCES</ref>*)res;</highlight></codeline>
+<codeline lineno="163"><highlight class="normal"></highlight></codeline>
+<codeline lineno="164"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(gpio<sp/>==<sp/>&amp;<ref refid="gpio_8c_1a35e259895caf839f59e9df6f392615ae" kindref="member">gpioa_resources</ref>)<sp/>{</highlight></codeline>
+<codeline lineno="165"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>__HAL_CRM_GPIO0_CLK_DISABLE();</highlight></codeline>
+<codeline lineno="166"><highlight class="normal"><sp/><sp/><sp/><sp/>}<sp/></highlight><highlight class="keywordflow">else</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(gpio<sp/>==<sp/>&amp;<ref refid="gpio_8c_1af489ce6f5b4f70a1ca1f37eb4b17ad08" kindref="member">gpiob_resources</ref>)<sp/>{</highlight></codeline>
+<codeline lineno="167"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>__HAL_CRM_GPIO1_CLK_DISABLE();</highlight></codeline>
+<codeline lineno="168"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="169"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">else</highlight><highlight class="normal"><sp/>{</highlight></codeline>
+<codeline lineno="170"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="Driver__Common_8h_1aaaff51db58d7cbb1fe57868710a2560f" kindref="member">CSK_DRIVER_ERROR_PARAMETER</ref>;</highlight></codeline>
+<codeline lineno="171"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="172"><highlight class="normal"></highlight></codeline>
+<codeline lineno="173"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="arcs__ap_8h_1a565269ceca61fc713a7d6ed81b94b931" kindref="member">disable_IRQ</ref>(gpio-&gt;<ref refid="structGPIO__RESOURCES_1af96c66e1b49d5d3f6c9a74d8e71e140d" kindref="member">irq_num</ref>);</highlight></codeline>
+<codeline lineno="174"><highlight class="normal"></highlight></codeline>
+<codeline lineno="175"><highlight class="normal"><sp/><sp/><sp/><sp/>gpio-&gt;<ref refid="structGPIO__RESOURCES_1acbd1f7b1cad3be348b97993511afba8a" kindref="member">info</ref>-&gt;cb_event<sp/>=<sp/><ref refid="ic__message_8c_1a070d2ce7b6bb7e5c05602aa8c308d0c4" kindref="member">NULL</ref>;</highlight></codeline>
+<codeline lineno="176"><highlight class="normal"><sp/><sp/><sp/><sp/>gpio-&gt;<ref refid="structGPIO__RESOURCES_1acbd1f7b1cad3be348b97993511afba8a" kindref="member">info</ref>-&gt;workspace<sp/>=<sp/><ref refid="ic__message_8c_1a070d2ce7b6bb7e5c05602aa8c308d0c4" kindref="member">NULL</ref>;</highlight></codeline>
+<codeline lineno="177"><highlight class="normal"></highlight></codeline>
+<codeline lineno="178"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="arcs__ap_8h_1a44584597521cf11c4f6c017ad79bc3b1" kindref="member">register_ISR</ref>(gpio-&gt;<ref refid="structGPIO__RESOURCES_1af96c66e1b49d5d3f6c9a74d8e71e140d" kindref="member">irq_num</ref>,<sp/><ref refid="ic__message_8c_1a070d2ce7b6bb7e5c05602aa8c308d0c4" kindref="member">NULL</ref>,<sp/><ref refid="ic__message_8c_1a070d2ce7b6bb7e5c05602aa8c308d0c4" kindref="member">NULL</ref>);</highlight></codeline>
+<codeline lineno="179"><highlight class="normal"></highlight></codeline>
+<codeline lineno="180"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/>i<sp/>=<sp/>0;</highlight></codeline>
+<codeline lineno="181"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">for</highlight><highlight class="normal">(i<sp/>=<sp/>0;<sp/>i<sp/>&lt;<sp/>gpio-&gt;<ref refid="structGPIO__RESOURCES_1ad3267e6834e64b9efb9ee40c3651a2fe" kindref="member">max_num</ref>;<sp/>i++){</highlight></codeline>
+<codeline lineno="182"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>((_GPIO_*)gpio-&gt;<ref refid="structGPIO__RESOURCES_1acbd1f7b1cad3be348b97993511afba8a" kindref="member">info</ref>-&gt;gpio_info<sp/>+<sp/>i)-&gt;dir<sp/>=<sp/><ref refid="Driver__GPIO_8h_1afa5c0c77287bb53f4228f2a9e9d8d425" kindref="member">csk_gpio_dir_input</ref>;</highlight></codeline>
+<codeline lineno="183"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>((_GPIO_*)gpio-&gt;<ref refid="structGPIO__RESOURCES_1acbd1f7b1cad3be348b97993511afba8a" kindref="member">info</ref>-&gt;gpio_info<sp/>+<sp/>i)-&gt;mode<sp/>=<sp/><ref refid="Driver__GPIO_8h_1a855ec53fe66d282b114f4d843f263158" kindref="member">csk_gpio_mode_none_pull</ref>;</highlight></codeline>
+<codeline lineno="184"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>((_GPIO_*)gpio-&gt;<ref refid="structGPIO__RESOURCES_1acbd1f7b1cad3be348b97993511afba8a" kindref="member">info</ref>-&gt;gpio_info<sp/>+<sp/>i)-&gt;int_mode<sp/>=<sp/>_csk_gpio_int_mode_none_;</highlight></codeline>
+<codeline lineno="185"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="186"><highlight class="normal"></highlight></codeline>
+<codeline lineno="187"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="Driver__Common_8h_1a0efb6fb309163d946a4deeabf13f1e49" kindref="member">CSK_DRIVER_OK</ref>;</highlight></codeline>
+<codeline lineno="188"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="189"><highlight class="normal"></highlight></codeline>
+<codeline lineno="190"><highlight class="normal">int32_t</highlight></codeline>
+<codeline lineno="191"><highlight class="normal"><ref refid="gpio_8c_1a905ce896e8218003e11aa11d254dab28" kindref="member">GPIO_Control</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/>res,<sp/>uint32_t<sp/>control,<sp/>uint32_t<sp/>arg){</highlight></codeline>
+<codeline lineno="192"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="gpio_8c_1aa3f0b96f34483997fa22a3a1fa8b7306" kindref="member">CHECK_RESOURCES</ref>(res);</highlight></codeline>
+<codeline lineno="193"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="structGPIO__RESOURCES" kindref="compound">GPIO_RESOURCES</ref>*<sp/>gpio<sp/>=<sp/>(<ref refid="structGPIO__RESOURCES" kindref="compound">GPIO_RESOURCES</ref>*)res;</highlight></codeline>
+<codeline lineno="194"><highlight class="normal"></highlight></codeline>
+<codeline lineno="195"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">switch</highlight><highlight class="normal"><sp/>(control<sp/>&amp;<sp/><ref refid="Driver__GPIO_8h_1a36d1ee6547d5eb99f9115612f2cb1460" kindref="member">CSK_GPIO_CONTROL_Mask</ref>){</highlight></codeline>
+<codeline lineno="196"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">case</highlight><highlight class="normal"><sp/><ref refid="Driver__GPIO_8h_1a3c67663c4a585c9f032f12432b4d5a2b" kindref="member">CSK_GPIO_DEBOUNCE_SCALE</ref>:</highlight></codeline>
+<codeline lineno="197"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>gpio-&gt;<ref refid="structGPIO__RESOURCES_1a88d2462cedc0ab552d1e58a598ff2a29" kindref="member">reg</ref>-&gt;<ref refid="structGPIO__RegDef_1a0d955cc05ae628e4f377993206723882" kindref="member">REG_DEBOUNCECTRL</ref>.<ref refid="unionGPIO__REG__DEBOUNCECTRL_1a624799a27a0aee2331d24600e8811cce" kindref="member">bit</ref>.<ref refid="structGPIO__REG__DEBOUNCECTRL__BITS_1af529a22db52f06676fbff32f35b7db2c" kindref="member">DBPRESCALE</ref><sp/>=<sp/>(arg<sp/>&amp;<sp/>0xff);</highlight></codeline>
+<codeline lineno="198"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="Driver__Common_8h_1a0efb6fb309163d946a4deeabf13f1e49" kindref="member">CSK_DRIVER_OK</ref>;</highlight></codeline>
+<codeline lineno="199"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="200"><highlight class="normal"></highlight></codeline>
+<codeline lineno="201"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">switch</highlight><highlight class="normal"><sp/>(control<sp/>&amp;<sp/><ref refid="Driver__GPIO_8h_1a7597b85e23ac5d5e784691a017bef915" kindref="member">CSK_GPIO_INTR_Mask</ref>){</highlight></codeline>
+<codeline lineno="202"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">case</highlight><highlight class="normal"><sp/><ref refid="Driver__GPIO_8h_1a969a94eb6db34740af9f0848be8f9279" kindref="member">CSK_GPIO_INTR_ENABLE</ref>:</highlight></codeline>
+<codeline lineno="203"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>gpio-&gt;<ref refid="structGPIO__RESOURCES_1a88d2462cedc0ab552d1e58a598ff2a29" kindref="member">reg</ref>-&gt;<ref refid="structGPIO__RegDef_1a2991215ccab9df46aae2188979421f20" kindref="member">REG_INTREN</ref>.<ref refid="unionGPIO__REG__INTREN_1a84967b4d2475a3101fa6dc84d1a0d6b0" kindref="member">all</ref><sp/>|=<sp/>arg;</highlight></codeline>
+<codeline lineno="204"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">break</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="205"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">case</highlight><highlight class="normal"><sp/><ref refid="Driver__GPIO_8h_1a3319238464b8b0fd47d9484e6911675c" kindref="member">CSK_GPIO_INTR_DISABLE</ref>:</highlight></codeline>
+<codeline lineno="206"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>gpio-&gt;<ref refid="structGPIO__RESOURCES_1a88d2462cedc0ab552d1e58a598ff2a29" kindref="member">reg</ref>-&gt;<ref refid="structGPIO__RegDef_1a2991215ccab9df46aae2188979421f20" kindref="member">REG_INTREN</ref>.<ref refid="unionGPIO__REG__INTREN_1a84967b4d2475a3101fa6dc84d1a0d6b0" kindref="member">all</ref><sp/>&amp;=<sp/>(~arg);</highlight></codeline>
+<codeline lineno="207"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">break</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="208"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="209"><highlight class="normal"></highlight></codeline>
+<codeline lineno="210"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>configure<sp/>interrupt<sp/>mode</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="211"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">switch</highlight><highlight class="normal"><sp/>(control<sp/>&amp;<sp/><ref refid="Driver__GPIO_8h_1ae085b30b79e9d35a9aa71f8fa16541ee" kindref="member">CSK_GPIO_SET_INTR_Mask</ref>){</highlight></codeline>
+<codeline lineno="212"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">case</highlight><highlight class="normal"><sp/><ref refid="Driver__GPIO_8h_1acab93ee49b6b1ecb5efa6aead6bc0cd2" kindref="member">CSK_GPIO_SET_INTR_LOW_LEVEL</ref>:</highlight></codeline>
+<codeline lineno="213"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="gpio_8c_1a5cba162a5e497f833f3f6242eb202a0a" kindref="member">gpio_set_intr_mode</ref>(gpio,<sp/><ref refid="Driver__GPIO_8h_1a458d6a9aadf42d468e0df1c8b46b1acf" kindref="member">csk_gpio_int_mode_low_level</ref>,<sp/>arg);</highlight></codeline>
+<codeline lineno="214"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">break</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="215"><highlight class="normal"></highlight></codeline>
+<codeline lineno="216"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">case</highlight><highlight class="normal"><sp/><ref refid="Driver__GPIO_8h_1ae25d92d35ad8cb073abb40381d6537f6" kindref="member">CSK_GPIO_SET_INTR_HIGH_LEVEL</ref>:</highlight></codeline>
+<codeline lineno="217"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="gpio_8c_1a5cba162a5e497f833f3f6242eb202a0a" kindref="member">gpio_set_intr_mode</ref>(gpio,<sp/><ref refid="Driver__GPIO_8h_1a1f2a4b593e95e87ed907a90664ef486a" kindref="member">csk_gpio_int_mode_high_level</ref>,<sp/>arg);</highlight></codeline>
+<codeline lineno="218"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">break</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="219"><highlight class="normal"></highlight></codeline>
+<codeline lineno="220"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">case</highlight><highlight class="normal"><sp/><ref refid="Driver__GPIO_8h_1a3edbc885d0c7a06f485386af4e2cad11" kindref="member">CSK_GPIO_SET_INTR_NEGATIVE_EDGE</ref>:</highlight></codeline>
+<codeline lineno="221"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="gpio_8c_1a5cba162a5e497f833f3f6242eb202a0a" kindref="member">gpio_set_intr_mode</ref>(gpio,<sp/><ref refid="Driver__GPIO_8h_1ae3e3b79693096f84c692859414c1034c" kindref="member">csk_gpio_int_mode_negative_level</ref>,<sp/>arg);</highlight></codeline>
+<codeline lineno="222"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">break</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="223"><highlight class="normal"></highlight></codeline>
+<codeline lineno="224"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">case</highlight><highlight class="normal"><sp/><ref refid="Driver__GPIO_8h_1af10883d363fad95eb2c17df910b22c3b" kindref="member">CSK_GPIO_SET_INTR_POSITIVE_EDGE</ref>:</highlight></codeline>
+<codeline lineno="225"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="gpio_8c_1a5cba162a5e497f833f3f6242eb202a0a" kindref="member">gpio_set_intr_mode</ref>(gpio,<sp/><ref refid="Driver__GPIO_8h_1ac809fcd6a569aeb398c05c1f698b03d8" kindref="member">csk_gpio_int_mode_positive_level</ref>,<sp/>arg);</highlight></codeline>
+<codeline lineno="226"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">break</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="227"><highlight class="normal"></highlight></codeline>
+<codeline lineno="228"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">case</highlight><highlight class="normal"><sp/><ref refid="Driver__GPIO_8h_1acc4fb9c69b9b125a66ebe61b38106e33" kindref="member">CSK_GPIO_SET_INTR_DUAL_EDGE</ref>:</highlight></codeline>
+<codeline lineno="229"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="gpio_8c_1a5cba162a5e497f833f3f6242eb202a0a" kindref="member">gpio_set_intr_mode</ref>(gpio,<sp/><ref refid="Driver__GPIO_8h_1aff4439bcbb0af9a2fb21c042a5e245c4" kindref="member">csk_gpio_int_mode_dual_level</ref>,<sp/>arg);</highlight></codeline>
+<codeline lineno="230"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">break</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="231"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="232"><highlight class="normal"></highlight></codeline>
+<codeline lineno="233"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>configure<sp/>pull<sp/>mode</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="234"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">switch</highlight><highlight class="normal"><sp/>(control<sp/>&amp;<sp/><ref refid="Driver__GPIO_8h_1ac5c7120c7693737861a690ea767fe958" kindref="member">CSK_GPIO_MODE_Mask</ref>){</highlight></codeline>
+<codeline lineno="235"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">case</highlight><highlight class="normal"><sp/><ref refid="Driver__GPIO_8h_1a16e9d56cf02e39063181ba7c85c3b963" kindref="member">CSK_GPIO_MODE_PULL_UP</ref>:</highlight></codeline>
+<codeline lineno="236"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>gpio-&gt;<ref refid="structGPIO__RESOURCES_1a88d2462cedc0ab552d1e58a598ff2a29" kindref="member">reg</ref>-&gt;<ref refid="structGPIO__RegDef_1a571956cdbecd8107dd7c824bf9d8f061" kindref="member">REG_PULLEN</ref>.<ref refid="unionGPIO__REG__PULLEN_1a6f16ec91f1275199817394205c9e3891" kindref="member">all</ref><sp/>|=<sp/>arg;</highlight></codeline>
+<codeline lineno="237"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>gpio-&gt;<ref refid="structGPIO__RESOURCES_1a88d2462cedc0ab552d1e58a598ff2a29" kindref="member">reg</ref>-&gt;<ref refid="structGPIO__RegDef_1aa9b890876d1b5f8b90426f78f4173f48" kindref="member">REG_PULLTYPE</ref>.<ref refid="unionGPIO__REG__PULLTYPE_1a917410e830e4136d772f22a3aa0f1671" kindref="member">all</ref><sp/>&amp;=<sp/>(~arg);</highlight></codeline>
+<codeline lineno="238"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="gpio_8c_1a0b8202bc4b00479652ceb9c83d8d9740" kindref="member">gpio_set_pull_mode</ref>(gpio,<sp/><ref refid="Driver__GPIO_8h_1a4d256b29c81c77ca6a9824feff2476ab" kindref="member">csk_gpio_mode_pull_up</ref>,<sp/>arg);</highlight></codeline>
+<codeline lineno="239"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">break</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="240"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">case</highlight><highlight class="normal"><sp/><ref refid="Driver__GPIO_8h_1ade76f26cabc856c0525e9585320d72b5" kindref="member">CSK_GPIO_MODE_PULL_DOWN</ref>:</highlight></codeline>
+<codeline lineno="241"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>gpio-&gt;<ref refid="structGPIO__RESOURCES_1a88d2462cedc0ab552d1e58a598ff2a29" kindref="member">reg</ref>-&gt;<ref refid="structGPIO__RegDef_1a571956cdbecd8107dd7c824bf9d8f061" kindref="member">REG_PULLEN</ref>.<ref refid="unionGPIO__REG__PULLEN_1a6f16ec91f1275199817394205c9e3891" kindref="member">all</ref><sp/>|=<sp/>arg;</highlight></codeline>
+<codeline lineno="242"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>gpio-&gt;<ref refid="structGPIO__RESOURCES_1a88d2462cedc0ab552d1e58a598ff2a29" kindref="member">reg</ref>-&gt;<ref refid="structGPIO__RegDef_1aa9b890876d1b5f8b90426f78f4173f48" kindref="member">REG_PULLTYPE</ref>.<ref refid="unionGPIO__REG__PULLTYPE_1a917410e830e4136d772f22a3aa0f1671" kindref="member">all</ref><sp/>|=<sp/>arg;</highlight></codeline>
+<codeline lineno="243"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="gpio_8c_1a0b8202bc4b00479652ceb9c83d8d9740" kindref="member">gpio_set_pull_mode</ref>(gpio,<sp/><ref refid="Driver__GPIO_8h_1a533ab11ae5abadffdc896b9352783abc" kindref="member">csk_gpio_mode_pull_down</ref>,<sp/>arg);</highlight></codeline>
+<codeline lineno="244"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">break</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="245"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">case</highlight><highlight class="normal"><sp/><ref refid="Driver__GPIO_8h_1a8418109533be733b904d1e3208fffce1" kindref="member">CSK_GPIO_MODE_PULL_NONE</ref>:</highlight></codeline>
+<codeline lineno="246"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>gpio-&gt;<ref refid="structGPIO__RESOURCES_1a88d2462cedc0ab552d1e58a598ff2a29" kindref="member">reg</ref>-&gt;<ref refid="structGPIO__RegDef_1a571956cdbecd8107dd7c824bf9d8f061" kindref="member">REG_PULLEN</ref>.<ref refid="unionGPIO__REG__PULLEN_1a6f16ec91f1275199817394205c9e3891" kindref="member">all</ref><sp/>&amp;=<sp/>(~arg);</highlight></codeline>
+<codeline lineno="247"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="gpio_8c_1a0b8202bc4b00479652ceb9c83d8d9740" kindref="member">gpio_set_pull_mode</ref>(gpio,<sp/><ref refid="Driver__GPIO_8h_1a855ec53fe66d282b114f4d843f263158" kindref="member">csk_gpio_mode_none_pull</ref>,<sp/>arg);</highlight></codeline>
+<codeline lineno="248"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">break</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="249"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="250"><highlight class="normal"></highlight></codeline>
+<codeline lineno="251"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">switch</highlight><highlight class="normal"><sp/>(control<sp/>&amp;<sp/><ref refid="Driver__GPIO_8h_1a5319434d050cc79c8ebc071d59aeceea" kindref="member">CSK_GPIO_DEBOUNCE_CLK_Mask</ref>){</highlight></codeline>
+<codeline lineno="252"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">case</highlight><highlight class="normal"><sp/><ref refid="Driver__GPIO_8h_1aa3399f42e7266e61bfa0b4d67b09e380" kindref="member">CSK_GPIO_DEBOUNCE_CLK_EXT</ref>:</highlight></codeline>
+<codeline lineno="253"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>gpio-&gt;<ref refid="structGPIO__RESOURCES_1a88d2462cedc0ab552d1e58a598ff2a29" kindref="member">reg</ref>-&gt;<ref refid="structGPIO__RegDef_1a0d955cc05ae628e4f377993206723882" kindref="member">REG_DEBOUNCECTRL</ref>.<ref refid="unionGPIO__REG__DEBOUNCECTRL_1a624799a27a0aee2331d24600e8811cce" kindref="member">bit</ref>.<ref refid="structGPIO__REG__DEBOUNCECTRL__BITS_1abdef38c161868be3bb4c0b485e6903c2" kindref="member">DBCLKSEL</ref><sp/>=<sp/>0x0;</highlight></codeline>
+<codeline lineno="254"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">break</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="255"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">case</highlight><highlight class="normal"><sp/><ref refid="Driver__GPIO_8h_1a5d13fd513f4daca9a58fc9a81b9d5497" kindref="member">CSK_GPIO_DEBOUNCE_CLK_PCLK</ref>:</highlight></codeline>
+<codeline lineno="256"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>gpio-&gt;<ref refid="structGPIO__RESOURCES_1a88d2462cedc0ab552d1e58a598ff2a29" kindref="member">reg</ref>-&gt;<ref refid="structGPIO__RegDef_1a0d955cc05ae628e4f377993206723882" kindref="member">REG_DEBOUNCECTRL</ref>.<ref refid="unionGPIO__REG__DEBOUNCECTRL_1a624799a27a0aee2331d24600e8811cce" kindref="member">bit</ref>.<ref refid="structGPIO__REG__DEBOUNCECTRL__BITS_1abdef38c161868be3bb4c0b485e6903c2" kindref="member">DBCLKSEL</ref><sp/>=<sp/>0x1;</highlight></codeline>
+<codeline lineno="257"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">break</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="258"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="259"><highlight class="normal"></highlight></codeline>
+<codeline lineno="260"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">switch</highlight><highlight class="normal"><sp/>(control<sp/>&amp;<sp/><ref refid="Driver__GPIO_8h_1a2ff887887d759516b9850aa4d6021a1d" kindref="member">CSK_GPIO_DEBOUNCE_Mask</ref>){</highlight></codeline>
+<codeline lineno="261"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">case</highlight><highlight class="normal"><sp/><ref refid="Driver__GPIO_8h_1a906b30a792408d8c4edf4117931477e4" kindref="member">CSK_GPIO_DEBOUNCE_ENABLE</ref>:</highlight></codeline>
+<codeline lineno="262"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>gpio-&gt;<ref refid="structGPIO__RESOURCES_1a88d2462cedc0ab552d1e58a598ff2a29" kindref="member">reg</ref>-&gt;<ref refid="structGPIO__RegDef_1ac55b3270d81656e046d999c1aa1de365" kindref="member">REG_DEBOUNCEEN</ref>.<ref refid="unionGPIO__REG__DEBOUNCEEN_1a13d9908709ba216c68bf0c46d5074cab" kindref="member">all</ref><sp/>|=<sp/>arg;</highlight></codeline>
+<codeline lineno="263"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">break</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="264"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">case</highlight><highlight class="normal"><sp/><ref refid="Driver__GPIO_8h_1aec5e01d9775326bc13b8f6df518bce09" kindref="member">CSK_GPIO_DEBOUNCE_DISABLE</ref>:</highlight></codeline>
+<codeline lineno="265"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>gpio-&gt;<ref refid="structGPIO__RESOURCES_1a88d2462cedc0ab552d1e58a598ff2a29" kindref="member">reg</ref>-&gt;<ref refid="structGPIO__RegDef_1ac55b3270d81656e046d999c1aa1de365" kindref="member">REG_DEBOUNCEEN</ref>.<ref refid="unionGPIO__REG__DEBOUNCEEN_1a13d9908709ba216c68bf0c46d5074cab" kindref="member">all</ref><sp/>&amp;=<sp/>(~arg);</highlight></codeline>
+<codeline lineno="266"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">break</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="267"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="268"><highlight class="normal"></highlight></codeline>
+<codeline lineno="269"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="Driver__Common_8h_1a0efb6fb309163d946a4deeabf13f1e49" kindref="member">CSK_DRIVER_OK</ref>;</highlight></codeline>
+<codeline lineno="270"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="271"><highlight class="normal"></highlight></codeline>
+<codeline lineno="272"><highlight class="normal">int32_t</highlight></codeline>
+<codeline lineno="273"><highlight class="normal"><ref refid="gpio_8c_1a66553130fd71127313b16326df6e5738" kindref="member">GPIO_PinWrite</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/>res,<sp/>uint32_t<sp/>pin_mask,<sp/>uint32_t<sp/>val)</highlight></codeline>
+<codeline lineno="274"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="275"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="gpio_8c_1aa3f0b96f34483997fa22a3a1fa8b7306" kindref="member">CHECK_RESOURCES</ref>(res);</highlight></codeline>
+<codeline lineno="276"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="structGPIO__RESOURCES" kindref="compound">GPIO_RESOURCES</ref>*<sp/>gpio<sp/>=<sp/>(<ref refid="structGPIO__RESOURCES" kindref="compound">GPIO_RESOURCES</ref>*)res;</highlight></codeline>
+<codeline lineno="277"><highlight class="normal"></highlight></codeline>
+<codeline lineno="278"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal">(val)</highlight></codeline>
+<codeline lineno="279"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>gpio-&gt;<ref refid="structGPIO__RESOURCES_1a88d2462cedc0ab552d1e58a598ff2a29" kindref="member">reg</ref>-&gt;<ref refid="structGPIO__RegDef_1a0e9ebf3e7a8ef2339d1ac6074a22593c" kindref="member">REG_DOUTSET</ref>.<ref refid="unionGPIO__REG__DOUTSET_1a432481d4b34a690b27099b95b1cf8e15" kindref="member">all</ref><sp/>=<sp/>pin_mask;</highlight></codeline>
+<codeline lineno="280"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">else</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="281"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>gpio-&gt;<ref refid="structGPIO__RESOURCES_1a88d2462cedc0ab552d1e58a598ff2a29" kindref="member">reg</ref>-&gt;<ref refid="structGPIO__RegDef_1ad10b1167f8df00f531da5b7f1283d831" kindref="member">REG_DOUTCLEAR</ref>.<ref refid="unionGPIO__REG__DOUTCLEAR_1ad78165c0074ab5bcc4fd9c25cc54733d" kindref="member">all</ref><sp/>=<sp/>pin_mask;</highlight></codeline>
+<codeline lineno="282"><highlight class="normal"></highlight></codeline>
+<codeline lineno="283"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="Driver__Common_8h_1a0efb6fb309163d946a4deeabf13f1e49" kindref="member">CSK_DRIVER_OK</ref>;</highlight></codeline>
+<codeline lineno="284"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="285"><highlight class="normal"></highlight></codeline>
+<codeline lineno="286"><highlight class="normal">int32_t</highlight></codeline>
+<codeline lineno="287"><highlight class="normal"><ref refid="gpio_8c_1abe620c162eb522c50826a2f53f1aa97b" kindref="member">GPIO_PinRead</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/>res,<sp/>uint32_t<sp/>pin_mask){</highlight></codeline>
+<codeline lineno="288"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="gpio_8c_1aa3f0b96f34483997fa22a3a1fa8b7306" kindref="member">CHECK_RESOURCES</ref>(res);</highlight></codeline>
+<codeline lineno="289"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="structGPIO__RESOURCES" kindref="compound">GPIO_RESOURCES</ref>*<sp/>gpio<sp/>=<sp/>(<ref refid="structGPIO__RESOURCES" kindref="compound">GPIO_RESOURCES</ref>*)res;</highlight></codeline>
+<codeline lineno="290"><highlight class="normal"></highlight></codeline>
+<codeline lineno="291"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>(gpio-&gt;<ref refid="structGPIO__RESOURCES_1a88d2462cedc0ab552d1e58a598ff2a29" kindref="member">reg</ref>-&gt;<ref refid="structGPIO__RegDef_1afcd8600596f17344ecc80e7dc7be3306" kindref="member">REG_DATAIN</ref>.<ref refid="unionGPIO__REG__DATAIN_1aa30c2371de6f20841715ea9c9d746c5b" kindref="member">all</ref><sp/>&amp;<sp/>pin_mask)<sp/>?<sp/>1<sp/>:<sp/>0;</highlight></codeline>
+<codeline lineno="292"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="293"><highlight class="normal"></highlight></codeline>
+<codeline lineno="294"><highlight class="normal">int32_t</highlight></codeline>
+<codeline lineno="295"><highlight class="normal"><ref refid="gpio_8c_1a2a90bbba2f7786331e427ef91132e72f" kindref="member">GPIO_SetDir</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/>res,<sp/>uint32_t<sp/>pin_mask,<sp/>uint32_t<sp/>dir){</highlight></codeline>
+<codeline lineno="296"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="gpio_8c_1aa3f0b96f34483997fa22a3a1fa8b7306" kindref="member">CHECK_RESOURCES</ref>(res);</highlight></codeline>
+<codeline lineno="297"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="structGPIO__RESOURCES" kindref="compound">GPIO_RESOURCES</ref>*<sp/>gpio<sp/>=<sp/>(<ref refid="structGPIO__RESOURCES" kindref="compound">GPIO_RESOURCES</ref>*)res;</highlight></codeline>
+<codeline lineno="298"><highlight class="normal"></highlight></codeline>
+<codeline lineno="299"><highlight class="normal"><sp/><sp/><sp/><sp/>dir<sp/>?<sp/>(gpio-&gt;<ref refid="structGPIO__RESOURCES_1a88d2462cedc0ab552d1e58a598ff2a29" kindref="member">reg</ref>-&gt;<ref refid="structGPIO__RegDef_1a9b25bfc83348b4590efc9c9ea26d162f" kindref="member">REG_CHANNELDIR</ref>.<ref refid="unionGPIO__REG__CHANNELDIR_1a12a964f27b98d97a70d3759e960886a3" kindref="member">all</ref><sp/>|=<sp/>pin_mask)<sp/>:<sp/>(gpio-&gt;reg-&gt;REG_CHANNELDIR.all<sp/>&amp;=<sp/>(~pin_mask));</highlight></codeline>
+<codeline lineno="300"><highlight class="normal"></highlight></codeline>
+<codeline lineno="301"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="gpio_8c_1acc0b442b5e3aeb4d156e7e76a99f13bb" kindref="member">gpio_set_dir</ref>(gpio,<sp/>dir,<sp/>pin_mask);</highlight></codeline>
+<codeline lineno="302"><highlight class="normal"></highlight></codeline>
+<codeline lineno="303"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="Driver__Common_8h_1a0efb6fb309163d946a4deeabf13f1e49" kindref="member">CSK_DRIVER_OK</ref>;</highlight></codeline>
+<codeline lineno="304"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="305"><highlight class="normal"></highlight></codeline>
+<codeline lineno="306"><highlight class="normal">int32_t</highlight></codeline>
+<codeline lineno="307"><highlight class="normal"><ref refid="gpio_8c_1a9832a2504c086bca6e3c3b7f95293290" kindref="member">GPIO_Status</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/>res,<sp/>_GPIO_**<sp/>status,<sp/>uint32_t*<sp/><ref refid="client_2disk__mem_8h_1ab2c6b258f02add8fdf4cfc7c371dd772" kindref="member">size</ref>){</highlight></codeline>
+<codeline lineno="308"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="gpio_8c_1aa3f0b96f34483997fa22a3a1fa8b7306" kindref="member">CHECK_RESOURCES</ref>(res);</highlight></codeline>
+<codeline lineno="309"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="structGPIO__RESOURCES" kindref="compound">GPIO_RESOURCES</ref>*<sp/>gpio<sp/>=<sp/>(<ref refid="structGPIO__RESOURCES" kindref="compound">GPIO_RESOURCES</ref>*)res;</highlight></codeline>
+<codeline lineno="310"><highlight class="normal"></highlight></codeline>
+<codeline lineno="311"><highlight class="normal"><sp/><sp/><sp/><sp/>*status<sp/>=<sp/>gpio-&gt;<ref refid="structGPIO__RESOURCES_1acbd1f7b1cad3be348b97993511afba8a" kindref="member">info</ref>-&gt;gpio_info;</highlight></codeline>
+<codeline lineno="312"><highlight class="normal"><sp/><sp/><sp/><sp/>*<ref refid="client_2disk__mem_8h_1ab2c6b258f02add8fdf4cfc7c371dd772" kindref="member">size</ref><sp/>=<sp/>gpio-&gt;<ref refid="structGPIO__RESOURCES_1ad3267e6834e64b9efb9ee40c3651a2fe" kindref="member">max_num</ref>;</highlight></codeline>
+<codeline lineno="313"><highlight class="normal"></highlight></codeline>
+<codeline lineno="314"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="Driver__Common_8h_1a0efb6fb309163d946a4deeabf13f1e49" kindref="member">CSK_DRIVER_OK</ref>;</highlight></codeline>
+<codeline lineno="315"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="316"><highlight class="normal"></highlight></codeline>
+<codeline lineno="317"><highlight class="normal">int32_t<sp/></highlight></codeline>
+<codeline lineno="318"><highlight class="normal"><ref refid="gpio_8c_1a4e93adfce0d80ac8ee5a02dcf21aceac" kindref="member">GPIO_SetCallback</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/>res,<sp/>uint32_t<sp/>pin_mask,<sp/><ref refid="Driver__GPIO_8h_1adcf58dcc5bc0cf55799e0b2079229cbe" kindref="member">CSK_GPIO_SignalEvent_t</ref><sp/>cb_event,<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/>usr){</highlight></codeline>
+<codeline lineno="319"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="gpio_8c_1aa3f0b96f34483997fa22a3a1fa8b7306" kindref="member">CHECK_RESOURCES</ref>(res);</highlight></codeline>
+<codeline lineno="320"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="structGPIO__RESOURCES" kindref="compound">GPIO_RESOURCES</ref>*<sp/>gpio<sp/>=<sp/>(<ref refid="structGPIO__RESOURCES" kindref="compound">GPIO_RESOURCES</ref>*)res;</highlight></codeline>
+<codeline lineno="321"><highlight class="normal"></highlight></codeline>
+<codeline lineno="322"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Find<sp/>the<sp/>index<sp/>of<sp/>the<sp/>set<sp/>bit<sp/>using<sp/>CTZ<sp/>(Count<sp/>Trailing<sp/>Zeros)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="323"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/>pin_idx<sp/>=<sp/>__builtin_ctz(pin_mask);</highlight></codeline>
+<codeline lineno="324"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="325"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Verify<sp/>it&apos;s<sp/>a<sp/>single<sp/>bit<sp/>and<sp/>within<sp/>range</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="326"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>((pin_mask<sp/>&amp;<sp/>(pin_mask<sp/>-<sp/>1))<sp/>!=<sp/>0<sp/>||<sp/>pin_idx<sp/>&gt;=<sp/>gpio-&gt;<ref refid="structGPIO__RESOURCES_1ad3267e6834e64b9efb9ee40c3651a2fe" kindref="member">max_num</ref>)<sp/>{</highlight></codeline>
+<codeline lineno="327"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="Driver__Common_8h_1aaaff51db58d7cbb1fe57868710a2560f" kindref="member">CSK_DRIVER_ERROR_PARAMETER</ref>;</highlight></codeline>
+<codeline lineno="328"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="329"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="330"><highlight class="normal"><sp/><sp/><sp/><sp/>gpio-&gt;<ref refid="structGPIO__RESOURCES_1acbd1f7b1cad3be348b97993511afba8a" kindref="member">info</ref>-&gt;gpio_info[pin_idx].cb<sp/>=<sp/>cb_event;</highlight></codeline>
+<codeline lineno="331"><highlight class="normal"><sp/><sp/><sp/><sp/>gpio-&gt;<ref refid="structGPIO__RESOURCES_1acbd1f7b1cad3be348b97993511afba8a" kindref="member">info</ref>-&gt;gpio_info[pin_idx].usr<sp/>=<sp/>usr;</highlight></codeline>
+<codeline lineno="332"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="333"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="Driver__Common_8h_1a0efb6fb309163d946a4deeabf13f1e49" kindref="member">CSK_DRIVER_OK</ref>;</highlight></codeline>
+<codeline lineno="334"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="335"><highlight class="normal"></highlight></codeline>
+<codeline lineno="336"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>_FAST_FUNC_SRAM</highlight></codeline>
+<codeline lineno="337"><highlight class="normal"><ref refid="gpio_8c_1a045a6bf200c715e9c627e96d0c551b11" kindref="member">GPIO_IRQ_Handler</ref>(<ref refid="structGPIO__RESOURCES" kindref="compound">GPIO_RESOURCES</ref>*<sp/>gpio){</highlight></codeline>
+<codeline lineno="338"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/>iir;</highlight></codeline>
+<codeline lineno="339"><highlight class="normal"><sp/><sp/><sp/><sp/>iir<sp/>=<sp/>gpio-&gt;<ref refid="structGPIO__RESOURCES_1a88d2462cedc0ab552d1e58a598ff2a29" kindref="member">reg</ref>-&gt;<ref refid="structGPIO__RegDef_1ae3bd39843ef4cb486b972ca28b8562d0" kindref="member">REG_INTRSTATUS</ref>.<ref refid="unionGPIO__REG__INTRSTATUS_1a54d3f6d2e5fbe2534e261af14e274697" kindref="member">all</ref>;</highlight></codeline>
+<codeline lineno="340"><highlight class="normal"></highlight></codeline>
+<codeline lineno="341"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal">(gpio-&gt;<ref refid="structGPIO__RESOURCES_1acbd1f7b1cad3be348b97993511afba8a" kindref="member">info</ref>-&gt;cb_event){</highlight></codeline>
+<codeline lineno="342"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>clear<sp/>gpio<sp/>interrupt<sp/>status</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="343"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>gpio-&gt;<ref refid="structGPIO__RESOURCES_1a88d2462cedc0ab552d1e58a598ff2a29" kindref="member">reg</ref>-&gt;<ref refid="structGPIO__RegDef_1ae3bd39843ef4cb486b972ca28b8562d0" kindref="member">REG_INTRSTATUS</ref>.<ref refid="unionGPIO__REG__INTRSTATUS_1a54d3f6d2e5fbe2534e261af14e274697" kindref="member">all</ref><sp/>=<sp/>iir;</highlight></codeline>
+<codeline lineno="344"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>gpio-&gt;<ref refid="structGPIO__RESOURCES_1acbd1f7b1cad3be348b97993511afba8a" kindref="member">info</ref>-&gt;cb_event(iir,<sp/>gpio-&gt;<ref refid="structGPIO__RESOURCES_1acbd1f7b1cad3be348b97993511afba8a" kindref="member">info</ref>-&gt;workspace);</highlight></codeline>
+<codeline lineno="345"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="346"><highlight class="normal"></highlight></codeline>
+<codeline lineno="347"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/>i<sp/>=<sp/>0;</highlight></codeline>
+<codeline lineno="348"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">for</highlight><highlight class="normal">(i<sp/>=<sp/>0;<sp/>i<sp/>&lt;<sp/>gpio-&gt;<ref refid="structGPIO__RESOURCES_1ad3267e6834e64b9efb9ee40c3651a2fe" kindref="member">max_num</ref>;<sp/>i++){</highlight></codeline>
+<codeline lineno="349"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal">(iir<sp/>&amp;<sp/>(0x1<sp/>&lt;&lt;<sp/>i)){</highlight></codeline>
+<codeline lineno="350"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal">(gpio-&gt;<ref refid="structGPIO__RESOURCES_1acbd1f7b1cad3be348b97993511afba8a" kindref="member">info</ref>-&gt;gpio_info[i].cb){</highlight></codeline>
+<codeline lineno="351"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>gpio-&gt;<ref refid="structGPIO__RESOURCES_1a88d2462cedc0ab552d1e58a598ff2a29" kindref="member">reg</ref>-&gt;<ref refid="structGPIO__RegDef_1ae3bd39843ef4cb486b972ca28b8562d0" kindref="member">REG_INTRSTATUS</ref>.<ref refid="unionGPIO__REG__INTRSTATUS_1a54d3f6d2e5fbe2534e261af14e274697" kindref="member">all</ref><sp/>=<sp/>(0x1<sp/>&lt;&lt;<sp/>i);</highlight></codeline>
+<codeline lineno="352"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>gpio-&gt;<ref refid="structGPIO__RESOURCES_1acbd1f7b1cad3be348b97993511afba8a" kindref="member">info</ref>-&gt;gpio_info[i].cb(iir,<sp/>gpio-&gt;<ref refid="structGPIO__RESOURCES_1acbd1f7b1cad3be348b97993511afba8a" kindref="member">info</ref>-&gt;gpio_info[i].usr);</highlight></codeline>
+<codeline lineno="353"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="354"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="355"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="356"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="357"><highlight class="normal"></highlight></codeline>
+<codeline lineno="358"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="359"><highlight class="normal"><ref refid="gpio_8c_1adf81e382d1ec88c24b60e6bf138f9c73" kindref="member">GPIOA_IRQ_Handler</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">){</highlight></codeline>
+<codeline lineno="360"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="gpio_8c_1a045a6bf200c715e9c627e96d0c551b11" kindref="member">GPIO_IRQ_Handler</ref>(&amp;<ref refid="gpio_8c_1a35e259895caf839f59e9df6f392615ae" kindref="member">gpioa_resources</ref>);</highlight></codeline>
+<codeline lineno="361"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="362"><highlight class="normal"></highlight></codeline>
+<codeline lineno="363"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="364"><highlight class="normal"><ref refid="gpio_8c_1a47a192d1f80c5addad35866451435d8d" kindref="member">GPIOB_IRQ_Handler</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">){</highlight></codeline>
+<codeline lineno="365"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="gpio_8c_1a045a6bf200c715e9c627e96d0c551b11" kindref="member">GPIO_IRQ_Handler</ref>(&amp;<ref refid="gpio_8c_1af489ce6f5b4f70a1ca1f37eb4b17ad08" kindref="member">gpiob_resources</ref>);</highlight></codeline>
+<codeline lineno="366"><highlight class="normal">}</highlight></codeline>
+    </programlisting>
+    <location file="arcs-base/hal/chip/arcs/driver/gpio/gpio.c"/>
+  </compounddef>
+</doxygen>

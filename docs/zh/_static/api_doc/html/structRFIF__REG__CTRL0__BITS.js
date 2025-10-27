@@ -1,0 +1,25 @@
+var structRFIF__REG__CTRL0__BITS =
+[
+    [ "AUTO_BT_WF", "structRFIF__REG__CTRL0__BITS.html#a797efb042199b1afb975be66023fb563", null ],
+    [ "AUTO_EN", "structRFIF__REG__CTRL0__BITS.html#aebba7ce409ea5a860b2bdae0ff91a6d6", null ],
+    [ "AUTO_END", "structRFIF__REG__CTRL0__BITS.html#ad37a5acfb631033a0e4261582d3ce11c", null ],
+    [ "AUTO_MODE", "structRFIF__REG__CTRL0__BITS.html#a60a81bd3c338bc81cf6ae4151712d5a8", null ],
+    [ "AUTO_START", "structRFIF__REG__CTRL0__BITS.html#ac67320614cce823d2904b957931935f3", null ],
+    [ "BT_CPF_EN", "structRFIF__REG__CTRL0__BITS.html#a76182ed22586a1f65b9a43c1da6adf90", null ],
+    [ "BT_END", "structRFIF__REG__CTRL0__BITS.html#a9f8f958c483ee58a5960ce28f4cad8b6", null ],
+    [ "BT_TRX_FAST_EN", "structRFIF__REG__CTRL0__BITS.html#a7d70f7072109aa39bbfbc346eb190774", null ],
+    [ "BT_WF_FORCE", "structRFIF__REG__CTRL0__BITS.html#aa8e46f64e192009e6c4a2de5dae19079", null ],
+    [ "CLK_FORCE_ON_BT", "structRFIF__REG__CTRL0__BITS.html#a1acd9423b2c2b0da72ee6a2200caa257", null ],
+    [ "CLK_FORCE_ON_WF", "structRFIF__REG__CTRL0__BITS.html#a029eb286c34d2648c65c3cb79bdb988d", null ],
+    [ "DEBUG_SEL", "structRFIF__REG__CTRL0__BITS.html#abcd77edbcda33f2aecb0fd9a17a96d82", null ],
+    [ "REG_BT_WF", "structRFIF__REG__CTRL0__BITS.html#a06bdb66d7a4005fd761fa84e15808708", null ],
+    [ "REG_PA_LNA_CTRL_MODE", "structRFIF__REG__CTRL0__BITS.html#a2f1a26b95003e55fc32dc2b97bffee8e", null ],
+    [ "RESV_21_21", "structRFIF__REG__CTRL0__BITS.html#a0eca4af5669387f6a780ebb5968c9cda", null ],
+    [ "RESV_27_31", "structRFIF__REG__CTRL0__BITS.html#a173248d1ba961563ec9d6f808b72318c", null ],
+    [ "RFBD_EN", "structRFIF__REG__CTRL0__BITS.html#a7e35fab6a3aeb87459dec8549a0e8e3e", null ],
+    [ "RSSIADC_EN_SEL", "structRFIF__REG__CTRL0__BITS.html#ac9996f9d30626abcc08a2b319ac908f8", null ],
+    [ "SW_RST", "structRFIF__REG__CTRL0__BITS.html#aadcddc68922a669b86ea653455c8a12b", null ],
+    [ "WF_CHANNEL", "structRFIF__REG__CTRL0__BITS.html#a163f28b111892b3f0dd78171899d0cca", null ],
+    [ "WF_END", "structRFIF__REG__CTRL0__BITS.html#a88e0ba2dbccf40ce7a886acd3d3ca11e", null ],
+    [ "WF_START", "structRFIF__REG__CTRL0__BITS.html#aed2ddd497aa59e54d0341c38c492c7fd", null ]
+];

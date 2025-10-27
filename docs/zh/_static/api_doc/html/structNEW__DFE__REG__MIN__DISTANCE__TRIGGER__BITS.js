@@ -1,0 +1,5 @@
+var structNEW__DFE__REG__MIN__DISTANCE__TRIGGER__BITS =
+[
+    [ "REG_MIN_DIS_TRIGGER", "structNEW__DFE__REG__MIN__DISTANCE__TRIGGER__BITS.html#af8c72e972244a10d9a173736d3d6e9db", null ],
+    [ "RESV_6_31", "structNEW__DFE__REG__MIN__DISTANCE__TRIGGER__BITS.html#ae0847dcb29bea772b518db5ae642ea89", null ]
+];

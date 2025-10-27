@@ -1,0 +1,8 @@
+var structWIFI__MAC__REG__BBSERVICEREG__BITS =
+[
+    [ "BBSERVICEA", "structWIFI__MAC__REG__BBSERVICEREG__BITS.html#aa10d6156ec93df1073cbe100f7498ae8", null ],
+    [ "BBSERVICEB", "structWIFI__MAC__REG__BBSERVICEREG__BITS.html#aa743944aaa03e43786f7b404c2e6aea5", null ],
+    [ "MAXPHYNTX", "structWIFI__MAC__REG__BBSERVICEREG__BITS.html#af8be3b3b4672455b3942bbe30429106b", null ],
+    [ "RESV_24_25", "structWIFI__MAC__REG__BBSERVICEREG__BITS.html#a994f98f80905a3575f0fb7e7880fd620", null ],
+    [ "RESV_29_31", "structWIFI__MAC__REG__BBSERVICEREG__BITS.html#a2d99d1dea81bae69af58763789afeac8", null ]
+];

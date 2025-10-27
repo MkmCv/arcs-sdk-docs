@@ -1,0 +1,4 @@
+var structNEW__DFE__REG__AGC__INTERRUPT__RESERVED1__BITS =
+[
+    [ "RESV_0_31", "structNEW__DFE__REG__AGC__INTERRUPT__RESERVED1__BITS.html#a9d46cc91ed5a473670fcafe883df70c9", null ]
+];

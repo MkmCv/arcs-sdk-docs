@@ -1,0 +1,443 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="group__CDC__Serial__Host" kind="group">
+    <compoundname>CDC_Serial_Host</compoundname>
+    <title>Host</title>
+    <sectiondef kind="func">
+      <memberdef kind="function" id="group__CDC__Serial__Host_1gabcbcbffa0e9d2dafd6b613e2fb16d5b2" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool tuh_cdc_set_control_line_state</definition>
+        <argsstring>(uint8_t dev_addr, bool dtr, bool rts, tuh_control_complete_cb_t complete_cb)</argsstring>
+        <name>tuh_cdc_set_control_line_state</name>
+        <param>
+          <type>uint8_t</type>
+          <declname>dev_addr</declname>
+        </param>
+        <param>
+          <type>bool</type>
+          <declname>dtr</declname>
+        </param>
+        <param>
+          <type>bool</type>
+          <declname>rts</declname>
+        </param>
+        <param>
+          <type>tuh_control_complete_cb_t</type>
+          <declname>complete_cb</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/class/cdc/cdc_host.h" line="47" column="6" declfile="arcs-base/hal/chip/arcs/driver/usb_subsys/class/cdc/cdc_host.h" declline="47" declcolumn="6"/>
+      </memberdef>
+      <memberdef kind="function" id="group__CDC__Serial__Host_1ga5fc6f63a43ffd2f651495e8388b72e16" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>bool</type>
+        <definition>static bool tuh_cdc_connect</definition>
+        <argsstring>(uint8_t dev_addr, tuh_control_complete_cb_t complete_cb)</argsstring>
+        <name>tuh_cdc_connect</name>
+        <param>
+          <type>uint8_t</type>
+          <declname>dev_addr</declname>
+        </param>
+        <param>
+          <type>tuh_control_complete_cb_t</type>
+          <declname>complete_cb</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/class/cdc/cdc_host.h" line="49" column="20" bodyfile="arcs-base/hal/chip/arcs/driver/usb_subsys/class/cdc/cdc_host.h" bodystart="49" bodyend="52"/>
+      </memberdef>
+      <memberdef kind="function" id="group__CDC__Serial__Host_1gacfac89b409ff6b8ba818123d565ad54e" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>bool</type>
+        <definition>static bool tuh_cdc_disconnect</definition>
+        <argsstring>(uint8_t dev_addr, tuh_control_complete_cb_t complete_cb)</argsstring>
+        <name>tuh_cdc_disconnect</name>
+        <param>
+          <type>uint8_t</type>
+          <declname>dev_addr</declname>
+        </param>
+        <param>
+          <type>tuh_control_complete_cb_t</type>
+          <declname>complete_cb</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/class/cdc/cdc_host.h" line="54" column="20" bodyfile="arcs-base/hal/chip/arcs/driver/usb_subsys/class/cdc/cdc_host.h" bodystart="54" bodyend="57"/>
+      </memberdef>
+      <memberdef kind="function" id="group__CDC__Serial__Host_1ga27adc2258733e2294da30aa68978b455" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool tuh_cdc_serial_is_mounted</definition>
+        <argsstring>(uint8_t dev_addr)</argsstring>
+        <name>tuh_cdc_serial_is_mounted</name>
+        <param>
+          <type>uint8_t</type>
+          <declname>dev_addr</declname>
+        </param>
+        <briefdescription>
+<para>Check if device support CDC Serial interface or not. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">dev_addr</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>device address </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<parameterlist kind="retval"><parameteritem>
+<parameternamelist>
+<parametername>true</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>if device supports </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>false</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>if device does not support or is not mounted </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/class/cdc/cdc_host.h" line="64" column="6" declfile="arcs-base/hal/chip/arcs/driver/usb_subsys/class/cdc/cdc_host.h" declline="64" declcolumn="6"/>
+      </memberdef>
+      <memberdef kind="function" id="group__CDC__Serial__Host_1ga2acb5a0f6b96a798e1164fdc0d26a818" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool tuh_cdc_is_busy</definition>
+        <argsstring>(uint8_t dev_addr, cdc_pipeid_t pipeid)</argsstring>
+        <name>tuh_cdc_is_busy</name>
+        <param>
+          <type>uint8_t</type>
+          <declname>dev_addr</declname>
+        </param>
+        <param>
+          <type><ref refid="group__ClassDriver__CDC__Common_1ga8664e955870c947f08f6601901243b6f" kindref="member">cdc_pipeid_t</ref></type>
+          <declname>pipeid</declname>
+        </param>
+        <briefdescription>
+<para>Check if the interface is currently busy or not. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">dev_addr</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>device address </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="in">pipeid</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>value from <ref refid="group__ClassDriver__CDC__Common_1ga8664e955870c947f08f6601901243b6f" kindref="member">cdc_pipeid_t</ref> to indicate target pipe. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<parameterlist kind="retval"><parameteritem>
+<parameternamelist>
+<parametername>true</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>if the interface is busy, meaning the stack is still transferring/waiting data from/to device </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>false</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>if the interface is not busy, meaning the stack successfully transferred data from/to device </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="note"><para>This function is used to check if previous transfer is complete (success or error), so that the next transfer can be scheduled. User needs to make sure the corresponding interface is mounted (by <ref refid="group__CDC__Serial__Host_1ga27adc2258733e2294da30aa68978b455" kindref="member">tuh_cdc_serial_is_mounted</ref>) before calling this function. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/class/cdc/cdc_host.h" line="75" column="6" declfile="arcs-base/hal/chip/arcs/driver/usb_subsys/class/cdc/cdc_host.h" declline="75" declcolumn="6"/>
+      </memberdef>
+      <memberdef kind="function" id="group__CDC__Serial__Host_1gac7adacdc776abd5f6112ff565679415a" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool tuh_cdc_send</definition>
+        <argsstring>(uint8_t dev_addr, void const *p_data, uint32_t length, bool is_notify)</argsstring>
+        <name>tuh_cdc_send</name>
+        <param>
+          <type>uint8_t</type>
+          <declname>dev_addr</declname>
+        </param>
+        <param>
+          <type>void const *</type>
+          <declname>p_data</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>length</declname>
+        </param>
+        <param>
+          <type>bool</type>
+          <declname>is_notify</declname>
+        </param>
+        <briefdescription>
+<para>Perform USB OUT transfer to device. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">dev_addr</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>device address </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="in">p_data</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Buffer containing data. Must be accessible by USB controller (see <ref refid="tusb__config_8h_1a360b21fa11ef498d9c4dc49428ab780f" kindref="member">CFG_TUSB_MEM_SECTION</ref>) </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="in">length</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Number of bytes to be transferred via USB bus </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<parameterlist kind="retval"><parameteritem>
+<parameternamelist>
+<parametername>TUSB_ERROR_NONE</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>on success </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>TUSB_ERROR_INTERFACE_IS_BUSY</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>if the interface is already transferring data with device </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>TUSB_ERROR_DEVICE_NOT_READY</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>if device is not yet configured (by SET CONFIGURED request) </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>TUSB_ERROR_INVALID_PARA</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>if input parameters are not correct </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="note"><para>This function is non-blocking and returns immediately. The result of USB transfer will be reported by the interface&apos;s callback function. <emphasis>p_data</emphasis> must be declared with <ref refid="tusb__config_8h_1a360b21fa11ef498d9c4dc49428ab780f" kindref="member">CFG_TUSB_MEM_SECTION</ref>. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/class/cdc/cdc_host.h" line="88" column="6" declfile="arcs-base/hal/chip/arcs/driver/usb_subsys/class/cdc/cdc_host.h" declline="88" declcolumn="6"/>
+      </memberdef>
+      <memberdef kind="function" id="group__CDC__Serial__Host_1gab1571efe460c62447b115b2fa63bcb8a" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool tuh_cdc_receive</definition>
+        <argsstring>(uint8_t dev_addr, void *p_buffer, uint32_t length, bool is_notify)</argsstring>
+        <name>tuh_cdc_receive</name>
+        <param>
+          <type>uint8_t</type>
+          <declname>dev_addr</declname>
+        </param>
+        <param>
+          <type>void *</type>
+          <declname>p_buffer</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>length</declname>
+        </param>
+        <param>
+          <type>bool</type>
+          <declname>is_notify</declname>
+        </param>
+        <briefdescription>
+<para>Perform USB IN transfer to get data from device. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">dev_addr</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>device address </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="in">p_buffer</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Buffer containing received data. Must be accessible by USB controller (see <ref refid="tusb__config_8h_1a360b21fa11ef498d9c4dc49428ab780f" kindref="member">CFG_TUSB_MEM_SECTION</ref>) </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="in">length</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Number of bytes to be transferred via USB bus </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<parameterlist kind="retval"><parameteritem>
+<parameternamelist>
+<parametername>TUSB_ERROR_NONE</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>on success </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>TUSB_ERROR_INTERFACE_IS_BUSY</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>if the interface is already transferring data with device </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>TUSB_ERROR_DEVICE_NOT_READY</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>if device is not yet configured (by SET CONFIGURED request) </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>TUSB_ERROR_INVALID_PARA</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>if input parameters are not correct </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="note"><para>This function is non-blocking and returns immediately. The result of USB transfer will be reported by the interface&apos;s callback function. <emphasis>p_data</emphasis> must be declared with <ref refid="tusb__config_8h_1a360b21fa11ef498d9c4dc49428ab780f" kindref="member">CFG_TUSB_MEM_SECTION</ref>. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/class/cdc/cdc_host.h" line="101" column="6" declfile="arcs-base/hal/chip/arcs/driver/usb_subsys/class/cdc/cdc_host.h" declline="101" declcolumn="6"/>
+      </memberdef>
+      <memberdef kind="function" id="group__CDC__Serial__Host_1ga57261973c29682e4edfddb40e8f9c6e3" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void tuh_cdc_xfer_isr</definition>
+        <argsstring>(uint8_t dev_addr, xfer_result_t event, cdc_pipeid_t pipe_id, uint32_t xferred_bytes)</argsstring>
+        <name>tuh_cdc_xfer_isr</name>
+        <param>
+          <type>uint8_t</type>
+          <declname>dev_addr</declname>
+        </param>
+        <param>
+          <type><ref refid="group__USBDef__Type_1ga6a3b3a4d6801fd9b02feb0510c84e5f9" kindref="member">xfer_result_t</ref></type>
+          <declname>event</declname>
+        </param>
+        <param>
+          <type><ref refid="group__ClassDriver__CDC__Common_1ga8664e955870c947f08f6601901243b6f" kindref="member">cdc_pipeid_t</ref></type>
+          <declname>pipe_id</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>xferred_bytes</declname>
+        </param>
+        <briefdescription>
+<para>Callback function that is invoked when an transferring event occurred. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">dev_addr</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Address of device </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="in">event</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>an value from <ref refid="group__USBDef__Type_1ga6a3b3a4d6801fd9b02feb0510c84e5f9" kindref="member">xfer_result_t</ref> </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="in">pipe_id</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>value from <ref refid="group__ClassDriver__CDC__Common_1ga8664e955870c947f08f6601901243b6f" kindref="member">cdc_pipeid_t</ref> indicate the pipe </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="in">xferred_bytes</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Number of bytes transferred via USB bus </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="note"><para>event can be one of following<itemizedlist>
+<listitem><para>XFER_RESULT_SUCCESS : previously scheduled transfer completes successfully.</para>
+</listitem><listitem><para>XFER_RESULT_FAILED : previously scheduled transfer encountered a transaction error.</para>
+</listitem><listitem><para>XFER_RESULT_STALLED : previously scheduled transfer is stalled by device. </para>
+</listitem></itemizedlist>
+</para>
+</simplesect>
+<simplesect kind="note"><para></para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/class/cdc/cdc_host.h" line="118" column="6" declfile="arcs-base/hal/chip/arcs/driver/usb_subsys/class/cdc/cdc_host.h" declline="118" declcolumn="6"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+  </compounddef>
+</doxygen>

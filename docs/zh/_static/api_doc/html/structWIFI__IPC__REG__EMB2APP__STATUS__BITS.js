@@ -1,0 +1,4 @@
+var structWIFI__IPC__REG__EMB2APP__STATUS__BITS =
+[
+    [ "EMB2APP_STATUS", "structWIFI__IPC__REG__EMB2APP__STATUS__BITS.html#a5ed6408929de0fbe1afd5710b31842d8", null ]
+];

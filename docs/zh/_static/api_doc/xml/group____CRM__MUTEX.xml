@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="group____CRM__MUTEX" kind="group">
+    <compoundname>_CRM_MUTEX</compoundname>
+    <title>MUTEX_CLK_FUNC</title>
+    <sectiondef kind="func">
+      <memberdef kind="function" id="group____CRM__MUTEX_1ga2f037329214af9179460457f16539bdc" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>uint32_t</type>
+        <definition>uint32_t CRM_GetMutexFreq</definition>
+        <argsstring>()</argsstring>
+        <name>CRM_GetMutexFreq</name>
+        <briefdescription>
+<para>Retrieves the current operating frequency of MUTEX. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>This function returns the frequency (in Hz) at which the MUTEX is currently operating. The frequency is calculated based on the current configuration of the system&apos;s clock sources and the MUTEX clock divider settings.</para>
+<para><simplesect kind="return"><para>uint32_t The operating frequency of MUTEX in Hertz. If the frequency cannot be determined, or if MUTEX is not properly configured, the function may return 0.</para>
+</simplesect>
+<simplesect kind="note"><para>The returned frequency value is dependent on the current state of the system&apos;s clock configuration and the MUTEX divider settings. Changes in these parameters can affect the MUTEX frequency.</para>
+</simplesect>
+<simplesect kind="warning"><para>Ensure that MUTEX and its clock sources are properly configured before calling this function. Calling this function without proper initialization may lead to undefined behavior or incorrect frequency values.</para>
+</simplesect>
+Retrieves the current operating frequency of MUTEX.</para>
+<para>This function returns the frequency (in Hz) at which Mutex is currently operating. The frequency is determined by the current configuration of the system&apos;s clock sources and the Mutex clock divider settings. This value is important for setting up Mutex communication parameters.</para>
+<para><simplesect kind="return"><para>uint32_t The operating frequency of Mutex in Hertz. If the frequency cannot be determined or if Mutex is not properly configured, the function may return 0.</para>
+</simplesect>
+<simplesect kind="note"><para>The returned frequency value is dependent on the current state of the system&apos;s clock configuration. Changes to the clock setup may affect the Mutex frequency.</para>
+</simplesect>
+<simplesect kind="warning"><para>This function can call anywhere which get the Mutex clock frequency. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/ClockManager.h" line="5660" column="10" bodyfile="arcs-base/hal/chip/arcs/driver/cmu/ClockManager.c" bodystart="2748" bodyend="2754" declfile="arcs-base/hal/chip/arcs/include/ClockManager.h" declline="5660" declcolumn="10"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>MUTEX clock control function which can enable, disable or get status from corresponding device, set ip clock source, set ip clock divider, or get ip clock configuration, help you calculate the ip divider parameter when having ip reference clock and desire clock. </para>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+  </compounddef>
+</doxygen>

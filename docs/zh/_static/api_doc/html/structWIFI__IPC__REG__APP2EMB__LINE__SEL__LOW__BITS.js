@@ -1,0 +1,19 @@
+var structWIFI__IPC__REG__APP2EMB__LINE__SEL__LOW__BITS =
+[
+    [ "APP2EMB0_SEL", "structWIFI__IPC__REG__APP2EMB__LINE__SEL__LOW__BITS.html#a5c95ce41d1115454c56fcfe02cf575cb", null ],
+    [ "APP2EMB10_SEL", "structWIFI__IPC__REG__APP2EMB__LINE__SEL__LOW__BITS.html#a541d2e69db308a19d6dd2d165ad7e4a2", null ],
+    [ "APP2EMB11_SEL", "structWIFI__IPC__REG__APP2EMB__LINE__SEL__LOW__BITS.html#a677172d6854e2f269f7716494087c539", null ],
+    [ "APP2EMB12_SEL", "structWIFI__IPC__REG__APP2EMB__LINE__SEL__LOW__BITS.html#ac60ac67bdb7e278e7171787050803aef", null ],
+    [ "APP2EMB13_SEL", "structWIFI__IPC__REG__APP2EMB__LINE__SEL__LOW__BITS.html#a358895867f1ab453609e1fb5a87f1a90", null ],
+    [ "APP2EMB14_SEL", "structWIFI__IPC__REG__APP2EMB__LINE__SEL__LOW__BITS.html#a8a1715edf6d30c35d225bb48aed15d38", null ],
+    [ "APP2EMB15_SEL", "structWIFI__IPC__REG__APP2EMB__LINE__SEL__LOW__BITS.html#a9e8f9225b59b70a8b9fba0c3c954830c", null ],
+    [ "APP2EMB1_SEL", "structWIFI__IPC__REG__APP2EMB__LINE__SEL__LOW__BITS.html#af5ea0b67b78009a792c77cb18d544e1b", null ],
+    [ "APP2EMB2_SEL", "structWIFI__IPC__REG__APP2EMB__LINE__SEL__LOW__BITS.html#a461eda9b041f4340b19aa3a78cc37f4f", null ],
+    [ "APP2EMB3_SEL", "structWIFI__IPC__REG__APP2EMB__LINE__SEL__LOW__BITS.html#a45777d27b915e12cd7b41e0485953227", null ],
+    [ "APP2EMB4_SEL", "structWIFI__IPC__REG__APP2EMB__LINE__SEL__LOW__BITS.html#a004506e693dfe8a1ff468e200ac41aa3", null ],
+    [ "APP2EMB5_SEL", "structWIFI__IPC__REG__APP2EMB__LINE__SEL__LOW__BITS.html#a2fd974c633458d07ec5daf9fad9f7f33", null ],
+    [ "APP2EMB6_SEL", "structWIFI__IPC__REG__APP2EMB__LINE__SEL__LOW__BITS.html#aa6c812f6e432656b1505192fde8cef31", null ],
+    [ "APP2EMB7_SEL", "structWIFI__IPC__REG__APP2EMB__LINE__SEL__LOW__BITS.html#a5ecc2f0cf5f0731341aabc73d64f8834", null ],
+    [ "APP2EMB8_SEL", "structWIFI__IPC__REG__APP2EMB__LINE__SEL__LOW__BITS.html#aa3bd311428d758aaebed7c2f1387eb4e", null ],
+    [ "APP2EMB9_SEL", "structWIFI__IPC__REG__APP2EMB__LINE__SEL__LOW__BITS.html#a5706cc0195afbfcdcd746e9d7300bba8", null ]
+];

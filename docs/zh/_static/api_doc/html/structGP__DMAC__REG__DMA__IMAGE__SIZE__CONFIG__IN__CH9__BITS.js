@@ -1,0 +1,7 @@
+var structGP__DMAC__REG__DMA__IMAGE__SIZE__CONFIG__IN__CH9__BITS =
+[
+    [ "CFG_IMAGE_HEIGHT_IN_CH9", "structGP__DMAC__REG__DMA__IMAGE__SIZE__CONFIG__IN__CH9__BITS.html#a0ed388b3c0cb353cc4d3c9df7bce86dd", null ],
+    [ "CFG_IMAGE_WIDTH_IN_CH9", "structGP__DMAC__REG__DMA__IMAGE__SIZE__CONFIG__IN__CH9__BITS.html#a590743334addd91f00f35eea82b0a915", null ],
+    [ "RESV_13_15", "structGP__DMAC__REG__DMA__IMAGE__SIZE__CONFIG__IN__CH9__BITS.html#a28472b92ed74c84d466ae7a0ae60ed99", null ],
+    [ "RESV_29_31", "structGP__DMAC__REG__DMA__IMAGE__SIZE__CONFIG__IN__CH9__BITS.html#ad89e532b56d45553d76510698c59ba2f", null ]
+];

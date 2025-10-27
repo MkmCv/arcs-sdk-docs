@@ -1,0 +1,1376 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="Driver__GPIO_8h" kind="file" language="C++">
+    <compoundname>Driver_GPIO.h</compoundname>
+    <includes refid="Driver__Common_8h" local="yes">Driver_Common.h</includes>
+    <includedby refid="gpio_8h" local="yes">arcs-base/hal/chip/arcs/driver/gpio/gpio.h</includedby>
+    <includedby refid="camera__core_8c" local="yes">components/camera/camera_core.c</includedby>
+    <includedby refid="spi__normal__xfer_8c" local="yes">components/camera/spi_camera/spi_normal_xfer.c</includedby>
+    <includedby refid="spi__vic__xfer_8c" local="yes">components/camera/spi_camera/spi_vic_xfer.c</includedby>
+    <includedby refid="display__brightness_8c" local="yes">components/display/common/display_brightness.c</includedby>
+    <includedby refid="display__common_8h" local="yes">components/display/common/display_common.h</includedby>
+    <includedby refid="display__nv3030b_8c" local="yes">components/display/display_nv3030b.c</includedby>
+    <includedby refid="display__ssd1683_8c" local="yes">components/display/display_ssd1683.c</includedby>
+    <includedby refid="display__st7789p3_8c" local="yes">components/display/display_st7789p3.c</includedby>
+    <includedby refid="display__st7789v_8c" local="yes">components/display/display_st7789v.c</includedby>
+    <includedby refid="display__st77926_8c" local="yes">components/display/display_st77926.c</includedby>
+    <includedby refid="display__uc8253c_8c" local="yes">components/display/display_uc8253c.c</includedby>
+    <includedby refid="display__trans__ctx_8c" local="yes">components/display/trans_ctx/display_trans_ctx.c</includedby>
+    <includedby refid="qspi__trans_8c" local="yes">components/display/trans_ctx/qspi_trans.c</includedby>
+    <includedby refid="spi__4line__trans_8c" local="yes">components/display/trans_ctx/spi_4line_trans.c</includedby>
+    <includedby refid="arcs__flash_8c" local="yes">components/flash/arcs_flash.c</includedby>
+    <includedby refid="lis__ocr_8c" local="yes">components/lis_algo/lis_ocr.c</includedby>
+    <includedby refid="lite__adc_8c" local="yes">components/lite_adc/lite_adc.c</includedby>
+    <includedby refid="lite__dac_8c" local="yes">components/lite_dac/lite_dac.c</includedby>
+    <includedby refid="lisa__touch_8c" local="yes">components/touch/lisa_touch.c</includedby>
+    <includedby refid="touch__axs15231b_8c" local="yes">components/touch/touch_axs15231b.c</includedby>
+    <includedby refid="touch__bl6133_8c" local="yes">components/touch/touch_bl6133.c</includedby>
+    <includedby refid="touch__cst328_8c" local="yes">components/touch/touch_cst328.c</includedby>
+    <includedby refid="touch__cst816d_8c" local="yes">components/touch/touch_cst816d.c</includedby>
+    <includedby refid="touch__ft5336_8c" local="yes">components/touch/touch_ft5336.c</includedby>
+    <includedby refid="touch__st77921_8c" local="yes">components/touch/touch_st77921.c</includedby>
+    <incdepgraph>
+      <node id="2">
+        <label>Driver_Common.h</label>
+        <link refid="Driver__Common_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+      </node>
+      <node id="1">
+        <label>arcs-base/hal/chip/arcs/include/Driver_GPIO.h</label>
+        <link refid="Driver__GPIO_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+      <node id="5">
+        <label>stdbool.h</label>
+      </node>
+      <node id="3">
+        <label>stddef.h</label>
+      </node>
+      <node id="4">
+        <label>stdint.h</label>
+      </node>
+    </incdepgraph>
+    <invincdepgraph>
+      <node id="3">
+        <label>arcs-base/hal/chip/arcs/driver/gpio/gpio.c</label>
+        <link refid="gpio_8c"/>
+      </node>
+      <node id="2">
+        <label>arcs-base/hal/chip/arcs/driver/gpio/gpio.h</label>
+        <link refid="gpio_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="1">
+        <label>arcs-base/hal/chip/arcs/include/Driver_GPIO.h</label>
+        <link refid="Driver__GPIO_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+        <childnode refid="13" relation="include">
+        </childnode>
+        <childnode refid="14" relation="include">
+        </childnode>
+        <childnode refid="15" relation="include">
+        </childnode>
+        <childnode refid="16" relation="include">
+        </childnode>
+        <childnode refid="18" relation="include">
+        </childnode>
+        <childnode refid="17" relation="include">
+        </childnode>
+        <childnode refid="19" relation="include">
+        </childnode>
+        <childnode refid="20" relation="include">
+        </childnode>
+        <childnode refid="21" relation="include">
+        </childnode>
+        <childnode refid="22" relation="include">
+        </childnode>
+        <childnode refid="23" relation="include">
+        </childnode>
+        <childnode refid="24" relation="include">
+        </childnode>
+        <childnode refid="25" relation="include">
+        </childnode>
+        <childnode refid="26" relation="include">
+        </childnode>
+        <childnode refid="27" relation="include">
+        </childnode>
+        <childnode refid="28" relation="include">
+        </childnode>
+        <childnode refid="29" relation="include">
+        </childnode>
+        <childnode refid="30" relation="include">
+        </childnode>
+        <childnode refid="31" relation="include">
+        </childnode>
+        <childnode refid="32" relation="include">
+        </childnode>
+      </node>
+      <node id="4">
+        <label>components/camera/camera_core.c</label>
+        <link refid="camera__core_8c"/>
+      </node>
+      <node id="5">
+        <label>components/camera/spi_camera/spi_normal_xfer.c</label>
+        <link refid="spi__normal__xfer_8c"/>
+      </node>
+      <node id="6">
+        <label>components/camera/spi_camera/spi_vic_xfer.c</label>
+        <link refid="spi__vic__xfer_8c"/>
+      </node>
+      <node id="7">
+        <label>components/display/common/display_brightness.c</label>
+        <link refid="display__brightness_8c"/>
+      </node>
+      <node id="9">
+        <label>components/display/common/display_common.c</label>
+        <link refid="display__common_8c"/>
+      </node>
+      <node id="8">
+        <label>components/display/common/display_common.h</label>
+        <link refid="display__common_8h"/>
+        <childnode refid="9" relation="include">
+        </childnode>
+        <childnode refid="10" relation="include">
+        </childnode>
+        <childnode refid="11" relation="include">
+        </childnode>
+        <childnode refid="12" relation="include">
+        </childnode>
+        <childnode refid="13" relation="include">
+        </childnode>
+        <childnode refid="14" relation="include">
+        </childnode>
+        <childnode refid="15" relation="include">
+        </childnode>
+        <childnode refid="16" relation="include">
+        </childnode>
+        <childnode refid="17" relation="include">
+        </childnode>
+      </node>
+      <node id="10">
+        <label>components/display/display_axs15231b.c</label>
+        <link refid="display__axs15231b_8c"/>
+      </node>
+      <node id="11">
+        <label>components/display/display_gc9309na.c</label>
+        <link refid="display__gc9309na_8c"/>
+      </node>
+      <node id="12">
+        <label>components/display/display_gc9a01.c</label>
+        <link refid="display__gc9a01_8c"/>
+      </node>
+      <node id="13">
+        <label>components/display/display_nv3030b.c</label>
+        <link refid="display__nv3030b_8c"/>
+      </node>
+      <node id="14">
+        <label>components/display/display_ssd1683.c</label>
+        <link refid="display__ssd1683_8c"/>
+      </node>
+      <node id="15">
+        <label>components/display/display_st7789p3.c</label>
+        <link refid="display__st7789p3_8c"/>
+      </node>
+      <node id="16">
+        <label>components/display/display_st7789v.c</label>
+        <link refid="display__st7789v_8c"/>
+      </node>
+      <node id="18">
+        <label>components/display/display_st77926.c</label>
+        <link refid="display__st77926_8c"/>
+      </node>
+      <node id="17">
+        <label>components/display/display_uc8253c.c</label>
+        <link refid="display__uc8253c_8c"/>
+      </node>
+      <node id="19">
+        <label>components/display/trans_ctx/display_trans_ctx.c</label>
+        <link refid="display__trans__ctx_8c"/>
+      </node>
+      <node id="20">
+        <label>components/display/trans_ctx/qspi_trans.c</label>
+        <link refid="qspi__trans_8c"/>
+      </node>
+      <node id="21">
+        <label>components/display/trans_ctx/spi_4line_trans.c</label>
+        <link refid="spi__4line__trans_8c"/>
+      </node>
+      <node id="22">
+        <label>components/flash/arcs_flash.c</label>
+        <link refid="arcs__flash_8c"/>
+      </node>
+      <node id="23">
+        <label>components/lis_algo/lis_ocr.c</label>
+        <link refid="lis__ocr_8c"/>
+      </node>
+      <node id="24">
+        <label>components/lite_adc/lite_adc.c</label>
+        <link refid="lite__adc_8c"/>
+      </node>
+      <node id="25">
+        <label>components/lite_dac/lite_dac.c</label>
+        <link refid="lite__dac_8c"/>
+      </node>
+      <node id="26">
+        <label>components/touch/lisa_touch.c</label>
+        <link refid="lisa__touch_8c"/>
+      </node>
+      <node id="27">
+        <label>components/touch/touch_axs15231b.c</label>
+        <link refid="touch__axs15231b_8c"/>
+      </node>
+      <node id="28">
+        <label>components/touch/touch_bl6133.c</label>
+        <link refid="touch__bl6133_8c"/>
+      </node>
+      <node id="29">
+        <label>components/touch/touch_cst328.c</label>
+        <link refid="touch__cst328_8c"/>
+      </node>
+      <node id="30">
+        <label>components/touch/touch_cst816d.c</label>
+        <link refid="touch__cst816d_8c"/>
+      </node>
+      <node id="31">
+        <label>components/touch/touch_ft5336.c</label>
+        <link refid="touch__ft5336_8c"/>
+      </node>
+      <node id="32">
+        <label>components/touch/touch_st77921.c</label>
+        <link refid="touch__st77921_8c"/>
+      </node>
+    </invincdepgraph>
+    <sectiondef kind="define">
+      <memberdef kind="define" id="Driver__GPIO_8h_1a0c1872bf2a570ccf51938e8368dc8cbf" prot="public" static="no">
+        <name>CSK_GPIO_API_VERSION</name>
+        <initializer><ref refid="Driver__Common_8h_1ad534cba282ac5abf1c7b51aa313cc971" kindref="member">CSK_DRIVER_VERSION_MAJOR_MINOR</ref>(1, 0)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" line="11" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" bodystart="11" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__GPIO_8h_1a14a33c1abc0965dabaf0e85df67974d9" prot="public" static="no">
+        <name>CSK_GPIO_DIR_INPUT</name>
+        <initializer>(0x0)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" line="14" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" bodystart="14" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__GPIO_8h_1a65f43ba7c777151219223780bf557bea" prot="public" static="no">
+        <name>CSK_GPIO_DIR_OUTPUT</name>
+        <initializer>(0x1)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" line="15" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" bodystart="15" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__GPIO_8h_1a07b6a18dce8355e73ed65f76e6ba21cf" prot="public" static="no">
+        <name>CSK_GPIO_INTR_Pos</name>
+        <initializer>0</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" line="18" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" bodystart="18" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__GPIO_8h_1a7597b85e23ac5d5e784691a017bef915" prot="public" static="no">
+        <name>CSK_GPIO_INTR_Mask</name>
+        <initializer>(0x3UL &lt;&lt; <ref refid="Driver__GPIO_8h_1a07b6a18dce8355e73ed65f76e6ba21cf" kindref="member">CSK_GPIO_INTR_Pos</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" line="19" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" bodystart="19" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__GPIO_8h_1a969a94eb6db34740af9f0848be8f9279" prot="public" static="no">
+        <name>CSK_GPIO_INTR_ENABLE</name>
+        <initializer>(2UL &lt;&lt; <ref refid="Driver__GPIO_8h_1a07b6a18dce8355e73ed65f76e6ba21cf" kindref="member">CSK_GPIO_INTR_Pos</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" line="20" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" bodystart="20" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__GPIO_8h_1a3319238464b8b0fd47d9484e6911675c" prot="public" static="no">
+        <name>CSK_GPIO_INTR_DISABLE</name>
+        <initializer>(1UL &lt;&lt; <ref refid="Driver__GPIO_8h_1a07b6a18dce8355e73ed65f76e6ba21cf" kindref="member">CSK_GPIO_INTR_Pos</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" line="21" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" bodystart="21" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__GPIO_8h_1ae6923384f597f01f885664ee7928781a" prot="public" static="no">
+        <name>CSK_GPIO_SET_INTR_Pos</name>
+        <initializer>2</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" line="23" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" bodystart="23" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__GPIO_8h_1ae085b30b79e9d35a9aa71f8fa16541ee" prot="public" static="no">
+        <name>CSK_GPIO_SET_INTR_Mask</name>
+        <initializer>(0x7UL &lt;&lt; <ref refid="Driver__GPIO_8h_1ae6923384f597f01f885664ee7928781a" kindref="member">CSK_GPIO_SET_INTR_Pos</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" line="24" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" bodystart="24" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__GPIO_8h_1acab93ee49b6b1ecb5efa6aead6bc0cd2" prot="public" static="no">
+        <name>CSK_GPIO_SET_INTR_LOW_LEVEL</name>
+        <initializer>(1UL &lt;&lt; <ref refid="Driver__GPIO_8h_1ae6923384f597f01f885664ee7928781a" kindref="member">CSK_GPIO_SET_INTR_Pos</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" line="25" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" bodystart="25" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__GPIO_8h_1ae25d92d35ad8cb073abb40381d6537f6" prot="public" static="no">
+        <name>CSK_GPIO_SET_INTR_HIGH_LEVEL</name>
+        <initializer>(2UL &lt;&lt; <ref refid="Driver__GPIO_8h_1ae6923384f597f01f885664ee7928781a" kindref="member">CSK_GPIO_SET_INTR_Pos</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" line="26" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" bodystart="26" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__GPIO_8h_1a3edbc885d0c7a06f485386af4e2cad11" prot="public" static="no">
+        <name>CSK_GPIO_SET_INTR_NEGATIVE_EDGE</name>
+        <initializer>(3UL &lt;&lt; <ref refid="Driver__GPIO_8h_1ae6923384f597f01f885664ee7928781a" kindref="member">CSK_GPIO_SET_INTR_Pos</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" line="27" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" bodystart="27" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__GPIO_8h_1af10883d363fad95eb2c17df910b22c3b" prot="public" static="no">
+        <name>CSK_GPIO_SET_INTR_POSITIVE_EDGE</name>
+        <initializer>(4UL &lt;&lt; <ref refid="Driver__GPIO_8h_1ae6923384f597f01f885664ee7928781a" kindref="member">CSK_GPIO_SET_INTR_Pos</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" line="28" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" bodystart="28" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__GPIO_8h_1acc4fb9c69b9b125a66ebe61b38106e33" prot="public" static="no">
+        <name>CSK_GPIO_SET_INTR_DUAL_EDGE</name>
+        <initializer>(5UL &lt;&lt; <ref refid="Driver__GPIO_8h_1ae6923384f597f01f885664ee7928781a" kindref="member">CSK_GPIO_SET_INTR_Pos</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" line="29" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" bodystart="29" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__GPIO_8h_1a1c8bbcb58df3980fc2802674ff0e6926" prot="public" static="no">
+        <name>CSK_GPIO_MODE_Pos</name>
+        <initializer>5</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" line="32" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" bodystart="32" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__GPIO_8h_1ac5c7120c7693737861a690ea767fe958" prot="public" static="no">
+        <name>CSK_GPIO_MODE_Mask</name>
+        <initializer>(0x3UL &lt;&lt; <ref refid="Driver__GPIO_8h_1a1c8bbcb58df3980fc2802674ff0e6926" kindref="member">CSK_GPIO_MODE_Pos</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" line="33" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" bodystart="33" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__GPIO_8h_1a16e9d56cf02e39063181ba7c85c3b963" prot="public" static="no">
+        <name>CSK_GPIO_MODE_PULL_UP</name>
+        <initializer>(2UL &lt;&lt; <ref refid="Driver__GPIO_8h_1a1c8bbcb58df3980fc2802674ff0e6926" kindref="member">CSK_GPIO_MODE_Pos</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" line="34" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" bodystart="34" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__GPIO_8h_1ade76f26cabc856c0525e9585320d72b5" prot="public" static="no">
+        <name>CSK_GPIO_MODE_PULL_DOWN</name>
+        <initializer>(3UL &lt;&lt; <ref refid="Driver__GPIO_8h_1a1c8bbcb58df3980fc2802674ff0e6926" kindref="member">CSK_GPIO_MODE_Pos</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" line="35" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" bodystart="35" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__GPIO_8h_1a8418109533be733b904d1e3208fffce1" prot="public" static="no">
+        <name>CSK_GPIO_MODE_PULL_NONE</name>
+        <initializer>(1UL &lt;&lt; <ref refid="Driver__GPIO_8h_1a1c8bbcb58df3980fc2802674ff0e6926" kindref="member">CSK_GPIO_MODE_Pos</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" line="36" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" bodystart="36" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__GPIO_8h_1a8fbad40b2545ffccb4f72b23e461dea1" prot="public" static="no">
+        <name>CSK_GPIO_DEBOUNCE_CLK_Pos</name>
+        <initializer>7</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" line="39" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" bodystart="39" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__GPIO_8h_1a5319434d050cc79c8ebc071d59aeceea" prot="public" static="no">
+        <name>CSK_GPIO_DEBOUNCE_CLK_Mask</name>
+        <initializer>(0x3UL &lt;&lt; <ref refid="Driver__GPIO_8h_1a8fbad40b2545ffccb4f72b23e461dea1" kindref="member">CSK_GPIO_DEBOUNCE_CLK_Pos</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" line="40" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" bodystart="40" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__GPIO_8h_1aa3399f42e7266e61bfa0b4d67b09e380" prot="public" static="no">
+        <name>CSK_GPIO_DEBOUNCE_CLK_EXT</name>
+        <initializer>(1UL &lt;&lt; <ref refid="Driver__GPIO_8h_1a8fbad40b2545ffccb4f72b23e461dea1" kindref="member">CSK_GPIO_DEBOUNCE_CLK_Pos</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" line="41" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" bodystart="41" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__GPIO_8h_1a5d13fd513f4daca9a58fc9a81b9d5497" prot="public" static="no">
+        <name>CSK_GPIO_DEBOUNCE_CLK_PCLK</name>
+        <initializer>(2UL &lt;&lt; <ref refid="Driver__GPIO_8h_1a8fbad40b2545ffccb4f72b23e461dea1" kindref="member">CSK_GPIO_DEBOUNCE_CLK_Pos</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" line="42" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" bodystart="42" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__GPIO_8h_1a9afe50444240665defc921fb33f049dd" prot="public" static="no">
+        <name>CSK_GPIO_DEBOUNCE_Pos</name>
+        <initializer>9</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" line="45" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" bodystart="45" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__GPIO_8h_1a2ff887887d759516b9850aa4d6021a1d" prot="public" static="no">
+        <name>CSK_GPIO_DEBOUNCE_Mask</name>
+        <initializer>(0x3UL &lt;&lt; <ref refid="Driver__GPIO_8h_1a9afe50444240665defc921fb33f049dd" kindref="member">CSK_GPIO_DEBOUNCE_Pos</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" line="46" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" bodystart="46" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__GPIO_8h_1a906b30a792408d8c4edf4117931477e4" prot="public" static="no">
+        <name>CSK_GPIO_DEBOUNCE_ENABLE</name>
+        <initializer>(2UL &lt;&lt; <ref refid="Driver__GPIO_8h_1a9afe50444240665defc921fb33f049dd" kindref="member">CSK_GPIO_DEBOUNCE_Pos</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" line="47" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" bodystart="47" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__GPIO_8h_1aec5e01d9775326bc13b8f6df518bce09" prot="public" static="no">
+        <name>CSK_GPIO_DEBOUNCE_DISABLE</name>
+        <initializer>(1UL &lt;&lt; <ref refid="Driver__GPIO_8h_1a9afe50444240665defc921fb33f049dd" kindref="member">CSK_GPIO_DEBOUNCE_Pos</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" line="48" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" bodystart="48" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__GPIO_8h_1a596190b3e84558d6ff08a192d2fb6a0b" prot="public" static="no">
+        <name>CSK_GPIO_CONTROL_Pos</name>
+        <initializer>11</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" line="51" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" bodystart="51" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__GPIO_8h_1a36d1ee6547d5eb99f9115612f2cb1460" prot="public" static="no">
+        <name>CSK_GPIO_CONTROL_Mask</name>
+        <initializer>(0x1UL &lt;&lt; <ref refid="Driver__GPIO_8h_1a596190b3e84558d6ff08a192d2fb6a0b" kindref="member">CSK_GPIO_CONTROL_Pos</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" line="52" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" bodystart="52" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__GPIO_8h_1a3c67663c4a585c9f032f12432b4d5a2b" prot="public" static="no">
+        <name>CSK_GPIO_DEBOUNCE_SCALE</name>
+        <initializer>(0x1UL &lt;&lt; <ref refid="Driver__GPIO_8h_1a596190b3e84558d6ff08a192d2fb6a0b" kindref="member">CSK_GPIO_CONTROL_Pos</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" line="53" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" bodystart="53" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__GPIO_8h_1ace5ea07716775946007b294f25a9840d" prot="public" static="no">
+        <name>CSK_GPIO_PIN0</name>
+        <initializer>(1UL &lt;&lt; 0)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" line="56" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" bodystart="56" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__GPIO_8h_1a052d5eeae3c678cfddc0e368eee9eaee" prot="public" static="no">
+        <name>CSK_GPIO_PIN1</name>
+        <initializer>(1UL &lt;&lt; 1)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" line="57" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" bodystart="57" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__GPIO_8h_1a128940200ca91bc82bec04bc92aa8544" prot="public" static="no">
+        <name>CSK_GPIO_PIN2</name>
+        <initializer>(1UL &lt;&lt; 2)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" line="58" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" bodystart="58" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__GPIO_8h_1a36b0f345bcf856140949b9335b3d1798" prot="public" static="no">
+        <name>CSK_GPIO_PIN3</name>
+        <initializer>(1UL &lt;&lt; 3)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" line="59" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" bodystart="59" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__GPIO_8h_1a6c3ed917fe3cf00a22a5a43d62511f91" prot="public" static="no">
+        <name>CSK_GPIO_PIN4</name>
+        <initializer>(1UL &lt;&lt; 4)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" line="60" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" bodystart="60" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__GPIO_8h_1ac30b5c01f2b1a0a08eb4c054bc696562" prot="public" static="no">
+        <name>CSK_GPIO_PIN5</name>
+        <initializer>(1UL &lt;&lt; 5)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" line="61" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" bodystart="61" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__GPIO_8h_1a2d4a0ba8397e63913b83e5ad61515f35" prot="public" static="no">
+        <name>CSK_GPIO_PIN6</name>
+        <initializer>(1UL &lt;&lt; 6)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" line="62" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" bodystart="62" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__GPIO_8h_1aee2d30cc33d30cadf79b748e4c555466" prot="public" static="no">
+        <name>CSK_GPIO_PIN7</name>
+        <initializer>(1UL &lt;&lt; 7)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" line="63" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" bodystart="63" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__GPIO_8h_1adc22f6996f55951b7290e748e2a3d190" prot="public" static="no">
+        <name>CSK_GPIO_PIN8</name>
+        <initializer>(1UL &lt;&lt; 8)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" line="64" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" bodystart="64" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__GPIO_8h_1a212ba01a8cf8736c234716babaee03eb" prot="public" static="no">
+        <name>CSK_GPIO_PIN9</name>
+        <initializer>(1UL &lt;&lt; 9)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" line="65" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" bodystart="65" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__GPIO_8h_1afd76a05d8232a1d5d5126b624acc5f19" prot="public" static="no">
+        <name>CSK_GPIO_PIN10</name>
+        <initializer>(1UL &lt;&lt; 10)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" line="66" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" bodystart="66" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__GPIO_8h_1ac296e3536352878c3cd575f23a4629fe" prot="public" static="no">
+        <name>CSK_GPIO_PIN11</name>
+        <initializer>(1UL &lt;&lt; 11)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" line="67" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" bodystart="67" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__GPIO_8h_1a3eff3df7a5639837277f38e66a9e426d" prot="public" static="no">
+        <name>CSK_GPIO_PIN12</name>
+        <initializer>(1UL &lt;&lt; 12)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" line="68" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" bodystart="68" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__GPIO_8h_1a284c4200e05c1ed5ead041476d17189b" prot="public" static="no">
+        <name>CSK_GPIO_PIN13</name>
+        <initializer>(1UL &lt;&lt; 13)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" line="69" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" bodystart="69" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__GPIO_8h_1a1fa641337e82dc76ce81de4d682eab31" prot="public" static="no">
+        <name>CSK_GPIO_PIN14</name>
+        <initializer>(1UL &lt;&lt; 14)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" line="70" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" bodystart="70" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__GPIO_8h_1af8039374ebfa672942be75d24a554fe7" prot="public" static="no">
+        <name>CSK_GPIO_PIN15</name>
+        <initializer>(1UL &lt;&lt; 15)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" line="71" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" bodystart="71" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__GPIO_8h_1a4b1a7bc245d4df327d3b5d91b8dfc051" prot="public" static="no">
+        <name>CSK_GPIO_PIN16</name>
+        <initializer>(1UL &lt;&lt; 16)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" line="72" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" bodystart="72" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__GPIO_8h_1a2bab8356175b4b1327f2cf78857ae792" prot="public" static="no">
+        <name>CSK_GPIO_PIN17</name>
+        <initializer>(1UL &lt;&lt; 17)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" line="73" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" bodystart="73" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__GPIO_8h_1ab7408356896612ff95c9b046f0a98394" prot="public" static="no">
+        <name>CSK_GPIO_PIN18</name>
+        <initializer>(1UL &lt;&lt; 18)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" line="74" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" bodystart="74" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__GPIO_8h_1ac258c875512e77c3b3696029664f437b" prot="public" static="no">
+        <name>CSK_GPIO_PIN19</name>
+        <initializer>(1UL &lt;&lt; 19)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" line="75" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" bodystart="75" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__GPIO_8h_1aeabc91ed310c42c9b43573ab49045fb0" prot="public" static="no">
+        <name>CSK_GPIO_PIN20</name>
+        <initializer>(1UL &lt;&lt; 20)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" line="76" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" bodystart="76" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__GPIO_8h_1abbadc014a0418cb035850daf93c4a56a" prot="public" static="no">
+        <name>CSK_GPIO_PIN21</name>
+        <initializer>(1UL &lt;&lt; 21)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" line="77" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" bodystart="77" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__GPIO_8h_1a542ec1d00cf6d844c78a3b791a95f217" prot="public" static="no">
+        <name>CSK_GPIO_PIN22</name>
+        <initializer>(1UL &lt;&lt; 22)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" line="78" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" bodystart="78" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__GPIO_8h_1abafd42faaf9ce5440182bda0848146a8" prot="public" static="no">
+        <name>CSK_GPIO_PIN23</name>
+        <initializer>(1UL &lt;&lt; 23)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" line="79" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" bodystart="79" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__GPIO_8h_1a18e722d323a7a7720703cd24c37c716e" prot="public" static="no">
+        <name>CSK_GPIO_PIN24</name>
+        <initializer>(1UL &lt;&lt; 24)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" line="80" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" bodystart="80" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__GPIO_8h_1ac6685907a3f8287ec2d6cb02cac2a13d" prot="public" static="no">
+        <name>CSK_GPIO_PIN25</name>
+        <initializer>(1UL &lt;&lt; 25)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" line="81" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" bodystart="81" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__GPIO_8h_1a26aca07e8638d6fdc987d6c41c8dc473" prot="public" static="no">
+        <name>CSK_GPIO_PIN26</name>
+        <initializer>(1UL &lt;&lt; 26)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" line="82" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" bodystart="82" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__GPIO_8h_1a2faf897fe7f3322fd6421fdef3500885" prot="public" static="no">
+        <name>CSK_GPIO_PIN27</name>
+        <initializer>(1UL &lt;&lt; 27)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" line="83" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" bodystart="83" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__GPIO_8h_1a497ac0fe30721cd3a6f27ae52d6655a9" prot="public" static="no">
+        <name>CSK_GPIO_PIN28</name>
+        <initializer>(1UL &lt;&lt; 28)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" line="84" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" bodystart="84" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__GPIO_8h_1a2e4e91b356aaf13d985bfbb9dc3705d7" prot="public" static="no">
+        <name>CSK_GPIO_PIN29</name>
+        <initializer>(1UL &lt;&lt; 29)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" line="85" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" bodystart="85" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__GPIO_8h_1aa7e8b823af39a9ab8f6bda161e341adc" prot="public" static="no">
+        <name>CSK_GPIO_PIN30</name>
+        <initializer>(1UL &lt;&lt; 30)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" line="86" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" bodystart="86" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__GPIO_8h_1ad7876400d01393af670d6d353d14259d" prot="public" static="no">
+        <name>CSK_GPIO_PIN31</name>
+        <initializer>(1UL &lt;&lt; 31)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" line="87" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" bodystart="87" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="typedef">
+      <memberdef kind="typedef" id="Driver__GPIO_8h_1adcf58dcc5bc0cf55799e0b2079229cbe" prot="public" static="no">
+        <type>void(*</type>
+        <definition>typedef void(* CSK_GPIO_SignalEvent_t) (uint32_t event, void *workspace)</definition>
+        <argsstring>)(uint32_t event, void *workspace)</argsstring>
+        <name>CSK_GPIO_SignalEvent_t</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" line="90" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" bodystart="90" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="func">
+      <memberdef kind="function" id="Driver__GPIO_8h_1a742622dbfba5bb114bb77ca08eee9611" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="Driver__Common_8h_1a5bb0cc88f57371dda97b753ecd447a99" kindref="member">CSK_DRIVER_VERSION</ref></type>
+        <definition>CSK_DRIVER_VERSION GPIO_GetVersion</definition>
+        <argsstring>(void)</argsstring>
+        <name>GPIO_GetVersion</name>
+        <param>
+          <type>void</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" line="121" column="20" bodyfile="arcs-base/hal/chip/arcs/driver/gpio/gpio.c" bodystart="123" bodyend="125" declfile="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" declline="121" declcolumn="20"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__GPIO_8h_1a0f12f6a43862aabf633fa26c09e395aa" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t GPIO_Initialize</definition>
+        <argsstring>(void *res, CSK_GPIO_SignalEvent_t cb_event, void *workspace)</argsstring>
+        <name>GPIO_Initialize</name>
+        <param>
+          <type>void *</type>
+          <declname>res</declname>
+        </param>
+        <param>
+          <type><ref refid="Driver__GPIO_8h_1adcf58dcc5bc0cf55799e0b2079229cbe" kindref="member">CSK_GPIO_SignalEvent_t</ref></type>
+          <declname>cb_event</declname>
+        </param>
+        <param>
+          <type>void *</type>
+          <declname>workspace</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" line="123" column="9" bodyfile="arcs-base/hal/chip/arcs/driver/gpio/gpio.c" bodystart="128" bodyend="157" declfile="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" declline="123" declcolumn="9"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__GPIO_8h_1a6e08f478ad87e20ecdcb7d8c9376952e" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t GPIO_Uninitialize</definition>
+        <argsstring>(void *res)</argsstring>
+        <name>GPIO_Uninitialize</name>
+        <param>
+          <type>void *</type>
+          <declname>res</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" line="125" column="9" bodyfile="arcs-base/hal/chip/arcs/driver/gpio/gpio.c" bodystart="160" bodyend="188" declfile="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" declline="125" declcolumn="9"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__GPIO_8h_1af57c521d7a4ce73d126f1d60b7a90599" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t GPIO_PowerControl</definition>
+        <argsstring>(void *res, CSK_POWER_STATE state)</argsstring>
+        <name>GPIO_PowerControl</name>
+        <param>
+          <type>void *</type>
+          <declname>res</declname>
+        </param>
+        <param>
+          <type><ref refid="Driver__Common_8h_1acbec325fbdaf2e9c14bb4ddcef23d224" kindref="member">CSK_POWER_STATE</ref></type>
+          <declname>state</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" line="127" column="9" declfile="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" declline="127" declcolumn="9"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__GPIO_8h_1a905ce896e8218003e11aa11d254dab28" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t GPIO_Control</definition>
+        <argsstring>(void *res, uint32_t control, uint32_t arg)</argsstring>
+        <name>GPIO_Control</name>
+        <param>
+          <type>void *</type>
+          <declname>res</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>control</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>arg</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" line="129" column="9" bodyfile="arcs-base/hal/chip/arcs/driver/gpio/gpio.c" bodystart="191" bodyend="270" declfile="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" declline="129" declcolumn="9"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__GPIO_8h_1a66553130fd71127313b16326df6e5738" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t GPIO_PinWrite</definition>
+        <argsstring>(void *res, uint32_t pin_mask, uint32_t val)</argsstring>
+        <name>GPIO_PinWrite</name>
+        <param>
+          <type>void *</type>
+          <declname>res</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>pin_mask</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>val</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" line="131" column="9" bodyfile="arcs-base/hal/chip/arcs/driver/gpio/gpio.c" bodystart="273" bodyend="284" declfile="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" declline="131" declcolumn="9"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__GPIO_8h_1abe620c162eb522c50826a2f53f1aa97b" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t GPIO_PinRead</definition>
+        <argsstring>(void *res, uint32_t pin_mask)</argsstring>
+        <name>GPIO_PinRead</name>
+        <param>
+          <type>void *</type>
+          <declname>res</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>pin_mask</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" line="133" column="9" bodyfile="arcs-base/hal/chip/arcs/driver/gpio/gpio.c" bodystart="287" bodyend="292" declfile="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" declline="133" declcolumn="9"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__GPIO_8h_1a2a90bbba2f7786331e427ef91132e72f" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t GPIO_SetDir</definition>
+        <argsstring>(void *res, uint32_t pin_mask, uint32_t dir)</argsstring>
+        <name>GPIO_SetDir</name>
+        <param>
+          <type>void *</type>
+          <declname>res</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>pin_mask</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>dir</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" line="135" column="9" bodyfile="arcs-base/hal/chip/arcs/driver/gpio/gpio.c" bodystart="295" bodyend="304" declfile="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" declline="135" declcolumn="9"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__GPIO_8h_1a9832a2504c086bca6e3c3b7f95293290" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t GPIO_Status</definition>
+        <argsstring>(void *res, _GPIO_ **status, uint32_t *size)</argsstring>
+        <name>GPIO_Status</name>
+        <param>
+          <type>void *</type>
+          <declname>res</declname>
+        </param>
+        <param>
+          <type>_GPIO_ **</type>
+          <declname>status</declname>
+        </param>
+        <param>
+          <type>uint32_t *</type>
+          <declname>size</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" line="137" column="9" bodyfile="arcs-base/hal/chip/arcs/driver/gpio/gpio.c" bodystart="307" bodyend="315" declfile="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" declline="137" declcolumn="9"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__GPIO_8h_1a4e93adfce0d80ac8ee5a02dcf21aceac" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t GPIO_SetCallback</definition>
+        <argsstring>(void *res, uint32_t pin_mask, CSK_GPIO_SignalEvent_t cb_event, void *usr)</argsstring>
+        <name>GPIO_SetCallback</name>
+        <param>
+          <type>void *</type>
+          <declname>res</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>pin_mask</declname>
+        </param>
+        <param>
+          <type><ref refid="Driver__GPIO_8h_1adcf58dcc5bc0cf55799e0b2079229cbe" kindref="member">CSK_GPIO_SignalEvent_t</ref></type>
+          <declname>cb_event</declname>
+        </param>
+        <param>
+          <type>void *</type>
+          <declname>usr</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" line="139" column="9" bodyfile="arcs-base/hal/chip/arcs/driver/gpio/gpio.c" bodystart="318" bodyend="334" declfile="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" declline="139" declcolumn="9"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__GPIO_8h_1a892497a287ed707636ea2269712d0aae" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void *</type>
+        <definition>void * GPIOA</definition>
+        <argsstring>(void)</argsstring>
+        <name>GPIOA</name>
+        <param>
+          <type>void</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" line="141" column="6" bodyfile="arcs-base/hal/chip/arcs/driver/gpio/gpio.c" bodystart="114" bodyend="116" declfile="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" declline="141" declcolumn="6"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__GPIO_8h_1a2804330820beee1602b123e07de087b8" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void *</type>
+        <definition>void * GPIOB</definition>
+        <argsstring>(void)</argsstring>
+        <name>GPIOB</name>
+        <param>
+          <type>void</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" line="143" column="6" bodyfile="arcs-base/hal/chip/arcs/driver/gpio/gpio.c" bodystart="118" bodyend="120" declfile="arcs-base/hal/chip/arcs/include/Driver_GPIO.h" declline="143" declcolumn="6"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="comment">/*</highlight></codeline>
+<codeline lineno="2"><highlight class="comment"><sp/>*<sp/>Project:<sp/><sp/><sp/><sp/><sp/><sp/>GPIO<sp/>Driver<sp/>definitions</highlight></codeline>
+<codeline lineno="3"><highlight class="comment"><sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="4"><highlight class="normal"></highlight></codeline>
+<codeline lineno="5"><highlight class="normal"></highlight><highlight class="preprocessor">#ifndef<sp/>__CSK_DRIVER_GPIO_H</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="6"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>__CSK_DRIVER_GPIO_H</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="7"><highlight class="normal"></highlight></codeline>
+<codeline lineno="8"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="Driver__Common_8h" kindref="compound">Driver_Common.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="9"><highlight class="normal"></highlight></codeline>
+<codeline lineno="10"><highlight class="normal"></highlight><highlight class="comment">//<sp/>API<sp/>version</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="11" refid="Driver__GPIO_8h_1a0c1872bf2a570ccf51938e8368dc8cbf" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_GPIO_API_VERSION<sp/>CSK_DRIVER_VERSION_MAJOR_MINOR(1,<sp/>0)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="12"><highlight class="normal"></highlight></codeline>
+<codeline lineno="13"><highlight class="normal"></highlight><highlight class="comment">//<sp/>GPIO<sp/>direction</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="14" refid="Driver__GPIO_8h_1a14a33c1abc0965dabaf0e85df67974d9" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_GPIO_DIR_INPUT<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x0)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="15" refid="Driver__GPIO_8h_1a65f43ba7c777151219223780bf557bea" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_GPIO_DIR_OUTPUT<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x1)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="16"><highlight class="normal"></highlight></codeline>
+<codeline lineno="17"><highlight class="normal"></highlight><highlight class="comment">//<sp/>GPIO<sp/>control<sp/>mode</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="18" refid="Driver__GPIO_8h_1a07b6a18dce8355e73ed65f76e6ba21cf" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_GPIO_INTR_Pos<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>0</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="19" refid="Driver__GPIO_8h_1a7597b85e23ac5d5e784691a017bef915" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_GPIO_INTR_Mask<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x3UL<sp/>&lt;&lt;<sp/>CSK_GPIO_INTR_Pos)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="20" refid="Driver__GPIO_8h_1a969a94eb6db34740af9f0848be8f9279" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_GPIO_INTR_ENABLE<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(2UL<sp/>&lt;&lt;<sp/>CSK_GPIO_INTR_Pos)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="21" refid="Driver__GPIO_8h_1a3319238464b8b0fd47d9484e6911675c" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_GPIO_INTR_DISABLE<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(1UL<sp/>&lt;&lt;<sp/>CSK_GPIO_INTR_Pos)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="22"><highlight class="normal"></highlight></codeline>
+<codeline lineno="23" refid="Driver__GPIO_8h_1ae6923384f597f01f885664ee7928781a" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_GPIO_SET_INTR_Pos<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>2</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="24" refid="Driver__GPIO_8h_1ae085b30b79e9d35a9aa71f8fa16541ee" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_GPIO_SET_INTR_Mask<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x7UL<sp/>&lt;&lt;<sp/>CSK_GPIO_SET_INTR_Pos)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="25" refid="Driver__GPIO_8h_1acab93ee49b6b1ecb5efa6aead6bc0cd2" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_GPIO_SET_INTR_LOW_LEVEL<sp/><sp/><sp/><sp/><sp/>(1UL<sp/>&lt;&lt;<sp/>CSK_GPIO_SET_INTR_Pos)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="26" refid="Driver__GPIO_8h_1ae25d92d35ad8cb073abb40381d6537f6" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_GPIO_SET_INTR_HIGH_LEVEL<sp/><sp/><sp/><sp/>(2UL<sp/>&lt;&lt;<sp/>CSK_GPIO_SET_INTR_Pos)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="27" refid="Driver__GPIO_8h_1a3edbc885d0c7a06f485386af4e2cad11" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_GPIO_SET_INTR_NEGATIVE_EDGE<sp/>(3UL<sp/>&lt;&lt;<sp/>CSK_GPIO_SET_INTR_Pos)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="28" refid="Driver__GPIO_8h_1af10883d363fad95eb2c17df910b22c3b" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_GPIO_SET_INTR_POSITIVE_EDGE<sp/>(4UL<sp/>&lt;&lt;<sp/>CSK_GPIO_SET_INTR_Pos)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="29" refid="Driver__GPIO_8h_1acc4fb9c69b9b125a66ebe61b38106e33" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_GPIO_SET_INTR_DUAL_EDGE<sp/><sp/><sp/><sp/><sp/>(5UL<sp/>&lt;&lt;<sp/>CSK_GPIO_SET_INTR_Pos)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="30"><highlight class="normal"></highlight></codeline>
+<codeline lineno="31"><highlight class="normal"></highlight><highlight class="comment">//GPIO<sp/>pull<sp/>up/down<sp/>mode</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="32" refid="Driver__GPIO_8h_1a1c8bbcb58df3980fc2802674ff0e6926" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_GPIO_MODE_Pos<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>5</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="33" refid="Driver__GPIO_8h_1ac5c7120c7693737861a690ea767fe958" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_GPIO_MODE_Mask<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x3UL<sp/>&lt;&lt;<sp/>CSK_GPIO_MODE_Pos)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="34" refid="Driver__GPIO_8h_1a16e9d56cf02e39063181ba7c85c3b963" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_GPIO_MODE_PULL_UP<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(2UL<sp/>&lt;&lt;<sp/>CSK_GPIO_MODE_Pos)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="35" refid="Driver__GPIO_8h_1ade76f26cabc856c0525e9585320d72b5" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_GPIO_MODE_PULL_DOWN<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(3UL<sp/>&lt;&lt;<sp/>CSK_GPIO_MODE_Pos)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="36" refid="Driver__GPIO_8h_1a8418109533be733b904d1e3208fffce1" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_GPIO_MODE_PULL_NONE<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(1UL<sp/>&lt;&lt;<sp/>CSK_GPIO_MODE_Pos)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="37"><highlight class="normal"></highlight></codeline>
+<codeline lineno="38"><highlight class="normal"></highlight><highlight class="comment">//<sp/>de-bounce<sp/>clock</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="39" refid="Driver__GPIO_8h_1a8fbad40b2545ffccb4f72b23e461dea1" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_GPIO_DEBOUNCE_CLK_Pos<sp/><sp/><sp/><sp/><sp/><sp/><sp/>7</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="40" refid="Driver__GPIO_8h_1a5319434d050cc79c8ebc071d59aeceea" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_GPIO_DEBOUNCE_CLK_Mask<sp/><sp/><sp/><sp/><sp/><sp/>(0x3UL<sp/>&lt;&lt;<sp/>CSK_GPIO_DEBOUNCE_CLK_Pos)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="41" refid="Driver__GPIO_8h_1aa3399f42e7266e61bfa0b4d67b09e380" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_GPIO_DEBOUNCE_CLK_EXT<sp/><sp/><sp/><sp/><sp/><sp/><sp/>(1UL<sp/>&lt;&lt;<sp/>CSK_GPIO_DEBOUNCE_CLK_Pos)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="42" refid="Driver__GPIO_8h_1a5d13fd513f4daca9a58fc9a81b9d5497" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_GPIO_DEBOUNCE_CLK_PCLK<sp/><sp/><sp/><sp/><sp/><sp/>(2UL<sp/>&lt;&lt;<sp/>CSK_GPIO_DEBOUNCE_CLK_Pos)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="43"><highlight class="normal"></highlight></codeline>
+<codeline lineno="44"><highlight class="normal"></highlight><highlight class="comment">//<sp/>de-bounce<sp/>enable<sp/>switch</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="45" refid="Driver__GPIO_8h_1a9afe50444240665defc921fb33f049dd" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_GPIO_DEBOUNCE_Pos<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>9</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="46" refid="Driver__GPIO_8h_1a2ff887887d759516b9850aa4d6021a1d" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_GPIO_DEBOUNCE_Mask<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x3UL<sp/>&lt;&lt;<sp/>CSK_GPIO_DEBOUNCE_Pos)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="47" refid="Driver__GPIO_8h_1a906b30a792408d8c4edf4117931477e4" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_GPIO_DEBOUNCE_ENABLE<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(2UL<sp/>&lt;&lt;<sp/>CSK_GPIO_DEBOUNCE_Pos)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="48" refid="Driver__GPIO_8h_1aec5e01d9775326bc13b8f6df518bce09" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_GPIO_DEBOUNCE_DISABLE<sp/><sp/><sp/><sp/><sp/><sp/><sp/>(1UL<sp/>&lt;&lt;<sp/>CSK_GPIO_DEBOUNCE_Pos)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="49"><highlight class="normal"></highlight></codeline>
+<codeline lineno="50"><highlight class="normal"></highlight><highlight class="comment">/******************control<sp/>macro*************************/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="51" refid="Driver__GPIO_8h_1a596190b3e84558d6ff08a192d2fb6a0b" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_GPIO_CONTROL_Pos<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>11</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="52" refid="Driver__GPIO_8h_1a36d1ee6547d5eb99f9115612f2cb1460" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_GPIO_CONTROL_Mask<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x1UL<sp/>&lt;&lt;<sp/>CSK_GPIO_CONTROL_Pos)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="53" refid="Driver__GPIO_8h_1a3c67663c4a585c9f032f12432b4d5a2b" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_GPIO_DEBOUNCE_SCALE<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x1UL<sp/>&lt;&lt;<sp/>CSK_GPIO_CONTROL_Pos)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="54"><highlight class="normal"></highlight></codeline>
+<codeline lineno="55"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Driver_GPIO<sp/>only:<sp/>GPIO<sp/>pin<sp/>ID<sp/>and<sp/>signal<sp/>event<sp/>ID</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="56" refid="Driver__GPIO_8h_1ace5ea07716775946007b294f25a9840d" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_GPIO_PIN0<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(1UL<sp/>&lt;&lt;<sp/>0)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="57" refid="Driver__GPIO_8h_1a052d5eeae3c678cfddc0e368eee9eaee" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_GPIO_PIN1<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(1UL<sp/>&lt;&lt;<sp/>1)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="58" refid="Driver__GPIO_8h_1a128940200ca91bc82bec04bc92aa8544" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_GPIO_PIN2<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(1UL<sp/>&lt;&lt;<sp/>2)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="59" refid="Driver__GPIO_8h_1a36b0f345bcf856140949b9335b3d1798" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_GPIO_PIN3<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(1UL<sp/>&lt;&lt;<sp/>3)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="60" refid="Driver__GPIO_8h_1a6c3ed917fe3cf00a22a5a43d62511f91" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_GPIO_PIN4<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(1UL<sp/>&lt;&lt;<sp/>4)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="61" refid="Driver__GPIO_8h_1ac30b5c01f2b1a0a08eb4c054bc696562" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_GPIO_PIN5<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(1UL<sp/>&lt;&lt;<sp/>5)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="62" refid="Driver__GPIO_8h_1a2d4a0ba8397e63913b83e5ad61515f35" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_GPIO_PIN6<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(1UL<sp/>&lt;&lt;<sp/>6)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="63" refid="Driver__GPIO_8h_1aee2d30cc33d30cadf79b748e4c555466" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_GPIO_PIN7<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(1UL<sp/>&lt;&lt;<sp/>7)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="64" refid="Driver__GPIO_8h_1adc22f6996f55951b7290e748e2a3d190" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_GPIO_PIN8<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(1UL<sp/>&lt;&lt;<sp/>8)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="65" refid="Driver__GPIO_8h_1a212ba01a8cf8736c234716babaee03eb" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_GPIO_PIN9<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(1UL<sp/>&lt;&lt;<sp/>9)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="66" refid="Driver__GPIO_8h_1afd76a05d8232a1d5d5126b624acc5f19" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_GPIO_PIN10<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(1UL<sp/>&lt;&lt;<sp/>10)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="67" refid="Driver__GPIO_8h_1ac296e3536352878c3cd575f23a4629fe" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_GPIO_PIN11<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(1UL<sp/>&lt;&lt;<sp/>11)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="68" refid="Driver__GPIO_8h_1a3eff3df7a5639837277f38e66a9e426d" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_GPIO_PIN12<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(1UL<sp/>&lt;&lt;<sp/>12)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="69" refid="Driver__GPIO_8h_1a284c4200e05c1ed5ead041476d17189b" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_GPIO_PIN13<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(1UL<sp/>&lt;&lt;<sp/>13)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="70" refid="Driver__GPIO_8h_1a1fa641337e82dc76ce81de4d682eab31" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_GPIO_PIN14<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(1UL<sp/>&lt;&lt;<sp/>14)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="71" refid="Driver__GPIO_8h_1af8039374ebfa672942be75d24a554fe7" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_GPIO_PIN15<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(1UL<sp/>&lt;&lt;<sp/>15)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="72" refid="Driver__GPIO_8h_1a4b1a7bc245d4df327d3b5d91b8dfc051" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_GPIO_PIN16<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(1UL<sp/>&lt;&lt;<sp/>16)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="73" refid="Driver__GPIO_8h_1a2bab8356175b4b1327f2cf78857ae792" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_GPIO_PIN17<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(1UL<sp/>&lt;&lt;<sp/>17)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="74" refid="Driver__GPIO_8h_1ab7408356896612ff95c9b046f0a98394" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_GPIO_PIN18<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(1UL<sp/>&lt;&lt;<sp/>18)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="75" refid="Driver__GPIO_8h_1ac258c875512e77c3b3696029664f437b" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_GPIO_PIN19<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(1UL<sp/>&lt;&lt;<sp/>19)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="76" refid="Driver__GPIO_8h_1aeabc91ed310c42c9b43573ab49045fb0" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_GPIO_PIN20<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(1UL<sp/>&lt;&lt;<sp/>20)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="77" refid="Driver__GPIO_8h_1abbadc014a0418cb035850daf93c4a56a" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_GPIO_PIN21<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(1UL<sp/>&lt;&lt;<sp/>21)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="78" refid="Driver__GPIO_8h_1a542ec1d00cf6d844c78a3b791a95f217" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_GPIO_PIN22<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(1UL<sp/>&lt;&lt;<sp/>22)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="79" refid="Driver__GPIO_8h_1abafd42faaf9ce5440182bda0848146a8" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_GPIO_PIN23<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(1UL<sp/>&lt;&lt;<sp/>23)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="80" refid="Driver__GPIO_8h_1a18e722d323a7a7720703cd24c37c716e" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_GPIO_PIN24<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(1UL<sp/>&lt;&lt;<sp/>24)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="81" refid="Driver__GPIO_8h_1ac6685907a3f8287ec2d6cb02cac2a13d" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_GPIO_PIN25<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(1UL<sp/>&lt;&lt;<sp/>25)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="82" refid="Driver__GPIO_8h_1a26aca07e8638d6fdc987d6c41c8dc473" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_GPIO_PIN26<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(1UL<sp/>&lt;&lt;<sp/>26)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="83" refid="Driver__GPIO_8h_1a2faf897fe7f3322fd6421fdef3500885" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_GPIO_PIN27<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(1UL<sp/>&lt;&lt;<sp/>27)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="84" refid="Driver__GPIO_8h_1a497ac0fe30721cd3a6f27ae52d6655a9" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_GPIO_PIN28<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(1UL<sp/>&lt;&lt;<sp/>28)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="85" refid="Driver__GPIO_8h_1a2e4e91b356aaf13d985bfbb9dc3705d7" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_GPIO_PIN29<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(1UL<sp/>&lt;&lt;<sp/>29)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="86" refid="Driver__GPIO_8h_1aa7e8b823af39a9ab8f6bda161e341adc" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_GPIO_PIN30<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(1UL<sp/>&lt;&lt;<sp/>30)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="87" refid="Driver__GPIO_8h_1ad7876400d01393af670d6d353d14259d" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_GPIO_PIN31<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(1UL<sp/>&lt;&lt;<sp/>31)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="88"><highlight class="normal"></highlight></codeline>
+<codeline lineno="89"><highlight class="normal"></highlight><highlight class="comment">//<sp/>callback<sp/>function</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="90" refid="Driver__GPIO_8h_1adcf58dcc5bc0cf55799e0b2079229cbe" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/>void<sp/>(*<ref refid="Driver__GPIO_8h_1adcf58dcc5bc0cf55799e0b2079229cbe" kindref="member">CSK_GPIO_SignalEvent_t</ref>)<sp/>(uint32_t<sp/>event,<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/>workspace);</highlight></codeline>
+<codeline lineno="91"><highlight class="normal"></highlight></codeline>
+<codeline lineno="92"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">enum</highlight><highlight class="normal"><sp/>{</highlight></codeline>
+<codeline lineno="93" refid="Driver__GPIO_8h_1afa5c0c77287bb53f4228f2a9e9d8d425" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__GPIO_8h_1afa5c0c77287bb53f4228f2a9e9d8d425" kindref="member">csk_gpio_dir_input</ref><sp/>=<sp/>0x0,</highlight></codeline>
+<codeline lineno="94" refid="Driver__GPIO_8h_1a623a08a01006836a025f062acc2d7e2a" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__GPIO_8h_1a623a08a01006836a025f062acc2d7e2a" kindref="member">csk_gpio_dir_output</ref>,</highlight></codeline>
+<codeline lineno="95"><highlight class="normal">}<sp/>_DIR_;</highlight></codeline>
+<codeline lineno="96"><highlight class="normal"></highlight></codeline>
+<codeline lineno="97"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">enum</highlight><highlight class="normal"><sp/>{</highlight></codeline>
+<codeline lineno="98" refid="Driver__GPIO_8h_1a855ec53fe66d282b114f4d843f263158" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__GPIO_8h_1a855ec53fe66d282b114f4d843f263158" kindref="member">csk_gpio_mode_none_pull</ref><sp/>=<sp/>0x0,</highlight></codeline>
+<codeline lineno="99" refid="Driver__GPIO_8h_1a4d256b29c81c77ca6a9824feff2476ab" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__GPIO_8h_1a4d256b29c81c77ca6a9824feff2476ab" kindref="member">csk_gpio_mode_pull_up</ref>,</highlight></codeline>
+<codeline lineno="100" refid="Driver__GPIO_8h_1a533ab11ae5abadffdc896b9352783abc" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__GPIO_8h_1a533ab11ae5abadffdc896b9352783abc" kindref="member">csk_gpio_mode_pull_down</ref>,</highlight></codeline>
+<codeline lineno="101"><highlight class="normal">}<sp/>_MODE_;</highlight></codeline>
+<codeline lineno="102"><highlight class="normal"></highlight></codeline>
+<codeline lineno="103"><highlight class="normal"></highlight></codeline>
+<codeline lineno="104"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">enum</highlight><highlight class="normal"><sp/>{</highlight></codeline>
+<codeline lineno="105"><highlight class="normal"><sp/><sp/><sp/><sp/>_csk_gpio_int_mode_none_<sp/>=<sp/>0x0,</highlight></codeline>
+<codeline lineno="106" refid="Driver__GPIO_8h_1a1f2a4b593e95e87ed907a90664ef486a" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__GPIO_8h_1a1f2a4b593e95e87ed907a90664ef486a" kindref="member">csk_gpio_int_mode_high_level</ref><sp/>=<sp/>0x2,</highlight></codeline>
+<codeline lineno="107" refid="Driver__GPIO_8h_1a458d6a9aadf42d468e0df1c8b46b1acf" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__GPIO_8h_1a458d6a9aadf42d468e0df1c8b46b1acf" kindref="member">csk_gpio_int_mode_low_level</ref><sp/>=<sp/>0x3,</highlight></codeline>
+<codeline lineno="108" refid="Driver__GPIO_8h_1ae3e3b79693096f84c692859414c1034c" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__GPIO_8h_1ae3e3b79693096f84c692859414c1034c" kindref="member">csk_gpio_int_mode_negative_level</ref><sp/>=<sp/>0x5,</highlight></codeline>
+<codeline lineno="109" refid="Driver__GPIO_8h_1ac809fcd6a569aeb398c05c1f698b03d8" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__GPIO_8h_1ac809fcd6a569aeb398c05c1f698b03d8" kindref="member">csk_gpio_int_mode_positive_level</ref><sp/>=<sp/>0x6,</highlight></codeline>
+<codeline lineno="110" refid="Driver__GPIO_8h_1aff4439bcbb0af9a2fb21c042a5e245c4" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__GPIO_8h_1aff4439bcbb0af9a2fb21c042a5e245c4" kindref="member">csk_gpio_int_mode_dual_level</ref><sp/>=<sp/>0x7,</highlight></codeline>
+<codeline lineno="111"><highlight class="normal">}<sp/>_INT_MODE_;</highlight></codeline>
+<codeline lineno="112"><highlight class="normal"></highlight></codeline>
+<codeline lineno="113"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal">{</highlight></codeline>
+<codeline lineno="114"><highlight class="normal"><sp/><sp/><sp/><sp/>_DIR_<sp/>dir;</highlight></codeline>
+<codeline lineno="115"><highlight class="normal"><sp/><sp/><sp/><sp/>_MODE_<sp/><ref refid="lis__ocr_8c_1a78aa289127d1375124bf86f41b213372" kindref="member">mode</ref>;</highlight></codeline>
+<codeline lineno="116"><highlight class="normal"><sp/><sp/><sp/><sp/>_INT_MODE_<sp/>int_mode;</highlight></codeline>
+<codeline lineno="117"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__GPIO_8h_1adcf58dcc5bc0cf55799e0b2079229cbe" kindref="member">CSK_GPIO_SignalEvent_t</ref><sp/>cb;<sp/></highlight></codeline>
+<codeline lineno="118"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/>usr;</highlight></codeline>
+<codeline lineno="119"><highlight class="normal">}<sp/>_GPIO_;</highlight></codeline>
+<codeline lineno="120"><highlight class="normal"></highlight></codeline>
+<codeline lineno="121"><highlight class="normal"><ref refid="Driver__Common_8h_1a5bb0cc88f57371dda97b753ecd447a99" kindref="member">CSK_DRIVER_VERSION</ref><sp/><ref refid="Driver__GPIO_8h_1a742622dbfba5bb114bb77ca08eee9611" kindref="member">GPIO_GetVersion</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="122"><highlight class="normal"></highlight></codeline>
+<codeline lineno="123"><highlight class="normal">int32_t<sp/><ref refid="Driver__GPIO_8h_1a0f12f6a43862aabf633fa26c09e395aa" kindref="member">GPIO_Initialize</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*res,<sp/><ref refid="Driver__GPIO_8h_1adcf58dcc5bc0cf55799e0b2079229cbe" kindref="member">CSK_GPIO_SignalEvent_t</ref><sp/>cb_event,<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/>workspace);</highlight></codeline>
+<codeline lineno="124"><highlight class="normal"></highlight></codeline>
+<codeline lineno="125"><highlight class="normal">int32_t<sp/><ref refid="Driver__GPIO_8h_1a6e08f478ad87e20ecdcb7d8c9376952e" kindref="member">GPIO_Uninitialize</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*res);</highlight></codeline>
+<codeline lineno="126"><highlight class="normal"></highlight></codeline>
+<codeline lineno="127" refid="Driver__GPIO_8h_1af57c521d7a4ce73d126f1d60b7a90599" refkind="member"><highlight class="normal">int32_t<sp/><ref refid="Driver__GPIO_8h_1af57c521d7a4ce73d126f1d60b7a90599" kindref="member">GPIO_PowerControl</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/>res,<sp/><ref refid="Driver__Common_8h_1acbec325fbdaf2e9c14bb4ddcef23d224" kindref="member">CSK_POWER_STATE</ref><sp/>state);</highlight></codeline>
+<codeline lineno="128"><highlight class="normal"></highlight></codeline>
+<codeline lineno="129"><highlight class="normal">int32_t<sp/><ref refid="Driver__GPIO_8h_1a905ce896e8218003e11aa11d254dab28" kindref="member">GPIO_Control</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/>res,<sp/>uint32_t<sp/>control,<sp/>uint32_t<sp/>arg);</highlight></codeline>
+<codeline lineno="130"><highlight class="normal"></highlight></codeline>
+<codeline lineno="131"><highlight class="normal">int32_t<sp/><ref refid="Driver__GPIO_8h_1a66553130fd71127313b16326df6e5738" kindref="member">GPIO_PinWrite</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/>res,<sp/>uint32_t<sp/>pin_mask,<sp/>uint32_t<sp/>val);</highlight></codeline>
+<codeline lineno="132"><highlight class="normal"></highlight></codeline>
+<codeline lineno="133"><highlight class="normal">int32_t<sp/><ref refid="Driver__GPIO_8h_1abe620c162eb522c50826a2f53f1aa97b" kindref="member">GPIO_PinRead</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/>res,<sp/>uint32_t<sp/>pin_mask);</highlight></codeline>
+<codeline lineno="134"><highlight class="normal"></highlight></codeline>
+<codeline lineno="135"><highlight class="normal">int32_t<sp/><ref refid="Driver__GPIO_8h_1a2a90bbba2f7786331e427ef91132e72f" kindref="member">GPIO_SetDir</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/>res,<sp/>uint32_t<sp/>pin_mask,<sp/>uint32_t<sp/>dir);</highlight></codeline>
+<codeline lineno="136"><highlight class="normal"></highlight></codeline>
+<codeline lineno="137"><highlight class="normal">int32_t<sp/><ref refid="Driver__GPIO_8h_1a9832a2504c086bca6e3c3b7f95293290" kindref="member">GPIO_Status</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/>res,<sp/>_GPIO_**<sp/>status,<sp/>uint32_t*<sp/><ref refid="client_2disk__mem_8h_1ab2c6b258f02add8fdf4cfc7c371dd772" kindref="member">size</ref>);</highlight></codeline>
+<codeline lineno="138"><highlight class="normal"></highlight></codeline>
+<codeline lineno="139"><highlight class="normal">int32_t<sp/><ref refid="Driver__GPIO_8h_1a4e93adfce0d80ac8ee5a02dcf21aceac" kindref="member">GPIO_SetCallback</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/>res,<sp/>uint32_t<sp/>pin_mask,<sp/><ref refid="Driver__GPIO_8h_1adcf58dcc5bc0cf55799e0b2079229cbe" kindref="member">CSK_GPIO_SignalEvent_t</ref><sp/>cb_event,<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/>usr);</highlight></codeline>
+<codeline lineno="140"><highlight class="normal"></highlight></codeline>
+<codeline lineno="141"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/><ref refid="Driver__GPIO_8h_1a892497a287ed707636ea2269712d0aae" kindref="member">GPIOA</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="142"><highlight class="normal"></highlight></codeline>
+<codeline lineno="143"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/><ref refid="Driver__GPIO_8h_1a2804330820beee1602b123e07de087b8" kindref="member">GPIOB</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="144"><highlight class="normal"></highlight></codeline>
+<codeline lineno="145"><highlight class="normal"></highlight><highlight class="preprocessor">#endif<sp/></highlight><highlight class="comment">/*<sp/>__DRIVER_GPIO_H<sp/>*/</highlight><highlight class="preprocessor"></highlight></codeline>
+    </programlisting>
+    <location file="arcs-base/hal/chip/arcs/include/Driver_GPIO.h"/>
+  </compounddef>
+</doxygen>

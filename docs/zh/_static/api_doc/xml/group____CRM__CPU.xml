@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="group____CRM__CPU" kind="group">
+    <compoundname>_CRM_CPU</compoundname>
+    <title>CPU_CLK_FUNC</title>
+    <sectiondef kind="func">
+      <memberdef kind="function" id="group____CRM__CPU_1gadd87ddd3b36f398e93c2c1b3802f5ec0" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>uint32_t</type>
+        <definition>uint32_t CRM_GetCpuFreq</definition>
+        <argsstring>()</argsstring>
+        <name>CRM_GetCpuFreq</name>
+        <briefdescription>
+<para>Retrieves the current operating frequency of the Cpu. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>This function returns the frequency (in Hz) at which the Cpu is currently operating. its frequency is crucial for determining the performance and timing characteristics of various system components. The frequency is determined by the current configuration of the system&apos;s clock sources and any relevant clock dividers.</para>
+<para><simplesect kind="return"><para>uint32_t The operating frequency of Cpu in Hertz. If the frequency cannot be determined, or if Cpu is not properly configured, the function may return 0.</para>
+</simplesect>
+<simplesect kind="note"><para>The returned frequency value is dependent on the current state of the system&apos;s clock configuration. Changes in clock source or divider settings can affect the Cpu frequency.</para>
+</simplesect>
+<simplesect kind="warning"><para>This function can call anywhere which get the Cpu clock frequency. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/ClockManager.h" line="6135" column="10" bodyfile="arcs-base/hal/chip/arcs/driver/cmu/ClockManager.c" bodystart="3108" bodyend="3114" declfile="arcs-base/hal/chip/arcs/include/ClockManager.h" declline="6135" declcolumn="10"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>CPU clock control function which can enable, disable or get status from corresponding source clock, set core clock source, set core clock divider, or get core clock configuration, help you calculate the core divider parameter when having core reference clock and desire clock. </para>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+  </compounddef>
+</doxygen>

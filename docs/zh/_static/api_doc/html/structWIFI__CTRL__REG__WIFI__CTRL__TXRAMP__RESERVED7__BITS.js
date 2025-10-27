@@ -1,0 +1,4 @@
+var structWIFI__CTRL__REG__WIFI__CTRL__TXRAMP__RESERVED7__BITS =
+[
+    [ "RESV_0_31", "structWIFI__CTRL__REG__WIFI__CTRL__TXRAMP__RESERVED7__BITS.html#a382cdf943f61f2f6ca5285d0f43b1dba", null ]
+];

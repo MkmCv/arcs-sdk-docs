@@ -1,0 +1,5 @@
+var unionWIFI__RIU__REG__RWNXFERXIQSTATVARQ0 =
+[
+    [ "all", "unionWIFI__RIU__REG__RWNXFERXIQSTATVARQ0.html#a914a40d32f943e0ca6ab28c741497a75", null ],
+    [ "bit", "unionWIFI__RIU__REG__RWNXFERXIQSTATVARQ0.html#a53509f91cb35d39816dc4123f3e3045d", null ]
+];

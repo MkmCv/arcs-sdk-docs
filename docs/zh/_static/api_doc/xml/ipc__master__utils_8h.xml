@@ -1,0 +1,126 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="ipc__master__utils_8h" kind="file" language="C++">
+    <compoundname>ipc_master_utils.h</compoundname>
+    <includes local="yes">rtos_al.h</includes>
+    <includes local="yes">ipc_core.h</includes>
+    <includes local="yes">ipc_ep.h</includes>
+    <includedby refid="ipc__master_8h" local="yes">arcs-base/hal/chip/arcs/include/ipc/ipc_master.h</includedby>
+    <incdepgraph>
+      <node id="1">
+        <label>arcs-base/hal/chip/arcs/include/ipc/ipc_master_utils.h</label>
+        <link refid="ipc__master__utils_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+      </node>
+      <node id="3">
+        <label>ipc_core.h</label>
+      </node>
+      <node id="4">
+        <label>ipc_ep.h</label>
+      </node>
+      <node id="2">
+        <label>rtos_al.h</label>
+      </node>
+    </incdepgraph>
+    <invincdepgraph>
+      <node id="2">
+        <label>arcs-base/hal/chip/arcs/include/ipc/ipc_master.h</label>
+        <link refid="ipc__master_8h"/>
+      </node>
+      <node id="1">
+        <label>arcs-base/hal/chip/arcs/include/ipc/ipc_master_utils.h</label>
+        <link refid="ipc__master__utils_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+    </invincdepgraph>
+    <sectiondef kind="func">
+      <memberdef kind="function" id="ipc__master__utils_8h_1aebc58a1ded75488884b25d2e5b28605f" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void ipc_wifi_mac_pre_set</definition>
+        <argsstring>(uint8_t mac_addr[6])</argsstring>
+        <name>ipc_wifi_mac_pre_set</name>
+        <param>
+          <type>uint8_t</type>
+          <declname>mac_addr</declname>
+          <array>[6]</array>
+        </param>
+        <briefdescription>
+<para>pre-set wifi mac address </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="note"><para>should be called before ipc_wifi_init </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/ipc/ipc_master_utils.h" line="23" column="6" declfile="arcs-base/hal/chip/arcs/include/ipc/ipc_master_utils.h" declline="23" declcolumn="6"/>
+      </memberdef>
+      <memberdef kind="function" id="ipc__master__utils_8h_1a97cf54173a8ec7816f723154737128a8" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t ipc_wifi_init</definition>
+        <argsstring>(void)</argsstring>
+        <name>ipc_wifi_init</name>
+        <param>
+          <type>void</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/ipc/ipc_master_utils.h" line="25" column="9" declfile="arcs-base/hal/chip/arcs/include/ipc/ipc_master_utils.h" declline="25" declcolumn="9"/>
+      </memberdef>
+      <memberdef kind="function" id="ipc__master__utils_8h_1ae629b60e149839828af15062db5f6590" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t ipc_indication_handler</definition>
+        <argsstring>(struct ipc_msg_desc *desc, void *arg)</argsstring>
+        <name>ipc_indication_handler</name>
+        <param>
+          <type>struct ipc_msg_desc *</type>
+          <declname>desc</declname>
+        </param>
+        <param>
+          <type>void *</type>
+          <declname>arg</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/ipc/ipc_master_utils.h" line="26" column="9" declfile="arcs-base/hal/chip/arcs/include/ipc/ipc_master_utils.h" declline="26" declcolumn="9"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>Copyright (C) ListenAI 2023 </para>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="normal"></highlight></codeline>
+<codeline lineno="12"><highlight class="normal"></highlight><highlight class="preprocessor">#ifndef<sp/>_IPC_MASTER_UTILS_H_</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="13"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>_IPC_MASTER_UTILS_H_</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="14"><highlight class="normal"></highlight></codeline>
+<codeline lineno="15"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;rtos_al.h&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="16"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;ipc_core.h&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="17"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;ipc_ep.h&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="18"><highlight class="normal"></highlight></codeline>
+<codeline lineno="23" refid="ipc__master__utils_8h_1aebc58a1ded75488884b25d2e5b28605f" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="ipc__master__utils_8h_1aebc58a1ded75488884b25d2e5b28605f" kindref="member">ipc_wifi_mac_pre_set</ref>(uint8_t<sp/><ref refid="structmac__addr" kindref="compound">mac_addr</ref>[6]);</highlight></codeline>
+<codeline lineno="24"><highlight class="normal"></highlight></codeline>
+<codeline lineno="25" refid="ipc__master__utils_8h_1a97cf54173a8ec7816f723154737128a8" refkind="member"><highlight class="normal">int32_t<sp/><ref refid="ipc__master__utils_8h_1a97cf54173a8ec7816f723154737128a8" kindref="member">ipc_wifi_init</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="26" refid="ipc__master__utils_8h_1ae629b60e149839828af15062db5f6590" refkind="member"><highlight class="normal">int32_t<sp/><ref refid="ipc__master__utils_8h_1ae629b60e149839828af15062db5f6590" kindref="member">ipc_indication_handler</ref>(</highlight><highlight class="keyword">struct</highlight><highlight class="normal"><sp/>ipc_msg_desc<sp/>*desc,<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*arg);</highlight></codeline>
+<codeline lineno="27"><highlight class="normal"></highlight></codeline>
+<codeline lineno="28"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight></codeline>
+    </programlisting>
+    <location file="arcs-base/hal/chip/arcs/include/ipc/ipc_master_utils.h"/>
+  </compounddef>
+</doxygen>

@@ -1,0 +1,12 @@
+var structRFIF__REG__ADDA__CLKGEN__LOGIC1__BITS =
+[
+    [ "REG_RFDAC_CLK_EN", "structRFIF__REG__ADDA__CLKGEN__LOGIC1__BITS.html#abe9e2b80578940495082bfd453c35ecb", null ],
+    [ "REG_RFDAC_CLK_SEL_DIG_BT", "structRFIF__REG__ADDA__CLKGEN__LOGIC1__BITS.html#a98f0d617e54668a42f4e85926240f507", null ],
+    [ "REG_RFDAC_CLK_SEL_DIG_WF", "structRFIF__REG__ADDA__CLKGEN__LOGIC1__BITS.html#a44f2638f0d5e49be522be3632b5f2caa", null ],
+    [ "REG_RSSIADC_CLK_EN", "structRFIF__REG__ADDA__CLKGEN__LOGIC1__BITS.html#a6c33183cb8d5c0f86bee73798b13fc66", null ],
+    [ "REG_RXADC_CLK_EN", "structRFIF__REG__ADDA__CLKGEN__LOGIC1__BITS.html#a7d5e0a6c9a39ad5db433e44c497da2e0", null ],
+    [ "RESV_10_31", "structRFIF__REG__ADDA__CLKGEN__LOGIC1__BITS.html#afa6ddd754167268ea09d31ae6a24697b", null ],
+    [ "RFDAC_CLK_EN_FORCE", "structRFIF__REG__ADDA__CLKGEN__LOGIC1__BITS.html#affd3e2a98e9bdd042fed1b650483bcd6", null ],
+    [ "RSSIADC_CLK_EN_FORCE", "structRFIF__REG__ADDA__CLKGEN__LOGIC1__BITS.html#a01681c30fb1d27029b10225561c6bac5", null ],
+    [ "RXADC_CLK_EN_FORCE", "structRFIF__REG__ADDA__CLKGEN__LOGIC1__BITS.html#a1d3d4d070e86dbd66755d8effa32a718", null ]
+];

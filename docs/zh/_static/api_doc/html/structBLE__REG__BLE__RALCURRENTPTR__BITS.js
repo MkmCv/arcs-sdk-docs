@@ -1,0 +1,5 @@
+var structBLE__REG__BLE__RALCURRENTPTR__BITS =
+[
+    [ "BLE_RALCURRENTPTR", "structBLE__REG__BLE__RALCURRENTPTR__BITS.html#a73e36db9bf8dc46f814f09dfdacb89e3", null ],
+    [ "RESV_14_31", "structBLE__REG__BLE__RALCURRENTPTR__BITS.html#a78a118c2006248039d57d9f064482d53", null ]
+];

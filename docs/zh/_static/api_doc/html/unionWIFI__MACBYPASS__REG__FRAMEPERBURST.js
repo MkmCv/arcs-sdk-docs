@@ -1,0 +1,5 @@
+var unionWIFI__MACBYPASS__REG__FRAMEPERBURST =
+[
+    [ "all", "unionWIFI__MACBYPASS__REG__FRAMEPERBURST.html#a42f0354cc0ac38a9c895cc9942095340", null ],
+    [ "bit", "unionWIFI__MACBYPASS__REG__FRAMEPERBURST.html#a931ce5806f11a61bd8e9a183b9b161e6", null ]
+];

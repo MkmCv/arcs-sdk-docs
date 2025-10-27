@@ -1,0 +1,26 @@
+var group__CDC__Serial__Device =
+[
+    [ "CDC_OP_STATUS_ABORTED", "group__CDC__Serial__Device.html#ga1c036f5012b85d685970c1768eeeaf2f", null ],
+    [ "CDC_OP_STATUS_FAILED", "group__CDC__Serial__Device.html#gaa4224505e4368647408e5a1c99fdae1f", null ],
+    [ "CDC_OP_STATUS_SUCCESS", "group__CDC__Serial__Device.html#gaeaba3296a8fbd78f72d95cb3b9b794af", null ],
+    [ "tud_cdc_connected", "group__CDC__Serial__Device.html#gaf1e31b43b7c4e634fba38c9a16da58ee", null ],
+    [ "tud_cdc_get_line_coding", "group__CDC__Serial__Device.html#ga29ae65b844369acf1aa03eb7d5af79c3", null ],
+    [ "tud_cdc_get_line_state", "group__CDC__Serial__Device.html#ga1c84fc927f09dd98b43ee27766416289", null ],
+    [ "tud_cdc_line_coding_cb", "group__CDC__Serial__Device.html#gadcb9d9c9140560c62d498156da1e52f4", null ],
+    [ "tud_cdc_line_state_cb", "group__CDC__Serial__Device.html#gab7b995b92d92bbb627e286d81da4ceea", null ],
+    [ "tud_cdc_n_connected", "group__CDC__Serial__Device.html#gaa3f01d42cabe29ca298fdbbf537f6480", null ],
+    [ "tud_cdc_n_get_line_coding", "group__CDC__Serial__Device.html#ga6e544e512bcd4b247a943041d7b7c00b", null ],
+    [ "tud_cdc_n_get_line_state", "group__CDC__Serial__Device.html#ga73446d498a2352563d0837ff62ca30ee", null ],
+    [ "tud_cdc_n_read_immed", "group__CDC__Serial__Device.html#gabdfd05b55c96765eab0e64be6ccb8ba3", null ],
+    [ "tud_cdc_n_set_wanted_char", "group__CDC__Serial__Device.html#ga50ebb7833da5241510b90444c25f6a94", null ],
+    [ "tud_cdc_n_write_immed", "group__CDC__Serial__Device.html#gaf4702f2434f074d801be4a6cf98db12d", null ],
+    [ "tud_cdc_read_done_cb", "group__CDC__Serial__Device.html#ga82502b82c5c4dd47cef48037f28753ae", null ],
+    [ "tud_cdc_read_immed", "group__CDC__Serial__Device.html#gab97ee46a9cb14c5100114112aee3af8d", null ],
+    [ "tud_cdc_rx_cb", "group__CDC__Serial__Device.html#ga57657c3d68869f8e903f8f1143898b1f", null ],
+    [ "tud_cdc_rx_wanted_cb", "group__CDC__Serial__Device.html#gadf1d893ff0b83be89a6f073a7ac0d623", null ],
+    [ "tud_cdc_send_break_cb", "group__CDC__Serial__Device.html#ga46f56a1b30adcc9fec602e4b7a258b25", null ],
+    [ "tud_cdc_set_wanted_char", "group__CDC__Serial__Device.html#gaccbf81b72e5836f4631330ec0d509487", null ],
+    [ "tud_cdc_tx_complete_cb", "group__CDC__Serial__Device.html#ga6bed46c0fe94119b01c9a92453316cbf", null ],
+    [ "tud_cdc_write_done_cb", "group__CDC__Serial__Device.html#gad43725b1ac9ccaf353498ca1836e8170", null ],
+    [ "tud_cdc_write_immed", "group__CDC__Serial__Device.html#gafabba35b78e8a017e0ac038d43d47913", null ]
+];

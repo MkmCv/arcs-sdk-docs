@@ -1,0 +1,5 @@
+var structWIFI__MDMCFG__REG__FDOCTRL2__BITS =
+[
+    [ "CPESLOPEFORCED", "structWIFI__MDMCFG__REG__FDOCTRL2__BITS.html#afac93aab16f4844c649057b1533f063e", null ],
+    [ "RESV_22_31", "structWIFI__MDMCFG__REG__FDOCTRL2__BITS.html#aebf941ae3702592866a7a48e4f9be48c", null ]
+];

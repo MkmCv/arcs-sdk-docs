@@ -1,0 +1,178 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="group__NET__PING" kind="group">
+    <compoundname>NET_PING</compoundname>
+    <title>NET_PING</title>
+    <innerclass refid="structnet__ping__profile" prot="public">net_ping_profile</innerclass>
+    <innerclass refid="structnet__ping__stats" prot="public">net_ping_stats</innerclass>
+    <innerclass refid="structnet__ping__stream" prot="public">net_ping_stream</innerclass>
+    <innerclass refid="structnet__ping__task__args" prot="public">net_ping_task_args</innerclass>
+    <sectiondef kind="var">
+      <memberdef kind="variable" id="group__NET__PING_1ga778175ccef49bf1ae86d4cdc47fa9280" prot="public" static="no" extern="yes" mutable="no">
+        <type>struct <ref refid="structnet__ping__stream" kindref="compound">net_ping_stream</ref></type>
+        <definition>struct net_ping_stream p_streams[3]</definition>
+        <argsstring>[3]</argsstring>
+        <name>p_streams</name>
+        <briefdescription>
+<para>Table of ping streams. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_ping.h" line="118" column="29" declfile="arcs-base/hal/chip/arcs/include/net/net_ping.h" declline="118" declcolumn="29"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="func">
+      <memberdef kind="function" id="group__NET__PING_1ga5f99691d28951db06d0240996c4e4840" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>struct <ref refid="structnet__ping__stream" kindref="compound">net_ping_stream</ref> *</type>
+        <definition>struct net_ping_stream * net_ping_find_stream_profile</definition>
+        <argsstring>(uint32_t stream_id)</argsstring>
+        <name>net_ping_find_stream_profile</name>
+        <param>
+          <type>uint32_t</type>
+          <declname>stream_id</declname>
+        </param>
+        <briefdescription>
+<para>Search ping stream by stream id It will return the ping stream associated to the provided ping stream id. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">stream_id</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Ping stream id</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>Pointer to ping stream if found, NULL otherwise </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_ping.h" line="134" column="22" declfile="arcs-base/hal/chip/arcs/include/net/net_ping.h" declline="134" declcolumn="22"/>
+      </memberdef>
+      <memberdef kind="function" id="group__NET__PING_1gad9fb9a28331bd8e5b9c2a86ac2dc9ce2" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>rtos_task_handle</type>
+        <definition>rtos_task_handle net_ping_start</definition>
+        <argsstring>(void *args)</argsstring>
+        <name>net_ping_start</name>
+        <param>
+          <type>void *</type>
+          <declname>args</declname>
+        </param>
+        <briefdescription>
+<para>Start ping command with certain configuration options This function creates the RTOS task dedicated to the ping send processing and return the stream id of ping stream launched. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">args</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pointer to arguments for net_ping_start (<ref refid="structnet__ping__task__args" kindref="compound">net_ping_task_args</ref>)</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>RTOS task handle of ping task on success, NULL otherwise </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_ping.h" line="147" column="18" declfile="arcs-base/hal/chip/arcs/include/net/net_ping.h" declline="147" declcolumn="18"/>
+      </memberdef>
+      <memberdef kind="function" id="group__NET__PING_1ga59d29a443a488fd4d705c8e0131f2a5d" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void net_ping_stop</definition>
+        <argsstring>(struct net_ping_stream *ping_stream)</argsstring>
+        <name>net_ping_stop</name>
+        <param>
+          <type>struct <ref refid="structnet__ping__stream" kindref="compound">net_ping_stream</ref> *</type>
+          <declname>ping_stream</declname>
+        </param>
+        <briefdescription>
+<para>Stop ping process launched This function stops the ping process according to ping stream. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">ping_stream</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pointer to the ping stream to stop </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_ping.h" line="157" column="6" declfile="arcs-base/hal/chip/arcs/include/net/net_ping.h" declline="157" declcolumn="6"/>
+      </memberdef>
+      <memberdef kind="function" id="group__NET__PING_1ga94e85ff2bb225266147570e979e66c4e" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int net_ping_sigkill_handler</definition>
+        <argsstring>(rtos_task_handle ping_handle)</argsstring>
+        <name>net_ping_sigkill_handler</name>
+        <param>
+          <type>rtos_task_handle</type>
+          <declname>ping_handle</declname>
+        </param>
+        <briefdescription>
+<para>Ping sigkill handler. Closes connection and ping stream. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">ping_handle</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Ping task handle</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>NET_CLI_SUCCESS if successful, NET_CLI_ERROR otherwise </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_ping.h" line="169" column="5" declfile="arcs-base/hal/chip/arcs/include/net/net_ping.h" declline="169" declcolumn="5"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="define">
+      <memberdef kind="define" id="group__NET__PING_1gaf09b4029d8645259d69c221e24252b21" prot="public" static="no">
+        <name>NET_PING_MAX_STREAMS</name>
+        <initializer>3</initializer>
+        <briefdescription>
+<para>Maximum number of ping streams. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_ping.h" line="26" column="9" bodyfile="arcs-base/hal/chip/arcs/include/net/net_ping.h" bodystart="26" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="group__NET__PING_1ga00d2dbb4c49f7fd4562d1d9c50db2b46" prot="public" static="no">
+        <name>NET_PROF_PING</name>
+        <initializer>7</initializer>
+        <briefdescription>
+<para>Profile ID for ping command. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_ping.h" line="28" column="9" bodyfile="arcs-base/hal/chip/arcs/include/net/net_ping.h" bodystart="28" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>Ping task for fully hosted firmware. </para>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+  </compounddef>
+</doxygen>

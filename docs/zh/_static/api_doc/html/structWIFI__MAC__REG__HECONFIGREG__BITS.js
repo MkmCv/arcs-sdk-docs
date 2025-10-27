@@ -1,0 +1,19 @@
+var structWIFI__MAC__REG__HECONFIGREG__BITS =
+[
+    [ "ACCEPTALLTRIGGERFRAMES", "structWIFI__MAC__REG__HECONFIGREG__BITS.html#a65a16c54b4865b2bcfc70ec027dd1c42", null ],
+    [ "ACCEPTTRIGGERHWFRAMES", "structWIFI__MAC__REG__HECONFIGREG__BITS.html#a4f4a286f8e448cced14bd849518c64dc", null ],
+    [ "ACCEPTTRIGGERSWFRAMES", "structWIFI__MAC__REG__HECONFIGREG__BITS.html#af24f36c8640de099903bd83653675705", null ],
+    [ "DCMSUPPORT", "structWIFI__MAC__REG__HECONFIGREG__BITS.html#a8abdea2e77ace8ff5d1b18039d66f454", null ],
+    [ "DEFAULTPEDUR", "structWIFI__MAC__REG__HECONFIGREG__BITS.html#a35e9de063171a741e4f42245528ab2ea", null ],
+    [ "DISABLETBCS", "structWIFI__MAC__REG__HECONFIGREG__BITS.html#ab9463af36cae47ba04481d90a13cc4c3", null ],
+    [ "DISABLETBRESP", "structWIFI__MAC__REG__HECONFIGREG__BITS.html#a0e901ada9b276ab78afdc126457f4cdc", null ],
+    [ "DISABLETBRU26RESP", "structWIFI__MAC__REG__HECONFIGREG__BITS.html#a2dfe808083bb0b5e52272ba5cfeb05a6", null ],
+    [ "DISABLETBUPH", "structWIFI__MAC__REG__HECONFIGREG__BITS.html#ae6fea7cf2e984febdc579cd7eff9308d", null ],
+    [ "DOPPLERSUPPORT", "structWIFI__MAC__REG__HECONFIGREG__BITS.html#abb86c11745262602f823edd4f8c609df", null ],
+    [ "ENABLEOBSSPD", "structWIFI__MAC__REG__HECONFIGREG__BITS.html#a55e180f6ed64534cf0426673388c2486", null ],
+    [ "ENABLESRP", "structWIFI__MAC__REG__HECONFIGREG__BITS.html#a002d4cea05a9c17c4df03c5b4eb2db42", null ],
+    [ "RESV_11_15", "structWIFI__MAC__REG__HECONFIGREG__BITS.html#a17b0e85fba794527ff9a34d822eba65b", null ],
+    [ "RESV_18_19", "structWIFI__MAC__REG__HECONFIGREG__BITS.html#a4ab973b5af135a4921f3965c02d72566", null ],
+    [ "RESV_22_31", "structWIFI__MAC__REG__HECONFIGREG__BITS.html#ab9b08829f3ff0ee9cb2de8c831725511", null ],
+    [ "RESV_3_3", "structWIFI__MAC__REG__HECONFIGREG__BITS.html#aa89096b2dcfe7827aca79dc64e323cff", null ]
+];

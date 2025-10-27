@@ -1,0 +1,5 @@
+var structWIFI__MDMCFG__REG__MDMBRFCNTL__BITS =
+[
+    [ "RESV_8_31", "structWIFI__MDMCFG__REG__MDMBRFCNTL__BITS.html#a0e6ac39a6a36b301824641010f8948c1", null ],
+    [ "TXENDDEL", "structWIFI__MDMCFG__REG__MDMBRFCNTL__BITS.html#a338f267ccc27261d293ed41fa4bf8665", null ]
+];

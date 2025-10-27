@@ -1,0 +1,5 @@
+var unionWIFI__RIU__REG__RWNXMACSTATICCONFIG =
+[
+    [ "all", "unionWIFI__RIU__REG__RWNXMACSTATICCONFIG.html#a71837e91af93990630bc960c655538dd", null ],
+    [ "bit", "unionWIFI__RIU__REG__RWNXMACSTATICCONFIG.html#a804c1a238b601d93d30fca7eaf0077dc", null ]
+];

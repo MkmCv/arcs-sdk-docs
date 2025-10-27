@@ -1,0 +1,5 @@
+var unionWIFI__MAC__REG__SRGBSSCOLORBITMAPHIGHREG =
+[
+    [ "all", "unionWIFI__MAC__REG__SRGBSSCOLORBITMAPHIGHREG.html#a2fe9f895cb36a33dfce856cc81d9c573", null ],
+    [ "bit", "unionWIFI__MAC__REG__SRGBSSCOLORBITMAPHIGHREG.html#a54cfb3e0b6c871f579a6623eda54961a", null ]
+];

@@ -1,0 +1,334 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="dlist_8h" kind="file" language="C++">
+    <compoundname>dlist.h</compoundname>
+    <includes local="no">stddef.h</includes>
+    <includes local="no">stdbool.h</includes>
+    <includedby refid="acomp__ipc_8c" local="yes">components/acomp/ipc/acomp_ipc.c</includedby>
+    <includedby refid="gcl__cb__list_8c" local="yes">components/acomp/utils/gcl_cb_list/gcl_cb_list.c</includedby>
+    <incdepgraph>
+      <node id="1">
+        <label>components/acomp/utils/dlist.h</label>
+        <link refid="dlist_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="3">
+        <label>stdbool.h</label>
+      </node>
+      <node id="2">
+        <label>stddef.h</label>
+      </node>
+    </incdepgraph>
+    <invincdepgraph>
+      <node id="2">
+        <label>components/acomp/ipc/acomp_ipc.c</label>
+        <link refid="acomp__ipc_8c"/>
+      </node>
+      <node id="1">
+        <label>components/acomp/utils/dlist.h</label>
+        <link refid="dlist_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="3">
+        <label>components/acomp/utils/gcl_cb_list/gcl_cb_list.c</label>
+        <link refid="gcl__cb__list_8c"/>
+      </node>
+    </invincdepgraph>
+    <sectiondef kind="define">
+      <member refid="group__doubly-linked-list__apis_1ga818b9cca761fe7bc18e4e417da772976" kind="define"><name>CONTAINER_OF</name></member>
+      <member refid="group__doubly-linked-list__apis_1ga3c7c6a69f690fc8d2abf0e385280a532" kind="define"><name>ARRAY_SIZE</name></member>
+      <member refid="group__doubly-linked-list__apis_1ga3788b5bbd11acc885e7378800a8cf974" kind="define"><name>SYS_DLIST_FOR_EACH_NODE</name></member>
+      <member refid="group__doubly-linked-list__apis_1ga2bda6ba927f32e1d0b71ad63781b9909" kind="define"><name>SYS_DLIST_ITERATE_FROM_NODE</name></member>
+      <member refid="group__doubly-linked-list__apis_1ga21c5c7dc311eaba99f00fb2eeca736d9" kind="define"><name>SYS_DLIST_FOR_EACH_NODE_SAFE</name></member>
+      <member refid="group__doubly-linked-list__apis_1ga33a8bf65e8095e3b4dcee0b005b79170" kind="define"><name>SYS_DLIST_CONTAINER</name></member>
+      <member refid="group__doubly-linked-list__apis_1ga6dc66f3e84d3b79fef461d30b56a0f7c" kind="define"><name>SYS_DLIST_PEEK_HEAD_CONTAINER</name></member>
+      <member refid="group__doubly-linked-list__apis_1gaffb72234c90286ecf382b93d4db50a19" kind="define"><name>SYS_DLIST_PEEK_NEXT_CONTAINER</name></member>
+      <member refid="group__doubly-linked-list__apis_1gaf9eeb36eef731248c2f57c603feb1b20" kind="define"><name>SYS_DLIST_FOR_EACH_CONTAINER</name></member>
+      <member refid="group__doubly-linked-list__apis_1gaf07e09986c950b0dd1a0c89d4348f858" kind="define"><name>SYS_DLIST_FOR_EACH_CONTAINER_SAFE</name></member>
+      <member refid="group__doubly-linked-list__apis_1ga3681d4600f9cbd9237ea9ce6f67e508d" kind="define"><name>SYS_DLIST_STATIC_INIT</name></member>
+    </sectiondef>
+    <sectiondef kind="typedef">
+      <member refid="group__doubly-linked-list__apis_1gaa03f9557215b486fee1039dd4c07e683" kind="typedef"><name>sys_dlist_t</name></member>
+      <member refid="group__doubly-linked-list__apis_1ga57fdb936802a617d16c00ab08cd2ad98" kind="typedef"><name>sys_dnode_t</name></member>
+    </sectiondef>
+    <sectiondef kind="func">
+      <member refid="group__doubly-linked-list__apis_1gaf05dbc7d7250990b971796300aaf6c53" kind="function"><name>sys_dlist_init</name></member>
+      <member refid="group__doubly-linked-list__apis_1gadf15b39af330221921d24505280e7a32" kind="function"><name>sys_dnode_init</name></member>
+      <member refid="group__doubly-linked-list__apis_1gac725da0c7e65c126a96a9405af84ca41" kind="function"><name>sys_dnode_is_linked</name></member>
+      <member refid="group__doubly-linked-list__apis_1ga78a2c3d2272ee91578eafbfba3840af4" kind="function"><name>sys_dlist_is_head</name></member>
+      <member refid="group__doubly-linked-list__apis_1ga38b8cad6cd6535c8ddc65d623fa967db" kind="function"><name>sys_dlist_is_tail</name></member>
+      <member refid="group__doubly-linked-list__apis_1gaaa314b62d8d271071d5603075a961766" kind="function"><name>sys_dlist_is_empty</name></member>
+      <member refid="group__doubly-linked-list__apis_1ga05b1ed491829b98de0200eca523b7829" kind="function"><name>sys_dlist_has_multiple_nodes</name></member>
+      <member refid="group__doubly-linked-list__apis_1ga6fc11e4682311b6b368d849e1e421183" kind="function"><name>sys_dlist_peek_head</name></member>
+      <member refid="group__doubly-linked-list__apis_1ga7196173f9d59400b52163c2850a22fee" kind="function"><name>sys_dlist_peek_head_not_empty</name></member>
+      <member refid="group__doubly-linked-list__apis_1ga84863ceb4ef678a9d3500d0e876e6afb" kind="function"><name>sys_dlist_peek_next_no_check</name></member>
+      <member refid="group__doubly-linked-list__apis_1ga76366019520dc4c2ce2735cf747c1a22" kind="function"><name>sys_dlist_peek_next</name></member>
+      <member refid="group__doubly-linked-list__apis_1ga806259b974b7ea6e42feaeab3987f140" kind="function"><name>sys_dlist_peek_prev_no_check</name></member>
+      <member refid="group__doubly-linked-list__apis_1ga23b9f6a10a14c08ccf1fbb7d8518fc43" kind="function"><name>sys_dlist_peek_prev</name></member>
+      <member refid="group__doubly-linked-list__apis_1gac84d0d3aade5677f7840f51f3c65c095" kind="function"><name>sys_dlist_peek_tail</name></member>
+      <member refid="group__doubly-linked-list__apis_1ga119cb342faf37cd4e97e6361c7ecabe3" kind="function"><name>sys_dlist_append</name></member>
+      <member refid="group__doubly-linked-list__apis_1ga6f21ba50e0de93f54bfefeaabe0c767f" kind="function"><name>sys_dlist_prepend</name></member>
+      <member refid="group__doubly-linked-list__apis_1ga94987670c6afd5eabeb9957bb065a071" kind="function"><name>sys_dlist_insert</name></member>
+      <member refid="group__doubly-linked-list__apis_1ga667cee0bdd59d8ca3fc82a5bca2bcd48" kind="function"><name>sys_dlist_insert_at</name></member>
+      <member refid="group__doubly-linked-list__apis_1ga06f88befada25820fba01d2019970e4e" kind="function"><name>sys_dlist_remove</name></member>
+      <member refid="group__doubly-linked-list__apis_1ga3032394541494771f980e7642ecbc287" kind="function"><name>sys_dlist_get</name></member>
+      <member refid="group__doubly-linked-list__apis_1ga9418e906cc333b6a57b092487592c563" kind="function"><name>sys_dlist_len</name></member>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="comment">/*</highlight></codeline>
+<codeline lineno="2"><highlight class="comment"><sp/>*<sp/>Copyright<sp/>(c)<sp/>2013-2015<sp/>Wind<sp/>River<sp/>Systems,<sp/>Inc.</highlight></codeline>
+<codeline lineno="3"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="4"><highlight class="comment"><sp/>*<sp/>SPDX-License-Identifier:<sp/>Apache-2.0</highlight></codeline>
+<codeline lineno="5"><highlight class="comment"><sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="6"><highlight class="normal"></highlight></codeline>
+<codeline lineno="25"><highlight class="normal"></highlight><highlight class="preprocessor">#ifndef<sp/>_DLIST_H_</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="26"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>_DLIST_H_</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="27"><highlight class="normal"></highlight></codeline>
+<codeline lineno="28"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;stddef.h&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="29"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;stdbool.h&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="30"><highlight class="normal"></highlight></codeline>
+<codeline lineno="31"><highlight class="normal"></highlight><highlight class="preprocessor">#ifdef<sp/>__cplusplus</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="32"><highlight class="normal"></highlight><highlight class="keyword">extern</highlight><highlight class="normal"><sp/></highlight><highlight class="stringliteral">&quot;C&quot;</highlight><highlight class="normal"><sp/>{</highlight></codeline>
+<codeline lineno="33"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="34"><highlight class="normal"></highlight><highlight class="preprocessor">#ifndef<sp/>CONTAINER_OF</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="35" refid="group__doubly-linked-list__apis_1ga818b9cca761fe7bc18e4e417da772976" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CONTAINER_OF(ptr,<sp/>type,<sp/>member)<sp/>\</highlight></codeline>
+<codeline lineno="36"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>((type<sp/>*)((char<sp/>*)(ptr)<sp/>-<sp/>offsetof(type,<sp/>member)))</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="37"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="38"><highlight class="normal"></highlight></codeline>
+<codeline lineno="39"><highlight class="normal"></highlight><highlight class="preprocessor">#ifndef<sp/>ARRAY_SIZE</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="40" refid="group__doubly-linked-list__apis_1ga3c7c6a69f690fc8d2abf0e385280a532" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>ARRAY_SIZE(arr)<sp/>(sizeof(arr)<sp/>/<sp/>sizeof((arr)[0]))</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="41"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="42"><highlight class="normal"></highlight></codeline>
+<codeline lineno="43"><highlight class="normal"></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal">_dnode<sp/>{</highlight></codeline>
+<codeline lineno="44"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">union<sp/></highlight><highlight class="normal">{</highlight></codeline>
+<codeline lineno="45"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal">_dnode<sp/>*head;<sp/></highlight><highlight class="comment">/*<sp/>ptr<sp/>to<sp/>head<sp/>of<sp/>list<sp/>(sys_dlist_t)<sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="46"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal">_dnode<sp/>*next;<sp/></highlight><highlight class="comment">/*<sp/>ptr<sp/>to<sp/>next<sp/>node<sp/><sp/><sp/><sp/>(sys_dnode_t)<sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="47"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>};</highlight></codeline>
+<codeline lineno="48"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">union<sp/></highlight><highlight class="normal">{</highlight></codeline>
+<codeline lineno="49"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal">_dnode<sp/>*tail;<sp/></highlight><highlight class="comment">/*<sp/>ptr<sp/>to<sp/>tail<sp/>of<sp/>list<sp/>(sys_dlist_t)<sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="50"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal">_dnode<sp/>*prev;<sp/></highlight><highlight class="comment">/*<sp/>ptr<sp/>to<sp/>previous<sp/>node<sp/>(sys_dnode_t)<sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="51"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>};</highlight></codeline>
+<codeline lineno="52"><highlight class="normal">};</highlight></codeline>
+<codeline lineno="53"><highlight class="normal"></highlight></codeline>
+<codeline lineno="57" refid="group__doubly-linked-list__apis_1gaa03f9557215b486fee1039dd4c07e683" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal">_dnode<sp/><ref refid="group__doubly-linked-list__apis_1gaa03f9557215b486fee1039dd4c07e683" kindref="member">sys_dlist_t</ref>;</highlight></codeline>
+<codeline lineno="61" refid="group__doubly-linked-list__apis_1ga57fdb936802a617d16c00ab08cd2ad98" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal">_dnode<sp/><ref refid="group__doubly-linked-list__apis_1ga57fdb936802a617d16c00ab08cd2ad98" kindref="member">sys_dnode_t</ref>;</highlight></codeline>
+<codeline lineno="62"><highlight class="normal"></highlight></codeline>
+<codeline lineno="63"><highlight class="normal"></highlight></codeline>
+<codeline lineno="79" refid="group__doubly-linked-list__apis_1ga3788b5bbd11acc885e7378800a8cf974" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SYS_DLIST_FOR_EACH_NODE(__dl,<sp/>__dn)<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>\</highlight></codeline>
+<codeline lineno="80"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>for<sp/>(__dn<sp/>=<sp/>sys_dlist_peek_head(__dl);<sp/>__dn<sp/>!=<sp/>NULL;<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>\</highlight></codeline>
+<codeline lineno="81"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>__dn<sp/>=<sp/>sys_dlist_peek_next(__dl,<sp/>__dn))</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="82"><highlight class="normal"></highlight></codeline>
+<codeline lineno="103" refid="group__doubly-linked-list__apis_1ga2bda6ba927f32e1d0b71ad63781b9909" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SYS_DLIST_ITERATE_FROM_NODE(__dl,<sp/>__dn)<sp/>\</highlight></codeline>
+<codeline lineno="104"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>for<sp/>(__dn<sp/>=<sp/>__dn<sp/>?<sp/>sys_dlist_peek_next_no_check(__dl,<sp/>__dn)<sp/>\</highlight></codeline>
+<codeline lineno="105"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>:<sp/>sys_dlist_peek_head(__dl);<sp/>\</highlight></codeline>
+<codeline lineno="106"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>__dn<sp/>!=<sp/>NULL;<sp/>\</highlight></codeline>
+<codeline lineno="107"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>__dn<sp/>=<sp/>sys_dlist_peek_next(__dl,<sp/>__dn))</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="108"><highlight class="normal"></highlight></codeline>
+<codeline lineno="125" refid="group__doubly-linked-list__apis_1ga21c5c7dc311eaba99f00fb2eeca736d9" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SYS_DLIST_FOR_EACH_NODE_SAFE(__dl,<sp/>__dn,<sp/>__dns)<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>\</highlight></codeline>
+<codeline lineno="126"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>for<sp/>((__dn)<sp/>=<sp/>sys_dlist_peek_head(__dl),<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>\</highlight></codeline>
+<codeline lineno="127"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(__dns)<sp/>=<sp/>sys_dlist_peek_next((__dl),<sp/>(__dn));<sp/><sp/><sp/><sp/><sp/>\</highlight></codeline>
+<codeline lineno="128"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(__dn)<sp/>!=<sp/>NULL;<sp/>(__dn)<sp/>=<sp/>(__dns),<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>\</highlight></codeline>
+<codeline lineno="129"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(__dns)<sp/>=<sp/>sys_dlist_peek_next(__dl,<sp/>__dn))</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="130"><highlight class="normal"></highlight></codeline>
+<codeline lineno="139" refid="group__doubly-linked-list__apis_1ga33a8bf65e8095e3b4dcee0b005b79170" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SYS_DLIST_CONTAINER(__dn,<sp/>__cn,<sp/>__n)<sp/>\</highlight></codeline>
+<codeline lineno="140"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(((__dn)<sp/>!=<sp/>NULL)<sp/>?<sp/>CONTAINER_OF(__dn,<sp/>__typeof__(*(__cn)),<sp/>__n)<sp/>:<sp/>NULL)</highlight></codeline>
+<codeline lineno="148" refid="group__doubly-linked-list__apis_1ga6dc66f3e84d3b79fef461d30b56a0f7c" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SYS_DLIST_PEEK_HEAD_CONTAINER(__dl,<sp/>__cn,<sp/>__n)<sp/>\</highlight></codeline>
+<codeline lineno="149"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>SYS_DLIST_CONTAINER(sys_dlist_peek_head(__dl),<sp/>__cn,<sp/>__n)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="150"><highlight class="normal"></highlight></codeline>
+<codeline lineno="158" refid="group__doubly-linked-list__apis_1gaffb72234c90286ecf382b93d4db50a19" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SYS_DLIST_PEEK_NEXT_CONTAINER(__dl,<sp/>__cn,<sp/>__n)<sp/>\</highlight></codeline>
+<codeline lineno="159"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(((__cn)<sp/>!=<sp/>NULL)<sp/>?<sp/>\</highlight></codeline>
+<codeline lineno="160"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>SYS_DLIST_CONTAINER(sys_dlist_peek_next((__dl),<sp/>&amp;((__cn)-&gt;__n)),<sp/><sp/><sp/><sp/><sp/><sp/><sp/>\</highlight></codeline>
+<codeline lineno="161"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>__cn,<sp/>__n)<sp/>:<sp/>NULL)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="162"><highlight class="normal"></highlight></codeline>
+<codeline lineno="177" refid="group__doubly-linked-list__apis_1gaf9eeb36eef731248c2f57c603feb1b20" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SYS_DLIST_FOR_EACH_CONTAINER(__dl,<sp/>__cn,<sp/>__n)<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>\</highlight></codeline>
+<codeline lineno="178"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>for<sp/>((__cn)<sp/>=<sp/>SYS_DLIST_PEEK_HEAD_CONTAINER(__dl,<sp/>__cn,<sp/>__n);<sp/><sp/><sp/><sp/><sp/>\</highlight></codeline>
+<codeline lineno="179"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(__cn)<sp/>!=<sp/>NULL;<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>\</highlight></codeline>
+<codeline lineno="180"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(__cn)<sp/>=<sp/>SYS_DLIST_PEEK_NEXT_CONTAINER(__dl,<sp/>__cn,<sp/>__n))</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="181"><highlight class="normal"></highlight></codeline>
+<codeline lineno="197" refid="group__doubly-linked-list__apis_1gaf07e09986c950b0dd1a0c89d4348f858" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SYS_DLIST_FOR_EACH_CONTAINER_SAFE(__dl,<sp/>__cn,<sp/>__cns,<sp/>__n)<sp/><sp/><sp/><sp/><sp/><sp/><sp/>\</highlight></codeline>
+<codeline lineno="198"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>for<sp/>((__cn)<sp/>=<sp/>SYS_DLIST_PEEK_HEAD_CONTAINER(__dl,<sp/>__cn,<sp/>__n),<sp/><sp/><sp/>\</highlight></codeline>
+<codeline lineno="199"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(__cns)<sp/>=<sp/>SYS_DLIST_PEEK_NEXT_CONTAINER(__dl,<sp/>__cn,<sp/>__n);<sp/><sp/><sp/><sp/>\</highlight></codeline>
+<codeline lineno="200"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(__cn)<sp/>!=<sp/>NULL;<sp/>(__cn)<sp/>=<sp/>(__cns),<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>\</highlight></codeline>
+<codeline lineno="201"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(__cns)<sp/>=<sp/>SYS_DLIST_PEEK_NEXT_CONTAINER(__dl,<sp/>__cn,<sp/>__n))</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="202"><highlight class="normal"></highlight></codeline>
+<codeline lineno="209" refid="group__doubly-linked-list__apis_1gaf05dbc7d7250990b971796300aaf6c53" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">inline</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="group__doubly-linked-list__apis_1gaf05dbc7d7250990b971796300aaf6c53" kindref="member">sys_dlist_init</ref>(<ref refid="group__doubly-linked-list__apis_1gaa03f9557215b486fee1039dd4c07e683" kindref="member">sys_dlist_t</ref><sp/>*list)</highlight></codeline>
+<codeline lineno="210"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="211"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>list-&gt;head<sp/>=<sp/>(<ref refid="group__doubly-linked-list__apis_1ga57fdb936802a617d16c00ab08cd2ad98" kindref="member">sys_dnode_t</ref><sp/>*)list;</highlight></codeline>
+<codeline lineno="212"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>list-&gt;tail<sp/>=<sp/>(<ref refid="group__doubly-linked-list__apis_1ga57fdb936802a617d16c00ab08cd2ad98" kindref="member">sys_dnode_t</ref><sp/>*)list;</highlight></codeline>
+<codeline lineno="213"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="214"><highlight class="normal"></highlight></codeline>
+<codeline lineno="218" refid="group__doubly-linked-list__apis_1ga3681d4600f9cbd9237ea9ce6f67e508d" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SYS_DLIST_STATIC_INIT(ptr_to_list)<sp/>{<sp/>{(ptr_to_list)},<sp/>{(ptr_to_list)}<sp/>}</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="219"><highlight class="normal"></highlight></codeline>
+<codeline lineno="226" refid="group__doubly-linked-list__apis_1gadf15b39af330221921d24505280e7a32" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">inline</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="group__doubly-linked-list__apis_1gadf15b39af330221921d24505280e7a32" kindref="member">sys_dnode_init</ref>(<ref refid="group__doubly-linked-list__apis_1ga57fdb936802a617d16c00ab08cd2ad98" kindref="member">sys_dnode_t</ref><sp/>*node)</highlight></codeline>
+<codeline lineno="227"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="228"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>node-&gt;next<sp/>=<sp/><ref refid="ic__message_8c_1a070d2ce7b6bb7e5c05602aa8c308d0c4" kindref="member">NULL</ref>;</highlight></codeline>
+<codeline lineno="229"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>node-&gt;prev<sp/>=<sp/><ref refid="ic__message_8c_1a070d2ce7b6bb7e5c05602aa8c308d0c4" kindref="member">NULL</ref>;</highlight></codeline>
+<codeline lineno="230"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="231"><highlight class="normal"></highlight></codeline>
+<codeline lineno="240" refid="group__doubly-linked-list__apis_1gac725da0c7e65c126a96a9405af84ca41" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">inline</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="group__doubly-linked-list__apis_1gac725da0c7e65c126a96a9405af84ca41" kindref="member">sys_dnode_is_linked</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/><ref refid="group__doubly-linked-list__apis_1ga57fdb936802a617d16c00ab08cd2ad98" kindref="member">sys_dnode_t</ref><sp/>*node)</highlight></codeline>
+<codeline lineno="241"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="242"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>node-&gt;next<sp/>!=<sp/><ref refid="ic__message_8c_1a070d2ce7b6bb7e5c05602aa8c308d0c4" kindref="member">NULL</ref>;</highlight></codeline>
+<codeline lineno="243"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="244"><highlight class="normal"></highlight></codeline>
+<codeline lineno="254" refid="group__doubly-linked-list__apis_1ga78a2c3d2272ee91578eafbfba3840af4" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">inline</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="group__doubly-linked-list__apis_1ga78a2c3d2272ee91578eafbfba3840af4" kindref="member">sys_dlist_is_head</ref>(<ref refid="group__doubly-linked-list__apis_1gaa03f9557215b486fee1039dd4c07e683" kindref="member">sys_dlist_t</ref><sp/>*list,<sp/><ref refid="group__doubly-linked-list__apis_1ga57fdb936802a617d16c00ab08cd2ad98" kindref="member">sys_dnode_t</ref><sp/>*node)</highlight></codeline>
+<codeline lineno="255"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="256"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>list-&gt;head<sp/>==<sp/>node;</highlight></codeline>
+<codeline lineno="257"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="258"><highlight class="normal"></highlight></codeline>
+<codeline lineno="268" refid="group__doubly-linked-list__apis_1ga38b8cad6cd6535c8ddc65d623fa967db" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">inline</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="group__doubly-linked-list__apis_1ga38b8cad6cd6535c8ddc65d623fa967db" kindref="member">sys_dlist_is_tail</ref>(<ref refid="group__doubly-linked-list__apis_1gaa03f9557215b486fee1039dd4c07e683" kindref="member">sys_dlist_t</ref><sp/>*list,<sp/><ref refid="group__doubly-linked-list__apis_1ga57fdb936802a617d16c00ab08cd2ad98" kindref="member">sys_dnode_t</ref><sp/>*node)</highlight></codeline>
+<codeline lineno="269"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="270"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>list-&gt;tail<sp/>==<sp/>node;</highlight></codeline>
+<codeline lineno="271"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="272"><highlight class="normal"></highlight></codeline>
+<codeline lineno="281" refid="group__doubly-linked-list__apis_1gaaa314b62d8d271071d5603075a961766" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">inline</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="group__doubly-linked-list__apis_1gaaa314b62d8d271071d5603075a961766" kindref="member">sys_dlist_is_empty</ref>(<ref refid="group__doubly-linked-list__apis_1gaa03f9557215b486fee1039dd4c07e683" kindref="member">sys_dlist_t</ref><sp/>*list)</highlight></codeline>
+<codeline lineno="282"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="283"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>list-&gt;head<sp/>==<sp/>list;</highlight></codeline>
+<codeline lineno="284"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="285"><highlight class="normal"></highlight></codeline>
+<codeline lineno="296" refid="group__doubly-linked-list__apis_1ga05b1ed491829b98de0200eca523b7829" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">inline</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="group__doubly-linked-list__apis_1ga05b1ed491829b98de0200eca523b7829" kindref="member">sys_dlist_has_multiple_nodes</ref>(<ref refid="group__doubly-linked-list__apis_1gaa03f9557215b486fee1039dd4c07e683" kindref="member">sys_dlist_t</ref><sp/>*list)</highlight></codeline>
+<codeline lineno="297"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="298"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>list-&gt;head<sp/>!=<sp/>list-&gt;tail;</highlight></codeline>
+<codeline lineno="299"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="300"><highlight class="normal"></highlight></codeline>
+<codeline lineno="309" refid="group__doubly-linked-list__apis_1ga6fc11e4682311b6b368d849e1e421183" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">inline</highlight><highlight class="normal"><sp/><ref refid="group__doubly-linked-list__apis_1ga57fdb936802a617d16c00ab08cd2ad98" kindref="member">sys_dnode_t</ref><sp/>*<ref refid="group__doubly-linked-list__apis_1ga6fc11e4682311b6b368d849e1e421183" kindref="member">sys_dlist_peek_head</ref>(<ref refid="group__doubly-linked-list__apis_1gaa03f9557215b486fee1039dd4c07e683" kindref="member">sys_dlist_t</ref><sp/>*list)</highlight></codeline>
+<codeline lineno="310"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="311"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="group__doubly-linked-list__apis_1gaaa314b62d8d271071d5603075a961766" kindref="member">sys_dlist_is_empty</ref>(list)<sp/>?<sp/><ref refid="ic__message_8c_1a070d2ce7b6bb7e5c05602aa8c308d0c4" kindref="member">NULL</ref><sp/>:<sp/>list-&gt;head;</highlight></codeline>
+<codeline lineno="312"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="313"><highlight class="normal"></highlight></codeline>
+<codeline lineno="324" refid="group__doubly-linked-list__apis_1ga7196173f9d59400b52163c2850a22fee" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">inline</highlight><highlight class="normal"><sp/><ref refid="group__doubly-linked-list__apis_1ga57fdb936802a617d16c00ab08cd2ad98" kindref="member">sys_dnode_t</ref><sp/>*<ref refid="group__doubly-linked-list__apis_1ga7196173f9d59400b52163c2850a22fee" kindref="member">sys_dlist_peek_head_not_empty</ref>(<ref refid="group__doubly-linked-list__apis_1gaa03f9557215b486fee1039dd4c07e683" kindref="member">sys_dlist_t</ref><sp/>*list)</highlight></codeline>
+<codeline lineno="325"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="326"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>list-&gt;head;</highlight></codeline>
+<codeline lineno="327"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="328"><highlight class="normal"></highlight></codeline>
+<codeline lineno="340" refid="group__doubly-linked-list__apis_1ga84863ceb4ef678a9d3500d0e876e6afb" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">inline</highlight><highlight class="normal"><sp/><ref refid="group__doubly-linked-list__apis_1ga57fdb936802a617d16c00ab08cd2ad98" kindref="member">sys_dnode_t</ref><sp/>*<ref refid="group__doubly-linked-list__apis_1ga84863ceb4ef678a9d3500d0e876e6afb" kindref="member">sys_dlist_peek_next_no_check</ref>(<ref refid="group__doubly-linked-list__apis_1gaa03f9557215b486fee1039dd4c07e683" kindref="member">sys_dlist_t</ref><sp/>*list,</highlight></codeline>
+<codeline lineno="341"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="group__doubly-linked-list__apis_1ga57fdb936802a617d16c00ab08cd2ad98" kindref="member">sys_dnode_t</ref><sp/>*node)</highlight></codeline>
+<codeline lineno="342"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="343"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>(node<sp/>==<sp/>list-&gt;tail)<sp/>?<sp/><ref refid="ic__message_8c_1a070d2ce7b6bb7e5c05602aa8c308d0c4" kindref="member">NULL</ref><sp/>:<sp/>node-&gt;next;</highlight></codeline>
+<codeline lineno="344"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="345"><highlight class="normal"></highlight></codeline>
+<codeline lineno="356" refid="group__doubly-linked-list__apis_1ga76366019520dc4c2ce2735cf747c1a22" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">inline</highlight><highlight class="normal"><sp/><ref refid="group__doubly-linked-list__apis_1ga57fdb936802a617d16c00ab08cd2ad98" kindref="member">sys_dnode_t</ref><sp/>*<ref refid="group__doubly-linked-list__apis_1ga76366019520dc4c2ce2735cf747c1a22" kindref="member">sys_dlist_peek_next</ref>(<ref refid="group__doubly-linked-list__apis_1gaa03f9557215b486fee1039dd4c07e683" kindref="member">sys_dlist_t</ref><sp/>*list,</highlight></codeline>
+<codeline lineno="357"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="group__doubly-linked-list__apis_1ga57fdb936802a617d16c00ab08cd2ad98" kindref="member">sys_dnode_t</ref><sp/>*node)</highlight></codeline>
+<codeline lineno="358"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="359"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>(node<sp/>!=<sp/><ref refid="ic__message_8c_1a070d2ce7b6bb7e5c05602aa8c308d0c4" kindref="member">NULL</ref>)<sp/>?<sp/><ref refid="group__doubly-linked-list__apis_1ga84863ceb4ef678a9d3500d0e876e6afb" kindref="member">sys_dlist_peek_next_no_check</ref>(list,<sp/>node)<sp/>:<sp/><ref refid="ic__message_8c_1a070d2ce7b6bb7e5c05602aa8c308d0c4" kindref="member">NULL</ref>;</highlight></codeline>
+<codeline lineno="360"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="361"><highlight class="normal"></highlight></codeline>
+<codeline lineno="374" refid="group__doubly-linked-list__apis_1ga806259b974b7ea6e42feaeab3987f140" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">inline</highlight><highlight class="normal"><sp/><ref refid="group__doubly-linked-list__apis_1ga57fdb936802a617d16c00ab08cd2ad98" kindref="member">sys_dnode_t</ref><sp/>*<ref refid="group__doubly-linked-list__apis_1ga806259b974b7ea6e42feaeab3987f140" kindref="member">sys_dlist_peek_prev_no_check</ref>(<ref refid="group__doubly-linked-list__apis_1gaa03f9557215b486fee1039dd4c07e683" kindref="member">sys_dlist_t</ref><sp/>*list,</highlight></codeline>
+<codeline lineno="375"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="group__doubly-linked-list__apis_1ga57fdb936802a617d16c00ab08cd2ad98" kindref="member">sys_dnode_t</ref><sp/>*node)</highlight></codeline>
+<codeline lineno="376"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="377"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>(node<sp/>==<sp/>list-&gt;head)<sp/>?<sp/><ref refid="ic__message_8c_1a070d2ce7b6bb7e5c05602aa8c308d0c4" kindref="member">NULL</ref><sp/>:<sp/>node-&gt;prev;</highlight></codeline>
+<codeline lineno="378"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="379"><highlight class="normal"></highlight></codeline>
+<codeline lineno="391" refid="group__doubly-linked-list__apis_1ga23b9f6a10a14c08ccf1fbb7d8518fc43" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">inline</highlight><highlight class="normal"><sp/><ref refid="group__doubly-linked-list__apis_1ga57fdb936802a617d16c00ab08cd2ad98" kindref="member">sys_dnode_t</ref><sp/>*<ref refid="group__doubly-linked-list__apis_1ga23b9f6a10a14c08ccf1fbb7d8518fc43" kindref="member">sys_dlist_peek_prev</ref>(<ref refid="group__doubly-linked-list__apis_1gaa03f9557215b486fee1039dd4c07e683" kindref="member">sys_dlist_t</ref><sp/>*list,</highlight></codeline>
+<codeline lineno="392"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="group__doubly-linked-list__apis_1ga57fdb936802a617d16c00ab08cd2ad98" kindref="member">sys_dnode_t</ref><sp/>*node)</highlight></codeline>
+<codeline lineno="393"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="394"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>(node<sp/>!=<sp/><ref refid="ic__message_8c_1a070d2ce7b6bb7e5c05602aa8c308d0c4" kindref="member">NULL</ref>)<sp/>?<sp/><ref refid="group__doubly-linked-list__apis_1ga806259b974b7ea6e42feaeab3987f140" kindref="member">sys_dlist_peek_prev_no_check</ref>(list,<sp/>node)<sp/>:<sp/><ref refid="ic__message_8c_1a070d2ce7b6bb7e5c05602aa8c308d0c4" kindref="member">NULL</ref>;</highlight></codeline>
+<codeline lineno="395"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="396"><highlight class="normal"></highlight></codeline>
+<codeline lineno="405" refid="group__doubly-linked-list__apis_1gac84d0d3aade5677f7840f51f3c65c095" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">inline</highlight><highlight class="normal"><sp/><ref refid="group__doubly-linked-list__apis_1ga57fdb936802a617d16c00ab08cd2ad98" kindref="member">sys_dnode_t</ref><sp/>*<ref refid="group__doubly-linked-list__apis_1gac84d0d3aade5677f7840f51f3c65c095" kindref="member">sys_dlist_peek_tail</ref>(<ref refid="group__doubly-linked-list__apis_1gaa03f9557215b486fee1039dd4c07e683" kindref="member">sys_dlist_t</ref><sp/>*list)</highlight></codeline>
+<codeline lineno="406"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="407"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="group__doubly-linked-list__apis_1gaaa314b62d8d271071d5603075a961766" kindref="member">sys_dlist_is_empty</ref>(list)<sp/>?<sp/><ref refid="ic__message_8c_1a070d2ce7b6bb7e5c05602aa8c308d0c4" kindref="member">NULL</ref><sp/>:<sp/>list-&gt;tail;</highlight></codeline>
+<codeline lineno="408"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="409"><highlight class="normal"></highlight></codeline>
+<codeline lineno="419" refid="group__doubly-linked-list__apis_1ga119cb342faf37cd4e97e6361c7ecabe3" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">inline</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="group__doubly-linked-list__apis_1ga119cb342faf37cd4e97e6361c7ecabe3" kindref="member">sys_dlist_append</ref>(<ref refid="group__doubly-linked-list__apis_1gaa03f9557215b486fee1039dd4c07e683" kindref="member">sys_dlist_t</ref><sp/>*list,<sp/><ref refid="group__doubly-linked-list__apis_1ga57fdb936802a617d16c00ab08cd2ad98" kindref="member">sys_dnode_t</ref><sp/>*node)</highlight></codeline>
+<codeline lineno="420"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="421"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="group__doubly-linked-list__apis_1ga57fdb936802a617d16c00ab08cd2ad98" kindref="member">sys_dnode_t</ref><sp/>*</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>tail<sp/>=<sp/>list-&gt;tail;</highlight></codeline>
+<codeline lineno="422"><highlight class="normal"></highlight></codeline>
+<codeline lineno="423"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>node-&gt;next<sp/>=<sp/>list;</highlight></codeline>
+<codeline lineno="424"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>node-&gt;prev<sp/>=<sp/>tail;</highlight></codeline>
+<codeline lineno="425"><highlight class="normal"></highlight></codeline>
+<codeline lineno="426"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>tail-&gt;next<sp/>=<sp/>node;</highlight></codeline>
+<codeline lineno="427"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>list-&gt;tail<sp/>=<sp/>node;</highlight></codeline>
+<codeline lineno="428"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="429"><highlight class="normal"></highlight></codeline>
+<codeline lineno="439" refid="group__doubly-linked-list__apis_1ga6f21ba50e0de93f54bfefeaabe0c767f" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">inline</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="group__doubly-linked-list__apis_1ga6f21ba50e0de93f54bfefeaabe0c767f" kindref="member">sys_dlist_prepend</ref>(<ref refid="group__doubly-linked-list__apis_1gaa03f9557215b486fee1039dd4c07e683" kindref="member">sys_dlist_t</ref><sp/>*list,<sp/><ref refid="group__doubly-linked-list__apis_1ga57fdb936802a617d16c00ab08cd2ad98" kindref="member">sys_dnode_t</ref><sp/>*node)</highlight></codeline>
+<codeline lineno="440"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="441"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="group__doubly-linked-list__apis_1ga57fdb936802a617d16c00ab08cd2ad98" kindref="member">sys_dnode_t</ref><sp/>*</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>head<sp/>=<sp/>list-&gt;head;</highlight></codeline>
+<codeline lineno="442"><highlight class="normal"></highlight></codeline>
+<codeline lineno="443"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>node-&gt;next<sp/>=<sp/>head;</highlight></codeline>
+<codeline lineno="444"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>node-&gt;prev<sp/>=<sp/>list;</highlight></codeline>
+<codeline lineno="445"><highlight class="normal"></highlight></codeline>
+<codeline lineno="446"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>head-&gt;prev<sp/>=<sp/>node;</highlight></codeline>
+<codeline lineno="447"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>list-&gt;head<sp/>=<sp/>node;</highlight></codeline>
+<codeline lineno="448"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="449"><highlight class="normal"></highlight></codeline>
+<codeline lineno="458" refid="group__doubly-linked-list__apis_1ga94987670c6afd5eabeb9957bb065a071" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">inline</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="group__doubly-linked-list__apis_1ga94987670c6afd5eabeb9957bb065a071" kindref="member">sys_dlist_insert</ref>(<ref refid="group__doubly-linked-list__apis_1ga57fdb936802a617d16c00ab08cd2ad98" kindref="member">sys_dnode_t</ref><sp/>*successor,<sp/><ref refid="group__doubly-linked-list__apis_1ga57fdb936802a617d16c00ab08cd2ad98" kindref="member">sys_dnode_t</ref><sp/>*node)</highlight></codeline>
+<codeline lineno="459"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="460"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="group__doubly-linked-list__apis_1ga57fdb936802a617d16c00ab08cd2ad98" kindref="member">sys_dnode_t</ref><sp/>*</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>prev<sp/>=<sp/>successor-&gt;prev;</highlight></codeline>
+<codeline lineno="461"><highlight class="normal"></highlight></codeline>
+<codeline lineno="462"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>node-&gt;prev<sp/>=<sp/>prev;</highlight></codeline>
+<codeline lineno="463"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>node-&gt;next<sp/>=<sp/>successor;</highlight></codeline>
+<codeline lineno="464"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>prev-&gt;next<sp/>=<sp/>node;</highlight></codeline>
+<codeline lineno="465"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>successor-&gt;prev<sp/>=<sp/>node;</highlight></codeline>
+<codeline lineno="466"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="467"><highlight class="normal"></highlight></codeline>
+<codeline lineno="483" refid="group__doubly-linked-list__apis_1ga667cee0bdd59d8ca3fc82a5bca2bcd48" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">inline</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="group__doubly-linked-list__apis_1ga667cee0bdd59d8ca3fc82a5bca2bcd48" kindref="member">sys_dlist_insert_at</ref>(<ref refid="group__doubly-linked-list__apis_1gaa03f9557215b486fee1039dd4c07e683" kindref="member">sys_dlist_t</ref><sp/>*list,<sp/><ref refid="group__doubly-linked-list__apis_1ga57fdb936802a617d16c00ab08cd2ad98" kindref="member">sys_dnode_t</ref><sp/>*node,</highlight></codeline>
+<codeline lineno="484"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>(*cond)(<ref refid="group__doubly-linked-list__apis_1ga57fdb936802a617d16c00ab08cd2ad98" kindref="member">sys_dnode_t</ref><sp/>*node,<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*data),<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*data)</highlight></codeline>
+<codeline lineno="485"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="486"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(<ref refid="group__doubly-linked-list__apis_1gaaa314b62d8d271071d5603075a961766" kindref="member">sys_dlist_is_empty</ref>(list))<sp/>{</highlight></codeline>
+<codeline lineno="487"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="group__doubly-linked-list__apis_1ga119cb342faf37cd4e97e6361c7ecabe3" kindref="member">sys_dlist_append</ref>(list,<sp/>node);</highlight></codeline>
+<codeline lineno="488"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}<sp/></highlight><highlight class="keywordflow">else</highlight><highlight class="normal"><sp/>{</highlight></codeline>
+<codeline lineno="489"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="group__doubly-linked-list__apis_1ga57fdb936802a617d16c00ab08cd2ad98" kindref="member">sys_dnode_t</ref><sp/>*pos<sp/>=<sp/><ref refid="group__doubly-linked-list__apis_1ga6fc11e4682311b6b368d849e1e421183" kindref="member">sys_dlist_peek_head</ref>(list);</highlight></codeline>
+<codeline lineno="490"><highlight class="normal"></highlight></codeline>
+<codeline lineno="491"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">while</highlight><highlight class="normal"><sp/>((pos<sp/>!=<sp/><ref refid="ic__message_8c_1a070d2ce7b6bb7e5c05602aa8c308d0c4" kindref="member">NULL</ref>)<sp/>&amp;&amp;<sp/>(cond(pos,<sp/>data)<sp/>==<sp/>0))<sp/>{</highlight></codeline>
+<codeline lineno="492"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>pos<sp/>=<sp/><ref refid="group__doubly-linked-list__apis_1ga76366019520dc4c2ce2735cf747c1a22" kindref="member">sys_dlist_peek_next</ref>(list,<sp/>pos);</highlight></codeline>
+<codeline lineno="493"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="494"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(pos<sp/>!=<sp/><ref refid="ic__message_8c_1a070d2ce7b6bb7e5c05602aa8c308d0c4" kindref="member">NULL</ref>)<sp/>{</highlight></codeline>
+<codeline lineno="495"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="group__doubly-linked-list__apis_1ga94987670c6afd5eabeb9957bb065a071" kindref="member">sys_dlist_insert</ref>(pos,<sp/>node);</highlight></codeline>
+<codeline lineno="496"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}<sp/></highlight><highlight class="keywordflow">else</highlight><highlight class="normal"><sp/>{</highlight></codeline>
+<codeline lineno="497"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="group__doubly-linked-list__apis_1ga119cb342faf37cd4e97e6361c7ecabe3" kindref="member">sys_dlist_append</ref>(list,<sp/>node);</highlight></codeline>
+<codeline lineno="498"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="499"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="500"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="501"><highlight class="normal"></highlight></codeline>
+<codeline lineno="511" refid="group__doubly-linked-list__apis_1ga06f88befada25820fba01d2019970e4e" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">inline</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="group__doubly-linked-list__apis_1ga06f88befada25820fba01d2019970e4e" kindref="member">sys_dlist_remove</ref>(<ref refid="group__doubly-linked-list__apis_1ga57fdb936802a617d16c00ab08cd2ad98" kindref="member">sys_dnode_t</ref><sp/>*node)</highlight></codeline>
+<codeline lineno="512"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="513"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="group__doubly-linked-list__apis_1ga57fdb936802a617d16c00ab08cd2ad98" kindref="member">sys_dnode_t</ref><sp/>*</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>prev<sp/>=<sp/>node-&gt;prev;</highlight></codeline>
+<codeline lineno="514"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="group__doubly-linked-list__apis_1ga57fdb936802a617d16c00ab08cd2ad98" kindref="member">sys_dnode_t</ref><sp/>*</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>next<sp/>=<sp/>node-&gt;next;</highlight></codeline>
+<codeline lineno="515"><highlight class="normal"></highlight></codeline>
+<codeline lineno="516"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>prev-&gt;next<sp/>=<sp/>next;</highlight></codeline>
+<codeline lineno="517"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>next-&gt;prev<sp/>=<sp/>prev;</highlight></codeline>
+<codeline lineno="518"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="group__doubly-linked-list__apis_1gadf15b39af330221921d24505280e7a32" kindref="member">sys_dnode_init</ref>(node);</highlight></codeline>
+<codeline lineno="519"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="520"><highlight class="normal"></highlight></codeline>
+<codeline lineno="531" refid="group__doubly-linked-list__apis_1ga3032394541494771f980e7642ecbc287" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">inline</highlight><highlight class="normal"><sp/><ref refid="group__doubly-linked-list__apis_1ga57fdb936802a617d16c00ab08cd2ad98" kindref="member">sys_dnode_t</ref><sp/>*<ref refid="group__doubly-linked-list__apis_1ga3032394541494771f980e7642ecbc287" kindref="member">sys_dlist_get</ref>(<ref refid="group__doubly-linked-list__apis_1gaa03f9557215b486fee1039dd4c07e683" kindref="member">sys_dlist_t</ref><sp/>*list)</highlight></codeline>
+<codeline lineno="532"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="533"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="group__doubly-linked-list__apis_1ga57fdb936802a617d16c00ab08cd2ad98" kindref="member">sys_dnode_t</ref><sp/>*node<sp/>=<sp/><ref refid="ic__message_8c_1a070d2ce7b6bb7e5c05602aa8c308d0c4" kindref="member">NULL</ref>;</highlight></codeline>
+<codeline lineno="534"><highlight class="normal"></highlight></codeline>
+<codeline lineno="535"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(!<ref refid="group__doubly-linked-list__apis_1gaaa314b62d8d271071d5603075a961766" kindref="member">sys_dlist_is_empty</ref>(list))<sp/>{</highlight></codeline>
+<codeline lineno="536"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>node<sp/>=<sp/>list-&gt;head;</highlight></codeline>
+<codeline lineno="537"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="group__doubly-linked-list__apis_1ga06f88befada25820fba01d2019970e4e" kindref="member">sys_dlist_remove</ref>(node);</highlight></codeline>
+<codeline lineno="538"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="539"><highlight class="normal"></highlight></codeline>
+<codeline lineno="540"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>node;</highlight></codeline>
+<codeline lineno="541"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="542"><highlight class="normal"></highlight></codeline>
+<codeline lineno="550" refid="group__doubly-linked-list__apis_1ga9418e906cc333b6a57b092487592c563" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">inline</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">size_t</highlight><highlight class="normal"><sp/><ref refid="group__doubly-linked-list__apis_1ga9418e906cc333b6a57b092487592c563" kindref="member">sys_dlist_len</ref>(<ref refid="group__doubly-linked-list__apis_1gaa03f9557215b486fee1039dd4c07e683" kindref="member">sys_dlist_t</ref><sp/>*list)</highlight></codeline>
+<codeline lineno="551"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="552"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">size_t</highlight><highlight class="normal"><sp/>len<sp/>=<sp/>0;</highlight></codeline>
+<codeline lineno="553"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="group__doubly-linked-list__apis_1ga57fdb936802a617d16c00ab08cd2ad98" kindref="member">sys_dnode_t</ref><sp/>*node<sp/>=<sp/><ref refid="ic__message_8c_1a070d2ce7b6bb7e5c05602aa8c308d0c4" kindref="member">NULL</ref>;</highlight></codeline>
+<codeline lineno="554"><highlight class="normal"></highlight></codeline>
+<codeline lineno="555"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="group__doubly-linked-list__apis_1ga3788b5bbd11acc885e7378800a8cf974" kindref="member">SYS_DLIST_FOR_EACH_NODE</ref>(list,<sp/>node)<sp/>{</highlight></codeline>
+<codeline lineno="556"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>len++;</highlight></codeline>
+<codeline lineno="557"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="558"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>len;</highlight></codeline>
+<codeline lineno="559"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="560"><highlight class="normal"></highlight></codeline>
+<codeline lineno="563"><highlight class="normal"></highlight><highlight class="preprocessor">#ifdef<sp/>__cplusplus</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="564"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="565"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="566"><highlight class="normal"></highlight></codeline>
+<codeline lineno="567"><highlight class="normal"></highlight><highlight class="preprocessor">#endif<sp/></highlight><highlight class="comment">/*<sp/>_DLIST_H_<sp/>*/</highlight><highlight class="preprocessor"></highlight></codeline>
+    </programlisting>
+    <location file="components/acomp/utils/dlist.h"/>
+  </compounddef>
+</doxygen>

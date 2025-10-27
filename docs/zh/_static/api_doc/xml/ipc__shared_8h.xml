@@ -1,0 +1,506 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="ipc__shared_8h" kind="file" language="C++">
+    <compoundname>ipc_shared.h</compoundname>
+    <includes local="no">stdbool.h</includes>
+    <includes local="yes">ipc_core.h</includes>
+    <includedby refid="ipc__master_8h" local="yes">arcs-base/hal/chip/arcs/include/ipc/ipc_master.h</includedby>
+    <includedby refid="ipc__slave_8h" local="yes">arcs-base/hal/chip/arcs/include/ipc/ipc_slave.h</includedby>
+    <incdepgraph>
+      <node id="1">
+        <label>arcs-base/hal/chip/arcs/include/ipc/ipc_shared.h</label>
+        <link refid="ipc__shared_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="3">
+        <label>ipc_core.h</label>
+      </node>
+      <node id="2">
+        <label>stdbool.h</label>
+      </node>
+    </incdepgraph>
+    <invincdepgraph>
+      <node id="4">
+        <label>arcs-base/hal/chip/arcs/include/ipc/ipc.h</label>
+        <link refid="ipc_8h"/>
+      </node>
+      <node id="2">
+        <label>arcs-base/hal/chip/arcs/include/ipc/ipc_master.h</label>
+        <link refid="ipc__master_8h"/>
+      </node>
+      <node id="1">
+        <label>arcs-base/hal/chip/arcs/include/ipc/ipc_shared.h</label>
+        <link refid="ipc__shared_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="3">
+        <label>arcs-base/hal/chip/arcs/include/ipc/ipc_slave.h</label>
+        <link refid="ipc__slave_8h"/>
+        <childnode refid="4" relation="include">
+        </childnode>
+      </node>
+    </invincdepgraph>
+    <innerclass refid="structipc__rxdesc" prot="public">ipc_rxdesc</innerclass>
+    <innerclass refid="structipc__epmsg__rxdesc" prot="public">ipc_epmsg_rxdesc</innerclass>
+    <innerclass refid="structipc__rxcfm" prot="public">ipc_rxcfm</innerclass>
+    <innerclass refid="structipc__epmsg__rxcfm" prot="public">ipc_epmsg_rxcfm</innerclass>
+    <innerclass refid="structipc__txdesc" prot="public">ipc_txdesc</innerclass>
+    <innerclass refid="structipc__epmsg__txdesc" prot="public">ipc_epmsg_txdesc</innerclass>
+    <innerclass refid="structipc__txcfm" prot="public">ipc_txcfm</innerclass>
+    <innerclass refid="structipc__epmsg__txcfm" prot="public">ipc_epmsg_txcfm</innerclass>
+    <innerclass refid="structipc__a2c__buf" prot="public">ipc_a2c_buf</innerclass>
+    <innerclass refid="structipc__epmsg__a2c__msg" prot="public">ipc_epmsg_a2c_msg</innerclass>
+    <innerclass refid="structipc__c2a__buf" prot="public">ipc_c2a_buf</innerclass>
+    <innerclass refid="structipc__epmsg__c2a__msg" prot="public">ipc_epmsg_c2a_msg</innerclass>
+    <innerclass refid="structipc__txdesc__tag" prot="public">ipc_txdesc_tag</innerclass>
+    <innerclass refid="structipc__rxdesc__tag" prot="public">ipc_rxdesc_tag</innerclass>
+    <innerclass refid="structipc__rxcfm__tag" prot="public">ipc_rxcfm_tag</innerclass>
+    <innerclass refid="structipc__txcfm__tag" prot="public">ipc_txcfm_tag</innerclass>
+    <innerclass refid="structipc__a2c__msg__tag" prot="public">ipc_a2c_msg_tag</innerclass>
+    <innerclass refid="structipc__c2a__msg__tag" prot="public">ipc_c2a_msg_tag</innerclass>
+    <innerclass refid="structipc__dbg__tag" prot="public">ipc_dbg_tag</innerclass>
+    <innerclass refid="structipc__rxbuf__hdr" prot="public">ipc_rxbuf_hdr</innerclass>
+    <innerclass refid="structipc__txbuf__hdr" prot="public">ipc_txbuf_hdr</innerclass>
+    <sectiondef kind="define">
+      <memberdef kind="define" id="ipc__shared_8h_1aedee70152c5be83038332d81a96115b4" prot="public" static="no">
+        <name>IPC_TXDESC_CNT</name>
+        <initializer>16</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/ipc/ipc_shared.h" line="18" column="9" bodyfile="arcs-base/hal/chip/arcs/include/ipc/ipc_shared.h" bodystart="18" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="ipc__shared_8h_1a276c2e0179ffc6eb6bfebb1834179fb0" prot="public" static="no">
+        <name>IPC_TXCFM_CNT</name>
+        <initializer>16</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/ipc/ipc_shared.h" line="19" column="9" bodyfile="arcs-base/hal/chip/arcs/include/ipc/ipc_shared.h" bodystart="19" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="ipc__shared_8h_1abf35cd7cbaa9e2d6e77e95cc013acd13" prot="public" static="no">
+        <name>IPC_RXDESC_CNT</name>
+        <initializer>16</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/ipc/ipc_shared.h" line="20" column="9" bodyfile="arcs-base/hal/chip/arcs/include/ipc/ipc_shared.h" bodystart="20" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="ipc__shared_8h_1a25e6b579d5fcf1a8cb9d428dd69c2e16" prot="public" static="no">
+        <name>IPC_RXCFM_CNT</name>
+        <initializer>16</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/ipc/ipc_shared.h" line="21" column="9" bodyfile="arcs-base/hal/chip/arcs/include/ipc/ipc_shared.h" bodystart="21" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="ipc__shared_8h_1af3a7e4f5c78b0ab4d599be3e490c49fd" prot="public" static="no">
+        <name>IPC_MSGC2A_BUF_CNT</name>
+        <initializer>16</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/ipc/ipc_shared.h" line="22" column="9" bodyfile="arcs-base/hal/chip/arcs/include/ipc/ipc_shared.h" bodystart="22" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="ipc__shared_8h_1a129e63065baaea40ffee2e30411e5992" prot="public" static="no">
+        <name>IPC_MSGA2C_BUF_CNT</name>
+        <initializer>16</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/ipc/ipc_shared.h" line="23" column="9" bodyfile="arcs-base/hal/chip/arcs/include/ipc/ipc_shared.h" bodystart="23" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="ipc__shared_8h_1afd8bb0f802b61ff213fdc094bab12f76" prot="public" static="no">
+        <name>IPC_A2C_MSG_BUF_SIZE</name>
+        <initializer>96</initializer>
+        <briefdescription>
+<para>Size, in bytes, of IPC buffers for command. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/ipc/ipc_shared.h" line="27" column="9" bodyfile="arcs-base/hal/chip/arcs/include/ipc/ipc_shared.h" bodystart="27" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="ipc__shared_8h_1a09244f5e072846a65e70a260f72c201d" prot="public" static="no">
+        <name>IPC_C2A_MSG_BUF_SIZE</name>
+        <initializer>64</initializer>
+        <briefdescription>
+<para>Size, in bytes, of IPC buffers for response/print. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/ipc/ipc_shared.h" line="30" column="9" bodyfile="arcs-base/hal/chip/arcs/include/ipc/ipc_shared.h" bodystart="30" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="ipc__shared_8h_1aebc6951d7f13e0ef3fc8de21dcc95828" prot="public" static="no">
+        <name>CO_BIT</name>
+        <param><defname>pos</defname></param>
+        <initializer>(1UL &lt;&lt; (pos))</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/ipc/ipc_shared.h" line="33" column="9" bodyfile="arcs-base/hal/chip/arcs/include/ipc/ipc_shared.h" bodystart="33" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="ipc__shared_8h_1a03d5c634736b532d347c8303689820ac" prot="public" static="no">
+        <name>IPC_SHARED_HDR_ADDR</name>
+        <initializer>0x20050000</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/ipc/ipc_shared.h" line="37" column="9" bodyfile="arcs-base/hal/chip/arcs/include/ipc/ipc_shared.h" bodystart="37" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="ipc__shared_8h_1a52971468110e43b49beab26c3193c53d" prot="public" static="no">
+        <name>IPC_PATTERN1</name>
+        <initializer>0x4950435F</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/ipc/ipc_shared.h" line="38" column="9" bodyfile="arcs-base/hal/chip/arcs/include/ipc/ipc_shared.h" bodystart="38" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="ipc__shared_8h_1a6a737d2ee55e297647a343e1bff381ea" prot="public" static="no">
+        <name>IPC_PATTERN2</name>
+        <initializer>0x69736F6B</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/ipc/ipc_shared.h" line="39" column="9" bodyfile="arcs-base/hal/chip/arcs/include/ipc/ipc_shared.h" bodystart="39" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="ipc__shared_8h_1abe9ac19a6aeff245746e87e07c8998b9" prot="public" static="no">
+        <name>IPC_BUSY</name>
+        <initializer>0x00000000    /*BUSY*/</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/ipc/ipc_shared.h" line="40" column="9" bodyfile="arcs-base/hal/chip/arcs/include/ipc/ipc_shared.h" bodystart="40" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="ipc__shared_8h_1a2c3b6f6e5c601408a84dd76b6dd4be8a" prot="public" static="no">
+        <name>IPC_READY</name>
+        <initializer>0x52454459    /*REDY*/</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/ipc/ipc_shared.h" line="41" column="9" bodyfile="arcs-base/hal/chip/arcs/include/ipc/ipc_shared.h" bodystart="41" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="ipc__shared_8h_1a4b9637b569f43b65badb0d72fe89d630" prot="public" static="no">
+        <name>IPC_CFG_SIZE</name>
+        <initializer>128</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/ipc/ipc_shared.h" line="42" column="9" bodyfile="arcs-base/hal/chip/arcs/include/ipc/ipc_shared.h" bodystart="42" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="ipc__shared_8h_1ad210fdbd2166c3286c0f1b5c169243b5" prot="public" static="no">
+        <name>IPC_WIFI_SHARE_SIZE</name>
+        <initializer>72</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/ipc/ipc_shared.h" line="43" column="9" bodyfile="arcs-base/hal/chip/arcs/include/ipc/ipc_shared.h" bodystart="43" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="ipc__shared_8h_1a9513d9c7055dd594ea394f62a4fa4426" prot="public" static="no">
+        <name>IPC_APP_STATUS_HALT_PEER_BITS_ACK</name>
+        <initializer>0x00000001</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/ipc/ipc_shared.h" line="48" column="9" bodyfile="arcs-base/hal/chip/arcs/include/ipc/ipc_shared.h" bodystart="48" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="ipc__shared_8h_1a1ae9a8f3ad520d2602d946c5bca1cfd1" prot="public" static="no">
+        <name>IPC_APP_STATUS_HALT_PEER_BITS_RESUME</name>
+        <initializer>0x00000002</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/ipc/ipc_shared.h" line="49" column="9" bodyfile="arcs-base/hal/chip/arcs/include/ipc/ipc_shared.h" bodystart="49" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="ipc__shared_8h_1a038bc98e6c8fe5173fd81c262b7129bb" prot="public" static="no">
+        <name>IPC_APP_STATUS_HALT_PEER_BITS_ALL</name>
+        <initializer>0x00000003</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/ipc/ipc_shared.h" line="50" column="9" bodyfile="arcs-base/hal/chip/arcs/include/ipc/ipc_shared.h" bodystart="50" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>Copyright (C) ListenAI 2024 </para>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="normal"></highlight></codeline>
+<codeline lineno="11"><highlight class="normal"></highlight><highlight class="preprocessor">#ifndef<sp/>_IPC_SHARED_H_</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="12"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>_IPC_SHARED_H_</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="13"><highlight class="normal"></highlight></codeline>
+<codeline lineno="14"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;stdbool.h&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="15"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;ipc_core.h&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="16"><highlight class="normal"></highlight></codeline>
+<codeline lineno="17"><highlight class="normal"></highlight></codeline>
+<codeline lineno="18" refid="ipc__shared_8h_1aedee70152c5be83038332d81a96115b4" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>IPC_TXDESC_CNT<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>16</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="19" refid="ipc__shared_8h_1a276c2e0179ffc6eb6bfebb1834179fb0" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>IPC_TXCFM_CNT<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>16</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="20" refid="ipc__shared_8h_1abf35cd7cbaa9e2d6e77e95cc013acd13" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>IPC_RXDESC_CNT<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>16</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="21" refid="ipc__shared_8h_1a25e6b579d5fcf1a8cb9d428dd69c2e16" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>IPC_RXCFM_CNT<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>16</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="22" refid="ipc__shared_8h_1af3a7e4f5c78b0ab4d599be3e490c49fd" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>IPC_MSGC2A_BUF_CNT<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>16</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="23" refid="ipc__shared_8h_1a129e63065baaea40ffee2e30411e5992" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>IPC_MSGA2C_BUF_CNT<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>16</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="24"><highlight class="normal"></highlight></codeline>
+<codeline lineno="25"><highlight class="normal"></highlight></codeline>
+<codeline lineno="27" refid="ipc__shared_8h_1afd8bb0f802b61ff213fdc094bab12f76" refkind="member"><highlight class="preprocessor">#define<sp/>IPC_A2C_MSG_BUF_SIZE<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>96</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="28"><highlight class="normal"></highlight></codeline>
+<codeline lineno="30" refid="ipc__shared_8h_1a09244f5e072846a65e70a260f72c201d" refkind="member"><highlight class="preprocessor">#define<sp/>IPC_C2A_MSG_BUF_SIZE<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>64</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="31"><highlight class="normal"></highlight></codeline>
+<codeline lineno="32"><highlight class="normal"></highlight></codeline>
+<codeline lineno="33" refid="ipc__shared_8h_1aebc6951d7f13e0ef3fc8de21dcc95828" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CO_BIT(pos)<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(1UL<sp/>&lt;&lt;<sp/>(pos))</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="34"><highlight class="normal"></highlight></codeline>
+<codeline lineno="35"><highlight class="normal"></highlight><highlight class="comment">/*&quot;Please<sp/>do<sp/>not<sp/>modify<sp/>it;<sp/>its<sp/>value<sp/>is<sp/>determined<sp/>by<sp/>the<sp/>layout<sp/>of<sp/>IPC<sp/>RAM<sp/>in<sp/>the<sp/>.ld<sp/>file.</highlight></codeline>
+<codeline lineno="36"><highlight class="comment"><sp/>*<sp/>Otherwise,<sp/>you<sp/>need<sp/>to<sp/>recompile<sp/>the<sp/>firmware.&quot;*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="37" refid="ipc__shared_8h_1a03d5c634736b532d347c8303689820ac" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>IPC_SHARED_HDR_ADDR<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>0x20050000</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="38" refid="ipc__shared_8h_1a52971468110e43b49beab26c3193c53d" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>IPC_PATTERN1<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>0x4950435F</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="39" refid="ipc__shared_8h_1a6a737d2ee55e297647a343e1bff381ea" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>IPC_PATTERN2<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>0x69736F6B</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="40" refid="ipc__shared_8h_1abe9ac19a6aeff245746e87e07c8998b9" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>IPC_BUSY<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>0x00000000<sp/><sp/><sp/><sp/></highlight><highlight class="comment">/*BUSY*/</highlight><highlight class="preprocessor"></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="41" refid="ipc__shared_8h_1a2c3b6f6e5c601408a84dd76b6dd4be8a" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>IPC_READY<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>0x52454459<sp/><sp/><sp/><sp/></highlight><highlight class="comment">/*REDY*/</highlight><highlight class="preprocessor"></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="42" refid="ipc__shared_8h_1a4b9637b569f43b65badb0d72fe89d630" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>IPC_CFG_SIZE<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>128</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="43" refid="ipc__shared_8h_1ad210fdbd2166c3286c0f1b5c169243b5" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>IPC_WIFI_SHARE_SIZE<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>72</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="44"><highlight class="normal"></highlight></codeline>
+<codeline lineno="45"><highlight class="normal"></highlight><highlight class="comment">/*</highlight></codeline>
+<codeline lineno="46"><highlight class="comment"><sp/>*<sp/>Halt<sp/>the<sp/>other<sp/>core</highlight></codeline>
+<codeline lineno="47"><highlight class="comment"><sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="48" refid="ipc__shared_8h_1a9513d9c7055dd594ea394f62a4fa4426" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>IPC_APP_STATUS_HALT_PEER_BITS_ACK<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>0x00000001</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="49" refid="ipc__shared_8h_1a1ae9a8f3ad520d2602d946c5bca1cfd1" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>IPC_APP_STATUS_HALT_PEER_BITS_RESUME<sp/><sp/><sp/><sp/><sp/>0x00000002</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="50" refid="ipc__shared_8h_1a038bc98e6c8fe5173fd81c262b7129bb" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>IPC_APP_STATUS_HALT_PEER_BITS_ALL<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>0x00000003</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="51"><highlight class="normal"></highlight></codeline>
+<codeline lineno="52" refid="structipc__rxdesc" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="structipc__rxdesc" kindref="compound">ipc_rxdesc</ref></highlight></codeline>
+<codeline lineno="53"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="54" refid="structipc__rxdesc_1a31b5345b99bdf60a1274dbc6a45e8a58" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*<ref refid="structipc__rxdesc_1a31b5345b99bdf60a1274dbc6a45e8a58" kindref="member">data</ref>;</highlight></codeline>
+<codeline lineno="55"><highlight class="normal">};</highlight></codeline>
+<codeline lineno="56"><highlight class="normal"></highlight></codeline>
+<codeline lineno="57" refid="structipc__epmsg__rxdesc" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="structipc__epmsg__rxdesc" kindref="compound">ipc_epmsg_rxdesc</ref></highlight></codeline>
+<codeline lineno="58"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="59" refid="structipc__epmsg__rxdesc_1a5caee5efc63b322701770f33b1545f6e" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal">ipc_epmsg<sp/><ref refid="structipc__epmsg__rxdesc_1a5caee5efc63b322701770f33b1545f6e" kindref="member">ephdr</ref>;</highlight></codeline>
+<codeline lineno="60" refid="structipc__epmsg__rxdesc_1a6c1c2e50c1449f289007f5789b993221" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="structipc__rxdesc" kindref="compound">ipc_rxdesc</ref><sp/><ref refid="structipc__epmsg__rxdesc_1a6c1c2e50c1449f289007f5789b993221" kindref="member">buf</ref>;</highlight></codeline>
+<codeline lineno="61"><highlight class="normal">};</highlight></codeline>
+<codeline lineno="62"><highlight class="normal"></highlight></codeline>
+<codeline lineno="63" refid="structipc__rxcfm" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="structipc__rxcfm" kindref="compound">ipc_rxcfm</ref></highlight></codeline>
+<codeline lineno="64"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="65" refid="structipc__rxcfm_1a6d0bbcec872728f6573135e8c76d55a6" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*<ref refid="structipc__rxcfm_1a6d0bbcec872728f6573135e8c76d55a6" kindref="member">data</ref>;</highlight></codeline>
+<codeline lineno="66"><highlight class="normal">};</highlight></codeline>
+<codeline lineno="67"><highlight class="normal"></highlight></codeline>
+<codeline lineno="68" refid="structipc__epmsg__rxcfm" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="structipc__epmsg__rxcfm" kindref="compound">ipc_epmsg_rxcfm</ref></highlight></codeline>
+<codeline lineno="69"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="70" refid="structipc__epmsg__rxcfm_1afd137820ed053ccfa3030e51ee3cf34c" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal">ipc_epmsg<sp/><ref refid="structipc__epmsg__rxcfm_1afd137820ed053ccfa3030e51ee3cf34c" kindref="member">ephdr</ref>;</highlight></codeline>
+<codeline lineno="71" refid="structipc__epmsg__rxcfm_1a2f9236ec66b234e22e271032afe7d23f" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="structipc__rxcfm" kindref="compound">ipc_rxcfm</ref><sp/><ref refid="structipc__epmsg__rxcfm_1a2f9236ec66b234e22e271032afe7d23f" kindref="member">buf</ref>;</highlight></codeline>
+<codeline lineno="72"><highlight class="normal">};</highlight></codeline>
+<codeline lineno="73"><highlight class="normal"></highlight></codeline>
+<codeline lineno="74" refid="structipc__txdesc" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="structipc__txdesc" kindref="compound">ipc_txdesc</ref></highlight></codeline>
+<codeline lineno="75"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="76" refid="structipc__txdesc_1a0e19fd29849ec9d47b73f732da8bd1a6" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*<ref refid="structipc__txdesc_1a0e19fd29849ec9d47b73f732da8bd1a6" kindref="member">data</ref>;</highlight></codeline>
+<codeline lineno="77"><highlight class="normal">};</highlight></codeline>
+<codeline lineno="78"><highlight class="normal"></highlight></codeline>
+<codeline lineno="79" refid="structipc__epmsg__txdesc" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="structipc__epmsg__txdesc" kindref="compound">ipc_epmsg_txdesc</ref></highlight></codeline>
+<codeline lineno="80"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="81" refid="structipc__epmsg__txdesc_1a9e75328c82847f310fddfdc2e515ffa7" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal">ipc_epmsg<sp/><ref refid="structipc__epmsg__txdesc_1a9e75328c82847f310fddfdc2e515ffa7" kindref="member">ephdr</ref>;</highlight></codeline>
+<codeline lineno="82" refid="structipc__epmsg__txdesc_1a770e36e42cd722b7a7555616bcdf7d5d" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="structipc__txdesc" kindref="compound">ipc_txdesc</ref><sp/><ref refid="structipc__epmsg__txdesc_1a770e36e42cd722b7a7555616bcdf7d5d" kindref="member">buf</ref>;</highlight></codeline>
+<codeline lineno="83"><highlight class="normal">};</highlight></codeline>
+<codeline lineno="84"><highlight class="normal"></highlight></codeline>
+<codeline lineno="85" refid="structipc__txcfm" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="structipc__txcfm" kindref="compound">ipc_txcfm</ref></highlight></codeline>
+<codeline lineno="86"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="87" refid="structipc__txcfm_1a69ce7df0962d0f8d63bfdee288710a82" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*<ref refid="structipc__txcfm_1a69ce7df0962d0f8d63bfdee288710a82" kindref="member">data</ref>;</highlight></codeline>
+<codeline lineno="88" refid="structipc__txcfm_1a1896fd33cbb142f687ff30ef598186e8" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/><ref refid="structipc__txcfm_1a1896fd33cbb142f687ff30ef598186e8" kindref="member">status</ref>;</highlight></codeline>
+<codeline lineno="89"><highlight class="normal">};</highlight></codeline>
+<codeline lineno="90"><highlight class="normal"></highlight></codeline>
+<codeline lineno="91" refid="structipc__epmsg__txcfm" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="structipc__epmsg__txcfm" kindref="compound">ipc_epmsg_txcfm</ref></highlight></codeline>
+<codeline lineno="92"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="93" refid="structipc__epmsg__txcfm_1af44a5fca67573cc0de728327f2e93cbe" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal">ipc_epmsg<sp/><ref refid="structipc__epmsg__txcfm_1af44a5fca67573cc0de728327f2e93cbe" kindref="member">ephdr</ref>;</highlight></codeline>
+<codeline lineno="94" refid="structipc__epmsg__txcfm_1a26a4d53f553e50b0cbc5a64c5e3fdf1e" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="structipc__txcfm" kindref="compound">ipc_txcfm</ref><sp/><ref refid="structipc__epmsg__txcfm_1a26a4d53f553e50b0cbc5a64c5e3fdf1e" kindref="member">buf</ref>;</highlight></codeline>
+<codeline lineno="95"><highlight class="normal">};</highlight></codeline>
+<codeline lineno="96"><highlight class="normal"></highlight></codeline>
+<codeline lineno="97" refid="structipc__a2c__buf" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="structipc__a2c__buf" kindref="compound">ipc_a2c_buf</ref></highlight></codeline>
+<codeline lineno="98"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="99" refid="structipc__a2c__buf_1a2aa892471cf67d08a65ad10c319eef98" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/><ref refid="structipc__a2c__buf_1a2aa892471cf67d08a65ad10c319eef98" kindref="member">data</ref>[<ref refid="ipc__shared_8h_1afd8bb0f802b61ff213fdc094bab12f76" kindref="member">IPC_A2C_MSG_BUF_SIZE</ref><sp/>/<sp/>4];<sp/></highlight></codeline>
+<codeline lineno="100"><highlight class="normal">};</highlight></codeline>
+<codeline lineno="101"><highlight class="normal"></highlight></codeline>
+<codeline lineno="102" refid="structipc__epmsg__a2c__msg" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="structipc__epmsg__a2c__msg" kindref="compound">ipc_epmsg_a2c_msg</ref></highlight></codeline>
+<codeline lineno="103"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="104" refid="structipc__epmsg__a2c__msg_1a4bf2ac05f911a5d9e977a1cd7e07dd20" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal">ipc_epmsg<sp/><ref refid="structipc__epmsg__a2c__msg_1a4bf2ac05f911a5d9e977a1cd7e07dd20" kindref="member">ephdr</ref>;</highlight></codeline>
+<codeline lineno="105" refid="structipc__epmsg__a2c__msg_1af4aec3759b1545ce5dfdfb97f00286e1" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="structipc__a2c__buf" kindref="compound">ipc_a2c_buf</ref><sp/><ref refid="structipc__epmsg__a2c__msg_1af4aec3759b1545ce5dfdfb97f00286e1" kindref="member">buf</ref>;</highlight></codeline>
+<codeline lineno="106"><highlight class="normal">};</highlight></codeline>
+<codeline lineno="107"><highlight class="normal"></highlight></codeline>
+<codeline lineno="108" refid="structipc__c2a__buf" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="structipc__c2a__buf" kindref="compound">ipc_c2a_buf</ref></highlight></codeline>
+<codeline lineno="109"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="110" refid="structipc__c2a__buf_1a5b0cf8d961dd1ddacaf44a0017a27efe" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/><ref refid="structipc__c2a__buf_1a5b0cf8d961dd1ddacaf44a0017a27efe" kindref="member">data</ref>[<ref refid="ipc__shared_8h_1a09244f5e072846a65e70a260f72c201d" kindref="member">IPC_C2A_MSG_BUF_SIZE</ref><sp/>/<sp/>4];<sp/></highlight></codeline>
+<codeline lineno="111"><highlight class="normal">};</highlight></codeline>
+<codeline lineno="112"><highlight class="normal"></highlight></codeline>
+<codeline lineno="113" refid="structipc__epmsg__c2a__msg" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="structipc__epmsg__c2a__msg" kindref="compound">ipc_epmsg_c2a_msg</ref></highlight></codeline>
+<codeline lineno="114"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="115" refid="structipc__epmsg__c2a__msg_1a1eee126431c9efbc24ee27d58da29a7f" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal">ipc_epmsg<sp/><ref refid="structipc__epmsg__c2a__msg_1a1eee126431c9efbc24ee27d58da29a7f" kindref="member">ephdr</ref>;</highlight></codeline>
+<codeline lineno="116" refid="structipc__epmsg__c2a__msg_1aecc56916a5db2f3e708cc16e49927b58" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="structipc__c2a__buf" kindref="compound">ipc_c2a_buf</ref><sp/><ref refid="structipc__epmsg__c2a__msg_1aecc56916a5db2f3e708cc16e49927b58" kindref="member">buf</ref>;</highlight></codeline>
+<codeline lineno="117"><highlight class="normal">};</highlight></codeline>
+<codeline lineno="118"><highlight class="normal"></highlight></codeline>
+<codeline lineno="119" refid="structipc__txdesc__tag" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="structipc__txdesc__tag" kindref="compound">ipc_txdesc_tag</ref></highlight></codeline>
+<codeline lineno="120"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="121" refid="structipc__txdesc__tag_1ad358a5e1419db1717e5cfffaf6458c46" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal">vring_hdr<sp/><sp/><sp/><ref refid="structipc__txdesc__tag_1ad358a5e1419db1717e5cfffaf6458c46" kindref="member">ring</ref>;</highlight></codeline>
+<codeline lineno="122" refid="structipc__txdesc__tag_1a01d18706fb7ca30b9506aab2a0842cc8" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal">vring_desc<sp/><sp/><ref refid="structipc__txdesc__tag_1a01d18706fb7ca30b9506aab2a0842cc8" kindref="member">desc</ref>[<ref refid="ipc__shared_8h_1aedee70152c5be83038332d81a96115b4" kindref="member">IPC_TXDESC_CNT</ref>];</highlight></codeline>
+<codeline lineno="123" refid="structipc__txdesc__tag_1a2150dcc0d0a8e33f477035b3c2ef07d9" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal">vring_avail<sp/><ref refid="structipc__txdesc__tag_1a2150dcc0d0a8e33f477035b3c2ef07d9" kindref="member">avail</ref>[<ref refid="ipc__shared_8h_1aedee70152c5be83038332d81a96115b4" kindref="member">IPC_TXDESC_CNT</ref>];</highlight></codeline>
+<codeline lineno="124" refid="structipc__txdesc__tag_1a58de4f62e1a85973f57d52825d794c1e" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal">vring_ready<sp/><ref refid="structipc__txdesc__tag_1a58de4f62e1a85973f57d52825d794c1e" kindref="member">ready</ref>[<ref refid="ipc__shared_8h_1aedee70152c5be83038332d81a96115b4" kindref="member">IPC_TXDESC_CNT</ref>];</highlight></codeline>
+<codeline lineno="125" refid="structipc__txdesc__tag_1a63013f27a7189cc6b9b8f7e2ed40c3f1" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="structipc__epmsg__txdesc" kindref="compound">ipc_epmsg_txdesc</ref><sp/><ref refid="structipc__txdesc__tag_1a63013f27a7189cc6b9b8f7e2ed40c3f1" kindref="member">items</ref>[<ref refid="ipc__shared_8h_1aedee70152c5be83038332d81a96115b4" kindref="member">IPC_TXDESC_CNT</ref>];</highlight></codeline>
+<codeline lineno="126"><highlight class="normal">};</highlight></codeline>
+<codeline lineno="127"><highlight class="normal"></highlight></codeline>
+<codeline lineno="128" refid="structipc__rxdesc__tag" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="structipc__rxdesc__tag" kindref="compound">ipc_rxdesc_tag</ref></highlight></codeline>
+<codeline lineno="129"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="130" refid="structipc__rxdesc__tag_1a0c748a63dcbcfa6d70bd506e8734a400" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal">vring_hdr<sp/><sp/><sp/><ref refid="structipc__rxdesc__tag_1a0c748a63dcbcfa6d70bd506e8734a400" kindref="member">ring</ref>;</highlight></codeline>
+<codeline lineno="131" refid="structipc__rxdesc__tag_1add6c1edd1c868eb5e72e2b35b2150cff" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal">vring_desc<sp/><sp/><ref refid="structipc__rxdesc__tag_1add6c1edd1c868eb5e72e2b35b2150cff" kindref="member">desc</ref>[<ref refid="ipc__shared_8h_1abf35cd7cbaa9e2d6e77e95cc013acd13" kindref="member">IPC_RXDESC_CNT</ref>];</highlight></codeline>
+<codeline lineno="132" refid="structipc__rxdesc__tag_1a585105876b709bfea83ea247dda4fc0e" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal">vring_avail<sp/><ref refid="structipc__rxdesc__tag_1a585105876b709bfea83ea247dda4fc0e" kindref="member">avail</ref>[<ref refid="ipc__shared_8h_1abf35cd7cbaa9e2d6e77e95cc013acd13" kindref="member">IPC_RXDESC_CNT</ref>];</highlight></codeline>
+<codeline lineno="133" refid="structipc__rxdesc__tag_1a88bf603abf08263542201e826f5728d7" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal">vring_ready<sp/><ref refid="structipc__rxdesc__tag_1a88bf603abf08263542201e826f5728d7" kindref="member">ready</ref>[<ref refid="ipc__shared_8h_1abf35cd7cbaa9e2d6e77e95cc013acd13" kindref="member">IPC_RXDESC_CNT</ref>];</highlight></codeline>
+<codeline lineno="134" refid="structipc__rxdesc__tag_1a373dfe74e9c311a824479c99c7efed16" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="structipc__epmsg__rxdesc" kindref="compound">ipc_epmsg_rxdesc</ref><sp/><ref refid="structipc__rxdesc__tag_1a373dfe74e9c311a824479c99c7efed16" kindref="member">items</ref>[<ref refid="ipc__shared_8h_1abf35cd7cbaa9e2d6e77e95cc013acd13" kindref="member">IPC_RXDESC_CNT</ref>];</highlight></codeline>
+<codeline lineno="135"><highlight class="normal">};</highlight></codeline>
+<codeline lineno="136"><highlight class="normal"></highlight></codeline>
+<codeline lineno="137" refid="structipc__rxcfm__tag" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="structipc__rxcfm__tag" kindref="compound">ipc_rxcfm_tag</ref></highlight></codeline>
+<codeline lineno="138"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="139" refid="structipc__rxcfm__tag_1ac043363495f13b58df10acb815e0d735" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal">vring_hdr<sp/><sp/><sp/><ref refid="structipc__rxcfm__tag_1ac043363495f13b58df10acb815e0d735" kindref="member">ring</ref>;</highlight></codeline>
+<codeline lineno="140" refid="structipc__rxcfm__tag_1ae6ddb31f42a58f86480d660f4edee7b9" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal">vring_desc<sp/><sp/><ref refid="structipc__rxcfm__tag_1ae6ddb31f42a58f86480d660f4edee7b9" kindref="member">desc</ref>[<ref refid="ipc__shared_8h_1a25e6b579d5fcf1a8cb9d428dd69c2e16" kindref="member">IPC_RXCFM_CNT</ref>];</highlight></codeline>
+<codeline lineno="141" refid="structipc__rxcfm__tag_1a60ad359852aba60c7f59a9ed61b71467" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal">vring_avail<sp/><ref refid="structipc__rxcfm__tag_1a60ad359852aba60c7f59a9ed61b71467" kindref="member">avail</ref>[<ref refid="ipc__shared_8h_1a25e6b579d5fcf1a8cb9d428dd69c2e16" kindref="member">IPC_RXCFM_CNT</ref>];</highlight></codeline>
+<codeline lineno="142" refid="structipc__rxcfm__tag_1a82a78cf34e4649d4bcbec1bff9953c82" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal">vring_ready<sp/><ref refid="structipc__rxcfm__tag_1a82a78cf34e4649d4bcbec1bff9953c82" kindref="member">ready</ref>[<ref refid="ipc__shared_8h_1a25e6b579d5fcf1a8cb9d428dd69c2e16" kindref="member">IPC_RXCFM_CNT</ref>];</highlight></codeline>
+<codeline lineno="143" refid="structipc__rxcfm__tag_1a69d72643d12e53d88df45451ce3f686e" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="structipc__epmsg__rxcfm" kindref="compound">ipc_epmsg_rxcfm</ref><sp/><sp/><ref refid="structipc__rxcfm__tag_1a69d72643d12e53d88df45451ce3f686e" kindref="member">items</ref>[<ref refid="ipc__shared_8h_1a25e6b579d5fcf1a8cb9d428dd69c2e16" kindref="member">IPC_RXCFM_CNT</ref>];</highlight></codeline>
+<codeline lineno="144"><highlight class="normal">};</highlight></codeline>
+<codeline lineno="145"><highlight class="normal"></highlight></codeline>
+<codeline lineno="146" refid="structipc__txcfm__tag" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="structipc__txcfm__tag" kindref="compound">ipc_txcfm_tag</ref></highlight></codeline>
+<codeline lineno="147"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="148" refid="structipc__txcfm__tag_1a90b7fe7b3bab4dd622e78a939ed3d96c" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal">vring_hdr<sp/><sp/><sp/><ref refid="structipc__txcfm__tag_1a90b7fe7b3bab4dd622e78a939ed3d96c" kindref="member">ring</ref>;</highlight></codeline>
+<codeline lineno="149" refid="structipc__txcfm__tag_1a00639263b361939fef7afa1d97ece2bc" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal">vring_desc<sp/><sp/><ref refid="structipc__txcfm__tag_1a00639263b361939fef7afa1d97ece2bc" kindref="member">desc</ref>[<ref refid="ipc__shared_8h_1a276c2e0179ffc6eb6bfebb1834179fb0" kindref="member">IPC_TXCFM_CNT</ref>];</highlight></codeline>
+<codeline lineno="150" refid="structipc__txcfm__tag_1ac73c9661d12c144b7cbb7ccdddd5dc20" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal">vring_avail<sp/><ref refid="structipc__txcfm__tag_1ac73c9661d12c144b7cbb7ccdddd5dc20" kindref="member">avail</ref>[<ref refid="ipc__shared_8h_1a276c2e0179ffc6eb6bfebb1834179fb0" kindref="member">IPC_TXCFM_CNT</ref>];</highlight></codeline>
+<codeline lineno="151" refid="structipc__txcfm__tag_1a95870c5f3e515732b24dcc6e7e0c5849" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal">vring_ready<sp/><ref refid="structipc__txcfm__tag_1a95870c5f3e515732b24dcc6e7e0c5849" kindref="member">ready</ref>[<ref refid="ipc__shared_8h_1a276c2e0179ffc6eb6bfebb1834179fb0" kindref="member">IPC_TXCFM_CNT</ref>];</highlight></codeline>
+<codeline lineno="152" refid="structipc__txcfm__tag_1a9613e021c6530e572ba7a952eca862eb" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="structipc__epmsg__txcfm" kindref="compound">ipc_epmsg_txcfm</ref><sp/><sp/><ref refid="structipc__txcfm__tag_1a9613e021c6530e572ba7a952eca862eb" kindref="member">items</ref>[<ref refid="ipc__shared_8h_1a276c2e0179ffc6eb6bfebb1834179fb0" kindref="member">IPC_TXCFM_CNT</ref>];</highlight></codeline>
+<codeline lineno="153"><highlight class="normal">};</highlight></codeline>
+<codeline lineno="154"><highlight class="normal"></highlight></codeline>
+<codeline lineno="155" refid="structipc__a2c__msg__tag" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="structipc__a2c__msg__tag" kindref="compound">ipc_a2c_msg_tag</ref></highlight></codeline>
+<codeline lineno="156"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="157" refid="structipc__a2c__msg__tag_1a4867cec556cf6a09df8d692b81c93f4a" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal">vring_hdr<sp/><sp/><sp/><ref refid="structipc__a2c__msg__tag_1a4867cec556cf6a09df8d692b81c93f4a" kindref="member">ring</ref>;</highlight></codeline>
+<codeline lineno="158" refid="structipc__a2c__msg__tag_1ac19ff30030d0d49c70547b9a2a537610" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal">vring_desc<sp/><sp/><ref refid="structipc__a2c__msg__tag_1ac19ff30030d0d49c70547b9a2a537610" kindref="member">desc</ref>[<ref refid="ipc__shared_8h_1a129e63065baaea40ffee2e30411e5992" kindref="member">IPC_MSGA2C_BUF_CNT</ref>];</highlight></codeline>
+<codeline lineno="159" refid="structipc__a2c__msg__tag_1a0d6e34bf9fbfa3f8f2e80d7f89d5803c" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal">vring_avail<sp/><ref refid="structipc__a2c__msg__tag_1a0d6e34bf9fbfa3f8f2e80d7f89d5803c" kindref="member">avail</ref>[<ref refid="ipc__shared_8h_1a129e63065baaea40ffee2e30411e5992" kindref="member">IPC_MSGA2C_BUF_CNT</ref>];</highlight></codeline>
+<codeline lineno="160" refid="structipc__a2c__msg__tag_1ad04e629ffedffa7d4f3dba8b3a4b51ab" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal">vring_ready<sp/><ref refid="structipc__a2c__msg__tag_1ad04e629ffedffa7d4f3dba8b3a4b51ab" kindref="member">ready</ref>[<ref refid="ipc__shared_8h_1a129e63065baaea40ffee2e30411e5992" kindref="member">IPC_MSGA2C_BUF_CNT</ref>];</highlight></codeline>
+<codeline lineno="161" refid="structipc__a2c__msg__tag_1ae98c23c9456b42621f5ffbc1eacfe1d0" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="structipc__epmsg__a2c__msg" kindref="compound">ipc_epmsg_a2c_msg</ref><sp/><ref refid="structipc__a2c__msg__tag_1ae98c23c9456b42621f5ffbc1eacfe1d0" kindref="member">items</ref>[<ref refid="ipc__shared_8h_1a129e63065baaea40ffee2e30411e5992" kindref="member">IPC_MSGA2C_BUF_CNT</ref>];</highlight></codeline>
+<codeline lineno="162"><highlight class="normal">};</highlight></codeline>
+<codeline lineno="163"><highlight class="normal"></highlight></codeline>
+<codeline lineno="164" refid="structipc__c2a__msg__tag" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="structipc__c2a__msg__tag" kindref="compound">ipc_c2a_msg_tag</ref></highlight></codeline>
+<codeline lineno="165"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="166" refid="structipc__c2a__msg__tag_1a5881363285dd75d8f5e997c76e55a3c1" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal">vring_hdr<sp/><sp/><sp/><ref refid="structipc__c2a__msg__tag_1a5881363285dd75d8f5e997c76e55a3c1" kindref="member">ring</ref>;</highlight></codeline>
+<codeline lineno="167" refid="structipc__c2a__msg__tag_1aee22db7c21306c9e2faaea9692ad0e24" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal">vring_desc<sp/><sp/><ref refid="structipc__c2a__msg__tag_1aee22db7c21306c9e2faaea9692ad0e24" kindref="member">desc</ref>[<ref refid="ipc__shared_8h_1af3a7e4f5c78b0ab4d599be3e490c49fd" kindref="member">IPC_MSGC2A_BUF_CNT</ref>];</highlight></codeline>
+<codeline lineno="168" refid="structipc__c2a__msg__tag_1a4ef4dcae35507a62db7389ec23e77c4a" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal">vring_avail<sp/><ref refid="structipc__c2a__msg__tag_1a4ef4dcae35507a62db7389ec23e77c4a" kindref="member">avail</ref>[<ref refid="ipc__shared_8h_1af3a7e4f5c78b0ab4d599be3e490c49fd" kindref="member">IPC_MSGC2A_BUF_CNT</ref>];</highlight></codeline>
+<codeline lineno="169" refid="structipc__c2a__msg__tag_1a324b26c81fd98f1e53bafe7a7e086951" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal">vring_ready<sp/><ref refid="structipc__c2a__msg__tag_1a324b26c81fd98f1e53bafe7a7e086951" kindref="member">ready</ref>[<ref refid="ipc__shared_8h_1af3a7e4f5c78b0ab4d599be3e490c49fd" kindref="member">IPC_MSGC2A_BUF_CNT</ref>];</highlight></codeline>
+<codeline lineno="170" refid="structipc__c2a__msg__tag_1afe258945c0ce79d27ae1f46b4d34915d" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="structipc__epmsg__c2a__msg" kindref="compound">ipc_epmsg_c2a_msg</ref><sp/><ref refid="structipc__c2a__msg__tag_1afe258945c0ce79d27ae1f46b4d34915d" kindref="member">items</ref>[<ref refid="ipc__shared_8h_1af3a7e4f5c78b0ab4d599be3e490c49fd" kindref="member">IPC_MSGC2A_BUF_CNT</ref>];</highlight></codeline>
+<codeline lineno="171"><highlight class="normal">};</highlight></codeline>
+<codeline lineno="172"><highlight class="normal"></highlight></codeline>
+<codeline lineno="173"><highlight class="normal"></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal">__attribute__((<ref refid="acomp__ipc_8h_1aabec0e021f8e467b90fb42f49558330d" kindref="member">aligned</ref>(4)))<sp/>ipc_shared_hdr</highlight></codeline>
+<codeline lineno="174"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="176"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">volatile</highlight><highlight class="normal"><sp/>uint32_t<sp/>pattern1;</highlight></codeline>
+<codeline lineno="177"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">volatile</highlight><highlight class="normal"><sp/>uint32_t<sp/>pattern2;</highlight></codeline>
+<codeline lineno="178"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">volatile</highlight><highlight class="normal"><sp/>uint32_t<sp/>config_addr;<sp/></highlight><highlight class="comment">/*The<sp/>address<sp/>of<sp/>&apos;config&apos;*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="179"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">volatile</highlight><highlight class="normal"><sp/>uint32_t<sp/>config_len;<sp/><sp/></highlight><highlight class="comment">/*The<sp/>length<sp/>of<sp/>&apos;config&apos;*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="180"><highlight class="normal">};</highlight></codeline>
+<codeline lineno="181"><highlight class="normal"></highlight></codeline>
+<codeline lineno="182" refid="structipc__dbg__tag" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="structipc__dbg__tag" kindref="compound">ipc_dbg_tag</ref></highlight></codeline>
+<codeline lineno="183"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="184" refid="structipc__dbg__tag_1a886b3807ff6fc66706c8a56abd536dce" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">volatile</highlight><highlight class="normal"><sp/>uint32_t<sp/><ref refid="structipc__dbg__tag_1a886b3807ff6fc66706c8a56abd536dce" kindref="member">pattern</ref>;</highlight></codeline>
+<codeline lineno="185" refid="structipc__dbg__tag_1aa515cd3dc942dede32f92da340302305" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">volatile</highlight><highlight class="normal"><sp/>uint32_t<sp/><ref refid="structipc__dbg__tag_1aa515cd3dc942dede32f92da340302305" kindref="member">status</ref>;</highlight></codeline>
+<codeline lineno="186" refid="structipc__dbg__tag_1ad97026acd2c43c2cd201f103a6313e90" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">volatile</highlight><highlight class="normal"><sp/>uint32_t<sp/><ref refid="structipc__dbg__tag_1ad97026acd2c43c2cd201f103a6313e90" kindref="member">buffer_start</ref>;</highlight></codeline>
+<codeline lineno="187" refid="structipc__dbg__tag_1a4addaed7e1b97904dad443cb508c86f0" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">volatile</highlight><highlight class="normal"><sp/>uint32_t<sp/><ref refid="structipc__dbg__tag_1a4addaed7e1b97904dad443cb508c86f0" kindref="member">buffer_size</ref>;</highlight></codeline>
+<codeline lineno="188" refid="structipc__dbg__tag_1a6eee200408a78223cdee0e1d822a9bf9" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">volatile</highlight><highlight class="normal"><sp/>uint32_t<sp/><ref refid="structipc__dbg__tag_1a6eee200408a78223cdee0e1d822a9bf9" kindref="member">write_pos</ref>;</highlight></codeline>
+<codeline lineno="189" refid="structipc__dbg__tag_1ad7b6dc066f758ab735065561fb5bb5e5" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">volatile</highlight><highlight class="normal"><sp/>uint32_t<sp/><ref refid="structipc__dbg__tag_1ad7b6dc066f758ab735065561fb5bb5e5" kindref="member">read_pos</ref>;</highlight></codeline>
+<codeline lineno="190"><highlight class="normal">};</highlight></codeline>
+<codeline lineno="191"><highlight class="normal"></highlight></codeline>
+<codeline lineno="193"><highlight class="keyword">struct<sp/></highlight><highlight class="normal">__attribute__((<ref refid="acomp__ipc_8h_1aabec0e021f8e467b90fb42f49558330d" kindref="member">aligned</ref>(4)))<sp/>ipc_shared_env_tag</highlight></codeline>
+<codeline lineno="194"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="195"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">volatile</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal">ipc_shared_hdr<sp/>hdr;</highlight></codeline>
+<codeline lineno="196"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">volatile</highlight><highlight class="normal"><sp/>uint32_t<sp/>state;</highlight></codeline>
+<codeline lineno="197"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">volatile</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal">ipc_status<sp/>master_status;</highlight></codeline>
+<codeline lineno="198"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">volatile</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal">ipc_status<sp/>slave_status;</highlight></codeline>
+<codeline lineno="199"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">volatile</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="structipc__a2c__msg__tag" kindref="compound">ipc_a2c_msg_tag</ref><sp/>msg_a2c_buf;</highlight></codeline>
+<codeline lineno="200"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">volatile</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="structipc__c2a__msg__tag" kindref="compound">ipc_c2a_msg_tag</ref><sp/>msg_c2a_buf;</highlight></codeline>
+<codeline lineno="201"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">volatile</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="structipc__txdesc__tag" kindref="compound">ipc_txdesc_tag</ref><sp/>txdesc;</highlight></codeline>
+<codeline lineno="202"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">volatile</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="structipc__txcfm__tag" kindref="compound">ipc_txcfm_tag</ref><sp/><sp/>txcfm;</highlight></codeline>
+<codeline lineno="203"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">volatile</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="structipc__rxdesc__tag" kindref="compound">ipc_rxdesc_tag</ref><sp/>rxdesc;</highlight></codeline>
+<codeline lineno="204"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">volatile</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="structipc__rxcfm__tag" kindref="compound">ipc_rxcfm_tag</ref><sp/><sp/>rxcfm;</highlight></codeline>
+<codeline lineno="205"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">volatile</highlight><highlight class="normal"><sp/>uint32_t<sp/>config[<ref refid="ipc__shared_8h_1a4b9637b569f43b65badb0d72fe89d630" kindref="member">IPC_CFG_SIZE</ref><sp/>/<sp/>4];</highlight></codeline>
+<codeline lineno="206"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">volatile</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="structipc__dbg__tag" kindref="compound">ipc_dbg_tag</ref><sp/>dbg_buffer;</highlight></codeline>
+<codeline lineno="207"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">volatile</highlight><highlight class="normal"><sp/>uint32_t<sp/>ipc_app_status;</highlight></codeline>
+<codeline lineno="208"><highlight class="normal">};</highlight></codeline>
+<codeline lineno="209"><highlight class="normal"></highlight></codeline>
+<codeline lineno="210" refid="structipc__rxbuf__hdr" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="structipc__rxbuf__hdr" kindref="compound">ipc_rxbuf_hdr</ref></highlight></codeline>
+<codeline lineno="211"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="213" refid="structipc__rxbuf__hdr_1a12e710403341f5918a9dab7aded4c137" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint16_t<sp/><ref refid="structipc__rxbuf__hdr_1a12e710403341f5918a9dab7aded4c137" kindref="member">fvif_idx</ref>;</highlight></codeline>
+<codeline lineno="214" refid="structipc__rxbuf__hdr_1a37b9f0f6b3bd09d828246cd4154dde3c" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint16_t<sp/><ref refid="structipc__rxbuf__hdr_1a37b9f0f6b3bd09d828246cd4154dde3c" kindref="member">len</ref>;</highlight></codeline>
+<codeline lineno="215"><highlight class="normal">};</highlight></codeline>
+<codeline lineno="216"><highlight class="normal"></highlight></codeline>
+<codeline lineno="217" refid="structipc__txbuf__hdr" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="structipc__txbuf__hdr" kindref="compound">ipc_txbuf_hdr</ref></highlight></codeline>
+<codeline lineno="218"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="220" refid="structipc__txbuf__hdr_1a06505af36800866dcc7e455cb6acc833" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint16_t<sp/><ref refid="structipc__txbuf__hdr_1a06505af36800866dcc7e455cb6acc833" kindref="member">fvif_idx</ref>;</highlight></codeline>
+<codeline lineno="221" refid="structipc__txbuf__hdr_1a65e9a777d44c41b5b142449be5d13d46" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint16_t<sp/><ref refid="structipc__txbuf__hdr_1a65e9a777d44c41b5b142449be5d13d46" kindref="member">type</ref>;</highlight></codeline>
+<codeline lineno="222" refid="structipc__txbuf__hdr_1a03c4bdeffa619b28fe2ab4efb5b815a1" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>void<sp/>(*<ref refid="structipc__txbuf__hdr_1a03c4bdeffa619b28fe2ab4efb5b815a1" kindref="member">cfm_cb</ref>)(uint32_t<sp/>frame_id,<sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>acknowledged,<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*arg);</highlight></codeline>
+<codeline lineno="223" refid="structipc__txbuf__hdr_1a13a489ecb2222d64b5f602cced74cf5a" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*<ref refid="structipc__txbuf__hdr_1a13a489ecb2222d64b5f602cced74cf5a" kindref="member">cfm_cb_arg</ref>;</highlight></codeline>
+<codeline lineno="224"><highlight class="normal">};</highlight></codeline>
+<codeline lineno="225"><highlight class="normal"></highlight></codeline>
+<codeline lineno="226"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>__SHAREDRAM_AMP_IPC_ENV<sp/>__attribute__<sp/>((section(&quot;SHAREDRAM_AMP_IPC_ENV&quot;)));</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="227"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>__IPC_WIFI_SHARE<sp/><sp/><sp/><sp/>__attribute__<sp/>((section(&quot;IPC_WIFI_SHARE&quot;)));</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="228"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight></codeline>
+    </programlisting>
+    <location file="arcs-base/hal/chip/arcs/include/ipc/ipc_shared.h"/>
+  </compounddef>
+</doxygen>

@@ -1,0 +1,5 @@
+var structBLE__REG__BLE__HMICROSECTGT1__BITS =
+[
+    [ "BLE_HMICROSECTGT1", "structBLE__REG__BLE__HMICROSECTGT1__BITS.html#a8c0a546aca2b2a8f154cfac4af08add5", null ],
+    [ "RESV_10_31", "structBLE__REG__BLE__HMICROSECTGT1__BITS.html#ac7d9301680396fa135953f4f4522bca5", null ]
+];

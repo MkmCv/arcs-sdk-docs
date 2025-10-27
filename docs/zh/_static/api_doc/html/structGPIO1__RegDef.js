@@ -1,0 +1,25 @@
+var structGPIO1__RegDef =
+[
+    [ "REG_CFG", "structGPIO1__RegDef.html#af379f2bfd6bd60675030fcbda4166433", null ],
+    [ "REG_CHANNELDIR", "structGPIO1__RegDef.html#a35d2d87f5b093f7bd05e9426b6922682", null ],
+    [ "REG_DATAIN", "structGPIO1__RegDef.html#a0df492b2779d9f623e1f197ff27d6f03", null ],
+    [ "REG_DATAOUT", "structGPIO1__RegDef.html#ab5a3a6ff3d8d0a6ed50863bdc2b58e20", null ],
+    [ "REG_DEBOUNCECTRL", "structGPIO1__RegDef.html#a9bcf534052e477219db14ef1fb3f2817", null ],
+    [ "REG_DEBOUNCEEN", "structGPIO1__RegDef.html#a98f1fc8f12621b98bc892227f06330b0", null ],
+    [ "REG_DOUTCLEAR", "structGPIO1__RegDef.html#a6c63e74060900c0a107cfbdc74a43eac", null ],
+    [ "REG_DOUTSET", "structGPIO1__RegDef.html#a9bd897b3a3564877e32c639ed0aa630d", null ],
+    [ "REG_IDREV", "structGPIO1__RegDef.html#af6837395fe0e3e6da66a4e8752bf6b95", null ],
+    [ "REG_INTREN", "structGPIO1__RegDef.html#a951077ddb8e65156988b965387de4171", null ],
+    [ "REG_INTRMODE0", "structGPIO1__RegDef.html#ae32560211986ca55dbaea2aac75e59fd", null ],
+    [ "REG_INTRMODE1", "structGPIO1__RegDef.html#adf913ca473a0fd2d9186c0a35a9210a6", null ],
+    [ "REG_INTRMODE2", "structGPIO1__RegDef.html#a1dfa32a0d78d45b457178836e7a376fd", null ],
+    [ "REG_INTRMODE3", "structGPIO1__RegDef.html#a83c18ccbfca81df337b3ed6abaf456ed", null ],
+    [ "REG_INTRSTATUS", "structGPIO1__RegDef.html#a0acbcf1d4b1006ff600b05370cf78530", null ],
+    [ "REG_PULLEN", "structGPIO1__RegDef.html#aa20d73dd125e5bff490c75ec1ba35bee", null ],
+    [ "REG_PULLTYPE", "structGPIO1__RegDef.html#a1e04ab83bc50fcfab197d51a01848b9f", null ],
+    [ "REG_RESV_0X14_0X1C", "structGPIO1__RegDef.html#a501d297c7542874395a303fc8cc9ac3f", null ],
+    [ "REG_RESV_0X34_0X3C", "structGPIO1__RegDef.html#ae8712336d3d32a6cee03f3ea059b1fb3", null ],
+    [ "REG_RESV_0X48_0X4C", "structGPIO1__RegDef.html#ac906e294554ddf590893e543e74cc870", null ],
+    [ "REG_RESV_0X4_0XC", "structGPIO1__RegDef.html#aaa82d8c18c9bedee3a3a7baecf3735c4", null ],
+    [ "REG_RESV_0X68_0X6C", "structGPIO1__RegDef.html#a071b5878ea8b257459843669847d9cad", null ]
+];

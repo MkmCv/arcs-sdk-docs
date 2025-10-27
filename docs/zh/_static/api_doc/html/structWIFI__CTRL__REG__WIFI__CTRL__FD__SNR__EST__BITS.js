@@ -1,0 +1,12 @@
+var structWIFI__CTRL__REG__WIFI__CTRL__FD__SNR__EST__BITS =
+[
+    [ "PARAM_NOISEVAROFFSET", "structWIFI__CTRL__REG__WIFI__CTRL__FD__SNR__EST__BITS.html#aae727c320282b46d14fecf4e11fefc4f", null ],
+    [ "PARAM_SNRESTDELTATH", "structWIFI__CTRL__REG__WIFI__CTRL__FD__SNR__EST__BITS.html#ae786923a2d988a379139be5dcfdee797", null ],
+    [ "PARAM_SNRESTTH", "structWIFI__CTRL__REG__WIFI__CTRL__FD__SNR__EST__BITS.html#a87a485cc0e43c76d2e3b1b9692c79673", null ],
+    [ "PARAM_SNRMODIFY", "structWIFI__CTRL__REG__WIFI__CTRL__FD__SNR__EST__BITS.html#a33c8f4ebaa71bb90eddcd052db980579", null ],
+    [ "PARAM_SNROFFSET", "structWIFI__CTRL__REG__WIFI__CTRL__FD__SNR__EST__BITS.html#a3778faa64c7f51d6816c922dea417443", null ],
+    [ "PARAM_SNRSILDEEN", "structWIFI__CTRL__REG__WIFI__CTRL__FD__SNR__EST__BITS.html#a10a10d09cfde9a5a866d1b5044a9f3c7", null ],
+    [ "PARAM_SNRWINLEN", "structWIFI__CTRL__REG__WIFI__CTRL__FD__SNR__EST__BITS.html#a9ab91874f19f18cef2ce2dc2d6198af7", null ],
+    [ "PARAM_SNRWINSILDELEN", "structWIFI__CTRL__REG__WIFI__CTRL__FD__SNR__EST__BITS.html#a6a47b3cbb244ea410e6310f931b36b11", null ],
+    [ "PARAM_SNRWINST", "structWIFI__CTRL__REG__WIFI__CTRL__FD__SNR__EST__BITS.html#a6438a587b6d09ad13e40e0e759abb8e2", null ]
+];

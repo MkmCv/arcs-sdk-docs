@@ -1,0 +1,10 @@
+var structWIFI__RIU__REG__RWNXAGCEVT3__BITS =
+[
+    [ "EVT3OP1", "structWIFI__RIU__REG__RWNXAGCEVT3__BITS.html#a65915934e9a40db6d5345f16e1ca75be", null ],
+    [ "EVT3OP2", "structWIFI__RIU__REG__RWNXAGCEVT3__BITS.html#a167c99301224d6c44f63964246c4e991", null ],
+    [ "EVT3OP3", "structWIFI__RIU__REG__RWNXAGCEVT3__BITS.html#a9d8e20c5380b38a6354d35040a66e8ac", null ],
+    [ "EVT3OPCOMB", "structWIFI__RIU__REG__RWNXAGCEVT3__BITS.html#a2d3784b8166f5c75c869eb54e0e54a54", null ],
+    [ "EVT3PATHCOMB", "structWIFI__RIU__REG__RWNXAGCEVT3__BITS.html#ab67fa6922810825f2e6ba83b66843fea", null ],
+    [ "EVT3TGTADD", "structWIFI__RIU__REG__RWNXAGCEVT3__BITS.html#ac194258fee4746c11a314bc620636696", null ],
+    [ "RESV_9_9", "structWIFI__RIU__REG__RWNXAGCEVT3__BITS.html#ae6e1af9ebd3eb697654621acae41a77d", null ]
+];

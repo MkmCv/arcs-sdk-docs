@@ -1,0 +1,7 @@
+var structNEW__DFE__REG__NEW__DFE__DEBUG__SPUR__VALUE__BITS =
+[
+    [ "RESV_0_1", "structNEW__DFE__REG__NEW__DFE__DEBUG__SPUR__VALUE__BITS.html#a9e49e2ee94a4e751cb8f4621e177c87b", null ],
+    [ "RESV_14_19", "structNEW__DFE__REG__NEW__DFE__DEBUG__SPUR__VALUE__BITS.html#ad030ccdcf7a93e37c7fe73d37bb0ee10", null ],
+    [ "SPUR_EST_OUT2SOFT_LOCK_2ND_I", "structNEW__DFE__REG__NEW__DFE__DEBUG__SPUR__VALUE__BITS.html#a77213b30303cd346d13d88316b843e1d", null ],
+    [ "SPUR_EST_OUT2SOFT_LOCK_2ND_Q", "structNEW__DFE__REG__NEW__DFE__DEBUG__SPUR__VALUE__BITS.html#af060a50ff28c233316e912968a80b682", null ]
+];

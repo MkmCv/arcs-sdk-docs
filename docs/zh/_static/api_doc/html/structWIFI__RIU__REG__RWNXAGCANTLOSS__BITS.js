@@ -1,0 +1,7 @@
+var structWIFI__RIU__REG__RWNXAGCANTLOSS__BITS =
+[
+    [ "RESV_12_31", "structWIFI__RIU__REG__RWNXAGCANTLOSS__BITS.html#a84a691005ef707c2c535f18691be6114", null ],
+    [ "RESV_4_7", "structWIFI__RIU__REG__RWNXAGCANTLOSS__BITS.html#a8789f55b85f821c7f81bc4e7154b9298", null ],
+    [ "RFLOSSANT0DB", "structWIFI__RIU__REG__RWNXAGCANTLOSS__BITS.html#a5c55ab8d57a0dbdc04475d8f02adc667", null ],
+    [ "RFLOSSANT1DB", "structWIFI__RIU__REG__RWNXAGCANTLOSS__BITS.html#a6f746a48f13dd2affba7ae2c1c22691d", null ]
+];

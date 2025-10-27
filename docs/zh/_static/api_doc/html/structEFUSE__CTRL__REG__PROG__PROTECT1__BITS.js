@@ -1,0 +1,5 @@
+var structEFUSE__CTRL__REG__PROG__PROTECT1__BITS =
+[
+    [ "EFU_REDUNDANCY_RF", "structEFUSE__CTRL__REG__PROG__PROTECT1__BITS.html#ac64f77a267388a85665d773d3bf589bf", null ],
+    [ "RESV_8_31", "structEFUSE__CTRL__REG__PROG__PROTECT1__BITS.html#adb17dab57085ab1757f7e0b54e97d5ce", null ]
+];

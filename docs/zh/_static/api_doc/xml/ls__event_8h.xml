@@ -1,0 +1,141 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="ls__event_8h" kind="file" language="C++">
+    <compoundname>ls_event.h</compoundname>
+    <includes refid="ls__err_8h" local="yes">ls_err.h</includes>
+    <includes local="yes">stdbool.h</includes>
+    <incdepgraph>
+      <node id="2">
+        <label>ls_err.h</label>
+        <link refid="ls__err_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+      </node>
+      <node id="1">
+        <label>arcs-base/hal/chip/arcs/include/ls_event.h</label>
+        <link refid="ls__event_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+      </node>
+      <node id="5">
+        <label>stdbool.h</label>
+      </node>
+      <node id="4">
+        <label>stddef.h</label>
+      </node>
+      <node id="3">
+        <label>stdint.h</label>
+      </node>
+    </incdepgraph>
+    <sectiondef kind="user-defined">
+      <member refid="group__ls__api__event_1ga906c9f10cb4ffd214f64ebd015dadfdf" kind="define"><name>LS_ERR_EVENT_MOD</name></member>
+      <member refid="group__ls__api__event_1ga5215c42c06fba95cb805cfc6099a69ab" kind="define"><name>LS_ERR_EVENT_ID</name></member>
+      <member refid="group__ls__api__event_1gab7990e396e13fa95bdac18d06d668ce8" kind="define"><name>LS_ERR_EVENT_MOD_OR_ID</name></member>
+      <member refid="group__ls__api__event_1gac85366ecb510e708ce907c4451e2d5f2" kind="define"><name>LS_ERR_EVENT_CB_EXIST</name></member>
+      <member refid="group__ls__api__event_1ga0ebfc1ded37332cc2cc89b77119250da" kind="define"><name>LS_ERR_EVENT_NO_CB</name></member>
+      <member refid="group__ls__api__event_1ga75236152c21b6a768ea07fe5bd3ef263" kind="define"><name>LS_ERR_EVENT_CREATE_QUEUE</name></member>
+      <member refid="group__ls__api__event_1ga17e1f983be11e2995a82a400370e65f0" kind="define"><name>LS_ERR_EVENT_CREATE_MUTEX</name></member>
+      <member refid="group__ls__api__event_1gadffde1eb7d666000d9a9d8396063f4a7" kind="define"><name>LS_ERR_EVENT_CREATE_TASK</name></member>
+      <member refid="group__ls__api__event_1ga613d8f924a04bb54333e5854325458cb" kind="define"><name>LS_ERR_EVENT_NULL_MSG</name></member>
+      <member refid="group__ls__api__event_1ga374581938129d055d01119a40773b51b" kind="define"><name>LS_ERR_EVENT_INIT_SEM</name></member>
+      <member refid="group__ls__api__event_1ga535911379d9f37d69da77355c3c0236d" kind="define"><name>LS_ERR_EVENT_NOT_INIT</name></member>
+      <member refid="group__ls__api__event_1ga5e14694fb821fb5d06d8b15fa209f745" kind="define"><name>LS_ERR_EVENT_POST_QUEUE</name></member>
+      <member refid="group__ls__api__event_1gac73dfbe7f7f4efeb69b0a26f95733451" kind="define"><name>LS_ERR_EVENT_UNKNOWN_MSG</name></member>
+      <member refid="group__ls__api__event_1ga8b11c538f7663d160d373b4cb05e84c9" kind="define"><name>EVENT_ID_ALL</name></member>
+      <member refid="group__ls__api__event_1ga329e46d710c3b7e23c4e2194228b92a9" kind="define"><name>LS_NEVER_TIMEOUT</name></member>
+      <member refid="group__ls__api__event_1gaff013f4564e9a9a0f9c7edbb16ad27e7" kind="define"><name>LS_WAIT_FOREVER</name></member>
+      <member refid="group__ls__api__event_1gaf6c76d01229e596840cf07a329dac501" kind="define"><name>LS_NO_WAIT</name></member>
+      <member refid="group__ls__api__event_1ga8e1aa07a2a4e5fb9275943d957c3480d" kind="enum"><name>event_module_t</name></member>
+      <member refid="group__ls__api__event_1ga885278099ddb799014485194aa115fe0" kind="typedef"><name>event_cb_t</name></member>
+      <member refid="group__ls__api__event_1ga067494fb83c7530d4db34b43b5d9b8c2" kind="function"><name>ls_event_register_cb</name></member>
+      <member refid="group__ls__api__event_1ga231d92178e69c0dba427a5eb7aee2d6a" kind="function"><name>ls_event_unregister_cb</name></member>
+      <member refid="group__ls__api__event_1ga20cb44c70387c10a14b7dde6d4629e25" kind="function"><name>ls_event_post</name></member>
+      <member refid="group__ls__api__event_1ga3a6bd302254868e90a456f7c81870b04" kind="function"><name>ls_event_init</name></member>
+      <member refid="group__ls__api__event_1ga9e94cae316ff2dc420a7ab6596e5ced9" kind="function"><name>ls_event_deinit</name></member>
+      <member refid="group__ls__api__event_1ga6f97dfcc0bec3c7c2324f63781c4f7e8" kind="function"><name>ls_event_wait</name></member>
+      <member refid="group__ls__api__event_1ga58761cb9129dba91037d857226379cd3" kind="function"><name>ls_event_clear</name></member>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="comment">//<sp/>Copyright<sp/>2024-2025<sp/>ListenAI</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="2"><highlight class="normal"></highlight><highlight class="comment">//</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="3"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Licensed<sp/>under<sp/>the<sp/>Apache<sp/>License,<sp/>Version<sp/>2.0<sp/>(the<sp/>&quot;License&quot;);</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="4"><highlight class="normal"></highlight><highlight class="comment">//<sp/>you<sp/>may<sp/>not<sp/>use<sp/>this<sp/>file<sp/>except<sp/>in<sp/>compliance<sp/>with<sp/>the<sp/>License.</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="5"><highlight class="normal"></highlight><highlight class="comment">//<sp/>You<sp/>may<sp/>obtain<sp/>a<sp/>copy<sp/>of<sp/>the<sp/>License<sp/>at</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="6"><highlight class="normal"></highlight><highlight class="comment">//</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="7"><highlight class="normal"></highlight><highlight class="comment">//<sp/><sp/><sp/><sp/><sp/>http://www.apache.org/licenses/LICENSE-2.0</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="8"><highlight class="normal"></highlight><highlight class="comment">//</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="9"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Unless<sp/>required<sp/>by<sp/>applicable<sp/>law<sp/>or<sp/>agreed<sp/>to<sp/>in<sp/>writing,<sp/>software</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="10"><highlight class="normal"></highlight><highlight class="comment">//<sp/>distributed<sp/>under<sp/>the<sp/>License<sp/>is<sp/>distributed<sp/>on<sp/>an<sp/>&quot;AS<sp/>IS&quot;<sp/>BASIS,</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="11"><highlight class="normal"></highlight><highlight class="comment">//<sp/>WITHOUT<sp/>WARRANTIES<sp/>OR<sp/>CONDITIONS<sp/>OF<sp/>ANY<sp/>KIND,<sp/>either<sp/>express<sp/>or<sp/>implied.</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="12"><highlight class="normal"></highlight><highlight class="comment">//<sp/>See<sp/>the<sp/>License<sp/>for<sp/>the<sp/>specific<sp/>language<sp/>governing<sp/>permissions<sp/>and</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="13"><highlight class="normal"></highlight><highlight class="comment">//<sp/>limitations<sp/>under<sp/>the<sp/>License.</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="14"><highlight class="normal"></highlight></codeline>
+<codeline lineno="15"><highlight class="normal"></highlight><highlight class="preprocessor">#pragma<sp/>once</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="16"><highlight class="normal"></highlight></codeline>
+<codeline lineno="17"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="wifi_2ls__err_8h" kindref="compound">ls_err.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="18"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;stdbool.h&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="19"><highlight class="normal"></highlight></codeline>
+<codeline lineno="20"><highlight class="normal"></highlight><highlight class="preprocessor">#ifdef<sp/>__cplusplus</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="21"><highlight class="normal"></highlight><highlight class="keyword">extern</highlight><highlight class="normal"><sp/></highlight><highlight class="stringliteral">&quot;C&quot;</highlight><highlight class="normal"><sp/>{</highlight></codeline>
+<codeline lineno="22"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="23"><highlight class="normal"></highlight></codeline>
+<codeline lineno="37" refid="group__ls__api__event_1ga8e1aa07a2a4e5fb9275943d957c3480d" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">enum</highlight><highlight class="normal"><sp/>{</highlight></codeline>
+<codeline lineno="38" refid="group__ls__api__event_1gga8e1aa07a2a4e5fb9275943d957c3480daaea0aedda9233422102a2fce63725d50" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="group__ls__api__event_1gga8e1aa07a2a4e5fb9275943d957c3480daaea0aedda9233422102a2fce63725d50" kindref="member">EVENT_WIFI</ref>,<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="39" refid="group__ls__api__event_1gga8e1aa07a2a4e5fb9275943d957c3480da301d80e4a9e7b233312d39bba6dc13e5" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="group__ls__api__event_1gga8e1aa07a2a4e5fb9275943d957c3480da301d80e4a9e7b233312d39bba6dc13e5" kindref="member">EVENT_BT</ref>,<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="40"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="group__ls__api__event_1gga8e1aa07a2a4e5fb9275943d957c3480da9c12119055eb138755bd487220f47fba" kindref="member">EVENT_APP_NETCFG</ref>,<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="42" refid="group__ls__api__event_1gga8e1aa07a2a4e5fb9275943d957c3480daf66ca241c2a2e3ef806d69cb9fd7c339" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="group__ls__api__event_1gga8e1aa07a2a4e5fb9275943d957c3480daf66ca241c2a2e3ef806d69cb9fd7c339" kindref="member">EVENT_MAX</ref>,<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="43"><highlight class="normal">}<sp/><ref refid="group__ls__api__event_1ga8e1aa07a2a4e5fb9275943d957c3480d" kindref="member">event_module_t</ref>;</highlight></codeline>
+<codeline lineno="44"><highlight class="normal"></highlight></codeline>
+<codeline lineno="57" refid="group__ls__api__event_1ga906c9f10cb4ffd214f64ebd015dadfdf" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>LS_ERR_EVENT_MOD<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(LS_ERR_EVENT_BASE<sp/>-<sp/>1)<sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="58" refid="group__ls__api__event_1ga5215c42c06fba95cb805cfc6099a69ab" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>LS_ERR_EVENT_ID<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(LS_ERR_EVENT_BASE<sp/>-<sp/>2)<sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="59" refid="group__ls__api__event_1gab7990e396e13fa95bdac18d06d668ce8" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>LS_ERR_EVENT_MOD_OR_ID<sp/><sp/><sp/><sp/><sp/><sp/>(LS_ERR_EVENT_BASE<sp/>-<sp/>3)<sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="60" refid="group__ls__api__event_1gac85366ecb510e708ce907c4451e2d5f2" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>LS_ERR_EVENT_CB_EXIST<sp/><sp/><sp/><sp/><sp/><sp/><sp/>(LS_ERR_EVENT_BASE<sp/>-<sp/>4)<sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="61" refid="group__ls__api__event_1ga0ebfc1ded37332cc2cc89b77119250da" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>LS_ERR_EVENT_NO_CB<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(LS_ERR_EVENT_BASE<sp/>-<sp/>5)<sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="62" refid="group__ls__api__event_1ga75236152c21b6a768ea07fe5bd3ef263" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>LS_ERR_EVENT_CREATE_QUEUE<sp/><sp/><sp/>(LS_ERR_EVENT_BASE<sp/>-<sp/>6)<sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="63" refid="group__ls__api__event_1ga17e1f983be11e2995a82a400370e65f0" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>LS_ERR_EVENT_CREATE_MUTEX<sp/><sp/><sp/>(LS_ERR_EVENT_BASE<sp/>-<sp/>7)<sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="64" refid="group__ls__api__event_1gadffde1eb7d666000d9a9d8396063f4a7" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>LS_ERR_EVENT_CREATE_TASK<sp/><sp/><sp/><sp/>(LS_ERR_EVENT_BASE<sp/>-<sp/>8)<sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="65" refid="group__ls__api__event_1ga613d8f924a04bb54333e5854325458cb" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>LS_ERR_EVENT_NULL_MSG<sp/><sp/><sp/><sp/><sp/><sp/><sp/>(LS_ERR_EVENT_BASE<sp/>-<sp/>9)<sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="66" refid="group__ls__api__event_1ga374581938129d055d01119a40773b51b" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>LS_ERR_EVENT_INIT_SEM<sp/><sp/><sp/><sp/><sp/><sp/><sp/>(LS_ERR_EVENT_BASE<sp/>-<sp/>10)<sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="67" refid="group__ls__api__event_1ga535911379d9f37d69da77355c3c0236d" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>LS_ERR_EVENT_NOT_INIT<sp/><sp/><sp/><sp/><sp/><sp/><sp/>(LS_ERR_EVENT_BASE<sp/>-<sp/>11)<sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="68" refid="group__ls__api__event_1ga5e14694fb821fb5d06d8b15fa209f745" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>LS_ERR_EVENT_POST_QUEUE<sp/><sp/><sp/><sp/><sp/>(LS_ERR_EVENT_BASE<sp/>-<sp/>12)<sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="69" refid="group__ls__api__event_1gac73dfbe7f7f4efeb69b0a26f95733451" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>LS_ERR_EVENT_UNKNOWN_MSG<sp/><sp/><sp/><sp/>(LS_ERR_EVENT_BASE<sp/>-<sp/>13)<sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="71" refid="group__ls__api__event_1ga8b11c538f7663d160d373b4cb05e84c9" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>EVENT_ID_ALL<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(-1)<sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="73" refid="group__ls__api__event_1ga329e46d710c3b7e23c4e2194228b92a9" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>LS_NEVER_TIMEOUT<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0xFFFFFFFF)<sp/><sp/><sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="74" refid="group__ls__api__event_1gaff013f4564e9a9a0f9c7edbb16ad27e7" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>LS_WAIT_FOREVER<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0xFFFFFFFF)<sp/><sp/><sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="75" refid="group__ls__api__event_1gaf6c76d01229e596840cf07a329dac501" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>LS_NO_WAIT<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0)<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="82" refid="group__ls__api__event_1ga885278099ddb799014485194aa115fe0" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/><ref refid="ls__err_8h_1aae19b3413a94f08b408300bef1b40d88" kindref="member">ls_err_t</ref><sp/>(*<ref refid="group__ls__api__event_1ga885278099ddb799014485194aa115fe0" kindref="member">event_cb_t</ref>)(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*arg,<sp/><ref refid="group__ls__api__event_1ga8e1aa07a2a4e5fb9275943d957c3480d" kindref="member">event_module_t</ref><sp/>event_module,</highlight></codeline>
+<codeline lineno="83"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>event_id,<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*event_data);</highlight></codeline>
+<codeline lineno="84"><highlight class="normal"></highlight></codeline>
+<codeline lineno="103" refid="group__ls__api__event_1ga067494fb83c7530d4db34b43b5d9b8c2" refkind="member"><highlight class="normal"><ref refid="ls__err_8h_1aae19b3413a94f08b408300bef1b40d88" kindref="member">ls_err_t</ref><sp/><ref refid="group__ls__api__event_1ga067494fb83c7530d4db34b43b5d9b8c2" kindref="member">ls_event_register_cb</ref>(<ref refid="group__ls__api__event_1ga8e1aa07a2a4e5fb9275943d957c3480d" kindref="member">event_module_t</ref><sp/>event_module_id,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>event_id,</highlight></codeline>
+<codeline lineno="104"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="group__ls__api__event_1ga885278099ddb799014485194aa115fe0" kindref="member">event_cb_t</ref><sp/>event_cb,<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*event_cb_arg);</highlight></codeline>
+<codeline lineno="105"><highlight class="normal"></highlight></codeline>
+<codeline lineno="126" refid="group__ls__api__event_1ga231d92178e69c0dba427a5eb7aee2d6a" refkind="member"><highlight class="normal"><ref refid="ls__err_8h_1aae19b3413a94f08b408300bef1b40d88" kindref="member">ls_err_t</ref><sp/><ref refid="group__ls__api__event_1ga231d92178e69c0dba427a5eb7aee2d6a" kindref="member">ls_event_unregister_cb</ref>(<ref refid="group__ls__api__event_1ga8e1aa07a2a4e5fb9275943d957c3480d" kindref="member">event_module_t</ref><sp/>event_module_id,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>event_id,</highlight></codeline>
+<codeline lineno="127"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="group__ls__api__event_1ga885278099ddb799014485194aa115fe0" kindref="member">event_cb_t</ref><sp/>event_cb);</highlight></codeline>
+<codeline lineno="128"><highlight class="normal"></highlight></codeline>
+<codeline lineno="148" refid="group__ls__api__event_1ga20cb44c70387c10a14b7dde6d4629e25" refkind="member"><highlight class="normal"><ref refid="ls__err_8h_1aae19b3413a94f08b408300bef1b40d88" kindref="member">ls_err_t</ref><sp/><ref refid="group__ls__api__event_1ga20cb44c70387c10a14b7dde6d4629e25" kindref="member">ls_event_post</ref>(<ref refid="group__ls__api__event_1ga8e1aa07a2a4e5fb9275943d957c3480d" kindref="member">event_module_t</ref><sp/>event_module_id,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>event_id,</highlight></codeline>
+<codeline lineno="149"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/>event_data,<sp/></highlight><highlight class="keywordtype">size_t</highlight><highlight class="normal"><sp/>event_data_size,<sp/>uint32_t<sp/>timeout,<sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>sync);</highlight></codeline>
+<codeline lineno="150"><highlight class="normal"></highlight></codeline>
+<codeline lineno="165" refid="group__ls__api__event_1ga3a6bd302254868e90a456f7c81870b04" refkind="member"><highlight class="normal"><ref refid="ls__err_8h_1aae19b3413a94f08b408300bef1b40d88" kindref="member">ls_err_t</ref><sp/><ref refid="group__ls__api__event_1ga3a6bd302254868e90a456f7c81870b04" kindref="member">ls_event_init</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="166"><highlight class="normal"></highlight></codeline>
+<codeline lineno="177" refid="group__ls__api__event_1ga9e94cae316ff2dc420a7ab6596e5ced9" refkind="member"><highlight class="normal"><ref refid="ls__err_8h_1aae19b3413a94f08b408300bef1b40d88" kindref="member">ls_err_t</ref><sp/><ref refid="group__ls__api__event_1ga9e94cae316ff2dc420a7ab6596e5ced9" kindref="member">ls_event_deinit</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="178"><highlight class="normal"></highlight></codeline>
+<codeline lineno="192" refid="group__ls__api__event_1ga6f97dfcc0bec3c7c2324f63781c4f7e8" refkind="member"><highlight class="normal"><ref refid="ls__err_8h_1aae19b3413a94f08b408300bef1b40d88" kindref="member">ls_err_t</ref><sp/><ref refid="group__ls__api__event_1ga6f97dfcc0bec3c7c2324f63781c4f7e8" kindref="member">ls_event_wait</ref>(<ref refid="group__ls__api__event_1ga8e1aa07a2a4e5fb9275943d957c3480d" kindref="member">event_module_t</ref><sp/>event_module_id,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>event_id,<sp/>uint32_t<sp/>timeout_ms);</highlight></codeline>
+<codeline lineno="193"><highlight class="normal"></highlight></codeline>
+<codeline lineno="194"><highlight class="normal"></highlight></codeline>
+<codeline lineno="195" refid="group__ls__api__event_1ga58761cb9129dba91037d857226379cd3" refkind="member"><highlight class="normal"><ref refid="ls__err_8h_1aae19b3413a94f08b408300bef1b40d88" kindref="member">ls_err_t</ref><sp/><ref refid="group__ls__api__event_1ga58761cb9129dba91037d857226379cd3" kindref="member">ls_event_clear</ref>(<ref refid="group__ls__api__event_1ga8e1aa07a2a4e5fb9275943d957c3480d" kindref="member">event_module_t</ref><sp/>event_module_id,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>event_id);</highlight></codeline>
+<codeline lineno="196"><highlight class="normal"></highlight></codeline>
+<codeline lineno="200"><highlight class="normal"></highlight><highlight class="preprocessor">#ifdef<sp/>__cplusplus</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="201"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="202"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight></codeline>
+    </programlisting>
+    <location file="arcs-base/hal/chip/arcs/include/ls_event.h"/>
+  </compounddef>
+</doxygen>

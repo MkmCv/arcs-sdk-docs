@@ -1,0 +1,28 @@
+var structAPC__REG__APC__INTR__TX__IRSR__BITS =
+[
+    [ "I2S0_ERR_IRSR", "structAPC__REG__APC__INTR__TX__IRSR__BITS.html#ae696533535790832394c2686a99093ed", null ],
+    [ "I2S1_ERR_IRSR", "structAPC__REG__APC__INTR__TX__IRSR__BITS.html#aeda5c872cbead9904d2b39a973a195c1", null ],
+    [ "RESV_24_31", "structAPC__REG__APC__INTR__TX__IRSR__BITS.html#a213f274cc672dcba90ea44b94347e14d", null ],
+    [ "TX_CH0_FIFO_VLD_IRSR", "structAPC__REG__APC__INTR__TX__IRSR__BITS.html#a9ba9d28cf5563cedd78532f8e243b0c7", null ],
+    [ "TX_CH0_L_DMA_REQ_IRSR", "structAPC__REG__APC__INTR__TX__IRSR__BITS.html#aed07bb9afec6e9e97f4286191c54000b", null ],
+    [ "TX_CH0_L_FIFO_EMP_IRSR", "structAPC__REG__APC__INTR__TX__IRSR__BITS.html#a5d4a687b93f2203f9f4f2111a796b66c", null ],
+    [ "TX_CH0_L_FIFO_FUL_IRSR", "structAPC__REG__APC__INTR__TX__IRSR__BITS.html#a9cfa6141b2aad8283c12a691e238239e", null ],
+    [ "TX_CH0_L_FIFO_OVFLOW_IRSR", "structAPC__REG__APC__INTR__TX__IRSR__BITS.html#a060a7d847caa7141d5f06df1e97603bd", null ],
+    [ "TX_CH0_L_FIFO_UNFLOW_IRSR", "structAPC__REG__APC__INTR__TX__IRSR__BITS.html#a27c87c554f1df41350c3b9b8e2239a4a", null ],
+    [ "TX_CH0_R_DMA_REQ_IRSR", "structAPC__REG__APC__INTR__TX__IRSR__BITS.html#aaf10bc60e0eae198fee3808ac89f2ef0", null ],
+    [ "TX_CH0_R_FIFO_EMP_IRSR", "structAPC__REG__APC__INTR__TX__IRSR__BITS.html#a4526bf38c70d50f5863763efeae9c016", null ],
+    [ "TX_CH0_R_FIFO_FUL_IRSR", "structAPC__REG__APC__INTR__TX__IRSR__BITS.html#a250a6b19dd9a62c750105abf70de9e3f", null ],
+    [ "TX_CH0_R_FIFO_OVFLOW_IRSR", "structAPC__REG__APC__INTR__TX__IRSR__BITS.html#aafdec643c409e9710fb72d81b76549b5", null ],
+    [ "TX_CH0_R_FIFO_UNFLOW_IRSR", "structAPC__REG__APC__INTR__TX__IRSR__BITS.html#a576ae783eed34d6725b8e6d51e1db549", null ],
+    [ "TX_CH1_FIFO_VLD_IRSR", "structAPC__REG__APC__INTR__TX__IRSR__BITS.html#a251cbc6db25c13c2b5d6bff1247d2851", null ],
+    [ "TX_CH1_L_DMA_REQ_IRSR", "structAPC__REG__APC__INTR__TX__IRSR__BITS.html#ab5c28050b71650358a060962420e7383", null ],
+    [ "TX_CH1_L_FIFO_EMP_IRSR", "structAPC__REG__APC__INTR__TX__IRSR__BITS.html#a6326f702db6ecdaccd0d7d60fb9cecf6", null ],
+    [ "TX_CH1_L_FIFO_FUL_IRSR", "structAPC__REG__APC__INTR__TX__IRSR__BITS.html#ad45a5591beb6b5753f1dea9a50f95d76", null ],
+    [ "TX_CH1_L_FIFO_OVFLOW_IRSR", "structAPC__REG__APC__INTR__TX__IRSR__BITS.html#ac379ab263e2ef00c8209b6f32dbf2cda", null ],
+    [ "TX_CH1_L_FIFO_UNFLOW_IRSR", "structAPC__REG__APC__INTR__TX__IRSR__BITS.html#a3120d55772955707d61311d37c94fd3d", null ],
+    [ "TX_CH1_R_DMA_REQ_IRSR", "structAPC__REG__APC__INTR__TX__IRSR__BITS.html#afe7e019f60efc5513caa4397cf69357d", null ],
+    [ "TX_CH1_R_FIFO_EMP_IRSR", "structAPC__REG__APC__INTR__TX__IRSR__BITS.html#a9b24e0db1bb3ab4deb4dc094124da270", null ],
+    [ "TX_CH1_R_FIFO_FUL_IRSR", "structAPC__REG__APC__INTR__TX__IRSR__BITS.html#a483be6d8d76249551a2db955b8fb7849", null ],
+    [ "TX_CH1_R_FIFO_OVFLOW_IRSR", "structAPC__REG__APC__INTR__TX__IRSR__BITS.html#a65e0713fb8055a9e7edc5033435552fc", null ],
+    [ "TX_CH1_R_FIFO_UNFLOW_IRSR", "structAPC__REG__APC__INTR__TX__IRSR__BITS.html#a224fd8352b8001611e8ff0c4fc38fff4", null ]
+];

@@ -1,0 +1,27 @@
+var lite__adc__proxy_8c =
+[
+    [ "adc_msg_t", "unionadc__msg__t.html", "unionadc__msg__t" ],
+    [ "ADC_MSG_QUEUE_CNT", "lite__adc__proxy_8c.html#aa2fd9b7cd3ed56dda1da7cf3d284a547", null ],
+    [ "ADC_MSG_TIMEOUT", "lite__adc__proxy_8c.html#a7f065379a4ec98c7e1f8537a56103630", null ],
+    [ "PSRAM_BASE", "lite__adc__proxy_8c.html#a2359cfe6431931dcfb90d2482df9b164", null ],
+    [ "adc_msg_cb", "lite__adc__proxy_8c.html#ac2f6e12b4ed7ea099e6478983f338965", null ],
+    [ "adc_msg_sync", "lite__adc__proxy_8c.html#ab78b8990586aa4f03ee06305ba35a7cc", null ],
+    [ "lite_adc_available", "lite__adc__proxy_8c.html#a180161a739bba92ba8ce6d4e4ce1606a", null ],
+    [ "lite_adc_ctrl", "lite__adc__proxy_8c.html#a71cbb674d3bc7f544565a268f3e8ab2e", null ],
+    [ "lite_adc_deinit", "lite__adc__proxy_8c.html#aab14284e9717d4e7a9807f10706bd4ec", null ],
+    [ "lite_adc_init", "lite__adc__proxy_8c.html#a46faa5c0dccc23a35fe26eb93e2cecf8", null ],
+    [ "lite_adc_msg_init", "lite__adc__proxy_8c.html#a597381b1d0107c0c7c1359f281421d41", null ],
+    [ "lite_adc_read", "lite__adc__proxy_8c.html#ab7ba9036ebffd816786af919c2e1b5f7", null ],
+    [ "adc_ctrl_para", "lite__adc__proxy_8c.html#a4c2814172d1c7d8a90f9457899257d59", null ],
+    [ "adc_ctrl_sem", "lite__adc__proxy_8c.html#a0e82a4530a83464adea1072aab8b3c8e", null ],
+    [ "adc_queue", "lite__adc__proxy_8c.html#a9b1190ed4e4a43697e16a7e3eeab2fb1", null ],
+    [ "adc_sem", "lite__adc__proxy_8c.html#a8475104bd11183c48d1c4835cd8b24ce", null ],
+    [ "al", "lite__adc__proxy_8c.html#a1e6e17c894a2f7008fa0e5c8c293466a", null ],
+    [ "ar", "lite__adc__proxy_8c.html#a03f9008b60f43c99d2e07fe8c3c12756", null ],
+    [ "dl", "lite__adc__proxy_8c.html#aab77a57dba7492bf74218d76ab63db45", null ],
+    [ "dr", "lite__adc__proxy_8c.html#a6bdffb26f6cb9594082635880c9ce38e", null ],
+    [ "gain", "lite__adc__proxy_8c.html#a46e09ba88d9c6ffeb875b419f1650424", null ],
+    [ "hpf", "lite__adc__proxy_8c.html#afe5d26a1f2f1196b06575999448f97a5", null ],
+    [ "para", "lite__adc__proxy_8c.html#a20fec209903fde03f520d944b7c65e92", null ],
+    [ "uarg", "lite__adc__proxy_8c.html#a9a75c2d826af04c3bd71bd6cdc0d5189", null ]
+];

@@ -1,0 +1,119 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="spinlock_8h" kind="file" language="C++">
+    <compoundname>spinlock.h</compoundname>
+    <includes local="yes">core_feature_base.h</includes>
+    <incdepgraph>
+      <node id="1">
+        <label>arcs-base/hal/chip/arcs/include/spinlock.h</label>
+        <link refid="spinlock_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>core_feature_base.h</label>
+      </node>
+    </incdepgraph>
+    <innerclass refid="structspinlock" prot="public">spinlock</innerclass>
+    <sectiondef kind="func">
+      <memberdef kind="function" id="spinlock_8h_1ad608ef900a8841765cecca0cde8ce05e" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>__STATIC_FORCEINLINE void</type>
+        <definition>__STATIC_FORCEINLINE void spinlock_init</definition>
+        <argsstring>(spinlock *lock)</argsstring>
+        <name>spinlock_init</name>
+        <param>
+          <type><ref refid="structspinlock" kindref="compound">spinlock</ref> *</type>
+          <declname>lock</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/spinlock.h" line="10" column="27" bodyfile="arcs-base/hal/chip/arcs/include/spinlock.h" bodystart="10" bodyend="13"/>
+      </memberdef>
+      <memberdef kind="function" id="spinlock_8h_1a5862e7bedf41b8df13fcaf21d4b07170" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>__STATIC_FORCEINLINE void</type>
+        <definition>__STATIC_FORCEINLINE void spinlock_lock</definition>
+        <argsstring>(spinlock *lock)</argsstring>
+        <name>spinlock_lock</name>
+        <param>
+          <type><ref refid="structspinlock" kindref="compound">spinlock</ref> *</type>
+          <declname>lock</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/spinlock.h" line="15" column="27" bodyfile="arcs-base/hal/chip/arcs/include/spinlock.h" bodystart="15" bodyend="30"/>
+      </memberdef>
+      <memberdef kind="function" id="spinlock_8h_1a4601d748703c90f97a92331e83aaf7fa" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>__STATIC_FORCEINLINE void</type>
+        <definition>__STATIC_FORCEINLINE void spinlock_unlock</definition>
+        <argsstring>(spinlock *lock)</argsstring>
+        <name>spinlock_unlock</name>
+        <param>
+          <type><ref refid="structspinlock" kindref="compound">spinlock</ref> *</type>
+          <declname>lock</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/spinlock.h" line="32" column="27" bodyfile="arcs-base/hal/chip/arcs/include/spinlock.h" bodystart="32" bodyend="35"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="preprocessor">#ifndef<sp/>__SPIN_LOCK_H_</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="2"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>__SPIN_LOCK_H_</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="3"><highlight class="normal"></highlight></codeline>
+<codeline lineno="4"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;core_feature_base.h&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="5"><highlight class="normal"></highlight></codeline>
+<codeline lineno="6" refid="structspinlock" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal">{</highlight></codeline>
+<codeline lineno="7" refid="structspinlock_1af97a96ac9bb76efc28f5c706aed50ba7" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/><ref refid="structspinlock_1af97a96ac9bb76efc28f5c706aed50ba7" kindref="member">state</ref>;</highlight></codeline>
+<codeline lineno="8"><highlight class="normal">}<sp/><ref refid="structspinlock" kindref="compound">spinlock</ref>;</highlight></codeline>
+<codeline lineno="9"><highlight class="normal"></highlight></codeline>
+<codeline lineno="10" refid="spinlock_8h_1ad608ef900a8841765cecca0cde8ce05e" refkind="member"><highlight class="normal">__STATIC_FORCEINLINE<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="spinlock_8h_1ad608ef900a8841765cecca0cde8ce05e" kindref="member">spinlock_init</ref>(<ref refid="structspinlock" kindref="compound">spinlock</ref><sp/>*lock)</highlight></codeline>
+<codeline lineno="11"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="12"><highlight class="normal"><sp/><sp/><sp/><sp/>lock-&gt;<ref refid="structspinlock_1af97a96ac9bb76efc28f5c706aed50ba7" kindref="member">state</ref><sp/>=<sp/>0;</highlight></codeline>
+<codeline lineno="13"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="14"><highlight class="normal"></highlight></codeline>
+<codeline lineno="15" refid="spinlock_8h_1a5862e7bedf41b8df13fcaf21d4b07170" refkind="member"><highlight class="normal">__STATIC_FORCEINLINE<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="spinlock_8h_1a5862e7bedf41b8df13fcaf21d4b07170" kindref="member">spinlock_lock</ref>(<ref refid="structspinlock" kindref="compound">spinlock</ref><sp/>*lock)</highlight></codeline>
+<codeline lineno="16"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="17"><highlight class="normal"><sp/><sp/><sp/>uint32_t<sp/>old;</highlight></codeline>
+<codeline lineno="18"><highlight class="normal"><sp/><sp/><sp/>uint32_t<sp/>backoff<sp/>=<sp/>10;</highlight></codeline>
+<codeline lineno="19"><highlight class="normal"><sp/><sp/><sp/></highlight><highlight class="keywordflow">do</highlight><highlight class="normal"><sp/>{</highlight></codeline>
+<codeline lineno="20"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Use<sp/>amoswap<sp/>as<sp/>spinlock</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="21"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/>old<sp/>=<sp/>__AMOSWAP_W((&amp;(lock-&gt;<ref refid="structspinlock_1af97a96ac9bb76efc28f5c706aed50ba7" kindref="member">state</ref>)),<sp/>1);</highlight></codeline>
+<codeline lineno="22"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(old<sp/>==<sp/>0)<sp/>{</highlight></codeline>
+<codeline lineno="23"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">break</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="24"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="25"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">for</highlight><highlight class="normal"><sp/>(</highlight><highlight class="keyword">volatile</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>i<sp/>=<sp/>0;<sp/>i<sp/>&lt;<sp/>backoff;<sp/>i<sp/>++)<sp/>{</highlight></codeline>
+<codeline lineno="26"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>__NOP();</highlight></codeline>
+<codeline lineno="27"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="28"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/>backoff<sp/>+=<sp/>10;</highlight></codeline>
+<codeline lineno="29"><highlight class="normal"><sp/><sp/><sp/>}<sp/></highlight><highlight class="keywordflow">while</highlight><highlight class="normal"><sp/>(1);</highlight></codeline>
+<codeline lineno="30"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="31"><highlight class="normal"></highlight></codeline>
+<codeline lineno="32" refid="spinlock_8h_1a4601d748703c90f97a92331e83aaf7fa" refkind="member"><highlight class="normal">__STATIC_FORCEINLINE<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="spinlock_8h_1a4601d748703c90f97a92331e83aaf7fa" kindref="member">spinlock_unlock</ref>(<ref refid="structspinlock" kindref="compound">spinlock</ref><sp/>*lock)</highlight></codeline>
+<codeline lineno="33"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="34"><highlight class="normal"><sp/><sp/><sp/><sp/>lock-&gt;<ref refid="structspinlock_1af97a96ac9bb76efc28f5c706aed50ba7" kindref="member">state</ref><sp/>=<sp/>0;</highlight></codeline>
+<codeline lineno="35"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="36"><highlight class="normal"></highlight></codeline>
+<codeline lineno="37"><highlight class="normal"></highlight></codeline>
+<codeline lineno="38"><highlight class="normal"><sp/><sp/></highlight></codeline>
+<codeline lineno="39"><highlight class="normal"></highlight><highlight class="preprocessor">#endif<sp/></highlight><highlight class="comment">/*<sp/>__SPIN_LOCK_H_<sp/>*/</highlight><highlight class="preprocessor"></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="40"><highlight class="normal"><sp/></highlight></codeline>
+    </programlisting>
+    <location file="arcs-base/hal/chip/arcs/include/spinlock.h"/>
+  </compounddef>
+</doxygen>

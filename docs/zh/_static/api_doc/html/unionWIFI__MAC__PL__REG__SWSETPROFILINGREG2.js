@@ -1,0 +1,5 @@
+var unionWIFI__MAC__PL__REG__SWSETPROFILINGREG2 =
+[
+    [ "all", "unionWIFI__MAC__PL__REG__SWSETPROFILINGREG2.html#a576a70153643c6ebe1da4c6d1b104f7f", null ],
+    [ "bit", "unionWIFI__MAC__PL__REG__SWSETPROFILINGREG2.html#a8f88514f53324a2428817a00ad233cd5", null ]
+];

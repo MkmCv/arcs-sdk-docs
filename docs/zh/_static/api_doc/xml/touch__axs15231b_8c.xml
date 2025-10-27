@@ -1,0 +1,1230 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="touch__axs15231b_8c" kind="file" language="C++">
+    <compoundname>touch_axs15231b.c</compoundname>
+    <includes local="no">stdint.h</includes>
+    <includes local="no">string.h</includes>
+    <includes refid="touch__axs15231b_8h" local="yes">touch_axs15231b.h</includes>
+    <includes refid="Driver__Common_8h" local="yes">Driver_Common.h</includes>
+    <includes refid="log__print_8h" local="yes">log_print.h</includes>
+    <includes refid="systick_8h" local="yes">systick.h</includes>
+    <includes refid="arcs__ap_8h" local="yes">arcs_ap.h</includes>
+    <includes refid="IOMuxManager_8h" local="yes">IOMuxManager.h</includes>
+    <includes refid="Driver__GPIO_8h" local="yes">Driver_GPIO.h</includes>
+    <includes refid="Driver__I2C_8h" local="yes">Driver_I2C.h</includes>
+    <incdepgraph>
+      <node id="9">
+        <label>Driver_Common.h</label>
+        <link refid="Driver__Common_8h"/>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+      </node>
+      <node id="66">
+        <label>Driver_GPIO.h</label>
+        <link refid="Driver__GPIO_8h"/>
+        <childnode refid="9" relation="include">
+        </childnode>
+      </node>
+      <node id="67">
+        <label>Driver_I2C.h</label>
+        <link refid="Driver__I2C_8h"/>
+        <childnode refid="9" relation="include">
+        </childnode>
+      </node>
+      <node id="65">
+        <label>IOMuxManager.h</label>
+        <link refid="IOMuxManager_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="9" relation="include">
+        </childnode>
+      </node>
+      <node id="13">
+        <label>arcs_ap.h</label>
+        <link refid="arcs__ap_8h"/>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="14" relation="include">
+        </childnode>
+        <childnode refid="15" relation="include">
+        </childnode>
+        <childnode refid="16" relation="include">
+        </childnode>
+        <childnode refid="17" relation="include">
+        </childnode>
+        <childnode refid="18" relation="include">
+        </childnode>
+        <childnode refid="19" relation="include">
+        </childnode>
+        <childnode refid="20" relation="include">
+        </childnode>
+        <childnode refid="21" relation="include">
+        </childnode>
+        <childnode refid="22" relation="include">
+        </childnode>
+        <childnode refid="23" relation="include">
+        </childnode>
+        <childnode refid="24" relation="include">
+        </childnode>
+        <childnode refid="25" relation="include">
+        </childnode>
+        <childnode refid="26" relation="include">
+        </childnode>
+        <childnode refid="27" relation="include">
+        </childnode>
+        <childnode refid="28" relation="include">
+        </childnode>
+        <childnode refid="29" relation="include">
+        </childnode>
+        <childnode refid="30" relation="include">
+        </childnode>
+        <childnode refid="31" relation="include">
+        </childnode>
+        <childnode refid="32" relation="include">
+        </childnode>
+        <childnode refid="33" relation="include">
+        </childnode>
+        <childnode refid="34" relation="include">
+        </childnode>
+        <childnode refid="35" relation="include">
+        </childnode>
+        <childnode refid="36" relation="include">
+        </childnode>
+        <childnode refid="37" relation="include">
+        </childnode>
+        <childnode refid="38" relation="include">
+        </childnode>
+        <childnode refid="39" relation="include">
+        </childnode>
+        <childnode refid="40" relation="include">
+        </childnode>
+        <childnode refid="41" relation="include">
+        </childnode>
+        <childnode refid="42" relation="include">
+        </childnode>
+        <childnode refid="43" relation="include">
+        </childnode>
+        <childnode refid="44" relation="include">
+        </childnode>
+        <childnode refid="45" relation="include">
+        </childnode>
+        <childnode refid="46" relation="include">
+        </childnode>
+        <childnode refid="47" relation="include">
+        </childnode>
+        <childnode refid="48" relation="include">
+        </childnode>
+        <childnode refid="49" relation="include">
+        </childnode>
+        <childnode refid="50" relation="include">
+        </childnode>
+        <childnode refid="51" relation="include">
+        </childnode>
+        <childnode refid="52" relation="include">
+        </childnode>
+        <childnode refid="53" relation="include">
+        </childnode>
+        <childnode refid="54" relation="include">
+        </childnode>
+        <childnode refid="55" relation="include">
+        </childnode>
+        <childnode refid="56" relation="include">
+        </childnode>
+        <childnode refid="57" relation="include">
+        </childnode>
+        <childnode refid="58" relation="include">
+        </childnode>
+        <childnode refid="59" relation="include">
+        </childnode>
+        <childnode refid="60" relation="include">
+        </childnode>
+        <childnode refid="61" relation="include">
+        </childnode>
+        <childnode refid="62" relation="include">
+        </childnode>
+        <childnode refid="63" relation="include">
+        </childnode>
+        <childnode refid="64" relation="include">
+        </childnode>
+      </node>
+      <node id="14">
+        <label>arcs_ap_base.h</label>
+        <link refid="arcs__ap__base_8h"/>
+      </node>
+      <node id="10">
+        <label>log_print.h</label>
+        <link refid="log__print_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="11" relation="include">
+        </childnode>
+      </node>
+      <node id="15">
+        <label>aon_ctrl_reg.h</label>
+        <link refid="aon__ctrl__reg_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+      <node id="16">
+        <label>aon_iomux_reg.h</label>
+        <link refid="aon__iomux__reg_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+      <node id="26">
+        <label>aon_timer_reg.h</label>
+        <link refid="aon__timer__reg_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+      <node id="51">
+        <label>aon_wdt_reg.h</label>
+        <link refid="aon__wdt__reg_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+      <node id="25">
+        <label>ap_cfg_reg.h</label>
+        <link refid="ap__cfg__reg_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+      <node id="42">
+        <label>apc_reg.h</label>
+        <link refid="apc__reg_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+      <node id="43">
+        <label>audio_codec_reg.h</label>
+        <link refid="audio__codec__reg_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+      <node id="46">
+        <label>bt_ctrl_top_reg.h</label>
+        <link refid="bt__ctrl__top__reg_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+      <node id="45">
+        <label>bt_modem_reg.h</label>
+        <link refid="bt__modem__reg_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+      <node id="58">
+        <label>calendar_reg.h</label>
+        <link refid="calendar__reg_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+      <node id="19">
+        <label>cmn_buscfg_reg.h</label>
+        <link refid="cmn__buscfg__reg_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+      <node id="54">
+        <label>cmn_mailbox_reg.h</label>
+        <link refid="cmn__mailbox__reg_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+      <node id="18">
+        <label>cmn_syscfg_reg.h</label>
+        <link refid="cmn__syscfg__reg_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+      <node id="17">
+        <label>core_iomux_reg.h</label>
+        <link refid="core__iomux__reg_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+      <node id="47">
+        <label>crypto_aes_reg.h</label>
+        <link refid="crypto__aes__reg_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+      <node id="48">
+        <label>crypto_ecc_reg.h</label>
+        <link refid="crypto__ecc__reg_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+      <node id="49">
+        <label>crypto_hsu_reg.h</label>
+        <link refid="crypto__hsu__reg_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+      <node id="20">
+        <label>dual_timer_reg.h</label>
+        <link refid="dual__timer__reg_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+      <node id="52">
+        <label>efuse_ctrl_reg.h</label>
+        <link refid="efuse__ctrl__reg_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+      <node id="44">
+        <label>flashc_reg.h</label>
+        <link refid="flashc__reg_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+      <node id="53">
+        <label>gp_dmac_reg.h</label>
+        <link refid="gp__dmac__reg_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+      <node id="32">
+        <label>gpadc_reg.h</label>
+        <link refid="gpadc__reg_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+      <node id="21">
+        <label>gpio_reg.h</label>
+        <link refid="gpio__reg_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+      <node id="30">
+        <label>gpt_reg.h</label>
+        <link refid="gpt__reg_8h"/>
+      </node>
+      <node id="33">
+        <label>i2c_reg.h</label>
+        <link refid="i2c__reg_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+      <node id="40">
+        <label>image_d2blender_reg.h</label>
+        <link refid="image__d2blender__reg_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+      <node id="38">
+        <label>image_vic_reg.h</label>
+        <link refid="image__vic__reg_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+      <node id="34">
+        <label>ir_reg.h</label>
+        <link refid="ir__reg_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+      <node id="39">
+        <label>jpeg_reg.h</label>
+        <link refid="jpeg__reg_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+      <node id="50">
+        <label>keysense_reg.h</label>
+        <link refid="keysense__reg_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+      <node id="55">
+        <label>new_dfe_reg.h</label>
+        <link refid="new__dfe__reg_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+      <node id="22">
+        <label>psram_mc_reg.h</label>
+        <link refid="psram__mc__reg_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+      <node id="36">
+        <label>qspi_lcd_reg.h</label>
+        <link refid="qspi__lcd__reg_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+      <node id="37">
+        <label>qspi_sensor_in_reg.h</label>
+        <link refid="qspi__sensor__in__reg_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+      <node id="23">
+        <label>rfif_reg.h</label>
+        <link refid="rfif__reg_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+      <node id="41">
+        <label>rgb_interface_reg.h</label>
+        <link refid="rgb__interface__reg_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+      <node id="29">
+        <label>sdiod_reg.h</label>
+        <link refid="sdiod__reg_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+      <node id="28">
+        <label>sdioh_reg.h</label>
+        <link refid="sdioh__reg_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+      <node id="35">
+        <label>spi_reg.h</label>
+        <link refid="spi__reg_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+      <node id="31">
+        <label>trng_reg.h</label>
+        <link refid="trng__reg_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+      <node id="24">
+        <label>uart_reg.h</label>
+        <link refid="uart__reg_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+      <node id="27">
+        <label>usb_reg.h</label>
+        <link refid="usb__reg_8h"/>
+      </node>
+      <node id="57">
+        <label>wdt_reg.h</label>
+        <link refid="wdt__reg_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+      <node id="59">
+        <label>wifi_crm_reg.h</label>
+        <link refid="wifi__crm__reg_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+      <node id="56">
+        <label>wifi_ctrl_reg.h</label>
+        <link refid="wifi__ctrl__reg_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+      <node id="62">
+        <label>wifi_la_reg.h</label>
+        <link refid="wifi__la__reg_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+      <node id="61">
+        <label>wifi_mac_pl_reg.h</label>
+        <link refid="wifi__mac__pl__reg_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+      <node id="60">
+        <label>wifi_mac_reg.h</label>
+        <link refid="wifi__mac__reg_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+      <node id="12">
+        <label>systick.h</label>
+        <link refid="systick_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+      <node id="7">
+        <label>lisa_touch.h</label>
+        <link refid="lisa__touch_8h"/>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+      </node>
+      <node id="1">
+        <label>components/touch/touch_axs15231b.c</label>
+        <link refid="touch__axs15231b_8c"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="9" relation="include">
+        </childnode>
+        <childnode refid="10" relation="include">
+        </childnode>
+        <childnode refid="12" relation="include">
+        </childnode>
+        <childnode refid="13" relation="include">
+        </childnode>
+        <childnode refid="65" relation="include">
+        </childnode>
+        <childnode refid="66" relation="include">
+        </childnode>
+        <childnode refid="67" relation="include">
+        </childnode>
+      </node>
+      <node id="4">
+        <label>touch_axs15231b.h</label>
+        <link refid="touch__axs15231b_8h"/>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+      </node>
+      <node id="63">
+        <label>nmsis_core.h</label>
+      </node>
+      <node id="11">
+        <label>stdarg.h</label>
+      </node>
+      <node id="8">
+        <label>stdbool.h</label>
+      </node>
+      <node id="5">
+        <label>stddef.h</label>
+      </node>
+      <node id="2">
+        <label>stdint.h</label>
+      </node>
+      <node id="6">
+        <label>stdlib.h</label>
+      </node>
+      <node id="3">
+        <label>string.h</label>
+      </node>
+      <node id="64">
+        <label>system_RISCVN300.h</label>
+      </node>
+    </incdepgraph>
+    <sectiondef kind="define">
+      <memberdef kind="define" id="touch__axs15231b_8c_1a456f8fd148ce2be6f88316b944ecbd47" prot="public" static="no">
+        <name>IIC0_SLAVE_ADDRESS</name>
+        <initializer>(0x3b)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="components/touch/touch_axs15231b.c" line="25" column="9" bodyfile="components/touch/touch_axs15231b.c" bodystart="25" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="touch__axs15231b_8c_1ad3697fe0639356df8559c1e341bbe73d" prot="public" static="no">
+        <name>AXS_TOUCH_GESTURE_POS</name>
+        <initializer>0</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="components/touch/touch_axs15231b.c" line="27" column="9" bodyfile="components/touch/touch_axs15231b.c" bodystart="27" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="touch__axs15231b_8c_1adb74488f81e7a7c771f9713b792d0185" prot="public" static="no">
+        <name>AXS_TOUCH_POINT_NUM_POS</name>
+        <initializer>1</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="components/touch/touch_axs15231b.c" line="28" column="9" bodyfile="components/touch/touch_axs15231b.c" bodystart="28" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="touch__axs15231b_8c_1a795aac569c00560697c0255db5ebf4f9" prot="public" static="no">
+        <name>AXS_TOUCH_EVENT_POS</name>
+        <initializer>2</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="components/touch/touch_axs15231b.c" line="29" column="9" bodyfile="components/touch/touch_axs15231b.c" bodystart="29" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="touch__axs15231b_8c_1a6aaca8680cbe2209b826fff3b71369d2" prot="public" static="no">
+        <name>AXS_TOUCH_X_H_POS</name>
+        <initializer>2</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="components/touch/touch_axs15231b.c" line="30" column="9" bodyfile="components/touch/touch_axs15231b.c" bodystart="30" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="touch__axs15231b_8c_1a8e1d1c135a6bd3bc6375b6541ec5f9fc" prot="public" static="no">
+        <name>AXS_TOUCH_X_L_POS</name>
+        <initializer>3</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="components/touch/touch_axs15231b.c" line="31" column="9" bodyfile="components/touch/touch_axs15231b.c" bodystart="31" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="touch__axs15231b_8c_1accb311441ac505747e4659e15449e1aa" prot="public" static="no">
+        <name>AXS_TOUCH_ID_POS</name>
+        <initializer>4</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="components/touch/touch_axs15231b.c" line="32" column="9" bodyfile="components/touch/touch_axs15231b.c" bodystart="32" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="touch__axs15231b_8c_1aca43efc101404286ebc76048bc60054e" prot="public" static="no">
+        <name>AXS_TOUCH_Y_H_POS</name>
+        <initializer>4</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="components/touch/touch_axs15231b.c" line="33" column="9" bodyfile="components/touch/touch_axs15231b.c" bodystart="33" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="touch__axs15231b_8c_1aec2e807b7667040282a3312532374039" prot="public" static="no">
+        <name>AXS_TOUCH_Y_L_POS</name>
+        <initializer>5</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="components/touch/touch_axs15231b.c" line="34" column="9" bodyfile="components/touch/touch_axs15231b.c" bodystart="34" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="touch__axs15231b_8c_1afb082fa47817d6c238e01d34ae6bfa16" prot="public" static="no">
+        <name>AXS_TOUCH_WEIGHT_POS</name>
+        <initializer>6</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="components/touch/touch_axs15231b.c" line="35" column="9" bodyfile="components/touch/touch_axs15231b.c" bodystart="35" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="touch__axs15231b_8c_1a298e49f385c2164608e1f03abbb4f911" prot="public" static="no">
+        <name>AXS_TOUCH_AREA_POS</name>
+        <initializer>7</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="components/touch/touch_axs15231b.c" line="36" column="9" bodyfile="components/touch/touch_axs15231b.c" bodystart="36" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="touch__axs15231b_8c_1acaabc8ab8036f81c282f7cad62be2230" prot="public" static="no">
+        <name>AXS_TOUCH_DOWN</name>
+        <initializer>0</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="components/touch/touch_axs15231b.c" line="38" column="9" bodyfile="components/touch/touch_axs15231b.c" bodystart="38" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="touch__axs15231b_8c_1a7b5e5064c1bf9275133c017c6dc763d3" prot="public" static="no">
+        <name>AXS_TOUCH_UP</name>
+        <initializer>1</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="components/touch/touch_axs15231b.c" line="39" column="9" bodyfile="components/touch/touch_axs15231b.c" bodystart="39" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="touch__axs15231b_8c_1a801c083480b9afce1137a1de8379a1dd" prot="public" static="no">
+        <name>AXS_TOUCH_CONTACT</name>
+        <initializer>2</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="components/touch/touch_axs15231b.c" line="40" column="9" bodyfile="components/touch/touch_axs15231b.c" bodystart="40" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="touch__axs15231b_8c_1ae36aca5baf9b6b7d74992aef00686d67" prot="public" static="no">
+        <name>delay_ms</name>
+        <initializer><ref refid="systick_8h_1afe29dbe3fd4f039b3bbbdb02a4d42c2a" kindref="member">SysTick_Delay_Ms</ref></initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="components/touch/touch_axs15231b.c" line="42" column="9" bodyfile="components/touch/touch_axs15231b.c" bodystart="42" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="var">
+      <memberdef kind="variable" id="touch__axs15231b_8c_1ad112d0cf9aa1aacc86c6523660812416" prot="public" static="yes" mutable="no">
+        <type>void *</type>
+        <definition>void* gI2CDev</definition>
+        <argsstring></argsstring>
+        <name>gI2CDev</name>
+        <initializer>= <ref refid="ic__message_8c_1a070d2ce7b6bb7e5c05602aa8c308d0c4" kindref="member">NULL</ref></initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="components/touch/touch_axs15231b.c" line="15" column="13" bodyfile="components/touch/touch_axs15231b.c" bodystart="15" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="touch__axs15231b_8c_1a0c810758857467b261c0d329c4c6fc42" prot="public" static="yes" mutable="no">
+        <type>void *</type>
+        <definition>void* gGpioADev</definition>
+        <argsstring></argsstring>
+        <name>gGpioADev</name>
+        <initializer>= <ref refid="ic__message_8c_1a070d2ce7b6bb7e5c05602aa8c308d0c4" kindref="member">NULL</ref></initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="components/touch/touch_axs15231b.c" line="16" column="13" bodyfile="components/touch/touch_axs15231b.c" bodystart="16" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="touch__axs15231b_8c_1a459cb5985ebad769253bbfbd0b3d3f6b" prot="public" static="yes" mutable="no">
+        <type>void *</type>
+        <definition>void* gGpioBDev</definition>
+        <argsstring></argsstring>
+        <name>gGpioBDev</name>
+        <initializer>= <ref refid="ic__message_8c_1a070d2ce7b6bb7e5c05602aa8c308d0c4" kindref="member">NULL</ref></initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="components/touch/touch_axs15231b.c" line="17" column="13" bodyfile="components/touch/touch_axs15231b.c" bodystart="17" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="touch__axs15231b_8c_1ad4bb9e57810c8cd8004a3ee97544e62f" prot="public" static="yes" mutable="no">
+        <type>volatile uint32_t</type>
+        <definition>volatile uint32_t I2C_M_Event</definition>
+        <argsstring></argsstring>
+        <name>I2C_M_Event</name>
+        <initializer>= 0</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="components/touch/touch_axs15231b.c" line="18" column="26" bodyfile="components/touch/touch_axs15231b.c" bodystart="18" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="touch__axs15231b_8c_1a39a44aa9ae2abb4dba855214f93bb2ff" prot="public" static="yes" mutable="no">
+        <type>bool</type>
+        <definition>bool last_pressed</definition>
+        <argsstring></argsstring>
+        <name>last_pressed</name>
+        <initializer>= <ref refid="lisa__typedef_8h_1a65e9886d74aaee76545e83dd09011727" kindref="member">false</ref></initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="components/touch/touch_axs15231b.c" line="22" column="13" bodyfile="components/touch/touch_axs15231b.c" bodystart="22" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="touch__axs15231b_8c_1ae62217d9275d483dd15d497ea3ad2b1e" prot="public" static="yes" mutable="no">
+        <type>uint8_t</type>
+        <definition>uint8_t touch_int_pin</definition>
+        <argsstring></argsstring>
+        <name>touch_int_pin</name>
+        <initializer>= 0</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="components/touch/touch_axs15231b.c" line="23" column="16" bodyfile="components/touch/touch_axs15231b.c" bodystart="23" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="touch__axs15231b_8c_1abda0f37dcac959823ce934ab3326e329" prot="public" static="yes" mutable="no">
+        <type><ref refid="lisa__touch_8h_1a7d8aac6d509b9dbc198f1f17f3d74c07" kindref="member">lisa_touch_callback_t</ref></type>
+        <definition>lisa_touch_callback_t callback</definition>
+        <argsstring></argsstring>
+        <name>callback</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="components/touch/touch_axs15231b.c" line="44" column="30" bodyfile="components/touch/touch_axs15231b.c" bodystart="44" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="touch__axs15231b_8c_1aedeffc7d23da25d52b9a50045189fe2b" prot="public" static="yes" mutable="no">
+        <type>bool</type>
+        <definition>bool initialized</definition>
+        <argsstring></argsstring>
+        <name>initialized</name>
+        <initializer>= <ref refid="lisa__typedef_8h_1a65e9886d74aaee76545e83dd09011727" kindref="member">false</ref></initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="components/touch/touch_axs15231b.c" line="45" column="13" bodyfile="components/touch/touch_axs15231b.c" bodystart="45" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="touch__axs15231b_8c_1a6d90c6f481c34c3ffa0f94cab9bb8eac" prot="public" static="yes" mutable="no">
+        <type>const struct <ref refid="structtouch__driver__api" kindref="compound">touch_driver_api</ref></type>
+        <definition>const struct touch_driver_api axs15231b_driver_api</definition>
+        <argsstring></argsstring>
+        <name>axs15231b_driver_api</name>
+        <initializer>= {
+    .read_coordinates = <ref refid="touch__axs15231b_8c_1ae2e6819a9b190b6e8b9277b8a4c75944" kindref="member">axs15231b_read_coordinates</ref>,
+    .set_int_callback = <ref refid="touch__axs15231b_8c_1a121a2b330c14328e6e5d1aff3275d4e7" kindref="member">axs15231b_set_int_callback</ref>,
+    .set_enable = <ref refid="touch__axs15231b_8c_1ac0a930d1275fcf3fd19b7dfe21454946" kindref="member">axs15231b_set_enable</ref>,
+    .set_inverted_x = <ref refid="touch__axs15231b_8c_1aa480dd3003184cb7877f66c16ef01971" kindref="member">axs15231b_set_inverted_x</ref>,
+    .set_inverted_y = <ref refid="touch__axs15231b_8c_1a7a5217e3d13a7894251faa39b2685469" kindref="member">axs15231b_set_inverted_y</ref>,
+    .set_swap_xy = <ref refid="touch__axs15231b_8c_1a3ba4bcb3e9b8c71799908988695cddde" kindref="member">axs15231b_set_swap_xy</ref>,
+}</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="components/touch/touch_axs15231b.c" line="188" column="36" bodyfile="components/touch/touch_axs15231b.c" bodystart="188" bodyend="195"/>
+      </memberdef>
+      <memberdef kind="variable" id="touch__axs15231b_8c_1a3fd232b5b8b5db6385eaca64962a517e" prot="public" static="no" mutable="no">
+        <type>const struct <ref refid="structtouch__device" kindref="compound">touch_device</ref></type>
+        <definition>const struct touch_device touch_axs15231b</definition>
+        <argsstring></argsstring>
+        <name>touch_axs15231b</name>
+        <initializer>= {
+    .name = &quot;axs15231b&quot;,
+    .device_init = <ref refid="touch__axs15231b_8c_1a20a31daba73ba4fd43b9cc66838416ed" kindref="member">axs15231b_touch_init</ref>,
+    .api = &amp;<ref refid="display__axs15231b_8c_1af79cfaa8726356f4e59d2709ed400a5d" kindref="member">axs15231b_driver_api</ref>,
+}</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="components/touch/touch_axs15231b.c" line="197" column="25" bodyfile="components/touch/touch_axs15231b.c" bodystart="197" bodyend="201"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="func">
+      <memberdef kind="function" id="touch__axs15231b_8c_1a431e116661df9032e875a003a99e164b" prot="public" static="yes" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>static void I2C_M_EventCallback</definition>
+        <argsstring>(uint32_t event, void *workspace)</argsstring>
+        <name>I2C_M_EventCallback</name>
+        <param>
+          <type>uint32_t</type>
+          <declname>event</declname>
+        </param>
+        <param>
+          <type>void *</type>
+          <declname>workspace</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="components/touch/touch_axs15231b.c" line="47" column="13" bodyfile="components/touch/touch_axs15231b.c" bodystart="47" bodyend="51"/>
+      </memberdef>
+      <memberdef kind="function" id="touch__axs15231b_8c_1ab9089fca2fd3ae0932fc797edd61c7bd" prot="public" static="yes" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>static void GPIO_EventCallback</definition>
+        <argsstring>(uint32_t event, void *workspace)</argsstring>
+        <name>GPIO_EventCallback</name>
+        <param>
+          <type>uint32_t</type>
+          <declname>event</declname>
+        </param>
+        <param>
+          <type>void *</type>
+          <declname>workspace</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="components/touch/touch_axs15231b.c" line="53" column="13" bodyfile="components/touch/touch_axs15231b.c" bodystart="53" bodyend="60"/>
+      </memberdef>
+      <memberdef kind="function" id="touch__axs15231b_8c_1a20a31daba73ba4fd43b9cc66838416ed" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int axs15231b_touch_init</definition>
+        <argsstring>(const touch_hw_config_t *config)</argsstring>
+        <name>axs15231b_touch_init</name>
+        <param>
+          <type>const <ref refid="structtouch__hw__config__t" kindref="compound">touch_hw_config_t</ref> *</type>
+          <declname>config</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="components/touch/touch_axs15231b.c" line="62" column="5" bodyfile="components/touch/touch_axs15231b.c" bodystart="62" bodyend="108"/>
+      </memberdef>
+      <memberdef kind="function" id="touch__axs15231b_8c_1ae2e6819a9b190b6e8b9277b8a4c75944" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int axs15231b_read_coordinates</definition>
+        <argsstring>(uint16_t *x, uint16_t *y, bool *pressed)</argsstring>
+        <name>axs15231b_read_coordinates</name>
+        <param>
+          <type>uint16_t *</type>
+          <declname>x</declname>
+        </param>
+        <param>
+          <type>uint16_t *</type>
+          <declname>y</declname>
+        </param>
+        <param>
+          <type>bool *</type>
+          <declname>pressed</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="components/touch/touch_axs15231b.c" line="110" column="5" bodyfile="components/touch/touch_axs15231b.c" bodystart="110" bodyend="157"/>
+      </memberdef>
+      <memberdef kind="function" id="touch__axs15231b_8c_1a121a2b330c14328e6e5d1aff3275d4e7" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void axs15231b_set_int_callback</definition>
+        <argsstring>(lisa_touch_callback_t cb)</argsstring>
+        <name>axs15231b_set_int_callback</name>
+        <param>
+          <type><ref refid="lisa__touch_8h_1a7d8aac6d509b9dbc198f1f17f3d74c07" kindref="member">lisa_touch_callback_t</ref></type>
+          <declname>cb</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="components/touch/touch_axs15231b.c" line="159" column="6" bodyfile="components/touch/touch_axs15231b.c" bodystart="159" bodyend="162"/>
+      </memberdef>
+      <memberdef kind="function" id="touch__axs15231b_8c_1ac0a930d1275fcf3fd19b7dfe21454946" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int axs15231b_set_enable</definition>
+        <argsstring>(bool enable)</argsstring>
+        <name>axs15231b_set_enable</name>
+        <param>
+          <type>bool</type>
+          <declname>enable</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="components/touch/touch_axs15231b.c" line="164" column="5" bodyfile="components/touch/touch_axs15231b.c" bodystart="164" bodyend="168"/>
+      </memberdef>
+      <memberdef kind="function" id="touch__axs15231b_8c_1aa480dd3003184cb7877f66c16ef01971" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int axs15231b_set_inverted_x</definition>
+        <argsstring>(bool inverted)</argsstring>
+        <name>axs15231b_set_inverted_x</name>
+        <param>
+          <type>bool</type>
+          <declname>inverted</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="components/touch/touch_axs15231b.c" line="170" column="5" bodyfile="components/touch/touch_axs15231b.c" bodystart="170" bodyend="174"/>
+      </memberdef>
+      <memberdef kind="function" id="touch__axs15231b_8c_1a7a5217e3d13a7894251faa39b2685469" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int axs15231b_set_inverted_y</definition>
+        <argsstring>(bool inverted)</argsstring>
+        <name>axs15231b_set_inverted_y</name>
+        <param>
+          <type>bool</type>
+          <declname>inverted</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="components/touch/touch_axs15231b.c" line="176" column="5" bodyfile="components/touch/touch_axs15231b.c" bodystart="176" bodyend="180"/>
+      </memberdef>
+      <memberdef kind="function" id="touch__axs15231b_8c_1a3ba4bcb3e9b8c71799908988695cddde" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int axs15231b_set_swap_xy</definition>
+        <argsstring>(bool swap)</argsstring>
+        <name>axs15231b_set_swap_xy</name>
+        <param>
+          <type>bool</type>
+          <declname>swap</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="components/touch/touch_axs15231b.c" line="182" column="5" bodyfile="components/touch/touch_axs15231b.c" bodystart="182" bodyend="186"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="preprocessor">#include<sp/>&lt;stdint.h&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="2"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;string.h&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="3"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="touch__axs15231b_8h" kindref="compound">touch_axs15231b.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="4"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="Driver__Common_8h" kindref="compound">Driver_Common.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="5"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="log__print_8h" kindref="compound">log_print.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="6"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="systick_8h" kindref="compound">systick.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="7"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="arcs__ap_8h" kindref="compound">arcs_ap.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="8"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="IOMuxManager_8h" kindref="compound">IOMuxManager.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="9"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="Driver__GPIO_8h" kindref="compound">Driver_GPIO.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="10"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="Driver__I2C_8h" kindref="compound">Driver_I2C.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="11"><highlight class="normal"></highlight><highlight class="preprocessor">#ifdef<sp/>CONFIG_CORE_SPINLOCK</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="12"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="core__spinlock_8h" kindref="compound">core_spinlock.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="13"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="14"><highlight class="normal"></highlight></codeline>
+<codeline lineno="15"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*<ref refid="touch__axs15231b_8c_1ad112d0cf9aa1aacc86c6523660812416" kindref="member">gI2CDev</ref><sp/>=<sp/><ref refid="ic__message_8c_1a070d2ce7b6bb7e5c05602aa8c308d0c4" kindref="member">NULL</ref>;</highlight></codeline>
+<codeline lineno="16"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*<ref refid="touch__axs15231b_8c_1a0c810758857467b261c0d329c4c6fc42" kindref="member">gGpioADev</ref><sp/>=<sp/><ref refid="ic__message_8c_1a070d2ce7b6bb7e5c05602aa8c308d0c4" kindref="member">NULL</ref>;</highlight></codeline>
+<codeline lineno="17"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*<ref refid="touch__axs15231b_8c_1a459cb5985ebad769253bbfbd0b3d3f6b" kindref="member">gGpioBDev</ref><sp/>=<sp/><ref refid="ic__message_8c_1a070d2ce7b6bb7e5c05602aa8c308d0c4" kindref="member">NULL</ref>;</highlight></codeline>
+<codeline lineno="18"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">volatile</highlight><highlight class="normal"><sp/>uint32_t<sp/><ref refid="touch__axs15231b_8c_1ad4bb9e57810c8cd8004a3ee97544e62f" kindref="member">I2C_M_Event</ref><sp/>=<sp/>0;</highlight></codeline>
+<codeline lineno="19"><highlight class="normal"></highlight><highlight class="preprocessor">#ifdef<sp/>CONFIG_CORE_SPINLOCK</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="20"><highlight class="normal"><ref refid="core__spinlock_8h_1a60ad5e6445c0fedbca0f2ad524cc01c1" kindref="member">SPINLOCK_DEFINE</ref>(_i2c_spinlock);</highlight></codeline>
+<codeline lineno="21"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="22"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="touch__axs15231b_8c_1a39a44aa9ae2abb4dba855214f93bb2ff" kindref="member">last_pressed</ref><sp/>=<sp/></highlight><highlight class="keyword">false</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="23"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/>uint8_t<sp/><ref refid="touch__axs15231b_8c_1ae62217d9275d483dd15d497ea3ad2b1e" kindref="member">touch_int_pin</ref><sp/>=<sp/>0;</highlight></codeline>
+<codeline lineno="24"><highlight class="normal"></highlight></codeline>
+<codeline lineno="25"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>IIC0_SLAVE_ADDRESS<sp/>(0x3b)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="26"><highlight class="normal"></highlight></codeline>
+<codeline lineno="27"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>AXS_TOUCH_GESTURE_POS<sp/><sp/><sp/>0</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="28"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>AXS_TOUCH_POINT_NUM_POS<sp/>1</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="29"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>AXS_TOUCH_EVENT_POS<sp/><sp/><sp/><sp/><sp/>2</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="30"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>AXS_TOUCH_X_H_POS<sp/><sp/><sp/><sp/><sp/><sp/><sp/>2</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="31"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>AXS_TOUCH_X_L_POS<sp/><sp/><sp/><sp/><sp/><sp/><sp/>3</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="32"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>AXS_TOUCH_ID_POS<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>4</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="33"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>AXS_TOUCH_Y_H_POS<sp/><sp/><sp/><sp/><sp/><sp/><sp/>4</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="34"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>AXS_TOUCH_Y_L_POS<sp/><sp/><sp/><sp/><sp/><sp/><sp/>5</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="35"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>AXS_TOUCH_WEIGHT_POS<sp/><sp/><sp/><sp/>6</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="36"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>AXS_TOUCH_AREA_POS<sp/><sp/><sp/><sp/><sp/><sp/>7</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="37"><highlight class="normal"></highlight></codeline>
+<codeline lineno="38"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>AXS_TOUCH_DOWN<sp/><sp/><sp/><sp/>0</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="39"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>AXS_TOUCH_UP<sp/><sp/><sp/><sp/><sp/><sp/>1</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="40"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>AXS_TOUCH_CONTACT<sp/>2</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="41"><highlight class="normal"></highlight></codeline>
+<codeline lineno="42"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>delay_ms<sp/>SysTick_Delay_Ms</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="43"><highlight class="normal"></highlight></codeline>
+<codeline lineno="44"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/><ref refid="lisa__touch_8h_1a7d8aac6d509b9dbc198f1f17f3d74c07" kindref="member">lisa_touch_callback_t</ref><sp/><ref refid="touch__axs15231b_8c_1abda0f37dcac959823ce934ab3326e329" kindref="member">callback</ref>;</highlight></codeline>
+<codeline lineno="45"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="touch__axs15231b_8c_1aedeffc7d23da25d52b9a50045189fe2b" kindref="member">initialized</ref><sp/>=<sp/></highlight><highlight class="keyword">false</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="46"><highlight class="normal"></highlight></codeline>
+<codeline lineno="47"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="touch__axs15231b_8c_1a431e116661df9032e875a003a99e164b" kindref="member">I2C_M_EventCallback</ref>(uint32_t<sp/>event,<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*workspace)</highlight></codeline>
+<codeline lineno="48"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="49"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="touch__axs15231b_8c_1ad4bb9e57810c8cd8004a3ee97544e62f" kindref="member">I2C_M_Event</ref><sp/>|=<sp/>event;</highlight></codeline>
+<codeline lineno="50"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>CLOGD(&quot;[%s]<sp/>event=0x%x<sp/>\r\n&quot;,<sp/>__func__,<sp/>event);</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="51"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="52"><highlight class="normal"></highlight></codeline>
+<codeline lineno="53"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="touch__axs15231b_8c_1ab9089fca2fd3ae0932fc797edd61c7bd" kindref="member">GPIO_EventCallback</ref>(uint32_t<sp/>event,<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*workspace)</highlight></codeline>
+<codeline lineno="54"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="55"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(event<sp/>&amp;<sp/>(1UL<sp/>&lt;&lt;<sp/><ref refid="touch__axs15231b_8c_1ae62217d9275d483dd15d497ea3ad2b1e" kindref="member">touch_int_pin</ref>))<sp/>{</highlight></codeline>
+<codeline lineno="56"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(<ref refid="touch__axs15231b_8c_1abda0f37dcac959823ce934ab3326e329" kindref="member">callback</ref>)<sp/>{</highlight></codeline>
+<codeline lineno="57"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="touch__axs15231b_8c_1abda0f37dcac959823ce934ab3326e329" kindref="member">callback</ref>();</highlight></codeline>
+<codeline lineno="58"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="59"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="60"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="61"><highlight class="normal"></highlight></codeline>
+<codeline lineno="62"><highlight class="normal"></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="touch__axs15231b_8c_1a20a31daba73ba4fd43b9cc66838416ed" kindref="member">axs15231b_touch_init</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/><ref refid="structtouch__hw__config__t" kindref="compound">touch_hw_config_t</ref><sp/>*config)</highlight></codeline>
+<codeline lineno="63"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="64"><highlight class="normal"><sp/><sp/><sp/><sp/>uint8_t<sp/>reset_pin<sp/>=<sp/>0;</highlight></codeline>
+<codeline lineno="65"><highlight class="normal"></highlight></codeline>
+<codeline lineno="66"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(<ref refid="touch__axs15231b_8c_1aedeffc7d23da25d52b9a50045189fe2b" kindref="member">initialized</ref>)<sp/>{</highlight></codeline>
+<codeline lineno="67"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>0;</highlight></codeline>
+<codeline lineno="68"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="69"><highlight class="normal"></highlight></codeline>
+<codeline lineno="70"><highlight class="normal"><sp/><sp/><sp/><sp/>reset_pin<sp/>=<sp/>config-&gt;<ref refid="structtouch__hw__config__t_1a67d822c863533208d4dd5bb6da0cad09" kindref="member">gpio_pins</ref>.<ref refid="structtouch__hw__config__t_1ada04b4201e9db108c0bcf2db02403ac9" kindref="member">reset</ref>.<ref refid="structtouch__hw__config__t_1ae07aed5970e7aeafb082ab89720aea8e" kindref="member">reset_pin</ref>;</highlight></codeline>
+<codeline lineno="71"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="touch__axs15231b_8c_1ae62217d9275d483dd15d497ea3ad2b1e" kindref="member">touch_int_pin</ref><sp/>=<sp/>config-&gt;<ref refid="structtouch__hw__config__t_1a67d822c863533208d4dd5bb6da0cad09" kindref="member">gpio_pins</ref>.<ref refid="structtouch__hw__config__t_1ae420abafde5e928787aba4f98f71be4a" kindref="member">intr</ref>.<ref refid="structtouch__hw__config__t_1aa00a9d65b3bc9b40659c0ad379f6155a" kindref="member">int_pin</ref>;</highlight></codeline>
+<codeline lineno="72"><highlight class="normal"></highlight></codeline>
+<codeline lineno="73"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>I2C</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="74"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="touch__axs15231b_8c_1ad112d0cf9aa1aacc86c6523660812416" kindref="member">gI2CDev</ref><sp/>=<sp/>(config)<sp/>?<sp/>config-&gt;<ref refid="structtouch__hw__config__t_1adbe48a994d229020df79a115d952d842" kindref="member">i2c_dev</ref><sp/>:<sp/><ref refid="Driver__I2C_8h_1a33db6f76cfe903c6d10a16fc317c5d9e" kindref="member">I2C1</ref>();</highlight></codeline>
+<codeline lineno="75"><highlight class="normal"></highlight><highlight class="preprocessor"><sp/><sp/><sp/><sp/>#ifdef<sp/>CONFIG_CORE_SPINLOCK</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="76"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="core__spinlock_8c_1a97db625164f5ae163b0ba7b8c8c5fe1f" kindref="member">spinlock_acquire</ref>(&amp;_i2c_spinlock);</highlight></codeline>
+<codeline lineno="77"><highlight class="normal"></highlight><highlight class="preprocessor"><sp/><sp/><sp/><sp/>#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="78"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__I2C_8h_1a7a9dde876f039e24d01830a9c6c066ea" kindref="member">I2C_Initialize</ref>(<ref refid="touch__axs15231b_8c_1ad112d0cf9aa1aacc86c6523660812416" kindref="member">gI2CDev</ref>,<sp/><ref refid="touch__axs15231b_8c_1a431e116661df9032e875a003a99e164b" kindref="member">I2C_M_EventCallback</ref>,<sp/><ref refid="ic__message_8c_1a070d2ce7b6bb7e5c05602aa8c308d0c4" kindref="member">NULL</ref>);</highlight></codeline>
+<codeline lineno="79"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__I2C_8h_1a5226a65bde6cc27b573bb87d39e24c91" kindref="member">I2C_PowerControl</ref>(<ref refid="touch__axs15231b_8c_1ad112d0cf9aa1aacc86c6523660812416" kindref="member">gI2CDev</ref>,<sp/><ref refid="Driver__Common_8h_1a9c9af9a8976cd15fdb602b03dc10b5bd" kindref="member">CSK_POWER_FULL</ref>);</highlight></codeline>
+<codeline lineno="80"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__I2C_8h_1aebb7c0815f01ec641f9ecf29b4e5b412" kindref="member">I2C_Control</ref>(<ref refid="touch__axs15231b_8c_1ad112d0cf9aa1aacc86c6523660812416" kindref="member">gI2CDev</ref>,<sp/><ref refid="Driver__I2C_8h_1ad3061a0e81eee5ab0c7251bd0921322b" kindref="member">CSK_I2C_TRANSMIT_MODE</ref>,<sp/>0);</highlight></codeline>
+<codeline lineno="81"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__I2C_8h_1aebb7c0815f01ec641f9ecf29b4e5b412" kindref="member">I2C_Control</ref>(<ref refid="touch__axs15231b_8c_1ad112d0cf9aa1aacc86c6523660812416" kindref="member">gI2CDev</ref>,<sp/><ref refid="Driver__I2C_8h_1a6078a0d88d064222a4e40219b1a2de3d" kindref="member">CSK_I2C_BUS_SPEED</ref>,<sp/><ref refid="Driver__I2C_8h_1a1227828c3e32fa0918cdabdb7658a744" kindref="member">CSK_I2C_BUS_SPEED_STANDARD</ref>);</highlight></codeline>
+<codeline lineno="82"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__I2C_8h_1aebb7c0815f01ec641f9ecf29b4e5b412" kindref="member">I2C_Control</ref>(<ref refid="touch__axs15231b_8c_1ad112d0cf9aa1aacc86c6523660812416" kindref="member">gI2CDev</ref>,<sp/><ref refid="Driver__I2C_8h_1a41c68cc966d938083906504221e6b974" kindref="member">CSK_I2C_BUS_CLEAR</ref>,<sp/>0);</highlight></codeline>
+<codeline lineno="83"><highlight class="normal"></highlight><highlight class="preprocessor"><sp/><sp/><sp/><sp/>#ifdef<sp/>CONFIG_CORE_SPINLOCK</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="84"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="arcs__ap_8h_1a565269ceca61fc713a7d6ed81b94b931" kindref="member">disable_IRQ</ref>(<ref refid="arcs__ap__base_8h_1a1238f8f966849acd8288032301d3a524" kindref="member">IRQ_I2C1_VECTOR</ref>);</highlight></codeline>
+<codeline lineno="85"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="core__spinlock_8c_1ad08f317ceb1dd01260218c759aea1d3b" kindref="member">spinlock_release</ref>(&amp;_i2c_spinlock);</highlight></codeline>
+<codeline lineno="86"><highlight class="normal"></highlight><highlight class="preprocessor"><sp/><sp/><sp/><sp/>#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="87"><highlight class="normal"></highlight></codeline>
+<codeline lineno="88"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="touch__axs15231b_8c_1a0c810758857467b261c0d329c4c6fc42" kindref="member">gGpioADev</ref><sp/>=<sp/>config-&gt;<ref refid="structtouch__hw__config__t_1a67d822c863533208d4dd5bb6da0cad09" kindref="member">gpio_pins</ref>.<ref refid="structtouch__hw__config__t_1ada04b4201e9db108c0bcf2db02403ac9" kindref="member">reset</ref>.<ref refid="structtouch__hw__config__t_1ad007bcc1f4cfe96d43bc2bba4b130eb1" kindref="member">reset_pad</ref><sp/>==<sp/><ref refid="IOMuxManager_8h_1a19838c64afa01545df54204955ad3295" kindref="member">CSK_IOMUX_PAD_A</ref><sp/>?<sp/><ref refid="Driver__GPIO_8h_1a892497a287ed707636ea2269712d0aae" kindref="member">GPIOA</ref>()<sp/>:<sp/><ref refid="Driver__GPIO_8h_1a2804330820beee1602b123e07de087b8" kindref="member">GPIOB</ref>();</highlight></codeline>
+<codeline lineno="89"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="touch__axs15231b_8c_1a459cb5985ebad769253bbfbd0b3d3f6b" kindref="member">gGpioBDev</ref><sp/>=<sp/>config-&gt;<ref refid="structtouch__hw__config__t_1a67d822c863533208d4dd5bb6da0cad09" kindref="member">gpio_pins</ref>.<ref refid="structtouch__hw__config__t_1ae420abafde5e928787aba4f98f71be4a" kindref="member">intr</ref>.<ref refid="structtouch__hw__config__t_1a5d267e3efe042c6b57f919a8b762c1ae" kindref="member">int_pad</ref><sp/>==<sp/><ref refid="IOMuxManager_8h_1a19838c64afa01545df54204955ad3295" kindref="member">CSK_IOMUX_PAD_A</ref><sp/>?<sp/><ref refid="Driver__GPIO_8h_1a892497a287ed707636ea2269712d0aae" kindref="member">GPIOA</ref>()<sp/>:<sp/><ref refid="Driver__GPIO_8h_1a2804330820beee1602b123e07de087b8" kindref="member">GPIOB</ref>();</highlight></codeline>
+<codeline lineno="90"><highlight class="normal"></highlight></codeline>
+<codeline lineno="91"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>RESET</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="92"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__GPIO_8h_1a2a90bbba2f7786331e427ef91132e72f" kindref="member">GPIO_SetDir</ref>(<ref refid="touch__axs15231b_8c_1a0c810758857467b261c0d329c4c6fc42" kindref="member">gGpioADev</ref>,<sp/>(1UL<sp/>&lt;&lt;<sp/>reset_pin),<sp/><ref refid="Driver__GPIO_8h_1a65f43ba7c777151219223780bf557bea" kindref="member">CSK_GPIO_DIR_OUTPUT</ref>);</highlight></codeline>
+<codeline lineno="93"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__GPIO_8h_1a66553130fd71127313b16326df6e5738" kindref="member">GPIO_PinWrite</ref>(<ref refid="touch__axs15231b_8c_1a0c810758857467b261c0d329c4c6fc42" kindref="member">gGpioADev</ref>,<sp/>(1UL<sp/>&lt;&lt;<sp/>reset_pin),<sp/>1);</highlight></codeline>
+<codeline lineno="94"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="touch__axs15231b_8c_1ae36aca5baf9b6b7d74992aef00686d67" kindref="member">delay_ms</ref>(10);</highlight></codeline>
+<codeline lineno="95"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__GPIO_8h_1a66553130fd71127313b16326df6e5738" kindref="member">GPIO_PinWrite</ref>(<ref refid="touch__axs15231b_8c_1a0c810758857467b261c0d329c4c6fc42" kindref="member">gGpioADev</ref>,<sp/>(1UL<sp/>&lt;&lt;<sp/>reset_pin),<sp/>0);</highlight></codeline>
+<codeline lineno="96"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="touch__axs15231b_8c_1ae36aca5baf9b6b7d74992aef00686d67" kindref="member">delay_ms</ref>(10);</highlight></codeline>
+<codeline lineno="97"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__GPIO_8h_1a66553130fd71127313b16326df6e5738" kindref="member">GPIO_PinWrite</ref>(<ref refid="touch__axs15231b_8c_1a0c810758857467b261c0d329c4c6fc42" kindref="member">gGpioADev</ref>,<sp/>(1UL<sp/>&lt;&lt;<sp/>reset_pin),<sp/>1);</highlight></codeline>
+<codeline lineno="98"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="touch__axs15231b_8c_1ae36aca5baf9b6b7d74992aef00686d67" kindref="member">delay_ms</ref>(300);</highlight></codeline>
+<codeline lineno="99"><highlight class="normal"></highlight></codeline>
+<codeline lineno="100"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>INT</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="101"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__GPIO_8h_1a905ce896e8218003e11aa11d254dab28" kindref="member">GPIO_Control</ref>(<ref refid="touch__axs15231b_8c_1a459cb5985ebad769253bbfbd0b3d3f6b" kindref="member">gGpioBDev</ref>,<sp/><ref refid="Driver__GPIO_8h_1aec5e01d9775326bc13b8f6df518bce09" kindref="member">CSK_GPIO_DEBOUNCE_DISABLE</ref><sp/>|<sp/><ref refid="Driver__GPIO_8h_1a3edbc885d0c7a06f485386af4e2cad11" kindref="member">CSK_GPIO_SET_INTR_NEGATIVE_EDGE</ref><sp/>|<sp/><ref refid="Driver__GPIO_8h_1a969a94eb6db34740af9f0848be8f9279" kindref="member">CSK_GPIO_INTR_ENABLE</ref>,</highlight></codeline>
+<codeline lineno="102"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(1UL<sp/>&lt;&lt;<sp/><ref refid="touch__axs15231b_8c_1ae62217d9275d483dd15d497ea3ad2b1e" kindref="member">touch_int_pin</ref>));</highlight></codeline>
+<codeline lineno="103"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__GPIO_8h_1a2a90bbba2f7786331e427ef91132e72f" kindref="member">GPIO_SetDir</ref>(<ref refid="touch__axs15231b_8c_1a459cb5985ebad769253bbfbd0b3d3f6b" kindref="member">gGpioBDev</ref>,<sp/>(1UL<sp/>&lt;&lt;<sp/><ref refid="touch__axs15231b_8c_1ae62217d9275d483dd15d497ea3ad2b1e" kindref="member">touch_int_pin</ref>),<sp/><ref refid="Driver__GPIO_8h_1a14a33c1abc0965dabaf0e85df67974d9" kindref="member">CSK_GPIO_DIR_INPUT</ref>);</highlight></codeline>
+<codeline lineno="104"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__GPIO_8h_1a4e93adfce0d80ac8ee5a02dcf21aceac" kindref="member">GPIO_SetCallback</ref>(<ref refid="touch__axs15231b_8c_1a459cb5985ebad769253bbfbd0b3d3f6b" kindref="member">gGpioBDev</ref>,<sp/>(1UL<sp/>&lt;&lt;<sp/><ref refid="touch__axs15231b_8c_1ae62217d9275d483dd15d497ea3ad2b1e" kindref="member">touch_int_pin</ref>),<sp/><ref refid="touch__axs15231b_8c_1ab9089fca2fd3ae0932fc797edd61c7bd" kindref="member">GPIO_EventCallback</ref>,<sp/><ref refid="ic__message_8c_1a070d2ce7b6bb7e5c05602aa8c308d0c4" kindref="member">NULL</ref>);</highlight></codeline>
+<codeline lineno="105"><highlight class="normal"></highlight></codeline>
+<codeline lineno="106"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="touch__axs15231b_8c_1aedeffc7d23da25d52b9a50045189fe2b" kindref="member">initialized</ref><sp/>=<sp/></highlight><highlight class="keyword">true</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="107"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>0;</highlight></codeline>
+<codeline lineno="108"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="109"><highlight class="normal"></highlight></codeline>
+<codeline lineno="110"><highlight class="normal"></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="touch__axs15231b_8c_1ae2e6819a9b190b6e8b9277b8a4c75944" kindref="member">axs15231b_read_coordinates</ref>(uint16_t<sp/>*x,<sp/>uint16_t<sp/>*y,<sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>*pressed)</highlight></codeline>
+<codeline lineno="111"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="112"><highlight class="normal"><sp/><sp/><sp/><sp/>uint8_t<sp/>point_num<sp/>=<sp/>0;</highlight></codeline>
+<codeline lineno="113"><highlight class="normal"><sp/><sp/><sp/><sp/>uint8_t<sp/>read_cmd[13]<sp/>=<sp/>{0xb5,<sp/>0xab,<sp/>0xa5,<sp/>0x5a,<sp/>0x00,<sp/>0x00,<sp/>0x00,<sp/>0x0e,<sp/>0x00,<sp/>0x00,<sp/>0x00,<sp/>0x00,<sp/>0x00};</highlight></codeline>
+<codeline lineno="114"><highlight class="normal"><sp/><sp/><sp/><sp/>uint8_t<sp/>read_buf[14]<sp/>=<sp/>{0};</highlight></codeline>
+<codeline lineno="115"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="116"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="touch__axs15231b_8c_1ad4bb9e57810c8cd8004a3ee97544e62f" kindref="member">I2C_M_Event</ref><sp/>=<sp/>0;</highlight></codeline>
+<codeline lineno="117"><highlight class="normal"></highlight><highlight class="preprocessor"><sp/><sp/><sp/><sp/>#ifdef<sp/>CONFIG_CORE_SPINLOCK</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="118"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="core__spinlock_8c_1a97db625164f5ae163b0ba7b8c8c5fe1f" kindref="member">spinlock_acquire</ref>(&amp;_i2c_spinlock);</highlight></codeline>
+<codeline lineno="119"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="arcs__ap_8h_1adb89f47da1d0176270f34faa9058b589" kindref="member">enable_IRQ</ref>(<ref refid="arcs__ap__base_8h_1a1238f8f966849acd8288032301d3a524" kindref="member">IRQ_I2C1_VECTOR</ref>);</highlight></codeline>
+<codeline lineno="120"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__I2C_8h_1aebb7c0815f01ec641f9ecf29b4e5b412" kindref="member">I2C_Control</ref>(<ref refid="touch__axs15231b_8c_1ad112d0cf9aa1aacc86c6523660812416" kindref="member">gI2CDev</ref>,<sp/><ref refid="Driver__I2C_8h_1a41c68cc966d938083906504221e6b974" kindref="member">CSK_I2C_BUS_CLEAR</ref>,<sp/>0);</highlight></codeline>
+<codeline lineno="121"><highlight class="normal"></highlight><highlight class="preprocessor"><sp/><sp/><sp/><sp/>#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="122"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__I2C_8h_1ab1e8ef0020f4b5941d79660194fd928d" kindref="member">I2C_MasterTransmit</ref>(<ref refid="touch__axs15231b_8c_1ad112d0cf9aa1aacc86c6523660812416" kindref="member">gI2CDev</ref>,<sp/><ref refid="touch__axs15231b_8c_1a456f8fd148ce2be6f88316b944ecbd47" kindref="member">IIC0_SLAVE_ADDRESS</ref>,<sp/>read_cmd,<sp/></highlight><highlight class="keyword">sizeof</highlight><highlight class="normal">(read_cmd),<sp/>0);</highlight></codeline>
+<codeline lineno="123"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">while</highlight><highlight class="normal"><sp/>(!(<ref refid="touch__axs15231b_8c_1ad4bb9e57810c8cd8004a3ee97544e62f" kindref="member">I2C_M_Event</ref><sp/>&amp;<sp/><ref refid="Driver__I2C_8h_1ad7f56bb040fddaa454aea3273686f376" kindref="member">CSK_I2C_EVENT_TRANSFER_DONE</ref>))<sp/>{</highlight></codeline>
+<codeline lineno="124"><highlight class="normal"><sp/><sp/><sp/><sp/>};</highlight></codeline>
+<codeline lineno="125"><highlight class="normal"></highlight></codeline>
+<codeline lineno="126"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="touch__axs15231b_8c_1ad4bb9e57810c8cd8004a3ee97544e62f" kindref="member">I2C_M_Event</ref><sp/>=<sp/>0;</highlight></codeline>
+<codeline lineno="127"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__I2C_8h_1a5d3b1e505c50a3d07a191d08b758a82a" kindref="member">I2C_MasterReceive</ref>(<ref refid="touch__axs15231b_8c_1ad112d0cf9aa1aacc86c6523660812416" kindref="member">gI2CDev</ref>,<sp/><ref refid="touch__axs15231b_8c_1a456f8fd148ce2be6f88316b944ecbd47" kindref="member">IIC0_SLAVE_ADDRESS</ref>,<sp/>read_buf,<sp/></highlight><highlight class="keyword">sizeof</highlight><highlight class="normal">(read_buf),<sp/>1);</highlight></codeline>
+<codeline lineno="128"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">while</highlight><highlight class="normal"><sp/>(!(<ref refid="touch__axs15231b_8c_1ad4bb9e57810c8cd8004a3ee97544e62f" kindref="member">I2C_M_Event</ref><sp/>&amp;<sp/><ref refid="Driver__I2C_8h_1ad7f56bb040fddaa454aea3273686f376" kindref="member">CSK_I2C_EVENT_TRANSFER_DONE</ref>))<sp/>{</highlight></codeline>
+<codeline lineno="129"><highlight class="normal"><sp/><sp/><sp/><sp/>};</highlight></codeline>
+<codeline lineno="130"><highlight class="normal"></highlight><highlight class="preprocessor"><sp/><sp/><sp/><sp/>#ifdef<sp/>CONFIG_CORE_SPINLOCK</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="131"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="arcs__ap_8h_1a565269ceca61fc713a7d6ed81b94b931" kindref="member">disable_IRQ</ref>(<ref refid="arcs__ap__base_8h_1a1238f8f966849acd8288032301d3a524" kindref="member">IRQ_I2C1_VECTOR</ref>);</highlight></codeline>
+<codeline lineno="132"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="core__spinlock_8c_1ad08f317ceb1dd01260218c759aea1d3b" kindref="member">spinlock_release</ref>(&amp;_i2c_spinlock);</highlight></codeline>
+<codeline lineno="133"><highlight class="normal"></highlight><highlight class="preprocessor"><sp/><sp/><sp/><sp/>#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="134"><highlight class="normal"></highlight></codeline>
+<codeline lineno="135"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>point_num<sp/>=<sp/>read_buf[<ref refid="touch__axs15231b_8c_1adb74488f81e7a7c771f9713b792d0185" kindref="member">AXS_TOUCH_POINT_NUM_POS</ref>]<sp/>&amp;<sp/>0x0F;</highlight></codeline>
+<codeline lineno="136"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Invalid<sp/>data<sp/>was<sp/>read</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="137"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(!(point_num<sp/>==<sp/>1))<sp/>{</highlight></codeline>
+<codeline lineno="138"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>-1;</highlight></codeline>
+<codeline lineno="139"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="140"><highlight class="normal"></highlight></codeline>
+<codeline lineno="141"><highlight class="normal"><sp/><sp/><sp/><sp/>*x<sp/>=<sp/>((read_buf[<ref refid="touch__axs15231b_8c_1a6aaca8680cbe2209b826fff3b71369d2" kindref="member">AXS_TOUCH_X_H_POS</ref>]<sp/>&amp;<sp/>0x0F)<sp/>&lt;&lt;<sp/>8)<sp/>+<sp/>read_buf[<ref refid="touch__axs15231b_8c_1a8e1d1c135a6bd3bc6375b6541ec5f9fc" kindref="member">AXS_TOUCH_X_L_POS</ref>];</highlight></codeline>
+<codeline lineno="142"><highlight class="normal"><sp/><sp/><sp/><sp/>*y<sp/>=<sp/>((read_buf[<ref refid="touch__axs15231b_8c_1aca43efc101404286ebc76048bc60054e" kindref="member">AXS_TOUCH_Y_H_POS</ref>]<sp/>&amp;<sp/>0x0F)<sp/>&lt;&lt;<sp/>8)<sp/>+<sp/>(read_buf[<ref refid="touch__axs15231b_8c_1aec2e807b7667040282a3312532374039" kindref="member">AXS_TOUCH_Y_L_POS</ref>]);</highlight></codeline>
+<codeline lineno="143"><highlight class="normal"><sp/><sp/><sp/><sp/>*pressed<sp/>=<sp/>((read_buf[<ref refid="touch__axs15231b_8c_1a795aac569c00560697c0255db5ebf4f9" kindref="member">AXS_TOUCH_EVENT_POS</ref>]<sp/>&gt;&gt;<sp/>6)<sp/>==<sp/><ref refid="touch__axs15231b_8c_1a7b5e5064c1bf9275133c017c6dc763d3" kindref="member">AXS_TOUCH_UP</ref>)<sp/>?<sp/><ref refid="lisa__typedef_8h_1a65e9886d74aaee76545e83dd09011727" kindref="member">false</ref><sp/>:<sp/></highlight><highlight class="keyword">true</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="144"><highlight class="normal"></highlight></codeline>
+<codeline lineno="145"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//CLOGI(&quot;press:<sp/>%d,<sp/>point_num:<sp/>%d,<sp/>row:<sp/>%d,<sp/>col:<sp/>%d&quot;,<sp/>*pressed,<sp/>point_num,<sp/>*x,<sp/>*y);</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="146"><highlight class="normal"></highlight></codeline>
+<codeline lineno="147"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//该touch滑动过程中偶现异常报点，移除之</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="148"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(<ref refid="touch__axs15231b_8c_1a39a44aa9ae2abb4dba855214f93bb2ff" kindref="member">last_pressed</ref><sp/>&amp;&amp;<sp/>*pressed)<sp/>{</highlight></codeline>
+<codeline lineno="149"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal">(*x<sp/>==<sp/>1<sp/>||<sp/>*x<sp/>==<sp/>0<sp/>||<sp/>*y<sp/>==<sp/>1<sp/>||<sp/>*y<sp/>==0<sp/>){</highlight></codeline>
+<codeline lineno="150"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>-1;</highlight></codeline>
+<codeline lineno="151"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="152"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="153"><highlight class="normal"></highlight></codeline>
+<codeline lineno="154"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="touch__axs15231b_8c_1a39a44aa9ae2abb4dba855214f93bb2ff" kindref="member">last_pressed</ref><sp/>=<sp/>*pressed;</highlight></codeline>
+<codeline lineno="155"><highlight class="normal"></highlight></codeline>
+<codeline lineno="156"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>0;</highlight></codeline>
+<codeline lineno="157"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="158"><highlight class="normal"></highlight></codeline>
+<codeline lineno="159"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="touch__axs15231b_8c_1a121a2b330c14328e6e5d1aff3275d4e7" kindref="member">axs15231b_set_int_callback</ref>(<ref refid="lisa__touch_8h_1a7d8aac6d509b9dbc198f1f17f3d74c07" kindref="member">lisa_touch_callback_t</ref><sp/>cb)</highlight></codeline>
+<codeline lineno="160"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="161"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="touch__axs15231b_8c_1abda0f37dcac959823ce934ab3326e329" kindref="member">callback</ref><sp/>=<sp/>cb;</highlight></codeline>
+<codeline lineno="162"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="163"><highlight class="normal"></highlight></codeline>
+<codeline lineno="164"><highlight class="normal"></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="touch__axs15231b_8c_1ac0a930d1275fcf3fd19b7dfe21454946" kindref="member">axs15231b_set_enable</ref>(</highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>enable)</highlight></codeline>
+<codeline lineno="165"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="166"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="log__print_8h_1ab36e25a5099802d6589881650e0042b3" kindref="member">CLOGW</ref>(</highlight><highlight class="stringliteral">&quot;set_enable<sp/>is<sp/>not<sp/>implemented<sp/>yet&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="167"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>0;</highlight></codeline>
+<codeline lineno="168"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="169"><highlight class="normal"></highlight></codeline>
+<codeline lineno="170"><highlight class="normal"></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="touch__axs15231b_8c_1aa480dd3003184cb7877f66c16ef01971" kindref="member">axs15231b_set_inverted_x</ref>(</highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>inverted)</highlight></codeline>
+<codeline lineno="171"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="172"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="log__print_8h_1ab36e25a5099802d6589881650e0042b3" kindref="member">CLOGW</ref>(</highlight><highlight class="stringliteral">&quot;set_inverted_x<sp/>is<sp/>not<sp/>implemented<sp/>yet&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="173"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>0;</highlight></codeline>
+<codeline lineno="174"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="175"><highlight class="normal"></highlight></codeline>
+<codeline lineno="176"><highlight class="normal"></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="touch__axs15231b_8c_1a7a5217e3d13a7894251faa39b2685469" kindref="member">axs15231b_set_inverted_y</ref>(</highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>inverted)</highlight></codeline>
+<codeline lineno="177"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="178"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="log__print_8h_1ab36e25a5099802d6589881650e0042b3" kindref="member">CLOGW</ref>(</highlight><highlight class="stringliteral">&quot;set_inverted_y<sp/>is<sp/>not<sp/>implemented<sp/>yet&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="179"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>0;</highlight></codeline>
+<codeline lineno="180"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="181"><highlight class="normal"></highlight></codeline>
+<codeline lineno="182"><highlight class="normal"></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="touch__axs15231b_8c_1a3ba4bcb3e9b8c71799908988695cddde" kindref="member">axs15231b_set_swap_xy</ref>(</highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>swap)</highlight></codeline>
+<codeline lineno="183"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="184"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="log__print_8h_1ab36e25a5099802d6589881650e0042b3" kindref="member">CLOGW</ref>(</highlight><highlight class="stringliteral">&quot;set_swap_xy<sp/>is<sp/>not<sp/>implemented<sp/>yet&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="185"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>0;</highlight></codeline>
+<codeline lineno="186"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="187"><highlight class="normal"></highlight></codeline>
+<codeline lineno="188"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="structtouch__driver__api" kindref="compound">touch_driver_api</ref><sp/><ref refid="touch__axs15231b_8c_1a6d90c6f481c34c3ffa0f94cab9bb8eac" kindref="member">axs15231b_driver_api</ref><sp/>=<sp/>{</highlight></codeline>
+<codeline lineno="189"><highlight class="normal"><sp/><sp/><sp/><sp/>.<ref refid="structtouch__driver__api_1a6b8a51742356d8494cf09760877aa14a" kindref="member">read_coordinates</ref><sp/>=<sp/><ref refid="touch__axs15231b_8c_1ae2e6819a9b190b6e8b9277b8a4c75944" kindref="member">axs15231b_read_coordinates</ref>,</highlight></codeline>
+<codeline lineno="190"><highlight class="normal"><sp/><sp/><sp/><sp/>.set_int_callback<sp/>=<sp/><ref refid="touch__axs15231b_8c_1a121a2b330c14328e6e5d1aff3275d4e7" kindref="member">axs15231b_set_int_callback</ref>,</highlight></codeline>
+<codeline lineno="191"><highlight class="normal"><sp/><sp/><sp/><sp/>.set_enable<sp/>=<sp/><ref refid="touch__axs15231b_8c_1ac0a930d1275fcf3fd19b7dfe21454946" kindref="member">axs15231b_set_enable</ref>,</highlight></codeline>
+<codeline lineno="192"><highlight class="normal"><sp/><sp/><sp/><sp/>.set_inverted_x<sp/>=<sp/><ref refid="touch__axs15231b_8c_1aa480dd3003184cb7877f66c16ef01971" kindref="member">axs15231b_set_inverted_x</ref>,</highlight></codeline>
+<codeline lineno="193"><highlight class="normal"><sp/><sp/><sp/><sp/>.set_inverted_y<sp/>=<sp/><ref refid="touch__axs15231b_8c_1a7a5217e3d13a7894251faa39b2685469" kindref="member">axs15231b_set_inverted_y</ref>,</highlight></codeline>
+<codeline lineno="194"><highlight class="normal"><sp/><sp/><sp/><sp/>.set_swap_xy<sp/>=<sp/><ref refid="touch__axs15231b_8c_1a3ba4bcb3e9b8c71799908988695cddde" kindref="member">axs15231b_set_swap_xy</ref>,</highlight></codeline>
+<codeline lineno="195"><highlight class="normal">};</highlight></codeline>
+<codeline lineno="196"><highlight class="normal"></highlight></codeline>
+<codeline lineno="197"><highlight class="normal"></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="structtouch__device" kindref="compound">touch_device</ref><sp/><ref refid="touch__axs15231b_8c_1a3fd232b5b8b5db6385eaca64962a517e" kindref="member">touch_axs15231b</ref><sp/>=<sp/>{</highlight></codeline>
+<codeline lineno="198"><highlight class="normal"><sp/><sp/><sp/><sp/>.<ref refid="structtouch__device_1a8c881df44a64ccacf642534e4f4008c1" kindref="member">name</ref><sp/>=<sp/></highlight><highlight class="stringliteral">&quot;axs15231b&quot;</highlight><highlight class="normal">,</highlight></codeline>
+<codeline lineno="199"><highlight class="normal"><sp/><sp/><sp/><sp/>.device_init<sp/>=<sp/><ref refid="touch__axs15231b_8c_1a20a31daba73ba4fd43b9cc66838416ed" kindref="member">axs15231b_touch_init</ref>,</highlight></codeline>
+<codeline lineno="200"><highlight class="normal"><sp/><sp/><sp/><sp/>.api<sp/>=<sp/>&amp;<ref refid="touch__axs15231b_8c_1a6d90c6f481c34c3ffa0f94cab9bb8eac" kindref="member">axs15231b_driver_api</ref>,</highlight></codeline>
+<codeline lineno="201"><highlight class="normal">};</highlight></codeline>
+    </programlisting>
+    <location file="components/touch/touch_axs15231b.c"/>
+  </compounddef>
+</doxygen>

@@ -1,0 +1,4 @@
+var structWIFI__MAC__PL__REG__RXBUF1WRPTRREG__BITS =
+[
+    [ "RXBUF1WRPTR", "structWIFI__MAC__PL__REG__RXBUF1WRPTRREG__BITS.html#ab2bcd2116c8f13cd31db2d2099070cb0", null ]
+];

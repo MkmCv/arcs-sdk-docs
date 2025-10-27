@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="group____CRM__SDIO__D" kind="group">
+    <compoundname>_CRM_SDIO_D</compoundname>
+    <title>SDIO_D_CLK_FUNC</title>
+    <sectiondef kind="func">
+      <memberdef kind="function" id="group____CRM__SDIO__D_1gac433a23399a0868b53fc876c0e3258f9" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>uint32_t</type>
+        <definition>uint32_t CRM_GetSdio_dFreq</definition>
+        <argsstring>()</argsstring>
+        <name>CRM_GetSdio_dFreq</name>
+        <briefdescription>
+<para>Retrieves the current operating frequency of SDIO_D. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>This function returns the frequency (in Hz) at which the SDIO_D is currently operating. The frequency is calculated based on the current configuration of the system&apos;s clock sources and the SDIO_D clock divider settings.</para>
+<para><simplesect kind="return"><para>uint32_t The operating frequency of SDIO_D in Hertz. If the frequency cannot be determined, or if SDIO_D is not properly configured, the function may return 0.</para>
+</simplesect>
+<simplesect kind="note"><para>The returned frequency value is dependent on the current state of the system&apos;s clock configuration and the SDIO_D divider settings. Changes in these parameters can affect the SDIO_D frequency.</para>
+</simplesect>
+<simplesect kind="warning"><para>Ensure that SDIO_D and its clock sources are properly configured before calling this function. Calling this function without proper initialization may lead to undefined behavior or incorrect frequency values.</para>
+</simplesect>
+Retrieves the current operating frequency of SDIO_D.</para>
+<para>This function returns the frequency (in Hz) at which Sdio_d is currently operating. The frequency is determined by the current configuration of the system&apos;s clock sources and the Sdio_d clock divider settings. This value is important for setting up Sdio_d communication parameters.</para>
+<para><simplesect kind="return"><para>uint32_t The operating frequency of Sdio_d in Hertz. If the frequency cannot be determined or if Sdio_d is not properly configured, the function may return 0.</para>
+</simplesect>
+<simplesect kind="note"><para>The returned frequency value is dependent on the current state of the system&apos;s clock configuration. Changes to the clock setup may affect the Sdio_d frequency.</para>
+</simplesect>
+<simplesect kind="warning"><para>This function can call anywhere which get the Sdio_d clock frequency. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/ClockManager.h" line="3975" column="10" bodyfile="arcs-base/hal/chip/arcs/driver/cmu/ClockManager.c" bodystart="2083" bodyend="2089" declfile="arcs-base/hal/chip/arcs/include/ClockManager.h" declline="3975" declcolumn="10"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>SDIO_D clock control function which can enable, disable or get status from corresponding device, set ip clock source, set ip clock divider, or get ip clock configuration, help you calculate the ip divider parameter when having ip reference clock and desire clock. </para>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+  </compounddef>
+</doxygen>

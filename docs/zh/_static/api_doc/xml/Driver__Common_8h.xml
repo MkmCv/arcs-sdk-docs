@@ -1,0 +1,1425 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="Driver__Common_8h" kind="file" language="C++">
+    <compoundname>Driver_Common.h</compoundname>
+    <includes local="no">stddef.h</includes>
+    <includes local="no">stdint.h</includes>
+    <includes local="no">stdbool.h</includes>
+    <includedby refid="apc_8c" local="yes">arcs-base/hal/chip/arcs/driver/apc/apc.c</includedby>
+    <includedby refid="dma_8c" local="yes">arcs-base/hal/chip/arcs/driver/dma/dma.c</includedby>
+    <includedby refid="qdec_8c" local="yes">arcs-base/hal/chip/arcs/driver/qdec/qdec.c</includedby>
+    <includedby refid="sdio__device_8c" local="yes">arcs-base/hal/chip/arcs/driver/sdio_device/sdio_device.c</includedby>
+    <includedby refid="usb__controller_8c" local="yes">arcs-base/hal/chip/arcs/driver/usb_subsys/controller/usb_controller.c</includedby>
+    <includedby refid="ClockManager_8h" local="yes">arcs-base/hal/chip/arcs/include/ClockManager.h</includedby>
+    <includedby refid="Driver__ADC__PDM_8h" local="yes">arcs-base/hal/chip/arcs/include/Driver_ADC_PDM.h</includedby>
+    <includedby refid="Driver__AON__TIMER_8h" local="yes">arcs-base/hal/chip/arcs/include/Driver_AON_TIMER.h</includedby>
+    <includedby refid="Driver__AON__WDT_8h" local="yes">arcs-base/hal/chip/arcs/include/Driver_AON_WDT.h</includedby>
+    <includedby refid="Driver__Blender_8h" local="yes">arcs-base/hal/chip/arcs/include/Driver_Blender.h</includedby>
+    <includedby refid="Driver__CALENDAR_8h" local="yes">arcs-base/hal/chip/arcs/include/Driver_CALENDAR.h</includedby>
+    <includedby refid="Driver__CRYPTO_8h" local="yes">arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h</includedby>
+    <includedby refid="Driver__DAC_8h" local="yes">arcs-base/hal/chip/arcs/include/Driver_DAC.h</includedby>
+    <includedby refid="Driver__DMA2D_8h" local="yes">arcs-base/hal/chip/arcs/include/Driver_DMA2D.h</includedby>
+    <includedby refid="Driver__DUAL__TIMER_8h" local="yes">arcs-base/hal/chip/arcs/include/Driver_DUAL_TIMER.h</includedby>
+    <includedby refid="Driver__DVP_8h" local="yes">arcs-base/hal/chip/arcs/include/Driver_DVP.h</includedby>
+    <includedby refid="Driver__GPADC_8h" local="yes">arcs-base/hal/chip/arcs/include/Driver_GPADC.h</includedby>
+    <includedby refid="Driver__GPDMA_8h" local="yes">arcs-base/hal/chip/arcs/include/Driver_GPDMA.h</includedby>
+    <includedby refid="Driver__GPIO_8h" local="yes">arcs-base/hal/chip/arcs/include/Driver_GPIO.h</includedby>
+    <includedby refid="Driver__GPT__Common_8h" local="yes">arcs-base/hal/chip/arcs/include/Driver_GPT_Common.h</includedby>
+    <includedby refid="Driver__GPT__IC_8h" local="yes">arcs-base/hal/chip/arcs/include/Driver_GPT_IC.h</includedby>
+    <includedby refid="Driver__GPT__PWM_8h" local="yes">arcs-base/hal/chip/arcs/include/Driver_GPT_PWM.h</includedby>
+    <includedby refid="Driver__GPT__TIMER_8h" local="yes">arcs-base/hal/chip/arcs/include/Driver_GPT_TIMER.h</includedby>
+    <includedby refid="Driver__I2C_8h" local="yes">arcs-base/hal/chip/arcs/include/Driver_I2C.h</includedby>
+    <includedby refid="Driver__I2S_8h" local="yes">arcs-base/hal/chip/arcs/include/Driver_I2S.h</includedby>
+    <includedby refid="Driver__IR_8h" local="yes">arcs-base/hal/chip/arcs/include/Driver_IR.h</includedby>
+    <includedby refid="Driver__JPEG_8h" local="yes">arcs-base/hal/chip/arcs/include/Driver_JPEG.h</includedby>
+    <includedby refid="Driver__KEYPAD_8h" local="yes">arcs-base/hal/chip/arcs/include/Driver_KEYPAD.h</includedby>
+    <includedby refid="Driver__KEYSENSE_8h" local="yes">arcs-base/hal/chip/arcs/include/Driver_KEYSENSE.h</includedby>
+    <includedby refid="Driver__MBX_8h" local="yes">arcs-base/hal/chip/arcs/include/Driver_MBX.h</includedby>
+    <includedby refid="Driver__PMU_8h" local="yes">arcs-base/hal/chip/arcs/include/Driver_PMU.h</includedby>
+    <includedby refid="Driver__QSPI__LCD_8h" local="yes">arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h</includedby>
+    <includedby refid="Driver__QSPI__SENSOR__IN_8h" local="yes">arcs-base/hal/chip/arcs/include/Driver_QSPI_SENSOR_IN.h</includedby>
+    <includedby refid="Driver__RGB_8h" local="yes">arcs-base/hal/chip/arcs/include/Driver_RGB.h</includedby>
+    <includedby refid="Driver__RTC_8h" local="yes">arcs-base/hal/chip/arcs/include/Driver_RTC.h</includedby>
+    <includedby refid="Driver__SPI_8h" local="yes">arcs-base/hal/chip/arcs/include/Driver_SPI.h</includedby>
+    <includedby refid="Driver__TRAP_8h" local="yes">arcs-base/hal/chip/arcs/include/Driver_TRAP.h</includedby>
+    <includedby refid="Driver__TRNG_8h" local="yes">arcs-base/hal/chip/arcs/include/Driver_TRNG.h</includedby>
+    <includedby refid="Driver__UART_8h" local="yes">arcs-base/hal/chip/arcs/include/Driver_UART.h</includedby>
+    <includedby refid="Driver__USB__DEVICE_8h" local="yes">arcs-base/hal/chip/arcs/include/Driver_USB_DEVICE.h</includedby>
+    <includedby refid="Driver__WDT_8h" local="yes">arcs-base/hal/chip/arcs/include/Driver_WDT.h</includedby>
+    <includedby refid="IOMuxManager_8h" local="yes">arcs-base/hal/chip/arcs/include/IOMuxManager.h</includedby>
+    <includedby refid="PowerManager_8h" local="yes">arcs-base/hal/chip/arcs/include/PowerManager.h</includedby>
+    <includedby refid="gpt__common_8h" local="yes">arcs-base/hal/chip/arcs/include/register/gpt_common.h</includedby>
+    <includedby refid="sensor_8c" local="yes">components/camera/sensors/sensor.c</includedby>
+    <includedby refid="qspi__trans_8c" local="yes">components/display/trans_ctx/qspi_trans.c</includedby>
+    <includedby refid="spi__4line__trans_8c" local="yes">components/display/trans_ctx/spi_4line_trans.c</includedby>
+    <includedby refid="lite__adc_8c" local="yes">components/lite_adc/lite_adc.c</includedby>
+    <includedby refid="lite__dac_8c" local="yes">components/lite_dac/lite_dac.c</includedby>
+    <includedby refid="touch__axs15231b_8c" local="yes">components/touch/touch_axs15231b.c</includedby>
+    <incdepgraph>
+      <node id="1">
+        <label>arcs-base/hal/chip/arcs/include/Driver_Common.h</label>
+        <link refid="Driver__Common_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+      </node>
+      <node id="4">
+        <label>stdbool.h</label>
+      </node>
+      <node id="2">
+        <label>stddef.h</label>
+      </node>
+      <node id="3">
+        <label>stdint.h</label>
+      </node>
+    </incdepgraph>
+    <invincdepgraph>
+      <node id="8">
+        <label>arcs-base/hal/chip/arcs/driver/adc_pdm/adc_pdm.c</label>
+        <link refid="adc__pdm_8c"/>
+      </node>
+      <node id="37">
+        <label>arcs-base/hal/chip/arcs/driver/adc_pdm/adc_pdm.h</label>
+        <link refid="adc__pdm_8h"/>
+        <childnode refid="8" relation="include">
+        </childnode>
+      </node>
+      <node id="48">
+        <label>arcs-base/hal/chip/arcs/driver/aon_timer/aon_timer.c</label>
+        <link refid="aon__timer_8c"/>
+      </node>
+      <node id="50">
+        <label>arcs-base/hal/chip/arcs/driver/aon_wdt/aon_wdt.c</label>
+        <link refid="aon__wdt_8c"/>
+      </node>
+      <node id="2">
+        <label>arcs-base/hal/chip/arcs/driver/apc/apc.c</label>
+        <link refid="apc_8c"/>
+      </node>
+      <node id="38">
+        <label>arcs-base/hal/chip/arcs/driver/apc/apc_inner.h</label>
+        <link refid="apc__inner_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+      <node id="10">
+        <label>arcs-base/hal/chip/arcs/driver/blender/blender.c</label>
+        <link refid="blender_8c"/>
+      </node>
+      <node id="9">
+        <label>arcs-base/hal/chip/arcs/driver/blender/blender.h</label>
+        <link refid="blender_8h"/>
+        <childnode refid="10" relation="include">
+        </childnode>
+      </node>
+      <node id="53">
+        <label>arcs-base/hal/chip/arcs/driver/calendar/calendar.c</label>
+        <link refid="calendar_8c"/>
+      </node>
+      <node id="11">
+        <label>arcs-base/hal/chip/arcs/driver/cmu/ClockManager.c</label>
+        <link refid="ClockManager_8c"/>
+      </node>
+      <node id="12">
+        <label>arcs-base/hal/chip/arcs/driver/cmu/clock_config.c</label>
+        <link refid="clock__config_8c"/>
+      </node>
+      <node id="13">
+        <label>arcs-base/hal/chip/arcs/driver/crypto/crypto.c</label>
+        <link refid="crypto_8c"/>
+      </node>
+      <node id="59">
+        <label>arcs-base/hal/chip/arcs/driver/crypto/crypto_aes.c</label>
+        <link refid="crypto__aes_8c"/>
+      </node>
+      <node id="60">
+        <label>arcs-base/hal/chip/arcs/driver/crypto/crypto_ecc.c</label>
+        <link refid="crypto__ecc_8c"/>
+      </node>
+      <node id="55">
+        <label>arcs-base/hal/chip/arcs/driver/crypto/crypto_ecc_bt.c</label>
+        <link refid="crypto__ecc__bt_8c"/>
+      </node>
+      <node id="61">
+        <label>arcs-base/hal/chip/arcs/driver/crypto/crypto_hsu.c</label>
+        <link refid="crypto__hsu_8c"/>
+      </node>
+      <node id="62">
+        <label>arcs-base/hal/chip/arcs/driver/crypto/crypto_rsa.c</label>
+        <link refid="crypto__rsa_8c"/>
+      </node>
+      <node id="63">
+        <label>arcs-base/hal/chip/arcs/driver/crypto/crypto_sha.c</label>
+        <link refid="crypto__sha_8c"/>
+      </node>
+      <node id="56">
+        <label>arcs-base/hal/chip/arcs/driver/crypto/crypto_sign.c</label>
+        <link refid="crypto__sign_8c"/>
+      </node>
+      <node id="14">
+        <label>arcs-base/hal/chip/arcs/driver/dac/dac.c</label>
+        <link refid="dac_8c"/>
+      </node>
+      <node id="39">
+        <label>arcs-base/hal/chip/arcs/driver/dac/dac.h</label>
+        <link refid="dac_8h"/>
+        <childnode refid="14" relation="include">
+        </childnode>
+      </node>
+      <node id="15">
+        <label>arcs-base/hal/chip/arcs/driver/debug/log_print.c</label>
+        <link refid="log__print_8c"/>
+      </node>
+      <node id="3">
+        <label>arcs-base/hal/chip/arcs/driver/dma/dma.c</label>
+        <link refid="dma_8c"/>
+      </node>
+      <node id="16">
+        <label>arcs-base/hal/chip/arcs/driver/dma2d/dma2d.c</label>
+        <link refid="dma2d_8c"/>
+      </node>
+      <node id="68">
+        <label>arcs-base/hal/chip/arcs/driver/dual_timer/dual_timer.c</label>
+        <link refid="dual__timer_8c"/>
+      </node>
+      <node id="17">
+        <label>arcs-base/hal/chip/arcs/driver/dvp/dvp.c</label>
+        <link refid="dvp_8c"/>
+      </node>
+      <node id="18">
+        <label>arcs-base/hal/chip/arcs/driver/dvp/dvp.h</label>
+        <link refid="dvp_8h"/>
+        <childnode refid="17" relation="include">
+        </childnode>
+      </node>
+      <node id="19">
+        <label>arcs-base/hal/chip/arcs/driver/gpadc/gpadc.c</label>
+        <link refid="gpadc_8c"/>
+      </node>
+      <node id="20">
+        <label>arcs-base/hal/chip/arcs/driver/gpdma/gpdma.c</label>
+        <link refid="gpdma_8c"/>
+      </node>
+      <node id="21">
+        <label>arcs-base/hal/chip/arcs/driver/gpio/gpio.c</label>
+        <link refid="gpio_8c"/>
+      </node>
+      <node id="79">
+        <label>arcs-base/hal/chip/arcs/driver/gpio/gpio.h</label>
+        <link refid="gpio_8h"/>
+        <childnode refid="21" relation="include">
+        </childnode>
+      </node>
+      <node id="22">
+        <label>arcs-base/hal/chip/arcs/driver/gpt/gpt.c</label>
+        <link refid="gpt_8c"/>
+      </node>
+      <node id="101">
+        <label>arcs-base/hal/chip/arcs/driver/gpt/gpt.h</label>
+        <link refid="gpt_8h"/>
+        <childnode refid="22" relation="include">
+        </childnode>
+        <childnode refid="102" relation="include">
+        </childnode>
+        <childnode refid="23" relation="include">
+        </childnode>
+        <childnode refid="103" relation="include">
+        </childnode>
+      </node>
+      <node id="102">
+        <label>arcs-base/hal/chip/arcs/driver/gpt/gpt_ic.c</label>
+        <link refid="gpt__ic_8c"/>
+      </node>
+      <node id="23">
+        <label>arcs-base/hal/chip/arcs/driver/gpt/gpt_pwm.c</label>
+        <link refid="gpt__pwm_8c"/>
+      </node>
+      <node id="103">
+        <label>arcs-base/hal/chip/arcs/driver/gpt/gpt_timer.c</label>
+        <link refid="gpt__timer_8c"/>
+      </node>
+      <node id="24">
+        <label>arcs-base/hal/chip/arcs/driver/i2c/i2c.c</label>
+        <link refid="i2c_8c"/>
+      </node>
+      <node id="25">
+        <label>arcs-base/hal/chip/arcs/driver/i2s/i2s.c</label>
+        <link refid="i2s_8c"/>
+      </node>
+      <node id="40">
+        <label>arcs-base/hal/chip/arcs/driver/i2s/i2s.h</label>
+        <link refid="i2s_8h"/>
+        <childnode refid="25" relation="include">
+        </childnode>
+      </node>
+      <node id="136">
+        <label>arcs-base/hal/chip/arcs/driver/iomux/IOMuxManager.c</label>
+        <link refid="IOMuxManager_8c"/>
+      </node>
+      <node id="26">
+        <label>arcs-base/hal/chip/arcs/driver/ir/ir.c</label>
+        <link refid="ir_8c"/>
+      </node>
+      <node id="28">
+        <label>arcs-base/hal/chip/arcs/driver/jpeg/jpeg.c</label>
+        <link refid="jpeg_8c"/>
+      </node>
+      <node id="27">
+        <label>arcs-base/hal/chip/arcs/driver/jpeg/jpeg.h</label>
+        <link refid="jpeg_8h"/>
+        <childnode refid="28" relation="include">
+        </childnode>
+      </node>
+      <node id="114">
+        <label>arcs-base/hal/chip/arcs/driver/keysense/keysense.c</label>
+        <link refid="keysense_8c"/>
+      </node>
+      <node id="116">
+        <label>arcs-base/hal/chip/arcs/driver/mbox/mbox.c</label>
+        <link refid="mbox_8c"/>
+      </node>
+      <node id="57">
+        <label>arcs-base/hal/chip/arcs/driver/ota/ota.c</label>
+        <link refid="ota_8c"/>
+      </node>
+      <node id="138">
+        <label>arcs-base/hal/chip/arcs/driver/pmu/PowerManager.c</label>
+        <link refid="PowerManager_8c"/>
+      </node>
+      <node id="4">
+        <label>arcs-base/hal/chip/arcs/driver/qdec/qdec.c</label>
+        <link refid="qdec_8c"/>
+      </node>
+      <node id="29">
+        <label>arcs-base/hal/chip/arcs/driver/qspi_lcd/qspi_lcd.c</label>
+        <link refid="qspi__lcd_8c"/>
+      </node>
+      <node id="120">
+        <label>arcs-base/hal/chip/arcs/driver/qspi_lcd/qspi_lcd.h</label>
+        <link refid="qspi__lcd_8h"/>
+        <childnode refid="29" relation="include">
+        </childnode>
+      </node>
+      <node id="30">
+        <label>arcs-base/hal/chip/arcs/driver/qspi_sensor_in/qspi_sensor_in.c</label>
+        <link refid="qspi__sensor__in_8c"/>
+      </node>
+      <node id="122">
+        <label>arcs-base/hal/chip/arcs/driver/qspi_sensor_in/qspi_sensor_in.h</label>
+        <link refid="qspi__sensor__in_8h"/>
+        <childnode refid="30" relation="include">
+        </childnode>
+      </node>
+      <node id="31">
+        <label>arcs-base/hal/chip/arcs/driver/rgb/rgb.c</label>
+        <link refid="rgb_8c"/>
+      </node>
+      <node id="32">
+        <label>arcs-base/hal/chip/arcs/driver/rgb/rgb.h</label>
+        <link refid="rgb_8h"/>
+        <childnode refid="31" relation="include">
+        </childnode>
+      </node>
+      <node id="5">
+        <label>arcs-base/hal/chip/arcs/driver/sdio_device/sdio_device.c</label>
+        <link refid="sdio__device_8c"/>
+      </node>
+      <node id="33">
+        <label>arcs-base/hal/chip/arcs/driver/spi/spi.c</label>
+        <link refid="spi_8c"/>
+      </node>
+      <node id="126">
+        <label>arcs-base/hal/chip/arcs/driver/spi/spi.h</label>
+        <link refid="spi_8h"/>
+        <childnode refid="33" relation="include">
+        </childnode>
+      </node>
+      <node id="34">
+        <label>arcs-base/hal/chip/arcs/driver/system/PSRAMManager.c</label>
+        <link refid="PSRAMManager_8c"/>
+      </node>
+      <node id="129">
+        <label>arcs-base/hal/chip/arcs/driver/trng/trng.c</label>
+        <link refid="trng_8c"/>
+      </node>
+      <node id="35">
+        <label>arcs-base/hal/chip/arcs/driver/uart/uart.c</label>
+        <link refid="uart_8c"/>
+      </node>
+      <node id="131">
+        <label>arcs-base/hal/chip/arcs/driver/uart/uart.h</label>
+        <link refid="uart_8h"/>
+        <childnode refid="35" relation="include">
+        </childnode>
+      </node>
+      <node id="6">
+        <label>arcs-base/hal/chip/arcs/driver/usb_subsys/controller/usb_controller.c</label>
+        <link refid="usb__controller_8c"/>
+      </node>
+      <node id="134">
+        <label>arcs-base/hal/chip/arcs/driver/wdt/wdt.c</label>
+        <link refid="wdt_8c"/>
+      </node>
+      <node id="7">
+        <label>arcs-base/hal/chip/arcs/include/ClockManager.h</label>
+        <link refid="ClockManager_8h"/>
+        <childnode refid="8" relation="include">
+        </childnode>
+        <childnode refid="9" relation="include">
+        </childnode>
+        <childnode refid="11" relation="include">
+        </childnode>
+        <childnode refid="12" relation="include">
+        </childnode>
+        <childnode refid="13" relation="include">
+        </childnode>
+        <childnode refid="14" relation="include">
+        </childnode>
+        <childnode refid="15" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="16" relation="include">
+        </childnode>
+        <childnode refid="17" relation="include">
+        </childnode>
+        <childnode refid="18" relation="include">
+        </childnode>
+        <childnode refid="19" relation="include">
+        </childnode>
+        <childnode refid="20" relation="include">
+        </childnode>
+        <childnode refid="21" relation="include">
+        </childnode>
+        <childnode refid="22" relation="include">
+        </childnode>
+        <childnode refid="23" relation="include">
+        </childnode>
+        <childnode refid="24" relation="include">
+        </childnode>
+        <childnode refid="25" relation="include">
+        </childnode>
+        <childnode refid="26" relation="include">
+        </childnode>
+        <childnode refid="27" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="29" relation="include">
+        </childnode>
+        <childnode refid="30" relation="include">
+        </childnode>
+        <childnode refid="31" relation="include">
+        </childnode>
+        <childnode refid="32" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="33" relation="include">
+        </childnode>
+        <childnode refid="34" relation="include">
+        </childnode>
+        <childnode refid="35" relation="include">
+        </childnode>
+        <childnode refid="36" relation="include">
+        </childnode>
+        <childnode refid="41" relation="include">
+        </childnode>
+        <childnode refid="42" relation="include">
+        </childnode>
+        <childnode refid="43" relation="include">
+        </childnode>
+        <childnode refid="44" relation="include">
+        </childnode>
+      </node>
+      <node id="45">
+        <label>arcs-base/hal/chip/arcs/include/Driver_ADC_PDM.h</label>
+        <link refid="Driver__ADC__PDM_8h"/>
+        <childnode refid="8" relation="include">
+        </childnode>
+        <childnode refid="37" relation="include">
+        </childnode>
+        <childnode refid="46" relation="include">
+        </childnode>
+      </node>
+      <node id="47">
+        <label>arcs-base/hal/chip/arcs/include/Driver_AON_TIMER.h</label>
+        <link refid="Driver__AON__TIMER_8h"/>
+        <childnode refid="48" relation="include">
+        </childnode>
+      </node>
+      <node id="49">
+        <label>arcs-base/hal/chip/arcs/include/Driver_AON_WDT.h</label>
+        <link refid="Driver__AON__WDT_8h"/>
+        <childnode refid="50" relation="include">
+        </childnode>
+      </node>
+      <node id="51">
+        <label>arcs-base/hal/chip/arcs/include/Driver_Blender.h</label>
+        <link refid="Driver__Blender_8h"/>
+        <childnode refid="9" relation="include">
+        </childnode>
+      </node>
+      <node id="52">
+        <label>arcs-base/hal/chip/arcs/include/Driver_CALENDAR.h</label>
+        <link refid="Driver__CALENDAR_8h"/>
+        <childnode refid="53" relation="include">
+        </childnode>
+      </node>
+      <node id="54">
+        <label>arcs-base/hal/chip/arcs/include/Driver_CRYPTO.h</label>
+        <link refid="Driver__CRYPTO_8h"/>
+        <childnode refid="55" relation="include">
+        </childnode>
+        <childnode refid="56" relation="include">
+        </childnode>
+        <childnode refid="57" relation="include">
+        </childnode>
+        <childnode refid="58" relation="include">
+        </childnode>
+      </node>
+      <node id="1">
+        <label>arcs-base/hal/chip/arcs/include/Driver_Common.h</label>
+        <link refid="Driver__Common_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="45" relation="include">
+        </childnode>
+        <childnode refid="47" relation="include">
+        </childnode>
+        <childnode refid="49" relation="include">
+        </childnode>
+        <childnode refid="51" relation="include">
+        </childnode>
+        <childnode refid="52" relation="include">
+        </childnode>
+        <childnode refid="54" relation="include">
+        </childnode>
+        <childnode refid="64" relation="include">
+        </childnode>
+        <childnode refid="66" relation="include">
+        </childnode>
+        <childnode refid="67" relation="include">
+        </childnode>
+        <childnode refid="69" relation="include">
+        </childnode>
+        <childnode refid="73" relation="include">
+        </childnode>
+        <childnode refid="75" relation="include">
+        </childnode>
+        <childnode refid="78" relation="include">
+        </childnode>
+        <childnode refid="100" relation="include">
+        </childnode>
+        <childnode refid="104" relation="include">
+        </childnode>
+        <childnode refid="105" relation="include">
+        </childnode>
+        <childnode refid="106" relation="include">
+        </childnode>
+        <childnode refid="107" relation="include">
+        </childnode>
+        <childnode refid="109" relation="include">
+        </childnode>
+        <childnode refid="110" relation="include">
+        </childnode>
+        <childnode refid="111" relation="include">
+        </childnode>
+        <childnode refid="112" relation="include">
+        </childnode>
+        <childnode refid="113" relation="include">
+        </childnode>
+        <childnode refid="115" relation="include">
+        </childnode>
+        <childnode refid="118" relation="include">
+        </childnode>
+        <childnode refid="119" relation="include">
+        </childnode>
+        <childnode refid="121" relation="include">
+        </childnode>
+        <childnode refid="123" relation="include">
+        </childnode>
+        <childnode refid="124" relation="include">
+        </childnode>
+        <childnode refid="125" relation="include">
+        </childnode>
+        <childnode refid="127" relation="include">
+        </childnode>
+        <childnode refid="128" relation="include">
+        </childnode>
+        <childnode refid="130" relation="include">
+        </childnode>
+        <childnode refid="132" relation="include">
+        </childnode>
+        <childnode refid="133" relation="include">
+        </childnode>
+        <childnode refid="135" relation="include">
+        </childnode>
+        <childnode refid="137" relation="include">
+        </childnode>
+        <childnode refid="139" relation="include">
+        </childnode>
+        <childnode refid="108" relation="include">
+        </childnode>
+        <childnode refid="77" relation="include">
+        </childnode>
+        <childnode refid="42" relation="include">
+        </childnode>
+        <childnode refid="46" relation="include">
+        </childnode>
+        <childnode refid="65" relation="include">
+        </childnode>
+        <childnode refid="94" relation="include">
+        </childnode>
+      </node>
+      <node id="64">
+        <label>arcs-base/hal/chip/arcs/include/Driver_DAC.h</label>
+        <link refid="Driver__DAC_8h"/>
+        <childnode refid="14" relation="include">
+        </childnode>
+        <childnode refid="39" relation="include">
+        </childnode>
+        <childnode refid="65" relation="include">
+        </childnode>
+      </node>
+      <node id="66">
+        <label>arcs-base/hal/chip/arcs/include/Driver_DMA2D.h</label>
+        <link refid="Driver__DMA2D_8h"/>
+        <childnode refid="16" relation="include">
+        </childnode>
+      </node>
+      <node id="67">
+        <label>arcs-base/hal/chip/arcs/include/Driver_DUAL_TIMER.h</label>
+        <link refid="Driver__DUAL__TIMER_8h"/>
+        <childnode refid="68" relation="include">
+        </childnode>
+      </node>
+      <node id="69">
+        <label>arcs-base/hal/chip/arcs/include/Driver_DVP.h</label>
+        <link refid="Driver__DVP_8h"/>
+        <childnode refid="18" relation="include">
+        </childnode>
+        <childnode refid="70" relation="include">
+        </childnode>
+        <childnode refid="71" relation="include">
+        </childnode>
+        <childnode refid="72" relation="include">
+        </childnode>
+      </node>
+      <node id="73">
+        <label>arcs-base/hal/chip/arcs/include/Driver_GPADC.h</label>
+        <link refid="Driver__GPADC_8h"/>
+        <childnode refid="74" relation="include">
+        </childnode>
+      </node>
+      <node id="75">
+        <label>arcs-base/hal/chip/arcs/include/Driver_GPDMA.h</label>
+        <link refid="Driver__GPDMA_8h"/>
+        <childnode refid="13" relation="include">
+        </childnode>
+        <childnode refid="20" relation="include">
+        </childnode>
+        <childnode refid="66" relation="include">
+        </childnode>
+        <childnode refid="36" relation="include">
+        </childnode>
+        <childnode refid="71" relation="include">
+        </childnode>
+        <childnode refid="72" relation="include">
+        </childnode>
+        <childnode refid="76" relation="include">
+        </childnode>
+        <childnode refid="77" relation="include">
+        </childnode>
+        <childnode refid="65" relation="include">
+        </childnode>
+      </node>
+      <node id="78">
+        <label>arcs-base/hal/chip/arcs/include/Driver_GPIO.h</label>
+        <link refid="Driver__GPIO_8h"/>
+        <childnode refid="79" relation="include">
+        </childnode>
+        <childnode refid="70" relation="include">
+        </childnode>
+        <childnode refid="41" relation="include">
+        </childnode>
+        <childnode refid="72" relation="include">
+        </childnode>
+        <childnode refid="80" relation="include">
+        </childnode>
+        <childnode refid="81" relation="include">
+        </childnode>
+        <childnode refid="86" relation="include">
+        </childnode>
+        <childnode refid="87" relation="include">
+        </childnode>
+        <childnode refid="88" relation="include">
+        </childnode>
+        <childnode refid="89" relation="include">
+        </childnode>
+        <childnode refid="76" relation="include">
+        </childnode>
+        <childnode refid="90" relation="include">
+        </childnode>
+        <childnode refid="91" relation="include">
+        </childnode>
+        <childnode refid="77" relation="include">
+        </childnode>
+        <childnode refid="42" relation="include">
+        </childnode>
+        <childnode refid="43" relation="include">
+        </childnode>
+        <childnode refid="92" relation="include">
+        </childnode>
+        <childnode refid="46" relation="include">
+        </childnode>
+        <childnode refid="65" relation="include">
+        </childnode>
+        <childnode refid="93" relation="include">
+        </childnode>
+        <childnode refid="94" relation="include">
+        </childnode>
+        <childnode refid="95" relation="include">
+        </childnode>
+        <childnode refid="96" relation="include">
+        </childnode>
+        <childnode refid="97" relation="include">
+        </childnode>
+        <childnode refid="98" relation="include">
+        </childnode>
+        <childnode refid="99" relation="include">
+        </childnode>
+      </node>
+      <node id="100">
+        <label>arcs-base/hal/chip/arcs/include/Driver_GPT_Common.h</label>
+        <link refid="Driver__GPT__Common_8h"/>
+        <childnode refid="101" relation="include">
+        </childnode>
+        <childnode refid="104" relation="include">
+        </childnode>
+        <childnode refid="105" relation="include">
+        </childnode>
+        <childnode refid="106" relation="include">
+        </childnode>
+      </node>
+      <node id="104">
+        <label>arcs-base/hal/chip/arcs/include/Driver_GPT_IC.h</label>
+        <link refid="Driver__GPT__IC_8h"/>
+        <childnode refid="102" relation="include">
+        </childnode>
+      </node>
+      <node id="105">
+        <label>arcs-base/hal/chip/arcs/include/Driver_GPT_PWM.h</label>
+        <link refid="Driver__GPT__PWM_8h"/>
+        <childnode refid="23" relation="include">
+        </childnode>
+        <childnode refid="80" relation="include">
+        </childnode>
+        <childnode refid="82" relation="include">
+        </childnode>
+      </node>
+      <node id="106">
+        <label>arcs-base/hal/chip/arcs/include/Driver_GPT_TIMER.h</label>
+        <link refid="Driver__GPT__TIMER_8h"/>
+        <childnode refid="103" relation="include">
+        </childnode>
+      </node>
+      <node id="107">
+        <label>arcs-base/hal/chip/arcs/include/Driver_I2C.h</label>
+        <link refid="Driver__I2C_8h"/>
+        <childnode refid="24" relation="include">
+        </childnode>
+        <childnode refid="108" relation="include">
+        </childnode>
+        <childnode refid="93" relation="include">
+        </childnode>
+        <childnode refid="94" relation="include">
+        </childnode>
+        <childnode refid="95" relation="include">
+        </childnode>
+        <childnode refid="96" relation="include">
+        </childnode>
+        <childnode refid="97" relation="include">
+        </childnode>
+        <childnode refid="98" relation="include">
+        </childnode>
+        <childnode refid="99" relation="include">
+        </childnode>
+      </node>
+      <node id="109">
+        <label>arcs-base/hal/chip/arcs/include/Driver_I2S.h</label>
+        <link refid="Driver__I2S_8h"/>
+        <childnode refid="25" relation="include">
+        </childnode>
+        <childnode refid="40" relation="include">
+        </childnode>
+      </node>
+      <node id="110">
+        <label>arcs-base/hal/chip/arcs/include/Driver_IR.h</label>
+        <link refid="Driver__IR_8h"/>
+        <childnode refid="26" relation="include">
+        </childnode>
+      </node>
+      <node id="111">
+        <label>arcs-base/hal/chip/arcs/include/Driver_JPEG.h</label>
+        <link refid="Driver__JPEG_8h"/>
+        <childnode refid="27" relation="include">
+        </childnode>
+      </node>
+      <node id="112">
+        <label>arcs-base/hal/chip/arcs/include/Driver_KEYPAD.h</label>
+        <link refid="Driver__KEYPAD_8h"/>
+      </node>
+      <node id="113">
+        <label>arcs-base/hal/chip/arcs/include/Driver_KEYSENSE.h</label>
+        <link refid="Driver__KEYSENSE_8h"/>
+        <childnode refid="114" relation="include">
+        </childnode>
+      </node>
+      <node id="115">
+        <label>arcs-base/hal/chip/arcs/include/Driver_MBX.h</label>
+        <link refid="Driver__MBX_8h"/>
+        <childnode refid="116" relation="include">
+        </childnode>
+        <childnode refid="117" relation="include">
+        </childnode>
+      </node>
+      <node id="118">
+        <label>arcs-base/hal/chip/arcs/include/Driver_PMU.h</label>
+        <link refid="Driver__PMU_8h"/>
+      </node>
+      <node id="119">
+        <label>arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h</label>
+        <link refid="Driver__QSPI__LCD_8h"/>
+        <childnode refid="120" relation="include">
+        </childnode>
+        <childnode refid="76" relation="include">
+        </childnode>
+        <childnode refid="77" relation="include">
+        </childnode>
+      </node>
+      <node id="121">
+        <label>arcs-base/hal/chip/arcs/include/Driver_QSPI_SENSOR_IN.h</label>
+        <link refid="Driver__QSPI__SENSOR__IN_8h"/>
+        <childnode refid="122" relation="include">
+        </childnode>
+        <childnode refid="72" relation="include">
+        </childnode>
+      </node>
+      <node id="123">
+        <label>arcs-base/hal/chip/arcs/include/Driver_RGB.h</label>
+        <link refid="Driver__RGB_8h"/>
+        <childnode refid="32" relation="include">
+        </childnode>
+      </node>
+      <node id="124">
+        <label>arcs-base/hal/chip/arcs/include/Driver_RTC.h</label>
+        <link refid="Driver__RTC_8h"/>
+      </node>
+      <node id="125">
+        <label>arcs-base/hal/chip/arcs/include/Driver_SPI.h</label>
+        <link refid="Driver__SPI_8h"/>
+        <childnode refid="126" relation="include">
+        </childnode>
+        <childnode refid="41" relation="include">
+        </childnode>
+        <childnode refid="42" relation="include">
+        </childnode>
+      </node>
+      <node id="127">
+        <label>arcs-base/hal/chip/arcs/include/Driver_TRAP.h</label>
+        <link refid="Driver__TRAP_8h"/>
+      </node>
+      <node id="128">
+        <label>arcs-base/hal/chip/arcs/include/Driver_TRNG.h</label>
+        <link refid="Driver__TRNG_8h"/>
+        <childnode refid="129" relation="include">
+        </childnode>
+      </node>
+      <node id="130">
+        <label>arcs-base/hal/chip/arcs/include/Driver_UART.h</label>
+        <link refid="Driver__UART_8h"/>
+        <childnode refid="131" relation="include">
+        </childnode>
+      </node>
+      <node id="132">
+        <label>arcs-base/hal/chip/arcs/include/Driver_USB_DEVICE.h</label>
+        <link refid="Driver__USB__DEVICE_8h"/>
+      </node>
+      <node id="133">
+        <label>arcs-base/hal/chip/arcs/include/Driver_WDT.h</label>
+        <link refid="Driver__WDT_8h"/>
+        <childnode refid="134" relation="include">
+        </childnode>
+      </node>
+      <node id="135">
+        <label>arcs-base/hal/chip/arcs/include/IOMuxManager.h</label>
+        <link refid="IOMuxManager_8h"/>
+        <childnode refid="15" relation="include">
+        </childnode>
+        <childnode refid="136" relation="include">
+        </childnode>
+        <childnode refid="70" relation="include">
+        </childnode>
+        <childnode refid="71" relation="include">
+        </childnode>
+        <childnode refid="108" relation="include">
+        </childnode>
+        <childnode refid="41" relation="include">
+        </childnode>
+        <childnode refid="80" relation="include">
+        </childnode>
+        <childnode refid="82" relation="include">
+        </childnode>
+        <childnode refid="86" relation="include">
+        </childnode>
+        <childnode refid="87" relation="include">
+        </childnode>
+        <childnode refid="88" relation="include">
+        </childnode>
+        <childnode refid="76" relation="include">
+        </childnode>
+        <childnode refid="90" relation="include">
+        </childnode>
+        <childnode refid="77" relation="include">
+        </childnode>
+        <childnode refid="42" relation="include">
+        </childnode>
+        <childnode refid="43" relation="include">
+        </childnode>
+        <childnode refid="92" relation="include">
+        </childnode>
+        <childnode refid="46" relation="include">
+        </childnode>
+        <childnode refid="65" relation="include">
+        </childnode>
+        <childnode refid="93" relation="include">
+        </childnode>
+        <childnode refid="94" relation="include">
+        </childnode>
+        <childnode refid="95" relation="include">
+        </childnode>
+        <childnode refid="96" relation="include">
+        </childnode>
+        <childnode refid="97" relation="include">
+        </childnode>
+        <childnode refid="98" relation="include">
+        </childnode>
+        <childnode refid="99" relation="include">
+        </childnode>
+      </node>
+      <node id="137">
+        <label>arcs-base/hal/chip/arcs/include/PowerManager.h</label>
+        <link refid="PowerManager_8h"/>
+        <childnode refid="48" relation="include">
+        </childnode>
+        <childnode refid="19" relation="include">
+        </childnode>
+        <childnode refid="22" relation="include">
+        </childnode>
+        <childnode refid="24" relation="include">
+        </childnode>
+        <childnode refid="26" relation="include">
+        </childnode>
+        <childnode refid="138" relation="include">
+        </childnode>
+        <childnode refid="35" relation="include">
+        </childnode>
+        <childnode refid="118" relation="include">
+        </childnode>
+      </node>
+      <node id="36">
+        <label>arcs-base/hal/chip/arcs/include/register/apc.h</label>
+        <link refid="apc_8h"/>
+        <childnode refid="37" relation="include">
+        </childnode>
+        <childnode refid="38" relation="include">
+        </childnode>
+        <childnode refid="39" relation="include">
+        </childnode>
+        <childnode refid="40" relation="include">
+        </childnode>
+      </node>
+      <node id="58">
+        <label>arcs-base/hal/chip/arcs/include/register/crypto.h</label>
+        <link refid="crypto_8h"/>
+        <childnode refid="13" relation="include">
+        </childnode>
+        <childnode refid="59" relation="include">
+        </childnode>
+        <childnode refid="60" relation="include">
+        </childnode>
+        <childnode refid="61" relation="include">
+        </childnode>
+        <childnode refid="62" relation="include">
+        </childnode>
+        <childnode refid="63" relation="include">
+        </childnode>
+        <childnode refid="56" relation="include">
+        </childnode>
+      </node>
+      <node id="74">
+        <label>arcs-base/hal/chip/arcs/include/register/gpadc.h</label>
+        <link refid="gpadc_8h"/>
+        <childnode refid="19" relation="include">
+        </childnode>
+      </node>
+      <node id="139">
+        <label>arcs-base/hal/chip/arcs/include/register/gpt_common.h</label>
+        <link refid="gpt__common_8h"/>
+      </node>
+      <node id="70">
+        <label>components/camera/camera_core.c</label>
+        <link refid="camera__core_8c"/>
+      </node>
+      <node id="71">
+        <label>components/camera/dvp_camera/dvp_camera.c</label>
+        <link refid="dvp__camera_8c"/>
+      </node>
+      <node id="108">
+        <label>components/camera/sensors/sensor.c</label>
+        <link refid="sensor_8c"/>
+      </node>
+      <node id="41">
+        <label>components/camera/spi_camera/spi_normal_xfer.c</label>
+        <link refid="spi__normal__xfer_8c"/>
+      </node>
+      <node id="72">
+        <label>components/camera/spi_camera/spi_vic_xfer.c</label>
+        <link refid="spi__vic__xfer_8c"/>
+      </node>
+      <node id="80">
+        <label>components/display/common/display_brightness.c</label>
+        <link refid="display__brightness_8c"/>
+      </node>
+      <node id="82">
+        <label>components/display/common/display_common.c</label>
+        <link refid="display__common_8c"/>
+      </node>
+      <node id="81">
+        <label>components/display/common/display_common.h</label>
+        <link refid="display__common_8h"/>
+        <childnode refid="82" relation="include">
+        </childnode>
+        <childnode refid="83" relation="include">
+        </childnode>
+        <childnode refid="84" relation="include">
+        </childnode>
+        <childnode refid="85" relation="include">
+        </childnode>
+        <childnode refid="86" relation="include">
+        </childnode>
+        <childnode refid="87" relation="include">
+        </childnode>
+        <childnode refid="88" relation="include">
+        </childnode>
+        <childnode refid="89" relation="include">
+        </childnode>
+        <childnode refid="90" relation="include">
+        </childnode>
+      </node>
+      <node id="83">
+        <label>components/display/display_axs15231b.c</label>
+        <link refid="display__axs15231b_8c"/>
+      </node>
+      <node id="84">
+        <label>components/display/display_gc9309na.c</label>
+        <link refid="display__gc9309na_8c"/>
+      </node>
+      <node id="85">
+        <label>components/display/display_gc9a01.c</label>
+        <link refid="display__gc9a01_8c"/>
+      </node>
+      <node id="86">
+        <label>components/display/display_nv3030b.c</label>
+        <link refid="display__nv3030b_8c"/>
+      </node>
+      <node id="87">
+        <label>components/display/display_ssd1683.c</label>
+        <link refid="display__ssd1683_8c"/>
+      </node>
+      <node id="88">
+        <label>components/display/display_st7789p3.c</label>
+        <link refid="display__st7789p3_8c"/>
+      </node>
+      <node id="89">
+        <label>components/display/display_st7789v.c</label>
+        <link refid="display__st7789v_8c"/>
+      </node>
+      <node id="76">
+        <label>components/display/display_st77926.c</label>
+        <link refid="display__st77926_8c"/>
+      </node>
+      <node id="90">
+        <label>components/display/display_uc8253c.c</label>
+        <link refid="display__uc8253c_8c"/>
+      </node>
+      <node id="91">
+        <label>components/display/trans_ctx/display_trans_ctx.c</label>
+        <link refid="display__trans__ctx_8c"/>
+      </node>
+      <node id="77">
+        <label>components/display/trans_ctx/qspi_trans.c</label>
+        <link refid="qspi__trans_8c"/>
+      </node>
+      <node id="42">
+        <label>components/display/trans_ctx/spi_4line_trans.c</label>
+        <link refid="spi__4line__trans_8c"/>
+      </node>
+      <node id="43">
+        <label>components/flash/arcs_flash.c</label>
+        <link refid="arcs__flash_8c"/>
+      </node>
+      <node id="117">
+        <label>components/irq_proxy/irq_proxy.c</label>
+        <link refid="irq__proxy_8c"/>
+      </node>
+      <node id="44">
+        <label>components/lis_algo/algo/xttsservice/xtts_app.c</label>
+        <link refid="xtts__app_8c"/>
+      </node>
+      <node id="92">
+        <label>components/lis_algo/lis_ocr.c</label>
+        <link refid="lis__ocr_8c"/>
+      </node>
+      <node id="46">
+        <label>components/lite_adc/lite_adc.c</label>
+        <link refid="lite__adc_8c"/>
+      </node>
+      <node id="65">
+        <label>components/lite_dac/lite_dac.c</label>
+        <link refid="lite__dac_8c"/>
+      </node>
+      <node id="93">
+        <label>components/touch/lisa_touch.c</label>
+        <link refid="lisa__touch_8c"/>
+      </node>
+      <node id="94">
+        <label>components/touch/touch_axs15231b.c</label>
+        <link refid="touch__axs15231b_8c"/>
+      </node>
+      <node id="95">
+        <label>components/touch/touch_bl6133.c</label>
+        <link refid="touch__bl6133_8c"/>
+      </node>
+      <node id="96">
+        <label>components/touch/touch_cst328.c</label>
+        <link refid="touch__cst328_8c"/>
+      </node>
+      <node id="97">
+        <label>components/touch/touch_cst816d.c</label>
+        <link refid="touch__cst816d_8c"/>
+      </node>
+      <node id="98">
+        <label>components/touch/touch_ft5336.c</label>
+        <link refid="touch__ft5336_8c"/>
+      </node>
+      <node id="99">
+        <label>components/touch/touch_st77921.c</label>
+        <link refid="touch__st77921_8c"/>
+      </node>
+    </invincdepgraph>
+    <innerclass refid="structPIPO__IN__BLOCK" prot="public">PIPO_IN_BLOCK</innerclass>
+    <innerclass refid="structPIPO__OUT__BLOCK" prot="public">PIPO_OUT_BLOCK</innerclass>
+    <innerclass refid="structPIPO__XFER__BLOCK" prot="public">PIPO_XFER_BLOCK</innerclass>
+    <innerclass refid="unionPIPO__IO__BLOCK" prot="public">PIPO_IO_BLOCK</innerclass>
+    <innerclass refid="structDMA__DESC" prot="public">DMA_DESC</innerclass>
+    <innerclass refid="structAUDIO__BUFFER__USER" prot="public">AUDIO_BUFFER_USER</innerclass>
+    <innerclass refid="structECHO__PARAMS" prot="public">ECHO_PARAMS</innerclass>
+    <sectiondef kind="define">
+      <memberdef kind="define" id="Driver__Common_8h_1ad534cba282ac5abf1c7b51aa313cc971" prot="public" static="no">
+        <name>CSK_DRIVER_VERSION_MAJOR_MINOR</name>
+        <param><defname>major</defname></param>
+        <param><defname>minor</defname></param>
+        <initializer>(((major) &lt;&lt; 8) | (minor))</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_Common.h" line="12" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_Common.h" bodystart="12" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__Common_8h_1a0efb6fb309163d946a4deeabf13f1e49" prot="public" static="no">
+        <name>CSK_DRIVER_OK</name>
+        <initializer>0</initializer>
+        <briefdescription>
+<para>Operation succeeded. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_Common.h" line="24" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_Common.h" bodystart="24" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__Common_8h_1a47baae8206529e6d789cbc4b6402f189" prot="public" static="no">
+        <name>CSK_DRIVER_ERROR</name>
+        <initializer>-1</initializer>
+        <briefdescription>
+<para>Unspecified error. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_Common.h" line="25" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_Common.h" bodystart="25" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__Common_8h_1ace7294b9f01163fbfefbd3fa6abc59ec" prot="public" static="no">
+        <name>CSK_DRIVER_ERROR_BUSY</name>
+        <initializer>-2</initializer>
+        <briefdescription>
+<para>Driver is busy. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_Common.h" line="26" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_Common.h" bodystart="26" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__Common_8h_1a871b26e4de45d386efa4e8a9074ec124" prot="public" static="no">
+        <name>CSK_DRIVER_ERROR_TIMEOUT</name>
+        <initializer>-3</initializer>
+        <briefdescription>
+<para>Timeout occurred. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_Common.h" line="27" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_Common.h" bodystart="27" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__Common_8h_1a22e1f2877855140033f6edd9908bd817" prot="public" static="no">
+        <name>CSK_DRIVER_ERROR_UNSUPPORTED</name>
+        <initializer>-4</initializer>
+        <briefdescription>
+<para>Operation not supported. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_Common.h" line="28" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_Common.h" bodystart="28" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__Common_8h_1aaaff51db58d7cbb1fe57868710a2560f" prot="public" static="no">
+        <name>CSK_DRIVER_ERROR_PARAMETER</name>
+        <initializer>-5</initializer>
+        <briefdescription>
+<para>Parameter error. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_Common.h" line="29" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_Common.h" bodystart="29" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__Common_8h_1ac896598d5b16628436914bc6fa295259" prot="public" static="no">
+        <name>CSK_DRIVER_ERROR_SPECIFIC</name>
+        <initializer>-6</initializer>
+        <briefdescription>
+<para>Start of driver specific errors. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_Common.h" line="30" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_Common.h" bodystart="30" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__Common_8h_1ab65eb3290fb6069b60bcec8f04bb94f5" prot="public" static="no">
+        <name>CH_BMP_LEFT</name>
+        <initializer>(0x1 &lt;&lt; 0)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_Common.h" line="114" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_Common.h" bodystart="114" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__Common_8h_1ae5ef9f4d2a05a05636c404a037b31406" prot="public" static="no">
+        <name>CH_BMP_RIGHT</name>
+        <initializer>(0x1 &lt;&lt; 1)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_Common.h" line="115" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_Common.h" bodystart="115" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__Common_8h_1a50c9064fe6532211b66d3136291bdb09" prot="public" static="no">
+        <name>CH_BMP_STEREO</name>
+        <initializer>(<ref refid="Driver__Common_8h_1ab65eb3290fb6069b60bcec8f04bb94f5" kindref="member">CH_BMP_LEFT</ref> | <ref refid="Driver__Common_8h_1ae5ef9f4d2a05a05636c404a037b31406" kindref="member">CH_BMP_RIGHT</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_Common.h" line="116" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_Common.h" bodystart="116" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="typedef">
+      <memberdef kind="typedef" id="Driver__Common_8h_1a5bb0cc88f57371dda97b753ecd447a99" prot="public" static="no">
+        <type>struct _CSK_DRIVER_VERSION</type>
+        <definition>typedef struct _CSK_DRIVER_VERSION CSK_DRIVER_VERSION</definition>
+        <argsstring></argsstring>
+        <name>CSK_DRIVER_VERSION</name>
+        <briefdescription>
+<para>Driver Version. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_Common.h" line="21" column="20"/>
+      </memberdef>
+      <memberdef kind="typedef" id="Driver__Common_8h_1acbec325fbdaf2e9c14bb4ddcef23d224" prot="public" static="no">
+        <type>enum _CSK_POWER_STATE</type>
+        <definition>typedef enum _CSK_POWER_STATE CSK_POWER_STATE</definition>
+        <argsstring></argsstring>
+        <name>CSK_POWER_STATE</name>
+        <briefdescription>
+<para>General power states. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_Common.h" line="40" column="17"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="comment">/*</highlight></codeline>
+<codeline lineno="2"><highlight class="comment"><sp/>*<sp/>Project:<sp/><sp/><sp/><sp/><sp/><sp/>Common<sp/>Driver<sp/>definitions</highlight></codeline>
+<codeline lineno="3"><highlight class="comment"><sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="4"><highlight class="normal"></highlight></codeline>
+<codeline lineno="5"><highlight class="normal"></highlight><highlight class="preprocessor">#ifndef<sp/>__DRIVER_COMMON_H</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="6"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>__DRIVER_COMMON_H</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="7"><highlight class="normal"></highlight></codeline>
+<codeline lineno="8"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;stddef.h&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="9"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;stdint.h&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="10"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;stdbool.h&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="11"><highlight class="normal"></highlight></codeline>
+<codeline lineno="12" refid="Driver__Common_8h_1ad534cba282ac5abf1c7b51aa313cc971" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_DRIVER_VERSION_MAJOR_MINOR(major,minor)<sp/>(((major)<sp/>&lt;&lt;<sp/>8)<sp/>|<sp/>(minor))</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="13"><highlight class="normal"></highlight></codeline>
+<codeline lineno="17"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal">_CSK_DRIVER_VERSION</highlight></codeline>
+<codeline lineno="18"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="19"><highlight class="normal"><sp/><sp/><sp/><sp/>uint16_t<sp/>api;<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="20"><highlight class="normal"><sp/><sp/><sp/><sp/>uint16_t<sp/>drv;<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="21" refid="Driver__Common_8h_1a5bb0cc88f57371dda97b753ecd447a99" refkind="member"><highlight class="normal">}<sp/><ref refid="Driver__Common_8h_1a5bb0cc88f57371dda97b753ecd447a99" kindref="member">CSK_DRIVER_VERSION</ref>;</highlight></codeline>
+<codeline lineno="22"><highlight class="normal"></highlight></codeline>
+<codeline lineno="23"><highlight class="normal"></highlight><highlight class="comment">/*<sp/>General<sp/>return<sp/>codes<sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="24" refid="Driver__Common_8h_1a0efb6fb309163d946a4deeabf13f1e49" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_DRIVER_OK<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>0<sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="25" refid="Driver__Common_8h_1a47baae8206529e6d789cbc4b6402f189" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_DRIVER_ERROR<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>-1<sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="26" refid="Driver__Common_8h_1ace7294b9f01163fbfefbd3fa6abc59ec" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_DRIVER_ERROR_BUSY<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>-2<sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="27" refid="Driver__Common_8h_1a871b26e4de45d386efa4e8a9074ec124" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_DRIVER_ERROR_TIMEOUT<sp/><sp/><sp/><sp/><sp/>-3<sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="28" refid="Driver__Common_8h_1a22e1f2877855140033f6edd9908bd817" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_DRIVER_ERROR_UNSUPPORTED<sp/>-4<sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="29" refid="Driver__Common_8h_1aaaff51db58d7cbb1fe57868710a2560f" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_DRIVER_ERROR_PARAMETER<sp/><sp/><sp/>-5<sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="30" refid="Driver__Common_8h_1ac896598d5b16628436914bc6fa295259" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_DRIVER_ERROR_SPECIFIC<sp/><sp/><sp/><sp/>-6<sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="31"><highlight class="normal"></highlight></codeline>
+<codeline lineno="35"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">enum</highlight><highlight class="normal"><sp/>_CSK_POWER_STATE</highlight></codeline>
+<codeline lineno="36"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="37" refid="Driver__Common_8h_1a7be4a206ef9657451fe5a26abf383e6f" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__Common_8h_1a7be4a206ef9657451fe5a26abf383e6f" kindref="member">CSK_POWER_OFF</ref>,<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="38" refid="Driver__Common_8h_1a2e59c95c8150044cd97a97cdf7333074" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__Common_8h_1a2e59c95c8150044cd97a97cdf7333074" kindref="member">CSK_POWER_LOW</ref>,<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="39"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__Common_8h_1a9c9af9a8976cd15fdb602b03dc10b5bd" kindref="member">CSK_POWER_FULL</ref><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="40" refid="Driver__Common_8h_1a9c9af9a8976cd15fdb602b03dc10b5bd" refkind="member"><highlight class="normal">}<sp/><ref refid="Driver__Common_8h_1acbec325fbdaf2e9c14bb4ddcef23d224" kindref="member">CSK_POWER_STATE</ref>;</highlight></codeline>
+<codeline lineno="41"><highlight class="normal"></highlight></codeline>
+<codeline lineno="42"><highlight class="normal"></highlight></codeline>
+<codeline lineno="43"><highlight class="normal"></highlight><highlight class="comment">//-------------------------------------------------------------</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="44"><highlight class="normal"></highlight><highlight class="comment">//<sp/>For<sp/>PingPong<sp/>block<sp/>transfer</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="45" refid="structPIPO__IN__BLOCK" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal">{</highlight></codeline>
+<codeline lineno="46" refid="structPIPO__IN__BLOCK_1ad0f23e1ced329f9161e68b7013ab4b43" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/><ref refid="structPIPO__IN__BLOCK_1ad0f23e1ced329f9161e68b7013ab4b43" kindref="member">reserved</ref>;<sp/></highlight><highlight class="comment">//<sp/>SHOULD<sp/>set<sp/>to<sp/>0</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="47" refid="structPIPO__IN__BLOCK_1aca5e694c942977e14542cbab8e9908a7" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/>*<ref refid="structPIPO__IN__BLOCK_1aca5e694c942977e14542cbab8e9908a7" kindref="member">sample_data</ref>;</highlight></codeline>
+<codeline lineno="48" refid="structPIPO__IN__BLOCK_1a55cd57a5319193d1113998d8407602c8" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/><ref refid="structPIPO__IN__BLOCK_1a55cd57a5319193d1113998d8407602c8" kindref="member">sample_cnt</ref>;<sp/></highlight><highlight class="comment">//<sp/>SHOULD<sp/>be<sp/>EVEN<sp/>when<sp/>16-bit<sp/>sample!!</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="49"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>1:<sp/>Stop<sp/>PingPing<sp/>after<sp/>this<sp/>block<sp/>transfer</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="50" refid="structPIPO__IN__BLOCK_1a9fc135980bc2504e145ade56b91c9e70" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/><ref refid="structPIPO__IN__BLOCK_1a9fc135980bc2504e145ade56b91c9e70" kindref="member">flags</ref>;</highlight></codeline>
+<codeline lineno="51"><highlight class="normal">}<sp/><ref refid="structPIPO__IN__BLOCK" kindref="compound">PIPO_IN_BLOCK</ref>;</highlight></codeline>
+<codeline lineno="52"><highlight class="normal"></highlight></codeline>
+<codeline lineno="53" refid="structPIPO__OUT__BLOCK" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal">{</highlight></codeline>
+<codeline lineno="54" refid="structPIPO__OUT__BLOCK_1a04085268ee224487a8d1c34426f8b2fd" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/>*<ref refid="structPIPO__OUT__BLOCK_1a04085268ee224487a8d1c34426f8b2fd" kindref="member">sample_data</ref>;</highlight></codeline>
+<codeline lineno="55" refid="structPIPO__OUT__BLOCK_1adf0da768a37696480b7d177db63fd482" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/><ref refid="structPIPO__OUT__BLOCK_1adf0da768a37696480b7d177db63fd482" kindref="member">reserved</ref>;<sp/></highlight><highlight class="comment">//<sp/>SHOULD<sp/>set<sp/>to<sp/>0</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="56" refid="structPIPO__OUT__BLOCK_1a79d63a5f5b4344ef8123cc2e16445ff6" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/><ref refid="structPIPO__OUT__BLOCK_1a79d63a5f5b4344ef8123cc2e16445ff6" kindref="member">sample_cnt</ref>;<sp/></highlight><highlight class="comment">//<sp/>SHOULD<sp/>be<sp/>EVEN<sp/>when<sp/>16-bit<sp/>sample!!</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="57"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>1:<sp/>Stop<sp/>PingPing<sp/>after<sp/>this<sp/>block<sp/>transfer</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="58" refid="structPIPO__OUT__BLOCK_1a42af2f5303e4cb2997e4b2894c8f3918" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/><ref refid="structPIPO__OUT__BLOCK_1a42af2f5303e4cb2997e4b2894c8f3918" kindref="member">flags</ref>;</highlight></codeline>
+<codeline lineno="59"><highlight class="normal">}<sp/><ref refid="structPIPO__OUT__BLOCK" kindref="compound">PIPO_OUT_BLOCK</ref>;</highlight></codeline>
+<codeline lineno="60"><highlight class="normal"></highlight></codeline>
+<codeline lineno="61" refid="structPIPO__XFER__BLOCK" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal">{</highlight></codeline>
+<codeline lineno="62" refid="structPIPO__XFER__BLOCK_1a7bdd75c27859967625ea724d2c423a3e" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/><ref refid="structPIPO__XFER__BLOCK_1a7bdd75c27859967625ea724d2c423a3e" kindref="member">src</ref>;</highlight></codeline>
+<codeline lineno="63" refid="structPIPO__XFER__BLOCK_1a7852b9362f8855011adc773d756f8954" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/><ref refid="structPIPO__XFER__BLOCK_1a7852b9362f8855011adc773d756f8954" kindref="member">dst</ref>;</highlight></codeline>
+<codeline lineno="64" refid="structPIPO__XFER__BLOCK_1a6e4a3f18d13162d13b18ef8fb0715ad9" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/><ref refid="structPIPO__XFER__BLOCK_1a6e4a3f18d13162d13b18ef8fb0715ad9" kindref="member">cnt</ref>;</highlight></codeline>
+<codeline lineno="65" refid="structPIPO__XFER__BLOCK_1aabb4eb600805fd33b65261bc51470db8" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/><ref refid="structPIPO__XFER__BLOCK_1aabb4eb600805fd33b65261bc51470db8" kindref="member">flags</ref>;<sp/></highlight><highlight class="comment">//1:<sp/>Stop<sp/>PingPing<sp/>after<sp/>this<sp/>block<sp/>transfer</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="66"><highlight class="normal">}<sp/><ref refid="structPIPO__XFER__BLOCK" kindref="compound">PIPO_XFER_BLOCK</ref>;</highlight></codeline>
+<codeline lineno="67"><highlight class="normal"></highlight></codeline>
+<codeline lineno="68" refid="unionPIPO__IO__BLOCK" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">union<sp/></highlight><highlight class="normal">{</highlight></codeline>
+<codeline lineno="69" refid="unionPIPO__IO__BLOCK_1a5af480912779adee43ee79e911c92b7d" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="structPIPO__IN__BLOCK" kindref="compound">PIPO_IN_BLOCK</ref><sp/><ref refid="unionPIPO__IO__BLOCK_1a5af480912779adee43ee79e911c92b7d" kindref="member">in</ref>;</highlight></codeline>
+<codeline lineno="70" refid="unionPIPO__IO__BLOCK_1a3336dd919816d0550a40fb15f259ae8c" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="structPIPO__OUT__BLOCK" kindref="compound">PIPO_OUT_BLOCK</ref><sp/><ref refid="unionPIPO__IO__BLOCK_1a3336dd919816d0550a40fb15f259ae8c" kindref="member">out</ref>;</highlight></codeline>
+<codeline lineno="71" refid="unionPIPO__IO__BLOCK_1ab849e8a223ae5352c5781a268973a9ae" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="structPIPO__XFER__BLOCK" kindref="compound">PIPO_XFER_BLOCK</ref><sp/><ref refid="unionPIPO__IO__BLOCK_1ab849e8a223ae5352c5781a268973a9ae" kindref="member">xfer</ref>;</highlight></codeline>
+<codeline lineno="72"><highlight class="normal">}<sp/><ref refid="unionPIPO__IO__BLOCK" kindref="compound">PIPO_IO_BLOCK</ref>;</highlight></codeline>
+<codeline lineno="73"><highlight class="normal"></highlight></codeline>
+<codeline lineno="74"><highlight class="normal"></highlight></codeline>
+<codeline lineno="75"><highlight class="normal"></highlight><highlight class="comment">//-------------------------------------------------------------</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="76"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Audio<sp/>buffer<sp/>used<sp/>for<sp/>DMA<sp/>transfer<sp/>of<sp/>multiple<sp/>non-continuous<sp/>buffers</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="77"><highlight class="normal"></highlight><highlight class="comment">//<sp/>NOTE:<sp/>AUDIO_BUFFER_USER<sp/>(array)<sp/>SHOULD<sp/>NOT<sp/>be<sp/>in<sp/>the<sp/>stack,<sp/>and<sp/>SHOULD<sp/>NOT</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="78"><highlight class="normal"></highlight><highlight class="comment">//<sp/><sp/><sp/><sp/><sp/><sp/>be<sp/>released<sp/>until<sp/>data<sp/>transfer<sp/>is<sp/>completed<sp/>or<sp/>aborted!</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="79" refid="structDMA__DESC" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal">{</highlight></codeline>
+<codeline lineno="80"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//uint32_t<sp/>dma_lli_words[12];</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="81" refid="structDMA__DESC_1a65132a80de0c63716197dc2b01d29306" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/>dma_lli_words[6];</highlight></codeline>
+<codeline lineno="82"><highlight class="normal">}<sp/><ref refid="structDMA__DESC" kindref="compound">DMA_DESC</ref>;</highlight></codeline>
+<codeline lineno="83"><highlight class="normal"></highlight></codeline>
+<codeline lineno="84" refid="structAUDIO__BUFFER__USER" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal">{</highlight></codeline>
+<codeline lineno="85" refid="structAUDIO__BUFFER__USER_1a0b66e5472103e79856de1a2cbbd034e3" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t*<sp/><ref refid="structAUDIO__BUFFER__USER_1a0b66e5472103e79856de1a2cbbd034e3" kindref="member">sample_data</ref>;</highlight></codeline>
+<codeline lineno="86" refid="structAUDIO__BUFFER__USER_1a7ce2508f788a909cefab82d91d915e63" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/><sp/><ref refid="structAUDIO__BUFFER__USER_1a7ce2508f788a909cefab82d91d915e63" kindref="member">sample_cnt</ref>;<sp/></highlight><highlight class="comment">//<sp/>SHOULD<sp/>be<sp/>EVEN<sp/>when<sp/>16-bit<sp/>sample!!</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="87" refid="structAUDIO__BUFFER__USER_1a6684566daa54cdcc96412f47c35432c9" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="structDMA__DESC" kindref="compound">DMA_DESC</ref><sp/><sp/><ref refid="structAUDIO__BUFFER__USER_1a6684566daa54cdcc96412f47c35432c9" kindref="member">dma_desc</ref>;<sp/></highlight><highlight class="comment">//<sp/>DON&apos;T<sp/>TOUCH<sp/>IT!<sp/>reserved<sp/>for<sp/>DMA<sp/>driver<sp/>only</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="88"><highlight class="normal">}<sp/><ref refid="structAUDIO__BUFFER__USER" kindref="compound">AUDIO_BUFFER_USER</ref>;</highlight></codeline>
+<codeline lineno="89"><highlight class="normal"></highlight></codeline>
+<codeline lineno="90"><highlight class="normal"></highlight><highlight class="comment">//<sp/>parameters<sp/>setting<sp/>of<sp/>APC<sp/>ECHO<sp/>channels</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="91"><highlight class="normal"></highlight><highlight class="comment">/*</highlight></codeline>
+<codeline lineno="92"><highlight class="comment">typedef<sp/>struct<sp/>{</highlight></codeline>
+<codeline lineno="93"><highlight class="comment"><sp/><sp/><sp/><sp/>uint32_t<sp/><sp/><sp/><sp/>samp_rate;<sp/>//<sp/>echo<sp/>sample<sp/>rate,<sp/>generally<sp/>equals<sp/>to<sp/>recording<sp/>sample<sp/>rate</highlight></codeline>
+<codeline lineno="94"><highlight class="comment"><sp/><sp/><sp/><sp/>uint8_t<sp/><sp/><sp/><sp/><sp/>echo_mixed;<sp/>//<sp/>if<sp/>both<sp/>L&amp;R<sp/>echo<sp/>channels<sp/>are<sp/>used,<sp/>whether<sp/>L&amp;R<sp/>data<sp/>are<sp/>mixed</highlight></codeline>
+<codeline lineno="95"><highlight class="comment"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>//<sp/>1:<sp/>mixed,<sp/>0:<sp/>NOT<sp/>mixed</highlight></codeline>
+<codeline lineno="96"><highlight class="comment"><sp/><sp/><sp/><sp/>uint8_t<sp/><sp/><sp/><sp/><sp/>trim_16bits;//<sp/>only<sp/>valid<sp/>for<sp/>24<sp/>MSB<sp/>and<sp/>32<sp/>channel<sp/>mode,<sp/>when<sp/>set<sp/>to<sp/>1:</highlight></codeline>
+<codeline lineno="97"><highlight class="comment"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>//<sp/>record:<sp/>trim<sp/>low<sp/>16bits,<sp/>get<sp/>16bits<sp/>audio<sp/>data</highlight></codeline>
+<codeline lineno="98"><highlight class="comment"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>//<sp/>playback:<sp/>16bits<sp/>audio<sp/>data<sp/>is<sp/>placed<sp/>at<sp/>high<sp/>16bits<sp/>of<sp/>WORD</highlight></codeline>
+<codeline lineno="99"><highlight class="comment"><sp/><sp/><sp/><sp/>uint8_t<sp/><sp/><sp/><sp/><sp/>reserved[2];</highlight></codeline>
+<codeline lineno="100"><highlight class="comment">}<sp/>ECHO_PARAMS;</highlight></codeline>
+<codeline lineno="101"><highlight class="comment">*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="102"><highlight class="normal"></highlight></codeline>
+<codeline lineno="103" refid="structECHO__PARAMS" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal">{</highlight></codeline>
+<codeline lineno="104" refid="structECHO__PARAMS_1a49b7a00c43c98c5dbe5451159e192385" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/><sp/><sp/><sp/><ref refid="structECHO__PARAMS_1a49b7a00c43c98c5dbe5451159e192385" kindref="member">samp_rate</ref><sp/>:<sp/>24;<sp/></highlight><highlight class="comment">//<sp/>echo<sp/>sample<sp/>rate,<sp/>generally<sp/>equals<sp/>to<sp/>recording<sp/>sample<sp/>rate</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="105" refid="structECHO__PARAMS_1a630e54ae650c3d11f695dfe8b5322adf" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/><sp/><sp/><sp/><ref refid="structECHO__PARAMS_1a630e54ae650c3d11f695dfe8b5322adf" kindref="member">trim_16bits</ref><sp/>:<sp/>1;</highlight><highlight class="comment">//<sp/>only<sp/>valid<sp/>for<sp/>24<sp/>MSB<sp/>and<sp/>32<sp/>channel<sp/>mode,<sp/>when<sp/>set<sp/>to<sp/>1:</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="106"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>record:<sp/>trim<sp/>low<sp/>16bits,<sp/>get<sp/>16bits<sp/>audio<sp/>data</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="107"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>playback:<sp/>16bits<sp/>audio<sp/>data<sp/>is<sp/>placed<sp/>at<sp/>high<sp/>16bits<sp/>of<sp/>WORD</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="108" refid="structECHO__PARAMS_1a2bef1ebb9564bb0419090113ba4cea2a" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/><sp/><sp/><sp/><ref refid="structECHO__PARAMS_1a2bef1ebb9564bb0419090113ba4cea2a" kindref="member">echo_mixed</ref><sp/>:<sp/>1;<sp/></highlight><highlight class="comment">//<sp/>if<sp/>both<sp/>L&amp;R<sp/>echo<sp/>channels<sp/>are<sp/>used,<sp/>whether<sp/>L&amp;R<sp/>data<sp/>are<sp/>mixed</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="109"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>1:<sp/>mixed,<sp/>0:<sp/>NOT<sp/>mixed</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="110" refid="structECHO__PARAMS_1af76efa0b4d6ff0c2868d66acb0bc3f89" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/><sp/><sp/><sp/><ref refid="structECHO__PARAMS_1af76efa0b4d6ff0c2868d66acb0bc3f89" kindref="member">reserved</ref><sp/>:<sp/>6;</highlight></codeline>
+<codeline lineno="111"><highlight class="normal">}<sp/><ref refid="structECHO__PARAMS" kindref="compound">ECHO_PARAMS</ref>;</highlight></codeline>
+<codeline lineno="112"><highlight class="normal"></highlight></codeline>
+<codeline lineno="113"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Channel<sp/>definition<sp/>in<sp/>audio<sp/>interface,<sp/>i.e.<sp/>I2S,<sp/>ADC_PDM<sp/>couple,<sp/>DAC<sp/>couple<sp/>etc.</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="114" refid="Driver__Common_8h_1ab65eb3290fb6069b60bcec8f04bb94f5" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CH_BMP_LEFT<sp/><sp/><sp/><sp/>(0x1<sp/>&lt;&lt;<sp/>0)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="115" refid="Driver__Common_8h_1ae5ef9f4d2a05a05636c404a037b31406" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CH_BMP_RIGHT<sp/><sp/><sp/>(0x1<sp/>&lt;&lt;<sp/>1)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="116" refid="Driver__Common_8h_1a50c9064fe6532211b66d3136291bdb09" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CH_BMP_STEREO<sp/><sp/>(CH_BMP_LEFT<sp/>|<sp/>CH_BMP_RIGHT)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="117"><highlight class="normal"></highlight></codeline>
+<codeline lineno="118"><highlight class="normal"></highlight></codeline>
+<codeline lineno="119"><highlight class="normal"></highlight><highlight class="preprocessor">#endif<sp/></highlight><highlight class="comment">/*<sp/>__DRIVER_COMMON_H<sp/>*/</highlight><highlight class="preprocessor"></highlight></codeline>
+    </programlisting>
+    <location file="arcs-base/hal/chip/arcs/include/Driver_Common.h"/>
+  </compounddef>
+</doxygen>

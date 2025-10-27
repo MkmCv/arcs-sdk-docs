@@ -1,0 +1,13 @@
+var structCMN__BUSCFG__REG__BBPLL__CFG2__BITS =
+[
+    [ "BBPLL_FBDIV_N", "structCMN__BUSCFG__REG__BBPLL__CFG2__BITS.html#a6211cb2fe801ecc47105320f146c5e36", null ],
+    [ "BBPLL_FBDIV_VDDRES", "structCMN__BUSCFG__REG__BBPLL__CFG2__BITS.html#a1cc972f4df7b7f85ab02e962667cd3a2", null ],
+    [ "BBPLL_LPF_R2", "structCMN__BUSCFG__REG__BBPLL__CFG2__BITS.html#aad10912fbdaea6f59cf661e3e0ebd4a4", null ],
+    [ "BBPLL_PFD_DELAY", "structCMN__BUSCFG__REG__BBPLL__CFG2__BITS.html#ab00580784b226b083b3e45a121812c0a", null ],
+    [ "BBPLL_TEST_EN", "structCMN__BUSCFG__REG__BBPLL__CFG2__BITS.html#a3c67a1fdf76f6efaa834652c00b77f7d", null ],
+    [ "BBPLL_TO_TTG_CLK_EN", "structCMN__BUSCFG__REG__BBPLL__CFG2__BITS.html#a3602e1f74d63f85b807ea7514625983f", null ],
+    [ "BBPLL_VCO_CORE_ITAIL", "structCMN__BUSCFG__REG__BBPLL__CFG2__BITS.html#a705245ff9917a94ff0fc56354e9891a8", null ],
+    [ "BBPLL_VCO_KVCO", "structCMN__BUSCFG__REG__BBPLL__CFG2__BITS.html#a17c266d160a87d41dd38fbf79b399a18", null ],
+    [ "BBPLL_VCO_RC_SEL", "structCMN__BUSCFG__REG__BBPLL__CFG2__BITS.html#a768416ebb225731282aa837663d66312", null ],
+    [ "RESV_24_31", "structCMN__BUSCFG__REG__BBPLL__CFG2__BITS.html#a9c882c1b5e91631f1bdd9aac0d726616", null ]
+];

@@ -1,0 +1,28 @@
+var qspi__sensor__in_8c =
+[
+    [ "CSK_QSPI_SENSOR_IN_DRV_VERSION", "qspi__sensor__in_8c.html#a91f0179d05a50566fcf807a602278eb5", null ],
+    [ "DEBUG_LOG", "qspi__sensor__in_8c.html#a571d51360926bac393fcf9c972a5ffa8", null ],
+    [ "DEV_LOG", "qspi__sensor__in_8c.html#a81dddc2ac2085537d36f44c3537d9139", null ],
+    [ "ap_cfg_dma_sel_qspi_in", "qspi__sensor__in_8c.html#ae601d2b94b1c2d797afe1a549b618413", null ],
+    [ "ap_cfg_qspi0_clk_div_m", "qspi__sensor__in_8c.html#ac1af24938578df435f7b2b3286b5fd90", null ],
+    [ "ap_cfg_qspi0_clk_div_n", "qspi__sensor__in_8c.html#a84ca9e0cd750084ac85b8fc134f89654", null ],
+    [ "ap_cfg_qspi0_clk_enable", "qspi__sensor__in_8c.html#a1802c79e134e7c97c1b6e4e8ec2e7375", null ],
+    [ "ap_cfg_qspi0_clk_inv", "qspi__sensor__in_8c.html#a348f0c5fdfcc0c4273a07ed5a05e9eeb", null ],
+    [ "ap_cfg_qspi0_clk_sel", "qspi__sensor__in_8c.html#adf32ca64900243d47fe1462238a6401c", null ],
+    [ "ap_cfg_qspi0_reset", "qspi__sensor__in_8c.html#a4b7b2226421b8c2c4532768533312c24", null ],
+    [ "ap_cfg_vic_clk_enable", "qspi__sensor__in_8c.html#afea8e96871b36cca410caa532d06a1f5", null ],
+    [ "ap_cfg_vic_reset", "qspi__sensor__in_8c.html#a9761ac5ca1323d93022644f7a64b08cd", null ],
+    [ "ap_cfg_video_clk_enable", "qspi__sensor__in_8c.html#a4f08717842457e39f5dab33457bf28d1", null ],
+    [ "QSPI_SENSOR_IN0", "qspi__sensor__in_8c.html#afb604b86724b4d0e51fcc864b3eeffaa", null ],
+    [ "QSPI_SENSOR_IN0_Buf", "qspi__sensor__in_8c.html#aeb9f5429d13539b540cdbdfd06af9824", null ],
+    [ "QSPI_SENSOR_IN_GetVersion", "qspi__sensor__in_8c.html#a743869169eb6677ec83b00b33e30c87b", null ],
+    [ "QSPI_SENSOR_IN_Initialize", "qspi__sensor__in_8c.html#a899e1d9421bef301d1765ecc481c6c2c", null ],
+    [ "QSPI_SENSOR_IN_IRQ_Handler", "qspi__sensor__in_8c.html#aa478b5dde4efd0997fbe0afe09c1919d", null ],
+    [ "QSPI_SENSOR_IN_Reset", "qspi__sensor__in_8c.html#a9d987095fe65d2400e06b5ff2cdbb3c3", null ],
+    [ "QSPI_SENSOR_IN_Start", "qspi__sensor__in_8c.html#a3557cb7ab93042baeedebd94b57165cc", null ],
+    [ "QSPI_SENSOR_IN_Stop", "qspi__sensor__in_8c.html#aa48a9cf354c9c760a8cc3e88e7bab8a1", null ],
+    [ "QSPI_SENSOR_IN_Uninitialize", "qspi__sensor__in_8c.html#a19ec105d6473c8af9c8f7ee7adce275e", null ],
+    [ "safe_qspi_sensor_in_dev", "qspi__sensor__in_8c.html#ae75412d73e12f8594765c75020e39265", null ],
+    [ "qspi_sensor_in0_dev", "qspi__sensor__in_8c.html#a8236aee926d4686e1a2cbaaed1ebda5b", null ],
+    [ "qspi_sensor_in_driver_version", "qspi__sensor__in_8c.html#a02ad558d5b49adbb4624883f6ffdf104", null ]
+];

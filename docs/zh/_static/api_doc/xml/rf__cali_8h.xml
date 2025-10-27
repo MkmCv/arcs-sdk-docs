@@ -1,0 +1,868 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="rf__cali_8h" kind="file" language="C++">
+    <compoundname>rf_cali.h</compoundname>
+    <includes local="yes">stdint.h</includes>
+    <includes refid="rf__drv_8h" local="yes">rf_drv.h</includes>
+    <includedby refid="nv__config_8h" local="yes">arcs-base/hal/chip/arcs/include/nv_config.h</includedby>
+    <incdepgraph>
+      <node id="1">
+        <label>arcs-base/hal/chip/arcs/include/rf_cali.h</label>
+        <link refid="rf__cali_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="3">
+        <label>rf_drv.h</label>
+        <link refid="rf__drv_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>stdint.h</label>
+      </node>
+    </incdepgraph>
+    <invincdepgraph>
+      <node id="2">
+        <label>arcs-base/hal/chip/arcs/include/nv_config.h</label>
+        <link refid="nv__config_8h"/>
+      </node>
+      <node id="1">
+        <label>arcs-base/hal/chip/arcs/include/rf_cali.h</label>
+        <link refid="rf__cali_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+    </invincdepgraph>
+    <innerclass refid="structrf__cali__params" prot="public">rf_cali_params</innerclass>
+    <innerclass refid="structrf__cali__dpd__cfg__table" prot="public">rf_cali_dpd_cfg_table</innerclass>
+    <innerclass refid="structrf__cali__ops" prot="public">rf_cali_ops</innerclass>
+    <innerclass refid="structrf__cali__entry" prot="public">rf_cali_entry</innerclass>
+    <innerclass refid="structRF__CALI__RXDCOC__WORD" prot="public">RF_CALI_RXDCOC_WORD</innerclass>
+    <innerclass refid="structRF__CALI__RXIQ__WORD" prot="public">RF_CALI_RXIQ_WORD</innerclass>
+    <innerclass refid="structRF__CALI__TXDC__WORD" prot="public">RF_CALI_TXDC_WORD</innerclass>
+    <innerclass refid="structRF__CALI__TXIQ__WORD" prot="public">RF_CALI_TXIQ_WORD</innerclass>
+    <innerclass refid="structrf__cali__power__db__table" prot="public">rf_cali_power_db_table</innerclass>
+    <sectiondef kind="define">
+      <memberdef kind="define" id="rf__cali_8h_1a90fec229718df6f330b49b8bce90ebed" prot="public" static="no">
+        <name>DPD_COMP_TABLE_CNT</name>
+        <initializer>4</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/rf_cali.h" line="122" column="9" bodyfile="arcs-base/hal/chip/arcs/include/rf_cali.h" bodystart="122" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="rf__cali_8h_1afb8c1e364047fb19d4fd32124efbce91" prot="public" static="no">
+        <name>DPD_COMP_TABLE_CNT_UPDATE</name>
+        <initializer>1</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/rf_cali.h" line="123" column="9" bodyfile="arcs-base/hal/chip/arcs/include/rf_cali.h" bodystart="123" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="rf__cali_8h_1a1c3350524c9b6c2b5a780d536cce2692" prot="public" static="no">
+        <name>SET_CHANNEL</name>
+        <param><defname>freq</defname></param>
+        <initializer>do { (rf_cali.owner-&gt;ops-&gt;set_channel(freq)); } while(0)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/rf_cali.h" line="145" column="9" bodyfile="arcs-base/hal/chip/arcs/include/rf_cali.h" bodystart="145" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="rf__cali_8h_1ac30d379e017d1ca1cedb68076017c311" prot="public" static="no">
+        <name>RF_SW_RESET</name>
+        <param></param>
+        <initializer>do { (rf_cali.owner-&gt;ops-&gt;sw_reset()); } while(0)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/rf_cali.h" line="146" column="9" bodyfile="arcs-base/hal/chip/arcs/include/rf_cali.h" bodystart="146" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="rf__cali_8h_1afa4184be6ebdd4643cd87f0db7a32f9a" prot="public" static="no">
+        <name>WIFI_CALI_BUF_SIZE</name>
+        <initializer>72</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/rf_cali.h" line="152" column="10" bodyfile="arcs-base/hal/chip/arcs/include/rf_cali.h" bodystart="152" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="rf__cali_8h_1aba0ab2ab7df44ca7b3d82a90417bbc63" prot="public" static="no">
+        <name>MEM_DUMP_START_ADDR</name>
+        <initializer>(_sshram)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/rf_cali.h" line="153" column="9" bodyfile="arcs-base/hal/chip/arcs/include/rf_cali.h" bodystart="153" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="rf__cali_8h_1ab23cc3970bcab588596ca0b1314636e1" prot="public" static="no">
+        <name>MEM_DUMP_MID_ADDR</name>
+        <initializer>(_sshram +  0x2000)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/rf_cali.h" line="154" column="9" bodyfile="arcs-base/hal/chip/arcs/include/rf_cali.h" bodystart="154" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="rf__cali_8h_1a77ecd710f8c14930fac8d979e5c448ea" prot="public" static="no">
+        <name>MEM_DUMP_END_ADDR</name>
+        <initializer>(_sshram + 0x4000)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/rf_cali.h" line="155" column="9" bodyfile="arcs-base/hal/chip/arcs/include/rf_cali.h" bodystart="155" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="rf__cali_8h_1aa55b521f99f699f65c522ace14f9becc" prot="public" static="no">
+        <name>MEM_DUMP_LEN</name>
+        <initializer>4096</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/rf_cali.h" line="157" column="10" bodyfile="arcs-base/hal/chip/arcs/include/rf_cali.h" bodystart="157" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="rf__cali_8h_1a88aba7ebc815a66dd8a7cabba3fcac15" prot="public" static="no">
+        <name>DPD_LUNA_DEBUG</name>
+        <initializer>0</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/rf_cali.h" line="160" column="9" bodyfile="arcs-base/hal/chip/arcs/include/rf_cali.h" bodystart="160" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="rf__cali_8h_1ae01fc5d4ed786ad48cf44714f7733987" prot="public" static="no">
+        <name>DPD_TS_DEBUG</name>
+        <initializer>0</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/rf_cali.h" line="161" column="9" bodyfile="arcs-base/hal/chip/arcs/include/rf_cali.h" bodystart="161" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="rf__cali_8h_1a75a723c935e7fc79190e5bcffc8c4fd8" prot="public" static="no">
+        <name>LUNA_VECTOR_ADDR</name>
+        <initializer>0x200A0000</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/rf_cali.h" line="162" column="9" bodyfile="arcs-base/hal/chip/arcs/include/rf_cali.h" bodystart="162" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="rf__cali_8h_1af96d5a2a2310274e480c0f863520f16e" prot="public" static="no">
+        <name>LUNA_VECTOR_SIZE</name>
+        <initializer>0x10000</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/rf_cali.h" line="163" column="9" bodyfile="arcs-base/hal/chip/arcs/include/rf_cali.h" bodystart="163" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="rf__cali_8h_1ae0a6770a9199d4985b71a5b95cf67c35" prot="public" static="no">
+        <name>LUNA_VECTOR_QUAD_SIZE</name>
+        <initializer>0x4000</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/rf_cali.h" line="164" column="9" bodyfile="arcs-base/hal/chip/arcs/include/rf_cali.h" bodystart="164" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="rf__cali_8h_1af6e03191d8e3ac14907741e3bb6367b8" prot="public" static="no">
+        <name>LUNA_TEMP32_ADDR</name>
+        <initializer>0x2009C010</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/rf_cali.h" line="165" column="9" bodyfile="arcs-base/hal/chip/arcs/include/rf_cali.h" bodystart="165" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="rf__cali_8h_1ace388e51e55e7ff0d517e82d6451eeda" prot="public" static="no">
+        <name>LUNA_TEMP64_ADDR</name>
+        <initializer>0x2009C018</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/rf_cali.h" line="166" column="9" bodyfile="arcs-base/hal/chip/arcs/include/rf_cali.h" bodystart="166" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="rf__cali_8h_1ad7d0dc2674a0c0c2e203f7f49d484812" prot="public" static="no">
+        <name>LUNA_AMPSIG_ADDR</name>
+        <initializer>0x2009C020</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/rf_cali.h" line="167" column="9" bodyfile="arcs-base/hal/chip/arcs/include/rf_cali.h" bodystart="167" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="enum">
+      <memberdef kind="enum" id="rf__cali_8h_1a8420dba71b9cc240cf981b0bef892004" prot="public" static="no" strong="no">
+        <type></type>
+        <name></name>
+        <enumvalue id="rf__cali_8h_1a8420dba71b9cc240cf981b0bef892004aeae081ee6d462345dfd35929fff71758" prot="public">
+          <name>RFCALI_MODE_WF</name>
+          <initializer>= 0</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="rf__cali_8h_1a8420dba71b9cc240cf981b0bef892004ae02aef29a67135891cd1f06991c2ddae" prot="public">
+          <name>RFCALI_MODE_BT</name>
+          <initializer>= 1</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/rf_cali.h" line="24" column="1" bodyfile="arcs-base/hal/chip/arcs/include/rf_cali.h" bodystart="24" bodyend="27"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="typedef">
+      <memberdef kind="typedef" id="rf__cali_8h_1af32f0fec48f16d1bc724433c8757fbe1" prot="public" static="no">
+        <type>struct <ref refid="structrf__cali__params" kindref="compound">rf_cali_params</ref></type>
+        <definition>typedef struct rf_cali_params RF_CALI_PARAMS</definition>
+        <argsstring></argsstring>
+        <name>RF_CALI_PARAMS</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/rf_cali.h" line="40" column="16"/>
+      </memberdef>
+      <memberdef kind="typedef" id="rf__cali_8h_1a07b9a26420e4549acf66b8c89b1abdfc" prot="public" static="no">
+        <type>struct <ref refid="structrf__cali__params" kindref="compound">rf_cali_params</ref> *</type>
+        <definition>typedef struct rf_cali_params * P_RF_CALI_PARAMS</definition>
+        <argsstring></argsstring>
+        <name>P_RF_CALI_PARAMS</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/rf_cali.h" line="40" column="34"/>
+      </memberdef>
+      <memberdef kind="typedef" id="rf__cali_8h_1aa2571cb0e4f5a6e37a96ef2c2f875a27" prot="public" static="no">
+        <type>struct <ref refid="structrf__cali__dpd__cfg__table" kindref="compound">rf_cali_dpd_cfg_table</ref></type>
+        <definition>typedef struct rf_cali_dpd_cfg_table RF_CALI_DPD_CFG</definition>
+        <argsstring></argsstring>
+        <name>RF_CALI_DPD_CFG</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/rf_cali.h" line="46" column="17"/>
+      </memberdef>
+      <memberdef kind="typedef" id="rf__cali_8h_1a03596833671f435854d54a9dc6f54d17" prot="public" static="no">
+        <type>struct <ref refid="structrf__cali__dpd__cfg__table" kindref="compound">rf_cali_dpd_cfg_table</ref> *</type>
+        <definition>typedef struct rf_cali_dpd_cfg_table * P_RF_CALI_DPD_CFG</definition>
+        <argsstring></argsstring>
+        <name>P_RF_CALI_DPD_CFG</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/rf_cali.h" line="46" column="36"/>
+      </memberdef>
+      <memberdef kind="typedef" id="rf__cali_8h_1a0f31d35313ae3b734c054c2c1921cfab" prot="public" static="no">
+        <type>const struct <ref refid="structrf__cali__ops" kindref="compound">rf_cali_ops</ref></type>
+        <definition>typedef const struct rf_cali_ops RF_CALI_OPS</definition>
+        <argsstring></argsstring>
+        <name>RF_CALI_OPS</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/rf_cali.h" line="81" column="13"/>
+      </memberdef>
+      <memberdef kind="typedef" id="rf__cali_8h_1ae5cfa262e6ebe6a45b269217924852c9" prot="public" static="no">
+        <type>const struct <ref refid="structrf__cali__ops" kindref="compound">rf_cali_ops</ref> *</type>
+        <definition>typedef const struct rf_cali_ops * P_RF_CALI_OPS</definition>
+        <argsstring></argsstring>
+        <name>P_RF_CALI_OPS</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/rf_cali.h" line="81" column="28"/>
+      </memberdef>
+      <memberdef kind="typedef" id="rf__cali_8h_1a2b8bca5b4d84344e58540040d3aa3856" prot="public" static="no">
+        <type>int32_t(*</type>
+        <definition>typedef int32_t(* rf_cali_runtime) (void)</definition>
+        <argsstring>)(void)</argsstring>
+        <name>rf_cali_runtime</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/rf_cali.h" line="83" column="9" bodyfile="arcs-base/hal/chip/arcs/include/rf_cali.h" bodystart="83" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="typedef" id="rf__cali_8h_1ac0397d07cfcebdd85516e4a71e02c927" prot="public" static="no">
+        <type>struct <ref refid="structrf__cali__entry" kindref="compound">rf_cali_entry</ref></type>
+        <definition>typedef struct rf_cali_entry RF_CALI_ENTRY</definition>
+        <argsstring></argsstring>
+        <name>RF_CALI_ENTRY</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/rf_cali.h" line="90" column="15"/>
+      </memberdef>
+      <memberdef kind="typedef" id="rf__cali_8h_1ad14c62ef04ac83676764c41b79c0e874" prot="public" static="no">
+        <type>struct <ref refid="structrf__cali__entry" kindref="compound">rf_cali_entry</ref> *</type>
+        <definition>typedef struct rf_cali_entry * P_RF_CALI_ENTRY</definition>
+        <argsstring></argsstring>
+        <name>P_RF_CALI_ENTRY</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/rf_cali.h" line="90" column="32"/>
+      </memberdef>
+      <memberdef kind="typedef" id="rf__cali_8h_1ad67f8c5028c4420f2de036a87ddc48fe" prot="public" static="no">
+        <type>struct <ref refid="structrf__cali__power__db__table" kindref="compound">rf_cali_power_db_table</ref></type>
+        <definition>typedef struct rf_cali_power_db_table RF_CALI_POWER_DB_TBL</definition>
+        <argsstring></argsstring>
+        <name>RF_CALI_POWER_DB_TBL</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/rf_cali.h" line="117" column="22"/>
+      </memberdef>
+      <memberdef kind="typedef" id="rf__cali_8h_1a07d37a1fa60a3f79a75d6290e4e20b49" prot="public" static="no">
+        <type>struct <ref refid="structrf__cali__power__db__table" kindref="compound">rf_cali_power_db_table</ref> *</type>
+        <definition>typedef struct rf_cali_power_db_table * P_RF_CALI_POWER_DB_TBL</definition>
+        <argsstring></argsstring>
+        <name>P_RF_CALI_POWER_DB_TBL</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/rf_cali.h" line="117" column="46"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="var">
+      <memberdef kind="variable" id="rf__cali_8h_1ac82cf53f9be631c6158165a24e9687d4" prot="public" static="no" extern="yes" mutable="no">
+        <type><ref refid="rf__cali_8h_1aa2571cb0e4f5a6e37a96ef2c2f875a27" kindref="member">RF_CALI_DPD_CFG</ref></type>
+        <definition>RF_CALI_DPD_CFG dpd_cfg_table[]</definition>
+        <argsstring>[]</argsstring>
+        <name>dpd_cfg_table</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/rf_cali.h" line="119" column="24" declfile="arcs-base/hal/chip/arcs/include/rf_cali.h" declline="119" declcolumn="24"/>
+      </memberdef>
+      <memberdef kind="variable" id="rf__cali_8h_1a3b0611d29ad482ef65ba149b7ce005a6" prot="public" static="no" extern="yes" mutable="no">
+        <type><ref refid="rf__cali_8h_1aa2571cb0e4f5a6e37a96ef2c2f875a27" kindref="member">RF_CALI_DPD_CFG</ref></type>
+        <definition>RF_CALI_DPD_CFG dpd_cfg_table_update[]</definition>
+        <argsstring>[]</argsstring>
+        <name>dpd_cfg_table_update</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/rf_cali.h" line="120" column="24" declfile="arcs-base/hal/chip/arcs/include/rf_cali.h" declline="120" declcolumn="24"/>
+      </memberdef>
+      <memberdef kind="variable" id="rf__cali_8h_1ad7c5db9a99cf5b6ed116c729d88cff44" prot="public" static="no" extern="yes" mutable="no">
+        <type>uint8_t</type>
+        <definition>uint8_t dpd_tr_pwr</definition>
+        <argsstring></argsstring>
+        <name>dpd_tr_pwr</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/rf_cali.h" line="121" column="16" declfile="arcs-base/hal/chip/arcs/include/rf_cali.h" declline="121" declcolumn="16"/>
+      </memberdef>
+      <memberdef kind="variable" id="rf__cali_8h_1ad6e7d454e5ea01100f8f74feb63591d7" prot="public" static="no" extern="yes" mutable="no">
+        <type><ref refid="rf__cali_8h_1a0f31d35313ae3b734c054c2c1921cfab" kindref="member">RF_CALI_OPS</ref></type>
+        <definition>RF_CALI_OPS cali_ops</definition>
+        <argsstring></argsstring>
+        <name>cali_ops</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/rf_cali.h" line="124" column="20" declfile="arcs-base/hal/chip/arcs/include/rf_cali.h" declline="124" declcolumn="20"/>
+      </memberdef>
+      <memberdef kind="variable" id="rf__cali_8h_1a78c02b3af57b220a35f31024eb475c17" prot="public" static="no" extern="yes" mutable="no">
+        <type><ref refid="rf__cali_8h_1ac0397d07cfcebdd85516e4a71e02c927" kindref="member">RF_CALI_ENTRY</ref></type>
+        <definition>RF_CALI_ENTRY rf_cali</definition>
+        <argsstring></argsstring>
+        <name>rf_cali</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/rf_cali.h" line="125" column="22" declfile="arcs-base/hal/chip/arcs/include/rf_cali.h" declline="125" declcolumn="22"/>
+      </memberdef>
+      <memberdef kind="variable" id="rf__cali_8h_1aaa1836960f0bc6a2f72ec549109ce50b" prot="public" static="no" extern="yes" mutable="no">
+        <type><ref refid="structRF__CALI__RXDCOC__WORD" kindref="compound">RF_CALI_RXDCOC_WORD</ref></type>
+        <definition>RF_CALI_RXDCOC_WORD g_bt_rxdc_comp[3][3]</definition>
+        <argsstring>[3][3]</argsstring>
+        <name>g_bt_rxdc_comp</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/rf_cali.h" line="126" column="28" declfile="arcs-base/hal/chip/arcs/include/rf_cali.h" declline="126" declcolumn="28"/>
+      </memberdef>
+      <memberdef kind="variable" id="rf__cali_8h_1a8f01c227f59b0efa773a5e501fa0971b" prot="public" static="no" extern="yes" mutable="no">
+        <type><ref refid="structRF__CALI__RXIQ__WORD" kindref="compound">RF_CALI_RXIQ_WORD</ref></type>
+        <definition>RF_CALI_RXIQ_WORD g_bt_rxiq_comp</definition>
+        <argsstring></argsstring>
+        <name>g_bt_rxiq_comp</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/rf_cali.h" line="127" column="26" declfile="arcs-base/hal/chip/arcs/include/rf_cali.h" declline="127" declcolumn="26"/>
+      </memberdef>
+      <memberdef kind="variable" id="rf__cali_8h_1a2815e29ed1d56a1c363c5783150c4b94" prot="public" static="no" extern="yes" mutable="no">
+        <type><ref refid="structRF__CALI__TXDC__WORD" kindref="compound">RF_CALI_TXDC_WORD</ref></type>
+        <definition>RF_CALI_TXDC_WORD g_bt_txdc_comp</definition>
+        <argsstring></argsstring>
+        <name>g_bt_txdc_comp</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/rf_cali.h" line="128" column="26" declfile="arcs-base/hal/chip/arcs/include/rf_cali.h" declline="128" declcolumn="26"/>
+      </memberdef>
+      <memberdef kind="variable" id="rf__cali_8h_1a42b499ae4a15183265aee4fc1e80ec14" prot="public" static="no" extern="yes" mutable="no">
+        <type><ref refid="structRF__CALI__TXIQ__WORD" kindref="compound">RF_CALI_TXIQ_WORD</ref></type>
+        <definition>RF_CALI_TXIQ_WORD g_bt_txiq_comp</definition>
+        <argsstring></argsstring>
+        <name>g_bt_txiq_comp</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/rf_cali.h" line="129" column="26" declfile="arcs-base/hal/chip/arcs/include/rf_cali.h" declline="129" declcolumn="26"/>
+      </memberdef>
+      <memberdef kind="variable" id="rf__cali_8h_1a9cae4a2d741cf9f553aa304058d27120" prot="public" static="no" extern="yes" mutable="no">
+        <type>uint8_t</type>
+        <definition>uint8_t g_bt_rxrc_comp</definition>
+        <argsstring></argsstring>
+        <name>g_bt_rxrc_comp</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/rf_cali.h" line="130" column="16" declfile="arcs-base/hal/chip/arcs/include/rf_cali.h" declline="130" declcolumn="16"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="func">
+      <memberdef kind="function" id="rf__cali_8h_1a858c7a40114e8a45872e5a17c2eee912" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void ls_rf_cali_redo</definition>
+        <argsstring>(int8_t ppa_cap)</argsstring>
+        <name>ls_rf_cali_redo</name>
+        <param>
+          <type>int8_t</type>
+          <declname>ppa_cap</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/rf_cali.h" line="132" column="6" declfile="arcs-base/hal/chip/arcs/include/rf_cali.h" declline="132" declcolumn="6"/>
+      </memberdef>
+      <memberdef kind="function" id="rf__cali_8h_1a63840c1ecc5f7e1e991dd7dc824f2823" prot="public" static="no" extern="yes" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t ls_rf_cali_probe</definition>
+        <argsstring>(rf_cali_runtime *do_rfcali, void *params)</argsstring>
+        <name>ls_rf_cali_probe</name>
+        <param>
+          <type><ref refid="rf__cali_8h_1a2b8bca5b4d84344e58540040d3aa3856" kindref="member">rf_cali_runtime</ref> *</type>
+          <declname>do_rfcali</declname>
+        </param>
+        <param>
+          <type>void *</type>
+          <declname>params</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/rf_cali.h" line="134" column="16" declfile="arcs-base/hal/chip/arcs/include/rf_cali.h" declline="134" declcolumn="16"/>
+      </memberdef>
+      <memberdef kind="function" id="rf__cali_8h_1a91ac194c55f4533b877ea9126bf5cdbf" prot="public" static="no" extern="yes" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t ls_rf_cali_proc</definition>
+        <argsstring>(void)</argsstring>
+        <name>ls_rf_cali_proc</name>
+        <param>
+          <type>void</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/rf_cali.h" line="135" column="16" declfile="arcs-base/hal/chip/arcs/include/rf_cali.h" declline="135" declcolumn="16"/>
+      </memberdef>
+      <memberdef kind="function" id="rf__cali_8h_1ab022a1610211538bd45f01ac98e973ed" prot="public" static="no" extern="yes" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void set_sc_i</definition>
+        <argsstring>(uint8_t mode, uint8_t sc_i)</argsstring>
+        <name>set_sc_i</name>
+        <param>
+          <type>uint8_t</type>
+          <declname>mode</declname>
+        </param>
+        <param>
+          <type>uint8_t</type>
+          <declname>sc_i</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/rf_cali.h" line="136" column="13" declfile="arcs-base/hal/chip/arcs/include/rf_cali.h" declline="136" declcolumn="13"/>
+      </memberdef>
+      <memberdef kind="function" id="rf__cali_8h_1a680b27646216c6d8519c3e1099556885" prot="public" static="no" extern="yes" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void set_sc_q</definition>
+        <argsstring>(uint8_t mode, uint8_t sc_q)</argsstring>
+        <name>set_sc_q</name>
+        <param>
+          <type>uint8_t</type>
+          <declname>mode</declname>
+        </param>
+        <param>
+          <type>uint8_t</type>
+          <declname>sc_q</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/rf_cali.h" line="137" column="13" declfile="arcs-base/hal/chip/arcs/include/rf_cali.h" declline="137" declcolumn="13"/>
+      </memberdef>
+      <memberdef kind="function" id="rf__cali_8h_1a2957aef82c5c1b35801f2d065d4e7f4c" prot="public" static="no" extern="yes" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void bt_rf_set_channel</definition>
+        <argsstring>(uint16_t freq)</argsstring>
+        <name>bt_rf_set_channel</name>
+        <param>
+          <type>uint16_t</type>
+          <declname>freq</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/rf_cali.h" line="138" column="13" declfile="arcs-base/hal/chip/arcs/include/rf_cali.h" declline="138" declcolumn="13"/>
+      </memberdef>
+      <memberdef kind="function" id="rf__cali_8h_1af2f837bbdcbaa7d1d7640b67fc0729ca" prot="public" static="no" extern="yes" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void bt_get_dcoc_word</definition>
+        <argsstring>(RF_CALI_RXDCOC_WORD *dcoc_word)</argsstring>
+        <name>bt_get_dcoc_word</name>
+        <param>
+          <type><ref refid="structRF__CALI__RXDCOC__WORD" kindref="compound">RF_CALI_RXDCOC_WORD</ref> *</type>
+          <declname>dcoc_word</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/rf_cali.h" line="139" column="13" declfile="arcs-base/hal/chip/arcs/include/rf_cali.h" declline="139" declcolumn="13"/>
+      </memberdef>
+      <memberdef kind="function" id="rf__cali_8h_1a11f6c649143953266bc1949ced80c4a9" prot="public" static="no" extern="yes" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void bt_set_dcoc_word</definition>
+        <argsstring>(RF_CALI_RXDCOC_WORD(*dcoc_word_arr)[3], uint8_t row, uint8_t col)</argsstring>
+        <name>bt_set_dcoc_word</name>
+        <param>
+          <type><ref refid="structRF__CALI__RXDCOC__WORD" kindref="compound">RF_CALI_RXDCOC_WORD</ref>(*)</type>
+          <declname>dcoc_word_arr</declname>
+          <array>[3]</array>
+        </param>
+        <param>
+          <type>uint8_t</type>
+          <declname>row</declname>
+        </param>
+        <param>
+          <type>uint8_t</type>
+          <declname>col</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/rf_cali.h" line="140" column="13" declfile="arcs-base/hal/chip/arcs/include/rf_cali.h" declline="140" declcolumn="13"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>Definitions and declarations of RF calibraion module. </para>
+    </briefdescription>
+    <detaileddescription>
+<para>Copyright (C) ListenAI 2020-2023</para>
+<para>Created on: Sep 15, 2023 <verbatim> Author: leifeng
+</verbatim> </para>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="normal"></highlight></codeline>
+<codeline lineno="18"><highlight class="normal"></highlight><highlight class="preprocessor">#ifndef<sp/>_RF_CALI_H_</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="19"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>_RF_CALI_H_</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="20"><highlight class="normal"></highlight></codeline>
+<codeline lineno="21"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;stdint.h&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="22"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="rf__drv_8h" kindref="compound">rf_drv.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="23"><highlight class="normal"></highlight></codeline>
+<codeline lineno="24"><highlight class="normal"></highlight><highlight class="keyword">enum</highlight><highlight class="normal"><sp/>{</highlight></codeline>
+<codeline lineno="25" refid="rf__cali_8h_1a8420dba71b9cc240cf981b0bef892004aeae081ee6d462345dfd35929fff71758" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="rf__cali_8h_1a8420dba71b9cc240cf981b0bef892004aeae081ee6d462345dfd35929fff71758" kindref="member">RFCALI_MODE_WF</ref><sp/>=<sp/>0,</highlight></codeline>
+<codeline lineno="26" refid="rf__cali_8h_1a8420dba71b9cc240cf981b0bef892004ae02aef29a67135891cd1f06991c2ddae" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="rf__cali_8h_1a8420dba71b9cc240cf981b0bef892004ae02aef29a67135891cd1f06991c2ddae" kindref="member">RFCALI_MODE_BT</ref><sp/>=<sp/>1,</highlight></codeline>
+<codeline lineno="27"><highlight class="normal">};</highlight></codeline>
+<codeline lineno="28"><highlight class="normal"></highlight></codeline>
+<codeline lineno="29" refid="structrf__cali__params" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="structrf__cali__params" kindref="compound">rf_cali_params</ref><sp/>{</highlight></codeline>
+<codeline lineno="30" refid="structrf__cali__params_1abee5f6d149b01c180cb78059603b6c2d" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint8_t<sp/><ref refid="structrf__cali__params_1abee5f6d149b01c180cb78059603b6c2d" kindref="member">mode</ref>;</highlight></codeline>
+<codeline lineno="31" refid="structrf__cali__params_1aa11cb1e105c50407cd93bc903685e7c1" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint8_t<sp/><ref refid="structrf__cali__params_1aa11cb1e105c50407cd93bc903685e7c1" kindref="member">rxdcoc_disable</ref>;</highlight></codeline>
+<codeline lineno="32" refid="structrf__cali__params_1ac644a3c80ea8ea5d57fa79bff93c7f53" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint8_t<sp/><ref refid="structrf__cali__params_1ac644a3c80ea8ea5d57fa79bff93c7f53" kindref="member">rxrc_disable</ref>;</highlight></codeline>
+<codeline lineno="33" refid="structrf__cali__params_1a2a26b3cd727d0977ebecb009d9826dd2" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint8_t<sp/><ref refid="structrf__cali__params_1a2a26b3cd727d0977ebecb009d9826dd2" kindref="member">rxiq_disable</ref>;</highlight></codeline>
+<codeline lineno="34" refid="structrf__cali__params_1a139a82c708aba43b74a9da1858dd0ff1" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint8_t<sp/><ref refid="structrf__cali__params_1a139a82c708aba43b74a9da1858dd0ff1" kindref="member">txiq_disable</ref>;</highlight></codeline>
+<codeline lineno="35" refid="structrf__cali__params_1a3f021ee85d55b345ea7ed392360fa314" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint8_t<sp/><ref refid="structrf__cali__params_1a3f021ee85d55b345ea7ed392360fa314" kindref="member">txiq_iter_times</ref>;</highlight></codeline>
+<codeline lineno="36" refid="structrf__cali__params_1ad5aad700019da204079cff11d93fb3f0" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint8_t<sp/><ref refid="structrf__cali__params_1ad5aad700019da204079cff11d93fb3f0" kindref="member">txdpd_disable</ref>;</highlight></codeline>
+<codeline lineno="37" refid="structrf__cali__params_1a477430544af803bdfaaf3879fef7b4b8" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint8_t<sp/><ref refid="structrf__cali__params_1a477430544af803bdfaaf3879fef7b4b8" kindref="member">txdpd_tbl_idx</ref>;</highlight></codeline>
+<codeline lineno="38" refid="structrf__cali__params_1a2b78f6f8005ad6d01fadec36982195ff" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint8_t<sp/><ref refid="structrf__cali__params_1a2b78f6f8005ad6d01fadec36982195ff" kindref="member">txdpd_iter_times</ref>;</highlight></codeline>
+<codeline lineno="39" refid="structrf__cali__params_1a0a75b3ddaa927b0a21f6a0b8396ebe13" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint8_t<sp/><ref refid="structrf__cali__params_1a0a75b3ddaa927b0a21f6a0b8396ebe13" kindref="member">txdpd_fb_gain</ref>;</highlight></codeline>
+<codeline lineno="40" refid="rf__cali_8h_1a07b9a26420e4549acf66b8c89b1abdfc" refkind="member"><highlight class="normal">}<sp/><ref refid="rf__cali_8h_1af32f0fec48f16d1bc724433c8757fbe1" kindref="member">RF_CALI_PARAMS</ref>,<sp/>*<ref refid="rf__cali_8h_1a07b9a26420e4549acf66b8c89b1abdfc" kindref="member">P_RF_CALI_PARAMS</ref>;</highlight></codeline>
+<codeline lineno="41"><highlight class="normal"></highlight></codeline>
+<codeline lineno="42" refid="structrf__cali__dpd__cfg__table" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="structrf__cali__dpd__cfg__table" kindref="compound">rf_cali_dpd_cfg_table</ref><sp/>{</highlight></codeline>
+<codeline lineno="43" refid="structrf__cali__dpd__cfg__table_1a4cc4d2092b7e57924a2d3935a086ab70" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint8_t<sp/><ref refid="structrf__cali__dpd__cfg__table_1a4cc4d2092b7e57924a2d3935a086ab70" kindref="member">pwr_idx</ref>;</highlight></codeline>
+<codeline lineno="44" refid="structrf__cali__dpd__cfg__table_1a28a309416701dcfdec027202636a64ab" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>int8_t<sp/><ref refid="structrf__cali__dpd__cfg__table_1a28a309416701dcfdec027202636a64ab" kindref="member">tssi</ref>;</highlight></codeline>
+<codeline lineno="45" refid="structrf__cali__dpd__cfg__table_1a7acc35d81c326fed63e7991ac42de0c6" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint8_t<sp/><ref refid="structrf__cali__dpd__cfg__table_1a7acc35d81c326fed63e7991ac42de0c6" kindref="member">pred_lut_idx</ref>;</highlight></codeline>
+<codeline lineno="46" refid="rf__cali_8h_1a03596833671f435854d54a9dc6f54d17" refkind="member"><highlight class="normal">}<sp/><ref refid="rf__cali_8h_1aa2571cb0e4f5a6e37a96ef2c2f875a27" kindref="member">RF_CALI_DPD_CFG</ref>,<sp/>*<ref refid="rf__cali_8h_1a03596833671f435854d54a9dc6f54d17" kindref="member">P_RF_CALI_DPD_CFG</ref>;</highlight></codeline>
+<codeline lineno="47"><highlight class="normal"></highlight></codeline>
+<codeline lineno="48" refid="structrf__cali__ops" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="structrf__cali__ops" kindref="compound">rf_cali_ops</ref><sp/>{</highlight></codeline>
+<codeline lineno="49" refid="structrf__cali__ops_1a4b8cb72d71efbb89b91c850caf94a0da" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>void<sp/>(*<ref refid="structrf__cali__ops_1a4b8cb72d71efbb89b91c850caf94a0da" kindref="member">env_init</ref>)(void);</highlight></codeline>
+<codeline lineno="50" refid="structrf__cali__ops_1a1f85267b06f3b9b2832b9d02d96e64dc" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>void<sp/>(*<ref refid="structrf__cali__ops_1a1f85267b06f3b9b2832b9d02d96e64dc" kindref="member">env_deinit</ref>)(void);</highlight></codeline>
+<codeline lineno="51" refid="structrf__cali__ops_1aeb721d243dfddcb0da2dc49311ca47c2" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>int8_t<sp/>(*<ref refid="structrf__cali__ops_1aeb721d243dfddcb0da2dc49311ca47c2" kindref="member">rxdcoc_init</ref>)(uint16_t<sp/>freq,<sp/>uint8_t<sp/>lna_gain);</highlight></codeline>
+<codeline lineno="52" refid="structrf__cali__ops_1af56837fc9163792e127424628d0cf364" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>int8_t<sp/>(*<ref refid="structrf__cali__ops_1af56837fc9163792e127424628d0cf364" kindref="member">rxdcoc_measure</ref>)(int32_t<sp/>*dc_i,<sp/>int32_t<sp/>*dc_q,<sp/>int8_t<sp/>word_i,<sp/>int8_t<sp/>word_q);</highlight></codeline>
+<codeline lineno="53" refid="structrf__cali__ops_1af895bbfac66320df406f03e7dfaed742" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>int8_t<sp/>(*<ref refid="structrf__cali__ops_1af895bbfac66320df406f03e7dfaed742" kindref="member">rxdcoc_detect_interference</ref>)(int8_t<sp/>*word_i,<sp/>int8_t<sp/>*word_q);</highlight></codeline>
+<codeline lineno="54" refid="structrf__cali__ops_1a244edb3e08354c4a342f801feef2d9c6" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>int8_t<sp/>(*<ref refid="structrf__cali__ops_1a244edb3e08354c4a342f801feef2d9c6" kindref="member">rxdcoc_result</ref>)(int8_t<sp/>*word_i,<sp/>int8_t<sp/>*word_q,<sp/>uint8_t<sp/>len);</highlight></codeline>
+<codeline lineno="55" refid="structrf__cali__ops_1a1053b069e4f9569ee9810c1bef4abd1c" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>int8_t<sp/>(*<ref refid="structrf__cali__ops_1a1053b069e4f9569ee9810c1bef4abd1c" kindref="member">rxrc_init</ref>)(int64_t<sp/>*half_E0_q,<sp/>uint8_t<sp/>*cap);</highlight></codeline>
+<codeline lineno="56" refid="structrf__cali__ops_1af5afe929f3b39fe0dee7fd7e73af3e0f" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>int8_t<sp/>(*<ref refid="structrf__cali__ops_1af5afe929f3b39fe0dee7fd7e73af3e0f" kindref="member">rxrc_measure</ref>)(int64_t<sp/>*E1_q,<sp/>uint8_t<sp/>*cap);</highlight></codeline>
+<codeline lineno="57" refid="structrf__cali__ops_1a775b1cf4d0d692e6371ac817fed5391f" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>int8_t<sp/>(*<ref refid="structrf__cali__ops_1a775b1cf4d0d692e6371ac817fed5391f" kindref="member">rxrc_result</ref>)(int8_t<sp/>cap);</highlight></codeline>
+<codeline lineno="58" refid="structrf__cali__ops_1adb56f538f3889e914cf4c01c3adbb95a" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>int8_t<sp/>(*<ref refid="structrf__cali__ops_1adb56f538f3889e914cf4c01c3adbb95a" kindref="member">rxiq_init</ref>)(uint16_t<sp/>freq);</highlight></codeline>
+<codeline lineno="59" refid="structrf__cali__ops_1a3dc1722b48c434293e96a061f9cbfe82" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>int8_t<sp/>(*<ref refid="structrf__cali__ops_1a3dc1722b48c434293e96a061f9cbfe82" kindref="member">rxiq_measure</ref>)(int32_t<sp/>*Isq,<sp/>int32_t<sp/>*Qsq,<sp/>int32_t<sp/>*IxQ);</highlight></codeline>
+<codeline lineno="60" refid="structrf__cali__ops_1a5cecf9754e54a3055ca45422293d610e" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>int8_t<sp/>(*<ref refid="structrf__cali__ops_1a5cecf9754e54a3055ca45422293d610e" kindref="member">rxiq_result</ref>)(int16_t<sp/>c21,<sp/>int16_t<sp/>c22);</highlight></codeline>
+<codeline lineno="61" refid="structrf__cali__ops_1a2658e9554f9464506e6f0037e74bfb5d" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>int8_t<sp/>(*<ref refid="structrf__cali__ops_1a2658e9554f9464506e6f0037e74bfb5d" kindref="member">txiq_fb_init</ref>)(uint8_t<sp/>dbg,<sp/>uint8_t<sp/>abb_gain);</highlight></codeline>
+<codeline lineno="62" refid="structrf__cali__ops_1a3e461a140ad1a93d5e977d53d0a5e002" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>int8_t<sp/>(*<ref refid="structrf__cali__ops_1a3e461a140ad1a93d5e977d53d0a5e002" kindref="member">txiq_fb_measure</ref>)(int32_t<sp/>*Isq,<sp/>int32_t<sp/>*Qsq,<sp/>int32_t<sp/>*IxQ);</highlight></codeline>
+<codeline lineno="63" refid="structrf__cali__ops_1afa710e0d2c48638fc80c6b9194e08e79" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>int8_t<sp/>(*<ref refid="structrf__cali__ops_1afa710e0d2c48638fc80c6b9194e08e79" kindref="member">txiq_fb_result</ref>)(int16_t<sp/>c21,<sp/>int16_t<sp/>c22);</highlight></codeline>
+<codeline lineno="64" refid="structrf__cali__ops_1a37ade061946ac368ea20b9c1ee5b353f" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>int8_t<sp/>(*<ref refid="structrf__cali__ops_1a37ade061946ac368ea20b9c1ee5b353f" kindref="member">txiq_tx_init</ref>)(void);</highlight></codeline>
+<codeline lineno="65" refid="structrf__cali__ops_1a95f6d6c175c0bbd521412ae49a1eb1ed" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>int8_t<sp/>(*<ref refid="structrf__cali__ops_1a95f6d6c175c0bbd521412ae49a1eb1ed" kindref="member">txiq_tx_measure</ref>)(void);</highlight></codeline>
+<codeline lineno="66" refid="structrf__cali__ops_1a81d1b169801b3aa49e77a7beb892828a" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>int8_t<sp/>(*<ref refid="structrf__cali__ops_1a81d1b169801b3aa49e77a7beb892828a" kindref="member">txiq_tx_result</ref>)(int16_t<sp/>c21,<sp/>int16_t<sp/>c22);</highlight></codeline>
+<codeline lineno="67" refid="structrf__cali__ops_1ab398fc7d92aadb7ea4a124857c61334e" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>int8_t<sp/>(*<ref refid="structrf__cali__ops_1ab398fc7d92aadb7ea4a124857c61334e" kindref="member">txiq_fb_deinit</ref>)(void);</highlight></codeline>
+<codeline lineno="68" refid="structrf__cali__ops_1ad022379eee5b095bb9e27df0c9249980" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>int8_t<sp/>(*<ref refid="structrf__cali__ops_1ad022379eee5b095bb9e27df0c9249980" kindref="member">txiq_dump_data</ref>)(int32_t<sp/>*Isq,<sp/>int32_t<sp/>*Qsq,<sp/>int32_t<sp/>*IxQ);</highlight></codeline>
+<codeline lineno="69" refid="structrf__cali__ops_1a4ce5c533076abebeeb81c4e0eeecdf0b" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>int8_t<sp/>(*<ref refid="structrf__cali__ops_1a4ce5c533076abebeeb81c4e0eeecdf0b" kindref="member">txiq_restore_rxiq_result</ref>)(void);</highlight></codeline>
+<codeline lineno="70" refid="structrf__cali__ops_1ad2c6edf8408e05e06cbad6f9f3e415e6" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>int8_t<sp/>(*<ref refid="structrf__cali__ops_1ad2c6edf8408e05e06cbad6f9f3e415e6" kindref="member">txdpd_init</ref>)(int8_t<sp/>pwr_idx,<sp/>uint8_t<sp/>fb_gain,<sp/>uint8_t<sp/>fb_delay);</highlight></codeline>
+<codeline lineno="71" refid="structrf__cali__ops_1af2cbd0a039203048e4b18c43b2888c85" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>int8_t<sp/>(*<ref refid="structrf__cali__ops_1af2cbd0a039203048e4b18c43b2888c85" kindref="member">txdcdpd_toggle_mixen</ref>)(uint8_t<sp/>en);</highlight></codeline>
+<codeline lineno="72" refid="structrf__cali__ops_1a5701811fc4eca6ccbfe7bbfd6942dbd1" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>int8_t<sp/>(*<ref refid="structrf__cali__ops_1a5701811fc4eca6ccbfe7bbfd6942dbd1" kindref="member">txdpd_adjust_gain</ref>)(int8_t<sp/>pwr_delta);</highlight></codeline>
+<codeline lineno="73" refid="structrf__cali__ops_1acfc97712df509282071ea280315dcab7" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>int8_t<sp/>(*<ref refid="structrf__cali__ops_1acfc97712df509282071ea280315dcab7" kindref="member">txdpd_measure</ref>)(int8_t<sp/>pwr_idx);</highlight></codeline>
+<codeline lineno="74" refid="structrf__cali__ops_1a54f65c4b725208b5b77505a8e77d0b05" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>int8_t<sp/>(*<ref refid="structrf__cali__ops_1a54f65c4b725208b5b77505a8e77d0b05" kindref="member">txdpd_deinit</ref>)(void);</highlight></codeline>
+<codeline lineno="75" refid="structrf__cali__ops_1aca693fd2fb879591fdc184646ede3948" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>int8_t<sp/>(*<ref refid="structrf__cali__ops_1aca693fd2fb879591fdc184646ede3948" kindref="member">txdpd_result</ref>)(uint8_t<sp/>tbl_idx,<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*tbl_src);</highlight></codeline>
+<codeline lineno="76" refid="structrf__cali__ops_1ad46e3860560159d2ee2db6532629fa0d" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>int8_t<sp/>(*<ref refid="structrf__cali__ops_1ad46e3860560159d2ee2db6532629fa0d" kindref="member">txdc_result</ref>)(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*comp_dc,<sp/>uint8_t<sp/>range);</highlight></codeline>
+<codeline lineno="77" refid="structrf__cali__ops_1a4a82d5c45e7d1e0584151b8f8a9347bd" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>int8_t<sp/>(*<ref refid="structrf__cali__ops_1a4a82d5c45e7d1e0584151b8f8a9347bd" kindref="member">set_ppa_cap</ref>)(uint8_t<sp/>idx,<sp/>uint8_t<sp/>val);</highlight></codeline>
+<codeline lineno="78" refid="structrf__cali__ops_1ad39b2f8cb45a7550c824effc44e7adfe" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>int8_t<sp/>(*<ref refid="structrf__cali__ops_1ad39b2f8cb45a7550c824effc44e7adfe" kindref="member">get_ppa_cap</ref>)(uint8_t<sp/>idx);</highlight></codeline>
+<codeline lineno="79" refid="structrf__cali__ops_1a0d6a3b95a16d49eead88b9726feeab60" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>int8_t<sp/>(*<ref refid="structrf__cali__ops_1a0d6a3b95a16d49eead88b9726feeab60" kindref="member">send_ttg_start</ref>)(uint8_t<sp/>tx_pwr,<sp/>int8_t<sp/>dir,<sp/>uint16_t<sp/>lo_freq);</highlight></codeline>
+<codeline lineno="80" refid="structrf__cali__ops_1ac49dd7acdc31b30f8f76b9d6a8fb938f" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>int8_t<sp/>(*<ref refid="structrf__cali__ops_1ac49dd7acdc31b30f8f76b9d6a8fb938f" kindref="member">send_ttg_stop</ref>)(void);</highlight></codeline>
+<codeline lineno="81" refid="rf__cali_8h_1ae5cfa262e6ebe6a45b269217924852c9" refkind="member"><highlight class="normal">}<sp/><ref refid="rf__cali_8h_1a0f31d35313ae3b734c054c2c1921cfab" kindref="member">RF_CALI_OPS</ref>,<sp/>*<ref refid="rf__cali_8h_1ae5cfa262e6ebe6a45b269217924852c9" kindref="member">P_RF_CALI_OPS</ref>;</highlight></codeline>
+<codeline lineno="82"><highlight class="normal"></highlight></codeline>
+<codeline lineno="83" refid="rf__cali_8h_1a2b8bca5b4d84344e58540040d3aa3856" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/>int32_t<sp/>(*<ref refid="rf__cali_8h_1a2b8bca5b4d84344e58540040d3aa3856" kindref="member">rf_cali_runtime</ref>)(void);</highlight></codeline>
+<codeline lineno="84"><highlight class="normal"></highlight></codeline>
+<codeline lineno="85" refid="structrf__cali__entry" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="structrf__cali__entry" kindref="compound">rf_cali_entry</ref><sp/>{</highlight></codeline>
+<codeline lineno="86" refid="structrf__cali__entry_1ab8088dba670c820e67c945b8795fb7b2" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><ref refid="structrf__entry" kindref="compound">P_RF_ENTRY</ref><sp/><ref refid="structrf__cali__entry_1ab8088dba670c820e67c945b8795fb7b2" kindref="member">owner</ref>;</highlight></codeline>
+<codeline lineno="87" refid="structrf__cali__entry_1a0e018fdda45567379315a294d834438d" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><ref refid="structrf__cali__params" kindref="compound">RF_CALI_PARAMS</ref><sp/><ref refid="structrf__cali__entry_1a0e018fdda45567379315a294d834438d" kindref="member">params</ref>;</highlight></codeline>
+<codeline lineno="88" refid="structrf__cali__entry_1a838beba83e7753c070b45e509b939893" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><ref refid="structrf__cali__ops" kindref="compound">P_RF_CALI_OPS</ref><sp/><ref refid="structrf__cali__entry_1a838beba83e7753c070b45e509b939893" kindref="member">ops</ref>;</highlight></codeline>
+<codeline lineno="89" refid="structrf__cali__entry_1a0856d252bbecc80448f9b2a6516f2451" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><ref refid="rf__cali_8h_1a2b8bca5b4d84344e58540040d3aa3856" kindref="member">rf_cali_runtime</ref><sp/><ref refid="structrf__cali__entry_1a0856d252bbecc80448f9b2a6516f2451" kindref="member">redo_cali</ref>;</highlight></codeline>
+<codeline lineno="90" refid="rf__cali_8h_1ad14c62ef04ac83676764c41b79c0e874" refkind="member"><highlight class="normal">}<sp/><ref refid="rf__cali_8h_1ac0397d07cfcebdd85516e4a71e02c927" kindref="member">RF_CALI_ENTRY</ref>,<sp/>*<ref refid="rf__cali_8h_1ad14c62ef04ac83676764c41b79c0e874" kindref="member">P_RF_CALI_ENTRY</ref>;</highlight></codeline>
+<codeline lineno="91"><highlight class="normal"></highlight></codeline>
+<codeline lineno="92" refid="structRF__CALI__RXDCOC__WORD" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal">{</highlight></codeline>
+<codeline lineno="93" refid="structRF__CALI__RXDCOC__WORD_1ad7ebaa83906c8b02b9a44fad1e340fbc" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint8_t<sp/><ref refid="structRF__CALI__RXDCOC__WORD_1ad7ebaa83906c8b02b9a44fad1e340fbc" kindref="member">dac_sc_i</ref>;</highlight></codeline>
+<codeline lineno="94" refid="structRF__CALI__RXDCOC__WORD_1a2bfc50ba1c38325268b7331ed2e11972" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint8_t<sp/><ref refid="structRF__CALI__RXDCOC__WORD_1a2bfc50ba1c38325268b7331ed2e11972" kindref="member">dac_sc_q</ref>;</highlight></codeline>
+<codeline lineno="95" refid="structRF__CALI__RXDCOC__WORD_1afd865dae461b5c05eb01a95d65a5c00e" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint8_t<sp/><ref refid="structRF__CALI__RXDCOC__WORD_1afd865dae461b5c05eb01a95d65a5c00e" kindref="member">dac_i</ref>;</highlight></codeline>
+<codeline lineno="96" refid="structRF__CALI__RXDCOC__WORD_1ae849904dc1d1606c0ae51f234642f51d" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint8_t<sp/><ref refid="structRF__CALI__RXDCOC__WORD_1ae849904dc1d1606c0ae51f234642f51d" kindref="member">dac_q</ref>;</highlight></codeline>
+<codeline lineno="97"><highlight class="normal">}<ref refid="structRF__CALI__RXDCOC__WORD" kindref="compound">RF_CALI_RXDCOC_WORD</ref>;</highlight></codeline>
+<codeline lineno="98"><highlight class="normal"></highlight></codeline>
+<codeline lineno="99" refid="structRF__CALI__RXIQ__WORD" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal">{</highlight></codeline>
+<codeline lineno="100" refid="structRF__CALI__RXIQ__WORD_1a80aeee9ee47004376a7ca63541e05293" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint16_t<sp/><ref refid="structRF__CALI__RXIQ__WORD_1a80aeee9ee47004376a7ca63541e05293" kindref="member">c21</ref>;</highlight></codeline>
+<codeline lineno="101" refid="structRF__CALI__RXIQ__WORD_1a8e50cf91cfd294b47a5a70a9451e1019" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint16_t<sp/><ref refid="structRF__CALI__RXIQ__WORD_1a8e50cf91cfd294b47a5a70a9451e1019" kindref="member">c22</ref>;</highlight></codeline>
+<codeline lineno="102"><highlight class="normal">}<ref refid="structRF__CALI__RXIQ__WORD" kindref="compound">RF_CALI_RXIQ_WORD</ref>;</highlight></codeline>
+<codeline lineno="103"><highlight class="normal"></highlight></codeline>
+<codeline lineno="104" refid="structRF__CALI__TXDC__WORD" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal">{</highlight></codeline>
+<codeline lineno="105" refid="structRF__CALI__TXDC__WORD_1afeab497c9cb03c79ad08592fc693b710" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint16_t<sp/><ref refid="structRF__CALI__TXDC__WORD_1afeab497c9cb03c79ad08592fc693b710" kindref="member">dac_i</ref>;</highlight></codeline>
+<codeline lineno="106" refid="structRF__CALI__TXDC__WORD_1a9dc113833ecdd137a055f3b8e905e9af" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint16_t<sp/><ref refid="structRF__CALI__TXDC__WORD_1a9dc113833ecdd137a055f3b8e905e9af" kindref="member">dac_q</ref>;</highlight></codeline>
+<codeline lineno="107"><highlight class="normal">}<ref refid="structRF__CALI__TXDC__WORD" kindref="compound">RF_CALI_TXDC_WORD</ref>;</highlight></codeline>
+<codeline lineno="108"><highlight class="normal"></highlight></codeline>
+<codeline lineno="109" refid="structRF__CALI__TXIQ__WORD" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal">{</highlight></codeline>
+<codeline lineno="110" refid="structRF__CALI__TXIQ__WORD_1acdaaead61ff338670044cc8760d0abe7" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint16_t<sp/><ref refid="structRF__CALI__TXIQ__WORD_1acdaaead61ff338670044cc8760d0abe7" kindref="member">c21</ref>;</highlight></codeline>
+<codeline lineno="111" refid="structRF__CALI__TXIQ__WORD_1a66275b637851fa4705625b21f4d25be7" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint16_t<sp/><ref refid="structRF__CALI__TXIQ__WORD_1a66275b637851fa4705625b21f4d25be7" kindref="member">c22</ref>;</highlight></codeline>
+<codeline lineno="112"><highlight class="normal">}<ref refid="structRF__CALI__TXIQ__WORD" kindref="compound">RF_CALI_TXIQ_WORD</ref>;</highlight></codeline>
+<codeline lineno="113"><highlight class="normal"></highlight></codeline>
+<codeline lineno="114" refid="structrf__cali__power__db__table" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="structrf__cali__power__db__table" kindref="compound">rf_cali_power_db_table</ref><sp/>{</highlight></codeline>
+<codeline lineno="115" refid="structrf__cali__power__db__table_1a23a52310a13ca2510e86dec45ad407f0" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>int8_t<sp/><ref refid="structrf__cali__power__db__table_1a23a52310a13ca2510e86dec45ad407f0" kindref="member">db</ref>;</highlight></codeline>
+<codeline lineno="116" refid="structrf__cali__power__db__table_1a115adf57f703af35bb8ec14fae5e6b9a" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>int32_t<sp/><ref refid="structrf__cali__power__db__table_1a115adf57f703af35bb8ec14fae5e6b9a" kindref="member">pwr</ref>;</highlight></codeline>
+<codeline lineno="117" refid="rf__cali_8h_1a07d37a1fa60a3f79a75d6290e4e20b49" refkind="member"><highlight class="normal">}<sp/><ref refid="rf__cali_8h_1ad67f8c5028c4420f2de036a87ddc48fe" kindref="member">RF_CALI_POWER_DB_TBL</ref>,<sp/>*<ref refid="rf__cali_8h_1a07d37a1fa60a3f79a75d6290e4e20b49" kindref="member">P_RF_CALI_POWER_DB_TBL</ref>;</highlight></codeline>
+<codeline lineno="118"><highlight class="normal"></highlight></codeline>
+<codeline lineno="119"><highlight class="normal"></highlight><highlight class="keyword">extern</highlight><highlight class="normal"><sp/><ref refid="structrf__cali__dpd__cfg__table" kindref="compound">RF_CALI_DPD_CFG</ref><sp/><ref refid="rf__cali_8h_1ac82cf53f9be631c6158165a24e9687d4" kindref="member">dpd_cfg_table</ref>[];</highlight></codeline>
+<codeline lineno="120"><highlight class="normal"></highlight><highlight class="keyword">extern</highlight><highlight class="normal"><sp/><ref refid="structrf__cali__dpd__cfg__table" kindref="compound">RF_CALI_DPD_CFG</ref><sp/><ref refid="rf__cali_8h_1a3b0611d29ad482ef65ba149b7ce005a6" kindref="member">dpd_cfg_table_update</ref>[];</highlight></codeline>
+<codeline lineno="121"><highlight class="normal"></highlight><highlight class="keyword">extern</highlight><highlight class="normal"><sp/>uint8_t<sp/><ref refid="rf__cali_8h_1ad7c5db9a99cf5b6ed116c729d88cff44" kindref="member">dpd_tr_pwr</ref>;</highlight></codeline>
+<codeline lineno="122" refid="rf__cali_8h_1a90fec229718df6f330b49b8bce90ebed" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>DPD_COMP_TABLE_CNT<sp/><sp/>4</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="123" refid="rf__cali_8h_1afb8c1e364047fb19d4fd32124efbce91" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>DPD_COMP_TABLE_CNT_UPDATE<sp/><sp/>1</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="124"><highlight class="normal"></highlight><highlight class="keyword">extern</highlight><highlight class="normal"><sp/><ref refid="structrf__cali__ops" kindref="compound">RF_CALI_OPS</ref><sp/><ref refid="rf__cali_8h_1ad6e7d454e5ea01100f8f74feb63591d7" kindref="member">cali_ops</ref>;</highlight></codeline>
+<codeline lineno="125"><highlight class="normal"></highlight><highlight class="keyword">extern</highlight><highlight class="normal"><sp/><ref refid="structrf__cali__entry" kindref="compound">RF_CALI_ENTRY</ref><sp/><ref refid="rf__cali_8h_1a78c02b3af57b220a35f31024eb475c17" kindref="member">rf_cali</ref>;</highlight></codeline>
+<codeline lineno="126"><highlight class="normal"></highlight><highlight class="keyword">extern</highlight><highlight class="normal"><sp/><ref refid="structRF__CALI__RXDCOC__WORD" kindref="compound">RF_CALI_RXDCOC_WORD</ref><sp/><ref refid="rf__cali_8h_1aaa1836960f0bc6a2f72ec549109ce50b" kindref="member">g_bt_rxdc_comp</ref>[3][3];</highlight></codeline>
+<codeline lineno="127"><highlight class="normal"></highlight><highlight class="keyword">extern</highlight><highlight class="normal"><sp/><ref refid="structRF__CALI__RXIQ__WORD" kindref="compound">RF_CALI_RXIQ_WORD</ref><sp/><ref refid="rf__cali_8h_1a8f01c227f59b0efa773a5e501fa0971b" kindref="member">g_bt_rxiq_comp</ref>;</highlight></codeline>
+<codeline lineno="128"><highlight class="normal"></highlight><highlight class="keyword">extern</highlight><highlight class="normal"><sp/><ref refid="structRF__CALI__TXDC__WORD" kindref="compound">RF_CALI_TXDC_WORD</ref><sp/><ref refid="rf__cali_8h_1a2815e29ed1d56a1c363c5783150c4b94" kindref="member">g_bt_txdc_comp</ref>;</highlight></codeline>
+<codeline lineno="129"><highlight class="normal"></highlight><highlight class="keyword">extern</highlight><highlight class="normal"><sp/><ref refid="structRF__CALI__TXIQ__WORD" kindref="compound">RF_CALI_TXIQ_WORD</ref><sp/><ref refid="rf__cali_8h_1a42b499ae4a15183265aee4fc1e80ec14" kindref="member">g_bt_txiq_comp</ref>;</highlight></codeline>
+<codeline lineno="130"><highlight class="normal"></highlight><highlight class="keyword">extern</highlight><highlight class="normal"><sp/>uint8_t<sp/><ref refid="rf__cali_8h_1a9cae4a2d741cf9f553aa304058d27120" kindref="member">g_bt_rxrc_comp</ref>;</highlight></codeline>
+<codeline lineno="131"><highlight class="normal"></highlight></codeline>
+<codeline lineno="132" refid="rf__cali_8h_1a858c7a40114e8a45872e5a17c2eee912" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="rf__cali_8h_1a858c7a40114e8a45872e5a17c2eee912" kindref="member">ls_rf_cali_redo</ref>(int8_t<sp/>ppa_cap);</highlight></codeline>
+<codeline lineno="133"><highlight class="normal"></highlight></codeline>
+<codeline lineno="134" refid="rf__cali_8h_1a63840c1ecc5f7e1e991dd7dc824f2823" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">extern</highlight><highlight class="normal"><sp/>int32_t<sp/><ref refid="rf__cali_8h_1a63840c1ecc5f7e1e991dd7dc824f2823" kindref="member">ls_rf_cali_probe</ref>(<ref refid="rf__cali_8h_1a2b8bca5b4d84344e58540040d3aa3856" kindref="member">rf_cali_runtime</ref><sp/>*do_rfcali,<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*params);</highlight></codeline>
+<codeline lineno="135" refid="rf__cali_8h_1a91ac194c55f4533b877ea9126bf5cdbf" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">extern</highlight><highlight class="normal"><sp/>int32_t<sp/><ref refid="rf__cali_8h_1a91ac194c55f4533b877ea9126bf5cdbf" kindref="member">ls_rf_cali_proc</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="136" refid="rf__cali_8h_1ab022a1610211538bd45f01ac98e973ed" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">extern</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="rf__cali_8h_1ab022a1610211538bd45f01ac98e973ed" kindref="member">set_sc_i</ref>(uint8_t<sp/><ref refid="lis__ocr_8c_1a78aa289127d1375124bf86f41b213372" kindref="member">mode</ref>,<sp/>uint8_t<sp/>sc_i);</highlight></codeline>
+<codeline lineno="137" refid="rf__cali_8h_1a680b27646216c6d8519c3e1099556885" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">extern</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="rf__cali_8h_1a680b27646216c6d8519c3e1099556885" kindref="member">set_sc_q</ref>(uint8_t<sp/><ref refid="lis__ocr_8c_1a78aa289127d1375124bf86f41b213372" kindref="member">mode</ref>,<sp/>uint8_t<sp/>sc_q);</highlight></codeline>
+<codeline lineno="138" refid="rf__cali_8h_1a2957aef82c5c1b35801f2d065d4e7f4c" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">extern</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="rf__cali_8h_1a2957aef82c5c1b35801f2d065d4e7f4c" kindref="member">bt_rf_set_channel</ref>(uint16_t<sp/>freq);</highlight></codeline>
+<codeline lineno="139" refid="rf__cali_8h_1af2f837bbdcbaa7d1d7640b67fc0729ca" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">extern</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="rf__cali_8h_1af2f837bbdcbaa7d1d7640b67fc0729ca" kindref="member">bt_get_dcoc_word</ref>(<ref refid="structRF__CALI__RXDCOC__WORD" kindref="compound">RF_CALI_RXDCOC_WORD</ref><sp/>*dcoc_word);</highlight></codeline>
+<codeline lineno="140" refid="rf__cali_8h_1a11f6c649143953266bc1949ced80c4a9" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">extern</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="rf__cali_8h_1a11f6c649143953266bc1949ced80c4a9" kindref="member">bt_set_dcoc_word</ref>(<ref refid="structRF__CALI__RXDCOC__WORD" kindref="compound">RF_CALI_RXDCOC_WORD</ref><sp/>(*dcoc_word_arr)[3],<sp/>uint8_t<sp/>row,<sp/>uint8_t<sp/>col);</highlight></codeline>
+<codeline lineno="141"><highlight class="normal"></highlight></codeline>
+<codeline lineno="142"><highlight class="normal"></highlight><highlight class="keyword">extern</highlight><highlight class="normal"><sp/>uint8_t<sp/>_sshram[],<sp/>_eshram[];</highlight></codeline>
+<codeline lineno="143"><highlight class="normal"></highlight><highlight class="keyword">extern</highlight><highlight class="normal"><sp/>uint8_t<sp/>_scali[],<sp/>_ecali[];</highlight></codeline>
+<codeline lineno="144"><highlight class="normal"></highlight></codeline>
+<codeline lineno="145" refid="rf__cali_8h_1a1c3350524c9b6c2b5a780d536cce2692" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SET_CHANNEL(freq)<sp/>do<sp/>{<sp/>(rf_cali.owner-&gt;ops-&gt;set_channel(freq));<sp/>}<sp/>while(0)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="146" refid="rf__cali_8h_1ac30d379e017d1ca1cedb68076017c311" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>RF_SW_RESET()<sp/>do<sp/>{<sp/>(rf_cali.owner-&gt;ops-&gt;sw_reset());<sp/>}<sp/>while(0)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="147"><highlight class="normal"></highlight><highlight class="preprocessor">#if<sp/>CALI_BUF</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="148"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>MEM_DUMP_START_ADDR<sp/>(_scali)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="149"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>MEM_DUMP_MID_ADDR<sp/>(_scali<sp/>+<sp/>((uint32_t)(_ecali<sp/>-<sp/>_scali)<sp/>&gt;&gt;<sp/>1))</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="150"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>MEM_DUMP_END_ADDR<sp/>(_ecali)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="151"><highlight class="normal"></highlight><highlight class="preprocessor">#else</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="152" refid="rf__cali_8h_1afa4184be6ebdd4643cd87f0db7a32f9a" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>WIFI_CALI_BUF_SIZE<sp/>72</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="153" refid="rf__cali_8h_1aba0ab2ab7df44ca7b3d82a90417bbc63" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>MEM_DUMP_START_ADDR<sp/>(_sshram)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="154" refid="rf__cali_8h_1ab23cc3970bcab588596ca0b1314636e1" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>MEM_DUMP_MID_ADDR<sp/>(_sshram<sp/>+<sp/><sp/>0x2000)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="155" refid="rf__cali_8h_1a77ecd710f8c14930fac8d979e5c448ea" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>MEM_DUMP_END_ADDR<sp/>(_sshram<sp/>+<sp/>0x4000)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="156"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="157" refid="rf__cali_8h_1aa55b521f99f699f65c522ace14f9becc" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>MEM_DUMP_LEN<sp/>4096</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="158"><highlight class="normal"></highlight></codeline>
+<codeline lineno="159"><highlight class="normal"></highlight><highlight class="comment">//#define<sp/>DPD_LUNA<sp/>1</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="160" refid="rf__cali_8h_1a88aba7ebc815a66dd8a7cabba3fcac15" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>DPD_LUNA_DEBUG<sp/>0</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="161" refid="rf__cali_8h_1ae01fc5d4ed786ad48cf44714f7733987" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>DPD_TS_DEBUG<sp/>0</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="162" refid="rf__cali_8h_1a75a723c935e7fc79190e5bcffc8c4fd8" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>LUNA_VECTOR_ADDR<sp/>0x200A0000</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="163" refid="rf__cali_8h_1af96d5a2a2310274e480c0f863520f16e" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>LUNA_VECTOR_SIZE<sp/>0x10000</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="164" refid="rf__cali_8h_1ae0a6770a9199d4985b71a5b95cf67c35" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>LUNA_VECTOR_QUAD_SIZE<sp/>0x4000</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="165" refid="rf__cali_8h_1af6e03191d8e3ac14907741e3bb6367b8" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>LUNA_TEMP32_ADDR<sp/>0x2009C010</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="166" refid="rf__cali_8h_1ace388e51e55e7ff0d517e82d6451eeda" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>LUNA_TEMP64_ADDR<sp/>0x2009C018</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="167" refid="rf__cali_8h_1ad7d0dc2674a0c0c2e203f7f49d484812" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>LUNA_AMPSIG_ADDR<sp/>0x2009C020</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="168"><highlight class="normal"></highlight></codeline>
+<codeline lineno="169"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight></codeline>
+    </programlisting>
+    <location file="arcs-base/hal/chip/arcs/include/rf_cali.h"/>
+  </compounddef>
+</doxygen>

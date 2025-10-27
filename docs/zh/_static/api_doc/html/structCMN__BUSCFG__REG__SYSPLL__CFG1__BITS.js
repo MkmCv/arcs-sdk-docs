@@ -1,0 +1,13 @@
+var structCMN__BUSCFG__REG__SYSPLL__CFG1__BITS =
+[
+    [ "RESV_25_31", "structCMN__BUSCFG__REG__SYSPLL__CFG1__BITS.html#a03934b584d0dd9823886d29b98bc0c74", null ],
+    [ "RESV_5_8", "structCMN__BUSCFG__REG__SYSPLL__CFG1__BITS.html#acd521899f628b1bef20f8ec4b8364d66", null ],
+    [ "SYSPLL_LPF_C3", "structCMN__BUSCFG__REG__SYSPLL__CFG1__BITS.html#a2cf7d2146d53d8e8b7ebcb804161bef7", null ],
+    [ "SYSPLL_LPF_R2", "structCMN__BUSCFG__REG__SYSPLL__CFG1__BITS.html#a81bece49310587ee21322463ac491485", null ],
+    [ "SYSPLL_POSTDIV_FLASH_DIV_SEL", "structCMN__BUSCFG__REG__SYSPLL__CFG1__BITS.html#a36e2bdd0fc5fc81c59c5fcb0c7d2e7f7", null ],
+    [ "SYSPLL_POSTDIV_PERI_DIV_SEL", "structCMN__BUSCFG__REG__SYSPLL__CFG1__BITS.html#aa77a88616b57ccbbb52969cb1c211517", null ],
+    [ "SYSPLL_POSTDIV_SYSTEM_DIV_SEL", "structCMN__BUSCFG__REG__SYSPLL__CFG1__BITS.html#ae906ccf5fe7334a0b4b31a1053453bfb", null ],
+    [ "SYSPLL_POSTDIV_USB_DIV_SEL", "structCMN__BUSCFG__REG__SYSPLL__CFG1__BITS.html#a51bfab3d79434f21140570dbf9916c48", null ],
+    [ "SYSPLL_VCO_IBIT", "structCMN__BUSCFG__REG__SYSPLL__CFG1__BITS.html#afe5313f355a8f9720bef12a783ededa7", null ],
+    [ "SYSPLL_VCO_KVCO", "structCMN__BUSCFG__REG__SYSPLL__CFG1__BITS.html#ac74cda2641df29f1d5e9cc0bcd5ea8e2", null ]
+];

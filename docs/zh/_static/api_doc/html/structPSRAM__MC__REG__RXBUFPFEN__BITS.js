@@ -1,0 +1,11 @@
+var structPSRAM__MC__REG__RXBUFPFEN__BITS =
+[
+    [ "RESV_7_31", "structPSRAM__MC__REG__RXBUFPFEN__BITS.html#affe9db41177d1729c107cee992b593b5", null ],
+    [ "RXBUF0_PREFETCH_EN", "structPSRAM__MC__REG__RXBUFPFEN__BITS.html#a17c79a64d9753cd8a25ca1202ffdca08", null ],
+    [ "RXBUF1_PREFETCH_EN", "structPSRAM__MC__REG__RXBUFPFEN__BITS.html#a9909cdda421ff655b3f0ae1ade61963c", null ],
+    [ "RXBUF2_PREFETCH_EN", "structPSRAM__MC__REG__RXBUFPFEN__BITS.html#a035ff7dcbc73771bd048411f3bc1a11e", null ],
+    [ "RXBUF3_PREFETCH_EN", "structPSRAM__MC__REG__RXBUFPFEN__BITS.html#ac79b0e03239871aa2f015017f4f15eaf", null ],
+    [ "RXBUF4_PREFETCH_EN", "structPSRAM__MC__REG__RXBUFPFEN__BITS.html#ab5e752e16b7c0e94a4e10b63e88d0116", null ],
+    [ "RXBUF5_PREFETCH_EN", "structPSRAM__MC__REG__RXBUFPFEN__BITS.html#a7a506afbb128b4710e82d54671cf8034", null ],
+    [ "RXBUF6_PREFETCH_EN", "structPSRAM__MC__REG__RXBUFPFEN__BITS.html#abfa64c1793886e370260b2c1f7f00520", null ]
+];

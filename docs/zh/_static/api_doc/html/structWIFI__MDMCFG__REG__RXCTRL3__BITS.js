@@ -1,0 +1,5 @@
+var structWIFI__MDMCFG__REG__RXCTRL3__BITS =
+[
+    [ "RXLDPCNDBPSMAXLGI", "structWIFI__MDMCFG__REG__RXCTRL3__BITS.html#a36afd52e8bf204741b98968bf4af772c", null ],
+    [ "RXLDPCNDBPSMAXSGI", "structWIFI__MDMCFG__REG__RXCTRL3__BITS.html#af83c19dcabc07717fa3a2084b918f94e", null ]
+];

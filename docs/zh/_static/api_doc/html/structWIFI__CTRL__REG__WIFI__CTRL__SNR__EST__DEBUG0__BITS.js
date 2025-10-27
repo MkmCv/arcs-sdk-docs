@@ -1,0 +1,6 @@
+var structWIFI__CTRL__REG__WIFI__CTRL__SNR__EST__DEBUG0__BITS =
+[
+    [ "RESV_16_31", "structWIFI__CTRL__REG__WIFI__CTRL__SNR__EST__DEBUG0__BITS.html#a258e61df756b6748e7793f7291817112", null ],
+    [ "SNR_FD_OUT2SOFT", "structWIFI__CTRL__REG__WIFI__CTRL__SNR__EST__DEBUG0__BITS.html#a3db20cbd462c8ffc91b02252bb28dfeb", null ],
+    [ "SNR_TD_OUT2SOFT", "structWIFI__CTRL__REG__WIFI__CTRL__SNR__EST__DEBUG0__BITS.html#aa6bbfdb24ee75a0e6bd43ce26b7d172b", null ]
+];

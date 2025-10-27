@@ -1,0 +1,5 @@
+var unionWIFI__CTRL__REG__WIFI__CTRL__NOTCH__RESERVED1 =
+[
+    [ "all", "unionWIFI__CTRL__REG__WIFI__CTRL__NOTCH__RESERVED1.html#a081c3647690067089998bb1e809d9813", null ],
+    [ "bit", "unionWIFI__CTRL__REG__WIFI__CTRL__NOTCH__RESERVED1.html#ab7c3f6e483d32ea729d8a6c96db4852d", null ]
+];

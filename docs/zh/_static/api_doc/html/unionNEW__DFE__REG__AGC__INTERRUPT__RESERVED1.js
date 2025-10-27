@@ -1,0 +1,5 @@
+var unionNEW__DFE__REG__AGC__INTERRUPT__RESERVED1 =
+[
+    [ "all", "unionNEW__DFE__REG__AGC__INTERRUPT__RESERVED1.html#a75b60959de116a4f215b3160cb866307", null ],
+    [ "bit", "unionNEW__DFE__REG__AGC__INTERRUPT__RESERVED1.html#a28ebf3904c393ca44932310085f4533c", null ]
+];

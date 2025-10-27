@@ -1,0 +1,115 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="vrtc_8h" kind="file" language="C++">
+    <compoundname>vrtc.h</compoundname>
+    <sectiondef kind="func">
+      <memberdef kind="function" id="vrtc_8h_1a1d826a82677d8adfdff9678378d2d3fb" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t vrtc_init</definition>
+        <argsstring>(void)</argsstring>
+        <name>vrtc_init</name>
+        <param>
+          <type>void</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/wifi/vrtc.h" line="17" column="9" declfile="arcs-base/hal/chip/arcs/include/wifi/vrtc.h" declline="17" declcolumn="9"/>
+      </memberdef>
+      <memberdef kind="function" id="vrtc_8h_1a86a4ceaefdaaa63bcff1dff9a9306983" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t vrtc_set_timer</definition>
+        <argsstring>(uint32_t duration, void(*handler)(void))</argsstring>
+        <name>vrtc_set_timer</name>
+        <param>
+          <type>uint32_t</type>
+          <declname>duration</declname>
+        </param>
+        <param>
+          <type>void(*)(void)</type>
+          <declname>handler</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/wifi/vrtc.h" line="18" column="9" declfile="arcs-base/hal/chip/arcs/include/wifi/vrtc.h" declline="18" declcolumn="9"/>
+      </memberdef>
+      <memberdef kind="function" id="vrtc_8h_1aa64f1bede4e8dc86b3cd6bbbb77034c6" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>uint64_t</type>
+        <definition>uint64_t vrtc_get_time_us</definition>
+        <argsstring>(void)</argsstring>
+        <name>vrtc_get_time_us</name>
+        <param>
+          <type>void</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/wifi/vrtc.h" line="19" column="10" declfile="arcs-base/hal/chip/arcs/include/wifi/vrtc.h" declline="19" declcolumn="10"/>
+      </memberdef>
+      <memberdef kind="function" id="vrtc_8h_1a7a0c8a478b2a75d027a8df16ce9ef1b0" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t vrtc_get_time</definition>
+        <argsstring>(int32_t origin, uint32_t *sec, uint32_t *usec)</argsstring>
+        <name>vrtc_get_time</name>
+        <param>
+          <type>int32_t</type>
+          <declname>origin</declname>
+        </param>
+        <param>
+          <type>uint32_t *</type>
+          <declname>sec</declname>
+        </param>
+        <param>
+          <type>uint32_t *</type>
+          <declname>usec</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/wifi/vrtc.h" line="20" column="9" declfile="arcs-base/hal/chip/arcs/include/wifi/vrtc.h" declline="20" declcolumn="9"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="comment">/****************************************************************************************</highlight></codeline>
+<codeline lineno="2"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="3"><highlight class="comment"><sp/>*<sp/>@file<sp/>vrtc.h</highlight></codeline>
+<codeline lineno="4"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="5"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="6"><highlight class="comment"><sp/>*<sp/>Copyright<sp/>(C)<sp/>ListenAI<sp/>2023</highlight></codeline>
+<codeline lineno="7"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="8"><highlight class="comment"><sp/>*<sp/>Created<sp/>on:<sp/>Jan<sp/>11,<sp/>2024</highlight></codeline>
+<codeline lineno="9"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="10"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="11"><highlight class="comment"><sp/>****************************************************************************************</highlight></codeline>
+<codeline lineno="12"><highlight class="comment"><sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="13"><highlight class="normal"></highlight></codeline>
+<codeline lineno="14"><highlight class="normal"></highlight><highlight class="preprocessor">#ifndef<sp/>__VRTC_H__</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="15"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>__VRTC_H__</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="16"><highlight class="normal"></highlight></codeline>
+<codeline lineno="17" refid="vrtc_8h_1a1d826a82677d8adfdff9678378d2d3fb" refkind="member"><highlight class="normal">int32_t<sp/><ref refid="vrtc_8h_1a1d826a82677d8adfdff9678378d2d3fb" kindref="member">vrtc_init</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="18" refid="vrtc_8h_1a86a4ceaefdaaa63bcff1dff9a9306983" refkind="member"><highlight class="normal">int32_t<sp/><ref refid="vrtc_8h_1a86a4ceaefdaaa63bcff1dff9a9306983" kindref="member">vrtc_set_timer</ref>(uint32_t<sp/>duration,<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>(*handler)<sp/>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">));</highlight></codeline>
+<codeline lineno="19" refid="vrtc_8h_1aa64f1bede4e8dc86b3cd6bbbb77034c6" refkind="member"><highlight class="normal">uint64_t<sp/><ref refid="vrtc_8h_1aa64f1bede4e8dc86b3cd6bbbb77034c6" kindref="member">vrtc_get_time_us</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="20" refid="vrtc_8h_1a7a0c8a478b2a75d027a8df16ce9ef1b0" refkind="member"><highlight class="normal">int32_t<sp/><ref refid="vrtc_8h_1a7a0c8a478b2a75d027a8df16ce9ef1b0" kindref="member">vrtc_get_time</ref>(int32_t<sp/>origin,<sp/>uint32_t<sp/>*sec,<sp/>uint32_t<sp/>*usec);</highlight></codeline>
+<codeline lineno="21"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="22"><highlight class="normal"></highlight></codeline>
+    </programlisting>
+    <location file="arcs-base/hal/chip/arcs/include/wifi/vrtc.h"/>
+  </compounddef>
+</doxygen>

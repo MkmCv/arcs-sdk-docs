@@ -1,0 +1,2146 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="clock__config_8h" kind="file" language="C++">
+    <compoundname>clock_config.h</compoundname>
+    <includedby refid="clock__config_8c" local="yes">arcs-base/hal/chip/arcs/driver/cmu/clock_config.c</includedby>
+    <includedby refid="ClockManager_8h" local="yes">arcs-base/hal/chip/arcs/include/ClockManager.h</includedby>
+    <includedby refid="arcs__flash_8c" local="yes">components/flash/arcs_flash.c</includedby>
+    <invincdepgraph>
+      <node id="4">
+        <label>arcs-base/hal/chip/arcs/driver/adc_pdm/adc_pdm.c</label>
+        <link refid="adc__pdm_8c"/>
+      </node>
+      <node id="35">
+        <label>arcs-base/hal/chip/arcs/driver/adc_pdm/adc_pdm.h</label>
+        <link refid="adc__pdm_8h"/>
+        <childnode refid="4" relation="include">
+        </childnode>
+      </node>
+      <node id="37">
+        <label>arcs-base/hal/chip/arcs/driver/apc/apc.c</label>
+        <link refid="apc_8c"/>
+      </node>
+      <node id="36">
+        <label>arcs-base/hal/chip/arcs/driver/apc/apc_inner.h</label>
+        <link refid="apc__inner_8h"/>
+        <childnode refid="37" relation="include">
+        </childnode>
+      </node>
+      <node id="6">
+        <label>arcs-base/hal/chip/arcs/driver/blender/blender.c</label>
+        <link refid="blender_8c"/>
+      </node>
+      <node id="5">
+        <label>arcs-base/hal/chip/arcs/driver/blender/blender.h</label>
+        <link refid="blender_8h"/>
+        <childnode refid="6" relation="include">
+        </childnode>
+      </node>
+      <node id="7">
+        <label>arcs-base/hal/chip/arcs/driver/cmu/ClockManager.c</label>
+        <link refid="ClockManager_8c"/>
+      </node>
+      <node id="2">
+        <label>arcs-base/hal/chip/arcs/driver/cmu/clock_config.c</label>
+        <link refid="clock__config_8c"/>
+      </node>
+      <node id="8">
+        <label>arcs-base/hal/chip/arcs/driver/crypto/crypto.c</label>
+        <link refid="crypto_8c"/>
+      </node>
+      <node id="9">
+        <label>arcs-base/hal/chip/arcs/driver/dac/dac.c</label>
+        <link refid="dac_8c"/>
+      </node>
+      <node id="38">
+        <label>arcs-base/hal/chip/arcs/driver/dac/dac.h</label>
+        <link refid="dac_8h"/>
+        <childnode refid="9" relation="include">
+        </childnode>
+      </node>
+      <node id="10">
+        <label>arcs-base/hal/chip/arcs/driver/debug/log_print.c</label>
+        <link refid="log__print_8c"/>
+      </node>
+      <node id="11">
+        <label>arcs-base/hal/chip/arcs/driver/dma/dma.c</label>
+        <link refid="dma_8c"/>
+      </node>
+      <node id="12">
+        <label>arcs-base/hal/chip/arcs/driver/dma2d/dma2d.c</label>
+        <link refid="dma2d_8c"/>
+      </node>
+      <node id="13">
+        <label>arcs-base/hal/chip/arcs/driver/dvp/dvp.c</label>
+        <link refid="dvp_8c"/>
+      </node>
+      <node id="14">
+        <label>arcs-base/hal/chip/arcs/driver/dvp/dvp.h</label>
+        <link refid="dvp_8h"/>
+        <childnode refid="13" relation="include">
+        </childnode>
+      </node>
+      <node id="15">
+        <label>arcs-base/hal/chip/arcs/driver/gpadc/gpadc.c</label>
+        <link refid="gpadc_8c"/>
+      </node>
+      <node id="16">
+        <label>arcs-base/hal/chip/arcs/driver/gpdma/gpdma.c</label>
+        <link refid="gpdma_8c"/>
+      </node>
+      <node id="17">
+        <label>arcs-base/hal/chip/arcs/driver/gpio/gpio.c</label>
+        <link refid="gpio_8c"/>
+      </node>
+      <node id="18">
+        <label>arcs-base/hal/chip/arcs/driver/gpt/gpt.c</label>
+        <link refid="gpt_8c"/>
+      </node>
+      <node id="19">
+        <label>arcs-base/hal/chip/arcs/driver/gpt/gpt_pwm.c</label>
+        <link refid="gpt__pwm_8c"/>
+      </node>
+      <node id="20">
+        <label>arcs-base/hal/chip/arcs/driver/i2c/i2c.c</label>
+        <link refid="i2c_8c"/>
+      </node>
+      <node id="21">
+        <label>arcs-base/hal/chip/arcs/driver/i2s/i2s.c</label>
+        <link refid="i2s_8c"/>
+      </node>
+      <node id="39">
+        <label>arcs-base/hal/chip/arcs/driver/i2s/i2s.h</label>
+        <link refid="i2s_8h"/>
+        <childnode refid="21" relation="include">
+        </childnode>
+      </node>
+      <node id="22">
+        <label>arcs-base/hal/chip/arcs/driver/ir/ir.c</label>
+        <link refid="ir_8c"/>
+      </node>
+      <node id="24">
+        <label>arcs-base/hal/chip/arcs/driver/jpeg/jpeg.c</label>
+        <link refid="jpeg_8c"/>
+      </node>
+      <node id="23">
+        <label>arcs-base/hal/chip/arcs/driver/jpeg/jpeg.h</label>
+        <link refid="jpeg_8h"/>
+        <childnode refid="24" relation="include">
+        </childnode>
+      </node>
+      <node id="25">
+        <label>arcs-base/hal/chip/arcs/driver/qdec/qdec.c</label>
+        <link refid="qdec_8c"/>
+      </node>
+      <node id="26">
+        <label>arcs-base/hal/chip/arcs/driver/qspi_lcd/qspi_lcd.c</label>
+        <link refid="qspi__lcd_8c"/>
+      </node>
+      <node id="27">
+        <label>arcs-base/hal/chip/arcs/driver/qspi_sensor_in/qspi_sensor_in.c</label>
+        <link refid="qspi__sensor__in_8c"/>
+      </node>
+      <node id="28">
+        <label>arcs-base/hal/chip/arcs/driver/rgb/rgb.c</label>
+        <link refid="rgb_8c"/>
+      </node>
+      <node id="29">
+        <label>arcs-base/hal/chip/arcs/driver/rgb/rgb.h</label>
+        <link refid="rgb_8h"/>
+        <childnode refid="28" relation="include">
+        </childnode>
+      </node>
+      <node id="30">
+        <label>arcs-base/hal/chip/arcs/driver/sdio_device/sdio_device.c</label>
+        <link refid="sdio__device_8c"/>
+      </node>
+      <node id="31">
+        <label>arcs-base/hal/chip/arcs/driver/spi/spi.c</label>
+        <link refid="spi_8c"/>
+      </node>
+      <node id="32">
+        <label>arcs-base/hal/chip/arcs/driver/system/PSRAMManager.c</label>
+        <link refid="PSRAMManager_8c"/>
+      </node>
+      <node id="33">
+        <label>arcs-base/hal/chip/arcs/driver/uart/uart.c</label>
+        <link refid="uart_8c"/>
+      </node>
+      <node id="3">
+        <label>arcs-base/hal/chip/arcs/include/ClockManager.h</label>
+        <link refid="ClockManager_8h"/>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+        <childnode refid="9" relation="include">
+        </childnode>
+        <childnode refid="10" relation="include">
+        </childnode>
+        <childnode refid="11" relation="include">
+        </childnode>
+        <childnode refid="12" relation="include">
+        </childnode>
+        <childnode refid="13" relation="include">
+        </childnode>
+        <childnode refid="14" relation="include">
+        </childnode>
+        <childnode refid="15" relation="include">
+        </childnode>
+        <childnode refid="16" relation="include">
+        </childnode>
+        <childnode refid="17" relation="include">
+        </childnode>
+        <childnode refid="18" relation="include">
+        </childnode>
+        <childnode refid="19" relation="include">
+        </childnode>
+        <childnode refid="20" relation="include">
+        </childnode>
+        <childnode refid="21" relation="include">
+        </childnode>
+        <childnode refid="22" relation="include">
+        </childnode>
+        <childnode refid="23" relation="include">
+        </childnode>
+        <childnode refid="25" relation="include">
+        </childnode>
+        <childnode refid="26" relation="include">
+        </childnode>
+        <childnode refid="27" relation="include">
+        </childnode>
+        <childnode refid="28" relation="include">
+        </childnode>
+        <childnode refid="29" relation="include">
+        </childnode>
+        <childnode refid="30" relation="include">
+        </childnode>
+        <childnode refid="31" relation="include">
+        </childnode>
+        <childnode refid="32" relation="include">
+        </childnode>
+        <childnode refid="33" relation="include">
+        </childnode>
+        <childnode refid="34" relation="include">
+        </childnode>
+        <childnode refid="40" relation="include">
+        </childnode>
+        <childnode refid="41" relation="include">
+        </childnode>
+        <childnode refid="42" relation="include">
+        </childnode>
+        <childnode refid="43" relation="include">
+        </childnode>
+      </node>
+      <node id="1">
+        <label>arcs-base/hal/chip/arcs/include/clock_config.h</label>
+        <link refid="clock__config_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="42" relation="include">
+        </childnode>
+      </node>
+      <node id="34">
+        <label>arcs-base/hal/chip/arcs/include/register/apc.h</label>
+        <link refid="apc_8h"/>
+        <childnode refid="35" relation="include">
+        </childnode>
+        <childnode refid="36" relation="include">
+        </childnode>
+        <childnode refid="38" relation="include">
+        </childnode>
+        <childnode refid="39" relation="include">
+        </childnode>
+      </node>
+      <node id="40">
+        <label>components/camera/spi_camera/spi_normal_xfer.c</label>
+        <link refid="spi__normal__xfer_8c"/>
+      </node>
+      <node id="41">
+        <label>components/display/trans_ctx/spi_4line_trans.c</label>
+        <link refid="spi__4line__trans_8c"/>
+      </node>
+      <node id="42">
+        <label>components/flash/arcs_flash.c</label>
+        <link refid="arcs__flash_8c"/>
+      </node>
+      <node id="43">
+        <label>components/lis_algo/algo/xttsservice/xtts_app.c</label>
+        <link refid="xtts__app_8c"/>
+      </node>
+    </invincdepgraph>
+    <sectiondef kind="define">
+      <memberdef kind="define" id="clock__config_8h_1afe32f89d5457a2cdc97a810fd44b3131" prot="public" static="no">
+        <name>IC_BOARD_FPGA_FIX_FREQ</name>
+        <initializer>24000000</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/clock_config.h" line="11" column="9" bodyfile="arcs-base/hal/chip/arcs/include/clock_config.h" bodystart="11" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="clock__config_8h_1a8c78ffd50e0026b0a6b5a43b271e7263" prot="public" static="no">
+        <name>IC_BOARD_XTAL_FREQ</name>
+        <initializer>24000000</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/clock_config.h" line="12" column="9" bodyfile="arcs-base/hal/chip/arcs/include/clock_config.h" bodystart="12" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="clock__config_8h_1a014387433620238d6046e0809a64e3c5" prot="public" static="no">
+        <name>IC_BOARD_CMN32K_FREQ</name>
+        <initializer>32000</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/clock_config.h" line="13" column="9" bodyfile="arcs-base/hal/chip/arcs/include/clock_config.h" bodystart="13" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="clock__config_8h_1a474ecea789bc6dcb1ad66ebeb74a5d90" prot="public" static="no">
+        <name>BOARD_BOOTCLOCKRUN_VCO_CLK_DEF</name>
+        <initializer>1</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/clock_config.h" line="15" column="9" bodyfile="arcs-base/hal/chip/arcs/include/clock_config.h" bodystart="15" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="clock__config_8h_1a08eb7e8dd1f0d55ea9069bfd01067ab6" prot="public" static="no">
+        <name>BOARD_BOOTCLOCKRUN_VCO_CLK_N</name>
+        <initializer>50</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/clock_config.h" line="16" column="9" bodyfile="arcs-base/hal/chip/arcs/include/clock_config.h" bodystart="16" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="clock__config_8h_1a370bceeb5b63276a85f38278876211fc" prot="public" static="no">
+        <name>BOARD_BOOTCLOCKRUN_VCO_CLK_FRAC_N</name>
+        <initializer>0</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/clock_config.h" line="17" column="9" bodyfile="arcs-base/hal/chip/arcs/include/clock_config.h" bodystart="17" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="clock__config_8h_1a36b861cfd0bc85808391e284faebd2cd" prot="public" static="no">
+        <name>BOARD_BOOTCLOCKRUN_SYSPLL_CLK_DEF</name>
+        <initializer>1</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/clock_config.h" line="21" column="9" bodyfile="arcs-base/hal/chip/arcs/include/clock_config.h" bodystart="21" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="clock__config_8h_1a0cb2b6834f9e15c86e44873e6cc2d6d2" prot="public" static="no">
+        <name>BOARD_BOOTCLOCKRUN_SYSPLL_CLK</name>
+        <initializer>1200000000UL</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/clock_config.h" line="22" column="9" bodyfile="arcs-base/hal/chip/arcs/include/clock_config.h" bodystart="22" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="clock__config_8h_1a457e32b7cd21b5a651bf7694e917e63a" prot="public" static="no">
+        <name>BOARD_BOOTCLOCKRUN_BBPLL_CLK_DEF</name>
+        <initializer>1</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/clock_config.h" line="23" column="9" bodyfile="arcs-base/hal/chip/arcs/include/clock_config.h" bodystart="23" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="clock__config_8h_1a2b3c206f91a4ab0beba7f0f396ba7598" prot="public" static="no">
+        <name>BOARD_BOOTCLOCKRUN_BBPLL_CLK</name>
+        <initializer>960000000UL</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/clock_config.h" line="24" column="9" bodyfile="arcs-base/hal/chip/arcs/include/clock_config.h" bodystart="24" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="clock__config_8h_1a30b30547b8fe902539bdea139abdbea2" prot="public" static="no">
+        <name>BOARD_BOOTCLOCKRUN_BBPLL_CORE_CLK_DEF</name>
+        <initializer>0</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/clock_config.h" line="28" column="9" bodyfile="arcs-base/hal/chip/arcs/include/clock_config.h" bodystart="28" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="clock__config_8h_1a255a59b4a6429f34e1e7ddbbefef3a5d" prot="public" static="no">
+        <name>BOARD_BOOTCLOCKRUN_BBPLL_CORE_CLK</name>
+        <initializer>160000000UL</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/clock_config.h" line="29" column="9" bodyfile="arcs-base/hal/chip/arcs/include/clock_config.h" bodystart="29" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="clock__config_8h_1a4b8f9fe13e39bb5cbbec5c3d85c33386" prot="public" static="no">
+        <name>BOARD_BOOTCLOCKRUN_BBPLL_CORE_CFG_PARA</name>
+        <initializer><ref refid="ClockManager_8h_1a0b84278a428484bb1d0c73f154f8ea09" kindref="member">BBPLL_CRM_IpCore_160Mhz</ref></initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/clock_config.h" line="30" column="9" bodyfile="arcs-base/hal/chip/arcs/include/clock_config.h" bodystart="30" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="clock__config_8h_1a469c9fcd7add5a204984be4bd1407054" prot="public" static="no">
+        <name>BOARD_BOOTCLOCKRUN_BBPLL_CORE_CLK_MAX</name>
+        <initializer>960000000UL</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/clock_config.h" line="31" column="9" bodyfile="arcs-base/hal/chip/arcs/include/clock_config.h" bodystart="31" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="clock__config_8h_1afcf37a620c682ab877e489e991127c08" prot="public" static="no">
+        <name>BOARD_BOOTCLOCKRUN_BBPLL_CORE_CLK_MIN</name>
+        <initializer>96000000UL</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/clock_config.h" line="32" column="9" bodyfile="arcs-base/hal/chip/arcs/include/clock_config.h" bodystart="32" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="clock__config_8h_1a885880e4d6e0e371cfa833a93960d6e5" prot="public" static="no">
+        <name>BOARD_BOOTCLOCKRUN_SYSPLL_CORE_CLK_DEF</name>
+        <initializer>1</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/clock_config.h" line="34" column="9" bodyfile="arcs-base/hal/chip/arcs/include/clock_config.h" bodystart="34" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="clock__config_8h_1ac8e0e74a4d6dbe6e3b5d9e492aee15af" prot="public" static="no">
+        <name>BOARD_BOOTCLOCKRUN_SYSPLL_CORE_CLK</name>
+        <initializer>300000000UL</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/clock_config.h" line="35" column="9" bodyfile="arcs-base/hal/chip/arcs/include/clock_config.h" bodystart="35" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="clock__config_8h_1acd260e49556ae4f7f68dcbd7bd5e254e" prot="public" static="no">
+        <name>BOARD_BOOTCLOCKRUN_SYSPLL_CORE_CFG_PARA</name>
+        <initializer><ref refid="ClockManager_8h_1a86efa8c2a291d69942f21323866b15d3" kindref="member">CRM_IpCore_300MHz</ref></initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/clock_config.h" line="36" column="9" bodyfile="arcs-base/hal/chip/arcs/include/clock_config.h" bodystart="36" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="clock__config_8h_1a17707991ea533b235df135acc24eaf5d" prot="public" static="no">
+        <name>BOARD_BOOTCLOCKRUN_SYSPLL_CORE_CLK_MAX</name>
+        <initializer>300000000UL</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/clock_config.h" line="37" column="9" bodyfile="arcs-base/hal/chip/arcs/include/clock_config.h" bodystart="37" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="clock__config_8h_1a2e9c50ad8714ecf9d427f45580a10b83" prot="public" static="no">
+        <name>BOARD_BOOTCLOCKRUN_SYSPLL_CORE_CLK_MIN</name>
+        <initializer>100000000UL</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/clock_config.h" line="38" column="9" bodyfile="arcs-base/hal/chip/arcs/include/clock_config.h" bodystart="38" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="clock__config_8h_1addc9166c282b7578361b76ecd2cb162b" prot="public" static="no">
+        <name>BOARD_BOOTCLOCKRUN_SYSPLL_PSRAM_CLK_DEF</name>
+        <initializer>1</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/clock_config.h" line="42" column="10" bodyfile="arcs-base/hal/chip/arcs/include/clock_config.h" bodystart="42" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="clock__config_8h_1ada9811d5dae760979c931b5ec04ec13a" prot="public" static="no">
+        <name>BOARD_BOOTCLOCKRUN_SYSPLL_PSRAM_CLK</name>
+        <initializer>240000000UL</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/clock_config.h" line="43" column="9" bodyfile="arcs-base/hal/chip/arcs/include/clock_config.h" bodystart="43" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="clock__config_8h_1a1f55e18c5a5053ef9beed7c8057e8578" prot="public" static="no">
+        <name>BOARD_BOOTCLOCKRUN_SYSPLL_PSRAM_CFG_PARA</name>
+        <initializer><ref refid="ClockManager_8h_1acc59a3b08c6495ff74317729b5799d38" kindref="member">CRM_IpPsram_240MHz</ref></initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/clock_config.h" line="44" column="9" bodyfile="arcs-base/hal/chip/arcs/include/clock_config.h" bodystart="44" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="clock__config_8h_1a181c91debc14698e2b96d4bf6b57ede7" prot="public" static="no">
+        <name>BOARD_BOOTCLOCKRUN_SYSPLL_PSRAM_CLK_MAX</name>
+        <initializer>240000000UL</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/clock_config.h" line="45" column="9" bodyfile="arcs-base/hal/chip/arcs/include/clock_config.h" bodystart="45" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="clock__config_8h_1a93dd50bb7dfeee3d4b938b7e23463dfc" prot="public" static="no">
+        <name>BOARD_BOOTCLOCKRUN_SYSPLL_PSRAM_CLK_MIN</name>
+        <initializer>100000000UL</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/clock_config.h" line="46" column="9" bodyfile="arcs-base/hal/chip/arcs/include/clock_config.h" bodystart="46" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="clock__config_8h_1a400cd197462c44c3d687ab35c57c077b" prot="public" static="no">
+        <name>BOARD_BOOTCLOCKRUN_SYSPLL_PERI_CLK_DEF</name>
+        <initializer>1</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/clock_config.h" line="50" column="10" bodyfile="arcs-base/hal/chip/arcs/include/clock_config.h" bodystart="50" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="clock__config_8h_1ad38ce276f05f23e6ef0ff7dc646e3f78" prot="public" static="no">
+        <name>BOARD_BOOTCLOCKRUN_SYSPLL_PERI_CLK</name>
+        <initializer>100000000UL</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/clock_config.h" line="51" column="9" bodyfile="arcs-base/hal/chip/arcs/include/clock_config.h" bodystart="51" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="clock__config_8h_1a9f85c09ce3492685feef9138804d8a2f" prot="public" static="no">
+        <name>BOARD_BOOTCLOCKRUN_SYSPLL_PERI_CFG_PARA</name>
+        <initializer><ref refid="ClockManager_8h_1a5b264d81bccfc89743475ecc3bd1ec65" kindref="member">CRM_IpPeri_100MHz</ref></initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/clock_config.h" line="52" column="9" bodyfile="arcs-base/hal/chip/arcs/include/clock_config.h" bodystart="52" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="clock__config_8h_1a8784cc0e31d820a3f3e1d09a92f90ec7" prot="public" static="no">
+        <name>BOARD_BOOTCLOCKRUN_SYSPLL_FLASH_CLK_DEF</name>
+        <initializer>1</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/clock_config.h" line="54" column="9" bodyfile="arcs-base/hal/chip/arcs/include/clock_config.h" bodystart="54" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="clock__config_8h_1a8c39184e955f83a02391232cd6bdd84c" prot="public" static="no">
+        <name>BOARD_BOOTCLOCKRUN_SYSPLL_FLASH_CLK</name>
+        <initializer>200000000UL</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/clock_config.h" line="55" column="9" bodyfile="arcs-base/hal/chip/arcs/include/clock_config.h" bodystart="55" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="clock__config_8h_1a5353c8ac16eb3fb4a1b30243a05f1724" prot="public" static="no">
+        <name>BOARD_BOOTCLOCKRUN_SYSPLL_FLASH_CFG_PARA</name>
+        <initializer><ref refid="ClockManager_8h_1a3196130cbf17141282116b83f5e45782" kindref="member">CRM_IpFlash_200MHz</ref></initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/clock_config.h" line="56" column="9" bodyfile="arcs-base/hal/chip/arcs/include/clock_config.h" bodystart="56" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="clock__config_8h_1ae11d4b71120423b61c8f2a6a0d5e980d" prot="public" static="no">
+        <name>BOARD_BOOTCLOCKRUN_SYSPLL_FLASH_CLK_MAX</name>
+        <initializer>200000000UL</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/clock_config.h" line="57" column="9" bodyfile="arcs-base/hal/chip/arcs/include/clock_config.h" bodystart="57" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="clock__config_8h_1a5b9d7ce936f1867b6cfd39b2eb799da4" prot="public" static="no">
+        <name>BOARD_BOOTCLOCKRUN_SYSPLL_FLASH_CLK_MIN</name>
+        <initializer>50000000UL</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/clock_config.h" line="58" column="9" bodyfile="arcs-base/hal/chip/arcs/include/clock_config.h" bodystart="58" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="clock__config_8h_1a5f6368b93945623f47d05ab25b62fd8d" prot="public" static="no">
+        <name>BOARD_BOOTCLOCKRUN_CMN_PERI_PCLK_CLK_DEF</name>
+        <initializer>1</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/clock_config.h" line="65" column="9" bodyfile="arcs-base/hal/chip/arcs/include/clock_config.h" bodystart="65" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="clock__config_8h_1a4daf6ade60cfb022bdf1f078777ac033" prot="public" static="no">
+        <name>BOARD_BOOTCLOCKRUN_CMN_PERI_PCLK_CLK_N_MAX</name>
+        <initializer>15</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/clock_config.h" line="66" column="9" bodyfile="arcs-base/hal/chip/arcs/include/clock_config.h" bodystart="66" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="clock__config_8h_1af7f4305c094951264c213880fb5d85fe" prot="public" static="no">
+        <name>BOARD_BOOTCLOCKRUN_CMN_PERI_PCLK_CLK_N</name>
+        <initializer>1</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/clock_config.h" line="67" column="9" bodyfile="arcs-base/hal/chip/arcs/include/clock_config.h" bodystart="67" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="clock__config_8h_1a25f447e60e1ae6235ee413d790e6617c" prot="public" static="no">
+        <name>BOARD_BOOTCLOCKRUN_CMN_PERI_PCLK_CLK_M_MAX</name>
+        <initializer>31</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/clock_config.h" line="71" column="10" bodyfile="arcs-base/hal/chip/arcs/include/clock_config.h" bodystart="71" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="clock__config_8h_1a8a7edc32a1fa72684b3249ccbacbfcec" prot="public" static="no">
+        <name>BOARD_BOOTCLOCKRUN_CMN_PERI_PCLK_CLK_M</name>
+        <initializer>3</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/clock_config.h" line="72" column="9" bodyfile="arcs-base/hal/chip/arcs/include/clock_config.h" bodystart="72" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="clock__config_8h_1af8b08dba7320e26b2a923091cfc314f2" prot="public" static="no">
+        <name>BOARD_BOOTCLOCKRUN_AON_CFG_PCLK_CLK_DEF</name>
+        <initializer>1</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/clock_config.h" line="78" column="9" bodyfile="arcs-base/hal/chip/arcs/include/clock_config.h" bodystart="78" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="clock__config_8h_1a6bf3ce167be53cd7b8d2577c7a70aae0" prot="public" static="no">
+        <name>BOARD_BOOTCLOCKRUN_AON_CFG_PCLK_CLK_N_MAX</name>
+        <initializer>31</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/clock_config.h" line="79" column="9" bodyfile="arcs-base/hal/chip/arcs/include/clock_config.h" bodystart="79" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="clock__config_8h_1a820520dbcac450013e1fc6c5d6cc168b" prot="public" static="no">
+        <name>BOARD_BOOTCLOCKRUN_AON_CFG_PCLK_CLK_N</name>
+        <initializer>1</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/clock_config.h" line="80" column="9" bodyfile="arcs-base/hal/chip/arcs/include/clock_config.h" bodystart="80" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="clock__config_8h_1ab7928cdb3769a5a80d431da2cb3f9cbd" prot="public" static="no">
+        <name>BOARD_BOOTCLOCKRUN_AON_CFG_PCLK_CLK_M_MAX</name>
+        <initializer>63</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/clock_config.h" line="84" column="10" bodyfile="arcs-base/hal/chip/arcs/include/clock_config.h" bodystart="84" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="clock__config_8h_1af663f4465f2a72f0961b6400695d8ade" prot="public" static="no">
+        <name>BOARD_BOOTCLOCKRUN_AON_CFG_PCLK_CLK_M</name>
+        <initializer>6</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/clock_config.h" line="85" column="9" bodyfile="arcs-base/hal/chip/arcs/include/clock_config.h" bodystart="85" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="clock__config_8h_1ac5ceb06c769a74c10d870b0875a370f8" prot="public" static="no">
+        <name>BOARD_BOOTCLOCKRUN_AP_PERI_PCLK_CLK_DEF</name>
+        <initializer>1</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/clock_config.h" line="91" column="9" bodyfile="arcs-base/hal/chip/arcs/include/clock_config.h" bodystart="91" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="clock__config_8h_1ac144f3fc3fd6ea3eb9da22c72474291d" prot="public" static="no">
+        <name>BOARD_BOOTCLOCKRUN_AP_PERI_PCLK_CLK_N_MAX</name>
+        <initializer>15</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/clock_config.h" line="92" column="9" bodyfile="arcs-base/hal/chip/arcs/include/clock_config.h" bodystart="92" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="clock__config_8h_1a2bc3bfdfd7850e913d11845b31dcafbc" prot="public" static="no">
+        <name>BOARD_BOOTCLOCKRUN_AP_PERI_PCLK_CLK_N</name>
+        <initializer>1</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/clock_config.h" line="93" column="9" bodyfile="arcs-base/hal/chip/arcs/include/clock_config.h" bodystart="93" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="clock__config_8h_1a8480f0af717f71f8cf7eeb1bfdf3cb39" prot="public" static="no">
+        <name>BOARD_BOOTCLOCKRUN_AP_PERI_PCLK_CLK_M_MAX</name>
+        <initializer>31</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/clock_config.h" line="97" column="10" bodyfile="arcs-base/hal/chip/arcs/include/clock_config.h" bodystart="97" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="clock__config_8h_1a9d1372eed61a361030082b8183e87234" prot="public" static="no">
+        <name>BOARD_BOOTCLOCKRUN_AP_PERI_PCLK_CLK_M</name>
+        <initializer>3</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/clock_config.h" line="98" column="9" bodyfile="arcs-base/hal/chip/arcs/include/clock_config.h" bodystart="98" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="clock__config_8h_1afb011446555127e682a9567fb7448bb2" prot="public" static="no">
+        <name>BOARD_BOOTCLOCKRUN_HCLK_CLK_DEF</name>
+        <initializer>1</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/clock_config.h" line="104" column="9" bodyfile="arcs-base/hal/chip/arcs/include/clock_config.h" bodystart="104" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="clock__config_8h_1ab4f413f49a4232d952be3c7d45913bf7" prot="public" static="no">
+        <name>BOARD_BOOTCLOCKRUN_HCLK_CLK_SRC</name>
+        <initializer><ref refid="ClockManager_8h_1ac50f5bbf217b794a3971754d593e5cfa" kindref="member">CRM_IpSrcCoreClk</ref></initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/clock_config.h" line="105" column="9" bodyfile="arcs-base/hal/chip/arcs/include/clock_config.h" bodystart="105" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="clock__config_8h_1af8faaf6a63fd31720ba3f245652b7913" prot="public" static="no">
+        <name>BOARD_BOOTCLOCKRUN_HCLK_CLK_N_MAX</name>
+        <initializer>15</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/clock_config.h" line="106" column="9" bodyfile="arcs-base/hal/chip/arcs/include/clock_config.h" bodystart="106" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="clock__config_8h_1a59a98a7d6bc6ebf92fcbcfe2a0199f57" prot="public" static="no">
+        <name>BOARD_BOOTCLOCKRUN_HCLK_CLK_N</name>
+        <initializer>1</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/clock_config.h" line="107" column="9" bodyfile="arcs-base/hal/chip/arcs/include/clock_config.h" bodystart="107" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="clock__config_8h_1ae5c2f5793f1f196da40caeb7c704eb96" prot="public" static="no">
+        <name>BOARD_BOOTCLOCKRUN_HCLK_CLK_M_MAX</name>
+        <initializer>31</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/clock_config.h" line="111" column="10" bodyfile="arcs-base/hal/chip/arcs/include/clock_config.h" bodystart="111" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="clock__config_8h_1ad20e3a14d88c089df4f9d4d87603209f" prot="public" static="no">
+        <name>BOARD_BOOTCLOCKRUN_HCLK_CLK_M</name>
+        <initializer>1</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/clock_config.h" line="112" column="9" bodyfile="arcs-base/hal/chip/arcs/include/clock_config.h" bodystart="112" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="clock__config_8h_1a598d6a6dc48fa272b4da22a98dfaf81c" prot="public" static="no">
+        <name>BOARD_BOOTCLOCKRUN_CPU_CLK_DEF</name>
+        <initializer>1</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/clock_config.h" line="118" column="9" bodyfile="arcs-base/hal/chip/arcs/include/clock_config.h" bodystart="118" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="clock__config_8h_1a8294fe8b2ee6c18619feccf34d98bb9e" prot="public" static="no">
+        <name>BOARD_BOOTCLOCKRUN_PSRAM_CLK_DEF</name>
+        <initializer>1</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/clock_config.h" line="124" column="9" bodyfile="arcs-base/hal/chip/arcs/include/clock_config.h" bodystart="124" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="clock__config_8h_1a552777b5cea355e6a1fb45fd1d7c505c" prot="public" static="no">
+        <name>BOARD_BOOTCLOCKRUN_PSRAM_CLK_SRC</name>
+        <initializer><ref refid="ClockManager_8h_1a28669d893ad28d1cbbcc42c8bb95cbc4" kindref="member">CRM_IpSrcPsramClk</ref></initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/clock_config.h" line="125" column="9" bodyfile="arcs-base/hal/chip/arcs/include/clock_config.h" bodystart="125" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="clock__config_8h_1a77634f22e8e5522dab7165c1a5e13a59" prot="public" static="no">
+        <name>BOARD_BOOTCLOCKRUN_PSRAM_CLK_M_MAX</name>
+        <initializer>31</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/clock_config.h" line="126" column="9" bodyfile="arcs-base/hal/chip/arcs/include/clock_config.h" bodystart="126" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="clock__config_8h_1a519c5fe666567b59dc4d00532f984177" prot="public" static="no">
+        <name>BOARD_BOOTCLOCKRUN_PSRAM_CLK_M</name>
+        <initializer>1</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/clock_config.h" line="127" column="9" bodyfile="arcs-base/hal/chip/arcs/include/clock_config.h" bodystart="127" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="clock__config_8h_1ac52cb4552df92dc8fb71fdf495bde44b" prot="public" static="no">
+        <name>BOARD_BOOTCLOCKRUN_FLASH_CLK_DEF</name>
+        <initializer>1</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/clock_config.h" line="132" column="9" bodyfile="arcs-base/hal/chip/arcs/include/clock_config.h" bodystart="132" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="clock__config_8h_1af9dc332e825e68b7811e5e43908d4c67" prot="public" static="no">
+        <name>BOARD_BOOTCLOCKRUN_FLASH_CLK_SRC</name>
+        <initializer><ref refid="ClockManager_8h_1a6b31adab8d8265745dbd94aace0eb79a" kindref="member">CRM_IpSrcFlashClk</ref></initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/clock_config.h" line="133" column="9" bodyfile="arcs-base/hal/chip/arcs/include/clock_config.h" bodystart="133" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="clock__config_8h_1a7ada76fe3d4d6c56060fdd61d977fd70" prot="public" static="no">
+        <name>BOARD_BOOTCLOCKRUN_FLASH_CLK_M_MAX</name>
+        <initializer>31</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/clock_config.h" line="134" column="9" bodyfile="arcs-base/hal/chip/arcs/include/clock_config.h" bodystart="134" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="clock__config_8h_1adc410b66ff23d13ce783fa439df1e99f" prot="public" static="no">
+        <name>BOARD_BOOTCLOCKRUN_FLASH_CLK_M</name>
+        <initializer>2</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/clock_config.h" line="135" column="9" bodyfile="arcs-base/hal/chip/arcs/include/clock_config.h" bodystart="135" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="clock__config_8h_1a6924b37bcb624a33d8109883b9bd5de6" prot="public" static="no">
+        <name>BOARD_BOOTCLOCKRUN_MTIME_CLK_DEF</name>
+        <initializer>1</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/clock_config.h" line="140" column="9" bodyfile="arcs-base/hal/chip/arcs/include/clock_config.h" bodystart="140" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="clock__config_8h_1a25ee460a24caa023c286512b2384c3d3" prot="public" static="no">
+        <name>BOARD_BOOTCLOCKRUN_MTIME_CLK_SRC</name>
+        <initializer><ref refid="ClockManager_8h_1aa8b559da2063e7c27a58edc738c04f6a" kindref="member">CRM_IpSrcXtalClk</ref></initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/clock_config.h" line="141" column="9" bodyfile="arcs-base/hal/chip/arcs/include/clock_config.h" bodystart="141" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="clock__config_8h_1acc598fd925d9af01c098b6755a84f7cb" prot="public" static="no">
+        <name>BOARD_BOOTCLOCKRUN_MTIME_CLK_M_MAX</name>
+        <initializer>63</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/clock_config.h" line="142" column="9" bodyfile="arcs-base/hal/chip/arcs/include/clock_config.h" bodystart="142" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="clock__config_8h_1a4e08dc08853597f4637a7eda8f77b847" prot="public" static="no">
+        <name>BOARD_BOOTCLOCKRUN_MTIME_CLK_M</name>
+        <initializer>24</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/clock_config.h" line="143" column="9" bodyfile="arcs-base/hal/chip/arcs/include/clock_config.h" bodystart="143" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="clock__config_8h_1a76b153b34edf3b9771957d07ae840c6b" prot="public" static="no">
+        <name>BOARD_BOOTCLOCKRUN_SPI0_CLK_DEF</name>
+        <initializer>1</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/clock_config.h" line="148" column="9" bodyfile="arcs-base/hal/chip/arcs/include/clock_config.h" bodystart="148" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="clock__config_8h_1aa1a5c1fb35d71ef9313243130fa47ccc" prot="public" static="no">
+        <name>BOARD_BOOTCLOCKRUN_SPI0_CLK_SRC</name>
+        <initializer><ref refid="ClockManager_8h_1aa8b559da2063e7c27a58edc738c04f6a" kindref="member">CRM_IpSrcXtalClk</ref></initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/clock_config.h" line="149" column="9" bodyfile="arcs-base/hal/chip/arcs/include/clock_config.h" bodystart="149" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="clock__config_8h_1a4b02a74a547947375738d0efa8d89b18" prot="public" static="no">
+        <name>BOARD_BOOTCLOCKRUN_SPI0_CLK_N_MAX</name>
+        <initializer>7</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/clock_config.h" line="150" column="9" bodyfile="arcs-base/hal/chip/arcs/include/clock_config.h" bodystart="150" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="clock__config_8h_1afc43a1bc65bcbd74ac524939979c2742" prot="public" static="no">
+        <name>BOARD_BOOTCLOCKRUN_SPI0_CLK_N</name>
+        <initializer>1</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/clock_config.h" line="151" column="9" bodyfile="arcs-base/hal/chip/arcs/include/clock_config.h" bodystart="151" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="clock__config_8h_1a646dbbd093cd661b243adea71ba0db73" prot="public" static="no">
+        <name>BOARD_BOOTCLOCKRUN_SPI0_CLK_M_MAX</name>
+        <initializer>15</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/clock_config.h" line="155" column="10" bodyfile="arcs-base/hal/chip/arcs/include/clock_config.h" bodystart="155" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="clock__config_8h_1a1ae3eb0418b6232ac785424fbb78681f" prot="public" static="no">
+        <name>BOARD_BOOTCLOCKRUN_SPI0_CLK_M</name>
+        <initializer>1</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/clock_config.h" line="156" column="9" bodyfile="arcs-base/hal/chip/arcs/include/clock_config.h" bodystart="156" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="clock__config_8h_1ad840d3c8f8021403052c2b57301e5a9d" prot="public" static="no">
+        <name>BOARD_BOOTCLOCKRUN_UART0_CLK_DEF</name>
+        <initializer>1</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/clock_config.h" line="161" column="9" bodyfile="arcs-base/hal/chip/arcs/include/clock_config.h" bodystart="161" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="clock__config_8h_1abde24ffd269759f84984c6f61a494450" prot="public" static="no">
+        <name>BOARD_BOOTCLOCKRUN_UART0_CLK_SRC</name>
+        <initializer><ref refid="ClockManager_8h_1aa8b559da2063e7c27a58edc738c04f6a" kindref="member">CRM_IpSrcXtalClk</ref></initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/clock_config.h" line="162" column="9" bodyfile="arcs-base/hal/chip/arcs/include/clock_config.h" bodystart="162" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="clock__config_8h_1a5ecb6f0b7bd159309ebb45e637f015d9" prot="public" static="no">
+        <name>BOARD_BOOTCLOCKRUN_UART0_CLK_N_MAX</name>
+        <initializer>511</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/clock_config.h" line="163" column="9" bodyfile="arcs-base/hal/chip/arcs/include/clock_config.h" bodystart="163" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="clock__config_8h_1a12c351bb33551d7b4559fbce1ddc87a6" prot="public" static="no">
+        <name>BOARD_BOOTCLOCKRUN_UART0_CLK_N</name>
+        <initializer>1</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/clock_config.h" line="164" column="9" bodyfile="arcs-base/hal/chip/arcs/include/clock_config.h" bodystart="164" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="clock__config_8h_1a08640c408b65d5ec0d81daf4e54d629e" prot="public" static="no">
+        <name>BOARD_BOOTCLOCKRUN_UART0_CLK_M_MAX</name>
+        <initializer>1023</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/clock_config.h" line="168" column="10" bodyfile="arcs-base/hal/chip/arcs/include/clock_config.h" bodystart="168" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="clock__config_8h_1a28a5719961f15b008093b78cbe7f3956" prot="public" static="no">
+        <name>BOARD_BOOTCLOCKRUN_UART0_CLK_M</name>
+        <initializer>1</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/clock_config.h" line="169" column="9" bodyfile="arcs-base/hal/chip/arcs/include/clock_config.h" bodystart="169" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="clock__config_8h_1a52be729846a978524df8895b714c08cd" prot="public" static="no">
+        <name>BOARD_BOOTCLOCKRUN_SPI1_CLK_DEF</name>
+        <initializer>1</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/clock_config.h" line="174" column="9" bodyfile="arcs-base/hal/chip/arcs/include/clock_config.h" bodystart="174" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="clock__config_8h_1ad5ff234fdc54ba999204b319e294c2a3" prot="public" static="no">
+        <name>BOARD_BOOTCLOCKRUN_SPI1_CLK_SRC</name>
+        <initializer><ref refid="ClockManager_8h_1aa8b559da2063e7c27a58edc738c04f6a" kindref="member">CRM_IpSrcXtalClk</ref></initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/clock_config.h" line="175" column="9" bodyfile="arcs-base/hal/chip/arcs/include/clock_config.h" bodystart="175" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="clock__config_8h_1ae95863133952796aa246184a1ac2b006" prot="public" static="no">
+        <name>BOARD_BOOTCLOCKRUN_SPI1_CLK_N_MAX</name>
+        <initializer>7</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/clock_config.h" line="176" column="9" bodyfile="arcs-base/hal/chip/arcs/include/clock_config.h" bodystart="176" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="clock__config_8h_1a119da0030ab968b341b531508ab2115b" prot="public" static="no">
+        <name>BOARD_BOOTCLOCKRUN_SPI1_CLK_N</name>
+        <initializer>1</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/clock_config.h" line="177" column="9" bodyfile="arcs-base/hal/chip/arcs/include/clock_config.h" bodystart="177" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="clock__config_8h_1aa6f1eb4b4d7aff70a3eb8143c364bafc" prot="public" static="no">
+        <name>BOARD_BOOTCLOCKRUN_SPI1_CLK_M_MAX</name>
+        <initializer>15</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/clock_config.h" line="181" column="10" bodyfile="arcs-base/hal/chip/arcs/include/clock_config.h" bodystart="181" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="clock__config_8h_1a27f854a8d3fb2d72837cfd7e0ded92df" prot="public" static="no">
+        <name>BOARD_BOOTCLOCKRUN_SPI1_CLK_M</name>
+        <initializer>1</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/clock_config.h" line="182" column="9" bodyfile="arcs-base/hal/chip/arcs/include/clock_config.h" bodystart="182" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="clock__config_8h_1a61f560bffd704852a715ff8dc9b33829" prot="public" static="no">
+        <name>BOARD_BOOTCLOCKRUN_UART1_CLK_DEF</name>
+        <initializer>1</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/clock_config.h" line="187" column="9" bodyfile="arcs-base/hal/chip/arcs/include/clock_config.h" bodystart="187" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="clock__config_8h_1a8f3e52cc6792f97706be354cc3f131cc" prot="public" static="no">
+        <name>BOARD_BOOTCLOCKRUN_UART1_CLK_SRC</name>
+        <initializer><ref refid="ClockManager_8h_1aa8b559da2063e7c27a58edc738c04f6a" kindref="member">CRM_IpSrcXtalClk</ref></initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/clock_config.h" line="188" column="9" bodyfile="arcs-base/hal/chip/arcs/include/clock_config.h" bodystart="188" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="clock__config_8h_1a019b34999c13205449444e139d5533e3" prot="public" static="no">
+        <name>BOARD_BOOTCLOCKRUN_UART1_CLK_N_MAX</name>
+        <initializer>511</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/clock_config.h" line="189" column="9" bodyfile="arcs-base/hal/chip/arcs/include/clock_config.h" bodystart="189" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="clock__config_8h_1ae837e18a8cd5241bc6c264f64cf28c0b" prot="public" static="no">
+        <name>BOARD_BOOTCLOCKRUN_UART1_CLK_N</name>
+        <initializer>1</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/clock_config.h" line="190" column="9" bodyfile="arcs-base/hal/chip/arcs/include/clock_config.h" bodystart="190" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="clock__config_8h_1a9105ac7b04349a8ff65dd5bb3bb3d019" prot="public" static="no">
+        <name>BOARD_BOOTCLOCKRUN_UART1_CLK_M_MAX</name>
+        <initializer>1023</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/clock_config.h" line="194" column="10" bodyfile="arcs-base/hal/chip/arcs/include/clock_config.h" bodystart="194" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="clock__config_8h_1aa0e1032a2be30996cd5395827eba6635" prot="public" static="no">
+        <name>BOARD_BOOTCLOCKRUN_UART1_CLK_M</name>
+        <initializer>1</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/clock_config.h" line="195" column="9" bodyfile="arcs-base/hal/chip/arcs/include/clock_config.h" bodystart="195" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="clock__config_8h_1af827e576204c63c6a7c41ead23c9eaf1" prot="public" static="no">
+        <name>BOARD_BOOTCLOCKRUN_SPI2_CLK_DEF</name>
+        <initializer>1</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/clock_config.h" line="200" column="9" bodyfile="arcs-base/hal/chip/arcs/include/clock_config.h" bodystart="200" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="clock__config_8h_1ab246d4d5f438393da262a4c08eb7b670" prot="public" static="no">
+        <name>BOARD_BOOTCLOCKRUN_SPI2_CLK_SRC</name>
+        <initializer><ref refid="ClockManager_8h_1aa8b559da2063e7c27a58edc738c04f6a" kindref="member">CRM_IpSrcXtalClk</ref></initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/clock_config.h" line="201" column="9" bodyfile="arcs-base/hal/chip/arcs/include/clock_config.h" bodystart="201" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="clock__config_8h_1ae5ab30183d5ce47f017694d72f5940d7" prot="public" static="no">
+        <name>BOARD_BOOTCLOCKRUN_SPI2_CLK_N_MAX</name>
+        <initializer>7</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/clock_config.h" line="202" column="9" bodyfile="arcs-base/hal/chip/arcs/include/clock_config.h" bodystart="202" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="clock__config_8h_1ac25d808cf49f801a81cbb53ff8b6564d" prot="public" static="no">
+        <name>BOARD_BOOTCLOCKRUN_SPI2_CLK_N</name>
+        <initializer>1</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/clock_config.h" line="203" column="9" bodyfile="arcs-base/hal/chip/arcs/include/clock_config.h" bodystart="203" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="clock__config_8h_1a0e8d72f8ab4c45f068c0c37b591ad406" prot="public" static="no">
+        <name>BOARD_BOOTCLOCKRUN_SPI2_CLK_M_MAX</name>
+        <initializer>15</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/clock_config.h" line="207" column="10" bodyfile="arcs-base/hal/chip/arcs/include/clock_config.h" bodystart="207" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="clock__config_8h_1ae1b8913108d95f9794b90009ff9bcbc4" prot="public" static="no">
+        <name>BOARD_BOOTCLOCKRUN_SPI2_CLK_M</name>
+        <initializer>1</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/clock_config.h" line="208" column="9" bodyfile="arcs-base/hal/chip/arcs/include/clock_config.h" bodystart="208" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="clock__config_8h_1a37020eba3232ce58aba6d402c8a72748" prot="public" static="no">
+        <name>BOARD_BOOTCLOCKRUN_UART2_CLK_DEF</name>
+        <initializer>1</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/clock_config.h" line="213" column="9" bodyfile="arcs-base/hal/chip/arcs/include/clock_config.h" bodystart="213" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="clock__config_8h_1a96665d6e21023a3fe2fd154403a32e45" prot="public" static="no">
+        <name>BOARD_BOOTCLOCKRUN_UART2_CLK_SRC</name>
+        <initializer><ref refid="ClockManager_8h_1aa8b559da2063e7c27a58edc738c04f6a" kindref="member">CRM_IpSrcXtalClk</ref></initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/clock_config.h" line="214" column="9" bodyfile="arcs-base/hal/chip/arcs/include/clock_config.h" bodystart="214" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="clock__config_8h_1a9afe687e68862736d3942bc39128b689" prot="public" static="no">
+        <name>BOARD_BOOTCLOCKRUN_UART2_CLK_N_MAX</name>
+        <initializer>511</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/clock_config.h" line="215" column="9" bodyfile="arcs-base/hal/chip/arcs/include/clock_config.h" bodystart="215" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="clock__config_8h_1a8b49f12c427ca63b83147e63244bec57" prot="public" static="no">
+        <name>BOARD_BOOTCLOCKRUN_UART2_CLK_N</name>
+        <initializer>1</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/clock_config.h" line="216" column="9" bodyfile="arcs-base/hal/chip/arcs/include/clock_config.h" bodystart="216" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="clock__config_8h_1af02224eabc7286793c915e7b8a1d66f6" prot="public" static="no">
+        <name>BOARD_BOOTCLOCKRUN_UART2_CLK_M_MAX</name>
+        <initializer>1023</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/clock_config.h" line="220" column="10" bodyfile="arcs-base/hal/chip/arcs/include/clock_config.h" bodystart="220" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="clock__config_8h_1a2aefd5b91103fadd51b2e36d696fecc4" prot="public" static="no">
+        <name>BOARD_BOOTCLOCKRUN_UART2_CLK_M</name>
+        <initializer>1</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/clock_config.h" line="221" column="9" bodyfile="arcs-base/hal/chip/arcs/include/clock_config.h" bodystart="221" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="clock__config_8h_1a40dba200ca952f40252a227b4cc91f49" prot="public" static="no">
+        <name>BOARD_BOOTCLOCKRUN_GPT_T0_CLK_DEF</name>
+        <initializer>1</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/clock_config.h" line="226" column="9" bodyfile="arcs-base/hal/chip/arcs/include/clock_config.h" bodystart="226" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="clock__config_8h_1a2b2be4e4904fa124d0586f39299f1bb8" prot="public" static="no">
+        <name>BOARD_BOOTCLOCKRUN_GPT_T0_CLK_SRC</name>
+        <initializer><ref refid="ClockManager_8h_1aa8b559da2063e7c27a58edc738c04f6a" kindref="member">CRM_IpSrcXtalClk</ref></initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/clock_config.h" line="227" column="9" bodyfile="arcs-base/hal/chip/arcs/include/clock_config.h" bodystart="227" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="clock__config_8h_1a0a0fbb53ad0e2ad1dbf8b9d8f36f1908" prot="public" static="no">
+        <name>BOARD_BOOTCLOCKRUN_GPT_T0_CLK_M_MAX</name>
+        <initializer>15</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/clock_config.h" line="228" column="9" bodyfile="arcs-base/hal/chip/arcs/include/clock_config.h" bodystart="228" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="clock__config_8h_1a5c4800b02b77cb6a4f0b3afcc1f4829e" prot="public" static="no">
+        <name>BOARD_BOOTCLOCKRUN_GPT_T0_CLK_M</name>
+        <initializer>1</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/clock_config.h" line="229" column="9" bodyfile="arcs-base/hal/chip/arcs/include/clock_config.h" bodystart="229" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="clock__config_8h_1a65de1655edc932e9c9c2bf69f7a9a685" prot="public" static="no">
+        <name>BOARD_BOOTCLOCKRUN_GPT_S_CLK_DEF</name>
+        <initializer>1</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/clock_config.h" line="234" column="9" bodyfile="arcs-base/hal/chip/arcs/include/clock_config.h" bodystart="234" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="clock__config_8h_1a315c619a1b7b511f06002d31a30aa3d3" prot="public" static="no">
+        <name>BOARD_BOOTCLOCKRUN_GPT_S_CLK_SRC</name>
+        <initializer><ref refid="ClockManager_8h_1aa8b559da2063e7c27a58edc738c04f6a" kindref="member">CRM_IpSrcXtalClk</ref></initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/clock_config.h" line="235" column="9" bodyfile="arcs-base/hal/chip/arcs/include/clock_config.h" bodystart="235" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="clock__config_8h_1abb9c374f40fdc4dcf460e4b42583dce2" prot="public" static="no">
+        <name>BOARD_BOOTCLOCKRUN_GPT_S_CLK_M_MAX</name>
+        <initializer>15</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/clock_config.h" line="236" column="9" bodyfile="arcs-base/hal/chip/arcs/include/clock_config.h" bodystart="236" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="clock__config_8h_1ab65d15705dd874aa6e27902503783c45" prot="public" static="no">
+        <name>BOARD_BOOTCLOCKRUN_GPT_S_CLK_M</name>
+        <initializer>1</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/clock_config.h" line="237" column="9" bodyfile="arcs-base/hal/chip/arcs/include/clock_config.h" bodystart="237" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="clock__config_8h_1ac07205802a5f95e47ac368b786ea06e6" prot="public" static="no">
+        <name>BOARD_BOOTCLOCKRUN_GPADC_CLK_DEF</name>
+        <initializer>1</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/clock_config.h" line="242" column="9" bodyfile="arcs-base/hal/chip/arcs/include/clock_config.h" bodystart="242" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="clock__config_8h_1aba8ad071c9363b0652488ac774e20c5c" prot="public" static="no">
+        <name>BOARD_BOOTCLOCKRUN_GPADC_CLK_SRC</name>
+        <initializer><ref refid="ClockManager_8h_1aa8b559da2063e7c27a58edc738c04f6a" kindref="member">CRM_IpSrcXtalClk</ref></initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/clock_config.h" line="243" column="9" bodyfile="arcs-base/hal/chip/arcs/include/clock_config.h" bodystart="243" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="clock__config_8h_1a6bdb030c0450b8a7713435362ad9c587" prot="public" static="no">
+        <name>BOARD_BOOTCLOCKRUN_GPADC_CLK_M_MAX</name>
+        <initializer>1023</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/clock_config.h" line="244" column="9" bodyfile="arcs-base/hal/chip/arcs/include/clock_config.h" bodystart="244" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="clock__config_8h_1a8d9ba1ebb79b9e038e60d788623c4064" prot="public" static="no">
+        <name>BOARD_BOOTCLOCKRUN_GPADC_CLK_M</name>
+        <initializer>1</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/clock_config.h" line="245" column="9" bodyfile="arcs-base/hal/chip/arcs/include/clock_config.h" bodystart="245" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="clock__config_8h_1a63d2fdd88783b3b772819c1f8bc79e20" prot="public" static="no">
+        <name>BOARD_BOOTCLOCKRUN_IR_TX_CLK_DEF</name>
+        <initializer>1</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/clock_config.h" line="250" column="9" bodyfile="arcs-base/hal/chip/arcs/include/clock_config.h" bodystart="250" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="clock__config_8h_1af0a93e87fbf273069ef62431d039a9f7" prot="public" static="no">
+        <name>BOARD_BOOTCLOCKRUN_IR_TX_CLK_SRC</name>
+        <initializer><ref refid="ClockManager_8h_1aa8b559da2063e7c27a58edc738c04f6a" kindref="member">CRM_IpSrcXtalClk</ref></initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/clock_config.h" line="251" column="9" bodyfile="arcs-base/hal/chip/arcs/include/clock_config.h" bodystart="251" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="clock__config_8h_1a3b844340b35bd3a7fc4a7356d33b48b4" prot="public" static="no">
+        <name>BOARD_BOOTCLOCKRUN_IR_TX_CLK_M_MAX</name>
+        <initializer>63</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/clock_config.h" line="252" column="9" bodyfile="arcs-base/hal/chip/arcs/include/clock_config.h" bodystart="252" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="clock__config_8h_1a67feca6bfb2815b4080681c2682b1773" prot="public" static="no">
+        <name>BOARD_BOOTCLOCKRUN_IR_TX_CLK_M</name>
+        <initializer>1</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/clock_config.h" line="253" column="9" bodyfile="arcs-base/hal/chip/arcs/include/clock_config.h" bodystart="253" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="clock__config_8h_1afa2389101954bb500b6c2b7fc7c37fa8" prot="public" static="no">
+        <name>BOARD_BOOTCLOCKRUN_RGB_CLK_DEF</name>
+        <initializer>1</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/clock_config.h" line="258" column="9" bodyfile="arcs-base/hal/chip/arcs/include/clock_config.h" bodystart="258" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="clock__config_8h_1a3b8322b02a09444994d63799ea906b9d" prot="public" static="no">
+        <name>BOARD_BOOTCLOCKRUN_RGB_CLK_SRC</name>
+        <initializer><ref refid="ClockManager_8h_1aa8b559da2063e7c27a58edc738c04f6a" kindref="member">CRM_IpSrcXtalClk</ref></initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/clock_config.h" line="259" column="9" bodyfile="arcs-base/hal/chip/arcs/include/clock_config.h" bodystart="259" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="clock__config_8h_1a8ae797bbe665087119233136d70df14f" prot="public" static="no">
+        <name>BOARD_BOOTCLOCKRUN_RGB_CLK_M_MAX</name>
+        <initializer>7</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/clock_config.h" line="260" column="9" bodyfile="arcs-base/hal/chip/arcs/include/clock_config.h" bodystart="260" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="clock__config_8h_1ad0413d8d10ae416e4c4af69beda4a0f2" prot="public" static="no">
+        <name>BOARD_BOOTCLOCKRUN_RGB_CLK_M</name>
+        <initializer>1</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/clock_config.h" line="261" column="9" bodyfile="arcs-base/hal/chip/arcs/include/clock_config.h" bodystart="261" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="clock__config_8h_1abb59ac1ac73a4d1b4024d19832a4cdae" prot="public" static="no">
+        <name>BOARD_BOOTCLOCKRUN_SDIO_H_CLK_DEF</name>
+        <initializer>1</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/clock_config.h" line="266" column="9" bodyfile="arcs-base/hal/chip/arcs/include/clock_config.h" bodystart="266" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="clock__config_8h_1a5895f83dac67ee9f04bc2edcf8a967d4" prot="public" static="no">
+        <name>BOARD_BOOTCLOCKRUN_SDIO_H_CLK_SRC</name>
+        <initializer><ref refid="ClockManager_8h_1a6b31adab8d8265745dbd94aace0eb79a" kindref="member">CRM_IpSrcFlashClk</ref></initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/clock_config.h" line="267" column="9" bodyfile="arcs-base/hal/chip/arcs/include/clock_config.h" bodystart="267" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="clock__config_8h_1a7315ce8971afe13a8581a0811244ca5c" prot="public" static="no">
+        <name>BOARD_BOOTCLOCKRUN_SDIO_H_CLK_N_MAX</name>
+        <initializer>7</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/clock_config.h" line="268" column="9" bodyfile="arcs-base/hal/chip/arcs/include/clock_config.h" bodystart="268" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="clock__config_8h_1abfd2db28bb7d099bbd9a683b0d1b3b38" prot="public" static="no">
+        <name>BOARD_BOOTCLOCKRUN_SDIO_H_CLK_N</name>
+        <initializer>1</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/clock_config.h" line="269" column="9" bodyfile="arcs-base/hal/chip/arcs/include/clock_config.h" bodystart="269" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="clock__config_8h_1a6e2b12e3bd478023a820ea4767aa11fa" prot="public" static="no">
+        <name>BOARD_BOOTCLOCKRUN_SDIO_H_CLK_M_MAX</name>
+        <initializer>15</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/clock_config.h" line="273" column="10" bodyfile="arcs-base/hal/chip/arcs/include/clock_config.h" bodystart="273" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="clock__config_8h_1affd767d237006ff7b1e9ce7144e2dcac" prot="public" static="no">
+        <name>BOARD_BOOTCLOCKRUN_SDIO_H_CLK_M</name>
+        <initializer>1</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/clock_config.h" line="274" column="9" bodyfile="arcs-base/hal/chip/arcs/include/clock_config.h" bodystart="274" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="clock__config_8h_1a580dcc100bd3145bf2bdd7aa65a4b179" prot="public" static="no">
+        <name>BOARD_BOOTCLOCKRUN_QSPI0_CLK_DEF</name>
+        <initializer>1</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/clock_config.h" line="279" column="9" bodyfile="arcs-base/hal/chip/arcs/include/clock_config.h" bodystart="279" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="clock__config_8h_1a76c120349fe23954ecb4b1bd123f98ac" prot="public" static="no">
+        <name>BOARD_BOOTCLOCKRUN_QSPI0_CLK_SRC</name>
+        <initializer><ref refid="ClockManager_8h_1a6b31adab8d8265745dbd94aace0eb79a" kindref="member">CRM_IpSrcFlashClk</ref></initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/clock_config.h" line="280" column="9" bodyfile="arcs-base/hal/chip/arcs/include/clock_config.h" bodystart="280" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="clock__config_8h_1a8a1db18ce599780259fb3db15aea9a20" prot="public" static="no">
+        <name>BOARD_BOOTCLOCKRUN_QSPI0_CLK_N_MAX</name>
+        <initializer>7</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/clock_config.h" line="281" column="9" bodyfile="arcs-base/hal/chip/arcs/include/clock_config.h" bodystart="281" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="clock__config_8h_1afe1171e3115d57fb10b573bf1a540297" prot="public" static="no">
+        <name>BOARD_BOOTCLOCKRUN_QSPI0_CLK_N</name>
+        <initializer>1</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/clock_config.h" line="282" column="9" bodyfile="arcs-base/hal/chip/arcs/include/clock_config.h" bodystart="282" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="clock__config_8h_1aaa5be02dc82575cac5fc5aa4100f8e7c" prot="public" static="no">
+        <name>BOARD_BOOTCLOCKRUN_QSPI0_CLK_M_MAX</name>
+        <initializer>15</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/clock_config.h" line="286" column="10" bodyfile="arcs-base/hal/chip/arcs/include/clock_config.h" bodystart="286" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="clock__config_8h_1ac218e5998c883a145ed090e2f11e19bc" prot="public" static="no">
+        <name>BOARD_BOOTCLOCKRUN_QSPI0_CLK_M</name>
+        <initializer>2</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/clock_config.h" line="287" column="9" bodyfile="arcs-base/hal/chip/arcs/include/clock_config.h" bodystart="287" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="clock__config_8h_1acf24631ed5f21f90d145f30f15739403" prot="public" static="no">
+        <name>BOARD_BOOTCLOCKRUN_QSPI1_CLK_DEF</name>
+        <initializer>1</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/clock_config.h" line="292" column="9" bodyfile="arcs-base/hal/chip/arcs/include/clock_config.h" bodystart="292" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="clock__config_8h_1a6f72e2e0c377ac2c905054a70e67ce57" prot="public" static="no">
+        <name>BOARD_BOOTCLOCKRUN_QSPI1_CLK_SRC</name>
+        <initializer><ref refid="ClockManager_8h_1a6b31adab8d8265745dbd94aace0eb79a" kindref="member">CRM_IpSrcFlashClk</ref></initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/clock_config.h" line="293" column="9" bodyfile="arcs-base/hal/chip/arcs/include/clock_config.h" bodystart="293" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="clock__config_8h_1aaf3c7fb2be7d2b15584462319aba7e2f" prot="public" static="no">
+        <name>BOARD_BOOTCLOCKRUN_QSPI1_CLK_N_MAX</name>
+        <initializer>7</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/clock_config.h" line="294" column="9" bodyfile="arcs-base/hal/chip/arcs/include/clock_config.h" bodystart="294" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="clock__config_8h_1a62d615c6b563e60d5d880c4d19912dc5" prot="public" static="no">
+        <name>BOARD_BOOTCLOCKRUN_QSPI1_CLK_N</name>
+        <initializer>1</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/clock_config.h" line="295" column="9" bodyfile="arcs-base/hal/chip/arcs/include/clock_config.h" bodystart="295" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="clock__config_8h_1af955472a0d0b50218d2fa8b3c35452ec" prot="public" static="no">
+        <name>BOARD_BOOTCLOCKRUN_QSPI1_CLK_M_MAX</name>
+        <initializer>15</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/clock_config.h" line="299" column="10" bodyfile="arcs-base/hal/chip/arcs/include/clock_config.h" bodystart="299" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="clock__config_8h_1a509014c985cb8e1dbe4c95f57de12132" prot="public" static="no">
+        <name>BOARD_BOOTCLOCKRUN_QSPI1_CLK_M</name>
+        <initializer>2</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/clock_config.h" line="300" column="9" bodyfile="arcs-base/hal/chip/arcs/include/clock_config.h" bodystart="300" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="comment">/*</highlight></codeline>
+<codeline lineno="2"><highlight class="comment"><sp/>*<sp/>clock_config.h</highlight></codeline>
+<codeline lineno="3"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="4"><highlight class="comment"><sp/>*<sp/><sp/>Created<sp/>on:<sp/>Aug<sp/>20,<sp/>2022</highlight></codeline>
+<codeline lineno="5"><highlight class="comment"><sp/>*<sp/><sp/><sp/><sp/><sp/><sp/>Author:<sp/>EASON</highlight></codeline>
+<codeline lineno="6"><highlight class="comment"><sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="7"><highlight class="normal"></highlight></codeline>
+<codeline lineno="8"><highlight class="normal"></highlight><highlight class="preprocessor">#ifndef<sp/>INCLUDE_BSP_CLOCK_CONFIG_ARCS_H_</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="9"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>INCLUDE_BSP_CLOCK_CONFIG_ARCS_H_</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="10"><highlight class="normal"></highlight></codeline>
+<codeline lineno="11" refid="clock__config_8h_1afe32f89d5457a2cdc97a810fd44b3131" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>IC_BOARD_FPGA_FIX_FREQ<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>24000000</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="12" refid="clock__config_8h_1a8c78ffd50e0026b0a6b5a43b271e7263" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>IC_BOARD_XTAL_FREQ<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>24000000</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="13" refid="clock__config_8h_1a014387433620238d6046e0809a64e3c5" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>IC_BOARD_CMN32K_FREQ<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>32000</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="14"><highlight class="normal"></highlight></codeline>
+<codeline lineno="15" refid="clock__config_8h_1a474ecea789bc6dcb1ad66ebeb74a5d90" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BOARD_BOOTCLOCKRUN_VCO_CLK_DEF<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>1</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="16" refid="clock__config_8h_1a08eb7e8dd1f0d55ea9069bfd01067ab6" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BOARD_BOOTCLOCKRUN_VCO_CLK_N<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>50</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="17" refid="clock__config_8h_1a370bceeb5b63276a85f38278876211fc" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BOARD_BOOTCLOCKRUN_VCO_CLK_FRAC_N<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>0</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="18"><highlight class="normal"></highlight></codeline>
+<codeline lineno="19"><highlight class="normal"></highlight><highlight class="comment">//<sp/>PLL<sp/>CONFIGURE************************************************************************</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="20"><highlight class="normal"></highlight><highlight class="comment">//<sp/>VCO<sp/>Frequency</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="21" refid="clock__config_8h_1a36b861cfd0bc85808391e284faebd2cd" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BOARD_BOOTCLOCKRUN_SYSPLL_CLK_DEF<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>1</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="22" refid="clock__config_8h_1a0cb2b6834f9e15c86e44873e6cc2d6d2" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BOARD_BOOTCLOCKRUN_SYSPLL_CLK<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>1200000000UL</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="23" refid="clock__config_8h_1a457e32b7cd21b5a651bf7694e917e63a" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BOARD_BOOTCLOCKRUN_BBPLL_CLK_DEF<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>1</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="24" refid="clock__config_8h_1a2b3c206f91a4ab0beba7f0f396ba7598" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BOARD_BOOTCLOCKRUN_BBPLL_CLK<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>960000000UL</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="25"><highlight class="normal"></highlight><highlight class="comment">//<sp/>PLL<sp/>CONFIGURE************************************************************************END</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="26"><highlight class="normal"></highlight></codeline>
+<codeline lineno="27"><highlight class="normal"></highlight><highlight class="comment">//<sp/>SRC<sp/>CONFIGURE************************************************************************</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="28" refid="clock__config_8h_1a30b30547b8fe902539bdea139abdbea2" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BOARD_BOOTCLOCKRUN_BBPLL_CORE_CLK_DEF<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>0</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="29" refid="clock__config_8h_1a255a59b4a6429f34e1e7ddbbefef3a5d" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BOARD_BOOTCLOCKRUN_BBPLL_CORE_CLK<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>160000000UL</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="30" refid="clock__config_8h_1a4b8f9fe13e39bb5cbbec5c3d85c33386" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BOARD_BOOTCLOCKRUN_BBPLL_CORE_CFG_PARA<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>BBPLL_CRM_IpCore_160Mhz</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="31" refid="clock__config_8h_1a469c9fcd7add5a204984be4bd1407054" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BOARD_BOOTCLOCKRUN_BBPLL_CORE_CLK_MAX<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>960000000UL</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="32" refid="clock__config_8h_1afcf37a620c682ab877e489e991127c08" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BOARD_BOOTCLOCKRUN_BBPLL_CORE_CLK_MIN<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>96000000UL<sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="33"><highlight class="normal"></highlight></codeline>
+<codeline lineno="34" refid="clock__config_8h_1a885880e4d6e0e371cfa833a93960d6e5" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BOARD_BOOTCLOCKRUN_SYSPLL_CORE_CLK_DEF<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>1</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="35" refid="clock__config_8h_1ac8e0e74a4d6dbe6e3b5d9e492aee15af" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BOARD_BOOTCLOCKRUN_SYSPLL_CORE_CLK<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>300000000UL</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="36" refid="clock__config_8h_1acd260e49556ae4f7f68dcbd7bd5e254e" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BOARD_BOOTCLOCKRUN_SYSPLL_CORE_CFG_PARA<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>CRM_IpCore_300MHz</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="37" refid="clock__config_8h_1a17707991ea533b235df135acc24eaf5d" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BOARD_BOOTCLOCKRUN_SYSPLL_CORE_CLK_MAX<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>300000000UL</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="38" refid="clock__config_8h_1a2e9c50ad8714ecf9d427f45580a10b83" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BOARD_BOOTCLOCKRUN_SYSPLL_CORE_CLK_MIN<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>100000000UL</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="39"><highlight class="normal"></highlight><highlight class="preprocessor">#if<sp/>(BOARD_BOOTCLOCKRUN_SYSPLL_CORE_CLK<sp/>&gt;<sp/>BOARD_BOOTCLOCKRUN_SYSPLL_CORE_CLK_MAX)<sp/>||<sp/>(BOARD_BOOTCLOCKRUN_SYSPLL_CORE_CLK<sp/>&lt;<sp/>BOARD_BOOTCLOCKRUN_SYSPLL_CORE_CLK_MIN)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="40"><highlight class="normal"></highlight><highlight class="preprocessor">#error<sp/>&quot;CORE<sp/>clock<sp/>configure<sp/>error,<sp/>out<sp/>of<sp/>range!!!&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="41"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="42" refid="clock__config_8h_1addc9166c282b7578361b76ecd2cb162b" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BOARD_BOOTCLOCKRUN_SYSPLL_PSRAM_CLK_DEF<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>1</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="43" refid="clock__config_8h_1ada9811d5dae760979c931b5ec04ec13a" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BOARD_BOOTCLOCKRUN_SYSPLL_PSRAM_CLK<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>240000000UL</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="44" refid="clock__config_8h_1a1f55e18c5a5053ef9beed7c8057e8578" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BOARD_BOOTCLOCKRUN_SYSPLL_PSRAM_CFG_PARA<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>CRM_IpPsram_240MHz</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="45" refid="clock__config_8h_1a181c91debc14698e2b96d4bf6b57ede7" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BOARD_BOOTCLOCKRUN_SYSPLL_PSRAM_CLK_MAX<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>240000000UL</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="46" refid="clock__config_8h_1a93dd50bb7dfeee3d4b938b7e23463dfc" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BOARD_BOOTCLOCKRUN_SYSPLL_PSRAM_CLK_MIN<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>100000000UL</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="47"><highlight class="normal"></highlight><highlight class="preprocessor">#if<sp/>(BOARD_BOOTCLOCKRUN_SYSPLL_PSRAM_CLK<sp/>&gt;<sp/>BOARD_BOOTCLOCKRUN_SYSPLL_PSRAM_CLK_MAX)<sp/>||<sp/>(BOARD_BOOTCLOCKRUN_SYSPLL_PSRAM_CLK<sp/>&lt;<sp/>BOARD_BOOTCLOCKRUN_SYSPLL_PSRAM_CLK_MIN)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="48"><highlight class="normal"></highlight><highlight class="preprocessor">#error<sp/>&quot;PSRAM<sp/>clock<sp/>configure<sp/>error,<sp/>out<sp/>of<sp/>range!!!&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="49"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="50" refid="clock__config_8h_1a400cd197462c44c3d687ab35c57c077b" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BOARD_BOOTCLOCKRUN_SYSPLL_PERI_CLK_DEF<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>1</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="51" refid="clock__config_8h_1ad38ce276f05f23e6ef0ff7dc646e3f78" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BOARD_BOOTCLOCKRUN_SYSPLL_PERI_CLK<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>100000000UL</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="52" refid="clock__config_8h_1a9f85c09ce3492685feef9138804d8a2f" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BOARD_BOOTCLOCKRUN_SYSPLL_PERI_CFG_PARA<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>CRM_IpPeri_100MHz</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="53"><highlight class="normal"></highlight></codeline>
+<codeline lineno="54" refid="clock__config_8h_1a8784cc0e31d820a3f3e1d09a92f90ec7" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BOARD_BOOTCLOCKRUN_SYSPLL_FLASH_CLK_DEF<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>1</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="55" refid="clock__config_8h_1a8c39184e955f83a02391232cd6bdd84c" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BOARD_BOOTCLOCKRUN_SYSPLL_FLASH_CLK<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>200000000UL</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="56" refid="clock__config_8h_1a5353c8ac16eb3fb4a1b30243a05f1724" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BOARD_BOOTCLOCKRUN_SYSPLL_FLASH_CFG_PARA<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>CRM_IpFlash_200MHz</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="57" refid="clock__config_8h_1ae11d4b71120423b61c8f2a6a0d5e980d" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BOARD_BOOTCLOCKRUN_SYSPLL_FLASH_CLK_MAX<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>200000000UL</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="58" refid="clock__config_8h_1a5b9d7ce936f1867b6cfd39b2eb799da4" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BOARD_BOOTCLOCKRUN_SYSPLL_FLASH_CLK_MIN<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>50000000UL</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="59"><highlight class="normal"></highlight><highlight class="preprocessor">#if<sp/>(BOARD_BOOTCLOCKRUN_SYSPLL_FLASH_CLK<sp/>&gt;<sp/>BOARD_BOOTCLOCKRUN_SYSPLL_FLASH_CLK_MAX)<sp/>||<sp/>(BOARD_BOOTCLOCKRUN_SYSPLL_FLASH_CLK<sp/>&lt;<sp/>BOARD_BOOTCLOCKRUN_SYSPLL_FLASH_CLK_MIN)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="60"><highlight class="normal"></highlight><highlight class="preprocessor">#error<sp/>&quot;FLASH<sp/>clock<sp/>configure<sp/>error,<sp/>out<sp/>of<sp/>range!!!&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="61"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="62"><highlight class="normal"></highlight></codeline>
+<codeline lineno="63"><highlight class="normal"></highlight><highlight class="comment">//<sp/>CORE<sp/>CONFIGURE***********************************************************************START</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="64"><highlight class="normal"></highlight><highlight class="comment">//<sp/>cmn_peri_pclk<sp/>default<sp/>configure</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="65" refid="clock__config_8h_1a5f6368b93945623f47d05ab25b62fd8d" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BOARD_BOOTCLOCKRUN_CMN_PERI_PCLK_CLK_DEF<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>1</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="66" refid="clock__config_8h_1a4daf6ade60cfb022bdf1f078777ac033" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BOARD_BOOTCLOCKRUN_CMN_PERI_PCLK_CLK_N_MAX<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>15<sp/></highlight><highlight class="comment">//<sp/>Clock<sp/>divider_n</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="67" refid="clock__config_8h_1af7f4305c094951264c213880fb5d85fe" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BOARD_BOOTCLOCKRUN_CMN_PERI_PCLK_CLK_N<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>1</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="68"><highlight class="normal"></highlight><highlight class="preprocessor">#if<sp/>(BOARD_BOOTCLOCKRUN_CMN_PERI_PCLK_CLK_N<sp/>&gt;<sp/>BOARD_BOOTCLOCKRUN_CMN_PERI_PCLK_CLK_N_MAX)<sp/>||<sp/>(BOARD_BOOTCLOCKRUN_CMN_PERI_PCLK_CLK_N<sp/>==<sp/>0)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="69"><highlight class="normal"></highlight><highlight class="preprocessor">#error<sp/>&quot;cmn_peri_pclk<sp/>divider<sp/>n<sp/>configure<sp/>error&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="70"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="71" refid="clock__config_8h_1a25f447e60e1ae6235ee413d790e6617c" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BOARD_BOOTCLOCKRUN_CMN_PERI_PCLK_CLK_M_MAX<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>31<sp/></highlight><highlight class="comment">//<sp/>Clock<sp/>divider_m</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="72" refid="clock__config_8h_1a8a7edc32a1fa72684b3249ccbacbfcec" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BOARD_BOOTCLOCKRUN_CMN_PERI_PCLK_CLK_M<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>3</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="73"><highlight class="normal"></highlight><highlight class="preprocessor">#if<sp/>(BOARD_BOOTCLOCKRUN_CMN_PERI_PCLK_CLK_M<sp/>&gt;<sp/>BOARD_BOOTCLOCKRUN_CMN_PERI_PCLK_CLK_M_MAX)<sp/>||<sp/>(BOARD_BOOTCLOCKRUN_CMN_PERI_PCLK_CLK_M<sp/>==<sp/>0)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="74"><highlight class="normal"></highlight><highlight class="preprocessor">#error<sp/>&quot;cmn_peri_pclk<sp/>divider<sp/>m<sp/>configure<sp/>error&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="75"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="76"><highlight class="normal"></highlight></codeline>
+<codeline lineno="77"><highlight class="normal"></highlight><highlight class="comment">//<sp/>aon_cfg_pclk<sp/>default<sp/>configure</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="78" refid="clock__config_8h_1af8b08dba7320e26b2a923091cfc314f2" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BOARD_BOOTCLOCKRUN_AON_CFG_PCLK_CLK_DEF<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>1</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="79" refid="clock__config_8h_1a6bf3ce167be53cd7b8d2577c7a70aae0" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BOARD_BOOTCLOCKRUN_AON_CFG_PCLK_CLK_N_MAX<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>31<sp/></highlight><highlight class="comment">//<sp/>Clock<sp/>divider_n</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="80" refid="clock__config_8h_1a820520dbcac450013e1fc6c5d6cc168b" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BOARD_BOOTCLOCKRUN_AON_CFG_PCLK_CLK_N<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>1</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="81"><highlight class="normal"></highlight><highlight class="preprocessor">#if<sp/>(BOARD_BOOTCLOCKRUN_AON_CFG_PCLK_CLK_N<sp/>&gt;<sp/>BOARD_BOOTCLOCKRUN_AON_CFG_PCLK_CLK_N_MAX)<sp/>||<sp/>(BOARD_BOOTCLOCKRUN_AON_CFG_PCLK_CLK_N<sp/>==<sp/>0)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="82"><highlight class="normal"></highlight><highlight class="preprocessor">#error<sp/>&quot;aon_cfg_pclk<sp/>divider<sp/>n<sp/>configure<sp/>error&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="83"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="84" refid="clock__config_8h_1ab7928cdb3769a5a80d431da2cb3f9cbd" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BOARD_BOOTCLOCKRUN_AON_CFG_PCLK_CLK_M_MAX<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>63<sp/></highlight><highlight class="comment">//<sp/>Clock<sp/>divider_m</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="85" refid="clock__config_8h_1af663f4465f2a72f0961b6400695d8ade" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BOARD_BOOTCLOCKRUN_AON_CFG_PCLK_CLK_M<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>6</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="86"><highlight class="normal"></highlight><highlight class="preprocessor">#if<sp/>(BOARD_BOOTCLOCKRUN_AON_CFG_PCLK_CLK_M<sp/>&gt;<sp/>BOARD_BOOTCLOCKRUN_AON_CFG_PCLK_CLK_M_MAX)<sp/>||<sp/>(BOARD_BOOTCLOCKRUN_AON_CFG_PCLK_CLK_M<sp/>==<sp/>0)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="87"><highlight class="normal"></highlight><highlight class="preprocessor">#error<sp/>&quot;aon_cfg_pclk<sp/>divider<sp/>m<sp/>configure<sp/>error&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="88"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="89"><highlight class="normal"></highlight></codeline>
+<codeline lineno="90"><highlight class="normal"></highlight><highlight class="comment">//<sp/>ap_peri_pclk<sp/>default<sp/>configure</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="91" refid="clock__config_8h_1ac5ceb06c769a74c10d870b0875a370f8" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BOARD_BOOTCLOCKRUN_AP_PERI_PCLK_CLK_DEF<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>1</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="92" refid="clock__config_8h_1ac144f3fc3fd6ea3eb9da22c72474291d" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BOARD_BOOTCLOCKRUN_AP_PERI_PCLK_CLK_N_MAX<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>15<sp/></highlight><highlight class="comment">//<sp/>Clock<sp/>divider_n</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="93" refid="clock__config_8h_1a2bc3bfdfd7850e913d11845b31dcafbc" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BOARD_BOOTCLOCKRUN_AP_PERI_PCLK_CLK_N<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>1</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="94"><highlight class="normal"></highlight><highlight class="preprocessor">#if<sp/>(BOARD_BOOTCLOCKRUN_AP_PERI_PCLK_CLK_N<sp/>&gt;<sp/>BOARD_BOOTCLOCKRUN_AP_PERI_PCLK_CLK_N_MAX)<sp/>||<sp/>(BOARD_BOOTCLOCKRUN_AP_PERI_PCLK_CLK_N<sp/>==<sp/>0)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="95"><highlight class="normal"></highlight><highlight class="preprocessor">#error<sp/>&quot;ap_peri_pclk<sp/>divider<sp/>n<sp/>configure<sp/>error&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="96"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="97" refid="clock__config_8h_1a8480f0af717f71f8cf7eeb1bfdf3cb39" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BOARD_BOOTCLOCKRUN_AP_PERI_PCLK_CLK_M_MAX<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>31<sp/></highlight><highlight class="comment">//<sp/>Clock<sp/>divider_m</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="98" refid="clock__config_8h_1a9d1372eed61a361030082b8183e87234" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BOARD_BOOTCLOCKRUN_AP_PERI_PCLK_CLK_M<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>3</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="99"><highlight class="normal"></highlight><highlight class="preprocessor">#if<sp/>(BOARD_BOOTCLOCKRUN_AP_PERI_PCLK_CLK_M<sp/>&gt;<sp/>BOARD_BOOTCLOCKRUN_AP_PERI_PCLK_CLK_M_MAX)<sp/>||<sp/>(BOARD_BOOTCLOCKRUN_AP_PERI_PCLK_CLK_M<sp/>==<sp/>0)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="100"><highlight class="normal"></highlight><highlight class="preprocessor">#error<sp/>&quot;ap_peri_pclk<sp/>divider<sp/>m<sp/>configure<sp/>error&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="101"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="102"><highlight class="normal"></highlight></codeline>
+<codeline lineno="103"><highlight class="normal"></highlight><highlight class="comment">//<sp/>hclk<sp/>default<sp/>configure</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="104" refid="clock__config_8h_1afb011446555127e682a9567fb7448bb2" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BOARD_BOOTCLOCKRUN_HCLK_CLK_DEF<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>1</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="105" refid="clock__config_8h_1ab4f413f49a4232d952be3c7d45913bf7" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BOARD_BOOTCLOCKRUN_HCLK_CLK_SRC<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>CRM_IpSrcCoreClk<sp/></highlight><highlight class="comment">//<sp/>Clock<sp/>source<sp/>configure,<sp/>you<sp/>can<sp/>choice<sp/>-&gt;<sp/>[&apos;CRM_IpSrcXtalClk&apos;,<sp/>&apos;CRM_IpSrcCoreClk&apos;]</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="106" refid="clock__config_8h_1af8faaf6a63fd31720ba3f245652b7913" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BOARD_BOOTCLOCKRUN_HCLK_CLK_N_MAX<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>15<sp/></highlight><highlight class="comment">//<sp/>Clock<sp/>divider_n</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="107" refid="clock__config_8h_1a59a98a7d6bc6ebf92fcbcfe2a0199f57" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BOARD_BOOTCLOCKRUN_HCLK_CLK_N<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>1</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="108"><highlight class="normal"></highlight><highlight class="preprocessor">#if<sp/>(BOARD_BOOTCLOCKRUN_HCLK_CLK_N<sp/>&gt;<sp/>BOARD_BOOTCLOCKRUN_HCLK_CLK_N_MAX)<sp/>||<sp/>(BOARD_BOOTCLOCKRUN_HCLK_CLK_N<sp/>==<sp/>0)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="109"><highlight class="normal"></highlight><highlight class="preprocessor">#error<sp/>&quot;hclk<sp/>divider<sp/>n<sp/>configure<sp/>error&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="110"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="111" refid="clock__config_8h_1ae5c2f5793f1f196da40caeb7c704eb96" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BOARD_BOOTCLOCKRUN_HCLK_CLK_M_MAX<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>31<sp/></highlight><highlight class="comment">//<sp/>Clock<sp/>divider_m</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="112" refid="clock__config_8h_1ad20e3a14d88c089df4f9d4d87603209f" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BOARD_BOOTCLOCKRUN_HCLK_CLK_M<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>1</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="113"><highlight class="normal"></highlight><highlight class="preprocessor">#if<sp/>(BOARD_BOOTCLOCKRUN_HCLK_CLK_M<sp/>&gt;<sp/>BOARD_BOOTCLOCKRUN_HCLK_CLK_M_MAX)<sp/>||<sp/>(BOARD_BOOTCLOCKRUN_HCLK_CLK_M<sp/>==<sp/>0)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="114"><highlight class="normal"></highlight><highlight class="preprocessor">#error<sp/>&quot;hclk<sp/>divider<sp/>m<sp/>configure<sp/>error&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="115"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="116"><highlight class="normal"></highlight></codeline>
+<codeline lineno="117"><highlight class="normal"></highlight><highlight class="comment">//<sp/>cpu<sp/>default<sp/>configure</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="118" refid="clock__config_8h_1a598d6a6dc48fa272b4da22a98dfaf81c" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BOARD_BOOTCLOCKRUN_CPU_CLK_DEF<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>1</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="119"><highlight class="normal"></highlight></codeline>
+<codeline lineno="120"><highlight class="normal"></highlight><highlight class="comment">//<sp/>CORE<sp/>CONFIGURE***********************************************************************END</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="121"><highlight class="normal"></highlight></codeline>
+<codeline lineno="122"><highlight class="normal"></highlight><highlight class="comment">//<sp/>DEVICE<sp/>CONFIGURE*********************************************************************START</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="123"><highlight class="normal"></highlight><highlight class="comment">//<sp/>psram<sp/>default<sp/>configure</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="124" refid="clock__config_8h_1a8294fe8b2ee6c18619feccf34d98bb9e" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BOARD_BOOTCLOCKRUN_PSRAM_CLK_DEF<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>1</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="125" refid="clock__config_8h_1a552777b5cea355e6a1fb45fd1d7c505c" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BOARD_BOOTCLOCKRUN_PSRAM_CLK_SRC<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>CRM_IpSrcPsramClk<sp/></highlight><highlight class="comment">//<sp/>Clock<sp/>source<sp/>configure</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="126" refid="clock__config_8h_1a77634f22e8e5522dab7165c1a5e13a59" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BOARD_BOOTCLOCKRUN_PSRAM_CLK_M_MAX<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>31<sp/></highlight><highlight class="comment">//<sp/>Clock<sp/>divider_m</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="127" refid="clock__config_8h_1a519c5fe666567b59dc4d00532f984177" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BOARD_BOOTCLOCKRUN_PSRAM_CLK_M<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>1</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="128"><highlight class="normal"></highlight><highlight class="preprocessor">#if<sp/>(BOARD_BOOTCLOCKRUN_PSRAM_CLK_M<sp/>&gt;<sp/>BOARD_BOOTCLOCKRUN_PSRAM_CLK_M_MAX)<sp/>||<sp/>(BOARD_BOOTCLOCKRUN_PSRAM_CLK_M<sp/>==<sp/>0)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="129"><highlight class="normal"></highlight><highlight class="preprocessor">#error<sp/>&quot;psram<sp/>divider<sp/>m<sp/>configure<sp/>error&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="130"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="131"><highlight class="normal"></highlight><highlight class="comment">//<sp/>flash<sp/>default<sp/>configure</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="132" refid="clock__config_8h_1ac52cb4552df92dc8fb71fdf495bde44b" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BOARD_BOOTCLOCKRUN_FLASH_CLK_DEF<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>1</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="133" refid="clock__config_8h_1af9dc332e825e68b7811e5e43908d4c67" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BOARD_BOOTCLOCKRUN_FLASH_CLK_SRC<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>CRM_IpSrcFlashClk<sp/></highlight><highlight class="comment">//<sp/>Clock<sp/>source<sp/>configure,<sp/>you<sp/>can<sp/>choice<sp/>-&gt;<sp/>[&apos;CRM_IpSrcXtalClk&apos;,<sp/>&apos;CRM_IpSrcFlashClk&apos;]</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="134" refid="clock__config_8h_1a7ada76fe3d4d6c56060fdd61d977fd70" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BOARD_BOOTCLOCKRUN_FLASH_CLK_M_MAX<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>31<sp/></highlight><highlight class="comment">//<sp/>Clock<sp/>divider_m</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="135" refid="clock__config_8h_1adc410b66ff23d13ce783fa439df1e99f" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BOARD_BOOTCLOCKRUN_FLASH_CLK_M<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>2</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="136"><highlight class="normal"></highlight><highlight class="preprocessor">#if<sp/>(BOARD_BOOTCLOCKRUN_FLASH_CLK_M<sp/>&gt;<sp/>BOARD_BOOTCLOCKRUN_FLASH_CLK_M_MAX)<sp/>||<sp/>(BOARD_BOOTCLOCKRUN_FLASH_CLK_M<sp/>==<sp/>0)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="137"><highlight class="normal"></highlight><highlight class="preprocessor">#error<sp/>&quot;flash<sp/>divider<sp/>m<sp/>configure<sp/>error&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="138"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="139"><highlight class="normal"></highlight><highlight class="comment">//<sp/>mtime<sp/>default<sp/>configure</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="140" refid="clock__config_8h_1a6924b37bcb624a33d8109883b9bd5de6" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BOARD_BOOTCLOCKRUN_MTIME_CLK_DEF<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>1</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="141" refid="clock__config_8h_1a25ee460a24caa023c286512b2384c3d3" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BOARD_BOOTCLOCKRUN_MTIME_CLK_SRC<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>CRM_IpSrcXtalClk<sp/></highlight><highlight class="comment">//<sp/>Clock<sp/>source<sp/>configure</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="142" refid="clock__config_8h_1acc598fd925d9af01c098b6755a84f7cb" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BOARD_BOOTCLOCKRUN_MTIME_CLK_M_MAX<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>63<sp/></highlight><highlight class="comment">//<sp/>Clock<sp/>divider_m</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="143" refid="clock__config_8h_1a4e08dc08853597f4637a7eda8f77b847" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BOARD_BOOTCLOCKRUN_MTIME_CLK_M<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>24</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="144"><highlight class="normal"></highlight><highlight class="preprocessor">#if<sp/>(BOARD_BOOTCLOCKRUN_MTIME_CLK_M<sp/>&gt;<sp/>BOARD_BOOTCLOCKRUN_MTIME_CLK_M_MAX)<sp/>||<sp/>(BOARD_BOOTCLOCKRUN_MTIME_CLK_M<sp/>==<sp/>0)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="145"><highlight class="normal"></highlight><highlight class="preprocessor">#error<sp/>&quot;mtime<sp/>divider<sp/>m<sp/>configure<sp/>error&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="146"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="147"><highlight class="normal"></highlight><highlight class="comment">//<sp/>spi0<sp/>default<sp/>configure</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="148" refid="clock__config_8h_1a76b153b34edf3b9771957d07ae840c6b" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BOARD_BOOTCLOCKRUN_SPI0_CLK_DEF<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>1</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="149" refid="clock__config_8h_1aa1a5c1fb35d71ef9313243130fa47ccc" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BOARD_BOOTCLOCKRUN_SPI0_CLK_SRC<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>CRM_IpSrcXtalClk<sp/></highlight><highlight class="comment">//<sp/>Clock<sp/>source<sp/>configure,<sp/>you<sp/>can<sp/>choice<sp/>-&gt;<sp/>[&apos;CRM_IpSrcXtalClk&apos;,<sp/>&apos;CRM_IpSrcPeriClk&apos;]</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="150" refid="clock__config_8h_1a4b02a74a547947375738d0efa8d89b18" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BOARD_BOOTCLOCKRUN_SPI0_CLK_N_MAX<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>7<sp/></highlight><highlight class="comment">//<sp/>Clock<sp/>divider_n</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="151" refid="clock__config_8h_1afc43a1bc65bcbd74ac524939979c2742" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BOARD_BOOTCLOCKRUN_SPI0_CLK_N<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>1</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="152"><highlight class="normal"></highlight><highlight class="preprocessor">#if<sp/>(BOARD_BOOTCLOCKRUN_SPI0_CLK_N<sp/>&gt;<sp/>BOARD_BOOTCLOCKRUN_SPI0_CLK_N_MAX)<sp/>||<sp/>(BOARD_BOOTCLOCKRUN_SPI0_CLK_N<sp/>==<sp/>0)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="153"><highlight class="normal"></highlight><highlight class="preprocessor">#error<sp/>&quot;spi0<sp/>divider<sp/>n<sp/>configure<sp/>error&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="154"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="155" refid="clock__config_8h_1a646dbbd093cd661b243adea71ba0db73" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BOARD_BOOTCLOCKRUN_SPI0_CLK_M_MAX<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>15<sp/></highlight><highlight class="comment">//<sp/>Clock<sp/>divider_m</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="156" refid="clock__config_8h_1a1ae3eb0418b6232ac785424fbb78681f" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BOARD_BOOTCLOCKRUN_SPI0_CLK_M<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>1</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="157"><highlight class="normal"></highlight><highlight class="preprocessor">#if<sp/>(BOARD_BOOTCLOCKRUN_SPI0_CLK_M<sp/>&gt;<sp/>BOARD_BOOTCLOCKRUN_SPI0_CLK_M_MAX)<sp/>||<sp/>(BOARD_BOOTCLOCKRUN_SPI0_CLK_M<sp/>==<sp/>0)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="158"><highlight class="normal"></highlight><highlight class="preprocessor">#error<sp/>&quot;spi0<sp/>divider<sp/>m<sp/>configure<sp/>error&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="159"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="160"><highlight class="normal"></highlight><highlight class="comment">//<sp/>uart0<sp/>default<sp/>configure</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="161" refid="clock__config_8h_1ad840d3c8f8021403052c2b57301e5a9d" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BOARD_BOOTCLOCKRUN_UART0_CLK_DEF<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>1</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="162" refid="clock__config_8h_1abde24ffd269759f84984c6f61a494450" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BOARD_BOOTCLOCKRUN_UART0_CLK_SRC<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>CRM_IpSrcXtalClk<sp/></highlight><highlight class="comment">//<sp/>Clock<sp/>source<sp/>configure,<sp/>you<sp/>can<sp/>choice<sp/>-&gt;<sp/>[&apos;CRM_IpSrcXtalClk&apos;,<sp/>&apos;CRM_IpSrcPeriClk&apos;]</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="163" refid="clock__config_8h_1a5ecb6f0b7bd159309ebb45e637f015d9" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BOARD_BOOTCLOCKRUN_UART0_CLK_N_MAX<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>511<sp/></highlight><highlight class="comment">//<sp/>Clock<sp/>divider_n</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="164" refid="clock__config_8h_1a12c351bb33551d7b4559fbce1ddc87a6" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BOARD_BOOTCLOCKRUN_UART0_CLK_N<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>1</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="165"><highlight class="normal"></highlight><highlight class="preprocessor">#if<sp/>(BOARD_BOOTCLOCKRUN_UART0_CLK_N<sp/>&gt;<sp/>BOARD_BOOTCLOCKRUN_UART0_CLK_N_MAX)<sp/>||<sp/>(BOARD_BOOTCLOCKRUN_UART0_CLK_N<sp/>==<sp/>0)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="166"><highlight class="normal"></highlight><highlight class="preprocessor">#error<sp/>&quot;uart0<sp/>divider<sp/>n<sp/>configure<sp/>error&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="167"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="168" refid="clock__config_8h_1a08640c408b65d5ec0d81daf4e54d629e" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BOARD_BOOTCLOCKRUN_UART0_CLK_M_MAX<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>1023<sp/></highlight><highlight class="comment">//<sp/>Clock<sp/>divider_m</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="169" refid="clock__config_8h_1a28a5719961f15b008093b78cbe7f3956" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BOARD_BOOTCLOCKRUN_UART0_CLK_M<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>1</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="170"><highlight class="normal"></highlight><highlight class="preprocessor">#if<sp/>(BOARD_BOOTCLOCKRUN_UART0_CLK_M<sp/>&gt;<sp/>BOARD_BOOTCLOCKRUN_UART0_CLK_M_MAX)<sp/>||<sp/>(BOARD_BOOTCLOCKRUN_UART0_CLK_M<sp/>==<sp/>0)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="171"><highlight class="normal"></highlight><highlight class="preprocessor">#error<sp/>&quot;uart0<sp/>divider<sp/>m<sp/>configure<sp/>error&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="172"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="173"><highlight class="normal"></highlight><highlight class="comment">//<sp/>spi1<sp/>default<sp/>configure</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="174" refid="clock__config_8h_1a52be729846a978524df8895b714c08cd" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BOARD_BOOTCLOCKRUN_SPI1_CLK_DEF<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>1</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="175" refid="clock__config_8h_1ad5ff234fdc54ba999204b319e294c2a3" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BOARD_BOOTCLOCKRUN_SPI1_CLK_SRC<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>CRM_IpSrcXtalClk<sp/></highlight><highlight class="comment">//<sp/>Clock<sp/>source<sp/>configure,<sp/>you<sp/>can<sp/>choice<sp/>-&gt;<sp/>[&apos;CRM_IpSrcXtalClk&apos;,<sp/>&apos;CRM_IpSrcPeriClk&apos;]</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="176" refid="clock__config_8h_1ae95863133952796aa246184a1ac2b006" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BOARD_BOOTCLOCKRUN_SPI1_CLK_N_MAX<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>7<sp/></highlight><highlight class="comment">//<sp/>Clock<sp/>divider_n</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="177" refid="clock__config_8h_1a119da0030ab968b341b531508ab2115b" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BOARD_BOOTCLOCKRUN_SPI1_CLK_N<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>1</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="178"><highlight class="normal"></highlight><highlight class="preprocessor">#if<sp/>(BOARD_BOOTCLOCKRUN_SPI1_CLK_N<sp/>&gt;<sp/>BOARD_BOOTCLOCKRUN_SPI1_CLK_N_MAX)<sp/>||<sp/>(BOARD_BOOTCLOCKRUN_SPI1_CLK_N<sp/>==<sp/>0)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="179"><highlight class="normal"></highlight><highlight class="preprocessor">#error<sp/>&quot;spi1<sp/>divider<sp/>n<sp/>configure<sp/>error&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="180"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="181" refid="clock__config_8h_1aa6f1eb4b4d7aff70a3eb8143c364bafc" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BOARD_BOOTCLOCKRUN_SPI1_CLK_M_MAX<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>15<sp/></highlight><highlight class="comment">//<sp/>Clock<sp/>divider_m</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="182" refid="clock__config_8h_1a27f854a8d3fb2d72837cfd7e0ded92df" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BOARD_BOOTCLOCKRUN_SPI1_CLK_M<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>1</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="183"><highlight class="normal"></highlight><highlight class="preprocessor">#if<sp/>(BOARD_BOOTCLOCKRUN_SPI1_CLK_M<sp/>&gt;<sp/>BOARD_BOOTCLOCKRUN_SPI1_CLK_M_MAX)<sp/>||<sp/>(BOARD_BOOTCLOCKRUN_SPI1_CLK_M<sp/>==<sp/>0)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="184"><highlight class="normal"></highlight><highlight class="preprocessor">#error<sp/>&quot;spi1<sp/>divider<sp/>m<sp/>configure<sp/>error&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="185"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="186"><highlight class="normal"></highlight><highlight class="comment">//<sp/>uart1<sp/>default<sp/>configure</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="187" refid="clock__config_8h_1a61f560bffd704852a715ff8dc9b33829" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BOARD_BOOTCLOCKRUN_UART1_CLK_DEF<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>1</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="188" refid="clock__config_8h_1a8f3e52cc6792f97706be354cc3f131cc" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BOARD_BOOTCLOCKRUN_UART1_CLK_SRC<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>CRM_IpSrcXtalClk<sp/></highlight><highlight class="comment">//<sp/>Clock<sp/>source<sp/>configure,<sp/>you<sp/>can<sp/>choice<sp/>-&gt;<sp/>[&apos;CRM_IpSrcXtalClk&apos;,<sp/>&apos;CRM_IpSrcPeriClk&apos;]</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="189" refid="clock__config_8h_1a019b34999c13205449444e139d5533e3" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BOARD_BOOTCLOCKRUN_UART1_CLK_N_MAX<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>511<sp/></highlight><highlight class="comment">//<sp/>Clock<sp/>divider_n</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="190" refid="clock__config_8h_1ae837e18a8cd5241bc6c264f64cf28c0b" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BOARD_BOOTCLOCKRUN_UART1_CLK_N<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>1</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="191"><highlight class="normal"></highlight><highlight class="preprocessor">#if<sp/>(BOARD_BOOTCLOCKRUN_UART1_CLK_N<sp/>&gt;<sp/>BOARD_BOOTCLOCKRUN_UART1_CLK_N_MAX)<sp/>||<sp/>(BOARD_BOOTCLOCKRUN_UART1_CLK_N<sp/>==<sp/>0)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="192"><highlight class="normal"></highlight><highlight class="preprocessor">#error<sp/>&quot;uart1<sp/>divider<sp/>n<sp/>configure<sp/>error&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="193"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="194" refid="clock__config_8h_1a9105ac7b04349a8ff65dd5bb3bb3d019" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BOARD_BOOTCLOCKRUN_UART1_CLK_M_MAX<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>1023<sp/></highlight><highlight class="comment">//<sp/>Clock<sp/>divider_m</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="195" refid="clock__config_8h_1aa0e1032a2be30996cd5395827eba6635" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BOARD_BOOTCLOCKRUN_UART1_CLK_M<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>1</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="196"><highlight class="normal"></highlight><highlight class="preprocessor">#if<sp/>(BOARD_BOOTCLOCKRUN_UART1_CLK_M<sp/>&gt;<sp/>BOARD_BOOTCLOCKRUN_UART1_CLK_M_MAX)<sp/>||<sp/>(BOARD_BOOTCLOCKRUN_UART1_CLK_M<sp/>==<sp/>0)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="197"><highlight class="normal"></highlight><highlight class="preprocessor">#error<sp/>&quot;uart1<sp/>divider<sp/>m<sp/>configure<sp/>error&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="198"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="199"><highlight class="normal"></highlight><highlight class="comment">//<sp/>spi2<sp/>default<sp/>configure</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="200" refid="clock__config_8h_1af827e576204c63c6a7c41ead23c9eaf1" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BOARD_BOOTCLOCKRUN_SPI2_CLK_DEF<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>1</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="201" refid="clock__config_8h_1ab246d4d5f438393da262a4c08eb7b670" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BOARD_BOOTCLOCKRUN_SPI2_CLK_SRC<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>CRM_IpSrcXtalClk<sp/></highlight><highlight class="comment">//<sp/>Clock<sp/>source<sp/>configure,<sp/>you<sp/>can<sp/>choice<sp/>-&gt;<sp/>[&apos;CRM_IpSrcXtalClk&apos;,<sp/>&apos;CRM_IpSrcPeriClk&apos;]</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="202" refid="clock__config_8h_1ae5ab30183d5ce47f017694d72f5940d7" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BOARD_BOOTCLOCKRUN_SPI2_CLK_N_MAX<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>7<sp/></highlight><highlight class="comment">//<sp/>Clock<sp/>divider_n</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="203" refid="clock__config_8h_1ac25d808cf49f801a81cbb53ff8b6564d" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BOARD_BOOTCLOCKRUN_SPI2_CLK_N<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>1</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="204"><highlight class="normal"></highlight><highlight class="preprocessor">#if<sp/>(BOARD_BOOTCLOCKRUN_SPI2_CLK_N<sp/>&gt;<sp/>BOARD_BOOTCLOCKRUN_SPI2_CLK_N_MAX)<sp/>||<sp/>(BOARD_BOOTCLOCKRUN_SPI2_CLK_N<sp/>==<sp/>0)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="205"><highlight class="normal"></highlight><highlight class="preprocessor">#error<sp/>&quot;spi2<sp/>divider<sp/>n<sp/>configure<sp/>error&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="206"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="207" refid="clock__config_8h_1a0e8d72f8ab4c45f068c0c37b591ad406" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BOARD_BOOTCLOCKRUN_SPI2_CLK_M_MAX<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>15<sp/></highlight><highlight class="comment">//<sp/>Clock<sp/>divider_m</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="208" refid="clock__config_8h_1ae1b8913108d95f9794b90009ff9bcbc4" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BOARD_BOOTCLOCKRUN_SPI2_CLK_M<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>1</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="209"><highlight class="normal"></highlight><highlight class="preprocessor">#if<sp/>(BOARD_BOOTCLOCKRUN_SPI2_CLK_M<sp/>&gt;<sp/>BOARD_BOOTCLOCKRUN_SPI2_CLK_M_MAX)<sp/>||<sp/>(BOARD_BOOTCLOCKRUN_SPI2_CLK_M<sp/>==<sp/>0)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="210"><highlight class="normal"></highlight><highlight class="preprocessor">#error<sp/>&quot;spi2<sp/>divider<sp/>m<sp/>configure<sp/>error&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="211"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="212"><highlight class="normal"></highlight><highlight class="comment">//<sp/>uart2<sp/>default<sp/>configure</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="213" refid="clock__config_8h_1a37020eba3232ce58aba6d402c8a72748" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BOARD_BOOTCLOCKRUN_UART2_CLK_DEF<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>1</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="214" refid="clock__config_8h_1a96665d6e21023a3fe2fd154403a32e45" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BOARD_BOOTCLOCKRUN_UART2_CLK_SRC<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>CRM_IpSrcXtalClk<sp/></highlight><highlight class="comment">//<sp/>Clock<sp/>source<sp/>configure,<sp/>you<sp/>can<sp/>choice<sp/>-&gt;<sp/>[&apos;CRM_IpSrcXtalClk&apos;,<sp/>&apos;CRM_IpSrcPeriClk&apos;]</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="215" refid="clock__config_8h_1a9afe687e68862736d3942bc39128b689" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BOARD_BOOTCLOCKRUN_UART2_CLK_N_MAX<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>511<sp/></highlight><highlight class="comment">//<sp/>Clock<sp/>divider_n</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="216" refid="clock__config_8h_1a8b49f12c427ca63b83147e63244bec57" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BOARD_BOOTCLOCKRUN_UART2_CLK_N<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>1</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="217"><highlight class="normal"></highlight><highlight class="preprocessor">#if<sp/>(BOARD_BOOTCLOCKRUN_UART2_CLK_N<sp/>&gt;<sp/>BOARD_BOOTCLOCKRUN_UART2_CLK_N_MAX)<sp/>||<sp/>(BOARD_BOOTCLOCKRUN_UART2_CLK_N<sp/>==<sp/>0)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="218"><highlight class="normal"></highlight><highlight class="preprocessor">#error<sp/>&quot;uart2<sp/>divider<sp/>n<sp/>configure<sp/>error&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="219"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="220" refid="clock__config_8h_1af02224eabc7286793c915e7b8a1d66f6" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BOARD_BOOTCLOCKRUN_UART2_CLK_M_MAX<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>1023<sp/></highlight><highlight class="comment">//<sp/>Clock<sp/>divider_m</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="221" refid="clock__config_8h_1a2aefd5b91103fadd51b2e36d696fecc4" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BOARD_BOOTCLOCKRUN_UART2_CLK_M<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>1</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="222"><highlight class="normal"></highlight><highlight class="preprocessor">#if<sp/>(BOARD_BOOTCLOCKRUN_UART2_CLK_M<sp/>&gt;<sp/>BOARD_BOOTCLOCKRUN_UART2_CLK_M_MAX)<sp/>||<sp/>(BOARD_BOOTCLOCKRUN_UART2_CLK_M<sp/>==<sp/>0)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="223"><highlight class="normal"></highlight><highlight class="preprocessor">#error<sp/>&quot;uart2<sp/>divider<sp/>m<sp/>configure<sp/>error&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="224"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="225"><highlight class="normal"></highlight><highlight class="comment">//<sp/>gpt_t0<sp/>default<sp/>configure</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="226" refid="clock__config_8h_1a40dba200ca952f40252a227b4cc91f49" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BOARD_BOOTCLOCKRUN_GPT_T0_CLK_DEF<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>1</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="227" refid="clock__config_8h_1a2b2be4e4904fa124d0586f39299f1bb8" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BOARD_BOOTCLOCKRUN_GPT_T0_CLK_SRC<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>CRM_IpSrcXtalClk<sp/></highlight><highlight class="comment">//<sp/>Clock<sp/>source<sp/>configure</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="228" refid="clock__config_8h_1a0a0fbb53ad0e2ad1dbf8b9d8f36f1908" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BOARD_BOOTCLOCKRUN_GPT_T0_CLK_M_MAX<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>15<sp/></highlight><highlight class="comment">//<sp/>Clock<sp/>divider_m</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="229" refid="clock__config_8h_1a5c4800b02b77cb6a4f0b3afcc1f4829e" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BOARD_BOOTCLOCKRUN_GPT_T0_CLK_M<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>1</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="230"><highlight class="normal"></highlight><highlight class="preprocessor">#if<sp/>(BOARD_BOOTCLOCKRUN_GPT_T0_CLK_M<sp/>&gt;<sp/>BOARD_BOOTCLOCKRUN_GPT_T0_CLK_M_MAX)<sp/>||<sp/>(BOARD_BOOTCLOCKRUN_GPT_T0_CLK_M<sp/>==<sp/>0)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="231"><highlight class="normal"></highlight><highlight class="preprocessor">#error<sp/>&quot;gpt_t0<sp/>divider<sp/>m<sp/>configure<sp/>error&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="232"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="233"><highlight class="normal"></highlight><highlight class="comment">//<sp/>gpt_s<sp/>default<sp/>configure</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="234" refid="clock__config_8h_1a65de1655edc932e9c9c2bf69f7a9a685" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BOARD_BOOTCLOCKRUN_GPT_S_CLK_DEF<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>1</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="235" refid="clock__config_8h_1a315c619a1b7b511f06002d31a30aa3d3" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BOARD_BOOTCLOCKRUN_GPT_S_CLK_SRC<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>CRM_IpSrcXtalClk<sp/></highlight><highlight class="comment">//<sp/>Clock<sp/>source<sp/>configure</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="236" refid="clock__config_8h_1abb9c374f40fdc4dcf460e4b42583dce2" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BOARD_BOOTCLOCKRUN_GPT_S_CLK_M_MAX<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>15<sp/></highlight><highlight class="comment">//<sp/>Clock<sp/>divider_m</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="237" refid="clock__config_8h_1ab65d15705dd874aa6e27902503783c45" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BOARD_BOOTCLOCKRUN_GPT_S_CLK_M<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>1</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="238"><highlight class="normal"></highlight><highlight class="preprocessor">#if<sp/>(BOARD_BOOTCLOCKRUN_GPT_S_CLK_M<sp/>&gt;<sp/>BOARD_BOOTCLOCKRUN_GPT_S_CLK_M_MAX)<sp/>||<sp/>(BOARD_BOOTCLOCKRUN_GPT_S_CLK_M<sp/>==<sp/>0)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="239"><highlight class="normal"></highlight><highlight class="preprocessor">#error<sp/>&quot;gpt_s<sp/>divider<sp/>m<sp/>configure<sp/>error&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="240"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="241"><highlight class="normal"></highlight><highlight class="comment">//<sp/>gpadc<sp/>default<sp/>configure</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="242" refid="clock__config_8h_1ac07205802a5f95e47ac368b786ea06e6" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BOARD_BOOTCLOCKRUN_GPADC_CLK_DEF<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>1</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="243" refid="clock__config_8h_1aba8ad071c9363b0652488ac774e20c5c" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BOARD_BOOTCLOCKRUN_GPADC_CLK_SRC<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>CRM_IpSrcXtalClk<sp/></highlight><highlight class="comment">//<sp/>Clock<sp/>source<sp/>configure</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="244" refid="clock__config_8h_1a6bdb030c0450b8a7713435362ad9c587" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BOARD_BOOTCLOCKRUN_GPADC_CLK_M_MAX<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>1023<sp/></highlight><highlight class="comment">//<sp/>Clock<sp/>divider_m</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="245" refid="clock__config_8h_1a8d9ba1ebb79b9e038e60d788623c4064" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BOARD_BOOTCLOCKRUN_GPADC_CLK_M<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>1</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="246"><highlight class="normal"></highlight><highlight class="preprocessor">#if<sp/>(BOARD_BOOTCLOCKRUN_GPADC_CLK_M<sp/>&gt;<sp/>BOARD_BOOTCLOCKRUN_GPADC_CLK_M_MAX)<sp/>||<sp/>(BOARD_BOOTCLOCKRUN_GPADC_CLK_M<sp/>==<sp/>0)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="247"><highlight class="normal"></highlight><highlight class="preprocessor">#error<sp/>&quot;gpadc<sp/>divider<sp/>m<sp/>configure<sp/>error&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="248"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="249"><highlight class="normal"></highlight><highlight class="comment">//<sp/>ir_tx<sp/>default<sp/>configure</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="250" refid="clock__config_8h_1a63d2fdd88783b3b772819c1f8bc79e20" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BOARD_BOOTCLOCKRUN_IR_TX_CLK_DEF<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>1</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="251" refid="clock__config_8h_1af0a93e87fbf273069ef62431d039a9f7" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BOARD_BOOTCLOCKRUN_IR_TX_CLK_SRC<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>CRM_IpSrcXtalClk<sp/></highlight><highlight class="comment">//<sp/>Clock<sp/>source<sp/>configure</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="252" refid="clock__config_8h_1a3b844340b35bd3a7fc4a7356d33b48b4" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BOARD_BOOTCLOCKRUN_IR_TX_CLK_M_MAX<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>63<sp/></highlight><highlight class="comment">//<sp/>Clock<sp/>divider_m</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="253" refid="clock__config_8h_1a67feca6bfb2815b4080681c2682b1773" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BOARD_BOOTCLOCKRUN_IR_TX_CLK_M<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>1</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="254"><highlight class="normal"></highlight><highlight class="preprocessor">#if<sp/>(BOARD_BOOTCLOCKRUN_IR_TX_CLK_M<sp/>&gt;<sp/>BOARD_BOOTCLOCKRUN_IR_TX_CLK_M_MAX)<sp/>||<sp/>(BOARD_BOOTCLOCKRUN_IR_TX_CLK_M<sp/>==<sp/>0)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="255"><highlight class="normal"></highlight><highlight class="preprocessor">#error<sp/>&quot;ir_tx<sp/>divider<sp/>m<sp/>configure<sp/>error&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="256"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="257"><highlight class="normal"></highlight><highlight class="comment">//<sp/>rgb<sp/>default<sp/>configure</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="258" refid="clock__config_8h_1afa2389101954bb500b6c2b7fc7c37fa8" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BOARD_BOOTCLOCKRUN_RGB_CLK_DEF<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>1</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="259" refid="clock__config_8h_1a3b8322b02a09444994d63799ea906b9d" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BOARD_BOOTCLOCKRUN_RGB_CLK_SRC<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>CRM_IpSrcXtalClk<sp/></highlight><highlight class="comment">//<sp/>Clock<sp/>source<sp/>configure,<sp/>you<sp/>can<sp/>choice<sp/>-&gt;<sp/>[&apos;CRM_IpSrcXtalClk&apos;,<sp/>&apos;CRM_IpSrcPeriClk&apos;]</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="260" refid="clock__config_8h_1a8ae797bbe665087119233136d70df14f" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BOARD_BOOTCLOCKRUN_RGB_CLK_M_MAX<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>7<sp/></highlight><highlight class="comment">//<sp/>Clock<sp/>divider_m</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="261" refid="clock__config_8h_1ad0413d8d10ae416e4c4af69beda4a0f2" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BOARD_BOOTCLOCKRUN_RGB_CLK_M<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>1</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="262"><highlight class="normal"></highlight><highlight class="preprocessor">#if<sp/>(BOARD_BOOTCLOCKRUN_RGB_CLK_M<sp/>&gt;<sp/>BOARD_BOOTCLOCKRUN_RGB_CLK_M_MAX)<sp/>||<sp/>(BOARD_BOOTCLOCKRUN_RGB_CLK_M<sp/>==<sp/>0)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="263"><highlight class="normal"></highlight><highlight class="preprocessor">#error<sp/>&quot;rgb<sp/>divider<sp/>m<sp/>configure<sp/>error&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="264"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="265"><highlight class="normal"></highlight><highlight class="comment">//<sp/>sdio_h<sp/>default<sp/>configure</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="266" refid="clock__config_8h_1abb59ac1ac73a4d1b4024d19832a4cdae" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BOARD_BOOTCLOCKRUN_SDIO_H_CLK_DEF<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>1</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="267" refid="clock__config_8h_1a5895f83dac67ee9f04bc2edcf8a967d4" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BOARD_BOOTCLOCKRUN_SDIO_H_CLK_SRC<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>CRM_IpSrcFlashClk<sp/></highlight><highlight class="comment">//<sp/>Clock<sp/>source<sp/>configure,<sp/>you<sp/>can<sp/>choice<sp/>-&gt;<sp/>[&apos;CRM_IpSrcXtalClk&apos;,<sp/>&apos;CRM_IpSrcFlashClk&apos;]</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="268" refid="clock__config_8h_1a7315ce8971afe13a8581a0811244ca5c" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BOARD_BOOTCLOCKRUN_SDIO_H_CLK_N_MAX<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>7<sp/></highlight><highlight class="comment">//<sp/>Clock<sp/>divider_n</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="269" refid="clock__config_8h_1abfd2db28bb7d099bbd9a683b0d1b3b38" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BOARD_BOOTCLOCKRUN_SDIO_H_CLK_N<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>1</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="270"><highlight class="normal"></highlight><highlight class="preprocessor">#if<sp/>(BOARD_BOOTCLOCKRUN_SDIO_H_CLK_N<sp/>&gt;<sp/>BOARD_BOOTCLOCKRUN_SDIO_H_CLK_N_MAX)<sp/>||<sp/>(BOARD_BOOTCLOCKRUN_SDIO_H_CLK_N<sp/>==<sp/>0)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="271"><highlight class="normal"></highlight><highlight class="preprocessor">#error<sp/>&quot;sdio_h<sp/>divider<sp/>n<sp/>configure<sp/>error&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="272"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="273" refid="clock__config_8h_1a6e2b12e3bd478023a820ea4767aa11fa" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BOARD_BOOTCLOCKRUN_SDIO_H_CLK_M_MAX<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>15<sp/></highlight><highlight class="comment">//<sp/>Clock<sp/>divider_m</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="274" refid="clock__config_8h_1affd767d237006ff7b1e9ce7144e2dcac" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BOARD_BOOTCLOCKRUN_SDIO_H_CLK_M<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>1</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="275"><highlight class="normal"></highlight><highlight class="preprocessor">#if<sp/>(BOARD_BOOTCLOCKRUN_SDIO_H_CLK_M<sp/>&gt;<sp/>BOARD_BOOTCLOCKRUN_SDIO_H_CLK_M_MAX)<sp/>||<sp/>(BOARD_BOOTCLOCKRUN_SDIO_H_CLK_M<sp/>==<sp/>0)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="276"><highlight class="normal"></highlight><highlight class="preprocessor">#error<sp/>&quot;sdio_h<sp/>divider<sp/>m<sp/>configure<sp/>error&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="277"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="278"><highlight class="normal"></highlight><highlight class="comment">//<sp/>qspi0<sp/>default<sp/>configure</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="279" refid="clock__config_8h_1a580dcc100bd3145bf2bdd7aa65a4b179" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BOARD_BOOTCLOCKRUN_QSPI0_CLK_DEF<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>1</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="280" refid="clock__config_8h_1a76c120349fe23954ecb4b1bd123f98ac" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BOARD_BOOTCLOCKRUN_QSPI0_CLK_SRC<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>CRM_IpSrcFlashClk<sp/></highlight><highlight class="comment">//<sp/>Clock<sp/>source<sp/>configure,<sp/>you<sp/>can<sp/>choice<sp/>-&gt;<sp/>[&apos;CRM_IpSrcXtalClk&apos;,<sp/>&apos;CRM_IpSrcFlashClk&apos;]</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="281" refid="clock__config_8h_1a8a1db18ce599780259fb3db15aea9a20" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BOARD_BOOTCLOCKRUN_QSPI0_CLK_N_MAX<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>7<sp/></highlight><highlight class="comment">//<sp/>Clock<sp/>divider_n</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="282" refid="clock__config_8h_1afe1171e3115d57fb10b573bf1a540297" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BOARD_BOOTCLOCKRUN_QSPI0_CLK_N<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>1</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="283"><highlight class="normal"></highlight><highlight class="preprocessor">#if<sp/>(BOARD_BOOTCLOCKRUN_QSPI0_CLK_N<sp/>&gt;<sp/>BOARD_BOOTCLOCKRUN_QSPI0_CLK_N_MAX)<sp/>||<sp/>(BOARD_BOOTCLOCKRUN_QSPI0_CLK_N<sp/>==<sp/>0)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="284"><highlight class="normal"></highlight><highlight class="preprocessor">#error<sp/>&quot;qspi0<sp/>divider<sp/>n<sp/>configure<sp/>error&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="285"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="286" refid="clock__config_8h_1aaa5be02dc82575cac5fc5aa4100f8e7c" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BOARD_BOOTCLOCKRUN_QSPI0_CLK_M_MAX<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>15<sp/></highlight><highlight class="comment">//<sp/>Clock<sp/>divider_m</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="287" refid="clock__config_8h_1ac218e5998c883a145ed090e2f11e19bc" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BOARD_BOOTCLOCKRUN_QSPI0_CLK_M<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>2</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="288"><highlight class="normal"></highlight><highlight class="preprocessor">#if<sp/>(BOARD_BOOTCLOCKRUN_QSPI0_CLK_M<sp/>&gt;<sp/>BOARD_BOOTCLOCKRUN_QSPI0_CLK_M_MAX)<sp/>||<sp/>(BOARD_BOOTCLOCKRUN_QSPI0_CLK_M<sp/>==<sp/>0)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="289"><highlight class="normal"></highlight><highlight class="preprocessor">#error<sp/>&quot;qspi0<sp/>divider<sp/>m<sp/>configure<sp/>error&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="290"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="291"><highlight class="normal"></highlight><highlight class="comment">//<sp/>qspi1<sp/>default<sp/>configure</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="292" refid="clock__config_8h_1acf24631ed5f21f90d145f30f15739403" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BOARD_BOOTCLOCKRUN_QSPI1_CLK_DEF<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>1</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="293" refid="clock__config_8h_1a6f72e2e0c377ac2c905054a70e67ce57" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BOARD_BOOTCLOCKRUN_QSPI1_CLK_SRC<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>CRM_IpSrcFlashClk<sp/></highlight><highlight class="comment">//<sp/>Clock<sp/>source<sp/>configure,<sp/>you<sp/>can<sp/>choice<sp/>-&gt;<sp/>[&apos;CRM_IpSrcXtalClk&apos;,<sp/>&apos;CRM_IpSrcFlashClk&apos;]</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="294" refid="clock__config_8h_1aaf3c7fb2be7d2b15584462319aba7e2f" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BOARD_BOOTCLOCKRUN_QSPI1_CLK_N_MAX<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>7<sp/></highlight><highlight class="comment">//<sp/>Clock<sp/>divider_n</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="295" refid="clock__config_8h_1a62d615c6b563e60d5d880c4d19912dc5" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BOARD_BOOTCLOCKRUN_QSPI1_CLK_N<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>1</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="296"><highlight class="normal"></highlight><highlight class="preprocessor">#if<sp/>(BOARD_BOOTCLOCKRUN_QSPI1_CLK_N<sp/>&gt;<sp/>BOARD_BOOTCLOCKRUN_QSPI1_CLK_N_MAX)<sp/>||<sp/>(BOARD_BOOTCLOCKRUN_QSPI1_CLK_N<sp/>==<sp/>0)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="297"><highlight class="normal"></highlight><highlight class="preprocessor">#error<sp/>&quot;qspi1<sp/>divider<sp/>n<sp/>configure<sp/>error&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="298"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="299" refid="clock__config_8h_1af955472a0d0b50218d2fa8b3c35452ec" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BOARD_BOOTCLOCKRUN_QSPI1_CLK_M_MAX<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>15<sp/></highlight><highlight class="comment">//<sp/>Clock<sp/>divider_m</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="300" refid="clock__config_8h_1a509014c985cb8e1dbe4c95f57de12132" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>BOARD_BOOTCLOCKRUN_QSPI1_CLK_M<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>2</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="301"><highlight class="normal"></highlight><highlight class="preprocessor">#if<sp/>(BOARD_BOOTCLOCKRUN_QSPI1_CLK_M<sp/>&gt;<sp/>BOARD_BOOTCLOCKRUN_QSPI1_CLK_M_MAX)<sp/>||<sp/>(BOARD_BOOTCLOCKRUN_QSPI1_CLK_M<sp/>==<sp/>0)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="302"><highlight class="normal"></highlight><highlight class="preprocessor">#error<sp/>&quot;qspi1<sp/>divider<sp/>m<sp/>configure<sp/>error&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="303"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="304"><highlight class="normal"></highlight><highlight class="comment">//<sp/>DEVICE<sp/>CONFIGURE*********************************************************************END</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="305"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight></codeline>
+    </programlisting>
+    <location file="arcs-base/hal/chip/arcs/include/clock_config.h"/>
+  </compounddef>
+</doxygen>

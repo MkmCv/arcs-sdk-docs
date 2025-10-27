@@ -1,0 +1,82 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="group__CO__ENDIAN" kind="group">
+    <compoundname>CO_ENDIAN</compoundname>
+    <title>CO_ENDIAN</title>
+    <innergroup refid="group__CO__ENDIAN__NET">Endianness (Network)</innergroup>
+    <innergroup refid="group__CO__ENDIAN__WLAN">Endianness (WLAN)</innergroup>
+    <sectiondef kind="func">
+      <memberdef kind="function" id="group__CO__ENDIAN_1gaf962c8ccc17c91bd95df77af37902b18" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>__STATIC_INLINE uint32_t</type>
+        <definition>__STATIC_INLINE uint32_t co_bswap32</definition>
+        <argsstring>(uint32_t val32)</argsstring>
+        <name>co_bswap32</name>
+        <param>
+          <type>uint32_t</type>
+          <declname>val32</declname>
+        </param>
+        <briefdescription>
+<para>Swap bytes of a 32 bits value. The swap is done in every case. Should not be called directly. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">val32</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The 32 bits value to swap. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>The 32 bit swapped value. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/utils/utils_endian.h" line="54" column="26" bodyfile="arcs-base/hal/chip/arcs/include/utils/utils_endian.h" bodystart="54" bodyend="59"/>
+      </memberdef>
+      <memberdef kind="function" id="group__CO__ENDIAN_1gaeb160634e0d74a9f4127b506c68f1731" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>__STATIC_INLINE uint16_t</type>
+        <definition>__STATIC_INLINE uint16_t co_bswap16</definition>
+        <argsstring>(uint16_t val16)</argsstring>
+        <name>co_bswap16</name>
+        <param>
+          <type>uint16_t</type>
+          <declname>val16</declname>
+        </param>
+        <briefdescription>
+<para>Swap bytes of a 16 bits value. The swap is done in every case. Should not be called directly. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">val16</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The 16 bit value to swap. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>The 16 bit swapped value. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/utils/utils_endian.h" line="69" column="26" bodyfile="arcs-base/hal/chip/arcs/include/utils/utils_endian.h" bodystart="69" bodyend="72"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>Endianness conversion functions. </para>
+    </briefdescription>
+    <detaileddescription>
+<para>This set of functions converts values between the local system and a external one. It is inspired from the <computeroutput>htonl</computeroutput>-like functions from the standard C library.</para>
+<para>Exemple: <programlisting><codeline><highlight class="keyword">struct<sp/></highlight><highlight class="normal">eth_header<sp/><sp/><sp/>*header<sp/>=<sp/>get_header();<sp/><sp/></highlight><highlight class="comment">//<sp/>get<sp/>pointer<sp/>on<sp/>Eth<sp/>II<sp/>packet<sp/>header</highlight><highlight class="normal"></highlight></codeline>
+<codeline><highlight class="normal">uint16_t<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>eth_id;<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>will<sp/>contain<sp/>the<sp/>type<sp/>of<sp/>the<sp/>packet</highlight><highlight class="normal"></highlight></codeline>
+<codeline><highlight class="normal">eth_id<sp/>=<sp/><ref refid="group__CO__ENDIAN__NET_1ga5d1321171417d6fdc4ad53b031b265ed" kindref="member">co_ntohs</ref>(header-&gt;eth_id);<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>retrieve<sp/>the<sp/>type<sp/>with<sp/>correct</highlight><highlight class="normal"></highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>endianness</highlight></codeline>
+</programlisting> </para>
+    </detaileddescription>
+  </compounddef>
+</doxygen>

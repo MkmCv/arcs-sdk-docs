@@ -1,0 +1,4 @@
+var structBLE__REG__BLE__FREQSEL__LLCHMAP0__BITS =
+[
+    [ "BLE_FREQSEL_LLCHMAP0", "structBLE__REG__BLE__FREQSEL__LLCHMAP0__BITS.html#ae583d9100f01a89e1a0d5fa2b33fb2b7", null ]
+];

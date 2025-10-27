@@ -1,0 +1,5 @@
+var structWIFI__MAC__REG__MAXRXLENGTHREG__BITS =
+[
+    [ "MAXALLOWEDLENGTH", "structWIFI__MAC__REG__MAXRXLENGTHREG__BITS.html#a7333b65a8299903fbf4b1f6bd848d455", null ],
+    [ "RESV_20_31", "structWIFI__MAC__REG__MAXRXLENGTHREG__BITS.html#acf1d91dc48b318f1e5bc3beb842fe5f5", null ]
+];

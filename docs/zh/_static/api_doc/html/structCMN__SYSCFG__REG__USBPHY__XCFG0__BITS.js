@@ -1,0 +1,4 @@
+var structCMN__SYSCFG__REG__USBPHY__XCFG0__BITS =
+[
+    [ "USBPHY_XCFGI_31_0", "structCMN__SYSCFG__REG__USBPHY__XCFG0__BITS.html#a660da3660c3d44947027a615b25ef054", null ]
+];

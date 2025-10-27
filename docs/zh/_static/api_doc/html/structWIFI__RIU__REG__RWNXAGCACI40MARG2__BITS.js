@@ -1,0 +1,7 @@
+var structWIFI__RIU__REG__RWNXAGCACI40MARG2__BITS =
+[
+    [ "ACI40MARGMCS8", "structWIFI__RIU__REG__RWNXAGCACI40MARG2__BITS.html#a46bb21c6bdacf789c83adb434ea8d3ca", null ],
+    [ "ACI40MARGMCS9", "structWIFI__RIU__REG__RWNXAGCACI40MARG2__BITS.html#ab57b01cf2dc03ffef9b2ff133b289cc3", null ],
+    [ "RESV_14_31", "structWIFI__RIU__REG__RWNXAGCACI40MARG2__BITS.html#acfa3d021a0243ccbeb5f44512b2af3fe", null ],
+    [ "RESV_6_7", "structWIFI__RIU__REG__RWNXAGCACI40MARG2__BITS.html#aa181a24a8ea7ad161c01f2c5273d7871", null ]
+];

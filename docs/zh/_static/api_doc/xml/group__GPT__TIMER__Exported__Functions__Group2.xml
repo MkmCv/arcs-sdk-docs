@@ -1,0 +1,353 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="group__GPT__TIMER__Exported__Functions__Group2" kind="group">
+    <compoundname>GPT_TIMER_Exported_Functions_Group2</compoundname>
+    <title>control functions</title>
+    <sectiondef kind="func">
+      <memberdef kind="function" id="group__GPT__TIMER__Exported__Functions__Group2_1ga354b4b19ed0d5d6daa7e0412dcf7055d" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t HAL_GPT_RegisterTimerCallback</definition>
+        <argsstring>(void *pGpt, GPT_CHANNEL_TYPE channel, CSK_GPT_SignalEvent_t cb_event)</argsstring>
+        <name>HAL_GPT_RegisterTimerCallback</name>
+        <param>
+          <type>void *</type>
+          <declname>pGpt</declname>
+        </param>
+        <param>
+          <type><ref refid="Driver__GPT__Common_8h_1a22ac357d65c055f7bf4366faf544a929" kindref="member">GPT_CHANNEL_TYPE</ref></type>
+          <declname>channel</declname>
+        </param>
+        <param>
+          <type><ref refid="Driver__GPT__Common_8h_1af93812a3838006877f19e7159112b294" kindref="member">CSK_GPT_SignalEvent_t</ref></type>
+          <declname>cb_event</declname>
+        </param>
+        <briefdescription>
+<para>Sets the user callback when the timer time out. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">channel</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Timer channel number </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="in">cb_event</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>User callback </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/gpt/gpt_timer.c" line="356" column="9" bodyfile="arcs-base/hal/chip/arcs/driver/gpt/gpt_timer.c" bodystart="356" bodyend="374"/>
+      </memberdef>
+      <memberdef kind="function" id="group__GPT__TIMER__Exported__Functions__Group2_1ga56dc8bc360f43d258e12035015fbc087" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t HAL_GPT_SetTimerPeriodByCount</definition>
+        <argsstring>(void *pGpt, GPT_CHANNEL_TYPE channel, uint32_t count)</argsstring>
+        <name>HAL_GPT_SetTimerPeriodByCount</name>
+        <param>
+          <type>void *</type>
+          <declname>pGpt</declname>
+        </param>
+        <param>
+          <type><ref refid="Driver__GPT__Common_8h_1a22ac357d65c055f7bf4366faf544a929" kindref="member">GPT_CHANNEL_TYPE</ref></type>
+          <declname>channel</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>count</declname>
+        </param>
+        <briefdescription>
+<para>Sets the timer period in units of count. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">channel</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Timer channel number </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="in">count</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Timer period in units of count </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/gpt/gpt_timer.c" line="384" column="9" bodyfile="arcs-base/hal/chip/arcs/driver/gpt/gpt_timer.c" bodystart="384" bodyend="405"/>
+      </memberdef>
+      <memberdef kind="function" id="group__GPT__TIMER__Exported__Functions__Group2_1ga4b691b13ed622d932306512ffe8ff7e0" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t HAL_GPT_SetTimerPeriodDirectByCount</definition>
+        <argsstring>(void *pGpt, GPT_CHANNEL_TYPE channel, uint32_t count)</argsstring>
+        <name>HAL_GPT_SetTimerPeriodDirectByCount</name>
+        <param>
+          <type>void *</type>
+          <declname>pGpt</declname>
+        </param>
+        <param>
+          <type><ref refid="Driver__GPT__Common_8h_1a22ac357d65c055f7bf4366faf544a929" kindref="member">GPT_CHANNEL_TYPE</ref></type>
+          <declname>channel</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>count</declname>
+        </param>
+        <briefdescription>
+<para>Sets the timer period in units of count directly(reload value update immediately). </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">channel</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Timer channel number </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="in">count</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Timer period in units of count </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>execution_status </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/gpt/gpt_timer.c" line="415" column="9" bodyfile="arcs-base/hal/chip/arcs/driver/gpt/gpt_timer.c" bodystart="415" bodyend="436"/>
+      </memberdef>
+      <memberdef kind="function" id="group__GPT__TIMER__Exported__Functions__Group2_1ga8068227d7af26d75d75d5c3a8935d1a2" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t HAL_GPT_SetTimerPeriodByMs</definition>
+        <argsstring>(void *pGpt, GPT_CHANNEL_TYPE channel, uint32_t ms)</argsstring>
+        <name>HAL_GPT_SetTimerPeriodByMs</name>
+        <param>
+          <type>void *</type>
+          <declname>pGpt</declname>
+        </param>
+        <param>
+          <type><ref refid="Driver__GPT__Common_8h_1a22ac357d65c055f7bf4366faf544a929" kindref="member">GPT_CHANNEL_TYPE</ref></type>
+          <declname>channel</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>ms</declname>
+        </param>
+        <briefdescription>
+<para>Sets the timer period in units of ms. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">channel</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Timer channel number </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="in">count</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Timer period in units of ms </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/gpt/gpt_timer.c" line="448" column="9" bodyfile="arcs-base/hal/chip/arcs/driver/gpt/gpt_timer.c" bodystart="448" bodyend="495"/>
+      </memberdef>
+      <memberdef kind="function" id="group__GPT__TIMER__Exported__Functions__Group2_1gaeac19d0d321cb1b12b7f44a95a7f8ee0" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t HAL_GPT_SetTimerPeriodDirectByMs</definition>
+        <argsstring>(void *pGpt, GPT_CHANNEL_TYPE channel, uint32_t ms)</argsstring>
+        <name>HAL_GPT_SetTimerPeriodDirectByMs</name>
+        <param>
+          <type>void *</type>
+          <declname>pGpt</declname>
+        </param>
+        <param>
+          <type><ref refid="Driver__GPT__Common_8h_1a22ac357d65c055f7bf4366faf544a929" kindref="member">GPT_CHANNEL_TYPE</ref></type>
+          <declname>channel</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>ms</declname>
+        </param>
+        <briefdescription>
+<para>Sets the timer period in units of ms directly(reload value update immediately).. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">channel</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Timer channel number </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="in">count</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Timer period in units of ms </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>execution_status </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/gpt/gpt_timer.c" line="505" column="9" bodyfile="arcs-base/hal/chip/arcs/driver/gpt/gpt_timer.c" bodystart="505" bodyend="552"/>
+      </memberdef>
+      <memberdef kind="function" id="group__GPT__TIMER__Exported__Functions__Group2_1ga90504e2201261e9ed6cb84271fa088d3" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t HAL_GPT_StartTimer</definition>
+        <argsstring>(void *pGpt, GPT_CHANNEL_TYPE channel)</argsstring>
+        <name>HAL_GPT_StartTimer</name>
+        <param>
+          <type>void *</type>
+          <declname>pGpt</declname>
+        </param>
+        <param>
+          <type><ref refid="Driver__GPT__Common_8h_1a22ac357d65c055f7bf4366faf544a929" kindref="member">GPT_CHANNEL_TYPE</ref></type>
+          <declname>channel</declname>
+        </param>
+        <briefdescription>
+<para>Starts the timer counting. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">channel</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Timer channel number. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>execution_status </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/gpt/gpt_timer.c" line="561" column="9" bodyfile="arcs-base/hal/chip/arcs/driver/gpt/gpt_timer.c" bodystart="561" bodyend="602"/>
+      </memberdef>
+      <memberdef kind="function" id="group__GPT__TIMER__Exported__Functions__Group2_1ga6f81dbe93f1ca08ebe8666ff4a146ac2" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t HAL_GPT_ReadTimerCount</definition>
+        <argsstring>(void *pGpt, GPT_CHANNEL_TYPE channel, uint32_t *count)</argsstring>
+        <name>HAL_GPT_ReadTimerCount</name>
+        <param>
+          <type>void *</type>
+          <declname>pGpt</declname>
+        </param>
+        <param>
+          <type><ref refid="Driver__GPT__Common_8h_1a22ac357d65c055f7bf4366faf544a929" kindref="member">GPT_CHANNEL_TYPE</ref></type>
+          <declname>channel</declname>
+        </param>
+        <param>
+          <type>uint32_t *</type>
+          <declname>count</declname>
+        </param>
+        <briefdescription>
+<para>Reads the current timer counting value. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">channel</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Timer channel number </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="out">*count</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>32-bit result </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/gpt/gpt_timer.c" line="612" column="9" bodyfile="arcs-base/hal/chip/arcs/driver/gpt/gpt_timer.c" bodystart="612" bodyend="632"/>
+      </memberdef>
+      <memberdef kind="function" id="group__GPT__TIMER__Exported__Functions__Group2_1ga81fdf7c178e4eb9f8c00d3d434b6bfb0" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t HAL_GPT_StopTimer</definition>
+        <argsstring>(void *pGpt, GPT_CHANNEL_TYPE channel)</argsstring>
+        <name>HAL_GPT_StopTimer</name>
+        <param>
+          <type>void *</type>
+          <declname>pGpt</declname>
+        </param>
+        <param>
+          <type><ref refid="Driver__GPT__Common_8h_1a22ac357d65c055f7bf4366faf544a929" kindref="member">GPT_CHANNEL_TYPE</ref></type>
+          <declname>channel</declname>
+        </param>
+        <briefdescription>
+<para>Stops the timer counting. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">channel</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Timer channel number. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/gpt/gpt_timer.c" line="641" column="9" bodyfile="arcs-base/hal/chip/arcs/driver/gpt/gpt_timer.c" bodystart="641" bodyend="680"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>Interrupt enable/disable functions. </para>
+    </briefdescription>
+    <detaileddescription>
+<para><verbatim> ===============================================================================
+              ##### Interrupt Enable and disable functions #####
+ ===============================================================================
+    [..]
+                add description</verbatim> </para>
+    </detaileddescription>
+  </compounddef>
+</doxygen>

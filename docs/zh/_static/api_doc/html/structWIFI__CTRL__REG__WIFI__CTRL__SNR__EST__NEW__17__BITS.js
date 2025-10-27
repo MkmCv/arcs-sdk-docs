@@ -1,0 +1,8 @@
+var structWIFI__CTRL__REG__WIFI__CTRL__SNR__EST__NEW__17__BITS =
+[
+    [ "CFG_DAGCSCAL_EN", "structWIFI__CTRL__REG__WIFI__CTRL__SNR__EST__NEW__17__BITS.html#a2572de1fbb220f45df41f8743809b616", null ],
+    [ "CFG_NOISEVAR_SPUR_COMP_EN", "structWIFI__CTRL__REG__WIFI__CTRL__SNR__EST__NEW__17__BITS.html#a58e0cbccb89aed5db7e4f7b2ef167af8", null ],
+    [ "CFG_NOISEVAR_SPUR_H_OFFSET", "structWIFI__CTRL__REG__WIFI__CTRL__SNR__EST__NEW__17__BITS.html#a805b47cd269aa5633e86d0305c254a69", null ],
+    [ "CFG_SNR_SPUR_H_OFFSET", "structWIFI__CTRL__REG__WIFI__CTRL__SNR__EST__NEW__17__BITS.html#a5a42ba479696ce9e1a23d3d634914287", null ],
+    [ "RESV_12_31", "structWIFI__CTRL__REG__WIFI__CTRL__SNR__EST__NEW__17__BITS.html#a3fa166e26fbe9444febe7105218a1e7c", null ]
+];

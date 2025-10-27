@@ -1,0 +1,5 @@
+var structBLE__REG__BLE__SKIPEVTCLKNTS__BITS =
+[
+    [ "BLE_SKIPEVTCLKNTS", "structBLE__REG__BLE__SKIPEVTCLKNTS__BITS.html#a853049b6a698d0c376238012c01d00e5", null ],
+    [ "RESV_28_31", "structBLE__REG__BLE__SKIPEVTCLKNTS__BITS.html#a7d20b9872d0dbd3d53bbf563e60096cc", null ]
+];

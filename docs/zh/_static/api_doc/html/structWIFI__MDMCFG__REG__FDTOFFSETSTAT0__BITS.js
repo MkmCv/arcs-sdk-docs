@@ -1,0 +1,7 @@
+var structWIFI__MDMCFG__REG__FDTOFFSETSTAT0__BITS =
+[
+    [ "RESV_30_31", "structWIFI__MDMCFG__REG__FDTOFFSETSTAT0__BITS.html#af65dbcffb6eacfa6a197cfac2fb3512a", null ],
+    [ "RESV_6_7", "structWIFI__MDMCFG__REG__FDTOFFSETSTAT0__BITS.html#a9cefbfb752de64e0b5fa658bb38fbd13", null ],
+    [ "STOSLOPESTAT", "structWIFI__MDMCFG__REG__FDTOFFSETSTAT0__BITS.html#a4d1c32bc4afad6dd82b114e7dc88b3d2", null ],
+    [ "TDSYNCHOFFSTAT", "structWIFI__MDMCFG__REG__FDTOFFSETSTAT0__BITS.html#a497ac16313d210d503298827760a9e72", null ]
+];

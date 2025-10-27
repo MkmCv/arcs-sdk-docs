@@ -1,0 +1,210 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="group__GPT__Exported__Functions__Group1" kind="group">
+    <compoundname>GPT_Exported_Functions_Group1</compoundname>
+    <title>Initialization and de-initialization functions</title>
+    <sectiondef kind="func">
+      <memberdef kind="function" id="group__GPT__Exported__Functions__Group1_1gaa5fc2848ba4b553f3eae26cfe1b6b4a6" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="Driver__Common_8h_1a5bb0cc88f57371dda97b753ecd447a99" kindref="member">CSK_DRIVER_VERSION</ref></type>
+        <definition>CSK_DRIVER_VERSION GPT_GetVersion</definition>
+        <argsstring>(void)</argsstring>
+        <name>GPT_GetVersion</name>
+        <param>
+          <type>void</type>
+        </param>
+        <briefdescription>
+<para>Get driver version. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>Get GPT version.</para>
+<para><simplesect kind="return"><para><ref refid="Driver__Common_8h_1a5bb0cc88f57371dda97b753ecd447a99" kindref="member">CSK_DRIVER_VERSION</ref> </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/gpt/gpt.c" line="176" column="20" bodyfile="arcs-base/hal/chip/arcs/driver/gpt/gpt.c" bodystart="176" bodyend="179"/>
+      </memberdef>
+      <memberdef kind="function" id="group__GPT__Exported__Functions__Group1_1ga36b0eb979d59c844494177c81541cdfd" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="Driver__GPT__Common_8h_1a7a4df7e33e106ee181cce18dbc408a24" kindref="member">CSK_GPT_CAPABILITIES</ref></type>
+        <definition>CSK_GPT_CAPABILITIES GPT_GetCapabilities</definition>
+        <argsstring>(void *pGpt)</argsstring>
+        <name>GPT_GetCapabilities</name>
+        <param>
+          <type>void *</type>
+          <declname>pGpt</declname>
+        </param>
+        <briefdescription>
+<para>Get the capabilities of the GPT (General Purpose Timer). </para>
+        </briefdescription>
+        <detaileddescription>
+<para>Get GPT capabilities.</para>
+<para>This function retrieves the capabilities supported by the specified GPT instance. Capabilities might include features like timer modes, resolution, or specific hardware functionalities.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>pGpt</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>A pointer to the GPT instance for which capabilities are being queried.</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>CSK_GPT_CAPABILITIES Returns a structure containing the capabilities of the GPT. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/gpt/gpt.c" line="187" column="22" bodyfile="arcs-base/hal/chip/arcs/driver/gpt/gpt.c" bodystart="187" bodyend="192"/>
+      </memberdef>
+      <memberdef kind="function" id="group__GPT__Exported__Functions__Group1_1gab735ac81710837a9555d7472fec06b21" prot="public" static="yes" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>static void GPT_ResetRegisters</definition>
+        <argsstring>(void *pGpt)</argsstring>
+        <name>GPT_ResetRegisters</name>
+        <param>
+          <type>void *</type>
+          <declname>pGpt</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/gpt/gpt.c" line="196" column="13" bodyfile="arcs-base/hal/chip/arcs/driver/gpt/gpt.c" bodystart="196" bodyend="199"/>
+      </memberdef>
+      <memberdef kind="function" id="group__GPT__Exported__Functions__Group1_1gabeaafcd7a5cda32c85ed74d98c4be66c" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t GPT_Initialize</definition>
+        <argsstring>(void *pGpt, void *user_param)</argsstring>
+        <name>GPT_Initialize</name>
+        <param>
+          <type>void *</type>
+          <declname>pGpt</declname>
+        </param>
+        <param>
+          <type>void *</type>
+          <declname>user_param</declname>
+        </param>
+        <briefdescription>
+<para>Access function of the GPT Driver. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>GPT resource initialization.</para>
+<para>Initialize the GPT (General Purpose Timer) module.</para>
+<para>This function initializes the General Purpose Timer (GPT) with the provided parameters. It sets up the timer based on the configuration specified in user_param.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>pGpt</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>A pointer to the GPT instance to be initialized. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>user_param</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>A pointer to user-defined parameters for initialization. This could include settings like timer mode, prescaler value, etc.</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>int32_t Returns a status code indicating the result of the initialization. A return value of 0 indicates success, while any other value indicates an error. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/gpt/gpt.c" line="207" column="9" bodyfile="arcs-base/hal/chip/arcs/driver/gpt/gpt.c" bodystart="207" bodyend="236"/>
+      </memberdef>
+      <memberdef kind="function" id="group__GPT__Exported__Functions__Group1_1ga1cebbfee56cd00971ff1f76ee99c063a" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t GPT_Uninitialize</definition>
+        <argsstring>(void *pGpt)</argsstring>
+        <name>GPT_Uninitialize</name>
+        <param>
+          <type>void *</type>
+          <declname>pGpt</declname>
+        </param>
+        <briefdescription>
+<para>Uninitialize the GPT (General Purpose Timer) module. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>GPT resource uninitialize.</para>
+<para>This function uninitializes the General Purpose Timer (GPT) and releases any resources that were allocated during initialization. It ensures that the timer is stopped and all associated hardware settings are reset to their default states.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>pGpt</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>A pointer to the GPT instance to be uninitialized.</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>int32_t Returns a status code indicating the result of the uninitialization. A return value of 0 indicates success, while any other value indicates an error. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/gpt/gpt.c" line="244" column="9" bodyfile="arcs-base/hal/chip/arcs/driver/gpt/gpt.c" bodystart="244" bodyend="270"/>
+      </memberdef>
+      <memberdef kind="function" id="group__GPT__Exported__Functions__Group1_1gac6683ab074101cf5409ff669b2a7f209" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t GPT_PowerControl</definition>
+        <argsstring>(void *pGpt, CSK_POWER_STATE state)</argsstring>
+        <name>GPT_PowerControl</name>
+        <param>
+          <type>void *</type>
+          <declname>pGpt</declname>
+        </param>
+        <param>
+          <type><ref refid="Driver__Common_8h_1acbec325fbdaf2e9c14bb4ddcef23d224" kindref="member">CSK_POWER_STATE</ref></type>
+          <declname>state</declname>
+        </param>
+        <briefdescription>
+<para>Control the power state of the GPT (General Purpose Timer). </para>
+        </briefdescription>
+        <detaileddescription>
+<para>GPT power control, full speed/low speed.</para>
+<para>This function allows the user to control the power state of the specified GPT instance. The power state can be set to various predefined states such as ON, OFF, or STANDBY, depending on the capabilities of the hardware.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>pGpt</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>A pointer to the GPT instance whose power state is being controlled. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>state</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The desired power state to be set for the GPT.</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>int32_t Returns a status code indicating the result of the operation. A return value of 0 indicates success, while any other value indicates an error. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/gpt/gpt.c" line="280" column="9" bodyfile="arcs-base/hal/chip/arcs/driver/gpt/gpt.c" bodystart="280" bodyend="323"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>Initialization and de-initialization functions. </para>
+    </briefdescription>
+    <detaileddescription>
+<para><verbatim> ===============================================================================
+              ##### Initialization and de-initialization functions #####
+ ===============================================================================
+    [..]
+                add description</verbatim> </para>
+    </detaileddescription>
+  </compounddef>
+</doxygen>

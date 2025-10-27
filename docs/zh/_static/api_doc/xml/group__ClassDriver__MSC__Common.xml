@@ -1,0 +1,711 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="group__ClassDriver__MSC__Common" kind="group">
+    <compoundname>ClassDriver_MSC_Common</compoundname>
+    <title>Common Definitions</title>
+    <innerclass refid="structTU__ATTR__PACKED" prot="public">TU_ATTR_PACKED</innerclass>
+    <innerclass refid="structscsi__read__capacity10__resp__t" prot="public">scsi_read_capacity10_resp_t</innerclass>
+    <sectiondef kind="enum">
+      <memberdef kind="enum" id="group__ClassDriver__MSC__Common_1ga26bc41b71a6b4d66b10c8649163caa21" prot="public" static="no" strong="no">
+        <type></type>
+        <name>msc_subclass_type_t</name>
+        <enumvalue id="group__ClassDriver__MSC__Common_1gga26bc41b71a6b4d66b10c8649163caa21a17dd1074a9e2e0dd5b7fb04ccf93eef5" prot="public">
+          <name>MSC_SUBCLASS_RBC</name>
+          <initializer>= 1</initializer>
+          <briefdescription>
+<para>Reduced Block Commands (RBC) T10 Project 1240-D. </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__ClassDriver__MSC__Common_1gga26bc41b71a6b4d66b10c8649163caa21aea214cb6cbebd772dd6f369330b80783" prot="public">
+          <name>MSC_SUBCLASS_SFF_MMC</name>
+          <briefdescription>
+<para>SFF-8020i, MMC-2 (ATAPI). Typically used by a CD/DVD device. </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__ClassDriver__MSC__Common_1gga26bc41b71a6b4d66b10c8649163caa21a531078b1e8d44d892397a241925471cd" prot="public">
+          <name>MSC_SUBCLASS_QIC</name>
+          <briefdescription>
+<para>QIC-157. Typically used by a tape device. </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__ClassDriver__MSC__Common_1gga26bc41b71a6b4d66b10c8649163caa21a671b4e9a3c91a1f5d1d0baa68b9d937c" prot="public">
+          <name>MSC_SUBCLASS_UFI</name>
+          <briefdescription>
+<para>UFI. Typically used by Floppy Disk Drive (FDD) device. </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__ClassDriver__MSC__Common_1gga26bc41b71a6b4d66b10c8649163caa21a4c50de5ae13afdbf4dc44c659823672e" prot="public">
+          <name>MSC_SUBCLASS_SFF</name>
+          <briefdescription>
+<para>SFF-8070i. Can be used by Floppy Disk Drive (FDD) device. </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__ClassDriver__MSC__Common_1gga26bc41b71a6b4d66b10c8649163caa21ac81abb5906ba3b8543001a8f3b2d62f5" prot="public">
+          <name>MSC_SUBCLASS_SCSI</name>
+          <briefdescription>
+<para>SCSI transparent command set. </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <briefdescription>
+<para>MassStorage Subclass. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/class/msc/msc.h" line="47" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/usb_subsys/class/msc/msc.h" bodystart="48" bodyend="55"/>
+      </memberdef>
+      <memberdef kind="enum" id="group__ClassDriver__MSC__Common_1ga592aba11ab30da4dbf57e9736c8387a1" prot="public" static="no" strong="no">
+        <type></type>
+        <name></name>
+        <enumvalue id="group__ClassDriver__MSC__Common_1gga592aba11ab30da4dbf57e9736c8387a1a1d7a1491e63c8fa476a37677bd4defa9" prot="public">
+          <name>MSC_CBW_SIGNATURE</name>
+          <initializer>= 0x43425355</initializer>
+          <briefdescription>
+<para>Constant value of 43425355h (little endian) </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__ClassDriver__MSC__Common_1gga592aba11ab30da4dbf57e9736c8387a1a6a3e02fda8ecf085a11ec330d9a09d1a" prot="public">
+          <name>MSC_CSW_SIGNATURE</name>
+          <initializer>= 0x53425355</initializer>
+          <briefdescription>
+<para>Constant value of 53425355h (little endian) </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/class/msc/msc.h" line="57" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/usb_subsys/class/msc/msc.h" bodystart="57" bodyend="60"/>
+      </memberdef>
+      <memberdef kind="enum" id="group__ClassDriver__MSC__Common_1ga09dab9a66502b8e228c8640678f97867" prot="public" static="no" strong="no">
+        <type></type>
+        <name>msc_protocol_type_t</name>
+        <enumvalue id="group__ClassDriver__MSC__Common_1gga09dab9a66502b8e228c8640678f97867ab04e8cf10f7051f073921a9177cd1dd9" prot="public">
+          <name>MSC_PROTOCOL_CBI</name>
+          <initializer>= 0</initializer>
+          <briefdescription>
+<para>Control/Bulk/Interrupt protocol (with command completion interrupt) </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__ClassDriver__MSC__Common_1gga09dab9a66502b8e228c8640678f97867a7b86ece435e956868a9eab981705f018" prot="public">
+          <name>MSC_PROTOCOL_CBI_NO_INTERRUPT</name>
+          <initializer>= 1</initializer>
+          <briefdescription>
+<para>Control/Bulk/Interrupt protocol (without command completion interrupt) </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__ClassDriver__MSC__Common_1gga09dab9a66502b8e228c8640678f97867a3fe931957ba4eea5705debeb1eb286df" prot="public">
+          <name>MSC_PROTOCOL_BOT</name>
+          <initializer>= 0x50</initializer>
+          <briefdescription>
+<para>Bulk-Only Transport. </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <briefdescription>
+<para>MassStorage Protocol. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>CBI only approved to use with full-speed floopy disk &amp; should not used with highspeed or device other than floopy </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/class/msc/msc.h" line="64" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/usb_subsys/class/msc/msc.h" bodystart="65" bodyend="69"/>
+      </memberdef>
+      <memberdef kind="enum" id="group__ClassDriver__MSC__Common_1gaf0f486b972468c53352266648012bf2f" prot="public" static="no" strong="no">
+        <type></type>
+        <name>msc_request_type_t</name>
+        <enumvalue id="group__ClassDriver__MSC__Common_1ggaf0f486b972468c53352266648012bf2fadd74ed92c1c2ad06e06e973bc1328376" prot="public">
+          <name>MSC_REQ_GET_MAX_LUN</name>
+          <initializer>= 254</initializer>
+          <briefdescription>
+<para>The Get Max LUN device request is used to determine the number of logical units supported by the device. Logical Unit Numbers on the device shall be numbered contiguously starting from LUN 0 to a maximum LUN of 15. </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__ClassDriver__MSC__Common_1ggaf0f486b972468c53352266648012bf2faa42b7fbfd86d42ce4db427a579781e6f" prot="public">
+          <name>MSC_REQ_RESET</name>
+          <initializer>= 255</initializer>
+          <briefdescription>
+<para>This request is used to reset the mass storage device and its associated interface. This class-specific request shall ready the device for the next CBW from the host. </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <briefdescription>
+<para>MassStorage Class-Specific Control Request. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/class/msc/msc.h" line="72" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/usb_subsys/class/msc/msc.h" bodystart="73" bodyend="76"/>
+      </memberdef>
+      <memberdef kind="enum" id="group__ClassDriver__MSC__Common_1gab78ea3586ce0c7a8bb2680d7fbcca3ae" prot="public" static="no" strong="no">
+        <type></type>
+        <name>msc_csw_status_t</name>
+        <enumvalue id="group__ClassDriver__MSC__Common_1ggab78ea3586ce0c7a8bb2680d7fbcca3aeafeaad74e991e7bbc602c60cfb2fef201" prot="public">
+          <name>MSC_CSW_STATUS_PASSED</name>
+          <initializer>= 0</initializer>
+          <briefdescription>
+<para>MSC_CSW_STATUS_PASSED. </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__ClassDriver__MSC__Common_1ggab78ea3586ce0c7a8bb2680d7fbcca3aea0a54ee9dea6d496ba86ce54b0a5bc390" prot="public">
+          <name>MSC_CSW_STATUS_FAILED</name>
+          <briefdescription>
+<para>MSC_CSW_STATUS_FAILED. </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__ClassDriver__MSC__Common_1ggab78ea3586ce0c7a8bb2680d7fbcca3aea468aa5999b40fc91fe73b73e2e1fd4f3" prot="public">
+          <name>MSC_CSW_STATUS_PHASE_ERROR</name>
+          <briefdescription>
+<para>MSC_CSW_STATUS_PHASE_ERROR. </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <briefdescription>
+<para>Command Block Status Values. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>Indicates the success or failure of the command. The device shall set this byte to zero if the command completed successfully. A non-zero value shall indicate a failure during command execution according to the following </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/class/msc/msc.h" line="81" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/usb_subsys/class/msc/msc.h" bodystart="82" bodyend="86"/>
+      </memberdef>
+      <memberdef kind="enum" id="group__ClassDriver__MSC__Common_1gad5f995e6aa7f3c4cf01e369dae83ddd4" prot="public" static="no" strong="no">
+        <type></type>
+        <name>scsi_cmd_type_t</name>
+        <enumvalue id="group__ClassDriver__MSC__Common_1ggad5f995e6aa7f3c4cf01e369dae83ddd4a117340f6f7e567543b031f4cd311e7b1" prot="public">
+          <name>SCSI_CMD_TEST_UNIT_READY</name>
+          <initializer>= 0x00</initializer>
+          <briefdescription>
+<para>The SCSI Test Unit Ready command is used to determine if a device is ready to transfer data (read/write), i.e. if a disk has spun up, if a tape is loaded and ready etc. The device does not perform a self-test operation. </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__ClassDriver__MSC__Common_1ggad5f995e6aa7f3c4cf01e369dae83ddd4adaaa451130fe92c126a5a7031de1a25f" prot="public">
+          <name>SCSI_CMD_INQUIRY</name>
+          <initializer>= 0x12</initializer>
+          <briefdescription>
+<para>The SCSI Inquiry command is used to obtain basic information from a target device. </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__ClassDriver__MSC__Common_1ggad5f995e6aa7f3c4cf01e369dae83ddd4a68ae8c502e73b3c6e85b17efbbf7f8d9" prot="public">
+          <name>SCSI_CMD_MODE_SELECT_6</name>
+          <initializer>= 0x15</initializer>
+          <briefdescription>
+<para>provides a means for the application client to specify medium, logical unit, or peripheral device parameters to the device server. Device servers that implement the MODE SELECT(6) command shall also implement the MODE SENSE(6) command. Application clients should issue MODE SENSE(6) prior to each MODE SELECT(6) to determine supported mode pages, page lengths, and other parameters. </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__ClassDriver__MSC__Common_1ggad5f995e6aa7f3c4cf01e369dae83ddd4ad1eae0b1b180693ce3dc6645d1935152" prot="public">
+          <name>SCSI_CMD_MODE_SENSE_6</name>
+          <initializer>= 0x1A</initializer>
+          <briefdescription>
+<para>provides a means for a device server to report parameters to an application client. It is a complementary command to the MODE SELECT(6) command. Device servers that implement the MODE SENSE(6) command shall also implement the MODE SELECT(6) command. </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__ClassDriver__MSC__Common_1ggad5f995e6aa7f3c4cf01e369dae83ddd4a7b9c796eea337b9c3e9b45ca7c2a00c0" prot="public">
+          <name>SCSI_CMD_START_STOP_UNIT</name>
+          <initializer>= 0x1B</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__ClassDriver__MSC__Common_1ggad5f995e6aa7f3c4cf01e369dae83ddd4a311251670e970f63bb12d5e936d95761" prot="public">
+          <name>SCSI_CMD_PREVENT_ALLOW_MEDIUM_REMOVAL</name>
+          <initializer>= 0x1E</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__ClassDriver__MSC__Common_1ggad5f995e6aa7f3c4cf01e369dae83ddd4a7a8b5c7b6db011cb6244012e21c02115" prot="public">
+          <name>SCSI_CMD_READ_CAPACITY_10</name>
+          <initializer>= 0x25</initializer>
+          <briefdescription>
+<para>The SCSI Read Capacity command is used to obtain data capacity information from a target device. </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__ClassDriver__MSC__Common_1ggad5f995e6aa7f3c4cf01e369dae83ddd4a5cf192d1e89d1553d238f67024d84fd9" prot="public">
+          <name>SCSI_CMD_REQUEST_SENSE</name>
+          <initializer>= 0x03</initializer>
+          <briefdescription>
+<para>The SCSI Request Sense command is part of the SCSI computer protocol standard. This command is used to obtain sense data <ndash/> status/error information <ndash/> from a target device. </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__ClassDriver__MSC__Common_1ggad5f995e6aa7f3c4cf01e369dae83ddd4a1c7c2d9842ea20accf2333d2a320f1c4" prot="public">
+          <name>SCSI_CMD_READ_FORMAT_CAPACITY</name>
+          <initializer>= 0x23</initializer>
+          <briefdescription>
+<para>The command allows the Host to request a list of the possible format capacities for an installed writable media. This command also has the capability to report the writable capacity for a media when it is installed. </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__ClassDriver__MSC__Common_1ggad5f995e6aa7f3c4cf01e369dae83ddd4a896bb16014025d5ee9c30767c37bb429" prot="public">
+          <name>SCSI_CMD_READ_10</name>
+          <initializer>= 0x28</initializer>
+          <briefdescription>
+<para>The READ (10) command requests that the device server read the specified logical block(s) and transfer them to the data-in buffer. </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__ClassDriver__MSC__Common_1ggad5f995e6aa7f3c4cf01e369dae83ddd4a64f64e86275d0618cc06512cac43e5e0" prot="public">
+          <name>SCSI_CMD_WRITE_10</name>
+          <initializer>= 0x2A</initializer>
+          <briefdescription>
+<para>The WRITE (10) command requests thatthe device server transfer the specified logical block(s) from the data-out buffer and write them. </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <briefdescription>
+<para>SCSI Command Operation Code. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/class/msc/msc.h" line="118" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/usb_subsys/class/msc/msc.h" bodystart="119" bodyend="131"/>
+      </memberdef>
+      <memberdef kind="enum" id="group__ClassDriver__MSC__Common_1ga85a3840e452fea9fd0f9ca4874b86e36" prot="public" static="no" strong="no">
+        <type></type>
+        <name>scsi_sense_key_type_t</name>
+        <enumvalue id="group__ClassDriver__MSC__Common_1gga85a3840e452fea9fd0f9ca4874b86e36ae50277968f2b50e8494337fbf34248c4" prot="public">
+          <name>SCSI_SENSE_NONE</name>
+          <initializer>= 0x00</initializer>
+          <briefdescription>
+<para>no specific Sense Key. This would be the case for a successful command </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__ClassDriver__MSC__Common_1gga85a3840e452fea9fd0f9ca4874b86e36a5affd6289d14076cb28c11abbfcd0d44" prot="public">
+          <name>SCSI_SENSE_RECOVERED_ERROR</name>
+          <initializer>= 0x01</initializer>
+          <briefdescription>
+<para>ndicates the last command completed successfully with some recovery action performed by the disc drive. </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__ClassDriver__MSC__Common_1gga85a3840e452fea9fd0f9ca4874b86e36a95864f5213691dbaa01be9765c1b8fdf" prot="public">
+          <name>SCSI_SENSE_NOT_READY</name>
+          <initializer>= 0x02</initializer>
+          <briefdescription>
+<para>Indicates the logical unit addressed cannot be accessed. </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__ClassDriver__MSC__Common_1gga85a3840e452fea9fd0f9ca4874b86e36aee36fec4dfaf3d088302b304a3a17f93" prot="public">
+          <name>SCSI_SENSE_MEDIUM_ERROR</name>
+          <initializer>= 0x03</initializer>
+          <briefdescription>
+<para>Indicates the command terminated with a non-recovered error condition. </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__ClassDriver__MSC__Common_1gga85a3840e452fea9fd0f9ca4874b86e36a4e4632664f2c769c59cd69b8c568f9ba" prot="public">
+          <name>SCSI_SENSE_HARDWARE_ERROR</name>
+          <initializer>= 0x04</initializer>
+          <briefdescription>
+<para>Indicates the disc drive detected a nonrecoverable hardware failure while performing the command or during a self test. </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__ClassDriver__MSC__Common_1gga85a3840e452fea9fd0f9ca4874b86e36a8c79ca59d26ea80d00c43cdc5b318f58" prot="public">
+          <name>SCSI_SENSE_ILLEGAL_REQUEST</name>
+          <initializer>= 0x05</initializer>
+          <briefdescription>
+<para>Indicates an illegal parameter in the command descriptor block or in the additional parameters. </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__ClassDriver__MSC__Common_1gga85a3840e452fea9fd0f9ca4874b86e36a936d7d9810eb7534716afe80b992ca38" prot="public">
+          <name>SCSI_SENSE_UNIT_ATTENTION</name>
+          <initializer>= 0x06</initializer>
+          <briefdescription>
+<para>Indicates the disc drive may have been reset. </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__ClassDriver__MSC__Common_1gga85a3840e452fea9fd0f9ca4874b86e36adae3573e896dba5c33dd88fd787237e0" prot="public">
+          <name>SCSI_SENSE_DATA_PROTECT</name>
+          <initializer>= 0x07</initializer>
+          <briefdescription>
+<para>Indicates that a command that reads or writes the medium was attempted on a block that is protected from this operation. The read or write operation is not performed. </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__ClassDriver__MSC__Common_1gga85a3840e452fea9fd0f9ca4874b86e36a51128f88022ec487ec6e69f63909728c" prot="public">
+          <name>SCSI_SENSE_FIRMWARE_ERROR</name>
+          <initializer>= 0x08</initializer>
+          <briefdescription>
+<para>Vendor specific sense key. </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__ClassDriver__MSC__Common_1gga85a3840e452fea9fd0f9ca4874b86e36afb2fd3e6cff3a9561b293005bd540f42" prot="public">
+          <name>SCSI_SENSE_ABORTED_COMMAND</name>
+          <initializer>= 0x0b</initializer>
+          <briefdescription>
+<para>Indicates the disc drive aborted the command. </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__ClassDriver__MSC__Common_1gga85a3840e452fea9fd0f9ca4874b86e36ad4cb99aae6a61fbdff9e30acf62c1d25" prot="public">
+          <name>SCSI_SENSE_EQUAL</name>
+          <initializer>= 0x0c</initializer>
+          <briefdescription>
+<para>Indicates a SEARCH DATA command has satisfied an equal comparison. </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__ClassDriver__MSC__Common_1gga85a3840e452fea9fd0f9ca4874b86e36a5627e8b68057d149e89c63ee4ece2c8f" prot="public">
+          <name>SCSI_SENSE_VOLUME_OVERFLOW</name>
+          <initializer>= 0x0d</initializer>
+          <briefdescription>
+<para>Indicates a buffered peripheral device has reached the end of medium partition and data remains in the buffer that has not been written to the medium. </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__ClassDriver__MSC__Common_1gga85a3840e452fea9fd0f9ca4874b86e36a9e9f51fc8d2482ee339932a64554315b" prot="public">
+          <name>SCSI_SENSE_MISCOMPARE</name>
+          <initializer>= 0x0e</initializer>
+          <briefdescription>
+<para>ndicates that the source data did not match the data read from the medium. </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <briefdescription>
+<para>SCSI Sense Key. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/class/msc/msc.h" line="134" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/usb_subsys/class/msc/msc.h" bodystart="135" bodyend="149"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="typedef">
+      <memberdef kind="typedef" id="group__ClassDriver__MSC__Common_1ga822e5cafac4f4e07f9514332fd648fef" prot="public" static="no">
+        <type>struct <ref refid="structTU__ATTR__PACKED" kindref="compound">TU_ATTR_PACKED</ref></type>
+        <definition>typedef struct TU_ATTR_PACKED msc_cbw_t</definition>
+        <argsstring></argsstring>
+        <name>msc_cbw_t</name>
+        <briefdescription>
+<para>Command Block Wrapper. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/class/msc/msc.h" line="98" column="10"/>
+      </memberdef>
+      <memberdef kind="typedef" id="group__ClassDriver__MSC__Common_1gadd138ea30cd714806ed5f743e9457419" prot="public" static="no">
+        <type>struct <ref refid="structTU__ATTR__PACKED" kindref="compound">TU_ATTR_PACKED</ref></type>
+        <definition>typedef struct TU_ATTR_PACKED msc_csw_t</definition>
+        <argsstring></argsstring>
+        <name>msc_csw_t</name>
+        <briefdescription>
+<para>Command Status Wrapper. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/class/msc/msc.h" line="109" column="10"/>
+      </memberdef>
+      <memberdef kind="typedef" id="group__ClassDriver__MSC__Common_1gacd41801e10c1ffe1f19d6779b01c91ea" prot="public" static="no">
+        <type>struct <ref refid="structTU__ATTR__PACKED" kindref="compound">TU_ATTR_PACKED</ref></type>
+        <definition>typedef struct TU_ATTR_PACKED scsi_test_unit_ready_t</definition>
+        <argsstring></argsstring>
+        <name>scsi_test_unit_ready_t</name>
+        <briefdescription>
+<para>SCSI Test Unit Ready Command. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/class/msc/msc.h" line="162" column="24"/>
+      </memberdef>
+      <memberdef kind="typedef" id="group__ClassDriver__MSC__Common_1ga74aa951cff1048adda09233012ef6879" prot="public" static="no">
+        <type>struct <ref refid="structTU__ATTR__PACKED" kindref="compound">TU_ATTR_PACKED</ref></type>
+        <definition>typedef struct TU_ATTR_PACKED scsi_inquiry_t</definition>
+        <argsstring></argsstring>
+        <name>scsi_inquiry_t</name>
+        <briefdescription>
+<para>SCSI Inquiry Command. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/class/msc/msc.h" line="175" column="16"/>
+      </memberdef>
+      <memberdef kind="typedef" id="group__ClassDriver__MSC__Common_1ga5c45e64bbbdcd3111dcdc92a152dde20" prot="public" static="no">
+        <type>struct <ref refid="structTU__ATTR__PACKED" kindref="compound">TU_ATTR_PACKED</ref></type>
+        <definition>typedef struct TU_ATTR_PACKED scsi_request_sense_t</definition>
+        <argsstring></argsstring>
+        <name>scsi_request_sense_t</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/class/msc/msc.h" line="175" column="37"/>
+      </memberdef>
+      <memberdef kind="typedef" id="group__ClassDriver__MSC__Common_1ga53dbaa53d961afe194eda05b77a1d2fd" prot="public" static="no">
+        <type>struct <ref refid="structTU__ATTR__PACKED" kindref="compound">TU_ATTR_PACKED</ref></type>
+        <definition>typedef struct TU_ATTR_PACKED scsi_inquiry_resp_t</definition>
+        <argsstring></argsstring>
+        <name>scsi_inquiry_resp_t</name>
+        <briefdescription>
+<para>SCSI Inquiry Response Data. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/class/msc/msc.h" line="221" column="21"/>
+      </memberdef>
+      <memberdef kind="typedef" id="group__ClassDriver__MSC__Common_1gac26a185708e7fcaf806976d947ccc34b" prot="public" static="no">
+        <type>struct <ref refid="structTU__ATTR__PACKED" kindref="compound">TU_ATTR_PACKED</ref></type>
+        <definition>typedef struct TU_ATTR_PACKED scsi_sense_fixed_resp_t</definition>
+        <argsstring></argsstring>
+        <name>scsi_sense_fixed_resp_t</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/class/msc/msc.h" line="248" column="25"/>
+      </memberdef>
+      <memberdef kind="typedef" id="group__ClassDriver__MSC__Common_1gae1424ce4f7a3bcf2828c5c3e43106914" prot="public" static="no">
+        <type>struct <ref refid="structTU__ATTR__PACKED" kindref="compound">TU_ATTR_PACKED</ref></type>
+        <definition>typedef struct TU_ATTR_PACKED scsi_mode_sense6_t</definition>
+        <argsstring></argsstring>
+        <name>scsi_mode_sense6_t</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/class/msc/msc.h" line="266" column="20"/>
+      </memberdef>
+      <memberdef kind="typedef" id="group__ClassDriver__MSC__Common_1ga7b89d3c5693d27ae447a681e14feea80" prot="public" static="no">
+        <type>struct <ref refid="structTU__ATTR__PACKED" kindref="compound">TU_ATTR_PACKED</ref></type>
+        <definition>typedef struct TU_ATTR_PACKED scsi_mode_sense6_resp_t</definition>
+        <argsstring></argsstring>
+        <name>scsi_mode_sense6_resp_t</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/class/msc/msc.h" line="280" column="25"/>
+      </memberdef>
+      <memberdef kind="typedef" id="group__ClassDriver__MSC__Common_1ga9a1dcd11b33cce913340cf33802a6f75" prot="public" static="no">
+        <type>struct <ref refid="structTU__ATTR__PACKED" kindref="compound">TU_ATTR_PACKED</ref></type>
+        <definition>typedef struct TU_ATTR_PACKED scsi_prevent_allow_medium_removal_t</definition>
+        <argsstring></argsstring>
+        <name>scsi_prevent_allow_medium_removal_t</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/class/msc/msc.h" line="290" column="37"/>
+      </memberdef>
+      <memberdef kind="typedef" id="group__ClassDriver__MSC__Common_1ga80fe4f493de3c359529e102e3adb0552" prot="public" static="no">
+        <type>struct <ref refid="structTU__ATTR__PACKED" kindref="compound">TU_ATTR_PACKED</ref></type>
+        <definition>typedef struct TU_ATTR_PACKED scsi_start_stop_unit_t</definition>
+        <argsstring></argsstring>
+        <name>scsi_start_stop_unit_t</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/class/msc/msc.h" line="313" column="24"/>
+      </memberdef>
+      <memberdef kind="typedef" id="group__ClassDriver__MSC__Common_1gaddae4dac7692631a6d295d1b80d96133" prot="public" static="no">
+        <type>struct <ref refid="structTU__ATTR__PACKED" kindref="compound">TU_ATTR_PACKED</ref></type>
+        <definition>typedef struct TU_ATTR_PACKED scsi_read_format_capacity_t</definition>
+        <argsstring></argsstring>
+        <name>scsi_read_format_capacity_t</name>
+        <briefdescription>
+<para>SCSI Read Format Capacity: Write Capacity. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/class/msc/msc.h" line="327" column="29"/>
+      </memberdef>
+      <memberdef kind="typedef" id="group__ClassDriver__MSC__Common_1gaaf3e4229e8a4ec8239cdfc804490cae9" prot="public" static="no">
+        <type>struct <ref refid="structTU__ATTR__PACKED" kindref="compound">TU_ATTR_PACKED</ref></type>
+        <definition>typedef struct TU_ATTR_PACKED scsi_read_format_capacity_data_t</definition>
+        <argsstring></argsstring>
+        <name>scsi_read_format_capacity_data_t</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/class/msc/msc.h" line="341" column="34"/>
+      </memberdef>
+      <memberdef kind="typedef" id="group__ClassDriver__MSC__Common_1ga505c6929681cc45714008e1ab585794f" prot="public" static="no">
+        <type>struct <ref refid="structTU__ATTR__PACKED" kindref="compound">TU_ATTR_PACKED</ref></type>
+        <definition>typedef struct TU_ATTR_PACKED scsi_read_capacity10_t</definition>
+        <argsstring></argsstring>
+        <name>scsi_read_capacity10_t</name>
+        <briefdescription>
+<para>SCSI Read Capacity 10 Command: Read Capacity. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/class/msc/msc.h" line="359" column="24"/>
+      </memberdef>
+      <memberdef kind="typedef" id="group__ClassDriver__MSC__Common_1ga82ab2e83dd6f762294c3c20fbc367414" prot="public" static="no">
+        <type>struct <ref refid="structTU__ATTR__PACKED" kindref="compound">TU_ATTR_PACKED</ref></type>
+        <definition>typedef struct TU_ATTR_PACKED scsi_read10_t</definition>
+        <argsstring></argsstring>
+        <name>scsi_read10_t</name>
+        <briefdescription>
+<para>SCSI Read 10 Command. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/class/msc/msc.h" line="380" column="15"/>
+      </memberdef>
+      <memberdef kind="typedef" id="group__ClassDriver__MSC__Common_1ga87709f2def5d51890e7f62bcc69943fa" prot="public" static="no">
+        <type>struct <ref refid="structTU__ATTR__PACKED" kindref="compound">TU_ATTR_PACKED</ref></type>
+        <definition>typedef struct TU_ATTR_PACKED scsi_write10_t</definition>
+        <argsstring></argsstring>
+        <name>scsi_write10_t</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/class/msc/msc.h" line="380" column="30"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="func">
+      <memberdef kind="function" id="group__ClassDriver__MSC__Common_1ga2e4523e174d3d84d131a59801b4b8e54" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TU_VERIFY_STATIC</definition>
+        <argsstring>(sizeof(msc_cbw_t)==31, &quot;size is not correct&quot;)</argsstring>
+        <name>TU_VERIFY_STATIC</name>
+        <param>
+          <type>sizeof(<ref refid="group__ClassDriver__MSC__Common_1ga822e5cafac4f4e07f9514332fd648fef" kindref="member">msc_cbw_t</ref>)</type>
+          <defval>=31</defval>
+        </param>
+        <param>
+          <type>&quot;size is not correct&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/class/msc/msc.h" line="100" column="1" declfile="arcs-base/hal/chip/arcs/driver/usb_subsys/class/msc/msc.h" declline="100" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="group__ClassDriver__MSC__Common_1ga97920316681968e0477586fdc7e71f81" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TU_VERIFY_STATIC</definition>
+        <argsstring>(sizeof(scsi_read_capacity10_resp_t)==8, &quot;size is not correct&quot;)</argsstring>
+        <name>TU_VERIFY_STATIC</name>
+        <param>
+          <type>sizeof(<ref refid="structscsi__read__capacity10__resp__t" kindref="compound">scsi_read_capacity10_resp_t</ref>)</type>
+          <defval>=8</defval>
+        </param>
+        <param>
+          <type>&quot;size is not correct&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/class/msc/msc.h" line="369" column="1" declfile="arcs-base/hal/chip/arcs/driver/usb_subsys/class/msc/msc.h" declline="369" declcolumn="1"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+  </compounddef>
+</doxygen>

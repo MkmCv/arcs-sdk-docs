@@ -1,0 +1,6 @@
+var structNEW__DFE__REG__TX__CFR__TPC0__PARA1__2__BITS =
+[
+    [ "REG_CFR_TPC0_THRAMPLINEARSINGLE", "structNEW__DFE__REG__TX__CFR__TPC0__PARA1__2__BITS.html#a94708ef4b38404441667e2a1010a3564", null ],
+    [ "REG_CFR_TPC0_THRPOWERLINEAR", "structNEW__DFE__REG__TX__CFR__TPC0__PARA1__2__BITS.html#a4ae0cc687a974b3e56c6c5f86c535251", null ],
+    [ "RESV_23_31", "structNEW__DFE__REG__TX__CFR__TPC0__PARA1__2__BITS.html#a914b1928e3f74ef4eb000cf543f78fad", null ]
+];

@@ -1,0 +1,9 @@
+var structWIFI__RIU__REG__RWNXFECTRL1__BITS =
+[
+    [ "RESV_15_15", "structWIFI__RIU__REG__RWNXFECTRL1__BITS.html#a1587cb4e24345077dec073628ef9da77", null ],
+    [ "RESV_23_31", "structWIFI__RIU__REG__RWNXFECTRL1__BITS.html#adc6cec73f1758ec496bb15d2b9cdc1b0", null ],
+    [ "RESV_7_7", "structWIFI__RIU__REG__RWNXFECTRL1__BITS.html#a23795a17cd3ca3e90407fbbd62720ab4", null ],
+    [ "TX20DIGGAINLIN1", "structWIFI__RIU__REG__RWNXFECTRL1__BITS.html#a5a91ec149f94724d70b9129067c83b01", null ],
+    [ "TX40DIGGAINLIN1", "structWIFI__RIU__REG__RWNXFECTRL1__BITS.html#a8d5585390257316650bc2fcd24b50d66", null ],
+    [ "TX80DIGGAINLIN1", "structWIFI__RIU__REG__RWNXFECTRL1__BITS.html#a378740d32f584fcc0f279933e38ae2d7", null ]
+];

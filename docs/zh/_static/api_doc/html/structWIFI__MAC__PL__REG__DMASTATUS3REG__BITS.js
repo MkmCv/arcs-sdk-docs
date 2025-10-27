@@ -1,0 +1,7 @@
+var structWIFI__MAC__PL__REG__DMASTATUS3REG__BITS =
+[
+    [ "RESV_0_3", "structWIFI__MAC__PL__REG__DMASTATUS3REG__BITS.html#a56d6af279b855bf93870ad749f2b43b4", null ],
+    [ "RESV_6_31", "structWIFI__MAC__PL__REG__DMASTATUS3REG__BITS.html#a1db75c4266a386a1925077061fc08c01", null ],
+    [ "RXHDRBUSERR", "structWIFI__MAC__PL__REG__DMASTATUS3REG__BITS.html#aefa8141fe8d7cd05660b146ce5362b13", null ],
+    [ "RXPAYBUSERR", "structWIFI__MAC__PL__REG__DMASTATUS3REG__BITS.html#ab32e8f2daafe92e6ae6d2ee27f3e9725", null ]
+];

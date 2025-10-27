@@ -1,0 +1,5 @@
+var structBT__MODEM__REG__BT__RX__SYNC__CORR__CODED__BITS =
+[
+    [ "RX_COARSE_CORR_THD_CODED", "structBT__MODEM__REG__BT__RX__SYNC__CORR__CODED__BITS.html#ab7096b6a0ac93faf8209cf0d123385ba", null ],
+    [ "RX_COARSE_CORR_THD_CODED_DC", "structBT__MODEM__REG__BT__RX__SYNC__CORR__CODED__BITS.html#a80f6725b15636dd00ad7d948bccb7bb0", null ]
+];

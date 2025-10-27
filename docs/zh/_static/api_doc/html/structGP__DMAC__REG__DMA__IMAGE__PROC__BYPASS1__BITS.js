@@ -1,0 +1,5 @@
+var structGP__DMAC__REG__DMA__IMAGE__PROC__BYPASS1__BITS =
+[
+    [ "CFG_YUV_UNPACK_BYPASS", "structGP__DMAC__REG__DMA__IMAGE__PROC__BYPASS1__BITS.html#a3f684989c7a411c73b56eaf2ee79b056", null ],
+    [ "RESV_4_31", "structGP__DMAC__REG__DMA__IMAGE__PROC__BYPASS1__BITS.html#a6bd0583c3530b9f36ca4b051e7e0dbdc", null ]
+];

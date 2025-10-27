@@ -1,0 +1,9 @@
+var structWIFI__MDMCFG__REG__RXTDCTRL1__BITS =
+[
+    [ "HTSTFMCSWAITEN", "structWIFI__MDMCFG__REG__RXTDCTRL1__BITS.html#a298e3ff02e4cb37e2f50a602373d8b9f", null ],
+    [ "RESV_0_3", "structWIFI__MDMCFG__REG__RXTDCTRL1__BITS.html#a661d1dd372530f5129c98736180c669e", null ],
+    [ "RESV_5_7", "structWIFI__MDMCFG__REG__RXTDCTRL1__BITS.html#a7804a3f500e11625760a0c0da5cd002d", null ],
+    [ "RESV_9_23", "structWIFI__MDMCFG__REG__RXTDCTRL1__BITS.html#aae938e90751fed703198839b57c0cdc8", null ],
+    [ "RXTDDCEN", "structWIFI__MDMCFG__REG__RXTDCTRL1__BITS.html#adac8e7845d42c3735e0f21afe66ea267", null ],
+    [ "TDDCHTSTFMARGIN", "structWIFI__MDMCFG__REG__RXTDCTRL1__BITS.html#a9b9cdd64d48f93ac0b8197ad8cb2916d", null ]
+];

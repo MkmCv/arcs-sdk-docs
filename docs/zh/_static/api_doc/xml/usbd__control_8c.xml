@@ -1,0 +1,311 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="usbd__control_8c" kind="file" language="C++">
+    <compoundname>usbd_control.c</compoundname>
+    <includes refid="tusb__option_8h" local="yes">tusb_option.h</includes>
+    <incdepgraph>
+      <node id="1">
+        <label>arcs-base/hal/chip/arcs/driver/usb_subsys/device/usbd_control.c</label>
+        <link refid="usbd__control_8c"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+      <node id="3">
+        <label>tusb_config.h</label>
+        <link refid="tusb__config_8h"/>
+      </node>
+      <node id="2">
+        <label>tusb_option.h</label>
+        <link refid="tusb__option_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+    </incdepgraph>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="comment">/*</highlight></codeline>
+<codeline lineno="2"><highlight class="comment"><sp/>*<sp/>The<sp/>MIT<sp/>License<sp/>(MIT)</highlight></codeline>
+<codeline lineno="3"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="4"><highlight class="comment"><sp/>*<sp/>Copyright<sp/>(c)<sp/>2019<sp/>Ha<sp/>Thach<sp/>(tinyusb.org)</highlight></codeline>
+<codeline lineno="5"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="6"><highlight class="comment"><sp/>*<sp/>Permission<sp/>is<sp/>hereby<sp/>granted,<sp/>free<sp/>of<sp/>charge,<sp/>to<sp/>any<sp/>person<sp/>obtaining<sp/>a<sp/>copy</highlight></codeline>
+<codeline lineno="7"><highlight class="comment"><sp/>*<sp/>of<sp/>this<sp/>software<sp/>and<sp/>associated<sp/>documentation<sp/>files<sp/>(the<sp/>&quot;Software&quot;),<sp/>to<sp/>deal</highlight></codeline>
+<codeline lineno="8"><highlight class="comment"><sp/>*<sp/>in<sp/>the<sp/>Software<sp/>without<sp/>restriction,<sp/>including<sp/>without<sp/>limitation<sp/>the<sp/>rights</highlight></codeline>
+<codeline lineno="9"><highlight class="comment"><sp/>*<sp/>to<sp/>use,<sp/>copy,<sp/>modify,<sp/>merge,<sp/>publish,<sp/>distribute,<sp/>sublicense,<sp/>and/or<sp/>sell</highlight></codeline>
+<codeline lineno="10"><highlight class="comment"><sp/>*<sp/>copies<sp/>of<sp/>the<sp/>Software,<sp/>and<sp/>to<sp/>permit<sp/>persons<sp/>to<sp/>whom<sp/>the<sp/>Software<sp/>is</highlight></codeline>
+<codeline lineno="11"><highlight class="comment"><sp/>*<sp/>furnished<sp/>to<sp/>do<sp/>so,<sp/>subject<sp/>to<sp/>the<sp/>following<sp/>conditions:</highlight></codeline>
+<codeline lineno="12"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="13"><highlight class="comment"><sp/>*<sp/>The<sp/>above<sp/>copyright<sp/>notice<sp/>and<sp/>this<sp/>permission<sp/>notice<sp/>shall<sp/>be<sp/>included<sp/>in</highlight></codeline>
+<codeline lineno="14"><highlight class="comment"><sp/>*<sp/>all<sp/>copies<sp/>or<sp/>substantial<sp/>portions<sp/>of<sp/>the<sp/>Software.</highlight></codeline>
+<codeline lineno="15"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="16"><highlight class="comment"><sp/>*<sp/>THE<sp/>SOFTWARE<sp/>IS<sp/>PROVIDED<sp/>&quot;AS<sp/>IS&quot;,<sp/>WITHOUT<sp/>WARRANTY<sp/>OF<sp/>ANY<sp/>KIND,<sp/>EXPRESS<sp/>OR</highlight></codeline>
+<codeline lineno="17"><highlight class="comment"><sp/>*<sp/>IMPLIED,<sp/>INCLUDING<sp/>BUT<sp/>NOT<sp/>LIMITED<sp/>TO<sp/>THE<sp/>WARRANTIES<sp/>OF<sp/>MERCHANTABILITY,</highlight></codeline>
+<codeline lineno="18"><highlight class="comment"><sp/>*<sp/>FITNESS<sp/>FOR<sp/>A<sp/>PARTICULAR<sp/>PURPOSE<sp/>AND<sp/>NONINFRINGEMENT.<sp/>IN<sp/>NO<sp/>EVENT<sp/>SHALL<sp/>THE</highlight></codeline>
+<codeline lineno="19"><highlight class="comment"><sp/>*<sp/>AUTHORS<sp/>OR<sp/>COPYRIGHT<sp/>HOLDERS<sp/>BE<sp/>LIABLE<sp/>FOR<sp/>ANY<sp/>CLAIM,<sp/>DAMAGES<sp/>OR<sp/>OTHER</highlight></codeline>
+<codeline lineno="20"><highlight class="comment"><sp/>*<sp/>LIABILITY,<sp/>WHETHER<sp/>IN<sp/>AN<sp/>ACTION<sp/>OF<sp/>CONTRACT,<sp/>TORT<sp/>OR<sp/>OTHERWISE,<sp/>ARISING<sp/>FROM,</highlight></codeline>
+<codeline lineno="21"><highlight class="comment"><sp/>*<sp/>OUT<sp/>OF<sp/>OR<sp/>IN<sp/>CONNECTION<sp/>WITH<sp/>THE<sp/>SOFTWARE<sp/>OR<sp/>THE<sp/>USE<sp/>OR<sp/>OTHER<sp/>DEALINGS<sp/>IN</highlight></codeline>
+<codeline lineno="22"><highlight class="comment"><sp/>*<sp/>THE<sp/>SOFTWARE.</highlight></codeline>
+<codeline lineno="23"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="24"><highlight class="comment"><sp/>*<sp/>This<sp/>file<sp/>is<sp/>part<sp/>of<sp/>the<sp/>TinyUSB<sp/>stack.</highlight></codeline>
+<codeline lineno="25"><highlight class="comment"><sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="26"><highlight class="normal"></highlight></codeline>
+<codeline lineno="27"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="tusb__option_8h" kindref="compound">tusb_option.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="28"><highlight class="normal"></highlight></codeline>
+<codeline lineno="29"><highlight class="normal"></highlight><highlight class="preprocessor">#if<sp/>TUSB_OPT_DEVICE_ENABLED</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="30"><highlight class="normal"></highlight></codeline>
+<codeline lineno="31"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="tusb_8h" kindref="compound">tusb.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="32"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="usbd__pvt_8h" kindref="compound">device/usbd_pvt.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="33"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="dcd_8h" kindref="compound">dcd.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="34"><highlight class="normal"></highlight></codeline>
+<codeline lineno="35"><highlight class="normal"></highlight><highlight class="preprocessor">#if<sp/>CFG_TUSB_DEBUG<sp/>&gt;=<sp/>2</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="36"><highlight class="normal"></highlight><highlight class="keyword">extern</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>usbd_driver_print_control_complete_name(<ref refid="usbd__pvt_8h_1aef6dd2f07415e20f21b651f2de8aae30" kindref="member">usbd_control_xfer_cb_t</ref><sp/><ref refid="touch__axs15231b_8c_1abda0f37dcac959823ce934ab3326e329" kindref="member">callback</ref>);</highlight></codeline>
+<codeline lineno="37"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="38"><highlight class="normal"></highlight></codeline>
+<codeline lineno="39"><highlight class="normal"></highlight><highlight class="keyword">enum</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="40"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="41"><highlight class="normal"><sp/><sp/>EDPT_CTRL_OUT<sp/>=<sp/>0x00,</highlight></codeline>
+<codeline lineno="42"><highlight class="normal"><sp/><sp/>EDPT_CTRL_IN<sp/><sp/>=<sp/>0x80</highlight></codeline>
+<codeline lineno="43"><highlight class="normal">};</highlight></codeline>
+<codeline lineno="44"><highlight class="normal"></highlight></codeline>
+<codeline lineno="45"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">struct</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="46"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="47"><highlight class="normal"><sp/><sp/><ref refid="structTU__ATTR__PACKED" kindref="compound">tusb_control_request_t</ref><sp/>request;</highlight></codeline>
+<codeline lineno="48"><highlight class="normal"></highlight></codeline>
+<codeline lineno="49"><highlight class="normal"><sp/><sp/>uint8_t*<sp/><ref refid="structbuffer" kindref="compound">buffer</ref>;</highlight></codeline>
+<codeline lineno="50"><highlight class="normal"><sp/><sp/>uint16_t<sp/>data_len;</highlight></codeline>
+<codeline lineno="51"><highlight class="normal"><sp/><sp/>uint16_t<sp/>total_xferred;</highlight></codeline>
+<codeline lineno="52"><highlight class="normal"></highlight></codeline>
+<codeline lineno="53"><highlight class="normal"><sp/><sp/><ref refid="usbd__pvt_8h_1aef6dd2f07415e20f21b651f2de8aae30" kindref="member">usbd_control_xfer_cb_t</ref><sp/>complete_cb;</highlight></codeline>
+<codeline lineno="54"><highlight class="normal">}<sp/>usbd_control_xfer_t;</highlight></codeline>
+<codeline lineno="55"><highlight class="normal"></highlight></codeline>
+<codeline lineno="56"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/>usbd_control_xfer_t<sp/>_ctrl_xfer;</highlight></codeline>
+<codeline lineno="57"><highlight class="normal"></highlight></codeline>
+<codeline lineno="58"><highlight class="normal"></highlight><highlight class="preprocessor">#if<sp/>CFG_INTERNAL_CTRL_BUF</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="59"><highlight class="normal"><ref refid="tusb__config_8h_1a360b21fa11ef498d9c4dc49428ab780f" kindref="member">CFG_TUSB_MEM_SECTION</ref><sp/><ref refid="tusb__config_8h_1ae46ca7dc14babee346d8af7aa8db403e" kindref="member">CFG_TUSB_MEM_ALIGN</ref></highlight></codeline>
+<codeline lineno="60"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/>uint8_t<sp/>_usbd_ctrl_buf[<ref refid="tusb__config_8h_1a9b99a70dc9fc74ecc23108ab18bbebe4" kindref="member">CFG_TUD_ENDPOINT0_SIZE</ref>];<sp/></highlight><highlight class="comment">//TODO:<sp/>BSD:<sp/>it&apos;s<sp/>better<sp/>to<sp/>remove<sp/>it!</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="61"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="62"><highlight class="normal"></highlight></codeline>
+<codeline lineno="63"><highlight class="normal"></highlight><highlight class="comment">//--------------------------------------------------------------------+</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="64"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Application<sp/>API</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="65"><highlight class="normal"></highlight><highlight class="comment">//--------------------------------------------------------------------+</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="66"><highlight class="normal"></highlight></codeline>
+<codeline lineno="67"><highlight class="normal"></highlight><highlight class="preprocessor">#if<sp/>CFG_TUD_IGNORE_EP0_STATUS_STAGE</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="68"><highlight class="normal"></highlight></codeline>
+<codeline lineno="69"><highlight class="normal"></highlight><highlight class="comment">//<sp/>stub<sp/>function,<sp/>only<sp/>to<sp/>avoid<sp/>compiling<sp/>error!</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="70"><highlight class="normal"></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="usbd_8h_1ac6d1facfa117d185b95666a4ffe9810f" kindref="member">tud_control_status</ref>(uint8_t<sp/>rhport,<sp/><ref refid="structTU__ATTR__PACKED" kindref="compound">tusb_control_request_t</ref><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>*<sp/>request)</highlight></codeline>
+<codeline lineno="71"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="72"><highlight class="normal"><sp/><sp/><sp/><sp/>(void)<sp/>rhport;</highlight></codeline>
+<codeline lineno="73"><highlight class="normal"><sp/><sp/><sp/><sp/>(void)<sp/>request;</highlight></codeline>
+<codeline lineno="74"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">true</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="75"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="76"><highlight class="normal"></highlight></codeline>
+<codeline lineno="77"><highlight class="normal"></highlight><highlight class="preprocessor">#else</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="78"><highlight class="normal"></highlight></codeline>
+<codeline lineno="79"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Queue<sp/>ZLP<sp/>status<sp/>transaction</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="80"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">inline</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>_status_stage_xact(uint8_t<sp/>rhport,<sp/><ref refid="structTU__ATTR__PACKED" kindref="compound">tusb_control_request_t</ref><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>*<sp/>request)</highlight></codeline>
+<codeline lineno="81"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="82"><highlight class="normal"><sp/><sp/></highlight><highlight class="comment">//<sp/>Opposite<sp/>to<sp/>endpoint<sp/>in<sp/>Data<sp/>Phase</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="83"><highlight class="normal"><sp/><sp/>uint8_t<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>ep_addr<sp/>=<sp/>request-&gt;<ref refid="structTU__ATTR__PACKED_1ae0961631af1bdd4bb3ac6fec7b5d15c0" kindref="member">bmRequestType_bit</ref>.direction<sp/>?<sp/>EDPT_CTRL_OUT<sp/>:<sp/>EDPT_CTRL_IN;</highlight></codeline>
+<codeline lineno="84"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="usbd__pvt_8h_1a1d99d60671f7eaab6b740011e95c2eaf" kindref="member">usbd_edpt_xfer</ref>(rhport,<sp/>ep_addr,<sp/><ref refid="ic__message_8c_1a070d2ce7b6bb7e5c05602aa8c308d0c4" kindref="member">NULL</ref>,<sp/>0);</highlight></codeline>
+<codeline lineno="85"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="86"><highlight class="normal"></highlight></codeline>
+<codeline lineno="87"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Status<sp/>phase</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="88"><highlight class="normal"></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="usbd_8h_1ac6d1facfa117d185b95666a4ffe9810f" kindref="member">tud_control_status</ref>(uint8_t<sp/>rhport,<sp/><ref refid="structTU__ATTR__PACKED" kindref="compound">tusb_control_request_t</ref><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>*<sp/>request)</highlight></codeline>
+<codeline lineno="89"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="90"><highlight class="normal"></highlight><highlight class="comment">/*</highlight></codeline>
+<codeline lineno="91"><highlight class="comment"><sp/><sp/><sp/><sp/>//BSD:<sp/>save<sp/>request<sp/>if<sp/>not<sp/>NULL,<sp/>and<sp/>use<sp/>saved<sp/>request<sp/>if<sp/>NULL</highlight></codeline>
+<codeline lineno="92"><highlight class="comment"><sp/><sp/><sp/><sp/>if<sp/>(request<sp/>!=<sp/>NULL)<sp/>{</highlight></codeline>
+<codeline lineno="93"><highlight class="comment"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>_ctrl_xfer.request<sp/><sp/><sp/><sp/><sp/><sp/><sp/>=<sp/>(*request);</highlight></codeline>
+<codeline lineno="94"><highlight class="comment"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>_ctrl_xfer.buffer<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>=<sp/>NULL;</highlight></codeline>
+<codeline lineno="95"><highlight class="comment"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>_ctrl_xfer.total_xferred<sp/>=<sp/>0;</highlight></codeline>
+<codeline lineno="96"><highlight class="comment"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>_ctrl_xfer.data_len<sp/><sp/><sp/><sp/><sp/><sp/>=<sp/>0;</highlight></codeline>
+<codeline lineno="97"><highlight class="comment"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="98"><highlight class="comment"><sp/><sp/><sp/><sp/>return<sp/>_status_stage_xact(rhport,<sp/>request<sp/>?<sp/>request<sp/>:<sp/>&amp;_ctrl_xfer.request);</highlight></codeline>
+<codeline lineno="99"><highlight class="comment">*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="100"><highlight class="normal"></highlight></codeline>
+<codeline lineno="101"><highlight class="normal"><sp/><sp/>_ctrl_xfer.request<sp/><sp/><sp/><sp/><sp/><sp/><sp/>=<sp/>(*request);</highlight></codeline>
+<codeline lineno="102"><highlight class="normal"><sp/><sp/>_ctrl_xfer.buffer<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>=<sp/><ref refid="ic__message_8c_1a070d2ce7b6bb7e5c05602aa8c308d0c4" kindref="member">NULL</ref>;</highlight></codeline>
+<codeline lineno="103"><highlight class="normal"><sp/><sp/>_ctrl_xfer.total_xferred<sp/>=<sp/>0;</highlight></codeline>
+<codeline lineno="104"><highlight class="normal"><sp/><sp/>_ctrl_xfer.data_len<sp/><sp/><sp/><sp/><sp/><sp/>=<sp/>0;</highlight></codeline>
+<codeline lineno="105"><highlight class="normal"></highlight></codeline>
+<codeline lineno="106"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>_status_stage_xact(rhport,<sp/>request);</highlight></codeline>
+<codeline lineno="107"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="108"><highlight class="normal"></highlight></codeline>
+<codeline lineno="109"><highlight class="normal"></highlight><highlight class="preprocessor">#endif<sp/></highlight><highlight class="comment">//<sp/>!CFG_TUD_IGNORE_EP0_STATUS_STAGE</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="110"><highlight class="normal"></highlight></codeline>
+<codeline lineno="111"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Queue<sp/>a<sp/>transaction<sp/>in<sp/>Data<sp/>Stage</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="112"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Each<sp/>transaction<sp/>has<sp/>up<sp/>to<sp/>Endpoint0&apos;s<sp/>max<sp/>packet<sp/>size.</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="113"><highlight class="normal"></highlight><highlight class="comment">//<sp/>This<sp/>function<sp/>can<sp/>also<sp/>transfer<sp/>an<sp/>zero-length<sp/>packet</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="114"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>_data_stage_xact(uint8_t<sp/>rhport)</highlight></codeline>
+<codeline lineno="115"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="116"><highlight class="normal"><sp/><sp/>uint16_t<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>xact_len<sp/>=<sp/><ref refid="group__Group__CommonH_1gaebffea1e72ddf20f6cf6ce1652acd87e" kindref="member">tu_min16</ref>(_ctrl_xfer.data_len<sp/>-<sp/>_ctrl_xfer.total_xferred,<sp/><ref refid="tusb__config_8h_1a9b99a70dc9fc74ecc23108ab18bbebe4" kindref="member">CFG_TUD_ENDPOINT0_SIZE</ref>);</highlight></codeline>
+<codeline lineno="117"><highlight class="normal"></highlight><highlight class="comment">//<sp/><sp/>uint16_t<sp/>xact_len<sp/>=<sp/>_ctrl_xfer.data_len<sp/>-<sp/>_ctrl_xfer.total_xferred;<sp/>//<sp/>send<sp/>all<sp/>data<sp/>by<sp/>default,<sp/>support<sp/>IN<sp/>only<sp/>now</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="118"><highlight class="normal"></highlight><highlight class="comment">//<sp/><sp/>if<sp/>(_ctrl_xfer.request.bmRequestType_bit.direction<sp/>==<sp/>TUSB_DIR_OUT<sp/>&amp;&amp;<sp/>xact_len<sp/>&gt;<sp/>CFG_TUD_ENDPOINT0_SIZE)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="119"><highlight class="normal"></highlight><highlight class="comment">//<sp/><sp/><sp/><sp/><sp/><sp/>xact_len<sp/>=<sp/>CFG_TUD_ENDPOINT0_SIZE;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="120"><highlight class="normal"></highlight></codeline>
+<codeline lineno="121"><highlight class="normal"><sp/><sp/>uint8_t<sp/>ep_addr<sp/>=<sp/>EDPT_CTRL_OUT;</highlight></codeline>
+<codeline lineno="122"><highlight class="normal"></highlight></codeline>
+<codeline lineno="123"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(<sp/>_ctrl_xfer.request.bmRequestType_bit.direction<sp/>==<sp/><ref refid="group__USBDef__Type_1gga0c1b25b161b272f5f39e4ba49478289ca29e402c2558d1a97a08294c5d1837444" kindref="member">TUSB_DIR_IN</ref><sp/>)</highlight></codeline>
+<codeline lineno="124"><highlight class="normal"><sp/><sp/>{</highlight></codeline>
+<codeline lineno="125"><highlight class="normal"><sp/><sp/><sp/><sp/>ep_addr<sp/>=<sp/>EDPT_CTRL_IN;</highlight></codeline>
+<codeline lineno="126"><highlight class="normal"></highlight><highlight class="preprocessor">#if<sp/>CFG_INTERNAL_CTRL_BUF</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="127"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(<sp/>xact_len<sp/>)<sp/>memcpy(_usbd_ctrl_buf,<sp/>_ctrl_xfer.buffer,<sp/>xact_len);</highlight></codeline>
+<codeline lineno="128"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="129"><highlight class="normal"><sp/><sp/>}</highlight></codeline>
+<codeline lineno="130"><highlight class="normal"></highlight></codeline>
+<codeline lineno="131"><highlight class="normal"></highlight><highlight class="preprocessor">#if<sp/>CFG_INTERNAL_CTRL_BUF</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="132"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="usbd__pvt_8h_1a1d99d60671f7eaab6b740011e95c2eaf" kindref="member">usbd_edpt_xfer</ref>(rhport,<sp/>ep_addr,<sp/>xact_len<sp/>?<sp/>_usbd_ctrl_buf<sp/>:<sp/><ref refid="ic__message_8c_1a070d2ce7b6bb7e5c05602aa8c308d0c4" kindref="member">NULL</ref>,<sp/>xact_len);</highlight></codeline>
+<codeline lineno="133"><highlight class="normal"></highlight><highlight class="preprocessor">#else</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="134"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="usbd__pvt_8h_1a1d99d60671f7eaab6b740011e95c2eaf" kindref="member">usbd_edpt_xfer</ref>(rhport,<sp/>ep_addr,<sp/>xact_len<sp/>?<sp/>_ctrl_xfer.buffer<sp/>:<sp/><ref refid="ic__message_8c_1a070d2ce7b6bb7e5c05602aa8c308d0c4" kindref="member">NULL</ref>,<sp/>xact_len);</highlight></codeline>
+<codeline lineno="135"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="136"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="137"><highlight class="normal"></highlight></codeline>
+<codeline lineno="138"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Transmit<sp/>data<sp/>to/from<sp/>the<sp/>control<sp/>endpoint.</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="139"><highlight class="normal"></highlight><highlight class="comment">//<sp/>If<sp/>the<sp/>request&apos;s<sp/>wLength<sp/>is<sp/>zero,<sp/>a<sp/>status<sp/>packet<sp/>is<sp/>sent<sp/>instead.</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="140"><highlight class="normal"></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="usbd_8h_1a4e06b404ecb86635fe41f44b8bcb5401" kindref="member">tud_control_xfer</ref>(uint8_t<sp/>rhport,<sp/><ref refid="structTU__ATTR__PACKED" kindref="compound">tusb_control_request_t</ref><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>*<sp/>request,<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/><ref refid="structbuffer" kindref="compound">buffer</ref>,<sp/>uint16_t<sp/>len)</highlight></codeline>
+<codeline lineno="141"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="142"><highlight class="normal"><sp/><sp/>_ctrl_xfer.request<sp/><sp/><sp/><sp/><sp/><sp/><sp/>=<sp/>(*request);</highlight></codeline>
+<codeline lineno="143"><highlight class="normal"><sp/><sp/>_ctrl_xfer.buffer<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>=<sp/>(uint8_t*)<sp/><ref refid="structbuffer" kindref="compound">buffer</ref>;</highlight></codeline>
+<codeline lineno="144"><highlight class="normal"><sp/><sp/>_ctrl_xfer.total_xferred<sp/>=<sp/>0U;</highlight></codeline>
+<codeline lineno="145"><highlight class="normal"><sp/><sp/>_ctrl_xfer.data_len<sp/><sp/><sp/><sp/><sp/><sp/>=<sp/><ref refid="group__Group__CommonH_1gaebffea1e72ddf20f6cf6ce1652acd87e" kindref="member">tu_min16</ref>(len,<sp/>request-&gt;<ref refid="structTU__ATTR__PACKED_1a78e792e4652ca3ee05a2bbedcd8baeac" kindref="member">wLength</ref>);</highlight></codeline>
+<codeline lineno="146"><highlight class="normal"><sp/><sp/></highlight></codeline>
+<codeline lineno="147"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(request-&gt;<ref refid="structTU__ATTR__PACKED_1a78e792e4652ca3ee05a2bbedcd8baeac" kindref="member">wLength</ref><sp/>&gt;<sp/>0U)</highlight></codeline>
+<codeline lineno="148"><highlight class="normal"><sp/><sp/>{</highlight></codeline>
+<codeline lineno="149"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal">(_ctrl_xfer.data_len<sp/>&gt;<sp/>0U)</highlight></codeline>
+<codeline lineno="150"><highlight class="normal"><sp/><sp/><sp/><sp/>{</highlight></codeline>
+<codeline lineno="151"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="tusb__verify_8h_1a1ead83e69ebb5cc4507317ea4613ac6a" kindref="member">TU_ASSERT</ref>(<ref refid="structbuffer" kindref="compound">buffer</ref>);</highlight></codeline>
+<codeline lineno="152"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="153"><highlight class="normal"></highlight></codeline>
+<codeline lineno="154"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="group__Group__CommonH_1ga80e11893d4fda6ceef702185fe03c556" kindref="member">TU_LOG2</ref>(</highlight><highlight class="stringliteral">&quot;<sp/><sp/>Control<sp/>total<sp/>data<sp/>length<sp/>is<sp/>%u<sp/>bytes\r\n&quot;</highlight><highlight class="normal">,<sp/>_ctrl_xfer.data_len);</highlight></codeline>
+<codeline lineno="155"><highlight class="normal"></highlight></codeline>
+<codeline lineno="156"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Data<sp/>stage</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="157"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="tusb__verify_8h_1a1ead83e69ebb5cc4507317ea4613ac6a" kindref="member">TU_ASSERT</ref>(<sp/>_data_stage_xact(rhport)<sp/>);</highlight></codeline>
+<codeline lineno="158"><highlight class="normal"><sp/><sp/>}</highlight></codeline>
+<codeline lineno="159"><highlight class="normal"></highlight><highlight class="preprocessor">#if<sp/>!CFG_TUD_IGNORE_EP0_STATUS_STAGE</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="160"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordflow">else</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="161"><highlight class="normal"><sp/><sp/>{</highlight></codeline>
+<codeline lineno="162"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Status<sp/>stage</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="163"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="tusb__verify_8h_1a1ead83e69ebb5cc4507317ea4613ac6a" kindref="member">TU_ASSERT</ref>(<sp/>_status_stage_xact(rhport,<sp/>request)<sp/>);</highlight></codeline>
+<codeline lineno="164"><highlight class="normal"><sp/><sp/>}</highlight></codeline>
+<codeline lineno="165"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="166"><highlight class="normal"></highlight></codeline>
+<codeline lineno="167"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">true</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="168"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="169"><highlight class="normal"></highlight></codeline>
+<codeline lineno="170"><highlight class="normal"></highlight><highlight class="comment">//--------------------------------------------------------------------+</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="171"><highlight class="normal"></highlight><highlight class="comment">//<sp/>USBD<sp/>API</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="172"><highlight class="normal"></highlight><highlight class="comment">//--------------------------------------------------------------------+</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="173"><highlight class="normal"></highlight></codeline>
+<codeline lineno="174"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>usbd_control_reset(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="175"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>usbd_control_set_request(<ref refid="structTU__ATTR__PACKED" kindref="compound">tusb_control_request_t</ref><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>*request);</highlight></codeline>
+<codeline lineno="176"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>usbd_control_set_complete_callback(<sp/><ref refid="usbd__pvt_8h_1aef6dd2f07415e20f21b651f2de8aae30" kindref="member">usbd_control_xfer_cb_t</ref><sp/>fp<sp/>);</highlight></codeline>
+<codeline lineno="177"><highlight class="normal"></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>usbd_control_xfer_cb<sp/>(uint8_t<sp/>rhport,<sp/>uint8_t<sp/>ep_addr,<sp/><ref refid="group__USBDef__Type_1ga6a3b3a4d6801fd9b02feb0510c84e5f9" kindref="member">xfer_result_t</ref><sp/>event,<sp/>uint32_t<sp/>xferred_bytes);</highlight></codeline>
+<codeline lineno="178"><highlight class="normal"></highlight></codeline>
+<codeline lineno="179"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>usbd_control_reset(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">)</highlight></codeline>
+<codeline lineno="180"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="181"><highlight class="normal"><sp/><sp/><ref refid="group__Group__CommonH_1gaf8f526e43501a1c528831aee409905e3" kindref="member">tu_varclr</ref>(&amp;_ctrl_xfer);</highlight></codeline>
+<codeline lineno="182"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="183"><highlight class="normal"></highlight></codeline>
+<codeline lineno="184"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Set<sp/>complete<sp/>callback</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="185"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>usbd_control_set_complete_callback(<sp/><ref refid="usbd__pvt_8h_1aef6dd2f07415e20f21b651f2de8aae30" kindref="member">usbd_control_xfer_cb_t</ref><sp/>fp<sp/>)</highlight></codeline>
+<codeline lineno="186"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="187"><highlight class="normal"><sp/><sp/>_ctrl_xfer.complete_cb<sp/>=<sp/>fp;</highlight></codeline>
+<codeline lineno="188"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="189"><highlight class="normal"></highlight></codeline>
+<codeline lineno="190"><highlight class="normal"></highlight><highlight class="comment">//<sp/>for<sp/>dcd_set_address<sp/>where<sp/>DCD<sp/>is<sp/>responsible<sp/>for<sp/>status<sp/>response</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="191"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>usbd_control_set_request(<ref refid="structTU__ATTR__PACKED" kindref="compound">tusb_control_request_t</ref><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>*request)</highlight></codeline>
+<codeline lineno="192"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="193"><highlight class="normal"><sp/><sp/>_ctrl_xfer.request<sp/><sp/><sp/><sp/><sp/><sp/><sp/>=<sp/>(*request);</highlight></codeline>
+<codeline lineno="194"><highlight class="normal"><sp/><sp/>_ctrl_xfer.buffer<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>=<sp/><ref refid="ic__message_8c_1a070d2ce7b6bb7e5c05602aa8c308d0c4" kindref="member">NULL</ref>;</highlight></codeline>
+<codeline lineno="195"><highlight class="normal"><sp/><sp/>_ctrl_xfer.total_xferred<sp/>=<sp/>0;</highlight></codeline>
+<codeline lineno="196"><highlight class="normal"><sp/><sp/>_ctrl_xfer.data_len<sp/><sp/><sp/><sp/><sp/><sp/>=<sp/>0;</highlight></codeline>
+<codeline lineno="197"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="198"><highlight class="normal"></highlight></codeline>
+<codeline lineno="199"><highlight class="normal"></highlight><highlight class="comment">//<sp/>callback<sp/>when<sp/>a<sp/>transaction<sp/>complete<sp/>on</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="200"><highlight class="normal"></highlight><highlight class="comment">//<sp/>-<sp/>DATA<sp/>stage<sp/>of<sp/>control<sp/>endpoint<sp/>or</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="201"><highlight class="normal"></highlight><highlight class="comment">//<sp/>-<sp/>Status<sp/>stage</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="202"><highlight class="normal"></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>usbd_control_xfer_cb<sp/>(uint8_t<sp/>rhport,<sp/>uint8_t<sp/>ep_addr,<sp/><ref refid="group__USBDef__Type_1ga6a3b3a4d6801fd9b02feb0510c84e5f9" kindref="member">xfer_result_t</ref><sp/><ref refid="lis__ocr_8c_1a179b70ad0fead86555368dc8edf9469e" kindref="member">result</ref>,<sp/>uint32_t<sp/>xferred_bytes)</highlight></codeline>
+<codeline lineno="203"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="204"><highlight class="normal"><sp/><sp/>(void)<sp/><ref refid="lis__ocr_8c_1a179b70ad0fead86555368dc8edf9469e" kindref="member">result</ref>;</highlight></codeline>
+<codeline lineno="205"><highlight class="normal"></highlight></codeline>
+<codeline lineno="206"><highlight class="normal"></highlight><highlight class="preprocessor">#if<sp/>!CFG_TUD_IGNORE_EP0_STATUS_STAGE</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="207"><highlight class="normal"><sp/><sp/></highlight><highlight class="comment">//<sp/>Endpoint<sp/>Address<sp/>is<sp/>opposite<sp/>to<sp/>direction<sp/>bit,<sp/>this<sp/>is<sp/>Status<sp/>Stage<sp/>complete<sp/>event</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="208"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(<sp/><ref refid="group__USBDef__Type_1gaaa353f2da73c8d7c4dda783341e4c681" kindref="member">tu_edpt_dir</ref>(ep_addr)<sp/>!=<sp/>_ctrl_xfer.request.bmRequestType_bit.direction<sp/>)</highlight></codeline>
+<codeline lineno="209"><highlight class="normal"><sp/><sp/>{</highlight></codeline>
+<codeline lineno="210"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="tusb__verify_8h_1a1ead83e69ebb5cc4507317ea4613ac6a" kindref="member">TU_ASSERT</ref>(0<sp/>==<sp/>xferred_bytes);</highlight></codeline>
+<codeline lineno="211"><highlight class="normal"></highlight></codeline>
+<codeline lineno="212"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>invoke<sp/>optional<sp/>dcd<sp/>hook<sp/>if<sp/>available</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="213"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(<ref refid="group__group__dcd_1ga0c540593322bd20934d85721ef1a86d7" kindref="member">dcd_edpt0_status_complete</ref>)<sp/><ref refid="group__group__dcd_1ga0c540593322bd20934d85721ef1a86d7" kindref="member">dcd_edpt0_status_complete</ref>(rhport,<sp/>&amp;_ctrl_xfer.request);</highlight></codeline>
+<codeline lineno="214"><highlight class="normal"></highlight></codeline>
+<codeline lineno="215"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(_ctrl_xfer.complete_cb)</highlight></codeline>
+<codeline lineno="216"><highlight class="normal"><sp/><sp/><sp/><sp/>{</highlight></codeline>
+<codeline lineno="217"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>TODO<sp/>refactor<sp/>with<sp/>usbd_driver_print_control_complete_name</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="218"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/>_ctrl_xfer.complete_cb(rhport,<sp/><ref refid="group__USBDef__Type_1ggaaa91b962ffd8aca2f3c24e886a222419a18079efec0cdb821f24b437b646b864d" kindref="member">CONTROL_STAGE_ACK</ref>,<sp/>&amp;_ctrl_xfer.request);</highlight></codeline>
+<codeline lineno="219"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="220"><highlight class="normal"></highlight></codeline>
+<codeline lineno="221"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">true</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="222"><highlight class="normal"><sp/><sp/>}</highlight></codeline>
+<codeline lineno="223"><highlight class="normal"></highlight><highlight class="preprocessor">#endif<sp/></highlight><highlight class="comment">//<sp/>!CFG_TUD_IGNORE_EP0_STATUS_STAGE</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="224"><highlight class="normal"></highlight></codeline>
+<codeline lineno="225"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(<sp/>_ctrl_xfer.request.bmRequestType_bit.direction<sp/>==<sp/><ref refid="group__USBDef__Type_1gga0c1b25b161b272f5f39e4ba49478289ca96d25fd7f8e59bc00cdfd0cbeaa285ae" kindref="member">TUSB_DIR_OUT</ref><sp/>)</highlight></codeline>
+<codeline lineno="226"><highlight class="normal"><sp/><sp/>{</highlight></codeline>
+<codeline lineno="227"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="tusb__verify_8h_1afb6b8e4dd651848b2c84cc0e5013ca27" kindref="member">TU_VERIFY</ref>(_ctrl_xfer.buffer);</highlight></codeline>
+<codeline lineno="228"><highlight class="normal"></highlight><highlight class="preprocessor">#if<sp/>CFG_INTERNAL_CTRL_BUF</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="229"><highlight class="normal"><sp/><sp/><sp/><sp/>memcpy(_ctrl_xfer.buffer,<sp/>_usbd_ctrl_buf,<sp/>xferred_bytes);</highlight></codeline>
+<codeline lineno="230"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="231"><highlight class="normal"><sp/><sp/>}</highlight></codeline>
+<codeline lineno="232"><highlight class="normal"></highlight></codeline>
+<codeline lineno="233"><highlight class="normal"><sp/><sp/>_ctrl_xfer.total_xferred<sp/>+=<sp/>xferred_bytes;</highlight></codeline>
+<codeline lineno="234"><highlight class="normal"><sp/><sp/>_ctrl_xfer.buffer<sp/>+=<sp/>xferred_bytes;</highlight></codeline>
+<codeline lineno="235"><highlight class="normal"></highlight></codeline>
+<codeline lineno="236"><highlight class="normal"><sp/><sp/></highlight><highlight class="comment">//<sp/>Data<sp/>Stage<sp/>is<sp/>complete<sp/>when<sp/>all<sp/>request&apos;s<sp/>length<sp/>are<sp/>transferred<sp/>or</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="237"><highlight class="normal"><sp/><sp/></highlight><highlight class="comment">//<sp/>a<sp/>short<sp/>packet<sp/>is<sp/>sent<sp/>including<sp/>zero-length<sp/>packet.</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="238"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(<sp/>(_ctrl_xfer.request.wLength<sp/>==<sp/>_ctrl_xfer.total_xferred)<sp/>||<sp/>(xferred_bytes<sp/>&lt;<sp/><ref refid="tusb__config_8h_1a9b99a70dc9fc74ecc23108ab18bbebe4" kindref="member">CFG_TUD_ENDPOINT0_SIZE</ref>)<sp/>)</highlight></codeline>
+<codeline lineno="239"><highlight class="normal"><sp/><sp/>{</highlight></codeline>
+<codeline lineno="240"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>DATA<sp/>stage<sp/>is<sp/>complete</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="241"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>is_ok<sp/>=<sp/></highlight><highlight class="keyword">true</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="242"><highlight class="normal"></highlight></codeline>
+<codeline lineno="243"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>invoke<sp/>complete<sp/>callback<sp/>if<sp/>set</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="244"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>callback<sp/>can<sp/>still<sp/>stall<sp/>control<sp/>in<sp/>status<sp/>phase<sp/>e.g<sp/>out<sp/>data<sp/>does<sp/>not<sp/>make<sp/>sense</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="245"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(<sp/>_ctrl_xfer.complete_cb<sp/>)</highlight></codeline>
+<codeline lineno="246"><highlight class="normal"><sp/><sp/><sp/><sp/>{</highlight></codeline>
+<codeline lineno="247"><highlight class="normal"></highlight><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/>#if<sp/>CFG_TUSB_DEBUG<sp/>&gt;=<sp/>2</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="248"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/>usbd_driver_print_control_complete_name(_ctrl_xfer.complete_cb);</highlight></codeline>
+<codeline lineno="249"><highlight class="normal"></highlight><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/>#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="250"><highlight class="normal"></highlight></codeline>
+<codeline lineno="251"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/>is_ok<sp/>=<sp/>_ctrl_xfer.complete_cb(rhport,<sp/><ref refid="group__USBDef__Type_1ggaaa91b962ffd8aca2f3c24e886a222419ae5d89e21948588e11d6564fdf0e66c0b" kindref="member">CONTROL_STAGE_DATA</ref>,<sp/>&amp;_ctrl_xfer.request);</highlight></codeline>
+<codeline lineno="252"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="253"><highlight class="normal"></highlight></codeline>
+<codeline lineno="254"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(<sp/>is_ok<sp/>)</highlight></codeline>
+<codeline lineno="255"><highlight class="normal"><sp/><sp/><sp/><sp/>{</highlight></codeline>
+<codeline lineno="256"><highlight class="normal"></highlight><highlight class="preprocessor">#if<sp/>!CFG_TUD_IGNORE_EP0_STATUS_STAGE</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="257"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Send<sp/>status</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="258"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="tusb__verify_8h_1a1ead83e69ebb5cc4507317ea4613ac6a" kindref="member">TU_ASSERT</ref>(<sp/>_status_stage_xact(rhport,<sp/>&amp;_ctrl_xfer.request)<sp/>);</highlight></codeline>
+<codeline lineno="259"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="260"><highlight class="normal"></highlight></codeline>
+<codeline lineno="261"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight><highlight class="keywordflow">else</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="262"><highlight class="normal"><sp/><sp/><sp/><sp/>{</highlight></codeline>
+<codeline lineno="263"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Stall<sp/>both<sp/>IN<sp/>and<sp/>OUT<sp/>control<sp/>endpoint</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="264"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="group__group__dcd_1ga361d8cf98f6428fefad8b32e2f87668a" kindref="member">dcd_edpt_stall</ref>(rhport,<sp/>EDPT_CTRL_OUT);</highlight></codeline>
+<codeline lineno="265"><highlight class="normal"></highlight></codeline>
+<codeline lineno="266"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>BSD:<sp/>for<sp/>MUSB<sp/>controller,<sp/>send<sp/>STALL<sp/>only<sp/>once<sp/>for<sp/>both<sp/>EP0<sp/>IN<sp/>&amp;<sp/>OUT!</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="267"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//dcd_edpt_stall(rhport,<sp/>EDPT_CTRL_IN);</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="268"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="269"><highlight class="normal"><sp/><sp/>}</highlight></codeline>
+<codeline lineno="270"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordflow">else</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="271"><highlight class="normal"><sp/><sp/>{</highlight></codeline>
+<codeline lineno="272"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>More<sp/>data<sp/>to<sp/>transfer</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="273"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="tusb__verify_8h_1a1ead83e69ebb5cc4507317ea4613ac6a" kindref="member">TU_ASSERT</ref>(<sp/>_data_stage_xact(rhport)<sp/>);</highlight></codeline>
+<codeline lineno="274"><highlight class="normal"><sp/><sp/>}</highlight></codeline>
+<codeline lineno="275"><highlight class="normal"></highlight></codeline>
+<codeline lineno="276"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">true</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="277"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="278"><highlight class="normal"></highlight></codeline>
+<codeline lineno="279"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight></codeline>
+    </programlisting>
+    <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/device/usbd_control.c"/>
+  </compounddef>
+</doxygen>

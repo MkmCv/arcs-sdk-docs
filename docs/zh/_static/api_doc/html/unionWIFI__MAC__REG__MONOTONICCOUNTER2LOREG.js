@@ -1,0 +1,5 @@
+var unionWIFI__MAC__REG__MONOTONICCOUNTER2LOREG =
+[
+    [ "all", "unionWIFI__MAC__REG__MONOTONICCOUNTER2LOREG.html#a3b8bfc2ff8887ff70aff5847bf4e84ee", null ],
+    [ "bit", "unionWIFI__MAC__REG__MONOTONICCOUNTER2LOREG.html#ae7796bc0b63770ffc4d6141d6483b523", null ]
+];

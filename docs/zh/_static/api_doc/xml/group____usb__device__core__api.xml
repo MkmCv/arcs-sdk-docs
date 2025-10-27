@@ -1,0 +1,792 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="group____usb__device__core__api" kind="group">
+    <compoundname>_usb_device_core_api</compoundname>
+    <title>USB Device Core API</title>
+    <innerclass refid="structusb__ep__cfg__data" prot="public">usb_ep_cfg_data</innerclass>
+    <innerclass refid="structusb__interface__cfg__data" prot="public">usb_interface_cfg_data</innerclass>
+    <innerclass refid="structusb__cfg__data" prot="public">usb_cfg_data</innerclass>
+    <sectiondef kind="typedef">
+      <memberdef kind="typedef" id="group____usb__device__core__api_1ga9a45db26a9be295640ed122533427725" prot="public" static="no">
+        <type>void(*</type>
+        <definition>typedef void(* usb_ep_callback) (uint8_t ep, enum usb_dc_ep_cb_status_code cb_status)</definition>
+        <argsstring>)(uint8_t ep, enum usb_dc_ep_cb_status_code cb_status)</argsstring>
+        <name>usb_ep_callback</name>
+        <briefdescription>
+<para>Callback function signature for the USB Endpoint status. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_USB_DEVICE.h" line="88" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_USB_DEVICE.h" bodystart="88" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="typedef" id="group____usb__device__core__api_1gaddacbff094a41c885c3041af72fa6804" prot="public" static="no">
+        <type>int(*</type>
+        <definition>typedef int(* usb_request_handler) (struct usb_setup_packet *setup, int32_t *transfer_len, uint8_t **payload_data)</definition>
+        <argsstring>)(struct usb_setup_packet *setup, int32_t *transfer_len, uint8_t **payload_data)</argsstring>
+        <name>usb_request_handler</name>
+        <briefdescription>
+<para>Callback function signature for class specific requests. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>Function which handles Class specific requests corresponding to an interface number specified in the device descriptor table. For host to device direction the &apos;len&apos; and &apos;payload_data&apos; contain the length of the received data and the pointer to the received data respectively. For device to host class requests, &apos;len&apos; and &apos;payload_data&apos; should be set by the callback function with the length and the address of the data to be transmitted buffer respectively. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_USB_DEVICE.h" line="102" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_USB_DEVICE.h" bodystart="102" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="typedef" id="group____usb__device__core__api_1ga3439af9464471b3acdc21f4359efb53a" prot="public" static="no">
+        <type>void(*</type>
+        <definition>typedef void(* usb_interface_config) (struct usb_desc_header *head, uint8_t bInterfaceNumber)</definition>
+        <argsstring>)(struct usb_desc_header *head, uint8_t bInterfaceNumber)</argsstring>
+        <name>usb_interface_config</name>
+        <briefdescription>
+<para>Function for interface runtime configuration. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_USB_DEVICE.h" line="109" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_USB_DEVICE.h" bodystart="109" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="typedef" id="group____usb__device__core__api_1ga2e599eb20f647d9bb2369d76a7dc51db" prot="public" static="no">
+        <type>void(*</type>
+        <definition>typedef void(* usb_transfer_callback) (uint8_t ep, int tsize, void *priv)</definition>
+        <argsstring>)(uint8_t ep, int tsize, void *priv)</argsstring>
+        <name>usb_transfer_callback</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Callback function signature for transfer completion. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_USB_DEVICE.h" line="350" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_USB_DEVICE.h" bodystart="350" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="func">
+      <memberdef kind="function" id="group____usb__device__core__api_1ga28783e727e35db1a651309a7f9f5444a" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int usb_set_config</definition>
+        <argsstring>(const uint8_t *usb_descriptor)</argsstring>
+        <name>usb_set_config</name>
+        <param>
+          <type>const uint8_t *</type>
+          <declname>usb_descriptor</declname>
+        </param>
+        <briefdescription>
+<para>Configure USB controller. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>Function to configure USB controller. Configuration parameters must be valid or an error is returned</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">usb_descriptor</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>USB descriptor table</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>0 on success, negative errno code on fail </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_USB_DEVICE.h" line="204" column="5" declfile="arcs-base/hal/chip/arcs/include/Driver_USB_DEVICE.h" declline="204" declcolumn="5"/>
+      </memberdef>
+      <memberdef kind="function" id="group____usb__device__core__api_1ga2d485c77055dd975f3170fbaea7f2bdf" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int usb_deconfig</definition>
+        <argsstring>(void)</argsstring>
+        <name>usb_deconfig</name>
+        <param>
+          <type>void</type>
+        </param>
+        <briefdescription>
+<para>Deconfigure USB controller. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>This function returns the USB device to it&apos;s initial state</para>
+<para><simplesect kind="return"><para>0 on success, negative errno code on fail </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_USB_DEVICE.h" line="215" column="5" declfile="arcs-base/hal/chip/arcs/include/Driver_USB_DEVICE.h" declline="215" declcolumn="5"/>
+      </memberdef>
+      <memberdef kind="function" id="group____usb__device__core__api_1gad1fa5e491d93c2bd1fe7967c12148902" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int usb_enable</definition>
+        <argsstring>(usb_dc_status_callback status_cb)</argsstring>
+        <name>usb_enable</name>
+        <param>
+          <type>usb_dc_status_callback</type>
+          <declname>status_cb</declname>
+        </param>
+        <briefdescription>
+<para>Enable the USB subsystem and associated hardware. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>This function initializes the USB core subsystem and enables the corresponding hardware so that it can begin transmitting and receiving on the USB bus, as well as generating interrupts.</para>
+<para>Class-specific initialization and registration must be performed by the user before invoking this, so that any data or events on the bus are processed correctly by the associated class handling code.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">status_cb</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Callback registered by user to notify about USB device controller state.</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>0 on success, negative errno code on fail. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_USB_DEVICE.h" line="233" column="5" declfile="arcs-base/hal/chip/arcs/include/Driver_USB_DEVICE.h" declline="233" declcolumn="5"/>
+      </memberdef>
+      <memberdef kind="function" id="group____usb__device__core__api_1ga65723c9469a12c87e5554169396f8e76" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int usb_disable</definition>
+        <argsstring>(void)</argsstring>
+        <name>usb_disable</name>
+        <param>
+          <type>void</type>
+        </param>
+        <briefdescription>
+<para>Disable the USB device. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>Function to disable the USB device. Upon success, the specified USB interface is clock gated in hardware, it is no longer capable of generating interrupts.</para>
+<para><simplesect kind="return"><para>0 on success, negative errno code on fail </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_USB_DEVICE.h" line="244" column="5" declfile="arcs-base/hal/chip/arcs/include/Driver_USB_DEVICE.h" declline="244" declcolumn="5"/>
+      </memberdef>
+      <memberdef kind="function" id="group____usb__device__core__api_1ga6d4b568f2f3aac4f099c35393fb601b3" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int usb_write</definition>
+        <argsstring>(uint8_t ep, const uint8_t *data, uint32_t data_len, uint32_t *bytes_ret)</argsstring>
+        <name>usb_write</name>
+        <param>
+          <type>uint8_t</type>
+          <declname>ep</declname>
+        </param>
+        <param>
+          <type>const uint8_t *</type>
+          <declname>data</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>data_len</declname>
+        </param>
+        <param>
+          <type>uint32_t *</type>
+          <declname>bytes_ret</declname>
+        </param>
+        <briefdescription>
+<para>Write data to the specified endpoint. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>Function to write data to the specified endpoint. The supplied usb_ep_callback will be called when transmission is done.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">ep</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Endpoint address corresponding to the one listed in the device configuration table </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="in">data</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pointer to data to write </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="in">data_len</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Length of data requested to write. This may be zero for a zero length status packet. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="out">bytes_ret</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Bytes written to the EP FIFO. This value may be NULL if the application expects all bytes to be written</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>0 on success, negative errno code on fail </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_USB_DEVICE.h" line="262" column="5" declfile="arcs-base/hal/chip/arcs/include/Driver_USB_DEVICE.h" declline="262" declcolumn="5"/>
+      </memberdef>
+      <memberdef kind="function" id="group____usb__device__core__api_1gab2c21738baa839b483654d1d5baf2981" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int usb_read</definition>
+        <argsstring>(uint8_t ep, uint8_t *data, uint32_t max_data_len, uint32_t *ret_bytes)</argsstring>
+        <name>usb_read</name>
+        <param>
+          <type>uint8_t</type>
+          <declname>ep</declname>
+        </param>
+        <param>
+          <type>uint8_t *</type>
+          <declname>data</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>max_data_len</declname>
+        </param>
+        <param>
+          <type>uint32_t *</type>
+          <declname>ret_bytes</declname>
+        </param>
+        <briefdescription>
+<para>Read data from the specified endpoint. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>This function is called by the Endpoint handler function, after an OUT interrupt has been received for that EP. The application must only call this function through the supplied usb_ep_callback function.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">ep</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Endpoint address corresponding to the one listed in the device configuration table </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="in">data</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pointer to data buffer to write to </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="in">max_data_len</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Max length of data to read </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="out">ret_bytes</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Number of bytes read. If data is NULL and max_data_len is 0 the number of bytes available for read is returned.</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>0 on success, negative errno code on fail </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_USB_DEVICE.h" line="281" column="5" declfile="arcs-base/hal/chip/arcs/include/Driver_USB_DEVICE.h" declline="281" declcolumn="5"/>
+      </memberdef>
+      <memberdef kind="function" id="group____usb__device__core__api_1gaaf206afaf32bde1b8d77d04bc6ec091f" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int usb_ep_set_stall</definition>
+        <argsstring>(uint8_t ep)</argsstring>
+        <name>usb_ep_set_stall</name>
+        <param>
+          <type>uint8_t</type>
+          <declname>ep</declname>
+        </param>
+        <briefdescription>
+<para>Set STALL condition on the specified endpoint. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>This function is called by USB device class handler code to set stall condition on endpoint.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">ep</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Endpoint address corresponding to the one listed in the device configuration table</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>0 on success, negative errno code on fail </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_USB_DEVICE.h" line="294" column="5" declfile="arcs-base/hal/chip/arcs/include/Driver_USB_DEVICE.h" declline="294" declcolumn="5"/>
+      </memberdef>
+      <memberdef kind="function" id="group____usb__device__core__api_1gae7bc410d0db8a6d2142992153bb1424d" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int usb_ep_clear_stall</definition>
+        <argsstring>(uint8_t ep)</argsstring>
+        <name>usb_ep_clear_stall</name>
+        <param>
+          <type>uint8_t</type>
+          <declname>ep</declname>
+        </param>
+        <briefdescription>
+<para>Clears STALL condition on the specified endpoint. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>This function is called by USB device class handler code to clear stall condition on endpoint.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">ep</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Endpoint address corresponding to the one listed in the device configuration table</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>0 on success, negative errno code on fail </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_USB_DEVICE.h" line="307" column="5" declfile="arcs-base/hal/chip/arcs/include/Driver_USB_DEVICE.h" declline="307" declcolumn="5"/>
+      </memberdef>
+      <memberdef kind="function" id="group____usb__device__core__api_1ga4c919f7e993f80150bdde2d7fab254ee" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int usb_ep_read_wait</definition>
+        <argsstring>(uint8_t ep, uint8_t *data, uint32_t max_data_len, uint32_t *read_bytes)</argsstring>
+        <name>usb_ep_read_wait</name>
+        <param>
+          <type>uint8_t</type>
+          <declname>ep</declname>
+        </param>
+        <param>
+          <type>uint8_t *</type>
+          <declname>data</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>max_data_len</declname>
+        </param>
+        <param>
+          <type>uint32_t *</type>
+          <declname>read_bytes</declname>
+        </param>
+        <briefdescription>
+<para>Read data from the specified endpoint. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>This is similar to usb_ep_read, the difference being that, it doesn&apos;t clear the endpoint NAKs so that the consumer is not bogged down by further upcalls till he is done with the processing of the data. The caller should reactivate ep by invoking <ref refid="group____usb__device__core__api_1gaab17b8c523ac211ff308c8dc774ba092" kindref="member">usb_ep_read_continue()</ref> do so.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">ep</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Endpoint address corresponding to the one listed in the device configuration table </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="in">data</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>pointer to data buffer to write to </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="in">max_data_len</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>max length of data to read </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="out">read_bytes</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Number of bytes read. If data is NULL and max_data_len is 0 the number of bytes available for read should be returned.</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>0 on success, negative errno code on fail. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_USB_DEVICE.h" line="327" column="5" declfile="arcs-base/hal/chip/arcs/include/Driver_USB_DEVICE.h" declline="327" declcolumn="5"/>
+      </memberdef>
+      <memberdef kind="function" id="group____usb__device__core__api_1gaab17b8c523ac211ff308c8dc774ba092" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int usb_ep_read_continue</definition>
+        <argsstring>(uint8_t ep)</argsstring>
+        <name>usb_ep_read_continue</name>
+        <param>
+          <type>uint8_t</type>
+          <declname>ep</declname>
+        </param>
+        <briefdescription>
+<para>Continue reading data from the endpoint. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>Clear the endpoint NAK and enable the endpoint to accept more data from the host. Usually called after <ref refid="group____usb__device__core__api_1ga4c919f7e993f80150bdde2d7fab254ee" kindref="member">usb_ep_read_wait()</ref> when the consumer is fine to accept more data. Thus these calls together acts as flow control mechanism.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">ep</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Endpoint address corresponding to the one listed in the device configuration table</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>0 on success, negative errno code on fail. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_USB_DEVICE.h" line="344" column="5" declfile="arcs-base/hal/chip/arcs/include/Driver_USB_DEVICE.h" declline="344" declcolumn="5"/>
+      </memberdef>
+      <memberdef kind="function" id="group____usb__device__core__api_1ga7d67c8d49b52fb33818d654ca647c1e5" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int usb_wakeup_request</definition>
+        <argsstring>(void)</argsstring>
+        <name>usb_wakeup_request</name>
+        <param>
+          <type>void</type>
+        </param>
+        <briefdescription>
+<para>Transfer management endpoint callback. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>If a USB class driver wants to use high-level transfer functions, driver needs to register this callback as usb endpoint callback.</para>
+<para>Start a transfer</para>
+<para>Start a usb transfer to/from the data buffer. This function is asynchronous and can be executed in IRQ context. The provided callback will be called on transfer completion (or error) in thread context.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">ep</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Endpoint address corresponding to the one listed in the device configuration table </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="in">data</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pointer to data buffer to write-to/read-from </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="in">dlen</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Size of data buffer </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="in">flags</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Transfer flags (USB_TRANS_READ, USB_TRANS_WRITE...) </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="in">cb</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Function called on transfer completion/failure </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="in">priv</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Data passed back to the transfer completion callback</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>0 on success, negative errno code on fail.</para>
+</simplesect>
+Start a transfer and block-wait for completion</para>
+<para>Synchronous version of usb_transfer, wait for transfer completion before returning.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">ep</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Endpoint address corresponding to the one listed in the device configuration table </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="in">data</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pointer to data buffer to write-to/read-from </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="in">dlen</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Size of data buffer </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="in">flags</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Transfer flags</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>number of bytes transferred on success, negative errno code on fail.</para>
+</simplesect>
+Cancel any ongoing transfer on the specified endpoint</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">ep</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Endpoint address corresponding to the one listed in the device configuration table</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>0 on success, negative errno code on fail.</para>
+</simplesect>
+Cancel all ongoing transfers</para>
+<para>Check that transfer is ongoing for the endpoint</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">ep</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Endpoint address corresponding to the one listed in the device configuration table</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>true if transfer is ongoing, false otherwise.</para>
+</simplesect>
+Start the USB remote wakeup procedure</para>
+<para>Function to request a remote wakeup. This feature must be enabled in configuration, otherwise it will always return -ENOTSUP error.</para>
+<para><simplesect kind="return"><para>0 on success, negative errno code on fail, i.e. when the bus is already active. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_USB_DEVICE.h" line="443" column="5" declfile="arcs-base/hal/chip/arcs/include/Driver_USB_DEVICE.h" declline="443" declcolumn="5"/>
+      </memberdef>
+      <memberdef kind="function" id="group____usb__device__core__api_1ga54ef2a99cc2ddc48da8af9e778b1e22a" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int usb_ep_set_ep_dma_cb</definition>
+        <argsstring>(const uint8_t ep, const usb_dc_ep_callback cb)</argsstring>
+        <name>usb_ep_set_ep_dma_cb</name>
+        <param>
+          <type>const uint8_t</type>
+          <declname>ep</declname>
+        </param>
+        <param>
+          <type>const usb_dc_ep_callback</type>
+          <declname>cb</declname>
+        </param>
+        <briefdescription>
+<para>Configure endpoint dma callback function(endpoint with DMA mode) </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">ep</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Endpoint address corresponding to the one listed in the device configuration table</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>0 on success, negative errno code on fail. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_USB_DEVICE.h" line="454" column="5" declfile="arcs-base/hal/chip/arcs/include/Driver_USB_DEVICE.h" declline="454" declcolumn="5"/>
+      </memberdef>
+      <memberdef kind="function" id="group____usb__device__core__api_1gaecc7e07d366fc20f9d3a8a450d718214" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int usb_ep_set_ep_cb</definition>
+        <argsstring>(const uint8_t ep, const usb_dc_ep_callback cb)</argsstring>
+        <name>usb_ep_set_ep_cb</name>
+        <param>
+          <type>const uint8_t</type>
+          <declname>ep</declname>
+        </param>
+        <param>
+          <type>const usb_dc_ep_callback</type>
+          <declname>cb</declname>
+        </param>
+        <briefdescription>
+<para>Configure endpoint callback function(endpoint without DMA mode) </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">ep</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Endpoint address corresponding to the one listed in the device configuration table</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>0 on success, negative errno code on fail. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_USB_DEVICE.h" line="465" column="5" declfile="arcs-base/hal/chip/arcs/include/Driver_USB_DEVICE.h" declline="465" declcolumn="5"/>
+      </memberdef>
+      <memberdef kind="function" id="group____usb__device__core__api_1ga23f8ef278ef9a3634305df0d26127801" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int usb_ep_enable_dma</definition>
+        <argsstring>(const uint8_t ep)</argsstring>
+        <name>usb_ep_enable_dma</name>
+        <param>
+          <type>const uint8_t</type>
+          <declname>ep</declname>
+        </param>
+        <briefdescription>
+<para>Endpoint is configured with DMA enabled. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">ep</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Endpoint address corresponding to the one listed in the device configuration table</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>0 on success, negative errno code on fail. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_USB_DEVICE.h" line="477" column="5" declfile="arcs-base/hal/chip/arcs/include/Driver_USB_DEVICE.h" declline="477" declcolumn="5"/>
+      </memberdef>
+      <memberdef kind="function" id="group____usb__device__core__api_1gac8f8fc645eaf193c492b413390b37d7e" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int usb_ep_disable_dma</definition>
+        <argsstring>(const uint8_t ep)</argsstring>
+        <name>usb_ep_disable_dma</name>
+        <param>
+          <type>const uint8_t</type>
+          <declname>ep</declname>
+        </param>
+        <briefdescription>
+<para>Endpoint is configured with DMA diabled. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">ep</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Endpoint address corresponding to the one listed in the device configuration table</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>0 on success, negative errno code on fail. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_USB_DEVICE.h" line="489" column="5" declfile="arcs-base/hal/chip/arcs/include/Driver_USB_DEVICE.h" declline="489" declcolumn="5"/>
+      </memberdef>
+      <memberdef kind="function" id="group____usb__device__core__api_1ga26347699157f5cbc810df4be4dda4155" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void usb_enumerate_wait</definition>
+        <argsstring>(void)</argsstring>
+        <name>usb_enumerate_wait</name>
+        <param>
+          <type>void</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_USB_DEVICE.h" line="495" column="6" declfile="arcs-base/hal/chip/arcs/include/Driver_USB_DEVICE.h" declline="495" declcolumn="6"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="define">
+      <memberdef kind="define" id="group____usb__device__core__api_1gabb531b022f5d2d859227a7b35d593d80" prot="public" static="no">
+        <name>USB_TRANS_READ</name>
+        <initializer><ref refid="acomp__ipc_8h_1ad27cc17b25bb93134368d5eb21126eae" kindref="member">BIT</ref>(0)   /** Read transfer flag */</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_USB_DEVICE.h" line="353" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_USB_DEVICE.h" bodystart="353" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="group____usb__device__core__api_1ga163ee39a47b0a3d9fe3697cc4f24e787" prot="public" static="no">
+        <name>USB_TRANS_WRITE</name>
+        <initializer><ref refid="acomp__ipc_8h_1ad27cc17b25bb93134368d5eb21126eae" kindref="member">BIT</ref>(1)   /** Write transfer flag */</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_USB_DEVICE.h" line="354" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_USB_DEVICE.h" bodystart="354" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="group____usb__device__core__api_1ga81c618544f27e0dc0e556021b0418c40" prot="public" static="no">
+        <name>USB_TRANS_NO_ZLP</name>
+        <initializer><ref refid="acomp__ipc_8h_1ad27cc17b25bb93134368d5eb21126eae" kindref="member">BIT</ref>(2)   /** No <ref refid="lite__dac_8c_1ae59b932fa9526f2ec2d44716f2771129" kindref="member">zero</ref>-<ref refid="crypto__rsa_8c_1ab2b3adeb2a67e656ff030b56727fd0ac" kindref="member">length</ref> packet flag */</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_USB_DEVICE.h" line="355" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_USB_DEVICE.h" bodystart="355" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>USB Device Core Layer API. </para>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+  </compounddef>
+</doxygen>

@@ -1,0 +1,5 @@
+var structWIFI__MDMCFG__REG__RXCFOEST__BITS =
+[
+    [ "RESV_25_31", "structWIFI__MDMCFG__REG__RXCFOEST__BITS.html#af8a80997411b8df4ae8f6713a2b2bf30", null ],
+    [ "RXCFOPHASEEST", "structWIFI__MDMCFG__REG__RXCFOEST__BITS.html#a0450e36c02716b01c43389ac54ef2315", null ]
+];

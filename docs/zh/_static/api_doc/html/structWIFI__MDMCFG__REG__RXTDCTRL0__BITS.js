@@ -1,0 +1,7 @@
+var structWIFI__MDMCFG__REG__RXTDCTRL0__BITS =
+[
+    [ "RESV_16_23", "structWIFI__MDMCFG__REG__RXTDCTRL0__BITS.html#a1401377cd98a9332a11491fab5f6683f", null ],
+    [ "TDSYNCOFF20", "structWIFI__MDMCFG__REG__RXTDCTRL0__BITS.html#a277e9571e0d1dbce5766c6c34d9ee6a5", null ],
+    [ "TDSYNCOFF2040", "structWIFI__MDMCFG__REG__RXTDCTRL0__BITS.html#a7adcc2e71f478895fb705b85a4f72618", null ],
+    [ "TDSYNCOFF2080", "structWIFI__MDMCFG__REG__RXTDCTRL0__BITS.html#aff960710f7b51fb36d85376743dc1efc", null ]
+];

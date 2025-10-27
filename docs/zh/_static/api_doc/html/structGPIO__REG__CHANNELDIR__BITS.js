@@ -1,0 +1,4 @@
+var structGPIO__REG__CHANNELDIR__BITS =
+[
+    [ "CHANNELDIR", "structGPIO__REG__CHANNELDIR__BITS.html#a2b7205687b0012a282f82ae32541d1f8", null ]
+];

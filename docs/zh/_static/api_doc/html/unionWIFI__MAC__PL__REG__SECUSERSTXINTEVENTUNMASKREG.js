@@ -1,0 +1,5 @@
+var unionWIFI__MAC__PL__REG__SECUSERSTXINTEVENTUNMASKREG =
+[
+    [ "all", "unionWIFI__MAC__PL__REG__SECUSERSTXINTEVENTUNMASKREG.html#a4cf6b00aa2cd290860b12bfb7b963eaa", null ],
+    [ "bit", "unionWIFI__MAC__PL__REG__SECUSERSTXINTEVENTUNMASKREG.html#a904de88ad004030cb14cf0acedaacdc9", null ]
+];

@@ -1,0 +1,7 @@
+var structWIFI__MAC__REG__TIMINGS4REG__BITS =
+[
+    [ "RADIOCHIRPTIME", "structWIFI__MAC__REG__TIMINGS4REG__BITS.html#ad5cc77c66ce3702c8a17e5e886c5b76f", null ],
+    [ "RADIOWAKEUPTIME", "structWIFI__MAC__REG__TIMINGS4REG__BITS.html#abd6a0ef431817cf3930a0797dc6b140a", null ],
+    [ "RESV_2_11", "structWIFI__MAC__REG__TIMINGS4REG__BITS.html#a48d228282c788b8a97438df86d0d7d69", null ],
+    [ "WT2CRYPTCLKRATIO", "structWIFI__MAC__REG__TIMINGS4REG__BITS.html#a7cf9e3535daf1ef2e0f6c33e5f6b4c90", null ]
+];

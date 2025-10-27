@@ -1,0 +1,25 @@
+var structSDIOD__REG__SMID__CCCR__CONTROL__REG__BITS =
+[
+    [ "BLS4", "structSDIOD__REG__SMID__CCCR__CONTROL__REG__BITS.html#a50c72cc3786e66b8b5fdb3fb55b7f44d", null ],
+    [ "CCCR_REVISION", "structSDIOD__REG__SMID__CCCR__CONTROL__REG__BITS.html#a14a4f00c269aac4d38936973b0f128f3", null ],
+    [ "DDR50", "structSDIOD__REG__SMID__CCCR__CONTROL__REG__BITS.html#a0ed6c5e2dddc3ed778e9b58c52004e5d", null ],
+    [ "LSC", "structSDIOD__REG__SMID__CCCR__CONTROL__REG__BITS.html#aced91f356abe066f1b5a03a7776cd828", null ],
+    [ "RESV_30_31", "structSDIOD__REG__SMID__CCCR__CONTROL__REG__BITS.html#a438f6b9040e728a923aad41e9f3923ef", null ],
+    [ "S4MI", "structSDIOD__REG__SMID__CCCR__CONTROL__REG__BITS.html#aa817dac26a759bef0f7f572d68ed15aa", null ],
+    [ "S8B", "structSDIOD__REG__SMID__CCCR__CONTROL__REG__BITS.html#a7b21a9e5d03834094a6dce778bebd9a3", null ],
+    [ "SAI", "structSDIOD__REG__SMID__CCCR__CONTROL__REG__BITS.html#afb690f5aff1b26fdba18335ae313b573", null ],
+    [ "SBS", "structSDIOD__REG__SMID__CCCR__CONTROL__REG__BITS.html#afa9a9558feeeb39cf8b589ecffd9a0da", null ],
+    [ "SCSI", "structSDIOD__REG__SMID__CCCR__CONTROL__REG__BITS.html#a1bb2698d59c099c8f9b8fc786171573b", null ],
+    [ "SDC", "structSDIOD__REG__SMID__CCCR__CONTROL__REG__BITS.html#a7c81b018e6168122d072af55f8f31052", null ],
+    [ "SDIO_SPEC_REVISION", "structSDIOD__REG__SMID__CCCR__CONTROL__REG__BITS.html#a52a382532b7971c7d58d86086c6662b5", null ],
+    [ "SDR104", "structSDIOD__REG__SMID__CCCR__CONTROL__REG__BITS.html#a5e20f68efc8b987bfa7a61dcae4c9ae8", null ],
+    [ "SDR50", "structSDIOD__REG__SMID__CCCR__CONTROL__REG__BITS.html#a84e705bebc05d83407a14f5a7ccd6796", null ],
+    [ "SDTA", "structSDIOD__REG__SMID__CCCR__CONTROL__REG__BITS.html#ad1e1ce428f633d0404c39696684badcb", null ],
+    [ "SDTC", "structSDIOD__REG__SMID__CCCR__CONTROL__REG__BITS.html#a283472685946cf8483150c4803291e92", null ],
+    [ "SDTD", "structSDIOD__REG__SMID__CCCR__CONTROL__REG__BITS.html#a57a4e042f40900135de7cb05fc831a30", null ],
+    [ "SDX", "structSDIOD__REG__SMID__CCCR__CONTROL__REG__BITS.html#af93b9c7a1e07fdcddb6c9f67fced9232", null ],
+    [ "SHS", "structSDIOD__REG__SMID__CCCR__CONTROL__REG__BITS.html#a7008e36401df3f2384923004865ae3d2", null ],
+    [ "SMB", "structSDIOD__REG__SMID__CCCR__CONTROL__REG__BITS.html#a2e0f58497ee4e1dc799d6e9eb465abb4", null ],
+    [ "SMPC", "structSDIOD__REG__SMID__CCCR__CONTROL__REG__BITS.html#aebfc5bd5c1947dbe7986e33f3e51c98c", null ],
+    [ "SRW", "structSDIOD__REG__SMID__CCCR__CONTROL__REG__BITS.html#ac7a565ce79859a64d6f87ac8941de033", null ]
+];

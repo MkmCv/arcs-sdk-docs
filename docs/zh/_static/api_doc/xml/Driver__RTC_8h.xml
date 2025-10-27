@@ -1,0 +1,538 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="Driver__RTC_8h" kind="file" language="C++">
+    <compoundname>Driver_RTC.h</compoundname>
+    <includes refid="Driver__Common_8h" local="yes">Driver_Common.h</includes>
+    <incdepgraph>
+      <node id="2">
+        <label>Driver_Common.h</label>
+        <link refid="Driver__Common_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+      </node>
+      <node id="1">
+        <label>arcs-base/hal/chip/arcs/include/Driver_RTC.h</label>
+        <link refid="Driver__RTC_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+      <node id="5">
+        <label>stdbool.h</label>
+      </node>
+      <node id="3">
+        <label>stddef.h</label>
+      </node>
+      <node id="4">
+        <label>stdint.h</label>
+      </node>
+    </incdepgraph>
+    <sectiondef kind="define">
+      <memberdef kind="define" id="Driver__RTC_8h_1adc7561452ece08e10dd3c7d4931a6b97" prot="public" static="no">
+        <name>CSK_RTC_API_VERSION</name>
+        <initializer><ref refid="Driver__Common_8h_1ad534cba282ac5abf1c7b51aa313cc971" kindref="member">CSK_DRIVER_VERSION_MAJOR_MINOR</ref>(1,01)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_RTC.h" line="11" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_RTC.h" bodystart="11" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__RTC_8h_1aba757e663ffe1c33f87aff0229bb90ea" prot="public" static="no">
+        <name>CSK_RTC_CTRL_EN</name>
+        <initializer>(1UL &lt;&lt; 0)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_RTC.h" line="13" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_RTC.h" bodystart="13" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__RTC_8h_1ae28e5ebd2b1549cb82fe5efa096114c4" prot="public" static="no">
+        <name>CSK_RTC_CTRL_ALARM_WAKEUP</name>
+        <initializer>(1UL &lt;&lt; 1)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_RTC.h" line="14" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_RTC.h" bodystart="14" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__RTC_8h_1acb7b444e34465cf7ecd22917862c3568" prot="public" static="no">
+        <name>CSK_RTC_CTRL_ALARM_INT</name>
+        <initializer>(1UL &lt;&lt; 2)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_RTC.h" line="15" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_RTC.h" bodystart="15" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__RTC_8h_1acc53e74f79c30936cd02bf030713d4d0" prot="public" static="no">
+        <name>CSK_RTC_CTRL_DAY_INT</name>
+        <initializer>(1UL &lt;&lt; 3)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_RTC.h" line="16" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_RTC.h" bodystart="16" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__RTC_8h_1a1d17554ee7c9bfd98734a41632366328" prot="public" static="no">
+        <name>CSK_RTC_CTRL_HOUR_INT</name>
+        <initializer>(1UL &lt;&lt; 4)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_RTC.h" line="17" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_RTC.h" bodystart="17" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__RTC_8h_1ae05ec8bdb447458fbc6254330921a1f9" prot="public" static="no">
+        <name>CSK_RTC_CTRL_MIN_INT</name>
+        <initializer>(1UL &lt;&lt; 5)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_RTC.h" line="18" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_RTC.h" bodystart="18" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__RTC_8h_1a0aaabe7fac822d46839c4b0b82184ece" prot="public" static="no">
+        <name>CSK_RTC_CTRL_SEC_INT</name>
+        <initializer>(1UL &lt;&lt; 6)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_RTC.h" line="19" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_RTC.h" bodystart="19" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__RTC_8h_1a135685e83137b1dd6f36289250d202f0" prot="public" static="no">
+        <name>CSK_RTC_CTRL_HSEC_INT</name>
+        <initializer>(1UL &lt;&lt; 7)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_RTC.h" line="20" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_RTC.h" bodystart="20" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__RTC_8h_1a99153f51b10b189c039e291976e14b7a" prot="public" static="no">
+        <name>CSK_RTC_CLOCK_SRC</name>
+        <initializer>(1UL &lt;&lt; 8)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_RTC.h" line="21" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_RTC.h" bodystart="21" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__RTC_8h_1aa76f44c0635ca96bf7240728d560b918" prot="public" static="no">
+        <name>CSK_RTC_EVENT_ALARM_INT</name>
+        <initializer>(1UL &lt;&lt; 0)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_RTC.h" line="24" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_RTC.h" bodystart="24" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__RTC_8h_1a212303ec6f500bd6ea73f8fed0037e54" prot="public" static="no">
+        <name>CSK_RTC_EVENT_DAY_INT</name>
+        <initializer>(1UL &lt;&lt; 1)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_RTC.h" line="25" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_RTC.h" bodystart="25" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__RTC_8h_1a23ae59a765f9c38d95c61287e14875af" prot="public" static="no">
+        <name>CSK_RTC_EVENT_HOUR_INT</name>
+        <initializer>(1UL &lt;&lt; 2)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_RTC.h" line="26" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_RTC.h" bodystart="26" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__RTC_8h_1a8e729b55e0528c74f48aca6e8e5eb2d6" prot="public" static="no">
+        <name>CSK_RTC_EVENT_MIN_INT</name>
+        <initializer>(1UL &lt;&lt; 3)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_RTC.h" line="27" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_RTC.h" bodystart="27" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__RTC_8h_1a0c36f1d6c282091bd81904bfdb64b758" prot="public" static="no">
+        <name>CSK_RTC_EVENT_SEC_INT</name>
+        <initializer>(1UL &lt;&lt; 4)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_RTC.h" line="28" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_RTC.h" bodystart="28" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__RTC_8h_1a45c519ca153ede01e04dee8adb36270f" prot="public" static="no">
+        <name>CSK_RTC_EVENT_HSEC_INT</name>
+        <initializer>(1UL &lt;&lt; 5)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_RTC.h" line="29" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_RTC.h" bodystart="29" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="typedef">
+      <memberdef kind="typedef" id="Driver__RTC_8h_1a896e98beb14508c8e0c49ad5ee63c3fd" prot="public" static="no">
+        <type>void(*</type>
+        <definition>typedef void(* CSK_RTC_SignalEvent_t) (uint32_t event, void *workspace)</definition>
+        <argsstring>)(uint32_t event, void *workspace)</argsstring>
+        <name>CSK_RTC_SignalEvent_t</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_RTC.h" line="32" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_RTC.h" bodystart="33" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="typedef" id="Driver__RTC_8h_1a5f00b12bb49da2f8fbd66587aaa5bdd0" prot="public" static="no">
+        <type>struct _CSK_RTC_TIME</type>
+        <definition>typedef struct _CSK_RTC_TIME CSK_RTC_TIME</definition>
+        <argsstring></argsstring>
+        <name>CSK_RTC_TIME</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_RTC.h" line="42" column="14"/>
+      </memberdef>
+      <memberdef kind="typedef" id="Driver__RTC_8h_1a7426e3b071d077def4e16f54b537156a" prot="public" static="no">
+        <type>struct _CSK_RTC_ALARM</type>
+        <definition>typedef struct _CSK_RTC_ALARM CSK_RTC_ALARM</definition>
+        <argsstring></argsstring>
+        <name>CSK_RTC_ALARM</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_RTC.h" line="50" column="15"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="func">
+      <memberdef kind="function" id="Driver__RTC_8h_1ad22f44d3170d7f0f8d390b9c0966b5b5" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="Driver__Common_8h_1a5bb0cc88f57371dda97b753ecd447a99" kindref="member">CSK_DRIVER_VERSION</ref></type>
+        <definition>CSK_DRIVER_VERSION RTC_GetVersion</definition>
+        <argsstring>(void)</argsstring>
+        <name>RTC_GetVersion</name>
+        <param>
+          <type>void</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_RTC.h" line="52" column="20" declfile="arcs-base/hal/chip/arcs/include/Driver_RTC.h" declline="52" declcolumn="20"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__RTC_8h_1aca71a8bc480944eaa28d90d46b3c6a68" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t RTC_Initialize</definition>
+        <argsstring>(void *res, CSK_RTC_SignalEvent_t cb_event, void *workspace)</argsstring>
+        <name>RTC_Initialize</name>
+        <param>
+          <type>void *</type>
+          <declname>res</declname>
+        </param>
+        <param>
+          <type><ref refid="Driver__RTC_8h_1a896e98beb14508c8e0c49ad5ee63c3fd" kindref="member">CSK_RTC_SignalEvent_t</ref></type>
+          <declname>cb_event</declname>
+        </param>
+        <param>
+          <type>void *</type>
+          <declname>workspace</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_RTC.h" line="54" column="9" declfile="arcs-base/hal/chip/arcs/include/Driver_RTC.h" declline="54" declcolumn="9"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__RTC_8h_1a39a1db4ed8311622dd08405ec95a5c58" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t RTC_Uninitialize</definition>
+        <argsstring>(void *res)</argsstring>
+        <name>RTC_Uninitialize</name>
+        <param>
+          <type>void *</type>
+          <declname>res</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_RTC.h" line="56" column="9" declfile="arcs-base/hal/chip/arcs/include/Driver_RTC.h" declline="56" declcolumn="9"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__RTC_8h_1a8291209d1d275eb38a59195317cbdad4" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t RTC_PowerControl</definition>
+        <argsstring>(void *res, CSK_POWER_STATE state)</argsstring>
+        <name>RTC_PowerControl</name>
+        <param>
+          <type>void *</type>
+          <declname>res</declname>
+        </param>
+        <param>
+          <type><ref refid="Driver__Common_8h_1acbec325fbdaf2e9c14bb4ddcef23d224" kindref="member">CSK_POWER_STATE</ref></type>
+          <declname>state</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_RTC.h" line="58" column="9" declfile="arcs-base/hal/chip/arcs/include/Driver_RTC.h" declline="58" declcolumn="9"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__RTC_8h_1afb3a8390990d2f4011dc0a7f89e1c044" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t RTC_Control</definition>
+        <argsstring>(void *res, uint32_t control, uint32_t arg)</argsstring>
+        <name>RTC_Control</name>
+        <param>
+          <type>void *</type>
+          <declname>res</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>control</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>arg</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_RTC.h" line="60" column="9" declfile="arcs-base/hal/chip/arcs/include/Driver_RTC.h" declline="60" declcolumn="9"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__RTC_8h_1ab7086cef1e0536b75b0c735892fa0ac8" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t RTC_SetTime</definition>
+        <argsstring>(void *res, CSK_RTC_TIME *stime)</argsstring>
+        <name>RTC_SetTime</name>
+        <param>
+          <type>void *</type>
+          <declname>res</declname>
+        </param>
+        <param>
+          <type><ref refid="Driver__RTC_8h_1a5f00b12bb49da2f8fbd66587aaa5bdd0" kindref="member">CSK_RTC_TIME</ref> *</type>
+          <declname>stime</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_RTC.h" line="62" column="9" declfile="arcs-base/hal/chip/arcs/include/Driver_RTC.h" declline="62" declcolumn="9"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__RTC_8h_1ae204b508f19bdb90c9359b5494871579" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t RTC_GetTime</definition>
+        <argsstring>(void *res, CSK_RTC_TIME *stime)</argsstring>
+        <name>RTC_GetTime</name>
+        <param>
+          <type>void *</type>
+          <declname>res</declname>
+        </param>
+        <param>
+          <type><ref refid="Driver__RTC_8h_1a5f00b12bb49da2f8fbd66587aaa5bdd0" kindref="member">CSK_RTC_TIME</ref> *</type>
+          <declname>stime</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_RTC.h" line="64" column="9" declfile="arcs-base/hal/chip/arcs/include/Driver_RTC.h" declline="64" declcolumn="9"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__RTC_8h_1a9555ef2ec64abd6c903d1efc5db25324" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t RTC_SetAlarm</definition>
+        <argsstring>(void *res, CSK_RTC_ALARM *salarm)</argsstring>
+        <name>RTC_SetAlarm</name>
+        <param>
+          <type>void *</type>
+          <declname>res</declname>
+        </param>
+        <param>
+          <type><ref refid="Driver__RTC_8h_1a7426e3b071d077def4e16f54b537156a" kindref="member">CSK_RTC_ALARM</ref> *</type>
+          <declname>salarm</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_RTC.h" line="66" column="9" declfile="arcs-base/hal/chip/arcs/include/Driver_RTC.h" declline="66" declcolumn="9"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__RTC_8h_1aeb52f170bd3816abbb82118fa05d0761" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t RTC_GetAlarm</definition>
+        <argsstring>(void *res, CSK_RTC_ALARM *salarm)</argsstring>
+        <name>RTC_GetAlarm</name>
+        <param>
+          <type>void *</type>
+          <declname>res</declname>
+        </param>
+        <param>
+          <type><ref refid="Driver__RTC_8h_1a7426e3b071d077def4e16f54b537156a" kindref="member">CSK_RTC_ALARM</ref> *</type>
+          <declname>salarm</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_RTC.h" line="68" column="9" declfile="arcs-base/hal/chip/arcs/include/Driver_RTC.h" declline="68" declcolumn="9"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__RTC_8h_1a55599943184cf332ea059273e5c7593f" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void *</type>
+        <definition>void * RTC</definition>
+        <argsstring>(void)</argsstring>
+        <name>RTC</name>
+        <param>
+          <type>void</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_RTC.h" line="70" column="6" declfile="arcs-base/hal/chip/arcs/include/Driver_RTC.h" declline="70" declcolumn="6"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="comment">/*</highlight></codeline>
+<codeline lineno="2"><highlight class="comment"><sp/>*<sp/>Project:<sp/><sp/><sp/><sp/><sp/><sp/>RTC<sp/>(Real-Time<sp/>Clock)<sp/>Driver<sp/>definitions</highlight></codeline>
+<codeline lineno="3"><highlight class="comment"><sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="4"><highlight class="normal"></highlight></codeline>
+<codeline lineno="5"><highlight class="normal"></highlight><highlight class="preprocessor">#ifndef<sp/>__DRIVER_RTC_H</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="6"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>__DRIVER_RTC_H</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="7"><highlight class="normal"></highlight></codeline>
+<codeline lineno="8"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="Driver__Common_8h" kindref="compound">Driver_Common.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="9"><highlight class="normal"></highlight></codeline>
+<codeline lineno="10"><highlight class="normal"></highlight><highlight class="comment">//<sp/>API<sp/>version</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="11" refid="Driver__RTC_8h_1adc7561452ece08e10dd3c7d4931a6b97" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_RTC_API_VERSION<sp/>CSK_DRIVER_VERSION_MAJOR_MINOR(1,01)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="12"><highlight class="normal"></highlight></codeline>
+<codeline lineno="13" refid="Driver__RTC_8h_1aba757e663ffe1c33f87aff0229bb90ea" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_RTC_CTRL_EN<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(1UL<sp/>&lt;&lt;<sp/>0)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="14" refid="Driver__RTC_8h_1ae28e5ebd2b1549cb82fe5efa096114c4" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_RTC_CTRL_ALARM_WAKEUP<sp/><sp/><sp/><sp/>(1UL<sp/>&lt;&lt;<sp/>1)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="15" refid="Driver__RTC_8h_1acb7b444e34465cf7ecd22917862c3568" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_RTC_CTRL_ALARM_INT<sp/><sp/><sp/><sp/><sp/><sp/><sp/>(1UL<sp/>&lt;&lt;<sp/>2)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="16" refid="Driver__RTC_8h_1acc53e74f79c30936cd02bf030713d4d0" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_RTC_CTRL_DAY_INT<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(1UL<sp/>&lt;&lt;<sp/>3)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="17" refid="Driver__RTC_8h_1a1d17554ee7c9bfd98734a41632366328" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_RTC_CTRL_HOUR_INT<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(1UL<sp/>&lt;&lt;<sp/>4)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="18" refid="Driver__RTC_8h_1ae05ec8bdb447458fbc6254330921a1f9" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_RTC_CTRL_MIN_INT<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(1UL<sp/>&lt;&lt;<sp/>5)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="19" refid="Driver__RTC_8h_1a0aaabe7fac822d46839c4b0b82184ece" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_RTC_CTRL_SEC_INT<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(1UL<sp/>&lt;&lt;<sp/>6)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="20" refid="Driver__RTC_8h_1a135685e83137b1dd6f36289250d202f0" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_RTC_CTRL_HSEC_INT<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(1UL<sp/>&lt;&lt;<sp/>7)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="21" refid="Driver__RTC_8h_1a99153f51b10b189c039e291976e14b7a" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_RTC_CLOCK_SRC<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(1UL<sp/>&lt;&lt;<sp/>8)<sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>0:digital<sp/>32k/<sp/><sp/><sp/>1:RCO<sp/>32k</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="22"><highlight class="normal"></highlight></codeline>
+<codeline lineno="23"><highlight class="normal"></highlight><highlight class="comment">//<sp/>RTC<sp/>event<sp/>ID</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="24" refid="Driver__RTC_8h_1aa76f44c0635ca96bf7240728d560b918" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_RTC_EVENT_ALARM_INT<sp/><sp/><sp/><sp/><sp/>(1UL<sp/>&lt;&lt;<sp/>0)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="25" refid="Driver__RTC_8h_1a212303ec6f500bd6ea73f8fed0037e54" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_RTC_EVENT_DAY_INT<sp/><sp/><sp/><sp/><sp/><sp/><sp/>(1UL<sp/>&lt;&lt;<sp/>1)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="26" refid="Driver__RTC_8h_1a23ae59a765f9c38d95c61287e14875af" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_RTC_EVENT_HOUR_INT<sp/><sp/><sp/><sp/><sp/><sp/>(1UL<sp/>&lt;&lt;<sp/>2)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="27" refid="Driver__RTC_8h_1a8e729b55e0528c74f48aca6e8e5eb2d6" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_RTC_EVENT_MIN_INT<sp/><sp/><sp/><sp/><sp/><sp/><sp/>(1UL<sp/>&lt;&lt;<sp/>3)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="28" refid="Driver__RTC_8h_1a0c36f1d6c282091bd81904bfdb64b758" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_RTC_EVENT_SEC_INT<sp/><sp/><sp/><sp/><sp/><sp/><sp/>(1UL<sp/>&lt;&lt;<sp/>4)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="29" refid="Driver__RTC_8h_1a45c519ca153ede01e04dee8adb36270f" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_RTC_EVENT_HSEC_INT<sp/><sp/><sp/><sp/><sp/><sp/>(1UL<sp/>&lt;&lt;<sp/>5)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="30"><highlight class="normal"></highlight></codeline>
+<codeline lineno="31"><highlight class="normal"></highlight><highlight class="comment">//<sp/>callback<sp/>function</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="32" refid="Driver__RTC_8h_1a896e98beb14508c8e0c49ad5ee63c3fd" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/>void</highlight></codeline>
+<codeline lineno="33"><highlight class="normal">(*<ref refid="Driver__RTC_8h_1a896e98beb14508c8e0c49ad5ee63c3fd" kindref="member">CSK_RTC_SignalEvent_t</ref>)(uint32_t<sp/>event,<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/>workspace);</highlight></codeline>
+<codeline lineno="34"><highlight class="normal"></highlight></codeline>
+<codeline lineno="35"><highlight class="normal"></highlight><highlight class="comment">//<sp/>RTC<sp/>Driver<sp/>Time<sp/>Format.</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="36"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal">_CSK_RTC_TIME</highlight></codeline>
+<codeline lineno="37"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="38"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/>day;</highlight></codeline>
+<codeline lineno="39"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/>hour;</highlight></codeline>
+<codeline lineno="40"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/><ref refid="play__ring__buffer_8h_1ac6afabdc09a49a433ee19d8a9486056d" kindref="member">min</ref>;</highlight></codeline>
+<codeline lineno="41"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/>sec;</highlight></codeline>
+<codeline lineno="42" refid="Driver__RTC_8h_1a5f00b12bb49da2f8fbd66587aaa5bdd0" refkind="member"><highlight class="normal">}<sp/><ref refid="Driver__RTC_8h_1a5f00b12bb49da2f8fbd66587aaa5bdd0" kindref="member">CSK_RTC_TIME</ref>;</highlight></codeline>
+<codeline lineno="43"><highlight class="normal"></highlight></codeline>
+<codeline lineno="44"><highlight class="normal"></highlight><highlight class="comment">//<sp/>RTC<sp/>Driver<sp/>Date<sp/>Format.</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="45"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal">_CSK_RTC_ALARM</highlight></codeline>
+<codeline lineno="46"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="47"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/>hour;</highlight></codeline>
+<codeline lineno="48"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/><ref refid="play__ring__buffer_8h_1ac6afabdc09a49a433ee19d8a9486056d" kindref="member">min</ref>;</highlight></codeline>
+<codeline lineno="49"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/>sec;</highlight></codeline>
+<codeline lineno="50" refid="Driver__RTC_8h_1a7426e3b071d077def4e16f54b537156a" refkind="member"><highlight class="normal">}<sp/><ref refid="Driver__RTC_8h_1a7426e3b071d077def4e16f54b537156a" kindref="member">CSK_RTC_ALARM</ref>;</highlight></codeline>
+<codeline lineno="51"><highlight class="normal"></highlight></codeline>
+<codeline lineno="52" refid="Driver__RTC_8h_1ad22f44d3170d7f0f8d390b9c0966b5b5" refkind="member"><highlight class="normal"><ref refid="Driver__Common_8h_1a5bb0cc88f57371dda97b753ecd447a99" kindref="member">CSK_DRIVER_VERSION</ref><sp/><ref refid="Driver__RTC_8h_1ad22f44d3170d7f0f8d390b9c0966b5b5" kindref="member">RTC_GetVersion</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="53"><highlight class="normal"></highlight></codeline>
+<codeline lineno="54" refid="Driver__RTC_8h_1aca71a8bc480944eaa28d90d46b3c6a68" refkind="member"><highlight class="normal">int32_t<sp/><ref refid="Driver__RTC_8h_1aca71a8bc480944eaa28d90d46b3c6a68" kindref="member">RTC_Initialize</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*res,<sp/><ref refid="Driver__RTC_8h_1a896e98beb14508c8e0c49ad5ee63c3fd" kindref="member">CSK_RTC_SignalEvent_t</ref><sp/>cb_event,<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/>workspace);</highlight></codeline>
+<codeline lineno="55"><highlight class="normal"></highlight></codeline>
+<codeline lineno="56" refid="Driver__RTC_8h_1a39a1db4ed8311622dd08405ec95a5c58" refkind="member"><highlight class="normal">int32_t<sp/><ref refid="Driver__RTC_8h_1a39a1db4ed8311622dd08405ec95a5c58" kindref="member">RTC_Uninitialize</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*res);</highlight></codeline>
+<codeline lineno="57"><highlight class="normal"></highlight></codeline>
+<codeline lineno="58" refid="Driver__RTC_8h_1a8291209d1d275eb38a59195317cbdad4" refkind="member"><highlight class="normal">int32_t<sp/><ref refid="Driver__RTC_8h_1a8291209d1d275eb38a59195317cbdad4" kindref="member">RTC_PowerControl</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/>res,<sp/><ref refid="Driver__Common_8h_1acbec325fbdaf2e9c14bb4ddcef23d224" kindref="member">CSK_POWER_STATE</ref><sp/>state);</highlight></codeline>
+<codeline lineno="59"><highlight class="normal"></highlight></codeline>
+<codeline lineno="60" refid="Driver__RTC_8h_1afb3a8390990d2f4011dc0a7f89e1c044" refkind="member"><highlight class="normal">int32_t<sp/><ref refid="Driver__RTC_8h_1afb3a8390990d2f4011dc0a7f89e1c044" kindref="member">RTC_Control</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/>res,<sp/>uint32_t<sp/>control,<sp/>uint32_t<sp/>arg);</highlight></codeline>
+<codeline lineno="61"><highlight class="normal"></highlight></codeline>
+<codeline lineno="62" refid="Driver__RTC_8h_1ab7086cef1e0536b75b0c735892fa0ac8" refkind="member"><highlight class="normal">int32_t<sp/><ref refid="Driver__RTC_8h_1ab7086cef1e0536b75b0c735892fa0ac8" kindref="member">RTC_SetTime</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/>res,<sp/><ref refid="Driver__RTC_8h_1a5f00b12bb49da2f8fbd66587aaa5bdd0" kindref="member">CSK_RTC_TIME</ref>*<sp/>stime);</highlight></codeline>
+<codeline lineno="63"><highlight class="normal"></highlight></codeline>
+<codeline lineno="64" refid="Driver__RTC_8h_1ae204b508f19bdb90c9359b5494871579" refkind="member"><highlight class="normal">int32_t<sp/><ref refid="Driver__RTC_8h_1ae204b508f19bdb90c9359b5494871579" kindref="member">RTC_GetTime</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/>res,<sp/><ref refid="Driver__RTC_8h_1a5f00b12bb49da2f8fbd66587aaa5bdd0" kindref="member">CSK_RTC_TIME</ref>*<sp/>stime);</highlight></codeline>
+<codeline lineno="65"><highlight class="normal"></highlight></codeline>
+<codeline lineno="66" refid="Driver__RTC_8h_1a9555ef2ec64abd6c903d1efc5db25324" refkind="member"><highlight class="normal">int32_t<sp/><ref refid="Driver__RTC_8h_1a9555ef2ec64abd6c903d1efc5db25324" kindref="member">RTC_SetAlarm</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/>res,<sp/><ref refid="Driver__RTC_8h_1a7426e3b071d077def4e16f54b537156a" kindref="member">CSK_RTC_ALARM</ref>*<sp/>salarm);</highlight></codeline>
+<codeline lineno="67"><highlight class="normal"></highlight></codeline>
+<codeline lineno="68" refid="Driver__RTC_8h_1aeb52f170bd3816abbb82118fa05d0761" refkind="member"><highlight class="normal">int32_t<sp/><ref refid="Driver__RTC_8h_1aeb52f170bd3816abbb82118fa05d0761" kindref="member">RTC_GetAlarm</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/>res,<sp/><ref refid="Driver__RTC_8h_1a7426e3b071d077def4e16f54b537156a" kindref="member">CSK_RTC_ALARM</ref>*<sp/>salarm);</highlight></codeline>
+<codeline lineno="69"><highlight class="normal"></highlight></codeline>
+<codeline lineno="70" refid="Driver__RTC_8h_1a55599943184cf332ea059273e5c7593f" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/><ref refid="Driver__RTC_8h_1a55599943184cf332ea059273e5c7593f" kindref="member">RTC</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="71"><highlight class="normal"></highlight></codeline>
+<codeline lineno="72"><highlight class="normal"></highlight><highlight class="preprocessor">#endif<sp/></highlight><highlight class="comment">/*<sp/>__DRIVER_RTC_H<sp/>*/</highlight><highlight class="preprocessor"></highlight></codeline>
+    </programlisting>
+    <location file="arcs-base/hal/chip/arcs/include/Driver_RTC.h"/>
+  </compounddef>
+</doxygen>

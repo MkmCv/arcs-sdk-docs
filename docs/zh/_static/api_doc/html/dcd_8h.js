@@ -1,0 +1,38 @@
+var dcd_8h =
+[
+    [ "dcd_eventid_t", "group__group__dcd.html#ga40f81a8c868f7642365cf759ad1c276c", [
+      [ "DCD_EVENT_INVALID", "group__group__dcd.html#gga40f81a8c868f7642365cf759ad1c276ca035efceb11a58d7b7a2fbc0035851f24", null ],
+      [ "DCD_EVENT_BUS_RESET", "group__group__dcd.html#gga40f81a8c868f7642365cf759ad1c276ca59544b8a357956012bcd4a489181fcf3", null ],
+      [ "DCD_EVENT_UNPLUGGED", "group__group__dcd.html#gga40f81a8c868f7642365cf759ad1c276cae2e79126aef85b739525a9d887877df5", null ],
+      [ "DCD_EVENT_SOF", "group__group__dcd.html#gga40f81a8c868f7642365cf759ad1c276ca77c0e55ca91c467b2360600cb415cafa", null ],
+      [ "DCD_EVENT_SUSPEND", "group__group__dcd.html#gga40f81a8c868f7642365cf759ad1c276caa7b27f98d22c110a71c87bd2f1175a5a", null ],
+      [ "DCD_EVENT_RESUME", "group__group__dcd.html#gga40f81a8c868f7642365cf759ad1c276ca68199bd5f9398fda6fb38920c3cb1491", null ],
+      [ "DCD_EVENT_SETUP_RECEIVED", "group__group__dcd.html#gga40f81a8c868f7642365cf759ad1c276cab0c77d1811b4463fb431d507c26837ea", null ],
+      [ "DCD_EVENT_XFER_COMPLETE", "group__group__dcd.html#gga40f81a8c868f7642365cf759ad1c276ca3fc76ae9fa9bd3feba8cbdeb1635668e", null ],
+      [ "USBD_EVENT_FUNC_CALL", "group__group__dcd.html#gga40f81a8c868f7642365cf759ad1c276ca2f1a7a5f29cae541d69c936370e9fb44", null ],
+      [ "DCD_EVENT_COUNT", "group__group__dcd.html#gga40f81a8c868f7642365cf759ad1c276caa2479aa255333ffbb291d1c78a89e0dc", null ]
+    ] ],
+    [ "dcd_connect", "group__group__dcd.html#ga915f3f69650318bcc33c5afa125ff9a4", null ],
+    [ "dcd_disconnect", "group__group__dcd.html#ga46b68a43174cad4bfd410a89ab6e5483", null ],
+    [ "dcd_edpt0_status_complete", "group__group__dcd.html#ga0c540593322bd20934d85721ef1a86d7", null ],
+    [ "dcd_edpt_cancel_xfer", "group__group__dcd.html#ga8ccfefc737d2dc19fc101d47a52bfaa3", null ],
+    [ "dcd_edpt_clear_stall", "group__group__dcd.html#ga930adaee00f0c2679beef9684fa72cb7", null ],
+    [ "dcd_edpt_close", "group__group__dcd.html#ga7ff7942f1e3995fa3bfd1dbab7388f27", null ],
+    [ "dcd_edpt_open", "group__group__dcd.html#ga8130fe447f74050156a455d64af97e6b", null ],
+    [ "dcd_edpt_stall", "group__group__dcd.html#ga361d8cf98f6428fefad8b32e2f87668a", null ],
+    [ "dcd_edpt_xfer", "group__group__dcd.html#ga090ee50943552fe44ba7fe745c989821", null ],
+    [ "dcd_event_bus_reset", "group__group__dcd.html#ga60b63a0ee77a4fd35198b6ab7723f18b", null ],
+    [ "dcd_event_bus_signal", "group__group__dcd.html#ga6435617153e913ac50750ff7a90f1cdf", null ],
+    [ "dcd_event_handler", "group__group__dcd.html#gac3826cbb38a8a502f679a7ebeac6fb77", null ],
+    [ "dcd_event_setup_received", "group__group__dcd.html#gaaf49149b894cd223eb5bd46494c4068b", null ],
+    [ "dcd_event_xfer_complete", "group__group__dcd.html#gab1e6bce2327e7f7c5860f1486ef48fc5", null ],
+    [ "dcd_init", "group__group__dcd.html#ga462def231fd49be0acfd1eb4657675a3", null ],
+    [ "dcd_int_disable", "group__group__dcd.html#ga7cb59e599703b7e84e2afb632efbfdc2", null ],
+    [ "dcd_int_enable", "group__group__dcd.html#gaf2434e784da26939bb42d610d2a7dc7e", null ],
+    [ "dcd_int_handler", "group__group__dcd.html#ga54ac8fe997f0ff525e65f4619e802a34", null ],
+    [ "dcd_notify_vbus_level_changed", "group__group__dcd.html#ga1e68b31245b803567ad8ad1b92fefeea", null ],
+    [ "dcd_remote_wakeup", "group__group__dcd.html#gaf44c10b75ea56feeb04b3351ede5687f", null ],
+    [ "dcd_set_address", "group__group__dcd.html#gacaa0da4545f1c5627429a7884b3c9847", null ],
+    [ "TU_ATTR_ALIGNED", "group__group__dcd.html#gaf1535ada9506cb96e3a4e5058a25e376", null ],
+    [ "dcd_event_t", "group__group__dcd.html#gab25c38b50bab414daf2b102d2f664e19", null ]
+];

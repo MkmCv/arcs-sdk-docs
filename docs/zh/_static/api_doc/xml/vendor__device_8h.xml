@@ -1,0 +1,666 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="vendor__device_8h" kind="file" language="C++">
+    <compoundname>vendor_device.h</compoundname>
+    <includes refid="tusb__common_8h" local="yes">common/tusb_common.h</includes>
+    <includes refid="usbd_8h" local="yes">device/usbd.h</includes>
+    <incdepgraph>
+      <node id="1">
+        <label>arcs-base/hal/chip/arcs/driver/usb_subsys/class/vendor/vendor_device.h</label>
+        <link refid="vendor__device_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="16" relation="include">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>common/tusb_common.h</label>
+        <link refid="tusb__common_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+        <childnode refid="10" relation="include">
+        </childnode>
+        <childnode refid="11" relation="include">
+        </childnode>
+        <childnode refid="12" relation="include">
+        </childnode>
+        <childnode refid="13" relation="include">
+        </childnode>
+        <childnode refid="14" relation="include">
+        </childnode>
+      </node>
+      <node id="10">
+        <label>tusb_compiler.h</label>
+        <link refid="tusb__compiler_8h"/>
+      </node>
+      <node id="12">
+        <label>tusb_error.h</label>
+        <link refid="tusb__error_8h"/>
+        <childnode refid="8" relation="include">
+        </childnode>
+      </node>
+      <node id="13">
+        <label>tusb_types.h</label>
+        <link refid="tusb__types_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="10" relation="include">
+        </childnode>
+      </node>
+      <node id="11">
+        <label>tusb_verify.h</label>
+        <link refid="tusb__verify_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+        <childnode refid="10" relation="include">
+        </childnode>
+      </node>
+      <node id="16">
+        <label>device/usbd.h</label>
+        <link refid="usbd_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+      <node id="9">
+        <label>tusb_config.h</label>
+        <link refid="tusb__config_8h"/>
+      </node>
+      <node id="8">
+        <label>tusb_option.h</label>
+        <link refid="tusb__option_8h"/>
+        <childnode refid="9" relation="include">
+        </childnode>
+      </node>
+      <node id="14">
+        <label>log_print.h</label>
+        <link refid="log__print_8h"/>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="15" relation="include">
+        </childnode>
+      </node>
+      <node id="15">
+        <label>stdarg.h</label>
+      </node>
+      <node id="3">
+        <label>stdbool.h</label>
+      </node>
+      <node id="5">
+        <label>stddef.h</label>
+      </node>
+      <node id="4">
+        <label>stdint.h</label>
+      </node>
+      <node id="7">
+        <label>stdio.h</label>
+      </node>
+      <node id="6">
+        <label>string.h</label>
+      </node>
+    </incdepgraph>
+    <sectiondef kind="define">
+      <memberdef kind="define" id="vendor__device_8h_1ad004fccd20151678e12992ae6186c19f" prot="public" static="no">
+        <name>CFG_TUD_VENDOR_EPSIZE</name>
+        <initializer>64</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/class/vendor/vendor_device.h" line="34" column="9" bodyfile="arcs-base/hal/chip/arcs/driver/usb_subsys/class/vendor/vendor_device.h" bodystart="34" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="vendor__device_8h_1abcba0a531d7161f3094eacb68001d17e" prot="public" static="no">
+        <name>tud_vendor_write_zlp</name>
+        <param><defname>itf</defname></param>
+        <param><defname>ep_addr</defname></param>
+        <initializer><ref refid="vendor__device_8h_1a9edb40d0d498dd8337c6fc8c4deadc2f" kindref="member">tud_vendor_n_write_immed</ref> (itf, ep_addr, <ref refid="ic__message_8c_1a070d2ce7b6bb7e5c05602aa8c308d0c4" kindref="member">NULL</ref>, 0)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/class/vendor/vendor_device.h" line="84" column="9" bodyfile="arcs-base/hal/chip/arcs/driver/usb_subsys/class/vendor/vendor_device.h" bodystart="84" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="vendor__device_8h_1aab4a196bb157aa3b82d01df31d1a400c" prot="public" static="no">
+        <name>VENDOR_OP_STATUS_SUCCESS</name>
+        <initializer>0</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/class/vendor/vendor_device.h" line="115" column="9" bodyfile="arcs-base/hal/chip/arcs/driver/usb_subsys/class/vendor/vendor_device.h" bodystart="115" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="vendor__device_8h_1a464df12bdc5b58c5dcd099f4b40798b1" prot="public" static="no">
+        <name>VENDOR_OP_STATUS_FAILED</name>
+        <initializer>-1</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/class/vendor/vendor_device.h" line="116" column="9" bodyfile="arcs-base/hal/chip/arcs/driver/usb_subsys/class/vendor/vendor_device.h" bodystart="116" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="vendor__device_8h_1a39be7a1749df36967b9f02451225a0c8" prot="public" static="no">
+        <name>VENDOR_OP_STATUS_ABORTED</name>
+        <initializer>-2</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/class/vendor/vendor_device.h" line="117" column="9" bodyfile="arcs-base/hal/chip/arcs/driver/usb_subsys/class/vendor/vendor_device.h" bodystart="117" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="func">
+      <memberdef kind="function" id="vendor__device_8h_1aeff4873db4cf043211aab6c3da511fd2" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool tud_vendor_n_mounted</definition>
+        <argsstring>(uint8_t itf)</argsstring>
+        <name>tud_vendor_n_mounted</name>
+        <param>
+          <type>uint8_t</type>
+          <declname>itf</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/class/vendor/vendor_device.h" line="47" column="10" declfile="arcs-base/hal/chip/arcs/driver/usb_subsys/class/vendor/vendor_device.h" declline="47" declcolumn="10"/>
+      </memberdef>
+      <memberdef kind="function" id="vendor__device_8h_1a877c4255b260aa537d3d7f0eff805576" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t tud_vendor_n_read_immed</definition>
+        <argsstring>(uint8_t itf, uint8_t ep_addr, void *buffer, uint32_t bufsize)</argsstring>
+        <name>tud_vendor_n_read_immed</name>
+        <param>
+          <type>uint8_t</type>
+          <declname>itf</declname>
+        </param>
+        <param>
+          <type>uint8_t</type>
+          <declname>ep_addr</declname>
+        </param>
+        <param>
+          <type>void *</type>
+          <declname>buffer</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>bufsize</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/class/vendor/vendor_device.h" line="71" column="9" declfile="arcs-base/hal/chip/arcs/driver/usb_subsys/class/vendor/vendor_device.h" declline="71" declcolumn="9"/>
+      </memberdef>
+      <memberdef kind="function" id="vendor__device_8h_1a9edb40d0d498dd8337c6fc8c4deadc2f" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t tud_vendor_n_write_immed</definition>
+        <argsstring>(uint8_t itf, uint8_t ep_addr, void const *buffer, uint32_t bufsize)</argsstring>
+        <name>tud_vendor_n_write_immed</name>
+        <param>
+          <type>uint8_t</type>
+          <declname>itf</declname>
+        </param>
+        <param>
+          <type>uint8_t</type>
+          <declname>ep_addr</declname>
+        </param>
+        <param>
+          <type>void const *</type>
+          <declname>buffer</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>bufsize</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/class/vendor/vendor_device.h" line="81" column="9" declfile="arcs-base/hal/chip/arcs/driver/usb_subsys/class/vendor/vendor_device.h" declline="81" declcolumn="9"/>
+      </memberdef>
+      <memberdef kind="function" id="vendor__device_8h_1ac496560c252638b07a32c06de04a774f" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>bool</type>
+        <definition>static bool tud_vendor_mounted</definition>
+        <argsstring>(void)</argsstring>
+        <name>tud_vendor_mounted</name>
+        <param>
+          <type>void</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/class/vendor/vendor_device.h" line="134" column="20" bodyfile="arcs-base/hal/chip/arcs/driver/usb_subsys/class/vendor/vendor_device.h" bodystart="134" bodyend="137" declfile="arcs-base/hal/chip/arcs/driver/usb_subsys/class/vendor/vendor_device.h" declline="91" declcolumn="24"/>
+      </memberdef>
+      <memberdef kind="function" id="vendor__device_8h_1a403e030c79820672f6ae96e7b04afa8f" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void tud_vendor_ep_buf_cb</definition>
+        <argsstring>(uint8_t itf, uint8_t ep_addr, uint8_t **ep_buf_pp, uint32_t *ep_buf_len_p)</argsstring>
+        <name>tud_vendor_ep_buf_cb</name>
+        <param>
+          <type>uint8_t</type>
+          <declname>itf</declname>
+        </param>
+        <param>
+          <type>uint8_t</type>
+          <declname>ep_addr</declname>
+        </param>
+        <param>
+          <type>uint8_t **</type>
+          <declname>ep_buf_pp</declname>
+        </param>
+        <param>
+          <type>uint32_t *</type>
+          <declname>ep_buf_len_p</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/class/vendor/vendor_device.h" line="111" column="6" declfile="arcs-base/hal/chip/arcs/driver/usb_subsys/class/vendor/vendor_device.h" declline="111" declcolumn="6"/>
+      </memberdef>
+      <memberdef kind="function" id="vendor__device_8h_1a840afb53f4213ef6ab05a9b0c2132239" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>TU_ATTR_WEAK void</type>
+        <definition>TU_ATTR_WEAK void tud_vendor_read_done_cb</definition>
+        <argsstring>(uint8_t itf, uint8_t ep_addr, uint8_t status, void *buffer, uint32_t xferred_bytes)</argsstring>
+        <name>tud_vendor_read_done_cb</name>
+        <param>
+          <type>uint8_t</type>
+          <declname>itf</declname>
+        </param>
+        <param>
+          <type>uint8_t</type>
+          <declname>ep_addr</declname>
+        </param>
+        <param>
+          <type>uint8_t</type>
+          <declname>status</declname>
+        </param>
+        <param>
+          <type>void *</type>
+          <declname>buffer</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>xferred_bytes</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/class/vendor/vendor_device.h" line="120" column="1" declfile="arcs-base/hal/chip/arcs/driver/usb_subsys/class/vendor/vendor_device.h" declline="120" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="vendor__device_8h_1a208e245e60921db5071173a9cd222105" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>TU_ATTR_WEAK void</type>
+        <definition>TU_ATTR_WEAK void tud_vendor_write_done_cb</definition>
+        <argsstring>(uint8_t itf, uint8_t ep_addr, uint8_t status, void const *buffer, uint32_t xferred_bytes)</argsstring>
+        <name>tud_vendor_write_done_cb</name>
+        <param>
+          <type>uint8_t</type>
+          <declname>itf</declname>
+        </param>
+        <param>
+          <type>uint8_t</type>
+          <declname>ep_addr</declname>
+        </param>
+        <param>
+          <type>uint8_t</type>
+          <declname>status</declname>
+        </param>
+        <param>
+          <type>void const *</type>
+          <declname>buffer</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>xferred_bytes</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/class/vendor/vendor_device.h" line="123" column="1" declfile="arcs-base/hal/chip/arcs/driver/usb_subsys/class/vendor/vendor_device.h" declline="123" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="vendor__device_8h_1a5dc9780fc83cd1c8a2178f6cd74dabfb" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>TU_ATTR_WEAK void</type>
+        <definition>TU_ATTR_WEAK void tud_vendor_rx_cb</definition>
+        <argsstring>(uint8_t itf)</argsstring>
+        <name>tud_vendor_rx_cb</name>
+        <param>
+          <type>uint8_t</type>
+          <declname>itf</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/class/vendor/vendor_device.h" line="128" column="19" declfile="arcs-base/hal/chip/arcs/driver/usb_subsys/class/vendor/vendor_device.h" declline="128" declcolumn="19"/>
+      </memberdef>
+      <memberdef kind="function" id="vendor__device_8h_1af1fde2479cebe0c4603dad327bf71323" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void vendord_init</definition>
+        <argsstring>(void)</argsstring>
+        <name>vendord_init</name>
+        <param>
+          <type>void</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/class/vendor/vendor_device.h" line="181" column="10" declfile="arcs-base/hal/chip/arcs/driver/usb_subsys/class/vendor/vendor_device.h" declline="181" declcolumn="10"/>
+      </memberdef>
+      <memberdef kind="function" id="vendor__device_8h_1a29ba66001cf0db3736699f90c16780f1" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void vendord_reset</definition>
+        <argsstring>(uint8_t rhport)</argsstring>
+        <name>vendord_reset</name>
+        <param>
+          <type>uint8_t</type>
+          <declname>rhport</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/class/vendor/vendor_device.h" line="182" column="10" declfile="arcs-base/hal/chip/arcs/driver/usb_subsys/class/vendor/vendor_device.h" declline="182" declcolumn="10"/>
+      </memberdef>
+      <memberdef kind="function" id="vendor__device_8h_1a732ed4f8b898d9e8ce903e58fb02b44d" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>uint16_t</type>
+        <definition>uint16_t vendord_open</definition>
+        <argsstring>(uint8_t rhport, tusb_desc_interface_t const *itf_desc, uint16_t max_len)</argsstring>
+        <name>vendord_open</name>
+        <param>
+          <type>uint8_t</type>
+          <declname>rhport</declname>
+        </param>
+        <param>
+          <type><ref refid="group__USBDef__Type_1gac4415f9c56f80b658137e35c14b58096" kindref="member">tusb_desc_interface_t</ref> const *</type>
+          <declname>itf_desc</declname>
+        </param>
+        <param>
+          <type>uint16_t</type>
+          <declname>max_len</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/class/vendor/vendor_device.h" line="183" column="10" declfile="arcs-base/hal/chip/arcs/driver/usb_subsys/class/vendor/vendor_device.h" declline="183" declcolumn="10"/>
+      </memberdef>
+      <memberdef kind="function" id="vendor__device_8h_1a76c02dec5054a803955fda1d1720ec60" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool vendord_xfer_cb</definition>
+        <argsstring>(uint8_t rhport, uint8_t ep_addr, xfer_result_t event, uint32_t xferred_bytes)</argsstring>
+        <name>vendord_xfer_cb</name>
+        <param>
+          <type>uint8_t</type>
+          <declname>rhport</declname>
+        </param>
+        <param>
+          <type>uint8_t</type>
+          <declname>ep_addr</declname>
+        </param>
+        <param>
+          <type><ref refid="group__USBDef__Type_1ga6a3b3a4d6801fd9b02feb0510c84e5f9" kindref="member">xfer_result_t</ref></type>
+          <declname>event</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>xferred_bytes</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/class/vendor/vendor_device.h" line="184" column="10" declfile="arcs-base/hal/chip/arcs/driver/usb_subsys/class/vendor/vendor_device.h" declline="184" declcolumn="10"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="comment">/*<sp/></highlight></codeline>
+<codeline lineno="2"><highlight class="comment"><sp/>*<sp/>The<sp/>MIT<sp/>License<sp/>(MIT)</highlight></codeline>
+<codeline lineno="3"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="4"><highlight class="comment"><sp/>*<sp/>Copyright<sp/>(c)<sp/>2019<sp/>Ha<sp/>Thach<sp/>(tinyusb.org)</highlight></codeline>
+<codeline lineno="5"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="6"><highlight class="comment"><sp/>*<sp/>Permission<sp/>is<sp/>hereby<sp/>granted,<sp/>free<sp/>of<sp/>charge,<sp/>to<sp/>any<sp/>person<sp/>obtaining<sp/>a<sp/>copy</highlight></codeline>
+<codeline lineno="7"><highlight class="comment"><sp/>*<sp/>of<sp/>this<sp/>software<sp/>and<sp/>associated<sp/>documentation<sp/>files<sp/>(the<sp/>&quot;Software&quot;),<sp/>to<sp/>deal</highlight></codeline>
+<codeline lineno="8"><highlight class="comment"><sp/>*<sp/>in<sp/>the<sp/>Software<sp/>without<sp/>restriction,<sp/>including<sp/>without<sp/>limitation<sp/>the<sp/>rights</highlight></codeline>
+<codeline lineno="9"><highlight class="comment"><sp/>*<sp/>to<sp/>use,<sp/>copy,<sp/>modify,<sp/>merge,<sp/>publish,<sp/>distribute,<sp/>sublicense,<sp/>and/or<sp/>sell</highlight></codeline>
+<codeline lineno="10"><highlight class="comment"><sp/>*<sp/>copies<sp/>of<sp/>the<sp/>Software,<sp/>and<sp/>to<sp/>permit<sp/>persons<sp/>to<sp/>whom<sp/>the<sp/>Software<sp/>is</highlight></codeline>
+<codeline lineno="11"><highlight class="comment"><sp/>*<sp/>furnished<sp/>to<sp/>do<sp/>so,<sp/>subject<sp/>to<sp/>the<sp/>following<sp/>conditions:</highlight></codeline>
+<codeline lineno="12"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="13"><highlight class="comment"><sp/>*<sp/>The<sp/>above<sp/>copyright<sp/>notice<sp/>and<sp/>this<sp/>permission<sp/>notice<sp/>shall<sp/>be<sp/>included<sp/>in</highlight></codeline>
+<codeline lineno="14"><highlight class="comment"><sp/>*<sp/>all<sp/>copies<sp/>or<sp/>substantial<sp/>portions<sp/>of<sp/>the<sp/>Software.</highlight></codeline>
+<codeline lineno="15"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="16"><highlight class="comment"><sp/>*<sp/>THE<sp/>SOFTWARE<sp/>IS<sp/>PROVIDED<sp/>&quot;AS<sp/>IS&quot;,<sp/>WITHOUT<sp/>WARRANTY<sp/>OF<sp/>ANY<sp/>KIND,<sp/>EXPRESS<sp/>OR</highlight></codeline>
+<codeline lineno="17"><highlight class="comment"><sp/>*<sp/>IMPLIED,<sp/>INCLUDING<sp/>BUT<sp/>NOT<sp/>LIMITED<sp/>TO<sp/>THE<sp/>WARRANTIES<sp/>OF<sp/>MERCHANTABILITY,</highlight></codeline>
+<codeline lineno="18"><highlight class="comment"><sp/>*<sp/>FITNESS<sp/>FOR<sp/>A<sp/>PARTICULAR<sp/>PURPOSE<sp/>AND<sp/>NONINFRINGEMENT.<sp/>IN<sp/>NO<sp/>EVENT<sp/>SHALL<sp/>THE</highlight></codeline>
+<codeline lineno="19"><highlight class="comment"><sp/>*<sp/>AUTHORS<sp/>OR<sp/>COPYRIGHT<sp/>HOLDERS<sp/>BE<sp/>LIABLE<sp/>FOR<sp/>ANY<sp/>CLAIM,<sp/>DAMAGES<sp/>OR<sp/>OTHER</highlight></codeline>
+<codeline lineno="20"><highlight class="comment"><sp/>*<sp/>LIABILITY,<sp/>WHETHER<sp/>IN<sp/>AN<sp/>ACTION<sp/>OF<sp/>CONTRACT,<sp/>TORT<sp/>OR<sp/>OTHERWISE,<sp/>ARISING<sp/>FROM,</highlight></codeline>
+<codeline lineno="21"><highlight class="comment"><sp/>*<sp/>OUT<sp/>OF<sp/>OR<sp/>IN<sp/>CONNECTION<sp/>WITH<sp/>THE<sp/>SOFTWARE<sp/>OR<sp/>THE<sp/>USE<sp/>OR<sp/>OTHER<sp/>DEALINGS<sp/>IN</highlight></codeline>
+<codeline lineno="22"><highlight class="comment"><sp/>*<sp/>THE<sp/>SOFTWARE.</highlight></codeline>
+<codeline lineno="23"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="24"><highlight class="comment"><sp/>*<sp/>This<sp/>file<sp/>is<sp/>part<sp/>of<sp/>the<sp/>TinyUSB<sp/>stack.</highlight></codeline>
+<codeline lineno="25"><highlight class="comment"><sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="26"><highlight class="normal"></highlight></codeline>
+<codeline lineno="27"><highlight class="normal"></highlight><highlight class="preprocessor">#ifndef<sp/>_TUSB_VENDOR_DEVICE_H_</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="28"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>_TUSB_VENDOR_DEVICE_H_</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="29"><highlight class="normal"></highlight></codeline>
+<codeline lineno="30"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="tusb__common_8h" kindref="compound">common/tusb_common.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="31"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="usbd_8h" kindref="compound">device/usbd.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="32"><highlight class="normal"></highlight></codeline>
+<codeline lineno="33"><highlight class="normal"></highlight><highlight class="preprocessor">#ifndef<sp/>CFG_TUD_VENDOR_EPSIZE</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="34" refid="vendor__device_8h_1ad004fccd20151678e12992ae6186c19f" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CFG_TUD_VENDOR_EPSIZE<sp/><sp/><sp/><sp/><sp/>64</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="35"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="36"><highlight class="normal"></highlight></codeline>
+<codeline lineno="37"><highlight class="normal"></highlight><highlight class="comment">//BSD:<sp/>TX<sp/>ZLP<sp/>automatically<sp/>if<sp/>TX<sp/>size<sp/>is<sp/>multiple<sp/>of<sp/>MPS</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="38"><highlight class="normal"></highlight><highlight class="comment">//#define<sp/>AUTO_TX_ZLP<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>1</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="39"><highlight class="normal"></highlight></codeline>
+<codeline lineno="40"><highlight class="normal"></highlight><highlight class="preprocessor">#ifdef<sp/>__cplusplus</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="41"><highlight class="normal"><sp/></highlight><highlight class="keyword">extern</highlight><highlight class="normal"><sp/></highlight><highlight class="stringliteral">&quot;C&quot;</highlight><highlight class="normal"><sp/>{</highlight></codeline>
+<codeline lineno="42"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="43"><highlight class="normal"></highlight></codeline>
+<codeline lineno="44"><highlight class="normal"></highlight><highlight class="comment">//--------------------------------------------------------------------+</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="45"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Application<sp/>API<sp/>(Multiple<sp/>Interfaces)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="46"><highlight class="normal"></highlight><highlight class="comment">//--------------------------------------------------------------------+</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="47" refid="vendor__device_8h_1aeff4873db4cf043211aab6c3da511fd2" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><ref refid="vendor__device_8h_1aeff4873db4cf043211aab6c3da511fd2" kindref="member">tud_vendor_n_mounted</ref><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(uint8_t<sp/>itf);</highlight></codeline>
+<codeline lineno="48"><highlight class="normal"></highlight></codeline>
+<codeline lineno="49"><highlight class="normal"></highlight><highlight class="preprocessor">#if<sp/>CFG_TUD_VENDOR_USE_FIFO</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="50"><highlight class="normal"></highlight></codeline>
+<codeline lineno="51"><highlight class="normal">uint32_t<sp/>tud_vendor_n_available<sp/><sp/><sp/><sp/><sp/><sp/><sp/>(uint8_t<sp/>itf);</highlight></codeline>
+<codeline lineno="52"><highlight class="normal">uint32_t<sp/>tud_vendor_n_read<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(uint8_t<sp/>itf,<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/><ref refid="structbuffer" kindref="compound">buffer</ref>,<sp/>uint32_t<sp/>bufsize);</highlight></codeline>
+<codeline lineno="53"><highlight class="normal"></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><sp/><sp/><sp/><sp/>tud_vendor_n_peek<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(uint8_t<sp/>itf,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>pos,<sp/>uint8_t*<sp/><ref refid="lib__sdc_8h_1af3b86d961da0a3575b4f99c9ffaf01fd" kindref="member">u8</ref>);</highlight></codeline>
+<codeline lineno="54"><highlight class="normal"></highlight></codeline>
+<codeline lineno="55"><highlight class="normal">uint32_t<sp/>tud_vendor_n_write<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(uint8_t<sp/>itf,<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal">*<sp/><ref refid="structbuffer" kindref="compound">buffer</ref>,<sp/>uint32_t<sp/>bufsize);</highlight></codeline>
+<codeline lineno="56"><highlight class="normal">uint32_t<sp/>tud_vendor_n_write_available<sp/>(uint8_t<sp/>itf);</highlight></codeline>
+<codeline lineno="57"><highlight class="normal"></highlight></codeline>
+<codeline lineno="58"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">inline</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="59"><highlight class="normal">uint32_t<sp/>tud_vendor_n_write_str<sp/><sp/><sp/><sp/><sp/><sp/><sp/>(uint8_t<sp/>itf,<sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal">*<sp/>str);</highlight></codeline>
+<codeline lineno="60"><highlight class="normal"></highlight></codeline>
+<codeline lineno="61"><highlight class="normal"></highlight><highlight class="preprocessor">#else<sp/></highlight><highlight class="comment">//<sp/>!CFG_TUD_VENDOR_USE_FIFO</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="62"><highlight class="normal"></highlight></codeline>
+<codeline lineno="63"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Read<sp/>asynchronously<sp/>received<sp/>bytes<sp/>from<sp/>OUT<sp/>EP,<sp/>return<sp/>value:</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="64"><highlight class="normal"></highlight><highlight class="comment">//<sp/>0:<sp/>indicate<sp/>that<sp/>read<sp/>operation<sp/>is<sp/>pending,<sp/>later<sp/>asynchronous<sp/>callback</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="65"><highlight class="normal"></highlight><highlight class="comment">//<sp/><sp/><sp/><sp/><sp/><sp/>will<sp/>be<sp/>called<sp/>to<sp/>notify<sp/>caller<sp/>of<sp/>the<sp/>read<sp/>result<sp/>(completion<sp/>or<sp/>failure)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="66"><highlight class="normal"></highlight><highlight class="comment">//<sp/>&gt;<sp/>0:<sp/>indicate<sp/>that<sp/>part<sp/>of<sp/>or<sp/>all<sp/>read<sp/>has<sp/>been<sp/>done,</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="67"><highlight class="normal"></highlight><highlight class="comment">//<sp/><sp/><sp/><sp/><sp/><sp/>all<sp/>done<sp/>if<sp/>return_value<sp/>==<sp/>bufsize,<sp/>and</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="68"><highlight class="normal"></highlight><highlight class="comment">//<sp/><sp/><sp/><sp/><sp/><sp/>part<sp/>done<sp/>and<sp/>asynchronous<sp/>callback<sp/>invoked<sp/>if<sp/>return_value<sp/>&lt;<sp/>bufsize</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="69"><highlight class="normal"></highlight><highlight class="comment">//<sp/>&lt;<sp/>0:<sp/>indicate<sp/>that<sp/>read<sp/>operation<sp/>failed</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="70"><highlight class="normal"></highlight><highlight class="comment">//</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="71" refid="vendor__device_8h_1a877c4255b260aa537d3d7f0eff805576" refkind="member"><highlight class="normal">int32_t<sp/><ref refid="vendor__device_8h_1a877c4255b260aa537d3d7f0eff805576" kindref="member">tud_vendor_n_read_immed</ref><sp/>(uint8_t<sp/>itf,<sp/>uint8_t<sp/>ep_addr,<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/><ref refid="structbuffer" kindref="compound">buffer</ref>,<sp/>uint32_t<sp/>bufsize);</highlight></codeline>
+<codeline lineno="72"><highlight class="normal"></highlight></codeline>
+<codeline lineno="73"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Write<sp/>asynchronously<sp/>bytes<sp/>to<sp/>IN<sp/>EP,<sp/>return<sp/>value:</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="74"><highlight class="normal"></highlight><highlight class="comment">//<sp/>0:<sp/>indicate<sp/>that<sp/>write<sp/>operation<sp/>is<sp/>pending,<sp/>later<sp/>asynchronous<sp/>callback</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="75"><highlight class="normal"></highlight><highlight class="comment">//<sp/><sp/><sp/><sp/><sp/><sp/>will<sp/>be<sp/>called<sp/>to<sp/>notify<sp/>caller<sp/>of<sp/>the<sp/>write<sp/>result<sp/>(completion<sp/>or<sp/>failure)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="76"><highlight class="normal"></highlight><highlight class="comment">//<sp/>&gt;<sp/>0:<sp/>indicate<sp/>that<sp/>part<sp/>of<sp/>or<sp/>all<sp/>write<sp/>has<sp/>been<sp/>done,</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="77"><highlight class="normal"></highlight><highlight class="comment">//<sp/><sp/><sp/><sp/><sp/><sp/>all<sp/>done<sp/>if<sp/>return_value<sp/>==<sp/>bufsize,<sp/>and</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="78"><highlight class="normal"></highlight><highlight class="comment">//<sp/><sp/><sp/><sp/><sp/><sp/>part<sp/>done<sp/>and<sp/>asynchronous<sp/>callback<sp/>invoked<sp/>if<sp/>return_value<sp/>&lt;<sp/>bufsize</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="79"><highlight class="normal"></highlight><highlight class="comment">//<sp/>&lt;<sp/>0:<sp/>indicate<sp/>that<sp/>write<sp/>operation<sp/>failed//</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="80"><highlight class="normal"></highlight><highlight class="comment">//</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="81" refid="vendor__device_8h_1a9edb40d0d498dd8337c6fc8c4deadc2f" refkind="member"><highlight class="normal">int32_t<sp/><ref refid="vendor__device_8h_1a9edb40d0d498dd8337c6fc8c4deadc2f" kindref="member">tud_vendor_n_write_immed</ref><sp/>(uint8_t<sp/>itf,<sp/>uint8_t<sp/>ep_addr,<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal">*<sp/><ref refid="structbuffer" kindref="compound">buffer</ref>,<sp/>uint32_t<sp/>bufsize);</highlight></codeline>
+<codeline lineno="82"><highlight class="normal"></highlight></codeline>
+<codeline lineno="83"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Write<sp/>ZLP<sp/>(Zero-Length-Packet)<sp/>to<sp/>specified<sp/>EP<sp/>of<sp/>the<sp/>interface<sp/>(index)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="84" refid="vendor__device_8h_1abcba0a531d7161f3094eacb68001d17e" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>tud_vendor_write_zlp(itf,<sp/>ep_addr)<sp/><sp/><sp/><sp/><sp/>tud_vendor_n_write_immed<sp/>(itf,<sp/>ep_addr,<sp/>NULL,<sp/>0)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="85"><highlight class="normal"></highlight></codeline>
+<codeline lineno="86"><highlight class="normal"></highlight><highlight class="preprocessor">#endif<sp/></highlight><highlight class="comment">//<sp/>CFG_TUD_VENDOR_USE_FIFO</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="87"><highlight class="normal"></highlight></codeline>
+<codeline lineno="88"><highlight class="normal"></highlight><highlight class="comment">//--------------------------------------------------------------------+</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="89"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Application<sp/>API<sp/>(Single<sp/>Port)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="90"><highlight class="normal"></highlight><highlight class="comment">//--------------------------------------------------------------------+</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="91"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">inline</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><ref refid="vendor__device_8h_1ac496560c252638b07a32c06de04a774f" kindref="member">tud_vendor_mounted</ref><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="92"><highlight class="normal"></highlight></codeline>
+<codeline lineno="93"><highlight class="normal"></highlight><highlight class="preprocessor">#if<sp/>CFG_TUD_VENDOR_USE_FIFO</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="94"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">inline</highlight><highlight class="normal"><sp/>uint32_t<sp/>tud_vendor_available<sp/><sp/><sp/><sp/><sp/><sp/><sp/>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="95"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">inline</highlight><highlight class="normal"><sp/>uint32_t<sp/>tud_vendor_read<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/><ref refid="structbuffer" kindref="compound">buffer</ref>,<sp/>uint32_t<sp/>bufsize);</highlight></codeline>
+<codeline lineno="96"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">inline</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><sp/><sp/><sp/><sp/>tud_vendor_peek<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(</highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>pos,<sp/>uint8_t*<sp/><ref refid="lib__sdc_8h_1af3b86d961da0a3575b4f99c9ffaf01fd" kindref="member">u8</ref>);</highlight></codeline>
+<codeline lineno="97"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">inline</highlight><highlight class="normal"><sp/>uint32_t<sp/>tud_vendor_write<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal">*<sp/><ref refid="structbuffer" kindref="compound">buffer</ref>,<sp/>uint32_t<sp/>bufsize);</highlight></codeline>
+<codeline lineno="98"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">inline</highlight><highlight class="normal"><sp/>uint32_t<sp/>tud_vendor_write_str<sp/><sp/><sp/><sp/><sp/><sp/><sp/>(</highlight><highlight class="keywordtype">char</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal">*<sp/>str);</highlight></codeline>
+<codeline lineno="99"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">inline</highlight><highlight class="normal"><sp/>uint32_t<sp/>tud_vendor_write_available<sp/>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="100"><highlight class="normal"></highlight><highlight class="preprocessor">#endif<sp/></highlight><highlight class="comment">//<sp/>CFG_TUD_VENDOR_USE_FIFO</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="101"><highlight class="normal"></highlight></codeline>
+<codeline lineno="102"><highlight class="normal"></highlight><highlight class="comment">//--------------------------------------------------------------------+</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="103"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Application<sp/>Callback<sp/>API<sp/>(weak<sp/>is<sp/>optional)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="104"><highlight class="normal"></highlight><highlight class="comment">//--------------------------------------------------------------------+</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="105"><highlight class="normal"></highlight></codeline>
+<codeline lineno="106"><highlight class="normal"></highlight><highlight class="preprocessor">#if<sp/>!CFG_TUD_VENDOR_USE_FIFO</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="107"><highlight class="normal"></highlight></codeline>
+<codeline lineno="108"><highlight class="normal"></highlight><highlight class="preprocessor">#if<sp/>!DIRECT_RW_EP</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="109"><highlight class="normal"></highlight><highlight class="comment">//BSD:<sp/>set<sp/>EP<sp/>buffer<sp/>and<sp/>its<sp/>length,<sp/>Invoked<sp/>when<sp/>vendord_open<sp/>is<sp/>called.<sp/>EP<sp/>buffer<sp/>CANNOT<sp/>be<sp/>set<sp/>to<sp/>NULL!!</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="110"><highlight class="normal"></highlight><highlight class="comment">//void<sp/>tud_vendor_ep_buf_cb(uint8_t<sp/>itf,<sp/>uint8_t<sp/>ep_addr,<sp/>uint8_t<sp/>**ep_buf_pp,<sp/>uint16_t<sp/>*ep_buf_len_p);</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="111" refid="vendor__device_8h_1a403e030c79820672f6ae96e7b04afa8f" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="vendor__device_8h_1a403e030c79820672f6ae96e7b04afa8f" kindref="member">tud_vendor_ep_buf_cb</ref>(uint8_t<sp/>itf,<sp/>uint8_t<sp/>ep_addr,<sp/>uint8_t<sp/>**ep_buf_pp,<sp/>uint32_t<sp/>*ep_buf_len_p);</highlight></codeline>
+<codeline lineno="112"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="113"><highlight class="normal"></highlight></codeline>
+<codeline lineno="114"><highlight class="normal"></highlight><highlight class="comment">//<sp/>status:<sp/>0<sp/>=<sp/>successful,<sp/>-1<sp/>=<sp/>failed,<sp/><sp/>-2<sp/>=<sp/>aborted</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="115" refid="vendor__device_8h_1aab4a196bb157aa3b82d01df31d1a400c" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>VENDOR_OP_STATUS_SUCCESS<sp/><sp/><sp/>0</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="116" refid="vendor__device_8h_1a464df12bdc5b58c5dcd099f4b40798b1" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>VENDOR_OP_STATUS_FAILED<sp/><sp/><sp/><sp/>-1</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="117" refid="vendor__device_8h_1a39be7a1749df36967b9f02451225a0c8" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>VENDOR_OP_STATUS_ABORTED<sp/><sp/><sp/>-2</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="118"><highlight class="normal"></highlight></codeline>
+<codeline lineno="119"><highlight class="normal">TU_ATTR_WEAK<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="120" refid="vendor__device_8h_1a840afb53f4213ef6ab05a9b0c2132239" refkind="member"><highlight class="normal"><ref refid="vendor__device_8h_1a840afb53f4213ef6ab05a9b0c2132239" kindref="member">tud_vendor_read_done_cb</ref><sp/>(uint8_t<sp/>itf,<sp/>uint8_t<sp/>ep_addr,<sp/>uint8_t<sp/>status,<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/><ref refid="structbuffer" kindref="compound">buffer</ref>,<sp/>uint32_t<sp/>xferred_bytes);</highlight></codeline>
+<codeline lineno="121"><highlight class="normal"></highlight></codeline>
+<codeline lineno="122"><highlight class="normal">TU_ATTR_WEAK<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="123" refid="vendor__device_8h_1a208e245e60921db5071173a9cd222105" refkind="member"><highlight class="normal"><ref refid="vendor__device_8h_1a208e245e60921db5071173a9cd222105" kindref="member">tud_vendor_write_done_cb</ref><sp/>(uint8_t<sp/>itf,<sp/>uint8_t<sp/>ep_addr,<sp/>uint8_t<sp/>status,<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal">*<sp/><ref refid="structbuffer" kindref="compound">buffer</ref>,<sp/>uint32_t<sp/>xferred_bytes);</highlight></codeline>
+<codeline lineno="124"><highlight class="normal"></highlight></codeline>
+<codeline lineno="125"><highlight class="normal"></highlight><highlight class="preprocessor">#endif<sp/></highlight><highlight class="comment">//<sp/>!CFG_TUD_VENDOR_USE_FIFO</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="126"><highlight class="normal"></highlight></codeline>
+<codeline lineno="127"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Invoked<sp/>when<sp/>received<sp/>new<sp/>data</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="128" refid="vendor__device_8h_1a5dc9780fc83cd1c8a2178f6cd74dabfb" refkind="member"><highlight class="normal">TU_ATTR_WEAK<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="vendor__device_8h_1a5dc9780fc83cd1c8a2178f6cd74dabfb" kindref="member">tud_vendor_rx_cb</ref>(uint8_t<sp/>itf);</highlight></codeline>
+<codeline lineno="129"><highlight class="normal"></highlight></codeline>
+<codeline lineno="130"><highlight class="normal"></highlight><highlight class="comment">//--------------------------------------------------------------------+</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="131"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Inline<sp/>Functions</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="132"><highlight class="normal"></highlight><highlight class="comment">//--------------------------------------------------------------------+</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="133"><highlight class="normal"></highlight></codeline>
+<codeline lineno="134" refid="vendor__device_8h_1ac496560c252638b07a32c06de04a774f" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">inline</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="vendor__device_8h_1ac496560c252638b07a32c06de04a774f" kindref="member">tud_vendor_mounted</ref><sp/>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">)</highlight></codeline>
+<codeline lineno="135"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="136"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="vendor__device_8h_1aeff4873db4cf043211aab6c3da511fd2" kindref="member">tud_vendor_n_mounted</ref>(0);</highlight></codeline>
+<codeline lineno="137"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="138"><highlight class="normal"></highlight></codeline>
+<codeline lineno="139"><highlight class="normal"></highlight><highlight class="preprocessor">#if<sp/>CFG_TUD_VENDOR_USE_FIFO</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="140"><highlight class="normal"></highlight></codeline>
+<codeline lineno="141"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">inline</highlight><highlight class="normal"><sp/>uint32_t<sp/>tud_vendor_n_write_str<sp/>(uint8_t<sp/>itf,<sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal">*<sp/>str)</highlight></codeline>
+<codeline lineno="142"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="143"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>tud_vendor_n_write(itf,<sp/>str,<sp/>strlen(str));</highlight></codeline>
+<codeline lineno="144"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="145"><highlight class="normal"></highlight></codeline>
+<codeline lineno="146"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">inline</highlight><highlight class="normal"><sp/>uint32_t<sp/>tud_vendor_available<sp/>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">)</highlight></codeline>
+<codeline lineno="147"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="148"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>tud_vendor_n_available(0);</highlight></codeline>
+<codeline lineno="149"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="150"><highlight class="normal"></highlight></codeline>
+<codeline lineno="151"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">inline</highlight><highlight class="normal"><sp/>uint32_t<sp/>tud_vendor_read<sp/>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/><ref refid="structbuffer" kindref="compound">buffer</ref>,<sp/>uint32_t<sp/>bufsize)</highlight></codeline>
+<codeline lineno="152"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="153"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>tud_vendor_n_read(0,<sp/><ref refid="structbuffer" kindref="compound">buffer</ref>,<sp/>bufsize);</highlight></codeline>
+<codeline lineno="154"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="155"><highlight class="normal"></highlight></codeline>
+<codeline lineno="156"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">inline</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>tud_vendor_peek<sp/>(</highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>pos,<sp/>uint8_t*<sp/><ref refid="lib__sdc_8h_1af3b86d961da0a3575b4f99c9ffaf01fd" kindref="member">u8</ref>)</highlight></codeline>
+<codeline lineno="157"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="158"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>tud_vendor_n_peek(0,<sp/>pos,<sp/><ref refid="lib__sdc_8h_1af3b86d961da0a3575b4f99c9ffaf01fd" kindref="member">u8</ref>);</highlight></codeline>
+<codeline lineno="159"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="160"><highlight class="normal"></highlight></codeline>
+<codeline lineno="161"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">inline</highlight><highlight class="normal"><sp/>uint32_t<sp/>tud_vendor_write<sp/>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal">*<sp/><ref refid="structbuffer" kindref="compound">buffer</ref>,<sp/>uint32_t<sp/>bufsize)</highlight></codeline>
+<codeline lineno="162"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="163"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>tud_vendor_n_write(0,<sp/><ref refid="structbuffer" kindref="compound">buffer</ref>,<sp/>bufsize);</highlight></codeline>
+<codeline lineno="164"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="165"><highlight class="normal"></highlight></codeline>
+<codeline lineno="166"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">inline</highlight><highlight class="normal"><sp/>uint32_t<sp/>tud_vendor_write_str<sp/>(</highlight><highlight class="keywordtype">char</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal">*<sp/>str)</highlight></codeline>
+<codeline lineno="167"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="168"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>tud_vendor_n_write_str(0,<sp/>str);</highlight></codeline>
+<codeline lineno="169"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="170"><highlight class="normal"></highlight></codeline>
+<codeline lineno="171"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">inline</highlight><highlight class="normal"><sp/>uint32_t<sp/>tud_vendor_write_available<sp/>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">)</highlight></codeline>
+<codeline lineno="172"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="173"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>tud_vendor_n_write_available(0);</highlight></codeline>
+<codeline lineno="174"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="175"><highlight class="normal"></highlight></codeline>
+<codeline lineno="176"><highlight class="normal"></highlight><highlight class="preprocessor">#endif<sp/></highlight><highlight class="comment">//<sp/>CFG_TUD_VENDOR_USE_FIFO</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="177"><highlight class="normal"></highlight></codeline>
+<codeline lineno="178"><highlight class="normal"></highlight><highlight class="comment">//--------------------------------------------------------------------+</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="179"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Internal<sp/>Class<sp/>Driver<sp/>API</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="180"><highlight class="normal"></highlight><highlight class="comment">//--------------------------------------------------------------------+</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="181" refid="vendor__device_8h_1af1fde2479cebe0c4603dad327bf71323" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><ref refid="vendor__device_8h_1af1fde2479cebe0c4603dad327bf71323" kindref="member">vendord_init</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="182" refid="vendor__device_8h_1a29ba66001cf0db3736699f90c16780f1" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><ref refid="vendor__device_8h_1a29ba66001cf0db3736699f90c16780f1" kindref="member">vendord_reset</ref>(uint8_t<sp/>rhport);</highlight></codeline>
+<codeline lineno="183" refid="vendor__device_8h_1a732ed4f8b898d9e8ce903e58fb02b44d" refkind="member"><highlight class="normal">uint16_t<sp/><ref refid="vendor__device_8h_1a732ed4f8b898d9e8ce903e58fb02b44d" kindref="member">vendord_open</ref>(uint8_t<sp/>rhport,<sp/><ref refid="structTU__ATTR__PACKED" kindref="compound">tusb_desc_interface_t</ref><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>*<sp/>itf_desc,<sp/>uint16_t<sp/>max_len);</highlight></codeline>
+<codeline lineno="184" refid="vendor__device_8h_1a76c02dec5054a803955fda1d1720ec60" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><ref refid="vendor__device_8h_1a76c02dec5054a803955fda1d1720ec60" kindref="member">vendord_xfer_cb</ref>(uint8_t<sp/>rhport,<sp/>uint8_t<sp/>ep_addr,<sp/><ref refid="group__USBDef__Type_1ga6a3b3a4d6801fd9b02feb0510c84e5f9" kindref="member">xfer_result_t</ref><sp/>event,<sp/>uint32_t<sp/>xferred_bytes);</highlight></codeline>
+<codeline lineno="185"><highlight class="normal"></highlight></codeline>
+<codeline lineno="186"><highlight class="normal"></highlight><highlight class="preprocessor">#ifdef<sp/>__cplusplus</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="187"><highlight class="normal"><sp/>}</highlight></codeline>
+<codeline lineno="188"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="189"><highlight class="normal"></highlight></codeline>
+<codeline lineno="190"><highlight class="normal"></highlight><highlight class="preprocessor">#endif<sp/></highlight><highlight class="comment">/*<sp/>_TUSB_VENDOR_DEVICE_H_<sp/>*/</highlight><highlight class="preprocessor"></highlight></codeline>
+    </programlisting>
+    <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/class/vendor/vendor_device.h"/>
+  </compounddef>
+</doxygen>

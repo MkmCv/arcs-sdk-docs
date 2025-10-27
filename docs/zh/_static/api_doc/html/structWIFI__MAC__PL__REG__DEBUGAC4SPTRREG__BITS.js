@@ -1,0 +1,4 @@
+var structWIFI__MAC__PL__REG__DEBUGAC4SPTRREG__BITS =
+[
+    [ "AC4STATUSPOINTER", "structWIFI__MAC__PL__REG__DEBUGAC4SPTRREG__BITS.html#a18bfce0d37ddfe99b35b63de4d1890dd", null ]
+];

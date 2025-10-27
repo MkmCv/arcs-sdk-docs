@@ -1,0 +1,7 @@
+var structWIFI__RIU__REG__RWNXAGCCROSS__BITS =
+[
+    [ "CROSSDNTHRQDBM", "structWIFI__RIU__REG__RWNXAGCCROSS__BITS.html#aa455aaf0351fa2913cf0d125684e977b", null ],
+    [ "CROSSUPTHRQDBM", "structWIFI__RIU__REG__RWNXAGCCROSS__BITS.html#ac9df31df24fbe9b6a71aff40450f610b", null ],
+    [ "RESV_10_11", "structWIFI__RIU__REG__RWNXAGCCROSS__BITS.html#a9d32ab1c3348ae6f0110e6b37a34eef4", null ],
+    [ "RESV_22_31", "structWIFI__RIU__REG__RWNXAGCCROSS__BITS.html#a42e63df1df6a65805321c22c2809bd00", null ]
+];

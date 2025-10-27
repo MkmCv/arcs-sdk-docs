@@ -1,0 +1,1827 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="wifi__api_8h" kind="file" language="C++">
+    <compoundname>wifi_api.h</compoundname>
+    <includes refid="ls__wifi__type_8h" local="yes">ls_wifi_type.h</includes>
+    <incdepgraph>
+      <node id="4">
+        <label>ls_err.h</label>
+        <link refid="wifi_2ls__err_8h"/>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>ls_wifi_type.h</label>
+        <link refid="ls__wifi__type_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+      </node>
+      <node id="1">
+        <label>arcs-base/hal/chip/arcs/include/wifi/wifi_api.h</label>
+        <link refid="wifi__api_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+      <node id="3">
+        <label>stdbool.h</label>
+      </node>
+      <node id="6">
+        <label>stddef.h</label>
+      </node>
+      <node id="5">
+        <label>stdint.h</label>
+      </node>
+    </incdepgraph>
+    <sectiondef kind="func">
+      <memberdef kind="function" id="wifi__api_8h_1abcdf83d28348211069ed0e3a6ed6c655" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="ls__err_8h_1aae19b3413a94f08b408300bef1b40d88" kindref="member">ls_err_t</ref></type>
+        <definition>ls_err_t wifi_ops_register</definition>
+        <argsstring>(struct wifi_ops *ops)</argsstring>
+        <name>wifi_ops_register</name>
+        <param>
+          <type>struct <ref refid="structwifi__ops" kindref="compound">wifi_ops</ref> *</type>
+          <declname>ops</declname>
+        </param>
+        <briefdescription>
+<para>This API register wifi ops. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="attention"><para></para>
+</simplesect>
+@params struct <ref refid="structwifi__ops" kindref="compound">wifi_ops</ref></para>
+<para><simplesect kind="return"><para><itemizedlist>
+<listitem><para>LS_OK: succeed</para>
+</listitem><listitem><para>others: other errors. </para>
+</listitem></itemizedlist>
+</para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/wifi/wifi_api.h" line="30" column="10" declfile="arcs-base/hal/chip/arcs/include/wifi/wifi_api.h" declline="30" declcolumn="10"/>
+      </memberdef>
+      <memberdef kind="function" id="wifi__api_8h_1a037e51bc38a2c598f624fa29acc9eab8" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="ls__err_8h_1aae19b3413a94f08b408300bef1b40d88" kindref="member">ls_err_t</ref></type>
+        <definition>ls_err_t wifi_init</definition>
+        <argsstring>(void)</argsstring>
+        <name>wifi_init</name>
+        <param>
+          <type>void</type>
+        </param>
+        <briefdescription>
+<para>This API initializes the WiFi FW. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="attention"><para></para>
+</simplesect>
+@params</para>
+<para><simplesect kind="return"><para><itemizedlist>
+<listitem><para>LS_OK: succeed</para>
+</listitem><listitem><para>others: other errors. </para>
+</listitem></itemizedlist>
+</para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/wifi/wifi_api.h" line="44" column="10" declfile="arcs-base/hal/chip/arcs/include/wifi/wifi_api.h" declline="44" declcolumn="10"/>
+      </memberdef>
+      <memberdef kind="function" id="wifi__api_8h_1a2becd0b88af01bdc2e1fcc6d24927b93" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="ls__err_8h_1aae19b3413a94f08b408300bef1b40d88" kindref="member">ls_err_t</ref></type>
+        <definition>ls_err_t wifi_get_mode</definition>
+        <argsstring>(wifi_vif_idx_e wifi_idx, wifi_mode_e *mode)</argsstring>
+        <name>wifi_get_mode</name>
+        <param>
+          <type><ref refid="ls__wifi__type_8h_1a0c62b509caddde87e3e85d736d7c3910" kindref="member">wifi_vif_idx_e</ref></type>
+          <declname>wifi_idx</declname>
+        </param>
+        <param>
+          <type><ref refid="ls__wifi__type_8h_1a20720a9dac81d5305cfda8c168e324ea" kindref="member">wifi_mode_e</ref> *</type>
+          <declname>mode</declname>
+        </param>
+        <briefdescription>
+<para>This API gets the wifi mode of the interface. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="attention"><para></para>
+</simplesect>
+@params wifi_idx wifi interface index @params[out] wifi mode,WIFI_MODE_STA/WIFI_MODE_AP/WIFI_MODE_MONITOR/WIFI_MODE_NULL</para>
+<para><simplesect kind="return"><para><itemizedlist>
+<listitem><para>LS_OK: succeed</para>
+</listitem><listitem><para>others: Fail or other error </para>
+</listitem></itemizedlist>
+</para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/wifi/wifi_api.h" line="58" column="10" declfile="arcs-base/hal/chip/arcs/include/wifi/wifi_api.h" declline="58" declcolumn="10"/>
+      </memberdef>
+      <memberdef kind="function" id="wifi__api_8h_1a4e7617b305d83a5dcd4e381fda2992a4" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="ls__err_8h_1aae19b3413a94f08b408300bef1b40d88" kindref="member">ls_err_t</ref></type>
+        <definition>ls_err_t wifi_sta_mode_enable</definition>
+        <argsstring>(void)</argsstring>
+        <name>wifi_sta_mode_enable</name>
+        <param>
+          <type>void</type>
+        </param>
+        <briefdescription>
+<para>This API enable sta mode. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="attention"><para></para>
+</simplesect>
+@params @params</para>
+<para><simplesect kind="return"><para><itemizedlist>
+<listitem><para>LS_OK: succeed</para>
+</listitem><listitem><para>others: Fail or other error </para>
+</listitem></itemizedlist>
+</para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/wifi/wifi_api.h" line="72" column="10" declfile="arcs-base/hal/chip/arcs/include/wifi/wifi_api.h" declline="72" declcolumn="10"/>
+      </memberdef>
+      <memberdef kind="function" id="wifi__api_8h_1aa0077728efa165a693bd948e4600eb50" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="ls__err_8h_1aae19b3413a94f08b408300bef1b40d88" kindref="member">ls_err_t</ref></type>
+        <definition>ls_err_t wifi_sta_mode_disable</definition>
+        <argsstring>(void)</argsstring>
+        <name>wifi_sta_mode_disable</name>
+        <param>
+          <type>void</type>
+        </param>
+        <briefdescription>
+<para>This API disable sta mode. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="attention"><para></para>
+</simplesect>
+@params @params</para>
+<para><simplesect kind="return"><para><itemizedlist>
+<listitem><para>LS_OK: succeed</para>
+</listitem><listitem><para>others: Fail or other error </para>
+</listitem></itemizedlist>
+</para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/wifi/wifi_api.h" line="86" column="10" declfile="arcs-base/hal/chip/arcs/include/wifi/wifi_api.h" declline="86" declcolumn="10"/>
+      </memberdef>
+      <memberdef kind="function" id="wifi__api_8h_1a4d9902d678ef60e894560c8465d817f6" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="ls__err_8h_1aae19b3413a94f08b408300bef1b40d88" kindref="member">ls_err_t</ref></type>
+        <definition>ls_err_t wifi_sta_connect</definition>
+        <argsstring>(wifi_connect_cfg_t *config)</argsstring>
+        <name>wifi_sta_connect</name>
+        <param>
+          <type><ref refid="ls__wifi__type_8h_1a446bd9304d2053a3c26f49567ee75527" kindref="member">wifi_connect_cfg_t</ref> *</type>
+          <declname>config</declname>
+        </param>
+        <briefdescription>
+<para>This API connect wifi sta interface to the AP. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="attention"><para></para>
+</simplesect>
+@params pointer of struct wifi_connect_cfg_t</para>
+<para><simplesect kind="return"><para><itemizedlist>
+<listitem><para>LS_OK: succeed</para>
+</listitem><listitem><para>others: other errors. </para>
+</listitem></itemizedlist>
+</para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/wifi/wifi_api.h" line="98" column="10" declfile="arcs-base/hal/chip/arcs/include/wifi/wifi_api.h" declline="98" declcolumn="10"/>
+      </memberdef>
+      <memberdef kind="function" id="wifi__api_8h_1ab3a85398cbab560c7bfba48eb3f3ef94" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="ls__err_8h_1aae19b3413a94f08b408300bef1b40d88" kindref="member">ls_err_t</ref></type>
+        <definition>ls_err_t wifi_sta_disconnect</definition>
+        <argsstring>(void)</argsstring>
+        <name>wifi_sta_disconnect</name>
+        <param>
+          <type>void</type>
+        </param>
+        <briefdescription>
+<para>This API disconnect the WIFI connection. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="attention"><para></para>
+</simplesect>
+@params</para>
+<para><simplesect kind="return"><para><itemizedlist>
+<listitem><para>LS_OK: succeed</para>
+</listitem><listitem><para>others: other errors. </para>
+</listitem></itemizedlist>
+</para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/wifi/wifi_api.h" line="111" column="10" declfile="arcs-base/hal/chip/arcs/include/wifi/wifi_api.h" declline="111" declcolumn="10"/>
+      </memberdef>
+      <memberdef kind="function" id="wifi__api_8h_1af0c0953ea6c22481baadff44508b9d3f" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="ls__err_8h_1aae19b3413a94f08b408300bef1b40d88" kindref="member">ls_err_t</ref></type>
+        <definition>ls_err_t wifi_sta_auto_reconnect_enable</definition>
+        <argsstring>(void)</argsstring>
+        <name>wifi_sta_auto_reconnect_enable</name>
+        <param>
+          <type>void</type>
+        </param>
+        <briefdescription>
+<para>This API enable auto reconnect in supplicant. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="attention"><para></para>
+</simplesect>
+@params</para>
+<para><simplesect kind="return"><para><itemizedlist>
+<listitem><para>LS_OK: succeed</para>
+</listitem><listitem><para>others: other errors. </para>
+</listitem></itemizedlist>
+</para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/wifi/wifi_api.h" line="124" column="10" declfile="arcs-base/hal/chip/arcs/include/wifi/wifi_api.h" declline="124" declcolumn="10"/>
+      </memberdef>
+      <memberdef kind="function" id="wifi__api_8h_1a45b7c23f50b43482b6f502edf8240262" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="ls__err_8h_1aae19b3413a94f08b408300bef1b40d88" kindref="member">ls_err_t</ref></type>
+        <definition>ls_err_t wifi_sta_auto_reconnect_disable</definition>
+        <argsstring>(void)</argsstring>
+        <name>wifi_sta_auto_reconnect_disable</name>
+        <param>
+          <type>void</type>
+        </param>
+        <briefdescription>
+<para>This API disable auto reconnect in supplicant. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="attention"><para></para>
+</simplesect>
+@params</para>
+<para><simplesect kind="return"><para><itemizedlist>
+<listitem><para>LS_OK: succeed</para>
+</listitem><listitem><para>others: other errors. </para>
+</listitem></itemizedlist>
+</para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/wifi/wifi_api.h" line="137" column="10" declfile="arcs-base/hal/chip/arcs/include/wifi/wifi_api.h" declline="137" declcolumn="10"/>
+      </memberdef>
+      <memberdef kind="function" id="wifi__api_8h_1a96e719a6d78fc58b6e711d00f49c2c06" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="ls__err_8h_1aae19b3413a94f08b408300bef1b40d88" kindref="member">ls_err_t</ref></type>
+        <definition>ls_err_t wifi_scan_start</definition>
+        <argsstring>(wifi_scan_params_t *config)</argsstring>
+        <name>wifi_scan_start</name>
+        <param>
+          <type><ref refid="ls__wifi__type_8h_1ae71e5460dcd077ebf70b12b01314f299" kindref="member">wifi_scan_params_t</ref> *</type>
+          <declname>config</declname>
+        </param>
+        <briefdescription>
+<para>This API start wifi scan. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="attention"><para></para>
+</simplesect>
+@params pointer of struct wifi_scan_params_t</para>
+<para><simplesect kind="return"><para><itemizedlist>
+<listitem><para>LS_OK: succeed</para>
+</listitem><listitem><para>others: other errors. </para>
+</listitem></itemizedlist>
+</para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/wifi/wifi_api.h" line="150" column="10" declfile="arcs-base/hal/chip/arcs/include/wifi/wifi_api.h" declline="150" declcolumn="10"/>
+      </memberdef>
+      <memberdef kind="function" id="wifi__api_8h_1a9254a1c389d9323b2466706f67859429" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="ls__err_8h_1aae19b3413a94f08b408300bef1b40d88" kindref="member">ls_err_t</ref></type>
+        <definition>ls_err_t wifi_get_scan_result</definition>
+        <argsstring>(void)</argsstring>
+        <name>wifi_get_scan_result</name>
+        <param>
+          <type>void</type>
+        </param>
+        <briefdescription>
+<para>This API show the scan results. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="attention"><para></para>
+</simplesect>
+@params</para>
+<para><simplesect kind="return"><para><itemizedlist>
+<listitem><para>LS_OK: succeed</para>
+</listitem><listitem><para>others: other errors. </para>
+</listitem></itemizedlist>
+</para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/wifi/wifi_api.h" line="163" column="10" declfile="arcs-base/hal/chip/arcs/include/wifi/wifi_api.h" declline="163" declcolumn="10"/>
+      </memberdef>
+      <memberdef kind="function" id="wifi__api_8h_1a9e6f7bec963cb5a5076041308c4a4fc5" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="ls__err_8h_1aae19b3413a94f08b408300bef1b40d88" kindref="member">ls_err_t</ref></type>
+        <definition>ls_err_t wifi_get_sta_scanlist_nums</definition>
+        <argsstring>(int *ap_num)</argsstring>
+        <name>wifi_get_sta_scanlist_nums</name>
+        <param>
+          <type>int *</type>
+          <declname>ap_num</declname>
+        </param>
+        <briefdescription>
+<para>This API get the scan results AP number. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="attention"><para></para>
+</simplesect>
+@params ap_num : ap number variable pointer</para>
+<para><simplesect kind="return"><para><itemizedlist>
+<listitem><para>LS_OK: succeed</para>
+</listitem><listitem><para>others: other errors. </para>
+</listitem></itemizedlist>
+</para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/wifi/wifi_api.h" line="176" column="10" declfile="arcs-base/hal/chip/arcs/include/wifi/wifi_api.h" declline="176" declcolumn="10"/>
+      </memberdef>
+      <memberdef kind="function" id="wifi__api_8h_1a9cd52eb5766f1fcd2fb9a6273668d322" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="ls__err_8h_1aae19b3413a94f08b408300bef1b40d88" kindref="member">ls_err_t</ref></type>
+        <definition>ls_err_t wifi_sta_scanlist_dump</definition>
+        <argsstring>(wifi_scan_result_t *results, int tgt_num, int *rel_num)</argsstring>
+        <name>wifi_sta_scanlist_dump</name>
+        <param>
+          <type><ref refid="ls__wifi__type_8h_1a0942ac8e7e1f5493170ef797cb410735" kindref="member">wifi_scan_result_t</ref> *</type>
+          <declname>results</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>tgt_num</declname>
+        </param>
+        <param>
+          <type>int *</type>
+          <declname>rel_num</declname>
+        </param>
+        <briefdescription>
+<para>This API dump the scan results. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="attention"><para></para>
+</simplesect>
+@params results <ndash/> pointer of dump buffer @params tgt_num <ndash/> the number of scaned AP expected to be saved in the dump buffer @params rel_num <ndash/> the number of scaned AP be saved in realilty</para>
+<para><simplesect kind="return"><para><itemizedlist>
+<listitem><para>LS_OK: succeed</para>
+</listitem><listitem><para>others: other errors. </para>
+</listitem></itemizedlist>
+</para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/wifi/wifi_api.h" line="191" column="10" declfile="arcs-base/hal/chip/arcs/include/wifi/wifi_api.h" declline="191" declcolumn="10"/>
+      </memberdef>
+      <memberdef kind="function" id="wifi__api_8h_1a310cca24c8e1e4c713db8e2f3028a510" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="ls__err_8h_1aae19b3413a94f08b408300bef1b40d88" kindref="member">ls_err_t</ref></type>
+        <definition>ls_err_t wifi_get_ap_rssi</definition>
+        <argsstring>(int *rssi)</argsstring>
+        <name>wifi_get_ap_rssi</name>
+        <param>
+          <type>int *</type>
+          <declname>rssi</declname>
+        </param>
+        <briefdescription>
+<para>This API get AP rssi info. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="attention"><para></para>
+</simplesect>
+@params rssi value</para>
+<para><simplesect kind="return"><para><itemizedlist>
+<listitem><para>LS_OK: succeed</para>
+</listitem><listitem><para>others: other errors. </para>
+</listitem></itemizedlist>
+</para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/wifi/wifi_api.h" line="204" column="10" declfile="arcs-base/hal/chip/arcs/include/wifi/wifi_api.h" declline="204" declcolumn="10"/>
+      </memberdef>
+      <memberdef kind="function" id="wifi__api_8h_1a5fc25f1699225d6ca1317ff7fd67779f" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="ls__err_8h_1aae19b3413a94f08b408300bef1b40d88" kindref="member">ls_err_t</ref></type>
+        <definition>ls_err_t wifi_sta_aid_get</definition>
+        <argsstring>(uint16_t *aid)</argsstring>
+        <name>wifi_sta_aid_get</name>
+        <param>
+          <type>uint16_t *</type>
+          <declname>aid</declname>
+        </param>
+        <briefdescription>
+<para>This API is to get the association id assigned to STA by AP. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="attention"><para></para>
+</simplesect>
+@params[out] aid store the aid</para>
+<para><simplesect kind="return"><para><itemizedlist>
+<listitem><para>LS_OK: succeed</para>
+</listitem><listitem><para>others: other errors. </para>
+</listitem></itemizedlist>
+</para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/wifi/wifi_api.h" line="217" column="10" declfile="arcs-base/hal/chip/arcs/include/wifi/wifi_api.h" declline="217" declcolumn="10"/>
+      </memberdef>
+      <memberdef kind="function" id="wifi__api_8h_1a5e4ed3239cc8171cfde363e8981e34b5" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="ls__err_8h_1aae19b3413a94f08b408300bef1b40d88" kindref="member">ls_err_t</ref></type>
+        <definition>ls_err_t wifi_get_channel</definition>
+        <argsstring>(int *channel)</argsstring>
+        <name>wifi_get_channel</name>
+        <param>
+          <type>int *</type>
+          <declname>channel</declname>
+        </param>
+        <briefdescription>
+<para>This API is to get current operating channel. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="attention"><para></para>
+</simplesect>
+@params channel number</para>
+<para><simplesect kind="return"><para><itemizedlist>
+<listitem><para>LS_OK: succeed</para>
+</listitem><listitem><para>others: other errors. </para>
+</listitem></itemizedlist>
+</para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/wifi/wifi_api.h" line="230" column="10" declfile="arcs-base/hal/chip/arcs/include/wifi/wifi_api.h" declline="230" declcolumn="10"/>
+      </memberdef>
+      <memberdef kind="function" id="wifi__api_8h_1a75d6e97bae9d81f631c26aac0b68a30b" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="ls__err_8h_1aae19b3413a94f08b408300bef1b40d88" kindref="member">ls_err_t</ref></type>
+        <definition>ls_err_t wifi_get_link_status</definition>
+        <argsstring>(struct wifi_link_status *link_status)</argsstring>
+        <name>wifi_get_link_status</name>
+        <param>
+          <type>struct <ref refid="structwifi__link__status" kindref="compound">wifi_link_status</ref> *</type>
+          <declname>link_status</declname>
+        </param>
+        <briefdescription>
+<para>This API gets STA interface link status. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="attention"><para></para>
+</simplesect>
+@params link_status pointer of wifi link status struct</para>
+<para><simplesect kind="return"><para><itemizedlist>
+<listitem><para>LS_OK: succeed</para>
+</listitem><listitem><para>others: other errors. </para>
+</listitem></itemizedlist>
+</para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/wifi/wifi_api.h" line="243" column="10" declfile="arcs-base/hal/chip/arcs/include/wifi/wifi_api.h" declline="243" declcolumn="10"/>
+      </memberdef>
+      <memberdef kind="function" id="wifi__api_8h_1ad2433c4b942af7dbd3f57d4b99b95e81" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="ls__err_8h_1aae19b3413a94f08b408300bef1b40d88" kindref="member">ls_err_t</ref></type>
+        <definition>ls_err_t wifi_ap_start</definition>
+        <argsstring>(const wifi_ap_cfg_params_t *config)</argsstring>
+        <name>wifi_ap_start</name>
+        <param>
+          <type>const <ref refid="ls__wifi__type_8h_1ab8c5eec0d0351f67137862a524ebcafb" kindref="member">wifi_ap_cfg_params_t</ref> *</type>
+          <declname>config</declname>
+        </param>
+        <briefdescription>
+<para>This API starts soft AP mode. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="attention"><para></para>
+</simplesect>
+@params pointer of struct wifi_ap_cfg_params_t</para>
+<para><simplesect kind="return"><para><itemizedlist>
+<listitem><para>LS_OK: succeed</para>
+</listitem><listitem><para>others: other errors. </para>
+</listitem></itemizedlist>
+</para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/wifi/wifi_api.h" line="256" column="10" declfile="arcs-base/hal/chip/arcs/include/wifi/wifi_api.h" declline="256" declcolumn="10"/>
+      </memberdef>
+      <memberdef kind="function" id="wifi__api_8h_1a3dab80627fa005713c6f73090d8e4188" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="ls__err_8h_1aae19b3413a94f08b408300bef1b40d88" kindref="member">ls_err_t</ref></type>
+        <definition>ls_err_t wifi_ap_stop</definition>
+        <argsstring>(void)</argsstring>
+        <name>wifi_ap_stop</name>
+        <param>
+          <type>void</type>
+        </param>
+        <briefdescription>
+<para>This API stops soft AP mode. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="attention"><para></para>
+</simplesect>
+@params</para>
+<para><simplesect kind="return"><para><itemizedlist>
+<listitem><para>LS_OK: succeed</para>
+</listitem><listitem><para>others: other errors. </para>
+</listitem></itemizedlist>
+</para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/wifi/wifi_api.h" line="269" column="10" declfile="arcs-base/hal/chip/arcs/include/wifi/wifi_api.h" declline="269" declcolumn="10"/>
+      </memberdef>
+      <memberdef kind="function" id="wifi__api_8h_1aae14e22aaec19ee9ce05b76381464b1b" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="ls__err_8h_1aae19b3413a94f08b408300bef1b40d88" kindref="member">ls_err_t</ref></type>
+        <definition>ls_err_t wifi_ap_get_basic_info</definition>
+        <argsstring>(wifi_ap_info_t *ap_info)</argsstring>
+        <name>wifi_ap_get_basic_info</name>
+        <param>
+          <type><ref refid="ls__wifi__type_8h_1a43215eebe9523aeaa54f2b55d33d7721" kindref="member">wifi_ap_info_t</ref> *</type>
+          <declname>ap_info</declname>
+        </param>
+        <briefdescription>
+<para>This API gets SAP interface basic information. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="attention"><para></para>
+</simplesect>
+@params ap_info pointer of softap information struct</para>
+<para><simplesect kind="return"><para><itemizedlist>
+<listitem><para>LS_OK: succeed</para>
+</listitem><listitem><para>others: other errors. </para>
+</listitem></itemizedlist>
+</para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/wifi/wifi_api.h" line="282" column="10" declfile="arcs-base/hal/chip/arcs/include/wifi/wifi_api.h" declline="282" declcolumn="10"/>
+      </memberdef>
+      <memberdef kind="function" id="wifi__api_8h_1ae5ccf26052e4ea47f7d8a816d1780efc" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="ls__err_8h_1aae19b3413a94f08b408300bef1b40d88" kindref="member">ls_err_t</ref></type>
+        <definition>ls_err_t wifi_set_country_code</definition>
+        <argsstring>(char *country_code)</argsstring>
+        <name>wifi_set_country_code</name>
+        <param>
+          <type>char *</type>
+          <declname>country_code</declname>
+        </param>
+        <briefdescription>
+<para>This API is to set country code. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="attention"><para>1 support country code &quot;CN&quot; &quot;US&quot; &quot;EU&quot; &quot;JP&quot; </para>
+</simplesect>
+<simplesect kind="attention"><para>2 the default country code in WiFi FW is CN</para>
+</simplesect>
+@params country_code</para>
+<para><simplesect kind="return"><para><itemizedlist>
+<listitem><para>LS_OK: succeed</para>
+</listitem><listitem><para>LS_FAIL: failed </para>
+</listitem></itemizedlist>
+</para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/wifi/wifi_api.h" line="296" column="10" declfile="arcs-base/hal/chip/arcs/include/wifi/wifi_api.h" declline="296" declcolumn="10"/>
+      </memberdef>
+      <memberdef kind="function" id="wifi__api_8h_1ac48ab3341e862e5544c1ca1a4ae98b72" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="ls__err_8h_1aae19b3413a94f08b408300bef1b40d88" kindref="member">ls_err_t</ref></type>
+        <definition>ls_err_t wifi_get_country_code</definition>
+        <argsstring>(char *country_code)</argsstring>
+        <name>wifi_get_country_code</name>
+        <param>
+          <type>char *</type>
+          <declname>country_code</declname>
+        </param>
+        <briefdescription>
+<para>This API is to get country code. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="attention"><para></para>
+</simplesect>
+@params</para>
+<para><simplesect kind="return"><para><itemizedlist>
+<listitem><para>LS_OK: succeed</para>
+</listitem><listitem><para>others: other errors. </para>
+</listitem></itemizedlist>
+</para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/wifi/wifi_api.h" line="309" column="10" declfile="arcs-base/hal/chip/arcs/include/wifi/wifi_api.h" declline="309" declcolumn="10"/>
+      </memberdef>
+      <memberdef kind="function" id="wifi__api_8h_1aa5cb864828a98a2477bb3928f8163b80" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="ls__err_8h_1aae19b3413a94f08b408300bef1b40d88" kindref="member">ls_err_t</ref></type>
+        <definition>ls_err_t wifi_sta_ps_enter</definition>
+        <argsstring>(void)</argsstring>
+        <name>wifi_sta_ps_enter</name>
+        <param>
+          <type>void</type>
+        </param>
+        <briefdescription>
+<para>This API enable power. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="attention"><para></para>
+</simplesect>
+@params</para>
+<para><simplesect kind="return"><para><itemizedlist>
+<listitem><para>LS_OK: succeed</para>
+</listitem><listitem><para>others: other errors. </para>
+</listitem></itemizedlist>
+</para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/wifi/wifi_api.h" line="322" column="10" declfile="arcs-base/hal/chip/arcs/include/wifi/wifi_api.h" declline="322" declcolumn="10"/>
+      </memberdef>
+      <memberdef kind="function" id="wifi__api_8h_1a8fc0468991703555854895a611464f9a" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="ls__err_8h_1aae19b3413a94f08b408300bef1b40d88" kindref="member">ls_err_t</ref></type>
+        <definition>ls_err_t wifi_sta_ps_exit</definition>
+        <argsstring>(void)</argsstring>
+        <name>wifi_sta_ps_exit</name>
+        <param>
+          <type>void</type>
+        </param>
+        <briefdescription>
+<para>This API disable power save. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="attention"><para></para>
+</simplesect>
+@params</para>
+<para><simplesect kind="return"><para><itemizedlist>
+<listitem><para>LS_OK: succeed</para>
+</listitem><listitem><para>others: other errors. </para>
+</listitem></itemizedlist>
+</para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/wifi/wifi_api.h" line="335" column="10" declfile="arcs-base/hal/chip/arcs/include/wifi/wifi_api.h" declline="335" declcolumn="10"/>
+      </memberdef>
+      <memberdef kind="function" id="wifi__api_8h_1a70411ddf3769d63b1acd5b0a7485532f" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="ls__err_8h_1aae19b3413a94f08b408300bef1b40d88" kindref="member">ls_err_t</ref></type>
+        <definition>ls_err_t wifi_sta_set_listen_itv</definition>
+        <argsstring>(uint8_t listen_itv)</argsstring>
+        <name>wifi_sta_set_listen_itv</name>
+        <param>
+          <type>uint8_t</type>
+          <declname>listen_itv</declname>
+        </param>
+        <briefdescription>
+<para>This API set listen interval. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="attention"><para></para>
+</simplesect>
+@params listen interval value (value &lt; 20)</para>
+<para><simplesect kind="return"><para><itemizedlist>
+<listitem><para>LS_OK: succeed</para>
+</listitem><listitem><para>others: other errors. </para>
+</listitem></itemizedlist>
+</para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/wifi/wifi_api.h" line="349" column="10" declfile="arcs-base/hal/chip/arcs/include/wifi/wifi_api.h" declline="349" declcolumn="10"/>
+      </memberdef>
+      <memberdef kind="function" id="wifi__api_8h_1a952e4e914dd62a7e1a259d9faaf25b70" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="ls__err_8h_1aae19b3413a94f08b408300bef1b40d88" kindref="member">ls_err_t</ref></type>
+        <definition>ls_err_t wifi_sta_get_listen_itv</definition>
+        <argsstring>(uint8_t *listen_itv)</argsstring>
+        <name>wifi_sta_get_listen_itv</name>
+        <param>
+          <type>uint8_t *</type>
+          <declname>listen_itv</declname>
+        </param>
+        <briefdescription>
+<para>This API gets listen interval value. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="attention"><para></para>
+</simplesect>
+@params[out] listen_itv listen interval value</para>
+<para><simplesect kind="return"><para><itemizedlist>
+<listitem><para>LS_OK: succeed</para>
+</listitem><listitem><para>others: other errors. </para>
+</listitem></itemizedlist>
+</para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/wifi/wifi_api.h" line="362" column="10" declfile="arcs-base/hal/chip/arcs/include/wifi/wifi_api.h" declline="362" declcolumn="10"/>
+      </memberdef>
+      <memberdef kind="function" id="wifi__api_8h_1a85454f3a2c42cedf63dc2d505ab92d51" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="ls__err_8h_1aae19b3413a94f08b408300bef1b40d88" kindref="member">ls_err_t</ref></type>
+        <definition>ls_err_t wifi_sta_keepalive_time_set</definition>
+        <argsstring>(uint8_t time_seconds)</argsstring>
+        <name>wifi_sta_keepalive_time_set</name>
+        <param>
+          <type>uint8_t</type>
+          <declname>time_seconds</declname>
+        </param>
+        <briefdescription>
+<para>This API set keep alive time for sta mode. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="attention"><para>the default keep alive time in FW is 30s</para>
+</simplesect>
+@params time_seconds the keep alive time (unit: seconds)</para>
+<para><simplesect kind="return"><para><itemizedlist>
+<listitem><para>LS_OK: succeed</para>
+</listitem><listitem><para>others: other errors. </para>
+</listitem></itemizedlist>
+</para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/wifi/wifi_api.h" line="375" column="10" declfile="arcs-base/hal/chip/arcs/include/wifi/wifi_api.h" declline="375" declcolumn="10"/>
+      </memberdef>
+      <memberdef kind="function" id="wifi__api_8h_1a2147bcf66eefe7a3246755ac12b966e7" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="ls__err_8h_1aae19b3413a94f08b408300bef1b40d88" kindref="member">ls_err_t</ref></type>
+        <definition>ls_err_t wifi_sta_set_vendor_ie</definition>
+        <argsstring>(char *ie, int ie_len)</argsstring>
+        <name>wifi_sta_set_vendor_ie</name>
+        <param>
+          <type>char *</type>
+          <declname>ie</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>ie_len</declname>
+        </param>
+        <briefdescription>
+<para>This API is to set vendor element for sta mode. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="attention"><para>the vendor element would be added in following probe_req and assoc_req frame. ie length is limited to a maximum 48 byte, it can be changed by fw update</para>
+</simplesect>
+@params ie pointer of the ie @params ie_len length of the ie</para>
+<para><simplesect kind="return"><para><itemizedlist>
+<listitem><para>LS_OK: succeed</para>
+</listitem><listitem><para>others: other errors. </para>
+</listitem></itemizedlist>
+</para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/wifi/wifi_api.h" line="390" column="10" declfile="arcs-base/hal/chip/arcs/include/wifi/wifi_api.h" declline="390" declcolumn="10"/>
+      </memberdef>
+      <memberdef kind="function" id="wifi__api_8h_1af948adbbf3c4aa19710d61ed69761052" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="ls__err_8h_1aae19b3413a94f08b408300bef1b40d88" kindref="member">ls_err_t</ref></type>
+        <definition>ls_err_t wifi_sta_del_vendor_ie</definition>
+        <argsstring>(void)</argsstring>
+        <name>wifi_sta_del_vendor_ie</name>
+        <param>
+          <type>void</type>
+        </param>
+        <briefdescription>
+<para>This API is to clear vendor element for sta mode. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="attention"><para></para>
+</simplesect>
+@params</para>
+<para><simplesect kind="return"><para><itemizedlist>
+<listitem><para>LS_OK: succeed</para>
+</listitem><listitem><para>others: other errors. </para>
+</listitem></itemizedlist>
+</para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/wifi/wifi_api.h" line="403" column="10" declfile="arcs-base/hal/chip/arcs/include/wifi/wifi_api.h" declline="403" declcolumn="10"/>
+      </memberdef>
+      <memberdef kind="function" id="wifi__api_8h_1a069615703687044fbb8081f43bdfe9ae" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="ls__err_8h_1aae19b3413a94f08b408300bef1b40d88" kindref="member">ls_err_t</ref></type>
+        <definition>ls_err_t wifi_ap_set_vendor_ie</definition>
+        <argsstring>(char *ie, int ie_len)</argsstring>
+        <name>wifi_ap_set_vendor_ie</name>
+        <param>
+          <type>char *</type>
+          <declname>ie</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>ie_len</declname>
+        </param>
+        <briefdescription>
+<para>This API is to set vendor element for ap mode. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="attention"><para>shall call this api after ap mode started. the vendor element would be added in beacon,probe_rsp and assoc_rsp frame. ie length is limited to a maximum 48 byte, it can be changed by fw update</para>
+</simplesect>
+@params ie pointer of the ie @params ie_len length of the ie</para>
+<para><simplesect kind="return"><para><itemizedlist>
+<listitem><para>LS_OK: succeed</para>
+</listitem><listitem><para>others: other errors. </para>
+</listitem></itemizedlist>
+</para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/wifi/wifi_api.h" line="419" column="10" declfile="arcs-base/hal/chip/arcs/include/wifi/wifi_api.h" declline="419" declcolumn="10"/>
+      </memberdef>
+      <memberdef kind="function" id="wifi__api_8h_1a6afde000f48291fa6912ce812c18d662" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="ls__err_8h_1aae19b3413a94f08b408300bef1b40d88" kindref="member">ls_err_t</ref></type>
+        <definition>ls_err_t wifi_ap_del_vendor_ie</definition>
+        <argsstring>(void)</argsstring>
+        <name>wifi_ap_del_vendor_ie</name>
+        <param>
+          <type>void</type>
+        </param>
+        <briefdescription>
+<para>This API is to clear vendor element for ap mode. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="attention"><para>shall call this api before ap mode closed.</para>
+</simplesect>
+@params</para>
+<para><simplesect kind="return"><para><itemizedlist>
+<listitem><para>LS_OK: succeed</para>
+</listitem><listitem><para>others: other errors. </para>
+</listitem></itemizedlist>
+</para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/wifi/wifi_api.h" line="432" column="10" declfile="arcs-base/hal/chip/arcs/include/wifi/wifi_api.h" declline="432" declcolumn="10"/>
+      </memberdef>
+      <memberdef kind="function" id="wifi__api_8h_1a11b346fca71e777ff2783f2e655ae2e2" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="ls__err_8h_1aae19b3413a94f08b408300bef1b40d88" kindref="member">ls_err_t</ref></type>
+        <definition>ls_err_t wifi_ap_max_sta_num</definition>
+        <argsstring>(uint8_t max_sta_supported)</argsstring>
+        <name>wifi_ap_max_sta_num</name>
+        <param>
+          <type>uint8_t</type>
+          <declname>max_sta_supported</declname>
+        </param>
+        <briefdescription>
+<para>This API set max number of sta could be supported for soft AP. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="attention"><para>max sta number should be set before soft AP start</para>
+</simplesect>
+@params max sta number</para>
+<para><simplesect kind="return"><para><itemizedlist>
+<listitem><para>LS_OK: succeed</para>
+</listitem><listitem><para>others: other errors. </para>
+</listitem></itemizedlist>
+</para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/wifi/wifi_api.h" line="445" column="10" declfile="arcs-base/hal/chip/arcs/include/wifi/wifi_api.h" declline="445" declcolumn="10"/>
+      </memberdef>
+      <memberdef kind="function" id="wifi__api_8h_1aec28a24fc8990b937d164532e40d4859" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="ls__err_8h_1aae19b3413a94f08b408300bef1b40d88" kindref="member">ls_err_t</ref></type>
+        <definition>ls_err_t wifi_ap_sta_delete</definition>
+        <argsstring>(uint8_t sta_idx)</argsstring>
+        <name>wifi_ap_sta_delete</name>
+        <param>
+          <type>uint8_t</type>
+          <declname>sta_idx</declname>
+        </param>
+        <briefdescription>
+<para>This API is to delelte sta connected to soft AP. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="attention"><para></para>
+</simplesect>
+@params sta index which to be deleted, get by EVENT_WIFI_AP_STA_ADD or wifi_ap_get_sta_info</para>
+<para><simplesect kind="return"><para><itemizedlist>
+<listitem><para>LS_OK: succeed</para>
+</listitem><listitem><para>others: other errors. </para>
+</listitem></itemizedlist>
+</para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/wifi/wifi_api.h" line="458" column="10" declfile="arcs-base/hal/chip/arcs/include/wifi/wifi_api.h" declline="458" declcolumn="10"/>
+      </memberdef>
+      <memberdef kind="function" id="wifi__api_8h_1adf6ec9d0c9dff60f63fb2a702f6f28f1" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="ls__err_8h_1aae19b3413a94f08b408300bef1b40d88" kindref="member">ls_err_t</ref></type>
+        <definition>ls_err_t wifi_get_sta_state</definition>
+        <argsstring>(int *link_status)</argsstring>
+        <name>wifi_get_sta_state</name>
+        <param>
+          <type>int *</type>
+          <declname>link_status</declname>
+        </param>
+        <briefdescription>
+<para>This API is to get sta connected status for sta mode. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="attention"><para></para>
+</simplesect>
+@params[out] link_status</para>
+<para><simplesect kind="return"><para><itemizedlist>
+<listitem><para>LS_OK: succeed</para>
+</listitem><listitem><para>others: other errors. </para>
+</listitem></itemizedlist>
+</para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/wifi/wifi_api.h" line="471" column="10" declfile="arcs-base/hal/chip/arcs/include/wifi/wifi_api.h" declline="471" declcolumn="10"/>
+      </memberdef>
+      <memberdef kind="function" id="wifi__api_8h_1ad55a7db6445cdea0ba87ea7ea5c87699" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="ls__err_8h_1aae19b3413a94f08b408300bef1b40d88" kindref="member">ls_err_t</ref></type>
+        <definition>ls_err_t wifi_get_ap_state</definition>
+        <argsstring>(int *ap_state)</argsstring>
+        <name>wifi_get_ap_state</name>
+        <param>
+          <type>int *</type>
+          <declname>ap_state</declname>
+        </param>
+        <briefdescription>
+<para>This API is to get whether soft ap has started or not. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="attention"><para></para>
+</simplesect>
+@params[out] ap_state</para>
+<para><itemizedlist>
+<listitem><para>LS_OK: succeed</para>
+</listitem><listitem><para>others: other errors. </para>
+</listitem></itemizedlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/wifi/wifi_api.h" line="483" column="10" declfile="arcs-base/hal/chip/arcs/include/wifi/wifi_api.h" declline="483" declcolumn="10"/>
+      </memberdef>
+      <memberdef kind="function" id="wifi__api_8h_1a9fe293a500bb1d8e7cfc8ac90fddd6b5" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="ls__err_8h_1aae19b3413a94f08b408300bef1b40d88" kindref="member">ls_err_t</ref></type>
+        <definition>ls_err_t wifi_ap_get_sta_info</definition>
+        <argsstring>(wifi_sta_basic_info_t *sta_info, uint8_t sta_idx)</argsstring>
+        <name>wifi_ap_get_sta_info</name>
+        <param>
+          <type><ref refid="ls__wifi__type_8h_1a2f68f26dec2b8541e2f72fb67063e1fa" kindref="member">wifi_sta_basic_info_t</ref> *</type>
+          <declname>sta_info</declname>
+        </param>
+        <param>
+          <type>uint8_t</type>
+          <declname>sta_idx</declname>
+        </param>
+        <briefdescription>
+<para>This API is to get connected sta info in Soft AP mode. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="attention"><para></para>
+</simplesect>
+@params pointer of struct <ref refid="structwifi__sta__basic__info" kindref="compound">wifi_sta_basic_info</ref></para>
+<para>@params sta index</para>
+<para><simplesect kind="return"><para><itemizedlist>
+<listitem><para>LS_OK: succeed</para>
+</listitem><listitem><para>others: other errors. </para>
+</listitem></itemizedlist>
+</para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/wifi/wifi_api.h" line="498" column="10" declfile="arcs-base/hal/chip/arcs/include/wifi/wifi_api.h" declline="498" declcolumn="10"/>
+      </memberdef>
+      <memberdef kind="function" id="wifi__api_8h_1af5f5ec077ebf49c0a2aaedc9de9b1008" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="ls__err_8h_1aae19b3413a94f08b408300bef1b40d88" kindref="member">ls_err_t</ref></type>
+        <definition>ls_err_t wifi_mac_set</definition>
+        <argsstring>(uint8_t mac[6])</argsstring>
+        <name>wifi_mac_set</name>
+        <param>
+          <type>uint8_t</type>
+          <declname>mac</declname>
+          <array>[6]</array>
+        </param>
+        <briefdescription>
+<para>This API set STA/AP interface mac address. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="attention"><para>1.set mac address should after initialize done 2.set mac address should before STA connecting 3.set mac address should before softap start</para>
+</simplesect>
+@params Array of mac address</para>
+<para><simplesect kind="return"><para><itemizedlist>
+<listitem><para>LS_OK: succeed</para>
+</listitem><listitem><para>others: other errors. </para>
+</listitem></itemizedlist>
+</para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/wifi/wifi_api.h" line="514" column="10" declfile="arcs-base/hal/chip/arcs/include/wifi/wifi_api.h" declline="514" declcolumn="10"/>
+      </memberdef>
+      <memberdef kind="function" id="wifi__api_8h_1aae1850e8896ef2d206e2db4604032ca7" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="ls__err_8h_1aae19b3413a94f08b408300bef1b40d88" kindref="member">ls_err_t</ref></type>
+        <definition>ls_err_t wifi_get_sta_mac</definition>
+        <argsstring>(uint8_t mac[6])</argsstring>
+        <name>wifi_get_sta_mac</name>
+        <param>
+          <type>uint8_t</type>
+          <declname>mac</declname>
+          <array>[6]</array>
+        </param>
+        <briefdescription>
+<para>This API is to get sta interface mac address. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="attention"><para>get mac address should after initialize done</para>
+</simplesect>
+@params Array of mac address</para>
+<para><simplesect kind="return"><para><itemizedlist>
+<listitem><para>LS_OK: succeed</para>
+</listitem><listitem><para>others: other errors. </para>
+</listitem></itemizedlist>
+</para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/wifi/wifi_api.h" line="527" column="10" declfile="arcs-base/hal/chip/arcs/include/wifi/wifi_api.h" declline="527" declcolumn="10"/>
+      </memberdef>
+      <memberdef kind="function" id="wifi__api_8h_1a9d936351b0cbd35dcbb656328a3675e0" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="ls__err_8h_1aae19b3413a94f08b408300bef1b40d88" kindref="member">ls_err_t</ref></type>
+        <definition>ls_err_t wifi_get_ap_mac</definition>
+        <argsstring>(uint8_t mac[6])</argsstring>
+        <name>wifi_get_ap_mac</name>
+        <param>
+          <type>uint8_t</type>
+          <declname>mac</declname>
+          <array>[6]</array>
+        </param>
+        <briefdescription>
+<para>This API is to get AP mode interface mac address. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="attention"><para>get mac address should after initialize done</para>
+</simplesect>
+@params Array of mac address</para>
+<para><simplesect kind="return"><para><itemizedlist>
+<listitem><para>LS_OK: succeed</para>
+</listitem><listitem><para>others: other errors. </para>
+</listitem></itemizedlist>
+</para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/wifi/wifi_api.h" line="540" column="10" declfile="arcs-base/hal/chip/arcs/include/wifi/wifi_api.h" declline="540" declcolumn="10"/>
+      </memberdef>
+      <memberdef kind="function" id="wifi__api_8h_1a2d08b0d770094a5f92d2b318918ee8b0" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="ls__err_8h_1aae19b3413a94f08b408300bef1b40d88" kindref="member">ls_err_t</ref></type>
+        <definition>ls_err_t wifi_sniffer_enable</definition>
+        <argsstring>(wifi_sniffer_para_t *sniffer_item)</argsstring>
+        <name>wifi_sniffer_enable</name>
+        <param>
+          <type><ref refid="ls__wifi__type_8h_1a5908f411a5b7ecc35dacfb6400405714" kindref="member">wifi_sniffer_para_t</ref> *</type>
+          <declname>sniffer_item</declname>
+        </param>
+        <briefdescription>
+<para>This API enable sniffer mode. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="attention"><para></para>
+</simplesect>
+@params sniffer parameter struct</para>
+<para><simplesect kind="return"><para><itemizedlist>
+<listitem><para>LS_OK: succeed</para>
+</listitem><listitem><para>others: other errors. </para>
+</listitem></itemizedlist>
+</para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/wifi/wifi_api.h" line="553" column="10" declfile="arcs-base/hal/chip/arcs/include/wifi/wifi_api.h" declline="553" declcolumn="10"/>
+      </memberdef>
+      <memberdef kind="function" id="wifi__api_8h_1a236d23a9a3fef03abbe27302e77b1365" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="ls__err_8h_1aae19b3413a94f08b408300bef1b40d88" kindref="member">ls_err_t</ref></type>
+        <definition>ls_err_t wifi_sniffer_set_chan</definition>
+        <argsstring>(uint8_t chan_num, enum wifi_band band)</argsstring>
+        <name>wifi_sniffer_set_chan</name>
+        <param>
+          <type>uint8_t</type>
+          <declname>chan_num</declname>
+        </param>
+        <param>
+          <type>enum <ref refid="ls__wifi__type_8h_1aaa99c0c5935bb8b98bff5081487c21a5" kindref="member">wifi_band</ref></type>
+          <declname>band</declname>
+        </param>
+        <briefdescription>
+<para>This API set channel for sniffer mode. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="attention"><para>Only support 20Mhz for BW</para>
+</simplesect>
+@params chan_num: tar get channle index @params band: current working band</para>
+<para><simplesect kind="return"><para><itemizedlist>
+<listitem><para>LS_OK: succeed</para>
+</listitem><listitem><para>others: other errors. </para>
+</listitem></itemizedlist>
+</para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/wifi/wifi_api.h" line="567" column="10" declfile="arcs-base/hal/chip/arcs/include/wifi/wifi_api.h" declline="567" declcolumn="10"/>
+      </memberdef>
+      <memberdef kind="function" id="wifi__api_8h_1add73e55ea96a7fa2d4cd35f69774d156" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="ls__err_8h_1aae19b3413a94f08b408300bef1b40d88" kindref="member">ls_err_t</ref></type>
+        <definition>ls_err_t wifi_sniffer_disable</definition>
+        <argsstring>(wifi_sniffer_para_t *sniffer_item)</argsstring>
+        <name>wifi_sniffer_disable</name>
+        <param>
+          <type><ref refid="ls__wifi__type_8h_1a5908f411a5b7ecc35dacfb6400405714" kindref="member">wifi_sniffer_para_t</ref> *</type>
+          <declname>sniffer_item</declname>
+        </param>
+        <briefdescription>
+<para>This API disable sniffer mode. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="attention"><para></para>
+</simplesect>
+@params sniffer parameter struct</para>
+<para><simplesect kind="return"><para><itemizedlist>
+<listitem><para>LS_OK: succeed</para>
+</listitem><listitem><para>others: other errors. </para>
+</listitem></itemizedlist>
+</para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/wifi/wifi_api.h" line="580" column="10" declfile="arcs-base/hal/chip/arcs/include/wifi/wifi_api.h" declline="580" declcolumn="10"/>
+      </memberdef>
+      <memberdef kind="function" id="wifi__api_8h_1aae355669bb22180e73d81b0b41760b3c" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="ls__err_8h_1aae19b3413a94f08b408300bef1b40d88" kindref="member">ls_err_t</ref></type>
+        <definition>ls_err_t wifi_rate_config</definition>
+        <argsstring>(wifi_phy_rate_e rate)</argsstring>
+        <name>wifi_rate_config</name>
+        <param>
+          <type><ref refid="ls__wifi__type_8h_1af4e2c9d5e1c2c3c997f1f9b747f1bd0d" kindref="member">wifi_phy_rate_e</ref></type>
+          <declname>rate</declname>
+        </param>
+        <briefdescription>
+<para>This API set fix rate for sta mode. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="attention"><para>set rate should be in connection state</para>
+</simplesect>
+@params rate: refer rate define in wifi_phy_rate_e auto rate 0xff 11B 1Mbps ~ 11Mbps long preamble : 0x0 ~ 0x3&quot;
+                 11B 2Mbps ~ 11Mbps short preamble : 0x4 ~ 0x6&quot; 11G 6Mbps ~ 54Mbps : 0x10 ~ 0x7" MCS0 ~ MCS9 (Long GI or 11ax 1.6 us GI) : 0x20 ~ 0x29 MCS0 ~ MCS9 (Short GI or 11ax 0.8 us GI) : 0x30 ~ 0x39 MCS0 ~ MCS9 ( 11ax 3.2 us GI) : 0x40 ~ 0x49</para>
+<para><simplesect kind="return"><para><itemizedlist>
+<listitem><para>LS_OK: succeed</para>
+</listitem><listitem><para>LS_FAIL: setting rate is invalid, or not in connection state </para>
+</listitem></itemizedlist>
+</para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/wifi/wifi_api.h" line="600" column="10" declfile="arcs-base/hal/chip/arcs/include/wifi/wifi_api.h" declline="600" declcolumn="10"/>
+      </memberdef>
+      <memberdef kind="function" id="wifi__api_8h_1af31afefab1ea2f48a099cb30c593c693" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="ls__err_8h_1aae19b3413a94f08b408300bef1b40d88" kindref="member">ls_err_t</ref></type>
+        <definition>ls_err_t wifi_set_max_tx_pwr</definition>
+        <argsstring>(struct pwr_table *pwr, int8_t chan_type)</argsstring>
+        <name>wifi_set_max_tx_pwr</name>
+        <param>
+          <type>struct <ref refid="structpwr__table" kindref="compound">pwr_table</ref> *</type>
+          <declname>pwr</declname>
+        </param>
+        <param>
+          <type>int8_t</type>
+          <declname>chan_type</declname>
+        </param>
+        <briefdescription>
+<para>This API update the max tx power for different rate and channel. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="attention"><para>1. the default transmit power table is like belw, customer could modify the table by below API pwr[] = {18, 18, 18, 18, //11b rate (1/2/5.5/11 Mbps) power 18, 18, 18, 18, 18, 18, 17, 17, //11g rate (6/../54 Mbps) power 17, 17, 17, 16, 16, 16, 16, 15, // 11n rate (mcs0~7)power 17, 17, 17, 16, 16, 16, 16, 15, 15, 15 // 11ax rate (mcs0~9)power } </para>
+</simplesect>
+<simplesect kind="attention"><para>2. chan_type ALL_CHAN: means power table for all channels chan_type LOW_CHAN: means power table for low channels chan_type MID_CHAN: means power table for mid channels chan_type HIGH_CHAN: means power table for high channels @params pwr pointer of power table struct @params chan_type CHAN_ALL/LOW_CHAN/MID_CHAN/HIGH_CHAN</para>
+</simplesect>
+<simplesect kind="return"><para><itemizedlist>
+<listitem><para>LS_OK: succeed</para>
+</listitem><listitem><para>others: other errors. </para>
+</listitem></itemizedlist>
+</para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/wifi/wifi_api.h" line="622" column="10" declfile="arcs-base/hal/chip/arcs/include/wifi/wifi_api.h" declline="622" declcolumn="10"/>
+      </memberdef>
+      <memberdef kind="function" id="wifi__api_8h_1a1f368e5592334adeda7c19ec1c180e80" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="ls__err_8h_1aae19b3413a94f08b408300bef1b40d88" kindref="member">ls_err_t</ref></type>
+        <definition>ls_err_t wifi_get_max_tx_pwr</definition>
+        <argsstring>(struct pwr_table *pwr, int8_t chan_type)</argsstring>
+        <name>wifi_get_max_tx_pwr</name>
+        <param>
+          <type>struct <ref refid="structpwr__table" kindref="compound">pwr_table</ref> *</type>
+          <declname>pwr</declname>
+        </param>
+        <param>
+          <type>int8_t</type>
+          <declname>chan_type</declname>
+        </param>
+        <briefdescription>
+<para>This API get max tx power table current using. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="attention"><para></para>
+</simplesect>
+@params pwr pointer of power table struct @params chan_type CHAN_ALL/LOW_CHAN/MID_CHAN/HIGH_CHAN</para>
+<para><simplesect kind="return"><para><itemizedlist>
+<listitem><para>LS_OK: succeed</para>
+</listitem><listitem><para>others: other errors. </para>
+</listitem></itemizedlist>
+</para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/wifi/wifi_api.h" line="637" column="10" declfile="arcs-base/hal/chip/arcs/include/wifi/wifi_api.h" declline="637" declcolumn="10"/>
+      </memberdef>
+      <memberdef kind="function" id="wifi__api_8h_1aedee4ea71c5c2abfbb57f15585d0c5fc" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="ls__err_8h_1aae19b3413a94f08b408300bef1b40d88" kindref="member">ls_err_t</ref></type>
+        <definition>ls_err_t wifi_send_80211_frame</definition>
+        <argsstring>(wifi_80211_tx_info_t *tx_info)</argsstring>
+        <name>wifi_send_80211_frame</name>
+        <param>
+          <type><ref refid="ls__wifi__type_8h_1a50b19396f702bde70fca8a3a61646a18" kindref="member">wifi_80211_tx_info_t</ref> *</type>
+          <declname>tx_info</declname>
+        </param>
+        <briefdescription>
+<para>This API send 802.11 frame. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="attention"><para>1.can be used in sta mode, softap mode and sniffer mode. </para>
+</simplesect>
+<simplesect kind="attention"><para>2.the frame sequence will be overwritten by WiFi IP. </para>
+</simplesect>
+<simplesect kind="attention"><para>3.caller need to guarantee the correctness of the frame.</para>
+</simplesect>
+@params <ref refid="structtx__info" kindref="compound">tx_info</ref> : 1. tx information, refer to wifi_80211_tx_info_t.<orderedlist>
+<listitem><para>use wifi_vif_idx to indicate current wifi mode which be used to send the frame.</para>
+</listitem></orderedlist>
+</para>
+<para><simplesect kind="return"><para><itemizedlist>
+<listitem><para>LS_OK: succeed</para>
+</listitem><listitem><para>others: other errors. </para>
+</listitem></itemizedlist>
+</para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/wifi/wifi_api.h" line="654" column="10" declfile="arcs-base/hal/chip/arcs/include/wifi/wifi_api.h" declline="654" declcolumn="10"/>
+      </memberdef>
+      <memberdef kind="function" id="wifi__api_8h_1a559043b31c78572b88a086f09ede3dd6" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="ls__err_8h_1aae19b3413a94f08b408300bef1b40d88" kindref="member">ls_err_t</ref></type>
+        <definition>ls_err_t wifi_twt_setup</definition>
+        <argsstring>(uint8_t setup_type, uint16_t mantissa, uint8_t min_twt)</argsstring>
+        <name>wifi_twt_setup</name>
+        <param>
+          <type>uint8_t</type>
+          <declname>setup_type</declname>
+        </param>
+        <param>
+          <type>uint16_t</type>
+          <declname>mantissa</declname>
+        </param>
+        <param>
+          <type>uint8_t</type>
+          <declname>min_twt</declname>
+        </param>
+        <briefdescription>
+<para>twt setup </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="attention"><para></para>
+</simplesect>
+<parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>setup_type</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>1: suggest type , STA provides the TWT parameters 2: demand type, uses AP&apos;s TWT paramter </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>mantissa</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>TWT Wake Interval Mantissa wake interval = mantissa * 1024 us (exponent:10) = mantissa (ms) </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>min_twt</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Nominal Minimum TWT Wake Duration, max value 255, unit ms</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para><itemizedlist>
+<listitem><para>LS_OK: succeed</para>
+</listitem><listitem><para>others: other errors </para>
+</listitem></itemizedlist>
+</para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/wifi/wifi_api.h" line="672" column="10" declfile="arcs-base/hal/chip/arcs/include/wifi/wifi_api.h" declline="672" declcolumn="10"/>
+      </memberdef>
+      <memberdef kind="function" id="wifi__api_8h_1a760b3156c4ca1fdc4a1f592f0f0328f1" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="ls__err_8h_1aae19b3413a94f08b408300bef1b40d88" kindref="member">ls_err_t</ref></type>
+        <definition>ls_err_t wifi_twt_teardown</definition>
+        <argsstring>(void)</argsstring>
+        <name>wifi_twt_teardown</name>
+        <param>
+          <type>void</type>
+        </param>
+        <briefdescription>
+<para>twt teardown </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="attention"><para></para>
+</simplesect>
+@params</para>
+<para><simplesect kind="return"><para><itemizedlist>
+<listitem><para>LS_OK: succeed</para>
+</listitem><listitem><para>others: other errors </para>
+</listitem></itemizedlist>
+</para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/wifi/wifi_api.h" line="684" column="10" declfile="arcs-base/hal/chip/arcs/include/wifi/wifi_api.h" declline="684" declcolumn="10"/>
+      </memberdef>
+      <memberdef kind="function" id="wifi__api_8h_1a1f5707bd954dccf597e34b895db5a459" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="ls__err_8h_1aae19b3413a94f08b408300bef1b40d88" kindref="member">ls_err_t</ref></type>
+        <definition>ls_err_t wifi_dbg_level_set</definition>
+        <argsstring>(uint16_t fw_filter_module, uint8_t fw_filter_severity, uint8_t wpa_dbg_level)</argsstring>
+        <name>wifi_dbg_level_set</name>
+        <param>
+          <type>uint16_t</type>
+          <declname>fw_filter_module</declname>
+        </param>
+        <param>
+          <type>uint8_t</type>
+          <declname>fw_filter_severity</declname>
+        </param>
+        <param>
+          <type>uint8_t</type>
+          <declname>wpa_dbg_level</declname>
+        </param>
+        <briefdescription>
+<para>This API set wifi fw/supplicant log level to enable/disable log output for debug purpose. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="attention"><para>Call this API after wifi init done event received</para>
+</simplesect>
+@params fw_filter_module BIT0 ~ BIT10: KE/DBG/IPC/DMA/MM/TX/RX/PHY/SM/FHOST/ME @params fw_filter_severity 0~5: none/CRT/ERR/WAR/INFO/VRB log severity level &lt; setting level could be print out @params wpa_dbg_level 0~5: MSG_EXCESSIVE, MSG_MSGDUMP, MSG_DEBUG, MSG_INFO, MSG_WARNING, MSG_ERROR log level &gt; setting level could be print out</para>
+<para><simplesect kind="return"><para><itemizedlist>
+<listitem><para>LS_OK: succeed</para>
+</listitem><listitem><para>others: other errors. </para>
+</listitem></itemizedlist>
+</para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/wifi/wifi_api.h" line="704" column="10" declfile="arcs-base/hal/chip/arcs/include/wifi/wifi_api.h" declline="704" declcolumn="10"/>
+      </memberdef>
+      <memberdef kind="function" id="wifi__api_8h_1a9bb12a8575f488fc4caaac79b1b351df" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="ls__err_8h_1aae19b3413a94f08b408300bef1b40d88" kindref="member">ls_err_t</ref></type>
+        <definition>ls_err_t wifi_event_clear</definition>
+        <argsstring>(wifi_event_id_e id)</argsstring>
+        <name>wifi_event_clear</name>
+        <param>
+          <type><ref refid="ls__wifi__type_8h_1ab0a04eab30a67a89fec56d304e8e2a75" kindref="member">wifi_event_id_e</ref></type>
+          <declname>id</declname>
+        </param>
+        <briefdescription>
+<para>This API to clear wifi event id<itemizedlist>
+<listitem><para>@params wifi_event_id_e : wifi event id. </para>
+</listitem></itemizedlist>
+</para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="return"><para><itemizedlist>
+<listitem><para>LS_OK: succeed</para>
+</listitem><listitem><para>others: other errors. </para>
+</listitem></itemizedlist>
+</para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/wifi/wifi_api.h" line="715" column="10" declfile="arcs-base/hal/chip/arcs/include/wifi/wifi_api.h" declline="715" declcolumn="10"/>
+      </memberdef>
+      <memberdef kind="function" id="wifi__api_8h_1a3541639ded9b937a0d9d51cc64a798b9" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="ls__err_8h_1aae19b3413a94f08b408300bef1b40d88" kindref="member">ls_err_t</ref></type>
+        <definition>ls_err_t wifi_event_wait</definition>
+        <argsstring>(wifi_event_id_e id, uint32_t timeout_ms)</argsstring>
+        <name>wifi_event_wait</name>
+        <param>
+          <type><ref refid="ls__wifi__type_8h_1ab0a04eab30a67a89fec56d304e8e2a75" kindref="member">wifi_event_id_e</ref></type>
+          <declname>id</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>timeout_ms</declname>
+        </param>
+        <briefdescription>
+<para>This API to wait wifi event done<itemizedlist>
+<listitem><para>@params wifi_event_id_e : wifi event id timeout_ms : timeout value to wait the event, in milliseconds. </para>
+</listitem></itemizedlist>
+</para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="return"><para><itemizedlist>
+<listitem><para>LS_OK: succeed</para>
+</listitem><listitem><para>others: other errors. </para>
+</listitem></itemizedlist>
+</para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/wifi/wifi_api.h" line="727" column="10" declfile="arcs-base/hal/chip/arcs/include/wifi/wifi_api.h" declline="727" declcolumn="10"/>
+      </memberdef>
+      <memberdef kind="function" id="wifi__api_8h_1a6f563fc28205d7615ad10d32f8c21f5c" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="ls__err_8h_1aae19b3413a94f08b408300bef1b40d88" kindref="member">ls_err_t</ref></type>
+        <definition>ls_err_t wifi_ls_mac_version</definition>
+        <argsstring>(uint8_t *ver, uint32_t size)</argsstring>
+        <name>wifi_ls_mac_version</name>
+        <param>
+          <type>uint8_t *</type>
+          <declname>ver</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>size</declname>
+        </param>
+        <briefdescription>
+<para>This API to get wifi lib information string. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>@params ver Buffer to store version informatioin @params size Buffer size</para>
+<para><simplesect kind="return"><para><itemizedlist>
+<listitem><para>LS_OK: succeed</para>
+</listitem><listitem><para>others: other errors. </para>
+</listitem></itemizedlist>
+</para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/wifi/wifi_api.h" line="741" column="10" declfile="arcs-base/hal/chip/arcs/include/wifi/wifi_api.h" declline="741" declcolumn="10"/>
+      </memberdef>
+      <memberdef kind="function" id="wifi__api_8h_1a3a67c71ba143c19adb48e43011243791" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="ls__err_8h_1aae19b3413a94f08b408300bef1b40d88" kindref="member">ls_err_t</ref></type>
+        <definition>ls_err_t wifi_on</definition>
+        <argsstring>(void)</argsstring>
+        <name>wifi_on</name>
+        <param>
+          <type>void</type>
+        </param>
+        <briefdescription>
+<para>This API is to restart wifi. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="attention"><para>shall use this api after wifi_stop was called.</para>
+</simplesect>
+@params</para>
+<para><simplesect kind="return"><para><itemizedlist>
+<listitem><para>LS_OK: succeed</para>
+</listitem><listitem><para>others: other errors </para>
+</listitem></itemizedlist>
+</para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/wifi/wifi_api.h" line="754" column="10" declfile="arcs-base/hal/chip/arcs/include/wifi/wifi_api.h" declline="754" declcolumn="10"/>
+      </memberdef>
+      <memberdef kind="function" id="wifi__api_8h_1a96225f22190d405344f3ee4b487144f2" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="ls__err_8h_1aae19b3413a94f08b408300bef1b40d88" kindref="member">ls_err_t</ref></type>
+        <definition>ls_err_t wifi_off</definition>
+        <argsstring>(void)</argsstring>
+        <name>wifi_off</name>
+        <param>
+          <type>void</type>
+        </param>
+        <briefdescription>
+<para>This API is to turn off wifi. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="attention"><para></para>
+</simplesect>
+@params</para>
+<para><simplesect kind="return"><para><itemizedlist>
+<listitem><para>LS_OK: succeed</para>
+</listitem><listitem><para>others: other errors </para>
+</listitem></itemizedlist>
+</para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/wifi/wifi_api.h" line="767" column="10" declfile="arcs-base/hal/chip/arcs/include/wifi/wifi_api.h" declline="767" declcolumn="10"/>
+      </memberdef>
+      <memberdef kind="function" id="wifi__api_8h_1a956e775c405f66ed58a39fea447bc8c5" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="ls__err_8h_1aae19b3413a94f08b408300bef1b40d88" kindref="member">ls_err_t</ref></type>
+        <definition>ls_err_t wifi_free_rx_buff</definition>
+        <argsstring>(void)</argsstring>
+        <name>wifi_free_rx_buff</name>
+        <param>
+          <type>void</type>
+        </param>
+        <briefdescription>
+<para>This API is to release rx buffer. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="attention"><para></para>
+</simplesect>
+@params</para>
+<para><simplesect kind="return"><para><itemizedlist>
+<listitem><para>LS_OK: succeed</para>
+</listitem><listitem><para>others: other errors </para>
+</listitem></itemizedlist>
+</para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/wifi/wifi_api.h" line="780" column="10" declfile="arcs-base/hal/chip/arcs/include/wifi/wifi_api.h" declline="780" declcolumn="10"/>
+      </memberdef>
+      <memberdef kind="function" id="wifi__api_8h_1a946c0643a266b37b222b34d79496a24b" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="ls__err_8h_1aae19b3413a94f08b408300bef1b40d88" kindref="member">ls_err_t</ref></type>
+        <definition>ls_err_t wifi_reinit_rx_buff</definition>
+        <argsstring>(void)</argsstring>
+        <name>wifi_reinit_rx_buff</name>
+        <param>
+          <type>void</type>
+        </param>
+        <briefdescription>
+<para>This API is to reinit rx buffer. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="attention"><para></para>
+</simplesect>
+@params</para>
+<para><simplesect kind="return"><para><itemizedlist>
+<listitem><para>LS_OK: succeed</para>
+</listitem><listitem><para>others: other errors </para>
+</listitem></itemizedlist>
+</para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/wifi/wifi_api.h" line="793" column="10" declfile="arcs-base/hal/chip/arcs/include/wifi/wifi_api.h" declline="793" declcolumn="10"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="preprocessor">#ifndef<sp/>__WIFI_API_H_</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="2"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>__WIFI_API_H_</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="3"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Copyright<sp/>2024-2025<sp/>ListenAI</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="4"><highlight class="normal"></highlight><highlight class="comment">//</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="5"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Licensed<sp/>under<sp/>the<sp/>Apache<sp/>License,<sp/>Version<sp/>2.0<sp/>(the<sp/>&quot;License&quot;);</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="6"><highlight class="normal"></highlight><highlight class="comment">//<sp/>you<sp/>may<sp/>not<sp/>use<sp/>this<sp/>file<sp/>except<sp/>in<sp/>compliance<sp/>with<sp/>the<sp/>License.</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="7"><highlight class="normal"></highlight><highlight class="comment">//<sp/>You<sp/>may<sp/>obtain<sp/>a<sp/>copy<sp/>of<sp/>the<sp/>License<sp/>at</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="8"><highlight class="normal"></highlight><highlight class="comment">//</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="9"><highlight class="normal"></highlight><highlight class="comment">//<sp/><sp/><sp/><sp/><sp/>http://www.apache.org/licenses/LICENSE-2.0</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="10"><highlight class="normal"></highlight><highlight class="comment">//</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="11"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Unless<sp/>required<sp/>by<sp/>applicable<sp/>law<sp/>or<sp/>agreed<sp/>to<sp/>in<sp/>writing,<sp/>software</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="12"><highlight class="normal"></highlight><highlight class="comment">//<sp/>distributed<sp/>under<sp/>the<sp/>License<sp/>is<sp/>distributed<sp/>on<sp/>an<sp/>&quot;AS<sp/>IS&quot;<sp/>BASIS,</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="13"><highlight class="normal"></highlight><highlight class="comment">//<sp/>WITHOUT<sp/>WARRANTIES<sp/>OR<sp/>CONDITIONS<sp/>OF<sp/>ANY<sp/>KIND,<sp/>either<sp/>express<sp/>or<sp/>implied.</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="14"><highlight class="normal"></highlight><highlight class="comment">//<sp/>See<sp/>the<sp/>License<sp/>for<sp/>the<sp/>specific<sp/>language<sp/>governing<sp/>permissions<sp/>and</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="15"><highlight class="normal"></highlight><highlight class="comment">//<sp/>limitations<sp/>under<sp/>the<sp/>License.</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="16"><highlight class="normal"></highlight></codeline>
+<codeline lineno="17"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="ls__wifi__type_8h" kindref="compound">ls_wifi_type.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="18"><highlight class="normal"></highlight></codeline>
+<codeline lineno="30" refid="wifi__api_8h_1abcdf83d28348211069ed0e3a6ed6c655" refkind="member"><highlight class="normal"><ref refid="ls__err_8h_1aae19b3413a94f08b408300bef1b40d88" kindref="member">ls_err_t</ref><sp/><ref refid="wifi__api_8h_1abcdf83d28348211069ed0e3a6ed6c655" kindref="member">wifi_ops_register</ref>(</highlight><highlight class="keyword">struct</highlight><highlight class="normal"><sp/><ref refid="structwifi__ops" kindref="compound">wifi_ops</ref><sp/>*ops);</highlight></codeline>
+<codeline lineno="31"><highlight class="normal"></highlight></codeline>
+<codeline lineno="32"><highlight class="normal"></highlight></codeline>
+<codeline lineno="44" refid="wifi__api_8h_1a037e51bc38a2c598f624fa29acc9eab8" refkind="member"><highlight class="normal"><ref refid="ls__err_8h_1aae19b3413a94f08b408300bef1b40d88" kindref="member">ls_err_t</ref><sp/><ref refid="wifi__api_8h_1a037e51bc38a2c598f624fa29acc9eab8" kindref="member">wifi_init</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="45"><highlight class="normal"></highlight></codeline>
+<codeline lineno="58" refid="wifi__api_8h_1a2becd0b88af01bdc2e1fcc6d24927b93" refkind="member"><highlight class="normal"><ref refid="ls__err_8h_1aae19b3413a94f08b408300bef1b40d88" kindref="member">ls_err_t</ref><sp/><ref refid="wifi__api_8h_1a2becd0b88af01bdc2e1fcc6d24927b93" kindref="member">wifi_get_mode</ref>(<ref refid="ls__wifi__type_8h_1a0c62b509caddde87e3e85d736d7c3910" kindref="member">wifi_vif_idx_e</ref><sp/>wifi_idx,<sp/><ref refid="ls__wifi__type_8h_1a20720a9dac81d5305cfda8c168e324ea" kindref="member">wifi_mode_e</ref><sp/>*<ref refid="lis__ocr_8c_1a78aa289127d1375124bf86f41b213372" kindref="member">mode</ref>);</highlight></codeline>
+<codeline lineno="59"><highlight class="normal"></highlight></codeline>
+<codeline lineno="72" refid="wifi__api_8h_1a4e7617b305d83a5dcd4e381fda2992a4" refkind="member"><highlight class="normal"><ref refid="ls__err_8h_1aae19b3413a94f08b408300bef1b40d88" kindref="member">ls_err_t</ref><sp/><ref refid="wifi__api_8h_1a4e7617b305d83a5dcd4e381fda2992a4" kindref="member">wifi_sta_mode_enable</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="73"><highlight class="normal"></highlight></codeline>
+<codeline lineno="86" refid="wifi__api_8h_1aa0077728efa165a693bd948e4600eb50" refkind="member"><highlight class="normal"><ref refid="ls__err_8h_1aae19b3413a94f08b408300bef1b40d88" kindref="member">ls_err_t</ref><sp/><ref refid="wifi__api_8h_1aa0077728efa165a693bd948e4600eb50" kindref="member">wifi_sta_mode_disable</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="98" refid="wifi__api_8h_1a4d9902d678ef60e894560c8465d817f6" refkind="member"><highlight class="normal"><ref refid="ls__err_8h_1aae19b3413a94f08b408300bef1b40d88" kindref="member">ls_err_t</ref><sp/><ref refid="wifi__api_8h_1a4d9902d678ef60e894560c8465d817f6" kindref="member">wifi_sta_connect</ref>(<ref refid="structwifi__connect__cfg" kindref="compound">wifi_connect_cfg_t</ref><sp/>*config);</highlight></codeline>
+<codeline lineno="99"><highlight class="normal"></highlight></codeline>
+<codeline lineno="111" refid="wifi__api_8h_1ab3a85398cbab560c7bfba48eb3f3ef94" refkind="member"><highlight class="normal"><ref refid="ls__err_8h_1aae19b3413a94f08b408300bef1b40d88" kindref="member">ls_err_t</ref><sp/><ref refid="wifi__api_8h_1ab3a85398cbab560c7bfba48eb3f3ef94" kindref="member">wifi_sta_disconnect</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="112"><highlight class="normal"></highlight></codeline>
+<codeline lineno="124" refid="wifi__api_8h_1af0c0953ea6c22481baadff44508b9d3f" refkind="member"><highlight class="normal"><ref refid="ls__err_8h_1aae19b3413a94f08b408300bef1b40d88" kindref="member">ls_err_t</ref><sp/><ref refid="wifi__api_8h_1af0c0953ea6c22481baadff44508b9d3f" kindref="member">wifi_sta_auto_reconnect_enable</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="125"><highlight class="normal"></highlight></codeline>
+<codeline lineno="137" refid="wifi__api_8h_1a45b7c23f50b43482b6f502edf8240262" refkind="member"><highlight class="normal"><ref refid="ls__err_8h_1aae19b3413a94f08b408300bef1b40d88" kindref="member">ls_err_t</ref><sp/><ref refid="wifi__api_8h_1a45b7c23f50b43482b6f502edf8240262" kindref="member">wifi_sta_auto_reconnect_disable</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="138"><highlight class="normal"></highlight></codeline>
+<codeline lineno="150" refid="wifi__api_8h_1a96e719a6d78fc58b6e711d00f49c2c06" refkind="member"><highlight class="normal"><ref refid="ls__err_8h_1aae19b3413a94f08b408300bef1b40d88" kindref="member">ls_err_t</ref><sp/><ref refid="wifi__api_8h_1a96e719a6d78fc58b6e711d00f49c2c06" kindref="member">wifi_scan_start</ref>(<ref refid="structwifi__scan__params" kindref="compound">wifi_scan_params_t</ref><sp/>*config);</highlight></codeline>
+<codeline lineno="151"><highlight class="normal"></highlight></codeline>
+<codeline lineno="163" refid="wifi__api_8h_1a9254a1c389d9323b2466706f67859429" refkind="member"><highlight class="normal"><ref refid="ls__err_8h_1aae19b3413a94f08b408300bef1b40d88" kindref="member">ls_err_t</ref><sp/><ref refid="wifi__api_8h_1a9254a1c389d9323b2466706f67859429" kindref="member">wifi_get_scan_result</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="164"><highlight class="normal"></highlight></codeline>
+<codeline lineno="176" refid="wifi__api_8h_1a9e6f7bec963cb5a5076041308c4a4fc5" refkind="member"><highlight class="normal"><ref refid="ls__err_8h_1aae19b3413a94f08b408300bef1b40d88" kindref="member">ls_err_t</ref><sp/><ref refid="wifi__api_8h_1a9e6f7bec963cb5a5076041308c4a4fc5" kindref="member">wifi_get_sta_scanlist_nums</ref>(</highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>*ap_num);</highlight></codeline>
+<codeline lineno="177"><highlight class="normal"></highlight></codeline>
+<codeline lineno="191" refid="wifi__api_8h_1a9cd52eb5766f1fcd2fb9a6273668d322" refkind="member"><highlight class="normal"><ref refid="ls__err_8h_1aae19b3413a94f08b408300bef1b40d88" kindref="member">ls_err_t</ref><sp/><ref refid="wifi__api_8h_1a9cd52eb5766f1fcd2fb9a6273668d322" kindref="member">wifi_sta_scanlist_dump</ref>(<ref refid="structwifi__scan__result" kindref="compound">wifi_scan_result_t</ref><sp/>*results,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>tgt_num,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>*rel_num);</highlight></codeline>
+<codeline lineno="192"><highlight class="normal"></highlight></codeline>
+<codeline lineno="204" refid="wifi__api_8h_1a310cca24c8e1e4c713db8e2f3028a510" refkind="member"><highlight class="normal"><ref refid="ls__err_8h_1aae19b3413a94f08b408300bef1b40d88" kindref="member">ls_err_t</ref><sp/><ref refid="wifi__api_8h_1a310cca24c8e1e4c713db8e2f3028a510" kindref="member">wifi_get_ap_rssi</ref>(</highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>*rssi);</highlight></codeline>
+<codeline lineno="205"><highlight class="normal"></highlight></codeline>
+<codeline lineno="217" refid="wifi__api_8h_1a5fc25f1699225d6ca1317ff7fd67779f" refkind="member"><highlight class="normal"><ref refid="ls__err_8h_1aae19b3413a94f08b408300bef1b40d88" kindref="member">ls_err_t</ref><sp/><ref refid="wifi__api_8h_1a5fc25f1699225d6ca1317ff7fd67779f" kindref="member">wifi_sta_aid_get</ref>(uint16_t<sp/>*aid);</highlight></codeline>
+<codeline lineno="218"><highlight class="normal"></highlight></codeline>
+<codeline lineno="230" refid="wifi__api_8h_1a5e4ed3239cc8171cfde363e8981e34b5" refkind="member"><highlight class="normal"><ref refid="ls__err_8h_1aae19b3413a94f08b408300bef1b40d88" kindref="member">ls_err_t</ref><sp/><ref refid="wifi__api_8h_1a5e4ed3239cc8171cfde363e8981e34b5" kindref="member">wifi_get_channel</ref>(</highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>*<ref refid="lite__dac__proxy_8c_1a0802695ebb6d296b0321e87c5021a37f" kindref="member">channel</ref>);</highlight></codeline>
+<codeline lineno="231"><highlight class="normal"></highlight></codeline>
+<codeline lineno="243" refid="wifi__api_8h_1a75d6e97bae9d81f631c26aac0b68a30b" refkind="member"><highlight class="normal"><ref refid="ls__err_8h_1aae19b3413a94f08b408300bef1b40d88" kindref="member">ls_err_t</ref><sp/><ref refid="wifi__api_8h_1a75d6e97bae9d81f631c26aac0b68a30b" kindref="member">wifi_get_link_status</ref>(</highlight><highlight class="keyword">struct</highlight><highlight class="normal"><sp/><ref refid="structwifi__link__status" kindref="compound">wifi_link_status</ref><sp/>*link_status);</highlight></codeline>
+<codeline lineno="244"><highlight class="normal"></highlight></codeline>
+<codeline lineno="256" refid="wifi__api_8h_1ad2433c4b942af7dbd3f57d4b99b95e81" refkind="member"><highlight class="normal"><ref refid="ls__err_8h_1aae19b3413a94f08b408300bef1b40d88" kindref="member">ls_err_t</ref><sp/><ref refid="wifi__api_8h_1ad2433c4b942af7dbd3f57d4b99b95e81" kindref="member">wifi_ap_start</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/><ref refid="structwifi__ap__cfg__params" kindref="compound">wifi_ap_cfg_params_t</ref><sp/>*config);</highlight></codeline>
+<codeline lineno="257"><highlight class="normal"></highlight></codeline>
+<codeline lineno="269" refid="wifi__api_8h_1a3dab80627fa005713c6f73090d8e4188" refkind="member"><highlight class="normal"><ref refid="ls__err_8h_1aae19b3413a94f08b408300bef1b40d88" kindref="member">ls_err_t</ref><sp/><ref refid="wifi__api_8h_1a3dab80627fa005713c6f73090d8e4188" kindref="member">wifi_ap_stop</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="270"><highlight class="normal"></highlight></codeline>
+<codeline lineno="282" refid="wifi__api_8h_1aae14e22aaec19ee9ce05b76381464b1b" refkind="member"><highlight class="normal"><ref refid="ls__err_8h_1aae19b3413a94f08b408300bef1b40d88" kindref="member">ls_err_t</ref><sp/><ref refid="wifi__api_8h_1aae14e22aaec19ee9ce05b76381464b1b" kindref="member">wifi_ap_get_basic_info</ref>(<ref refid="structwifi__ap__info" kindref="compound">wifi_ap_info_t</ref><sp/>*ap_info);</highlight></codeline>
+<codeline lineno="283"><highlight class="normal"></highlight></codeline>
+<codeline lineno="296" refid="wifi__api_8h_1ae5ccf26052e4ea47f7d8a816d1780efc" refkind="member"><highlight class="normal"><ref refid="ls__err_8h_1aae19b3413a94f08b408300bef1b40d88" kindref="member">ls_err_t</ref><sp/><ref refid="wifi__api_8h_1ae5ccf26052e4ea47f7d8a816d1780efc" kindref="member">wifi_set_country_code</ref>(</highlight><highlight class="keywordtype">char</highlight><highlight class="normal"><sp/>*country_code);</highlight></codeline>
+<codeline lineno="297"><highlight class="normal"></highlight></codeline>
+<codeline lineno="309" refid="wifi__api_8h_1ac48ab3341e862e5544c1ca1a4ae98b72" refkind="member"><highlight class="normal"><ref refid="ls__err_8h_1aae19b3413a94f08b408300bef1b40d88" kindref="member">ls_err_t</ref><sp/><ref refid="wifi__api_8h_1ac48ab3341e862e5544c1ca1a4ae98b72" kindref="member">wifi_get_country_code</ref>(</highlight><highlight class="keywordtype">char</highlight><highlight class="normal"><sp/>*country_code);</highlight></codeline>
+<codeline lineno="310"><highlight class="normal"></highlight></codeline>
+<codeline lineno="322" refid="wifi__api_8h_1aa5cb864828a98a2477bb3928f8163b80" refkind="member"><highlight class="normal"><ref refid="ls__err_8h_1aae19b3413a94f08b408300bef1b40d88" kindref="member">ls_err_t</ref><sp/><ref refid="wifi__api_8h_1aa5cb864828a98a2477bb3928f8163b80" kindref="member">wifi_sta_ps_enter</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="323"><highlight class="normal"></highlight></codeline>
+<codeline lineno="335" refid="wifi__api_8h_1a8fc0468991703555854895a611464f9a" refkind="member"><highlight class="normal"><ref refid="ls__err_8h_1aae19b3413a94f08b408300bef1b40d88" kindref="member">ls_err_t</ref><sp/><ref refid="wifi__api_8h_1a8fc0468991703555854895a611464f9a" kindref="member">wifi_sta_ps_exit</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="336"><highlight class="normal"></highlight></codeline>
+<codeline lineno="337"><highlight class="normal"></highlight></codeline>
+<codeline lineno="349" refid="wifi__api_8h_1a70411ddf3769d63b1acd5b0a7485532f" refkind="member"><highlight class="normal"><ref refid="ls__err_8h_1aae19b3413a94f08b408300bef1b40d88" kindref="member">ls_err_t</ref><sp/><ref refid="wifi__api_8h_1a70411ddf3769d63b1acd5b0a7485532f" kindref="member">wifi_sta_set_listen_itv</ref>(uint8_t<sp/>listen_itv);</highlight></codeline>
+<codeline lineno="350"><highlight class="normal"></highlight></codeline>
+<codeline lineno="362" refid="wifi__api_8h_1a952e4e914dd62a7e1a259d9faaf25b70" refkind="member"><highlight class="normal"><ref refid="ls__err_8h_1aae19b3413a94f08b408300bef1b40d88" kindref="member">ls_err_t</ref><sp/><ref refid="wifi__api_8h_1a952e4e914dd62a7e1a259d9faaf25b70" kindref="member">wifi_sta_get_listen_itv</ref>(uint8_t<sp/>*listen_itv);</highlight></codeline>
+<codeline lineno="363"><highlight class="normal"></highlight></codeline>
+<codeline lineno="375" refid="wifi__api_8h_1a85454f3a2c42cedf63dc2d505ab92d51" refkind="member"><highlight class="normal"><ref refid="ls__err_8h_1aae19b3413a94f08b408300bef1b40d88" kindref="member">ls_err_t</ref><sp/><ref refid="wifi__api_8h_1a85454f3a2c42cedf63dc2d505ab92d51" kindref="member">wifi_sta_keepalive_time_set</ref>(uint8_t<sp/>time_seconds);</highlight></codeline>
+<codeline lineno="376"><highlight class="normal"></highlight></codeline>
+<codeline lineno="390" refid="wifi__api_8h_1a2147bcf66eefe7a3246755ac12b966e7" refkind="member"><highlight class="normal"><ref refid="ls__err_8h_1aae19b3413a94f08b408300bef1b40d88" kindref="member">ls_err_t</ref><sp/><ref refid="wifi__api_8h_1a2147bcf66eefe7a3246755ac12b966e7" kindref="member">wifi_sta_set_vendor_ie</ref>(</highlight><highlight class="keywordtype">char</highlight><highlight class="normal"><sp/>*ie,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>ie_len);</highlight></codeline>
+<codeline lineno="391"><highlight class="normal"></highlight></codeline>
+<codeline lineno="403" refid="wifi__api_8h_1af948adbbf3c4aa19710d61ed69761052" refkind="member"><highlight class="normal"><ref refid="ls__err_8h_1aae19b3413a94f08b408300bef1b40d88" kindref="member">ls_err_t</ref><sp/><ref refid="wifi__api_8h_1af948adbbf3c4aa19710d61ed69761052" kindref="member">wifi_sta_del_vendor_ie</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="404"><highlight class="normal"></highlight></codeline>
+<codeline lineno="419" refid="wifi__api_8h_1a069615703687044fbb8081f43bdfe9ae" refkind="member"><highlight class="normal"><ref refid="ls__err_8h_1aae19b3413a94f08b408300bef1b40d88" kindref="member">ls_err_t</ref><sp/><ref refid="wifi__api_8h_1a069615703687044fbb8081f43bdfe9ae" kindref="member">wifi_ap_set_vendor_ie</ref>(</highlight><highlight class="keywordtype">char</highlight><highlight class="normal"><sp/>*ie,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>ie_len);</highlight></codeline>
+<codeline lineno="420"><highlight class="normal"></highlight></codeline>
+<codeline lineno="432" refid="wifi__api_8h_1a6afde000f48291fa6912ce812c18d662" refkind="member"><highlight class="normal"><ref refid="ls__err_8h_1aae19b3413a94f08b408300bef1b40d88" kindref="member">ls_err_t</ref><sp/><ref refid="wifi__api_8h_1a6afde000f48291fa6912ce812c18d662" kindref="member">wifi_ap_del_vendor_ie</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="433"><highlight class="normal"></highlight></codeline>
+<codeline lineno="445" refid="wifi__api_8h_1a11b346fca71e777ff2783f2e655ae2e2" refkind="member"><highlight class="normal"><ref refid="ls__err_8h_1aae19b3413a94f08b408300bef1b40d88" kindref="member">ls_err_t</ref><sp/><ref refid="wifi__api_8h_1a11b346fca71e777ff2783f2e655ae2e2" kindref="member">wifi_ap_max_sta_num</ref>(uint8_t<sp/>max_sta_supported);</highlight></codeline>
+<codeline lineno="446"><highlight class="normal"></highlight></codeline>
+<codeline lineno="458" refid="wifi__api_8h_1aec28a24fc8990b937d164532e40d4859" refkind="member"><highlight class="normal"><ref refid="ls__err_8h_1aae19b3413a94f08b408300bef1b40d88" kindref="member">ls_err_t</ref><sp/><ref refid="wifi__api_8h_1aec28a24fc8990b937d164532e40d4859" kindref="member">wifi_ap_sta_delete</ref>(uint8_t<sp/>sta_idx);</highlight></codeline>
+<codeline lineno="459"><highlight class="normal"></highlight></codeline>
+<codeline lineno="471" refid="wifi__api_8h_1adf6ec9d0c9dff60f63fb2a702f6f28f1" refkind="member"><highlight class="normal"><ref refid="ls__err_8h_1aae19b3413a94f08b408300bef1b40d88" kindref="member">ls_err_t</ref><sp/><ref refid="wifi__api_8h_1adf6ec9d0c9dff60f63fb2a702f6f28f1" kindref="member">wifi_get_sta_state</ref>(</highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>*link_status);</highlight></codeline>
+<codeline lineno="472"><highlight class="normal"></highlight></codeline>
+<codeline lineno="483" refid="wifi__api_8h_1ad55a7db6445cdea0ba87ea7ea5c87699" refkind="member"><highlight class="normal"><ref refid="ls__err_8h_1aae19b3413a94f08b408300bef1b40d88" kindref="member">ls_err_t</ref><sp/><ref refid="wifi__api_8h_1ad55a7db6445cdea0ba87ea7ea5c87699" kindref="member">wifi_get_ap_state</ref>(</highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>*ap_state);</highlight></codeline>
+<codeline lineno="484"><highlight class="normal"></highlight></codeline>
+<codeline lineno="498" refid="wifi__api_8h_1a9fe293a500bb1d8e7cfc8ac90fddd6b5" refkind="member"><highlight class="normal"><ref refid="ls__err_8h_1aae19b3413a94f08b408300bef1b40d88" kindref="member">ls_err_t</ref><sp/><ref refid="wifi__api_8h_1a9fe293a500bb1d8e7cfc8ac90fddd6b5" kindref="member">wifi_ap_get_sta_info</ref>(<ref refid="structwifi__sta__basic__info" kindref="compound">wifi_sta_basic_info_t</ref><sp/>*sta_info,<sp/>uint8_t<sp/>sta_idx);</highlight></codeline>
+<codeline lineno="499"><highlight class="normal"></highlight></codeline>
+<codeline lineno="514" refid="wifi__api_8h_1af5f5ec077ebf49c0a2aaedc9de9b1008" refkind="member"><highlight class="normal"><ref refid="ls__err_8h_1aae19b3413a94f08b408300bef1b40d88" kindref="member">ls_err_t</ref><sp/><ref refid="wifi__api_8h_1af5f5ec077ebf49c0a2aaedc9de9b1008" kindref="member">wifi_mac_set</ref>(uint8_t<sp/>mac[6]);</highlight></codeline>
+<codeline lineno="515"><highlight class="normal"></highlight></codeline>
+<codeline lineno="527" refid="wifi__api_8h_1aae1850e8896ef2d206e2db4604032ca7" refkind="member"><highlight class="normal"><ref refid="ls__err_8h_1aae19b3413a94f08b408300bef1b40d88" kindref="member">ls_err_t</ref><sp/><ref refid="wifi__api_8h_1aae1850e8896ef2d206e2db4604032ca7" kindref="member">wifi_get_sta_mac</ref>(uint8_t<sp/>mac[6]);</highlight></codeline>
+<codeline lineno="528"><highlight class="normal"></highlight></codeline>
+<codeline lineno="540" refid="wifi__api_8h_1a9d936351b0cbd35dcbb656328a3675e0" refkind="member"><highlight class="normal"><ref refid="ls__err_8h_1aae19b3413a94f08b408300bef1b40d88" kindref="member">ls_err_t</ref><sp/><ref refid="wifi__api_8h_1a9d936351b0cbd35dcbb656328a3675e0" kindref="member">wifi_get_ap_mac</ref>(uint8_t<sp/>mac[6]);</highlight></codeline>
+<codeline lineno="541"><highlight class="normal"></highlight></codeline>
+<codeline lineno="553" refid="wifi__api_8h_1a2d08b0d770094a5f92d2b318918ee8b0" refkind="member"><highlight class="normal"><ref refid="ls__err_8h_1aae19b3413a94f08b408300bef1b40d88" kindref="member">ls_err_t</ref><sp/><ref refid="wifi__api_8h_1a2d08b0d770094a5f92d2b318918ee8b0" kindref="member">wifi_sniffer_enable</ref>(<ref refid="structsniffer__para" kindref="compound">wifi_sniffer_para_t</ref><sp/>*sniffer_item);</highlight></codeline>
+<codeline lineno="554"><highlight class="normal"></highlight></codeline>
+<codeline lineno="567" refid="wifi__api_8h_1a236d23a9a3fef03abbe27302e77b1365" refkind="member"><highlight class="normal"><ref refid="ls__err_8h_1aae19b3413a94f08b408300bef1b40d88" kindref="member">ls_err_t</ref><sp/><ref refid="wifi__api_8h_1a236d23a9a3fef03abbe27302e77b1365" kindref="member">wifi_sniffer_set_chan</ref>(uint8_t<sp/>chan_num,<sp/></highlight><highlight class="keyword">enum</highlight><highlight class="normal"><sp/><ref refid="ls__wifi__type_8h_1aaa99c0c5935bb8b98bff5081487c21a5" kindref="member">wifi_band</ref><sp/>band);</highlight></codeline>
+<codeline lineno="568"><highlight class="normal"></highlight></codeline>
+<codeline lineno="580" refid="wifi__api_8h_1add73e55ea96a7fa2d4cd35f69774d156" refkind="member"><highlight class="normal"><ref refid="ls__err_8h_1aae19b3413a94f08b408300bef1b40d88" kindref="member">ls_err_t</ref><sp/><ref refid="wifi__api_8h_1add73e55ea96a7fa2d4cd35f69774d156" kindref="member">wifi_sniffer_disable</ref>(<ref refid="structsniffer__para" kindref="compound">wifi_sniffer_para_t</ref><sp/>*sniffer_item);</highlight></codeline>
+<codeline lineno="581"><highlight class="normal"></highlight></codeline>
+<codeline lineno="600" refid="wifi__api_8h_1aae355669bb22180e73d81b0b41760b3c" refkind="member"><highlight class="normal"><ref refid="ls__err_8h_1aae19b3413a94f08b408300bef1b40d88" kindref="member">ls_err_t</ref><sp/><ref refid="wifi__api_8h_1aae355669bb22180e73d81b0b41760b3c" kindref="member">wifi_rate_config</ref>(<ref refid="ls__wifi__type_8h_1af4e2c9d5e1c2c3c997f1f9b747f1bd0d" kindref="member">wifi_phy_rate_e</ref><sp/><ref refid="lite__dac__proxy_8c_1a82e0b1311e54c51fa587134c4f9bad50" kindref="member">rate</ref>);</highlight></codeline>
+<codeline lineno="601"><highlight class="normal"></highlight></codeline>
+<codeline lineno="622" refid="wifi__api_8h_1af31afefab1ea2f48a099cb30c593c693" refkind="member"><highlight class="normal"><ref refid="ls__err_8h_1aae19b3413a94f08b408300bef1b40d88" kindref="member">ls_err_t</ref><sp/><ref refid="wifi__api_8h_1af31afefab1ea2f48a099cb30c593c693" kindref="member">wifi_set_max_tx_pwr</ref>(</highlight><highlight class="keyword">struct</highlight><highlight class="normal"><sp/><ref refid="structpwr__table" kindref="compound">pwr_table</ref><sp/>*pwr,<sp/>int8_t<sp/>chan_type);</highlight></codeline>
+<codeline lineno="623"><highlight class="normal"></highlight></codeline>
+<codeline lineno="624"><highlight class="normal"></highlight></codeline>
+<codeline lineno="637" refid="wifi__api_8h_1a1f368e5592334adeda7c19ec1c180e80" refkind="member"><highlight class="normal"><ref refid="ls__err_8h_1aae19b3413a94f08b408300bef1b40d88" kindref="member">ls_err_t</ref><sp/><ref refid="wifi__api_8h_1a1f368e5592334adeda7c19ec1c180e80" kindref="member">wifi_get_max_tx_pwr</ref>(</highlight><highlight class="keyword">struct</highlight><highlight class="normal"><sp/><ref refid="structpwr__table" kindref="compound">pwr_table</ref><sp/>*pwr,<sp/>int8_t<sp/>chan_type);</highlight></codeline>
+<codeline lineno="638"><highlight class="normal"></highlight></codeline>
+<codeline lineno="639"><highlight class="normal"></highlight></codeline>
+<codeline lineno="654" refid="wifi__api_8h_1aedee4ea71c5c2abfbb57f15585d0c5fc" refkind="member"><highlight class="normal"><ref refid="ls__err_8h_1aae19b3413a94f08b408300bef1b40d88" kindref="member">ls_err_t</ref><sp/><ref refid="wifi__api_8h_1aedee4ea71c5c2abfbb57f15585d0c5fc" kindref="member">wifi_send_80211_frame</ref>(<ref refid="structwifi__80211__tx__info" kindref="compound">wifi_80211_tx_info_t</ref><sp/>*<ref refid="structtx__info" kindref="compound">tx_info</ref>);</highlight></codeline>
+<codeline lineno="655"><highlight class="normal"></highlight></codeline>
+<codeline lineno="672" refid="wifi__api_8h_1a559043b31c78572b88a086f09ede3dd6" refkind="member"><highlight class="normal"><ref refid="ls__err_8h_1aae19b3413a94f08b408300bef1b40d88" kindref="member">ls_err_t</ref><sp/><ref refid="wifi__api_8h_1a559043b31c78572b88a086f09ede3dd6" kindref="member">wifi_twt_setup</ref>(uint8_t<sp/>setup_type,<sp/>uint16_t<sp/>mantissa,<sp/>uint8_t<sp/>min_twt);</highlight></codeline>
+<codeline lineno="684" refid="wifi__api_8h_1a760b3156c4ca1fdc4a1f592f0f0328f1" refkind="member"><highlight class="normal"><ref refid="ls__err_8h_1aae19b3413a94f08b408300bef1b40d88" kindref="member">ls_err_t</ref><sp/><ref refid="wifi__api_8h_1a760b3156c4ca1fdc4a1f592f0f0328f1" kindref="member">wifi_twt_teardown</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="685"><highlight class="normal"></highlight></codeline>
+<codeline lineno="704" refid="wifi__api_8h_1a1f5707bd954dccf597e34b895db5a459" refkind="member"><highlight class="normal"><ref refid="ls__err_8h_1aae19b3413a94f08b408300bef1b40d88" kindref="member">ls_err_t</ref><sp/><ref refid="wifi__api_8h_1a1f5707bd954dccf597e34b895db5a459" kindref="member">wifi_dbg_level_set</ref>(uint16_t<sp/>fw_filter_module,<sp/>uint8_t<sp/>fw_filter_severity,<sp/>uint8_t<sp/>wpa_dbg_level);</highlight></codeline>
+<codeline lineno="705"><highlight class="normal"></highlight></codeline>
+<codeline lineno="715" refid="wifi__api_8h_1a9bb12a8575f488fc4caaac79b1b351df" refkind="member"><highlight class="normal"><ref refid="ls__err_8h_1aae19b3413a94f08b408300bef1b40d88" kindref="member">ls_err_t</ref><sp/><ref refid="wifi__api_8h_1a9bb12a8575f488fc4caaac79b1b351df" kindref="member">wifi_event_clear</ref>(<ref refid="ls__wifi__type_8h_1ab0a04eab30a67a89fec56d304e8e2a75" kindref="member">wifi_event_id_e</ref><sp/></highlight><highlight class="keywordtype">id</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="716"><highlight class="normal"></highlight></codeline>
+<codeline lineno="727" refid="wifi__api_8h_1a3541639ded9b937a0d9d51cc64a798b9" refkind="member"><highlight class="normal"><ref refid="ls__err_8h_1aae19b3413a94f08b408300bef1b40d88" kindref="member">ls_err_t</ref><sp/><ref refid="wifi__api_8h_1a3541639ded9b937a0d9d51cc64a798b9" kindref="member">wifi_event_wait</ref>(<ref refid="ls__wifi__type_8h_1ab0a04eab30a67a89fec56d304e8e2a75" kindref="member">wifi_event_id_e</ref><sp/></highlight><highlight class="keywordtype">id</highlight><highlight class="normal">,<sp/>uint32_t<sp/>timeout_ms);</highlight></codeline>
+<codeline lineno="728"><highlight class="normal"></highlight></codeline>
+<codeline lineno="741" refid="wifi__api_8h_1a6f563fc28205d7615ad10d32f8c21f5c" refkind="member"><highlight class="normal"><ref refid="ls__err_8h_1aae19b3413a94f08b408300bef1b40d88" kindref="member">ls_err_t</ref><sp/><ref refid="wifi__api_8h_1a6f563fc28205d7615ad10d32f8c21f5c" kindref="member">wifi_ls_mac_version</ref>(uint8_t<sp/>*ver,<sp/>uint32_t<sp/><ref refid="client_2disk__mem_8h_1ab2c6b258f02add8fdf4cfc7c371dd772" kindref="member">size</ref>);</highlight></codeline>
+<codeline lineno="742"><highlight class="normal"></highlight></codeline>
+<codeline lineno="754" refid="wifi__api_8h_1a3a67c71ba143c19adb48e43011243791" refkind="member"><highlight class="normal"><ref refid="ls__err_8h_1aae19b3413a94f08b408300bef1b40d88" kindref="member">ls_err_t</ref><sp/><ref refid="wifi__api_8h_1a3a67c71ba143c19adb48e43011243791" kindref="member">wifi_on</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="755"><highlight class="normal"></highlight></codeline>
+<codeline lineno="767" refid="wifi__api_8h_1a96225f22190d405344f3ee4b487144f2" refkind="member"><highlight class="normal"><ref refid="ls__err_8h_1aae19b3413a94f08b408300bef1b40d88" kindref="member">ls_err_t</ref><sp/><ref refid="wifi__api_8h_1a96225f22190d405344f3ee4b487144f2" kindref="member">wifi_off</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="768"><highlight class="normal"></highlight></codeline>
+<codeline lineno="780" refid="wifi__api_8h_1a956e775c405f66ed58a39fea447bc8c5" refkind="member"><highlight class="normal"><ref refid="ls__err_8h_1aae19b3413a94f08b408300bef1b40d88" kindref="member">ls_err_t</ref><sp/><ref refid="wifi__api_8h_1a956e775c405f66ed58a39fea447bc8c5" kindref="member">wifi_free_rx_buff</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="781"><highlight class="normal"></highlight></codeline>
+<codeline lineno="793" refid="wifi__api_8h_1a946c0643a266b37b222b34d79496a24b" refkind="member"><highlight class="normal"><ref refid="ls__err_8h_1aae19b3413a94f08b408300bef1b40d88" kindref="member">ls_err_t</ref><sp/><ref refid="wifi__api_8h_1a946c0643a266b37b222b34d79496a24b" kindref="member">wifi_reinit_rx_buff</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="794"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight></codeline>
+    </programlisting>
+    <location file="arcs-base/hal/chip/arcs/include/wifi/wifi_api.h"/>
+  </compounddef>
+</doxygen>

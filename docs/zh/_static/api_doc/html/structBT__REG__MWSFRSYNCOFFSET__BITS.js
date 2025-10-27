@@ -1,0 +1,5 @@
+var structBT__REG__MWSFRSYNCOFFSET__BITS =
+[
+    [ "MWSFRSYNCASSERTDLY", "structBT__REG__MWSFRSYNCOFFSET__BITS.html#a913ac99bf8a27e92c72d4362eaf64cb4", null ],
+    [ "RESV_15_31", "structBT__REG__MWSFRSYNCOFFSET__BITS.html#ab4f08fe8917b686f0e8c626264d03f47", null ]
+];

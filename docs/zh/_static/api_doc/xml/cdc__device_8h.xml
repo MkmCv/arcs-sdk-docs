@@ -1,0 +1,605 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="cdc__device_8h" kind="file" language="C++">
+    <compoundname>cdc_device.h</compoundname>
+    <includes refid="tusb__common_8h" local="yes">common/tusb_common.h</includes>
+    <includes refid="usbd_8h" local="yes">device/usbd.h</includes>
+    <includes refid="cdc_8h" local="yes">cdc.h</includes>
+    <incdepgraph>
+      <node id="17">
+        <label>cdc.h</label>
+        <link refid="cdc_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+      <node id="1">
+        <label>arcs-base/hal/chip/arcs/driver/usb_subsys/class/cdc/cdc_device.h</label>
+        <link refid="cdc__device_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="16" relation="include">
+        </childnode>
+        <childnode refid="17" relation="include">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>common/tusb_common.h</label>
+        <link refid="tusb__common_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+        <childnode refid="10" relation="include">
+        </childnode>
+        <childnode refid="11" relation="include">
+        </childnode>
+        <childnode refid="12" relation="include">
+        </childnode>
+        <childnode refid="13" relation="include">
+        </childnode>
+        <childnode refid="14" relation="include">
+        </childnode>
+      </node>
+      <node id="10">
+        <label>tusb_compiler.h</label>
+        <link refid="tusb__compiler_8h"/>
+      </node>
+      <node id="12">
+        <label>tusb_error.h</label>
+        <link refid="tusb__error_8h"/>
+        <childnode refid="8" relation="include">
+        </childnode>
+      </node>
+      <node id="13">
+        <label>tusb_types.h</label>
+        <link refid="tusb__types_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="10" relation="include">
+        </childnode>
+      </node>
+      <node id="11">
+        <label>tusb_verify.h</label>
+        <link refid="tusb__verify_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+        <childnode refid="10" relation="include">
+        </childnode>
+      </node>
+      <node id="16">
+        <label>device/usbd.h</label>
+        <link refid="usbd_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+      <node id="9">
+        <label>tusb_config.h</label>
+        <link refid="tusb__config_8h"/>
+      </node>
+      <node id="8">
+        <label>tusb_option.h</label>
+        <link refid="tusb__option_8h"/>
+        <childnode refid="9" relation="include">
+        </childnode>
+      </node>
+      <node id="14">
+        <label>log_print.h</label>
+        <link refid="log__print_8h"/>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="15" relation="include">
+        </childnode>
+      </node>
+      <node id="15">
+        <label>stdarg.h</label>
+      </node>
+      <node id="3">
+        <label>stdbool.h</label>
+      </node>
+      <node id="5">
+        <label>stddef.h</label>
+      </node>
+      <node id="4">
+        <label>stdint.h</label>
+      </node>
+      <node id="7">
+        <label>stdio.h</label>
+      </node>
+      <node id="6">
+        <label>string.h</label>
+      </node>
+    </incdepgraph>
+    <sectiondef kind="define">
+      <memberdef kind="define" id="cdc__device_8h_1a9484fcfe46fd923c94d7fdd93af1179b" prot="public" static="no">
+        <name>CFG_TUD_CDC_EP_BUFSIZE</name>
+        <initializer>(<ref refid="group__group__configuration_1ga5ea4a006d595e981780a35a1e4ef140c" kindref="member">TUD_OPT_HIGH_SPEED</ref> ? 512 : 64)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/class/cdc/cdc_device.h" line="43" column="11" bodyfile="arcs-base/hal/chip/arcs/driver/usb_subsys/class/cdc/cdc_device.h" bodystart="43" bodyend="-1"/>
+      </memberdef>
+      <member refid="group__CDC__Serial__Device_1gaeaba3296a8fbd78f72d95cb3b9b794af" kind="define"><name>CDC_OP_STATUS_SUCCESS</name></member>
+      <member refid="group__CDC__Serial__Device_1gaa4224505e4368647408e5a1c99fdae1f" kind="define"><name>CDC_OP_STATUS_FAILED</name></member>
+      <member refid="group__CDC__Serial__Device_1ga1c036f5012b85d685970c1768eeeaf2f" kind="define"><name>CDC_OP_STATUS_ABORTED</name></member>
+    </sectiondef>
+    <sectiondef kind="func">
+      <member refid="group__CDC__Serial__Device_1gaa3f01d42cabe29ca298fdbbf537f6480" kind="function"><name>tud_cdc_n_connected</name></member>
+      <member refid="group__CDC__Serial__Device_1ga73446d498a2352563d0837ff62ca30ee" kind="function"><name>tud_cdc_n_get_line_state</name></member>
+      <member refid="group__CDC__Serial__Device_1ga6e544e512bcd4b247a943041d7b7c00b" kind="function"><name>tud_cdc_n_get_line_coding</name></member>
+      <member refid="group__CDC__Serial__Device_1ga50ebb7833da5241510b90444c25f6a94" kind="function"><name>tud_cdc_n_set_wanted_char</name></member>
+      <member refid="group__CDC__Serial__Device_1gabdfd05b55c96765eab0e64be6ccb8ba3" kind="function"><name>tud_cdc_n_read_immed</name></member>
+      <member refid="group__CDC__Serial__Device_1gaf4702f2434f074d801be4a6cf98db12d" kind="function"><name>tud_cdc_n_write_immed</name></member>
+      <member refid="group__CDC__Serial__Device_1gaf1e31b43b7c4e634fba38c9a16da58ee" kind="function"><name>tud_cdc_connected</name></member>
+      <member refid="group__CDC__Serial__Device_1ga1c84fc927f09dd98b43ee27766416289" kind="function"><name>tud_cdc_get_line_state</name></member>
+      <member refid="group__CDC__Serial__Device_1ga29ae65b844369acf1aa03eb7d5af79c3" kind="function"><name>tud_cdc_get_line_coding</name></member>
+      <member refid="group__CDC__Serial__Device_1gaccbf81b72e5836f4631330ec0d509487" kind="function"><name>tud_cdc_set_wanted_char</name></member>
+      <member refid="group__CDC__Serial__Device_1gab97ee46a9cb14c5100114112aee3af8d" kind="function"><name>tud_cdc_read_immed</name></member>
+      <member refid="group__CDC__Serial__Device_1gafabba35b78e8a017e0ac038d43d47913" kind="function"><name>tud_cdc_write_immed</name></member>
+      <member refid="group__CDC__Serial__Device_1ga57657c3d68869f8e903f8f1143898b1f" kind="function"><name>tud_cdc_rx_cb</name></member>
+      <member refid="group__CDC__Serial__Device_1gadf1d893ff0b83be89a6f073a7ac0d623" kind="function"><name>tud_cdc_rx_wanted_cb</name></member>
+      <member refid="group__CDC__Serial__Device_1ga6bed46c0fe94119b01c9a92453316cbf" kind="function"><name>tud_cdc_tx_complete_cb</name></member>
+      <member refid="group__CDC__Serial__Device_1gab7b995b92d92bbb627e286d81da4ceea" kind="function"><name>tud_cdc_line_state_cb</name></member>
+      <member refid="group__CDC__Serial__Device_1gadcb9d9c9140560c62d498156da1e52f4" kind="function"><name>tud_cdc_line_coding_cb</name></member>
+      <member refid="group__CDC__Serial__Device_1ga46f56a1b30adcc9fec602e4b7a258b25" kind="function"><name>tud_cdc_send_break_cb</name></member>
+      <member refid="group__CDC__Serial__Device_1ga82502b82c5c4dd47cef48037f28753ae" kind="function"><name>tud_cdc_read_done_cb</name></member>
+      <member refid="group__CDC__Serial__Device_1gad43725b1ac9ccaf353498ca1836e8170" kind="function"><name>tud_cdc_write_done_cb</name></member>
+      <memberdef kind="function" id="cdc__device_8h_1a6f0120f84ea5e8dc536b173b7b859e2c" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void cdcd_init</definition>
+        <argsstring>(void)</argsstring>
+        <name>cdcd_init</name>
+        <param>
+          <type>void</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/class/cdc/cdc_device.h" line="319" column="10" declfile="arcs-base/hal/chip/arcs/driver/usb_subsys/class/cdc/cdc_device.h" declline="319" declcolumn="10"/>
+      </memberdef>
+      <memberdef kind="function" id="cdc__device_8h_1a5205506dcd48ae5e820e724c5bb171b7" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void cdcd_reset</definition>
+        <argsstring>(uint8_t rhport)</argsstring>
+        <name>cdcd_reset</name>
+        <param>
+          <type>uint8_t</type>
+          <declname>rhport</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/class/cdc/cdc_device.h" line="320" column="10" declfile="arcs-base/hal/chip/arcs/driver/usb_subsys/class/cdc/cdc_device.h" declline="320" declcolumn="10"/>
+      </memberdef>
+      <memberdef kind="function" id="cdc__device_8h_1a21eb9e0af7f0faf4f6aed7678830bc88" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>uint16_t</type>
+        <definition>uint16_t cdcd_open</definition>
+        <argsstring>(uint8_t rhport, tusb_desc_interface_t const *itf_desc, uint16_t max_len)</argsstring>
+        <name>cdcd_open</name>
+        <param>
+          <type>uint8_t</type>
+          <declname>rhport</declname>
+        </param>
+        <param>
+          <type><ref refid="group__USBDef__Type_1gac4415f9c56f80b658137e35c14b58096" kindref="member">tusb_desc_interface_t</ref> const *</type>
+          <declname>itf_desc</declname>
+        </param>
+        <param>
+          <type>uint16_t</type>
+          <declname>max_len</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/class/cdc/cdc_device.h" line="321" column="10" declfile="arcs-base/hal/chip/arcs/driver/usb_subsys/class/cdc/cdc_device.h" declline="321" declcolumn="10"/>
+      </memberdef>
+      <memberdef kind="function" id="cdc__device_8h_1a89fc99d2107ec64712fe630691e89281" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool cdcd_control_xfer_cb</definition>
+        <argsstring>(uint8_t rhport, uint8_t stage, tusb_control_request_t const *request)</argsstring>
+        <name>cdcd_control_xfer_cb</name>
+        <param>
+          <type>uint8_t</type>
+          <declname>rhport</declname>
+        </param>
+        <param>
+          <type>uint8_t</type>
+          <declname>stage</declname>
+        </param>
+        <param>
+          <type><ref refid="group__USBDef__Type_1ga2b3bee81c54dd32ba52362b2634f72f4" kindref="member">tusb_control_request_t</ref> const *</type>
+          <declname>request</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/class/cdc/cdc_device.h" line="322" column="10" declfile="arcs-base/hal/chip/arcs/driver/usb_subsys/class/cdc/cdc_device.h" declline="322" declcolumn="10"/>
+      </memberdef>
+      <memberdef kind="function" id="cdc__device_8h_1ab0de4758188ef0bdfaf1c11d5be091a7" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool cdcd_xfer_cb</definition>
+        <argsstring>(uint8_t rhport, uint8_t ep_addr, xfer_result_t result, uint32_t xferred_bytes)</argsstring>
+        <name>cdcd_xfer_cb</name>
+        <param>
+          <type>uint8_t</type>
+          <declname>rhport</declname>
+        </param>
+        <param>
+          <type>uint8_t</type>
+          <declname>ep_addr</declname>
+        </param>
+        <param>
+          <type><ref refid="group__USBDef__Type_1ga6a3b3a4d6801fd9b02feb0510c84e5f9" kindref="member">xfer_result_t</ref></type>
+          <declname>result</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>xferred_bytes</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/class/cdc/cdc_device.h" line="323" column="10" declfile="arcs-base/hal/chip/arcs/driver/usb_subsys/class/cdc/cdc_device.h" declline="323" declcolumn="10"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="comment">/*<sp/></highlight></codeline>
+<codeline lineno="2"><highlight class="comment"><sp/>*<sp/>The<sp/>MIT<sp/>License<sp/>(MIT)</highlight></codeline>
+<codeline lineno="3"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="4"><highlight class="comment"><sp/>*<sp/>Copyright<sp/>(c)<sp/>2019<sp/>Ha<sp/>Thach<sp/>(tinyusb.org)</highlight></codeline>
+<codeline lineno="5"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="6"><highlight class="comment"><sp/>*<sp/>Permission<sp/>is<sp/>hereby<sp/>granted,<sp/>free<sp/>of<sp/>charge,<sp/>to<sp/>any<sp/>person<sp/>obtaining<sp/>a<sp/>copy</highlight></codeline>
+<codeline lineno="7"><highlight class="comment"><sp/>*<sp/>of<sp/>this<sp/>software<sp/>and<sp/>associated<sp/>documentation<sp/>files<sp/>(the<sp/>&quot;Software&quot;),<sp/>to<sp/>deal</highlight></codeline>
+<codeline lineno="8"><highlight class="comment"><sp/>*<sp/>in<sp/>the<sp/>Software<sp/>without<sp/>restriction,<sp/>including<sp/>without<sp/>limitation<sp/>the<sp/>rights</highlight></codeline>
+<codeline lineno="9"><highlight class="comment"><sp/>*<sp/>to<sp/>use,<sp/>copy,<sp/>modify,<sp/>merge,<sp/>publish,<sp/>distribute,<sp/>sublicense,<sp/>and/or<sp/>sell</highlight></codeline>
+<codeline lineno="10"><highlight class="comment"><sp/>*<sp/>copies<sp/>of<sp/>the<sp/>Software,<sp/>and<sp/>to<sp/>permit<sp/>persons<sp/>to<sp/>whom<sp/>the<sp/>Software<sp/>is</highlight></codeline>
+<codeline lineno="11"><highlight class="comment"><sp/>*<sp/>furnished<sp/>to<sp/>do<sp/>so,<sp/>subject<sp/>to<sp/>the<sp/>following<sp/>conditions:</highlight></codeline>
+<codeline lineno="12"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="13"><highlight class="comment"><sp/>*<sp/>The<sp/>above<sp/>copyright<sp/>notice<sp/>and<sp/>this<sp/>permission<sp/>notice<sp/>shall<sp/>be<sp/>included<sp/>in</highlight></codeline>
+<codeline lineno="14"><highlight class="comment"><sp/>*<sp/>all<sp/>copies<sp/>or<sp/>substantial<sp/>portions<sp/>of<sp/>the<sp/>Software.</highlight></codeline>
+<codeline lineno="15"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="16"><highlight class="comment"><sp/>*<sp/>THE<sp/>SOFTWARE<sp/>IS<sp/>PROVIDED<sp/>&quot;AS<sp/>IS&quot;,<sp/>WITHOUT<sp/>WARRANTY<sp/>OF<sp/>ANY<sp/>KIND,<sp/>EXPRESS<sp/>OR</highlight></codeline>
+<codeline lineno="17"><highlight class="comment"><sp/>*<sp/>IMPLIED,<sp/>INCLUDING<sp/>BUT<sp/>NOT<sp/>LIMITED<sp/>TO<sp/>THE<sp/>WARRANTIES<sp/>OF<sp/>MERCHANTABILITY,</highlight></codeline>
+<codeline lineno="18"><highlight class="comment"><sp/>*<sp/>FITNESS<sp/>FOR<sp/>A<sp/>PARTICULAR<sp/>PURPOSE<sp/>AND<sp/>NONINFRINGEMENT.<sp/>IN<sp/>NO<sp/>EVENT<sp/>SHALL<sp/>THE</highlight></codeline>
+<codeline lineno="19"><highlight class="comment"><sp/>*<sp/>AUTHORS<sp/>OR<sp/>COPYRIGHT<sp/>HOLDERS<sp/>BE<sp/>LIABLE<sp/>FOR<sp/>ANY<sp/>CLAIM,<sp/>DAMAGES<sp/>OR<sp/>OTHER</highlight></codeline>
+<codeline lineno="20"><highlight class="comment"><sp/>*<sp/>LIABILITY,<sp/>WHETHER<sp/>IN<sp/>AN<sp/>ACTION<sp/>OF<sp/>CONTRACT,<sp/>TORT<sp/>OR<sp/>OTHERWISE,<sp/>ARISING<sp/>FROM,</highlight></codeline>
+<codeline lineno="21"><highlight class="comment"><sp/>*<sp/>OUT<sp/>OF<sp/>OR<sp/>IN<sp/>CONNECTION<sp/>WITH<sp/>THE<sp/>SOFTWARE<sp/>OR<sp/>THE<sp/>USE<sp/>OR<sp/>OTHER<sp/>DEALINGS<sp/>IN</highlight></codeline>
+<codeline lineno="22"><highlight class="comment"><sp/>*<sp/>THE<sp/>SOFTWARE.</highlight></codeline>
+<codeline lineno="23"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="24"><highlight class="comment"><sp/>*<sp/>This<sp/>file<sp/>is<sp/>part<sp/>of<sp/>the<sp/>TinyUSB<sp/>stack.</highlight></codeline>
+<codeline lineno="25"><highlight class="comment"><sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="26"><highlight class="normal"></highlight></codeline>
+<codeline lineno="27"><highlight class="normal"></highlight><highlight class="preprocessor">#ifndef<sp/>_TUSB_CDC_DEVICE_H_</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="28"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>_TUSB_CDC_DEVICE_H_</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="29"><highlight class="normal"></highlight></codeline>
+<codeline lineno="30"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="tusb__common_8h" kindref="compound">common/tusb_common.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="31"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="usbd_8h" kindref="compound">device/usbd.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="32"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="cdc_8h" kindref="compound">cdc.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="33"><highlight class="normal"></highlight></codeline>
+<codeline lineno="34"><highlight class="normal"></highlight><highlight class="comment">//--------------------------------------------------------------------+</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="35"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Class<sp/>Driver<sp/>Configuration</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="36"><highlight class="normal"></highlight><highlight class="comment">//--------------------------------------------------------------------+</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="37"><highlight class="normal"></highlight><highlight class="preprocessor">#if<sp/>!defined(CFG_TUD_CDC_EP_BUFSIZE)<sp/>&amp;&amp;<sp/>defined(CFG_TUD_CDC_EPSIZE)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="38"><highlight class="normal"></highlight><highlight class="preprocessor"><sp/><sp/>#warning<sp/>CFG_TUD_CDC_EPSIZE<sp/>is<sp/>renamed<sp/>to<sp/>CFG_TUD_CDC_EP_BUFSIZE,<sp/>please<sp/>update<sp/>to<sp/>use<sp/>the<sp/>new<sp/>name</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="39"><highlight class="normal"></highlight><highlight class="preprocessor"><sp/><sp/>#define<sp/>CFG_TUD_CDC_EP_BUFSIZE<sp/><sp/><sp/><sp/>CFG_TUD_CDC_EPSIZE</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="40"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="41"><highlight class="normal"></highlight></codeline>
+<codeline lineno="42"><highlight class="normal"></highlight><highlight class="preprocessor">#ifndef<sp/>CFG_TUD_CDC_EP_BUFSIZE</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="43" refid="cdc__device_8h_1a9484fcfe46fd923c94d7fdd93af1179b" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor"><sp/><sp/>#define<sp/>CFG_TUD_CDC_EP_BUFSIZE<sp/><sp/><sp/><sp/>(TUD_OPT_HIGH_SPEED<sp/>?<sp/>512<sp/>:<sp/>64)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="44"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="45"><highlight class="normal"></highlight></codeline>
+<codeline lineno="46"><highlight class="normal"></highlight><highlight class="preprocessor">#ifdef<sp/>__cplusplus</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="47"><highlight class="normal"><sp/></highlight><highlight class="keyword">extern</highlight><highlight class="normal"><sp/></highlight><highlight class="stringliteral">&quot;C&quot;</highlight><highlight class="normal"><sp/>{</highlight></codeline>
+<codeline lineno="48"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="49"><highlight class="normal"></highlight></codeline>
+<codeline lineno="55"><highlight class="normal"></highlight><highlight class="comment">//--------------------------------------------------------------------+</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="56"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Application<sp/>API<sp/>(Multiple<sp/>Ports)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="57"><highlight class="normal"></highlight><highlight class="comment">//<sp/>CFG_TUD_CDC<sp/>&gt;<sp/>1</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="58"><highlight class="normal"></highlight><highlight class="comment">//--------------------------------------------------------------------+</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="59"><highlight class="normal"></highlight></codeline>
+<codeline lineno="60"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Check<sp/>if<sp/>terminal<sp/>is<sp/>connected<sp/>to<sp/>this<sp/>port</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="61" refid="group__CDC__Serial__Device_1gaa3f01d42cabe29ca298fdbbf537f6480" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><ref refid="group__CDC__Serial__Device_1gaa3f01d42cabe29ca298fdbbf537f6480" kindref="member">tud_cdc_n_connected</ref><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(uint8_t<sp/>itf);</highlight></codeline>
+<codeline lineno="62"><highlight class="normal"></highlight></codeline>
+<codeline lineno="63"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Get<sp/>current<sp/>line<sp/>state.<sp/>Bit<sp/>0:<sp/><sp/>DTR<sp/>(Data<sp/>Terminal<sp/>Ready),<sp/>Bit<sp/>1:<sp/>RTS<sp/>(Request<sp/>to<sp/>Send)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="64" refid="group__CDC__Serial__Device_1ga73446d498a2352563d0837ff62ca30ee" refkind="member"><highlight class="normal">uint8_t<sp/><sp/><ref refid="group__CDC__Serial__Device_1ga73446d498a2352563d0837ff62ca30ee" kindref="member">tud_cdc_n_get_line_state</ref><sp/><sp/>(uint8_t<sp/>itf);</highlight></codeline>
+<codeline lineno="65"><highlight class="normal"></highlight></codeline>
+<codeline lineno="66"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Get<sp/>current<sp/>line<sp/>encoding:<sp/>bit<sp/>rate,<sp/>stop<sp/>bits<sp/>parity<sp/>etc<sp/>..</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="67" refid="group__CDC__Serial__Device_1ga6e544e512bcd4b247a943041d7b7c00b" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><ref refid="group__CDC__Serial__Device_1ga6e544e512bcd4b247a943041d7b7c00b" kindref="member">tud_cdc_n_get_line_coding</ref><sp/>(uint8_t<sp/>itf,<sp/><ref refid="structTU__ATTR__PACKED" kindref="compound">cdc_line_coding_t</ref>*<sp/>coding);</highlight></codeline>
+<codeline lineno="68"><highlight class="normal"></highlight></codeline>
+<codeline lineno="69"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Set<sp/>special<sp/>character<sp/>that<sp/>will<sp/>trigger<sp/>tud_cdc_rx_wanted_cb()<sp/>callback<sp/>on<sp/>receiving</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="70" refid="group__CDC__Serial__Device_1ga50ebb7833da5241510b90444c25f6a94" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><ref refid="group__CDC__Serial__Device_1ga50ebb7833da5241510b90444c25f6a94" kindref="member">tud_cdc_n_set_wanted_char</ref><sp/>(uint8_t<sp/>itf,<sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal"><sp/>wanted);</highlight></codeline>
+<codeline lineno="71"><highlight class="normal"></highlight></codeline>
+<codeline lineno="72"><highlight class="normal"></highlight><highlight class="preprocessor">#if<sp/>CFG_TUD_CDC_USE_FIFO</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="73"><highlight class="normal"></highlight></codeline>
+<codeline lineno="74"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Get<sp/>the<sp/>number<sp/>of<sp/>bytes<sp/>available<sp/>for<sp/>reading</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="75"><highlight class="normal">uint32_t<sp/>tud_cdc_n_available<sp/><sp/><sp/><sp/><sp/><sp/><sp/>(uint8_t<sp/>itf);</highlight></codeline>
+<codeline lineno="76"><highlight class="normal"></highlight></codeline>
+<codeline lineno="77"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Read<sp/>received<sp/>bytes</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="78"><highlight class="normal">uint32_t<sp/>tud_cdc_n_read<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(uint8_t<sp/>itf,<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/><ref refid="structbuffer" kindref="compound">buffer</ref>,<sp/>uint32_t<sp/>bufsize);</highlight></codeline>
+<codeline lineno="79"><highlight class="normal"></highlight></codeline>
+<codeline lineno="80"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Read<sp/>a<sp/>byte,<sp/>return<sp/>-1<sp/>if<sp/>there<sp/>is<sp/>none</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="81"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">inline</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="82"><highlight class="normal">int32_t<sp/><sp/>tud_cdc_n_read_char<sp/><sp/><sp/><sp/><sp/><sp/><sp/>(uint8_t<sp/>itf);</highlight></codeline>
+<codeline lineno="83"><highlight class="normal"></highlight></codeline>
+<codeline lineno="84"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Clear<sp/>the<sp/>received<sp/>FIFO</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="85"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><sp/><sp/><sp/><sp/>tud_cdc_n_read_flush<sp/><sp/><sp/><sp/><sp/><sp/>(uint8_t<sp/>itf);</highlight></codeline>
+<codeline lineno="86"><highlight class="normal"></highlight></codeline>
+<codeline lineno="87"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Get<sp/>a<sp/>byte<sp/>from<sp/>FIFO<sp/>at<sp/>the<sp/>specified<sp/>position<sp/>without<sp/>removing<sp/>it</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="88"><highlight class="normal"></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><sp/><sp/><sp/><sp/>tud_cdc_n_peek<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(uint8_t<sp/>itf,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>pos,<sp/>uint8_t*<sp/><ref refid="lib__sdc_8h_1af3b86d961da0a3575b4f99c9ffaf01fd" kindref="member">u8</ref>);</highlight></codeline>
+<codeline lineno="89"><highlight class="normal"></highlight></codeline>
+<codeline lineno="90"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Write<sp/>bytes<sp/>to<sp/>TX<sp/>FIFO,<sp/>data<sp/>may<sp/>remain<sp/>in<sp/>the<sp/>FIFO<sp/>for<sp/>a<sp/>while</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="91"><highlight class="normal">uint32_t<sp/>tud_cdc_n_write<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(uint8_t<sp/>itf,<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal">*<sp/><ref refid="structbuffer" kindref="compound">buffer</ref>,<sp/>uint32_t<sp/>bufsize);</highlight></codeline>
+<codeline lineno="92"><highlight class="normal"></highlight></codeline>
+<codeline lineno="93"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Write<sp/>a<sp/>byte</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="94"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">inline</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="95"><highlight class="normal">uint32_t<sp/>tud_cdc_n_write_char<sp/><sp/><sp/><sp/><sp/><sp/>(uint8_t<sp/>itf,<sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal"><sp/>ch);</highlight></codeline>
+<codeline lineno="96"><highlight class="normal"></highlight></codeline>
+<codeline lineno="97"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Write<sp/>a<sp/>null-terminated<sp/>string</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="98"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">inline</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="99"><highlight class="normal">uint32_t<sp/>tud_cdc_n_write_str<sp/><sp/><sp/><sp/><sp/><sp/><sp/>(uint8_t<sp/>itf,<sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal">*<sp/>str);</highlight></codeline>
+<codeline lineno="100"><highlight class="normal"></highlight></codeline>
+<codeline lineno="101"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Force<sp/>sending<sp/>data<sp/>if<sp/>possible,<sp/>return<sp/>number<sp/>of<sp/>forced<sp/>bytes</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="102"><highlight class="normal">uint32_t<sp/>tud_cdc_n_write_flush<sp/><sp/><sp/><sp/><sp/>(uint8_t<sp/>itf);</highlight></codeline>
+<codeline lineno="103"><highlight class="normal"></highlight></codeline>
+<codeline lineno="104"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Return<sp/>the<sp/>number<sp/>of<sp/>bytes<sp/>(characters)<sp/>available<sp/>for<sp/>writing<sp/>to<sp/>TX<sp/>FIFO<sp/>buffer<sp/>in<sp/>a<sp/>single<sp/>n_write<sp/>operation.</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="105"><highlight class="normal">uint32_t<sp/>tud_cdc_n_write_available<sp/>(uint8_t<sp/>itf);</highlight></codeline>
+<codeline lineno="106"><highlight class="normal"></highlight></codeline>
+<codeline lineno="107"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Clear<sp/>the<sp/>transmit<sp/>FIFO</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="108"><highlight class="normal"></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>tud_cdc_n_write_clear<sp/>(uint8_t<sp/>itf);</highlight></codeline>
+<codeline lineno="109"><highlight class="normal"></highlight></codeline>
+<codeline lineno="110"><highlight class="normal"></highlight><highlight class="preprocessor">#else<sp/></highlight><highlight class="comment">//<sp/>!CFG_TUD_CDC_USE_FIFO</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="111"><highlight class="normal"></highlight></codeline>
+<codeline lineno="112"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Read<sp/>asynchronously<sp/>received<sp/>bytes<sp/>from<sp/>OUT<sp/>EP,<sp/>return<sp/>value:</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="113"><highlight class="normal"></highlight><highlight class="comment">//<sp/>0:<sp/>indicate<sp/>that<sp/>read<sp/>operation<sp/>is<sp/>pending,<sp/>later<sp/>asynchronous<sp/>callback</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="114"><highlight class="normal"></highlight><highlight class="comment">//<sp/><sp/><sp/><sp/><sp/><sp/>will<sp/>be<sp/>called<sp/>to<sp/>notify<sp/>caller<sp/>of<sp/>the<sp/>read<sp/>result<sp/>(completion<sp/>or<sp/>failure)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="115"><highlight class="normal"></highlight><highlight class="comment">//<sp/>&gt;<sp/>0:<sp/>indicate<sp/>that<sp/>part<sp/>of<sp/>or<sp/>all<sp/>read<sp/>has<sp/>been<sp/>done,</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="116"><highlight class="normal"></highlight><highlight class="comment">//<sp/><sp/><sp/><sp/><sp/><sp/>all<sp/>done<sp/>if<sp/>return_value<sp/>==<sp/>bufsize,<sp/>and</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="117"><highlight class="normal"></highlight><highlight class="comment">//<sp/><sp/><sp/><sp/><sp/><sp/>part<sp/>done<sp/>and<sp/>asynchronous<sp/>callback<sp/>invoked<sp/>if<sp/>return_value<sp/>&lt;<sp/>bufsize</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="118"><highlight class="normal"></highlight><highlight class="comment">//<sp/>&lt;<sp/>0:<sp/>indicate<sp/>that<sp/>read<sp/>operation<sp/>failed</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="119"><highlight class="normal"></highlight><highlight class="comment">//</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="120" refid="group__CDC__Serial__Device_1gabdfd05b55c96765eab0e64be6ccb8ba3" refkind="member"><highlight class="normal">int32_t<sp/><ref refid="group__CDC__Serial__Device_1gabdfd05b55c96765eab0e64be6ccb8ba3" kindref="member">tud_cdc_n_read_immed</ref><sp/>(uint8_t<sp/>itf,<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/><ref refid="structbuffer" kindref="compound">buffer</ref>,<sp/>uint32_t<sp/>bufsize);</highlight></codeline>
+<codeline lineno="121"><highlight class="normal"></highlight></codeline>
+<codeline lineno="122"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Write<sp/>asynchronously<sp/>bytes<sp/>to<sp/>IN<sp/>EP,<sp/>return<sp/>value:</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="123"><highlight class="normal"></highlight><highlight class="comment">//<sp/>0:<sp/>indicate<sp/>that<sp/>write<sp/>operation<sp/>is<sp/>pending,<sp/>later<sp/>asynchronous<sp/>callback</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="124"><highlight class="normal"></highlight><highlight class="comment">//<sp/><sp/><sp/><sp/><sp/><sp/>will<sp/>be<sp/>called<sp/>to<sp/>notify<sp/>caller<sp/>of<sp/>the<sp/>write<sp/>result<sp/>(completion<sp/>or<sp/>failure)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="125"><highlight class="normal"></highlight><highlight class="comment">//<sp/>&gt;<sp/>0:<sp/>indicate<sp/>that<sp/>part<sp/>of<sp/>or<sp/>all<sp/>write<sp/>has<sp/>been<sp/>done,</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="126"><highlight class="normal"></highlight><highlight class="comment">//<sp/><sp/><sp/><sp/><sp/><sp/>all<sp/>done<sp/>if<sp/>return_value<sp/>==<sp/>bufsize,<sp/>and</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="127"><highlight class="normal"></highlight><highlight class="comment">//<sp/><sp/><sp/><sp/><sp/><sp/>part<sp/>done<sp/>and<sp/>asynchronous<sp/>callback<sp/>invoked<sp/>if<sp/>return_value<sp/>&lt;<sp/>bufsize</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="128"><highlight class="normal"></highlight><highlight class="comment">//<sp/>&lt;<sp/>0:<sp/>indicate<sp/>that<sp/>write<sp/>operation<sp/>failed//</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="129"><highlight class="normal"></highlight><highlight class="comment">//</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="130" refid="group__CDC__Serial__Device_1gaf4702f2434f074d801be4a6cf98db12d" refkind="member"><highlight class="normal">int32_t<sp/><ref refid="group__CDC__Serial__Device_1gaf4702f2434f074d801be4a6cf98db12d" kindref="member">tud_cdc_n_write_immed</ref><sp/>(uint8_t<sp/>itf,<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal">*<sp/><ref refid="structbuffer" kindref="compound">buffer</ref>,<sp/>uint32_t<sp/>bufsize);</highlight></codeline>
+<codeline lineno="131"><highlight class="normal"></highlight></codeline>
+<codeline lineno="132"><highlight class="normal"></highlight><highlight class="preprocessor">#endif<sp/></highlight><highlight class="comment">//<sp/>CFG_TUD_CDC_USE_FIFO</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="133"><highlight class="normal"></highlight></codeline>
+<codeline lineno="134"><highlight class="normal"></highlight><highlight class="comment">//--------------------------------------------------------------------+</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="135"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Application<sp/>API<sp/>(Single<sp/>Port)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="136"><highlight class="normal"></highlight><highlight class="comment">//--------------------------------------------------------------------+</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="137"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">inline</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><ref refid="group__CDC__Serial__Device_1gaf1e31b43b7c4e634fba38c9a16da58ee" kindref="member">tud_cdc_connected</ref><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="138"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">inline</highlight><highlight class="normal"><sp/>uint8_t<sp/><sp/><ref refid="group__CDC__Serial__Device_1ga1c84fc927f09dd98b43ee27766416289" kindref="member">tud_cdc_get_line_state</ref><sp/><sp/>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="139"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">inline</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><ref refid="group__CDC__Serial__Device_1ga29ae65b844369acf1aa03eb7d5af79c3" kindref="member">tud_cdc_get_line_coding</ref><sp/>(<ref refid="structTU__ATTR__PACKED" kindref="compound">cdc_line_coding_t</ref>*<sp/>coding);</highlight></codeline>
+<codeline lineno="140"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">inline</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><ref refid="group__CDC__Serial__Device_1gaccbf81b72e5836f4631330ec0d509487" kindref="member">tud_cdc_set_wanted_char</ref><sp/>(</highlight><highlight class="keywordtype">char</highlight><highlight class="normal"><sp/>wanted);</highlight></codeline>
+<codeline lineno="141"><highlight class="normal"></highlight></codeline>
+<codeline lineno="142"><highlight class="normal"></highlight><highlight class="preprocessor">#if<sp/>CFG_TUD_CDC_USE_FIFO</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="143"><highlight class="normal"></highlight></codeline>
+<codeline lineno="144"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">inline</highlight><highlight class="normal"><sp/>uint32_t<sp/>tud_cdc_available<sp/><sp/><sp/><sp/><sp/><sp/><sp/>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="145"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">inline</highlight><highlight class="normal"><sp/>int32_t<sp/><sp/>tud_cdc_read_char<sp/><sp/><sp/><sp/><sp/><sp/><sp/>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="146"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">inline</highlight><highlight class="normal"><sp/>uint32_t<sp/>tud_cdc_read<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/><ref refid="structbuffer" kindref="compound">buffer</ref>,<sp/>uint32_t<sp/>bufsize);</highlight></codeline>
+<codeline lineno="147"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">inline</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><sp/><sp/><sp/><sp/>tud_cdc_read_flush<sp/><sp/><sp/><sp/><sp/><sp/>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="148"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">inline</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><sp/><sp/><sp/><sp/>tud_cdc_peek<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(</highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>pos,<sp/>uint8_t*<sp/><ref refid="lib__sdc_8h_1af3b86d961da0a3575b4f99c9ffaf01fd" kindref="member">u8</ref>);</highlight></codeline>
+<codeline lineno="149"><highlight class="normal"></highlight></codeline>
+<codeline lineno="150"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">inline</highlight><highlight class="normal"><sp/>uint32_t<sp/>tud_cdc_write_char<sp/><sp/><sp/><sp/><sp/><sp/>(</highlight><highlight class="keywordtype">char</highlight><highlight class="normal"><sp/>ch);</highlight></codeline>
+<codeline lineno="151"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">inline</highlight><highlight class="normal"><sp/>uint32_t<sp/>tud_cdc_write<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal">*<sp/><ref refid="structbuffer" kindref="compound">buffer</ref>,<sp/>uint32_t<sp/>bufsize);</highlight></codeline>
+<codeline lineno="152"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">inline</highlight><highlight class="normal"><sp/>uint32_t<sp/>tud_cdc_write_str<sp/><sp/><sp/><sp/><sp/><sp/><sp/>(</highlight><highlight class="keywordtype">char</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal">*<sp/>str);</highlight></codeline>
+<codeline lineno="153"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">inline</highlight><highlight class="normal"><sp/>uint32_t<sp/>tud_cdc_write_flush<sp/><sp/><sp/><sp/><sp/>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="154"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">inline</highlight><highlight class="normal"><sp/>uint32_t<sp/>tud_cdc_write_available<sp/>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="155"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">inline</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><sp/><sp/><sp/><sp/>tud_cdc_write_clear<sp/><sp/><sp/><sp/><sp/>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="156"><highlight class="normal"></highlight></codeline>
+<codeline lineno="157"><highlight class="normal"></highlight><highlight class="preprocessor">#else<sp/></highlight><highlight class="comment">//<sp/>!CFG_TUD_CDC_USE_FIFO</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="158"><highlight class="normal"></highlight></codeline>
+<codeline lineno="159"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/>int32_t<sp/><ref refid="group__CDC__Serial__Device_1gab97ee46a9cb14c5100114112aee3af8d" kindref="member">tud_cdc_read_immed</ref><sp/>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/><ref refid="structbuffer" kindref="compound">buffer</ref>,<sp/>uint32_t<sp/>bufsize);</highlight></codeline>
+<codeline lineno="160"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/>int32_t<sp/><ref refid="group__CDC__Serial__Device_1gafabba35b78e8a017e0ac038d43d47913" kindref="member">tud_cdc_write_immed</ref><sp/>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal">*<sp/><ref refid="structbuffer" kindref="compound">buffer</ref>,<sp/>uint32_t<sp/>bufsize);</highlight></codeline>
+<codeline lineno="161"><highlight class="normal"></highlight></codeline>
+<codeline lineno="162"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="163"><highlight class="normal"></highlight></codeline>
+<codeline lineno="164"><highlight class="normal"></highlight><highlight class="comment">//--------------------------------------------------------------------+</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="165"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Application<sp/>Callback<sp/>API<sp/>(weak<sp/>is<sp/>optional)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="166"><highlight class="normal"></highlight><highlight class="comment">//--------------------------------------------------------------------+</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="167"><highlight class="normal"></highlight></codeline>
+<codeline lineno="168"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Invoked<sp/>when<sp/>received<sp/>new<sp/>data</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="169" refid="group__CDC__Serial__Device_1ga57657c3d68869f8e903f8f1143898b1f" refkind="member"><highlight class="normal">TU_ATTR_WEAK<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="group__CDC__Serial__Device_1ga57657c3d68869f8e903f8f1143898b1f" kindref="member">tud_cdc_rx_cb</ref>(uint8_t<sp/>itf);</highlight></codeline>
+<codeline lineno="170"><highlight class="normal"></highlight></codeline>
+<codeline lineno="171"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Invoked<sp/>when<sp/>received<sp/>`wanted_char`</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="172" refid="group__CDC__Serial__Device_1gadf1d893ff0b83be89a6f073a7ac0d623" refkind="member"><highlight class="normal">TU_ATTR_WEAK<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="group__CDC__Serial__Device_1gadf1d893ff0b83be89a6f073a7ac0d623" kindref="member">tud_cdc_rx_wanted_cb</ref>(uint8_t<sp/>itf,<sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal"><sp/>wanted_char);</highlight></codeline>
+<codeline lineno="173"><highlight class="normal"></highlight></codeline>
+<codeline lineno="174"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Invoked<sp/>when<sp/>space<sp/>becomes<sp/>available<sp/>in<sp/>TX<sp/>buffer</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="175" refid="group__CDC__Serial__Device_1ga6bed46c0fe94119b01c9a92453316cbf" refkind="member"><highlight class="normal">TU_ATTR_WEAK<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="group__CDC__Serial__Device_1ga6bed46c0fe94119b01c9a92453316cbf" kindref="member">tud_cdc_tx_complete_cb</ref>(uint8_t<sp/>itf);</highlight></codeline>
+<codeline lineno="176"><highlight class="normal"></highlight></codeline>
+<codeline lineno="177"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Invoked<sp/>when<sp/>line<sp/>state<sp/>DTR<sp/>&amp;<sp/>RTS<sp/>are<sp/>changed<sp/>via<sp/>SET_CONTROL_LINE_STATE</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="178" refid="group__CDC__Serial__Device_1gab7b995b92d92bbb627e286d81da4ceea" refkind="member"><highlight class="normal">TU_ATTR_WEAK<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="group__CDC__Serial__Device_1gab7b995b92d92bbb627e286d81da4ceea" kindref="member">tud_cdc_line_state_cb</ref>(uint8_t<sp/>itf,<sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>dtr,<sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>rts);</highlight></codeline>
+<codeline lineno="179"><highlight class="normal"></highlight></codeline>
+<codeline lineno="180"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Invoked<sp/>when<sp/>line<sp/>coding<sp/>is<sp/>change<sp/>via<sp/>SET_LINE_CODING</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="181" refid="group__CDC__Serial__Device_1gadcb9d9c9140560c62d498156da1e52f4" refkind="member"><highlight class="normal">TU_ATTR_WEAK<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="group__CDC__Serial__Device_1gadcb9d9c9140560c62d498156da1e52f4" kindref="member">tud_cdc_line_coding_cb</ref>(uint8_t<sp/>itf,<sp/><ref refid="structTU__ATTR__PACKED" kindref="compound">cdc_line_coding_t</ref><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal">*<sp/>p_line_coding);</highlight></codeline>
+<codeline lineno="182"><highlight class="normal"></highlight></codeline>
+<codeline lineno="183"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Invoked<sp/>when<sp/>received<sp/>send<sp/>break</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="184" refid="group__CDC__Serial__Device_1ga46f56a1b30adcc9fec602e4b7a258b25" refkind="member"><highlight class="normal">TU_ATTR_WEAK<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="group__CDC__Serial__Device_1ga46f56a1b30adcc9fec602e4b7a258b25" kindref="member">tud_cdc_send_break_cb</ref>(uint8_t<sp/>itf,<sp/>uint16_t<sp/>duration_ms);</highlight></codeline>
+<codeline lineno="185"><highlight class="normal"></highlight></codeline>
+<codeline lineno="186"><highlight class="normal"></highlight><highlight class="preprocessor">#if<sp/>!CFG_TUD_CDC_USE_FIFO</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="187"><highlight class="normal"></highlight></codeline>
+<codeline lineno="188"><highlight class="normal"></highlight><highlight class="comment">//<sp/>status:<sp/>0<sp/>=<sp/>successful,<sp/>-1<sp/>=<sp/>failed,<sp/><sp/>-2<sp/>=<sp/>aborted</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="189" refid="group__CDC__Serial__Device_1gaeaba3296a8fbd78f72d95cb3b9b794af" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CDC_OP_STATUS_SUCCESS<sp/><sp/><sp/>0</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="190" refid="group__CDC__Serial__Device_1gaa4224505e4368647408e5a1c99fdae1f" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CDC_OP_STATUS_FAILED<sp/><sp/><sp/><sp/>-1</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="191" refid="group__CDC__Serial__Device_1ga1c036f5012b85d685970c1768eeeaf2f" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CDC_OP_STATUS_ABORTED<sp/><sp/><sp/>-2</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="192"><highlight class="normal"></highlight></codeline>
+<codeline lineno="193" refid="group__CDC__Serial__Device_1ga82502b82c5c4dd47cef48037f28753ae" refkind="member"><highlight class="normal">TU_ATTR_WEAK<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="group__CDC__Serial__Device_1ga82502b82c5c4dd47cef48037f28753ae" kindref="member">tud_cdc_read_done_cb</ref><sp/>(uint8_t<sp/>itf,<sp/>uint8_t<sp/>status,<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/><ref refid="structbuffer" kindref="compound">buffer</ref>,<sp/>uint32_t<sp/>xferred_bytes);</highlight></codeline>
+<codeline lineno="194"><highlight class="normal"></highlight></codeline>
+<codeline lineno="195" refid="group__CDC__Serial__Device_1gad43725b1ac9ccaf353498ca1836e8170" refkind="member"><highlight class="normal">TU_ATTR_WEAK<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="group__CDC__Serial__Device_1gad43725b1ac9ccaf353498ca1836e8170" kindref="member">tud_cdc_write_done_cb</ref><sp/>(uint8_t<sp/>itf,<sp/>uint8_t<sp/>status,<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal">*<sp/><ref refid="structbuffer" kindref="compound">buffer</ref>,<sp/>uint32_t<sp/>xferred_bytes);</highlight></codeline>
+<codeline lineno="196"><highlight class="normal"></highlight></codeline>
+<codeline lineno="197"><highlight class="normal"></highlight><highlight class="preprocessor">#endif<sp/></highlight><highlight class="comment">//<sp/>!CFG_TUD_CDC_USE_FIFO</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="198"><highlight class="normal"></highlight></codeline>
+<codeline lineno="199"><highlight class="normal"></highlight><highlight class="comment">//--------------------------------------------------------------------+</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="200"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Inline<sp/>Functions</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="201"><highlight class="normal"></highlight><highlight class="comment">//--------------------------------------------------------------------+</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="202"><highlight class="normal"></highlight><highlight class="preprocessor">#if<sp/>CFG_TUD_CDC_USE_FIFO</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="203"><highlight class="normal"></highlight></codeline>
+<codeline lineno="204"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">inline</highlight><highlight class="normal"><sp/>int32_t<sp/>tud_cdc_n_read_char<sp/>(uint8_t<sp/>itf)</highlight></codeline>
+<codeline lineno="205"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="206"><highlight class="normal"><sp/><sp/>uint8_t<sp/>ch;</highlight></codeline>
+<codeline lineno="207"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>tud_cdc_n_read(itf,<sp/>&amp;ch,<sp/>1)<sp/>?<sp/>(int32_t)<sp/>ch<sp/>:<sp/>-1;</highlight></codeline>
+<codeline lineno="208"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="209"><highlight class="normal"></highlight></codeline>
+<codeline lineno="210"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">inline</highlight><highlight class="normal"><sp/>uint32_t<sp/>tud_cdc_n_write_char(uint8_t<sp/>itf,<sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal"><sp/>ch)</highlight></codeline>
+<codeline lineno="211"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="212"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>tud_cdc_n_write(itf,<sp/>&amp;ch,<sp/>1);</highlight></codeline>
+<codeline lineno="213"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="214"><highlight class="normal"></highlight></codeline>
+<codeline lineno="215"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">inline</highlight><highlight class="normal"><sp/>uint32_t<sp/>tud_cdc_n_write_str<sp/>(uint8_t<sp/>itf,<sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal">*<sp/>str)</highlight></codeline>
+<codeline lineno="216"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="217"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>tud_cdc_n_write(itf,<sp/>str,<sp/>strlen(str));</highlight></codeline>
+<codeline lineno="218"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="219"><highlight class="normal"></highlight></codeline>
+<codeline lineno="220"><highlight class="normal"></highlight><highlight class="preprocessor">#endif<sp/></highlight><highlight class="comment">//<sp/>CFG_TUD_CDC_USE_FIFO</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="221"><highlight class="normal"></highlight></codeline>
+<codeline lineno="222" refid="group__CDC__Serial__Device_1gaf1e31b43b7c4e634fba38c9a16da58ee" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">inline</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="group__CDC__Serial__Device_1gaf1e31b43b7c4e634fba38c9a16da58ee" kindref="member">tud_cdc_connected</ref><sp/>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">)</highlight></codeline>
+<codeline lineno="223"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="224"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="group__CDC__Serial__Device_1gaa3f01d42cabe29ca298fdbbf537f6480" kindref="member">tud_cdc_n_connected</ref>(0);</highlight></codeline>
+<codeline lineno="225"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="226"><highlight class="normal"></highlight></codeline>
+<codeline lineno="227" refid="group__CDC__Serial__Device_1ga1c84fc927f09dd98b43ee27766416289" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">inline</highlight><highlight class="normal"><sp/>uint8_t<sp/><ref refid="group__CDC__Serial__Device_1ga1c84fc927f09dd98b43ee27766416289" kindref="member">tud_cdc_get_line_state</ref><sp/>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">)</highlight></codeline>
+<codeline lineno="228"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="229"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="group__CDC__Serial__Device_1ga73446d498a2352563d0837ff62ca30ee" kindref="member">tud_cdc_n_get_line_state</ref>(0);</highlight></codeline>
+<codeline lineno="230"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="231"><highlight class="normal"></highlight></codeline>
+<codeline lineno="232" refid="group__CDC__Serial__Device_1ga29ae65b844369acf1aa03eb7d5af79c3" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">inline</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="group__CDC__Serial__Device_1ga29ae65b844369acf1aa03eb7d5af79c3" kindref="member">tud_cdc_get_line_coding</ref><sp/>(<ref refid="structTU__ATTR__PACKED" kindref="compound">cdc_line_coding_t</ref>*<sp/>coding)</highlight></codeline>
+<codeline lineno="233"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="234"><highlight class="normal"><sp/><sp/><ref refid="group__CDC__Serial__Device_1ga6e544e512bcd4b247a943041d7b7c00b" kindref="member">tud_cdc_n_get_line_coding</ref>(0,<sp/>coding);</highlight></codeline>
+<codeline lineno="235"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="236"><highlight class="normal"></highlight></codeline>
+<codeline lineno="237" refid="group__CDC__Serial__Device_1gaccbf81b72e5836f4631330ec0d509487" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">inline</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="group__CDC__Serial__Device_1gaccbf81b72e5836f4631330ec0d509487" kindref="member">tud_cdc_set_wanted_char</ref><sp/>(</highlight><highlight class="keywordtype">char</highlight><highlight class="normal"><sp/>wanted)</highlight></codeline>
+<codeline lineno="238"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="239"><highlight class="normal"><sp/><sp/><ref refid="group__CDC__Serial__Device_1ga50ebb7833da5241510b90444c25f6a94" kindref="member">tud_cdc_n_set_wanted_char</ref>(0,<sp/>wanted);</highlight></codeline>
+<codeline lineno="240"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="241"><highlight class="normal"></highlight></codeline>
+<codeline lineno="242"><highlight class="normal"></highlight><highlight class="preprocessor">#if<sp/>CFG_TUD_CDC_USE_FIFO</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="243"><highlight class="normal"></highlight></codeline>
+<codeline lineno="244"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">inline</highlight><highlight class="normal"><sp/>uint32_t<sp/>tud_cdc_available<sp/>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">)</highlight></codeline>
+<codeline lineno="245"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="246"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>tud_cdc_n_available(0);</highlight></codeline>
+<codeline lineno="247"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="248"><highlight class="normal"></highlight></codeline>
+<codeline lineno="249"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">inline</highlight><highlight class="normal"><sp/>int32_t<sp/>tud_cdc_read_char<sp/>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">)</highlight></codeline>
+<codeline lineno="250"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="251"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>tud_cdc_n_read_char(0);</highlight></codeline>
+<codeline lineno="252"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="253"><highlight class="normal"></highlight></codeline>
+<codeline lineno="254"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">inline</highlight><highlight class="normal"><sp/>uint32_t<sp/>tud_cdc_read<sp/>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/><ref refid="structbuffer" kindref="compound">buffer</ref>,<sp/>uint32_t<sp/>bufsize)</highlight></codeline>
+<codeline lineno="255"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="256"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>tud_cdc_n_read(0,<sp/><ref refid="structbuffer" kindref="compound">buffer</ref>,<sp/>bufsize);</highlight></codeline>
+<codeline lineno="257"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="258"><highlight class="normal"></highlight></codeline>
+<codeline lineno="259"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">inline</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>tud_cdc_read_flush<sp/>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">)</highlight></codeline>
+<codeline lineno="260"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="261"><highlight class="normal"><sp/><sp/>tud_cdc_n_read_flush(0);</highlight></codeline>
+<codeline lineno="262"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="263"><highlight class="normal"></highlight></codeline>
+<codeline lineno="264"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">inline</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>tud_cdc_peek<sp/>(</highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>pos,<sp/>uint8_t*<sp/><ref refid="lib__sdc_8h_1af3b86d961da0a3575b4f99c9ffaf01fd" kindref="member">u8</ref>)</highlight></codeline>
+<codeline lineno="265"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="266"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>tud_cdc_n_peek(0,<sp/>pos,<sp/><ref refid="lib__sdc_8h_1af3b86d961da0a3575b4f99c9ffaf01fd" kindref="member">u8</ref>);</highlight></codeline>
+<codeline lineno="267"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="268"><highlight class="normal"></highlight></codeline>
+<codeline lineno="269"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">inline</highlight><highlight class="normal"><sp/>uint32_t<sp/>tud_cdc_write_char<sp/>(</highlight><highlight class="keywordtype">char</highlight><highlight class="normal"><sp/>ch)</highlight></codeline>
+<codeline lineno="270"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="271"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>tud_cdc_n_write_char(0,<sp/>ch);</highlight></codeline>
+<codeline lineno="272"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="273"><highlight class="normal"></highlight></codeline>
+<codeline lineno="274"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">inline</highlight><highlight class="normal"><sp/>uint32_t<sp/>tud_cdc_write<sp/>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal">*<sp/><ref refid="structbuffer" kindref="compound">buffer</ref>,<sp/>uint32_t<sp/>bufsize)</highlight></codeline>
+<codeline lineno="275"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="276"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>tud_cdc_n_write(0,<sp/><ref refid="structbuffer" kindref="compound">buffer</ref>,<sp/>bufsize);</highlight></codeline>
+<codeline lineno="277"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="278"><highlight class="normal"></highlight></codeline>
+<codeline lineno="279"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">inline</highlight><highlight class="normal"><sp/>uint32_t<sp/>tud_cdc_write_str<sp/>(</highlight><highlight class="keywordtype">char</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal">*<sp/>str)</highlight></codeline>
+<codeline lineno="280"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="281"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>tud_cdc_n_write_str(0,<sp/>str);</highlight></codeline>
+<codeline lineno="282"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="283"><highlight class="normal"></highlight></codeline>
+<codeline lineno="284"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">inline</highlight><highlight class="normal"><sp/>uint32_t<sp/>tud_cdc_write_flush<sp/>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">)</highlight></codeline>
+<codeline lineno="285"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="286"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>tud_cdc_n_write_flush(0);</highlight></codeline>
+<codeline lineno="287"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="288"><highlight class="normal"></highlight></codeline>
+<codeline lineno="289"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">inline</highlight><highlight class="normal"><sp/>uint32_t<sp/>tud_cdc_write_available(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">)</highlight></codeline>
+<codeline lineno="290"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="291"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>tud_cdc_n_write_available(0);</highlight></codeline>
+<codeline lineno="292"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="293"><highlight class="normal"></highlight></codeline>
+<codeline lineno="294"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">inline</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>tud_cdc_write_clear(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">)</highlight></codeline>
+<codeline lineno="295"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="296"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>tud_cdc_n_write_clear(0);</highlight></codeline>
+<codeline lineno="297"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="298"><highlight class="normal"></highlight></codeline>
+<codeline lineno="299"><highlight class="normal"></highlight><highlight class="preprocessor">#else<sp/></highlight><highlight class="comment">//<sp/>!CFG_TUD_CDC_USE_FIFO</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="300"><highlight class="normal"></highlight></codeline>
+<codeline lineno="301" refid="group__CDC__Serial__Device_1gab97ee46a9cb14c5100114112aee3af8d" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/>int32_t<sp/><ref refid="group__CDC__Serial__Device_1gab97ee46a9cb14c5100114112aee3af8d" kindref="member">tud_cdc_read_immed</ref><sp/>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/><ref refid="structbuffer" kindref="compound">buffer</ref>,<sp/>uint32_t<sp/>bufsize)</highlight></codeline>
+<codeline lineno="302"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="303"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="group__CDC__Serial__Device_1gabdfd05b55c96765eab0e64be6ccb8ba3" kindref="member">tud_cdc_n_read_immed</ref>(0,<sp/><ref refid="structbuffer" kindref="compound">buffer</ref>,<sp/>bufsize);</highlight></codeline>
+<codeline lineno="304"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="305"><highlight class="normal"></highlight></codeline>
+<codeline lineno="306" refid="group__CDC__Serial__Device_1gafabba35b78e8a017e0ac038d43d47913" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/>int32_t<sp/><ref refid="group__CDC__Serial__Device_1gafabba35b78e8a017e0ac038d43d47913" kindref="member">tud_cdc_write_immed</ref><sp/>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal">*<sp/><ref refid="structbuffer" kindref="compound">buffer</ref>,<sp/>uint32_t<sp/>bufsize)</highlight></codeline>
+<codeline lineno="307"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="308"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="group__CDC__Serial__Device_1gaf4702f2434f074d801be4a6cf98db12d" kindref="member">tud_cdc_n_write_immed</ref>(0,<sp/><ref refid="structbuffer" kindref="compound">buffer</ref>,<sp/>bufsize);</highlight></codeline>
+<codeline lineno="309"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="310"><highlight class="normal"></highlight></codeline>
+<codeline lineno="311"><highlight class="normal"></highlight><highlight class="preprocessor">#endif<sp/></highlight><highlight class="comment">//<sp/>CFG_TUD_CDC_USE_FIFO</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="312"><highlight class="normal"></highlight></codeline>
+<codeline lineno="316"><highlight class="normal"></highlight><highlight class="comment">//--------------------------------------------------------------------+</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="317"><highlight class="normal"></highlight><highlight class="comment">//<sp/>INTERNAL<sp/>USBD-CLASS<sp/>DRIVER<sp/>API</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="318"><highlight class="normal"></highlight><highlight class="comment">//--------------------------------------------------------------------+</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="319" refid="cdc__device_8h_1a6f0120f84ea5e8dc536b173b7b859e2c" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><ref refid="cdc__device_8h_1a6f0120f84ea5e8dc536b173b7b859e2c" kindref="member">cdcd_init</ref><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="320" refid="cdc__device_8h_1a5205506dcd48ae5e820e724c5bb171b7" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><ref refid="cdc__device_8h_1a5205506dcd48ae5e820e724c5bb171b7" kindref="member">cdcd_reset</ref><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(uint8_t<sp/>rhport);</highlight></codeline>
+<codeline lineno="321" refid="cdc__device_8h_1a21eb9e0af7f0faf4f6aed7678830bc88" refkind="member"><highlight class="normal">uint16_t<sp/><ref refid="cdc__device_8h_1a21eb9e0af7f0faf4f6aed7678830bc88" kindref="member">cdcd_open</ref><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(uint8_t<sp/>rhport,<sp/><ref refid="structTU__ATTR__PACKED" kindref="compound">tusb_desc_interface_t</ref><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>*<sp/>itf_desc,<sp/>uint16_t<sp/>max_len);</highlight></codeline>
+<codeline lineno="322" refid="cdc__device_8h_1a89fc99d2107ec64712fe630691e89281" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><ref refid="cdc__device_8h_1a89fc99d2107ec64712fe630691e89281" kindref="member">cdcd_control_xfer_cb</ref><sp/>(uint8_t<sp/>rhport,<sp/>uint8_t<sp/>stage,<sp/><ref refid="structTU__ATTR__PACKED" kindref="compound">tusb_control_request_t</ref><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>*<sp/>request);</highlight></codeline>
+<codeline lineno="323" refid="cdc__device_8h_1ab0de4758188ef0bdfaf1c11d5be091a7" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><ref refid="cdc__device_8h_1ab0de4758188ef0bdfaf1c11d5be091a7" kindref="member">cdcd_xfer_cb</ref><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(uint8_t<sp/>rhport,<sp/>uint8_t<sp/>ep_addr,<sp/><ref refid="group__USBDef__Type_1ga6a3b3a4d6801fd9b02feb0510c84e5f9" kindref="member">xfer_result_t</ref><sp/><ref refid="lis__ocr_8c_1a179b70ad0fead86555368dc8edf9469e" kindref="member">result</ref>,<sp/>uint32_t<sp/>xferred_bytes);</highlight></codeline>
+<codeline lineno="324"><highlight class="normal"></highlight></codeline>
+<codeline lineno="325"><highlight class="normal"></highlight><highlight class="preprocessor">#ifdef<sp/>__cplusplus</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="326"><highlight class="normal"><sp/>}</highlight></codeline>
+<codeline lineno="327"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="328"><highlight class="normal"></highlight></codeline>
+<codeline lineno="329"><highlight class="normal"></highlight><highlight class="preprocessor">#endif<sp/></highlight><highlight class="comment">/*<sp/>_TUSB_CDC_DEVICE_H_<sp/>*/</highlight><highlight class="preprocessor"></highlight></codeline>
+    </programlisting>
+    <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/class/cdc/cdc_device.h"/>
+  </compounddef>
+</doxygen>

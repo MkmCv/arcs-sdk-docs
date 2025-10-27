@@ -1,0 +1,5 @@
+var structWIFI__CRM__REG__DYNCFGMMC__DATA__BITS =
+[
+    [ "DYNCFGMMC_RDATA", "structWIFI__CRM__REG__DYNCFGMMC__DATA__BITS.html#ab8f073e4b37c89db1d2a84f779c1a323", null ],
+    [ "DYNCFGMMC_WDATA", "structWIFI__CRM__REG__DYNCFGMMC__DATA__BITS.html#a6c2ecbb42319f658d7ea4531261a1054", null ]
+];

@@ -1,0 +1,26 @@
+var structSPI__REG__DIRECTIO__BITS =
+[
+    [ "CS_I", "structSPI__REG__DIRECTIO__BITS.html#a524078e923cf29a8a2124f07f4dc939d", null ],
+    [ "CS_O", "structSPI__REG__DIRECTIO__BITS.html#aa8fe6c668d2692885cc6f7633ce0de01", null ],
+    [ "CS_OE", "structSPI__REG__DIRECTIO__BITS.html#a5d50e78fb50d52484271da3a2c0cb801", null ],
+    [ "DIRECTIOEN", "structSPI__REG__DIRECTIO__BITS.html#a3c6f4aec4c771d47b5036207e7d34ece", null ],
+    [ "HOLD_I", "structSPI__REG__DIRECTIO__BITS.html#af45f0c43ffc5167d50fa5f672a3120b7", null ],
+    [ "HOLD_O", "structSPI__REG__DIRECTIO__BITS.html#aa98d52598b331980f6c12c571d794db3", null ],
+    [ "HOLD_OE", "structSPI__REG__DIRECTIO__BITS.html#aea1e655089335aef4b8b58225cffa2bc", null ],
+    [ "MISO_I", "structSPI__REG__DIRECTIO__BITS.html#a247102f8dbac0008e5428c3d15137438", null ],
+    [ "MISO_O", "structSPI__REG__DIRECTIO__BITS.html#a0d25981d07a6a0b57d3a06ce32233a8a", null ],
+    [ "MISO_OE", "structSPI__REG__DIRECTIO__BITS.html#a0c17ac4d65193fe1ecf1ca0f76beca5c", null ],
+    [ "MOSI_I", "structSPI__REG__DIRECTIO__BITS.html#a6cb145b4bb85dfebe989c3bdadb8d6d1", null ],
+    [ "MOSI_O", "structSPI__REG__DIRECTIO__BITS.html#a6237cb1242e359b4c07a0d1a628db614", null ],
+    [ "MOSI_OE", "structSPI__REG__DIRECTIO__BITS.html#a21e4791d5983c4a05ee3ee4566f27492", null ],
+    [ "RESV_14_15", "structSPI__REG__DIRECTIO__BITS.html#a2a89ce37b02d8ceb8bce8783b5ed7a41", null ],
+    [ "RESV_22_23", "structSPI__REG__DIRECTIO__BITS.html#a1c128a7213a8823d1ce849b071819ab9", null ],
+    [ "RESV_25_31", "structSPI__REG__DIRECTIO__BITS.html#a42e800445e55a49eb674d7f41db38765", null ],
+    [ "RESV_6_7", "structSPI__REG__DIRECTIO__BITS.html#a9c909ddad7a554380e1f3c419f2323dc", null ],
+    [ "SCLK_I", "structSPI__REG__DIRECTIO__BITS.html#a7795d9da13864563b99cb11b9732396d", null ],
+    [ "SCLK_O", "structSPI__REG__DIRECTIO__BITS.html#a88ebf2e5f4a7eeb734b81573840a89a6", null ],
+    [ "SCLK_OE", "structSPI__REG__DIRECTIO__BITS.html#a65975b507b1bb8f1d98ca4cfad9de8a6", null ],
+    [ "WP_I", "structSPI__REG__DIRECTIO__BITS.html#a3f3cc5552cbd04d9b9e8c9c7e32f192f", null ],
+    [ "WP_O", "structSPI__REG__DIRECTIO__BITS.html#afa70d5393766375b9b3ce6bd4ea657b1", null ],
+    [ "WP_OE", "structSPI__REG__DIRECTIO__BITS.html#a1bf5f7d9bcf6520d9c46953581a197a2", null ]
+];

@@ -1,0 +1,6 @@
+var structNEW__DFE__REG__TPC__CTRL__IQCOMP__Q7__BITS =
+[
+    [ "CFG_TPC_IQCOMP_Q_14", "structNEW__DFE__REG__TPC__CTRL__IQCOMP__Q7__BITS.html#ab9caf462271a137625401a03180472c9", null ],
+    [ "CFG_TPC_IQCOMP_Q_15", "structNEW__DFE__REG__TPC__CTRL__IQCOMP__Q7__BITS.html#a9ae23c116bee815801c8a62ac2a55128", null ],
+    [ "RESV_24_31", "structNEW__DFE__REG__TPC__CTRL__IQCOMP__Q7__BITS.html#a84b087ad89347708321a43dead851082", null ]
+];

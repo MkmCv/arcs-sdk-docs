@@ -1,0 +1,6 @@
+var structWIFI__RC__REG__EXTPA__SEQ__OFF__DELAY__BITS =
+[
+    [ "EXTPA0_SEQ_OFF_DELAY", "structWIFI__RC__REG__EXTPA__SEQ__OFF__DELAY__BITS.html#ad902b33a2e78c0b0be007f21e0895924", null ],
+    [ "EXTPA1_SEQ_OFF_DELAY", "structWIFI__RC__REG__EXTPA__SEQ__OFF__DELAY__BITS.html#a076194656af15b9377aa28bae47179fd", null ],
+    [ "RESV_16_31", "structWIFI__RC__REG__EXTPA__SEQ__OFF__DELAY__BITS.html#abe62485c09692cfe5f0890ae30e741bd", null ]
+];

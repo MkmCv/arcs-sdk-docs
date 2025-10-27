@@ -1,0 +1,25 @@
+var structAP__CFG__REG__SW__RESET__BITS =
+[
+    [ "APC_RESET", "structAP__CFG__REG__SW__RESET__BITS.html#a30a6ca2405b9f6ed77a228ac208a3dcd", null ],
+    [ "APSW2APSOC_RST_EN", "structAP__CFG__REG__SW__RESET__BITS.html#abef9cec9f5ac1ac80f64cba36cdbad51", null ],
+    [ "APWDT2AP_RST_EN", "structAP__CFG__REG__SW__RESET__BITS.html#aa7586e48e116599b38c874e375a20511", null ],
+    [ "APWDT2APSOC_RST_EN", "structAP__CFG__REG__SW__RESET__BITS.html#aeb83396beb410675ed28eea71ab97d63", null ],
+    [ "BLENDER_RESET", "structAP__CFG__REG__SW__RESET__BITS.html#a7a43056a61ef55e540c7a742ce02aec9", null ],
+    [ "CODEC_RESET", "structAP__CFG__REG__SW__RESET__BITS.html#aa828e9e7ddc0dc79d3903ed8f4e5aabd", null ],
+    [ "CRYPTO_RESET", "structAP__CFG__REG__SW__RESET__BITS.html#a205dd5d71f89306823bb8a144bc24f39", null ],
+    [ "DMAC_GP_RESET", "structAP__CFG__REG__SW__RESET__BITS.html#a0ae889fd0f935e5a0c9fce12cb60d474", null ],
+    [ "I2S_RESET", "structAP__CFG__REG__SW__RESET__BITS.html#a7afc0cb5a75f10875fd3817c2800d0fa", null ],
+    [ "JPEG_RESET", "structAP__CFG__REG__SW__RESET__BITS.html#ab6567c4ceff3f4787f8fd7efa9414ea4", null ],
+    [ "LUNA_RESET", "structAP__CFG__REG__SW__RESET__BITS.html#a50e38cf9fdc27db6b353e0795f7279a0", null ],
+    [ "MCU_CORE_RESET", "structAP__CFG__REG__SW__RESET__BITS.html#a49a3b083188f0b932b6c02931b204891", null ],
+    [ "QSPI0_RESET", "structAP__CFG__REG__SW__RESET__BITS.html#a248b94419815789fdf0be93092a06d52", null ],
+    [ "QSPI1_RESET", "structAP__CFG__REG__SW__RESET__BITS.html#a1df018f61ce98daa1eae197097fa8120", null ],
+    [ "RESV_15_15", "structAP__CFG__REG__SW__RESET__BITS.html#af61b06e54eb65600955fe602a168eb9b", null ],
+    [ "RESV_21_31", "structAP__CFG__REG__SW__RESET__BITS.html#ac2c30a9029692d62e32d469699138c9a", null ],
+    [ "RGB_RESET", "structAP__CFG__REG__SW__RESET__BITS.html#a0d48270461aeaafd38dd538bb2c090b7", null ],
+    [ "SDIOH_RESET", "structAP__CFG__REG__SW__RESET__BITS.html#a57981460ad90217475ef61434e421244", null ],
+    [ "SYSRSTREQ2AP_RST_EN", "structAP__CFG__REG__SW__RESET__BITS.html#a9295d5e4884a66cdf856339c70d7d659", null ],
+    [ "SYSRSTREQ2APSOC_RST_EN", "structAP__CFG__REG__SW__RESET__BITS.html#a00f3e7a871c08ae3bc6e42ad9e13c705", null ],
+    [ "VIC_RESET", "structAP__CFG__REG__SW__RESET__BITS.html#ad794dddb057ba4e8e8530fef45e480ef", null ],
+    [ "VIDEO_RESET", "structAP__CFG__REG__SW__RESET__BITS.html#af0e91b1468ed1ed91b427c284a9de7fd", null ]
+];

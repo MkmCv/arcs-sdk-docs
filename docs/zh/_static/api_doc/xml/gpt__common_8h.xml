@@ -1,0 +1,328 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="gpt__common_8h" kind="file" language="C++">
+    <compoundname>gpt_common.h</compoundname>
+    <includes refid="Driver__Common_8h" local="yes">Driver_Common.h</includes>
+    <incdepgraph>
+      <node id="2">
+        <label>Driver_Common.h</label>
+        <link refid="Driver__Common_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+      </node>
+      <node id="1">
+        <label>arcs-base/hal/chip/arcs/include/register/gpt_common.h</label>
+        <link refid="gpt__common_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+      <node id="5">
+        <label>stdbool.h</label>
+      </node>
+      <node id="3">
+        <label>stddef.h</label>
+      </node>
+      <node id="4">
+        <label>stdint.h</label>
+      </node>
+    </incdepgraph>
+    <sectiondef kind="define">
+      <memberdef kind="define" id="gpt__common_8h_1ad534cba282ac5abf1c7b51aa313cc971" prot="public" static="no">
+        <name>CSK_DRIVER_VERSION_MAJOR_MINOR</name>
+        <param><defname>major</defname></param>
+        <param><defname>minor</defname></param>
+        <initializer>(((major) &lt;&lt; 8) | (minor))</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/gpt_common.h" line="11" column="9" bodyfile="arcs-base/hal/chip/arcs/include/register/gpt_common.h" bodystart="11" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="gpt__common_8h_1ad66cf418c72cd8df392ae5c8c74a71a5" prot="public" static="no">
+        <name>CSK_GPT_API_VERSION</name>
+        <initializer><ref refid="Driver__Common_8h_1ad534cba282ac5abf1c7b51aa313cc971" kindref="member">CSK_DRIVER_VERSION_MAJOR_MINOR</ref>(1,01)  /* API version */</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/gpt_common.h" line="12" column="9" bodyfile="arcs-base/hal/chip/arcs/include/register/gpt_common.h" bodystart="12" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="gpt__common_8h_1ab9ea0560dc017add745ec99e76ddbf25" prot="public" static="no">
+        <name>CSK_GPT_ERROR_HARDWARE_CONFLICTION</name>
+        <initializer>(<ref refid="Driver__Common_8h_1ac896598d5b16628436914bc6fa295259" kindref="member">CSK_DRIVER_ERROR_SPECIFIC</ref> - 1)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/gpt_common.h" line="31" column="9" bodyfile="arcs-base/hal/chip/arcs/include/register/gpt_common.h" bodystart="31" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="gpt__common_8h_1af734aba3247dd064a13b68d5175fd001" prot="public" static="no">
+        <name>CSK_GPT_EVENT_OVERFLOW</name>
+        <initializer>(1UL &lt;&lt; 0)</initializer>
+        <briefdescription>
+<para>GPT channel overflow. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/gpt_common.h" line="35" column="9" bodyfile="arcs-base/hal/chip/arcs/include/register/gpt_common.h" bodystart="35" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="gpt__common_8h_1ae5e2cd50762e64ae9b8e974ccd54cbb9" prot="public" static="no">
+        <name>CSK_GPT_EVENT_INPUTCAPTURE</name>
+        <initializer>(1UL &lt;&lt; 1)</initializer>
+        <briefdescription>
+<para>GPT channel input capture. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/gpt_common.h" line="36" column="9" bodyfile="arcs-base/hal/chip/arcs/include/register/gpt_common.h" bodystart="36" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="gpt__common_8h_1a98d41503f507bb3d56f40c809870d705" prot="public" static="no">
+        <name>CSK_GPT_EVENT_LEDC_TX_DONE</name>
+        <initializer>(1UL &lt;&lt; 2)</initializer>
+        <briefdescription>
+<para>GPT channel ledc tx done. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/gpt_common.h" line="37" column="9" bodyfile="arcs-base/hal/chip/arcs/include/register/gpt_common.h" bodystart="37" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="enum">
+      <memberdef kind="enum" id="gpt__common_8h_1a22ac357d65c055f7bf4366faf544a929" prot="public" static="no" strong="no">
+        <type></type>
+        <name>GPT_CHANNEL_TYPE</name>
+        <enumvalue id="gpt__common_8h_1a22ac357d65c055f7bf4366faf544a929ae297d0e7a9c23690449f29f6a96e976e" prot="public">
+          <name>GPT_CHANNEL0</name>
+          <initializer>= 0</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+<para>GPT channel 0 transfer complete </para>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="gpt__common_8h_1a22ac357d65c055f7bf4366faf544a929ae280f653aa1a27c6d7127a7a7bd0b438" prot="public">
+          <name>GPT_CHANNEL1</name>
+          <initializer>= 1</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+<para>GPT channel 1 transfer complete </para>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="gpt__common_8h_1a22ac357d65c055f7bf4366faf544a929a6aa03cc23559f59a6777dfffe2f97827" prot="public">
+          <name>GPT_CHANNEL2</name>
+          <initializer>= 2</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+<para>GPT channel 2 transfer complete </para>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="gpt__common_8h_1a22ac357d65c055f7bf4366faf544a929ac758423f0487f4b2409753fca6cefc21" prot="public">
+          <name>GPT_CHANNEL3</name>
+          <initializer>= 3</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+<para>GPT channel 3 transfer complete </para>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="gpt__common_8h_1a22ac357d65c055f7bf4366faf544a929ab85f193fe2d732b50de6f389f5904287" prot="public">
+          <name>GPT_CHANNEL4</name>
+          <initializer>= 4</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+<para>GPT channel 4 transfer complete </para>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="gpt__common_8h_1a22ac357d65c055f7bf4366faf544a929a4080b4922a633d989aa0fac8d7b72436" prot="public">
+          <name>GPT_CHANNEL5</name>
+          <initializer>= 5</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+<para>GPT channel 5 transfer complete </para>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="gpt__common_8h_1a22ac357d65c055f7bf4366faf544a929a459ec83cf18f4c72fe8f81713725e56f" prot="public">
+          <name>GPT_CHANNEL6</name>
+          <initializer>= 6</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+<para>GPT channel 6 transfer complete </para>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="gpt__common_8h_1a22ac357d65c055f7bf4366faf544a929a21c89138c7107a7f2ce8ffad628a3320" prot="public">
+          <name>GPT_CHANNEL7</name>
+          <initializer>= 7</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+<para>GPT channel 7 transfer complete </para>
+          </detaileddescription>
+        </enumvalue>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/gpt_common.h" line="16" column="1" bodyfile="arcs-base/hal/chip/arcs/include/register/gpt_common.h" bodystart="16" bodyend="25"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="typedef">
+      <memberdef kind="typedef" id="gpt__common_8h_1ae41ed66456e2d2a16e052393bfd40425" prot="public" static="no">
+        <type>struct _CSK_GPT_STATUS</type>
+        <definition>typedef struct _CSK_GPT_STATUS CSK_GPT_STATUS</definition>
+        <argsstring></argsstring>
+        <name>CSK_GPT_STATUS</name>
+        <briefdescription>
+<para>GPT Status. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/gpt_common.h" line="47" column="16"/>
+      </memberdef>
+      <memberdef kind="typedef" id="gpt__common_8h_1af93812a3838006877f19e7159112b294" prot="public" static="no">
+        <type>void(*</type>
+        <definition>typedef void(* CSK_GPT_SignalEvent_t) (uint32_t event, void *param)</definition>
+        <argsstring>)(uint32_t event, void *param)</argsstring>
+        <name>CSK_GPT_SignalEvent_t</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/gpt_common.h" line="57" column="9" bodyfile="arcs-base/hal/chip/arcs/include/register/gpt_common.h" bodystart="58" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="typedef" id="gpt__common_8h_1a7a4df7e33e106ee181cce18dbc408a24" prot="public" static="no">
+        <type>struct _CSK_GPT_CAPABILITIES</type>
+        <definition>typedef struct _CSK_GPT_CAPABILITIES CSK_GPT_CAPABILITIES</definition>
+        <argsstring></argsstring>
+        <name>CSK_GPT_CAPABILITIES</name>
+        <briefdescription>
+<para>GPT Device Driver Capabilities. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/gpt_common.h" line="66" column="22"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="func">
+      <member refid="group__GPT_1gaf4c16706375692a960bc52245913aa9c" kind="function"><name>GPT0</name></member>
+      <member refid="group__GPT__Exported__Functions__Group1_1gaa5fc2848ba4b553f3eae26cfe1b6b4a6" kind="function"><name>GPT_GetVersion</name></member>
+      <member refid="group__GPT__Exported__Functions__Group1_1ga36b0eb979d59c844494177c81541cdfd" kind="function"><name>GPT_GetCapabilities</name></member>
+      <member refid="group__GPT__Exported__Functions__Group1_1gabeaafcd7a5cda32c85ed74d98c4be66c" kind="function"><name>GPT_Initialize</name></member>
+      <member refid="group__GPT__Exported__Functions__Group1_1ga1cebbfee56cd00971ff1f76ee99c063a" kind="function"><name>GPT_Uninitialize</name></member>
+      <member refid="group__GPT__Exported__Functions__Group1_1gac6683ab074101cf5409ff669b2a7f209" kind="function"><name>GPT_PowerControl</name></member>
+      <member refid="group__GPT__Exported__Functions__Group2_1ga4a408a8f274ca9125d9d779fcfa4626e" kind="function"><name>GPT_GetStatus</name></member>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="comment">/*</highlight></codeline>
+<codeline lineno="2"><highlight class="comment"><sp/>*<sp/>Project:<sp/><sp/><sp/><sp/><sp/><sp/>GPT<sp/>(General<sp/>Purpose<sp/>Timer)</highlight></codeline>
+<codeline lineno="3"><highlight class="comment"><sp/>*<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>Driver<sp/>definitions</highlight></codeline>
+<codeline lineno="4"><highlight class="comment"><sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="5"><highlight class="normal"></highlight></codeline>
+<codeline lineno="6"><highlight class="normal"></highlight><highlight class="preprocessor">#ifndef<sp/>__GPT_COMMON_H</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="7"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>__GPT_COMMON_H</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="8"><highlight class="normal"></highlight></codeline>
+<codeline lineno="9"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="Driver__Common_8h" kindref="compound">Driver_Common.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="10"><highlight class="normal"></highlight></codeline>
+<codeline lineno="11" refid="gpt__common_8h_1ad534cba282ac5abf1c7b51aa313cc971" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_DRIVER_VERSION_MAJOR_MINOR(major,minor)<sp/>(((major)<sp/>&lt;&lt;<sp/>8)<sp/>|<sp/>(minor))</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="12" refid="gpt__common_8h_1ad66cf418c72cd8df392ae5c8c74a71a5" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_GPT_API_VERSION<sp/>CSK_DRIVER_VERSION_MAJOR_MINOR(1,01)<sp/><sp/></highlight><highlight class="comment">/*<sp/>API<sp/>version<sp/>*/</highlight><highlight class="preprocessor"></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="13"><highlight class="normal"></highlight></codeline>
+<codeline lineno="14"><highlight class="normal"></highlight></codeline>
+<codeline lineno="15"><highlight class="normal"></highlight><highlight class="comment">/*---------------------Control<sp/>mode<sp/>for<sp/>application---------------------------------*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="16" refid="gpt__common_8h_1a22ac357d65c055f7bf4366faf544a929" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">enum</highlight><highlight class="normal"><sp/>{</highlight></codeline>
+<codeline lineno="17" refid="gpt__common_8h_1a22ac357d65c055f7bf4366faf544a929ae297d0e7a9c23690449f29f6a96e976e" refkind="member"><highlight class="normal"><sp/><sp/><ref refid="gpt__common_8h_1a22ac357d65c055f7bf4366faf544a929ae297d0e7a9c23690449f29f6a96e976e" kindref="member">GPT_CHANNEL0</ref><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>=<sp/>0,<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="18" refid="gpt__common_8h_1a22ac357d65c055f7bf4366faf544a929ae280f653aa1a27c6d7127a7a7bd0b438" refkind="member"><highlight class="normal"><sp/><sp/><ref refid="gpt__common_8h_1a22ac357d65c055f7bf4366faf544a929ae280f653aa1a27c6d7127a7a7bd0b438" kindref="member">GPT_CHANNEL1</ref><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>=<sp/>1,<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="19" refid="gpt__common_8h_1a22ac357d65c055f7bf4366faf544a929a6aa03cc23559f59a6777dfffe2f97827" refkind="member"><highlight class="normal"><sp/><sp/><ref refid="gpt__common_8h_1a22ac357d65c055f7bf4366faf544a929a6aa03cc23559f59a6777dfffe2f97827" kindref="member">GPT_CHANNEL2</ref><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>=<sp/>2,<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="20" refid="gpt__common_8h_1a22ac357d65c055f7bf4366faf544a929ac758423f0487f4b2409753fca6cefc21" refkind="member"><highlight class="normal"><sp/><sp/><ref refid="gpt__common_8h_1a22ac357d65c055f7bf4366faf544a929ac758423f0487f4b2409753fca6cefc21" kindref="member">GPT_CHANNEL3</ref><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>=<sp/>3,<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="21" refid="gpt__common_8h_1a22ac357d65c055f7bf4366faf544a929ab85f193fe2d732b50de6f389f5904287" refkind="member"><highlight class="normal"><sp/><sp/><ref refid="gpt__common_8h_1a22ac357d65c055f7bf4366faf544a929ab85f193fe2d732b50de6f389f5904287" kindref="member">GPT_CHANNEL4</ref><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>=<sp/>4,<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="22" refid="gpt__common_8h_1a22ac357d65c055f7bf4366faf544a929a4080b4922a633d989aa0fac8d7b72436" refkind="member"><highlight class="normal"><sp/><sp/><ref refid="gpt__common_8h_1a22ac357d65c055f7bf4366faf544a929a4080b4922a633d989aa0fac8d7b72436" kindref="member">GPT_CHANNEL5</ref><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>=<sp/>5,<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="23" refid="gpt__common_8h_1a22ac357d65c055f7bf4366faf544a929a459ec83cf18f4c72fe8f81713725e56f" refkind="member"><highlight class="normal"><sp/><sp/><ref refid="gpt__common_8h_1a22ac357d65c055f7bf4366faf544a929a459ec83cf18f4c72fe8f81713725e56f" kindref="member">GPT_CHANNEL6</ref><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>=<sp/>6,<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="24" refid="gpt__common_8h_1a22ac357d65c055f7bf4366faf544a929a21c89138c7107a7f2ce8ffad628a3320" refkind="member"><highlight class="normal"><sp/><sp/><ref refid="gpt__common_8h_1a22ac357d65c055f7bf4366faf544a929a21c89138c7107a7f2ce8ffad628a3320" kindref="member">GPT_CHANNEL7</ref><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>=<sp/>7,<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="25"><highlight class="normal">}<sp/><ref refid="gpt__common_8h_1a22ac357d65c055f7bf4366faf544a929" kindref="member">GPT_CHANNEL_TYPE</ref>;</highlight></codeline>
+<codeline lineno="26"><highlight class="normal"></highlight></codeline>
+<codeline lineno="27"><highlight class="normal"></highlight></codeline>
+<codeline lineno="28"><highlight class="normal"></highlight></codeline>
+<codeline lineno="29"><highlight class="normal"></highlight><highlight class="comment">/******<sp/>GPT<sp/>specific<sp/>error<sp/>codes<sp/>*****/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="30"><highlight class="normal"></highlight><highlight class="comment">//<sp/>hardware<sp/>resource<sp/>confliction,<sp/>change<sp/>a<sp/>channel.</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="31" refid="gpt__common_8h_1ab9ea0560dc017add745ec99e76ddbf25" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_GPT_ERROR_HARDWARE_CONFLICTION<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(CSK_DRIVER_ERROR_SPECIFIC<sp/>-<sp/>1)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="32"><highlight class="normal"></highlight></codeline>
+<codeline lineno="33"><highlight class="normal"></highlight></codeline>
+<codeline lineno="34"><highlight class="normal"></highlight><highlight class="comment">/******<sp/>GPT<sp/>Event<sp/>*****/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="35" refid="gpt__common_8h_1af734aba3247dd064a13b68d5175fd001" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_GPT_EVENT_OVERFLOW<sp/><sp/><sp/><sp/><sp/><sp/>(1UL<sp/>&lt;&lt;<sp/>0)<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="36" refid="gpt__common_8h_1ae5e2cd50762e64ae9b8e974ccd54cbb9" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_GPT_EVENT_INPUTCAPTURE<sp/><sp/>(1UL<sp/>&lt;&lt;<sp/>1)<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="37" refid="gpt__common_8h_1a98d41503f507bb3d56f40c809870d705" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_GPT_EVENT_LEDC_TX_DONE<sp/><sp/>(1UL<sp/>&lt;&lt;<sp/>2)<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="38"><highlight class="normal"></highlight></codeline>
+<codeline lineno="39"><highlight class="normal"></highlight><highlight class="comment">/*---------------------Function<sp/>Interface<sp/>for<sp/>application---------------------------*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="40"><highlight class="normal"></highlight></codeline>
+<codeline lineno="44"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal">_CSK_GPT_STATUS</highlight></codeline>
+<codeline lineno="45"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="46"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/>configured<sp/>:8;<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="47" refid="gpt__common_8h_1ae41ed66456e2d2a16e052393bfd40425" refkind="member"><highlight class="normal">}<sp/><ref refid="gpt__common_8h_1ae41ed66456e2d2a16e052393bfd40425" kindref="member">CSK_GPT_STATUS</ref>;</highlight></codeline>
+<codeline lineno="48"><highlight class="normal"></highlight></codeline>
+<codeline lineno="49"><highlight class="normal"></highlight></codeline>
+<codeline lineno="50"><highlight class="normal"></highlight></codeline>
+<codeline lineno="57" refid="gpt__common_8h_1af93812a3838006877f19e7159112b294" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/>void</highlight></codeline>
+<codeline lineno="58"><highlight class="normal">(*<ref refid="gpt__common_8h_1af93812a3838006877f19e7159112b294" kindref="member">CSK_GPT_SignalEvent_t</ref>)(uint32_t<sp/>event,<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*<ref refid="structparam" kindref="compound">param</ref>);</highlight></codeline>
+<codeline lineno="59"><highlight class="normal"></highlight></codeline>
+<codeline lineno="63"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal">_CSK_GPT_CAPABILITIES</highlight></codeline>
+<codeline lineno="64"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="65"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/>channels<sp/>:8;<sp/><sp/></highlight></codeline>
+<codeline lineno="66" refid="gpt__common_8h_1a7a4df7e33e106ee181cce18dbc408a24" refkind="member"><highlight class="normal">}<sp/><ref refid="gpt__common_8h_1a7a4df7e33e106ee181cce18dbc408a24" kindref="member">CSK_GPT_CAPABILITIES</ref>;</highlight></codeline>
+<codeline lineno="67"><highlight class="normal"></highlight></codeline>
+<codeline lineno="75"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/><ref refid="group__GPT_1gaf4c16706375692a960bc52245913aa9c" kindref="member">GPT0</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="76"><highlight class="normal"></highlight></codeline>
+<codeline lineno="77"><highlight class="normal"></highlight></codeline>
+<codeline lineno="81"><highlight class="normal"><ref refid="Driver__Common_8h_1a5bb0cc88f57371dda97b753ecd447a99" kindref="member">CSK_DRIVER_VERSION</ref><sp/><ref refid="group__GPT__Exported__Functions__Group1_1gaa5fc2848ba4b553f3eae26cfe1b6b4a6" kindref="member">GPT_GetVersion</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="82"><highlight class="normal"></highlight></codeline>
+<codeline lineno="83"><highlight class="normal"></highlight></codeline>
+<codeline lineno="87"><highlight class="normal"><ref refid="Driver__GPT__Common_8h_1a7a4df7e33e106ee181cce18dbc408a24" kindref="member">CSK_GPT_CAPABILITIES</ref><sp/><ref refid="group__GPT__Exported__Functions__Group1_1ga36b0eb979d59c844494177c81541cdfd" kindref="member">GPT_GetCapabilities</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*pGpt);</highlight></codeline>
+<codeline lineno="88"><highlight class="normal"></highlight></codeline>
+<codeline lineno="89"><highlight class="normal"></highlight></codeline>
+<codeline lineno="93"><highlight class="normal">int32_t<sp/><ref refid="group__GPT__Exported__Functions__Group1_1gabeaafcd7a5cda32c85ed74d98c4be66c" kindref="member">GPT_Initialize</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*pGpt,<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*user_param);</highlight></codeline>
+<codeline lineno="94"><highlight class="normal"></highlight></codeline>
+<codeline lineno="95"><highlight class="normal"></highlight></codeline>
+<codeline lineno="99"><highlight class="normal">int32_t<sp/><ref refid="group__GPT__Exported__Functions__Group1_1ga1cebbfee56cd00971ff1f76ee99c063a" kindref="member">GPT_Uninitialize</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*pGpt);</highlight></codeline>
+<codeline lineno="100"><highlight class="normal"></highlight></codeline>
+<codeline lineno="101"><highlight class="normal"></highlight></codeline>
+<codeline lineno="105"><highlight class="normal">int32_t<sp/><ref refid="group__GPT__Exported__Functions__Group1_1gac6683ab074101cf5409ff669b2a7f209" kindref="member">GPT_PowerControl</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*pGpt,<sp/><ref refid="Driver__Common_8h_1acbec325fbdaf2e9c14bb4ddcef23d224" kindref="member">CSK_POWER_STATE</ref><sp/>state);</highlight></codeline>
+<codeline lineno="106"><highlight class="normal"></highlight></codeline>
+<codeline lineno="107"><highlight class="normal"></highlight></codeline>
+<codeline lineno="111"><highlight class="normal"><ref refid="Driver__GPT__Common_8h_1ae41ed66456e2d2a16e052393bfd40425" kindref="member">CSK_GPT_STATUS</ref><sp/><ref refid="group__GPT__Exported__Functions__Group2_1ga4a408a8f274ca9125d9d779fcfa4626e" kindref="member">GPT_GetStatus</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*pGpt);</highlight></codeline>
+<codeline lineno="112"><highlight class="normal"></highlight></codeline>
+<codeline lineno="113"><highlight class="normal"></highlight></codeline>
+<codeline lineno="114"><highlight class="normal"></highlight><highlight class="preprocessor">#endif<sp/></highlight><highlight class="comment">/*<sp/>__GPT_COMMON_H<sp/>*/</highlight><highlight class="preprocessor"></highlight></codeline>
+    </programlisting>
+    <location file="arcs-base/hal/chip/arcs/include/register/gpt_common.h"/>
+  </compounddef>
+</doxygen>

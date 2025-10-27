@@ -1,0 +1,6 @@
+var structWIFI__MAC__REG__STATECNTRLREG__BITS =
+[
+    [ "CURRENTSTATE", "structWIFI__MAC__REG__STATECNTRLREG__BITS.html#a4995607536838db22ea46d02d62ec50b", null ],
+    [ "NEXTSTATE", "structWIFI__MAC__REG__STATECNTRLREG__BITS.html#a8cde2b5504656a9ba6eb6967711bd63d", null ],
+    [ "RESV_8_31", "structWIFI__MAC__REG__STATECNTRLREG__BITS.html#af583d53b0ae4d8ae2d801782a59069cc", null ]
+];

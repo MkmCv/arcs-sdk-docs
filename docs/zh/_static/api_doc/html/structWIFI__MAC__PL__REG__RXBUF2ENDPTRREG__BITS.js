@@ -1,0 +1,5 @@
+var structWIFI__MAC__PL__REG__RXBUF2ENDPTRREG__BITS =
+[
+    [ "RESV_31_31", "structWIFI__MAC__PL__REG__RXBUF2ENDPTRREG__BITS.html#a72e5f7bbc127111f99ff3a91c9510c8f", null ],
+    [ "RXBUF2ENDPTR", "structWIFI__MAC__PL__REG__RXBUF2ENDPTRREG__BITS.html#a1279c11defdb3fb783cc000a1d21c6e9", null ]
+];

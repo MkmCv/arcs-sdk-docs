@@ -1,0 +1,17 @@
+var structWIFI__MAC__REG__ENCRCNTRLREG__BITS =
+[
+    [ "CLENRAM", "structWIFI__MAC__REG__ENCRCNTRLREG__BITS.html#a9cfb4172f791f33675a040b1b39db34e", null ],
+    [ "CTYPERAM", "structWIFI__MAC__REG__ENCRCNTRLREG__BITS.html#aad30881bd3f2ee9951111b4f0b981dfb", null ],
+    [ "KEYINDEXRAM", "structWIFI__MAC__REG__ENCRCNTRLREG__BITS.html#aca62de36f26a81c605a2f840d373d908", null ],
+    [ "NEWREAD", "structWIFI__MAC__REG__ENCRCNTRLREG__BITS.html#a1cc04d7d3a51224de9ec6067241afd6e", null ],
+    [ "NEWSEARCH", "structWIFI__MAC__REG__ENCRCNTRLREG__BITS.html#a8fd98cbd78081ff48909b313e1c6f691", null ],
+    [ "NEWWRITE", "structWIFI__MAC__REG__ENCRCNTRLREG__BITS.html#a86d062c6e33cde0421bb78edeb946789", null ],
+    [ "RESV_0_0", "structWIFI__MAC__REG__ENCRCNTRLREG__BITS.html#a203562134bba102745220e3eeef1577f", null ],
+    [ "RESV_11_11", "structWIFI__MAC__REG__ENCRCNTRLREG__BITS.html#aaa2d258497a075b2e8047a26f5d27f9e", null ],
+    [ "RESV_14_15", "structWIFI__MAC__REG__ENCRCNTRLREG__BITS.html#a3eee05c06beb104d593578da2b6e0377", null ],
+    [ "RESV_26_27", "structWIFI__MAC__REG__ENCRCNTRLREG__BITS.html#a73f7a89ccc74c387c50a74c67dc7edc8", null ],
+    [ "SEARCHERROR", "structWIFI__MAC__REG__ENCRCNTRLREG__BITS.html#a642398c72040751339d5dad1235b47da", null ],
+    [ "SPPRAM", "structWIFI__MAC__REG__ENCRCNTRLREG__BITS.html#a481e2314d6e67c125b45334bd97599c4", null ],
+    [ "USEDEFKEYRAM", "structWIFI__MAC__REG__ENCRCNTRLREG__BITS.html#a90c9ea488b3e4c39a5f90339ff1102ef", null ],
+    [ "VLANIDRAM", "structWIFI__MAC__REG__ENCRCNTRLREG__BITS.html#ad66b58f592e209c493e30cf1fa388173", null ]
+];

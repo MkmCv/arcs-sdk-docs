@@ -1,0 +1,754 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="Driver__IR_8h" kind="file" language="C++">
+    <compoundname>Driver_IR.h</compoundname>
+    <includes refid="Driver__Common_8h" local="yes">Driver_Common.h</includes>
+    <includedby refid="ir_8c" local="yes">arcs-base/hal/chip/arcs/driver/ir/ir.c</includedby>
+    <incdepgraph>
+      <node id="2">
+        <label>Driver_Common.h</label>
+        <link refid="Driver__Common_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+      </node>
+      <node id="1">
+        <label>arcs-base/hal/chip/arcs/include/Driver_IR.h</label>
+        <link refid="Driver__IR_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+      <node id="5">
+        <label>stdbool.h</label>
+      </node>
+      <node id="3">
+        <label>stddef.h</label>
+      </node>
+      <node id="4">
+        <label>stdint.h</label>
+      </node>
+    </incdepgraph>
+    <invincdepgraph>
+      <node id="2">
+        <label>arcs-base/hal/chip/arcs/driver/ir/ir.c</label>
+        <link refid="ir_8c"/>
+      </node>
+      <node id="1">
+        <label>arcs-base/hal/chip/arcs/include/Driver_IR.h</label>
+        <link refid="Driver__IR_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+    </invincdepgraph>
+    <sectiondef kind="define">
+      <memberdef kind="define" id="Driver__IR_8h_1aa89053a00b4bc02c128e1be2ffdf43e0" prot="public" static="no">
+        <name>CSK_IR_API_VERSION</name>
+        <initializer><ref refid="Driver__Common_8h_1ad534cba282ac5abf1c7b51aa313cc971" kindref="member">CSK_DRIVER_VERSION_MAJOR_MINOR</ref>(1,0)  /* API version */</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_IR.h" line="13" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_IR.h" bodystart="13" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__IR_8h_1a9baad61be47cc14ad3ff5d35fd57b2a8" prot="public" static="no">
+        <name>CSK_IR_CONTROL_Pos</name>
+        <initializer>0</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_IR.h" line="16" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_IR.h" bodystart="16" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__IR_8h_1ad5169e189796187f2afee1ce6666c498" prot="public" static="no">
+        <name>CSK_IR_CONTROL_Msk</name>
+        <initializer>(0xFUL &lt;&lt; <ref refid="Driver__IR_8h_1a9baad61be47cc14ad3ff5d35fd57b2a8" kindref="member">CSK_IR_CONTROL_Pos</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_IR.h" line="17" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_IR.h" bodystart="17" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__IR_8h_1a7da059a4eaa27af1f2546dcdc1d201df" prot="public" static="no">
+        <name>CSK_IR_CONTROL_SW_TIMEOUT_THRES</name>
+        <initializer>(0x1UL &lt;&lt; <ref refid="Driver__IR_8h_1a9baad61be47cc14ad3ff5d35fd57b2a8" kindref="member">CSK_IR_CONTROL_Pos</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_IR.h" line="20" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_IR.h" bodystart="20" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__IR_8h_1a2ddb893dbcbcde767d7798d87ef408a6" prot="public" static="no">
+        <name>CSK_IR_CONTROL_ABORT</name>
+        <initializer>(0x2UL &lt;&lt; <ref refid="Driver__IR_8h_1a9baad61be47cc14ad3ff5d35fd57b2a8" kindref="member">CSK_IR_CONTROL_Pos</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_IR.h" line="21" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_IR.h" bodystart="21" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__IR_8h_1ab44df952ead204bcb6996885f392d828" prot="public" static="no">
+        <name>CSK_IR_CONTROL_TX_REPEAT</name>
+        <initializer>(0x3UL &lt;&lt; <ref refid="Driver__IR_8h_1a9baad61be47cc14ad3ff5d35fd57b2a8" kindref="member">CSK_IR_CONTROL_Pos</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_IR.h" line="22" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_IR.h" bodystart="22" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__IR_8h_1a8aff589c56233f06831f92e26deca4f0" prot="public" static="no">
+        <name>CSK_IR_CONTROL_CLEAR_TX_FIFO</name>
+        <initializer>(0x4UL &lt;&lt; <ref refid="Driver__IR_8h_1a9baad61be47cc14ad3ff5d35fd57b2a8" kindref="member">CSK_IR_CONTROL_Pos</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_IR.h" line="23" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_IR.h" bodystart="23" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__IR_8h_1a7d29a61e7125eec60cfd60d810f944dc" prot="public" static="no">
+        <name>CSK_IR_CONTROL_CLEAR_RX_FIFO</name>
+        <initializer>(0x5UL &lt;&lt; <ref refid="Driver__IR_8h_1a9baad61be47cc14ad3ff5d35fd57b2a8" kindref="member">CSK_IR_CONTROL_Pos</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_IR.h" line="24" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_IR.h" bodystart="24" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__IR_8h_1a6771847565b61b9075891192cdd49534" prot="public" static="no">
+        <name>CSK_IR_SW_CARRY_Pos</name>
+        <initializer>4</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_IR.h" line="26" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_IR.h" bodystart="26" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__IR_8h_1a845be3b1f3882c97e0034401d7a66795" prot="public" static="no">
+        <name>CSK_IR_SW_CARRY_Msk</name>
+        <initializer>(1UL &lt;&lt; <ref refid="Driver__IR_8h_1a6771847565b61b9075891192cdd49534" kindref="member">CSK_IR_SW_CARRY_Pos</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_IR.h" line="27" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_IR.h" bodystart="27" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__IR_8h_1a1ada192444b1a3b6a586095a11b2545c" prot="public" static="no">
+        <name>CSK_IR_SW_CARRY_CONFIG</name>
+        <initializer>(1UL &lt;&lt; <ref refid="Driver__IR_8h_1a6771847565b61b9075891192cdd49534" kindref="member">CSK_IR_SW_CARRY_Pos</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_IR.h" line="28" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_IR.h" bodystart="28" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__IR_8h_1a8c39463241258172a00f78e45b27f8c9" prot="public" static="no">
+        <name>CSK_IR_DECODE_CONTROL_Pos</name>
+        <initializer>5</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_IR.h" line="30" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_IR.h" bodystart="30" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__IR_8h_1a4dbe771a8cd1f635bbac6bb1c6da431d" prot="public" static="no">
+        <name>CSK_IR_DECODE_CONTROL_Msk</name>
+        <initializer>(7UL &lt;&lt; <ref refid="Driver__IR_8h_1a8c39463241258172a00f78e45b27f8c9" kindref="member">CSK_IR_DECODE_CONTROL_Pos</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_IR.h" line="31" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_IR.h" bodystart="31" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__IR_8h_1a991f799999455ffa00a2596ea5e4012f" prot="public" static="no">
+        <name>CSK_IR_DECODE_CONTROL_EN</name>
+        <initializer>(0x1UL &lt;&lt; <ref refid="Driver__IR_8h_1a8c39463241258172a00f78e45b27f8c9" kindref="member">CSK_IR_DECODE_CONTROL_Pos</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_IR.h" line="32" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_IR.h" bodystart="32" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__IR_8h_1ac45bfb4d4e6725a0256951d1d9005ceb" prot="public" static="no">
+        <name>CSK_IR_DECODE_CONTROL_INPOL</name>
+        <initializer>(0x2UL &lt;&lt; <ref refid="Driver__IR_8h_1a8c39463241258172a00f78e45b27f8c9" kindref="member">CSK_IR_DECODE_CONTROL_Pos</ref>)</initializer>
+        <briefdescription>
+<para>Input polarity. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_IR.h" line="34" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_IR.h" bodystart="34" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__IR_8h_1ac3d9f43ce54cc23558304427eaa492c1" prot="public" static="no">
+        <name>CSK_IR_DECODE_CONTROL_OUTPOL</name>
+        <initializer>(0x3UL &lt;&lt; <ref refid="Driver__IR_8h_1a8c39463241258172a00f78e45b27f8c9" kindref="member">CSK_IR_DECODE_CONTROL_Pos</ref>)</initializer>
+        <briefdescription>
+<para>Output polarity. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_IR.h" line="36" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_IR.h" bodystart="36" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__IR_8h_1a6e196b4d417a328c5dedeae11f0cb525" prot="public" static="no">
+        <name>CSK_IR_DECODE_CONTROL_DET_THRE</name>
+        <initializer>(0x4UL &lt;&lt; <ref refid="Driver__IR_8h_1a8c39463241258172a00f78e45b27f8c9" kindref="member">CSK_IR_DECODE_CONTROL_Pos</ref>)</initializer>
+        <briefdescription>
+<para>Threshold of the carrier detected. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_IR.h" line="38" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_IR.h" bodystart="38" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__IR_8h_1a18e680a419a7240c30160ce2f8527806" prot="public" static="no">
+        <name>CSK_IR_DECODE_CONTROL_HIGH_THRE</name>
+        <initializer>(0x5UL &lt;&lt; <ref refid="Driver__IR_8h_1a8c39463241258172a00f78e45b27f8c9" kindref="member">CSK_IR_DECODE_CONTROL_Pos</ref>)</initializer>
+        <briefdescription>
+<para>Threshold of the high limited. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_IR.h" line="40" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_IR.h" bodystart="40" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__IR_8h_1afc68bd0f1e269837812dfb77c9793d41" prot="public" static="no">
+        <name>CSK_IR_DECODE_CONTROL_LOW_THRE</name>
+        <initializer>(0x6UL &lt;&lt; <ref refid="Driver__IR_8h_1a8c39463241258172a00f78e45b27f8c9" kindref="member">CSK_IR_DECODE_CONTROL_Pos</ref>)</initializer>
+        <briefdescription>
+<para>Threshold of the low limited. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_IR.h" line="42" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_IR.h" bodystart="42" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__IR_8h_1a09d79c6e7f16ffc59c6a905a0b5b3593" prot="public" static="no">
+        <name>CSK_IR_EVENT_HW_SEND_COMPLETE</name>
+        <initializer>(0x1UL &lt;&lt; 0)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_IR.h" line="45" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_IR.h" bodystart="45" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__IR_8h_1a9cd0de339ebce2410f6674723eff7d86" prot="public" static="no">
+        <name>CSK_IR_EVENT_HW_RECEIVE_COMPLETE</name>
+        <initializer>(0x1UL &lt;&lt; 1)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_IR.h" line="46" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_IR.h" bodystart="46" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__IR_8h_1ad4a556297b864927819f0d567512c45f" prot="public" static="no">
+        <name>CSK_IR_EVENT_HW_TX_REPEAT_COMPLETE</name>
+        <initializer>(0x1UL &lt;&lt; 2)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_IR.h" line="47" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_IR.h" bodystart="47" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__IR_8h_1a0fb40c21d2729e4c3cb02e3ddef41eb4" prot="public" static="no">
+        <name>CSK_IR_EVENT_HW_RX_REPEAT_TRIGGER</name>
+        <initializer>(0x1UL &lt;&lt; 3)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_IR.h" line="48" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_IR.h" bodystart="48" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__IR_8h_1a0789ba57f0bc8f31ce82f6422a22bf62" prot="public" static="no">
+        <name>CSK_IR_EVENT_HW_ADDRESS_VERIFY_ERROR</name>
+        <initializer>(0x1UL &lt;&lt; 4)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_IR.h" line="49" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_IR.h" bodystart="49" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__IR_8h_1ac648586943c35cee76e2b9b439a0b0a2" prot="public" static="no">
+        <name>CSK_IR_EVENT_HW_COMMAND_VERIFY_ERROR</name>
+        <initializer>(0x1UL &lt;&lt; 5)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_IR.h" line="50" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_IR.h" bodystart="50" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__IR_8h_1a8bb0610e448cf7fd78acc1210b6815f5" prot="public" static="no">
+        <name>CSK_IR_EVENT_SW_SEND_COMPLETE</name>
+        <initializer>(0x1UL &lt;&lt; 6)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_IR.h" line="51" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_IR.h" bodystart="51" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__IR_8h_1a2bc015cbdd031caa9a1654f6f74897c8" prot="public" static="no">
+        <name>CSK_IR_EVENT_SW_RECEIVE_COMPLETE</name>
+        <initializer>(0x1UL &lt;&lt; 7)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_IR.h" line="52" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_IR.h" bodystart="52" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__IR_8h_1aa478976d1c9979718914f88c9770a9fe" prot="public" static="no">
+        <name>CSK_IR_EVENT_SW_RECEIVE_TIMEOUT</name>
+        <initializer>(0x1UL &lt;&lt; 8)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_IR.h" line="53" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_IR.h" bodystart="53" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="enum">
+      <memberdef kind="enum" id="Driver__IR_8h_1ae9b85ca6cdb4039d56cbd72c2d80ea62" prot="public" static="no" strong="no">
+        <type></type>
+        <name>IR_MODE</name>
+        <enumvalue id="Driver__IR_8h_1ae9b85ca6cdb4039d56cbd72c2d80ea62ab5f1d81144c1f2d34c9c26e4f27149bb" prot="public">
+          <name>IR_MODE_CUSTOM</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="Driver__IR_8h_1ae9b85ca6cdb4039d56cbd72c2d80ea62a41ca90126747282de0ba377be9ff0c16" prot="public">
+          <name>IR_MODE_NEC</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="Driver__IR_8h_1ae9b85ca6cdb4039d56cbd72c2d80ea62aa62b21cd6150a74530fb1c732f7e842d" prot="public">
+          <name>IR_MODE_TOSHIBA_9012</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="Driver__IR_8h_1ae9b85ca6cdb4039d56cbd72c2d80ea62a54e60b04d3bdf98887052566467ac9ff" prot="public">
+          <name>IR_MODE_PHILIPS_RC5</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_IR.h" line="55" column="1" bodyfile="arcs-base/hal/chip/arcs/include/Driver_IR.h" bodystart="55" bodyend="60"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="typedef">
+      <memberdef kind="typedef" id="Driver__IR_8h_1a018947fd555a8d137b132fd9705fa832" prot="public" static="no">
+        <type>void(*</type>
+        <definition>typedef void(* CSK_IR_SignalEvent_t) (uint32_t event, void *workspace)</definition>
+        <argsstring>)(uint32_t event, void *workspace)</argsstring>
+        <name>CSK_IR_SignalEvent_t</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_IR.h" line="62" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_IR.h" bodystart="62" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="func">
+      <memberdef kind="function" id="Driver__IR_8h_1a8f74c177a51afb62ad1eeb8c94bcd090" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t IR_Initialize</definition>
+        <argsstring>(void *res, CSK_IR_SignalEvent_t cb_event, void *workspace)</argsstring>
+        <name>IR_Initialize</name>
+        <param>
+          <type>void *</type>
+          <declname>res</declname>
+        </param>
+        <param>
+          <type><ref refid="Driver__IR_8h_1a018947fd555a8d137b132fd9705fa832" kindref="member">CSK_IR_SignalEvent_t</ref></type>
+          <declname>cb_event</declname>
+        </param>
+        <param>
+          <type>void *</type>
+          <declname>workspace</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_IR.h" line="64" column="10" bodyfile="arcs-base/hal/chip/arcs/driver/ir/ir.c" bodystart="184" bodyend="212" declfile="arcs-base/hal/chip/arcs/include/Driver_IR.h" declline="64" declcolumn="10"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__IR_8h_1aa726180ff6e30def4475345890d8540d" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t IR_Uninitialize</definition>
+        <argsstring>(void *res)</argsstring>
+        <name>IR_Uninitialize</name>
+        <param>
+          <type>void *</type>
+          <declname>res</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_IR.h" line="66" column="10" bodyfile="arcs-base/hal/chip/arcs/driver/ir/ir.c" bodystart="214" bodyend="236" declfile="arcs-base/hal/chip/arcs/include/Driver_IR.h" declline="66" declcolumn="10"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__IR_8h_1abb4426e6b8730054dc33b4e7c50d4baa" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t IR_PowerControl</definition>
+        <argsstring>(void *res, CSK_POWER_STATE state)</argsstring>
+        <name>IR_PowerControl</name>
+        <param>
+          <type>void *</type>
+          <declname>res</declname>
+        </param>
+        <param>
+          <type><ref refid="Driver__Common_8h_1acbec325fbdaf2e9c14bb4ddcef23d224" kindref="member">CSK_POWER_STATE</ref></type>
+          <declname>state</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_IR.h" line="68" column="10" bodyfile="arcs-base/hal/chip/arcs/driver/ir/ir.c" bodystart="238" bodyend="313" declfile="arcs-base/hal/chip/arcs/include/Driver_IR.h" declline="68" declcolumn="10"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__IR_8h_1a7a18da11feea32317a18e6a14f7ea622" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t IR_Control</definition>
+        <argsstring>(void *res, uint32_t control, uint32_t arg)</argsstring>
+        <name>IR_Control</name>
+        <param>
+          <type>void *</type>
+          <declname>res</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>control</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>arg</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_IR.h" line="70" column="10" bodyfile="arcs-base/hal/chip/arcs/driver/ir/ir.c" bodystart="315" bodyend="482" declfile="arcs-base/hal/chip/arcs/include/Driver_IR.h" declline="70" declcolumn="10"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__IR_8h_1a5216d2a9b95b6041807c5e2ff415302b" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t IR_HW_Send</definition>
+        <argsstring>(void *res, IR_MODE mode, uint16_t address, uint16_t command)</argsstring>
+        <name>IR_HW_Send</name>
+        <param>
+          <type>void *</type>
+          <declname>res</declname>
+        </param>
+        <param>
+          <type><ref refid="Driver__IR_8h_1ae9b85ca6cdb4039d56cbd72c2d80ea62" kindref="member">IR_MODE</ref></type>
+          <declname>mode</declname>
+        </param>
+        <param>
+          <type>uint16_t</type>
+          <declname>address</declname>
+        </param>
+        <param>
+          <type>uint16_t</type>
+          <declname>command</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_IR.h" line="72" column="10" bodyfile="arcs-base/hal/chip/arcs/driver/ir/ir.c" bodystart="484" bodyend="564" declfile="arcs-base/hal/chip/arcs/include/Driver_IR.h" declline="72" declcolumn="10"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__IR_8h_1a263e4807c14a5cb94d5a4af9b220dfdc" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t IR_HW_Receive</definition>
+        <argsstring>(void *res, IR_MODE mode, uint16_t *address, uint16_t *command)</argsstring>
+        <name>IR_HW_Receive</name>
+        <param>
+          <type>void *</type>
+          <declname>res</declname>
+        </param>
+        <param>
+          <type><ref refid="Driver__IR_8h_1ae9b85ca6cdb4039d56cbd72c2d80ea62" kindref="member">IR_MODE</ref></type>
+          <declname>mode</declname>
+        </param>
+        <param>
+          <type>uint16_t *</type>
+          <declname>address</declname>
+        </param>
+        <param>
+          <type>uint16_t *</type>
+          <declname>command</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_IR.h" line="74" column="10" bodyfile="arcs-base/hal/chip/arcs/driver/ir/ir.c" bodystart="567" bodyend="640" declfile="arcs-base/hal/chip/arcs/include/Driver_IR.h" declline="74" declcolumn="10"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__IR_8h_1a76abcf744604922fdea0a85ab7ce9441" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t IR_SW_Send</definition>
+        <argsstring>(void *res, uint16_t *data, uint32_t num)</argsstring>
+        <name>IR_SW_Send</name>
+        <param>
+          <type>void *</type>
+          <declname>res</declname>
+        </param>
+        <param>
+          <type>uint16_t *</type>
+          <declname>data</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>num</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_IR.h" line="76" column="10" bodyfile="arcs-base/hal/chip/arcs/driver/ir/ir.c" bodystart="644" bodyend="720" declfile="arcs-base/hal/chip/arcs/include/Driver_IR.h" declline="76" declcolumn="10"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__IR_8h_1acc15f9d37d72ee491519ddce054a3d60" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t IR_SW_Receive</definition>
+        <argsstring>(void *res, int16_t *data, uint32_t num)</argsstring>
+        <name>IR_SW_Receive</name>
+        <param>
+          <type>void *</type>
+          <declname>res</declname>
+        </param>
+        <param>
+          <type>int16_t *</type>
+          <declname>data</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>num</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_IR.h" line="78" column="10" bodyfile="arcs-base/hal/chip/arcs/driver/ir/ir.c" bodystart="724" bodyend="799" declfile="arcs-base/hal/chip/arcs/include/Driver_IR.h" declline="78" declcolumn="10"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__IR_8h_1a5e2598d8ede687cb13dadca418aabee5" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>uint32_t</type>
+        <definition>uint32_t IR_GetTxCount</definition>
+        <argsstring>(void *res)</argsstring>
+        <name>IR_GetTxCount</name>
+        <param>
+          <type>void *</type>
+          <declname>res</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_IR.h" line="80" column="10" bodyfile="arcs-base/hal/chip/arcs/driver/ir/ir.c" bodystart="801" bodyend="807" declfile="arcs-base/hal/chip/arcs/include/Driver_IR.h" declline="80" declcolumn="10"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__IR_8h_1a34b23ba4e62f683514492c25a2dee844" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>uint32_t</type>
+        <definition>uint32_t IR_GetRxCount</definition>
+        <argsstring>(void *res)</argsstring>
+        <name>IR_GetRxCount</name>
+        <param>
+          <type>void *</type>
+          <declname>res</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_IR.h" line="82" column="10" bodyfile="arcs-base/hal/chip/arcs/driver/ir/ir.c" bodystart="809" bodyend="815" declfile="arcs-base/hal/chip/arcs/include/Driver_IR.h" declline="82" declcolumn="10"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__IR_8h_1a5917de1bb8446776aff8815d0249fc51" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void *</type>
+        <definition>void * IR0</definition>
+        <argsstring>(void)</argsstring>
+        <name>IR0</name>
+        <param>
+          <type>void</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_IR.h" line="84" column="6" bodyfile="arcs-base/hal/chip/arcs/driver/ir/ir.c" bodystart="180" bodyend="182" declfile="arcs-base/hal/chip/arcs/include/Driver_IR.h" declline="84" declcolumn="6"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="comment">/*</highlight></codeline>
+<codeline lineno="2"><highlight class="comment"><sp/>*<sp/>Driver_IR.h</highlight></codeline>
+<codeline lineno="3"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="4"><highlight class="comment"><sp/>*<sp/><sp/>Created<sp/>on:<sp/>2020年8月11日</highlight></codeline>
+<codeline lineno="5"><highlight class="comment"><sp/>*<sp/><sp/><sp/><sp/><sp/><sp/>Author:<sp/>USER</highlight></codeline>
+<codeline lineno="6"><highlight class="comment"><sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="7"><highlight class="normal"></highlight></codeline>
+<codeline lineno="8"><highlight class="normal"></highlight><highlight class="preprocessor">#ifndef<sp/>INCLUDE_DRIVER_DRIVER_IR_H_</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="9"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>INCLUDE_DRIVER_DRIVER_IR_H_</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="10"><highlight class="normal"></highlight></codeline>
+<codeline lineno="11"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="Driver__Common_8h" kindref="compound">Driver_Common.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="12"><highlight class="normal"></highlight></codeline>
+<codeline lineno="13" refid="Driver__IR_8h_1aa89053a00b4bc02c128e1be2ffdf43e0" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_IR_API_VERSION<sp/>CSK_DRIVER_VERSION_MAJOR_MINOR(1,0)<sp/><sp/></highlight><highlight class="comment">/*<sp/>API<sp/>version<sp/>*/</highlight><highlight class="preprocessor"></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="14"><highlight class="normal"></highlight></codeline>
+<codeline lineno="15"><highlight class="normal"></highlight><highlight class="comment">//<sp/>adjust<sp/>pos<sp/>value</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="16" refid="Driver__IR_8h_1a9baad61be47cc14ad3ff5d35fd57b2a8" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_IR_CONTROL_Pos<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>0</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="17" refid="Driver__IR_8h_1ad5169e189796187f2afee1ce6666c498" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_IR_CONTROL_Msk<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0xFUL<sp/>&lt;&lt;<sp/>CSK_IR_CONTROL_Pos)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="18"><highlight class="normal"></highlight></codeline>
+<codeline lineno="19"><highlight class="normal"></highlight><highlight class="comment">/*-----<sp/>IR<sp/>Control<sp/>Codes:<sp/>Miscellaneous<sp/>Controls<sp/><sp/>-----*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="20" refid="Driver__IR_8h_1a7da059a4eaa27af1f2546dcdc1d201df" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_IR_CONTROL_SW_TIMEOUT_THRES<sp/><sp/><sp/><sp/><sp/><sp/>(0x1UL<sp/>&lt;&lt;<sp/>CSK_IR_CONTROL_Pos)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="21" refid="Driver__IR_8h_1a2ddb893dbcbcde767d7798d87ef408a6" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_IR_CONTROL_ABORT<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x2UL<sp/>&lt;&lt;<sp/>CSK_IR_CONTROL_Pos)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="22" refid="Driver__IR_8h_1ab44df952ead204bcb6996885f392d828" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_IR_CONTROL_TX_REPEAT<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x3UL<sp/>&lt;&lt;<sp/>CSK_IR_CONTROL_Pos)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="23" refid="Driver__IR_8h_1a8aff589c56233f06831f92e26deca4f0" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_IR_CONTROL_CLEAR_TX_FIFO<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x4UL<sp/>&lt;&lt;<sp/>CSK_IR_CONTROL_Pos)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="24" refid="Driver__IR_8h_1a7d29a61e7125eec60cfd60d810f944dc" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_IR_CONTROL_CLEAR_RX_FIFO<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x5UL<sp/>&lt;&lt;<sp/>CSK_IR_CONTROL_Pos)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="25"><highlight class="normal"></highlight></codeline>
+<codeline lineno="26" refid="Driver__IR_8h_1a6771847565b61b9075891192cdd49534" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_IR_SW_CARRY_Pos<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>4</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="27" refid="Driver__IR_8h_1a845be3b1f3882c97e0034401d7a66795" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_IR_SW_CARRY_Msk<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(1UL<sp/>&lt;&lt;<sp/>CSK_IR_SW_CARRY_Pos)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="28" refid="Driver__IR_8h_1a1ada192444b1a3b6a586095a11b2545c" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_IR_SW_CARRY_CONFIG<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(1UL<sp/>&lt;&lt;<sp/>CSK_IR_SW_CARRY_Pos)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="29"><highlight class="normal"></highlight></codeline>
+<codeline lineno="30" refid="Driver__IR_8h_1a8c39463241258172a00f78e45b27f8c9" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_IR_DECODE_CONTROL_Pos<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>5</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="31" refid="Driver__IR_8h_1a4dbe771a8cd1f635bbac6bb1c6da431d" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_IR_DECODE_CONTROL_Msk<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(7UL<sp/>&lt;&lt;<sp/>CSK_IR_DECODE_CONTROL_Pos)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="32" refid="Driver__IR_8h_1a991f799999455ffa00a2596ea5e4012f" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_IR_DECODE_CONTROL_EN<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x1UL<sp/>&lt;&lt;<sp/>CSK_IR_DECODE_CONTROL_Pos)</highlight></codeline>
+<codeline lineno="34" refid="Driver__IR_8h_1ac45bfb4d4e6725a0256951d1d9005ceb" refkind="member"><highlight class="preprocessor">#define<sp/>CSK_IR_DECODE_CONTROL_INPOL<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x2UL<sp/>&lt;&lt;<sp/>CSK_IR_DECODE_CONTROL_Pos)</highlight></codeline>
+<codeline lineno="36" refid="Driver__IR_8h_1ac3d9f43ce54cc23558304427eaa492c1" refkind="member"><highlight class="preprocessor">#define<sp/>CSK_IR_DECODE_CONTROL_OUTPOL<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x3UL<sp/>&lt;&lt;<sp/>CSK_IR_DECODE_CONTROL_Pos)</highlight></codeline>
+<codeline lineno="38" refid="Driver__IR_8h_1a6e196b4d417a328c5dedeae11f0cb525" refkind="member"><highlight class="preprocessor">#define<sp/>CSK_IR_DECODE_CONTROL_DET_THRE<sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x4UL<sp/>&lt;&lt;<sp/>CSK_IR_DECODE_CONTROL_Pos)</highlight></codeline>
+<codeline lineno="40" refid="Driver__IR_8h_1a18e680a419a7240c30160ce2f8527806" refkind="member"><highlight class="preprocessor">#define<sp/>CSK_IR_DECODE_CONTROL_HIGH_THRE<sp/><sp/><sp/><sp/><sp/><sp/>(0x5UL<sp/>&lt;&lt;<sp/>CSK_IR_DECODE_CONTROL_Pos)</highlight></codeline>
+<codeline lineno="42" refid="Driver__IR_8h_1afc68bd0f1e269837812dfb77c9793d41" refkind="member"><highlight class="preprocessor">#define<sp/>CSK_IR_DECODE_CONTROL_LOW_THRE<sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x6UL<sp/>&lt;&lt;<sp/>CSK_IR_DECODE_CONTROL_Pos)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="43"><highlight class="normal"></highlight></codeline>
+<codeline lineno="44"><highlight class="normal"></highlight><highlight class="comment">/************IR<sp/>Event**************/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="45" refid="Driver__IR_8h_1a09d79c6e7f16ffc59c6a905a0b5b3593" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_IR_EVENT_HW_SEND_COMPLETE<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x1UL<sp/>&lt;&lt;<sp/>0)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="46" refid="Driver__IR_8h_1a9cd0de339ebce2410f6674723eff7d86" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_IR_EVENT_HW_RECEIVE_COMPLETE<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x1UL<sp/>&lt;&lt;<sp/>1)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="47" refid="Driver__IR_8h_1ad4a556297b864927819f0d567512c45f" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_IR_EVENT_HW_TX_REPEAT_COMPLETE<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x1UL<sp/>&lt;&lt;<sp/>2)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="48" refid="Driver__IR_8h_1a0fb40c21d2729e4c3cb02e3ddef41eb4" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_IR_EVENT_HW_RX_REPEAT_TRIGGER<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x1UL<sp/>&lt;&lt;<sp/>3)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="49" refid="Driver__IR_8h_1a0789ba57f0bc8f31ce82f6422a22bf62" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_IR_EVENT_HW_ADDRESS_VERIFY_ERROR<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x1UL<sp/>&lt;&lt;<sp/>4)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="50" refid="Driver__IR_8h_1ac648586943c35cee76e2b9b439a0b0a2" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_IR_EVENT_HW_COMMAND_VERIFY_ERROR<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x1UL<sp/>&lt;&lt;<sp/>5)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="51" refid="Driver__IR_8h_1a8bb0610e448cf7fd78acc1210b6815f5" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_IR_EVENT_SW_SEND_COMPLETE<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x1UL<sp/>&lt;&lt;<sp/>6)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="52" refid="Driver__IR_8h_1a2bc015cbdd031caa9a1654f6f74897c8" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_IR_EVENT_SW_RECEIVE_COMPLETE<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x1UL<sp/>&lt;&lt;<sp/>7)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="53" refid="Driver__IR_8h_1aa478976d1c9979718914f88c9770a9fe" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_IR_EVENT_SW_RECEIVE_TIMEOUT<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x1UL<sp/>&lt;&lt;<sp/>8)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="54"><highlight class="normal"></highlight></codeline>
+<codeline lineno="55" refid="Driver__IR_8h_1ae9b85ca6cdb4039d56cbd72c2d80ea62" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">enum</highlight><highlight class="normal"><sp/>{</highlight></codeline>
+<codeline lineno="56" refid="Driver__IR_8h_1ae9b85ca6cdb4039d56cbd72c2d80ea62ab5f1d81144c1f2d34c9c26e4f27149bb" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__IR_8h_1ae9b85ca6cdb4039d56cbd72c2d80ea62ab5f1d81144c1f2d34c9c26e4f27149bb" kindref="member">IR_MODE_CUSTOM</ref>,</highlight></codeline>
+<codeline lineno="57" refid="Driver__IR_8h_1ae9b85ca6cdb4039d56cbd72c2d80ea62a41ca90126747282de0ba377be9ff0c16" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__IR_8h_1ae9b85ca6cdb4039d56cbd72c2d80ea62a41ca90126747282de0ba377be9ff0c16" kindref="member">IR_MODE_NEC</ref>,</highlight></codeline>
+<codeline lineno="58" refid="Driver__IR_8h_1ae9b85ca6cdb4039d56cbd72c2d80ea62aa62b21cd6150a74530fb1c732f7e842d" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__IR_8h_1ae9b85ca6cdb4039d56cbd72c2d80ea62aa62b21cd6150a74530fb1c732f7e842d" kindref="member">IR_MODE_TOSHIBA_9012</ref>,</highlight></codeline>
+<codeline lineno="59" refid="Driver__IR_8h_1ae9b85ca6cdb4039d56cbd72c2d80ea62a54e60b04d3bdf98887052566467ac9ff" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__IR_8h_1ae9b85ca6cdb4039d56cbd72c2d80ea62a54e60b04d3bdf98887052566467ac9ff" kindref="member">IR_MODE_PHILIPS_RC5</ref>,</highlight></codeline>
+<codeline lineno="60"><highlight class="normal">}<sp/><ref refid="Driver__IR_8h_1ae9b85ca6cdb4039d56cbd72c2d80ea62" kindref="member">IR_MODE</ref>;</highlight></codeline>
+<codeline lineno="61"><highlight class="normal"></highlight></codeline>
+<codeline lineno="62" refid="Driver__IR_8h_1a018947fd555a8d137b132fd9705fa832" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/>void<sp/>(*<ref refid="Driver__IR_8h_1a018947fd555a8d137b132fd9705fa832" kindref="member">CSK_IR_SignalEvent_t</ref>)<sp/>(uint32_t<sp/>event,<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/>workspace);</highlight></codeline>
+<codeline lineno="63"><highlight class="normal"></highlight></codeline>
+<codeline lineno="64"><highlight class="normal">int32_t<sp/><sp/><ref refid="Driver__IR_8h_1a8f74c177a51afb62ad1eeb8c94bcd090" kindref="member">IR_Initialize</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*res,<sp/><ref refid="Driver__IR_8h_1a018947fd555a8d137b132fd9705fa832" kindref="member">CSK_IR_SignalEvent_t</ref><sp/>cb_event,<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/>workspace);</highlight></codeline>
+<codeline lineno="65"><highlight class="normal"></highlight></codeline>
+<codeline lineno="66"><highlight class="normal">int32_t<sp/><sp/><ref refid="Driver__IR_8h_1aa726180ff6e30def4475345890d8540d" kindref="member">IR_Uninitialize</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/>res);</highlight></codeline>
+<codeline lineno="67"><highlight class="normal"></highlight></codeline>
+<codeline lineno="68"><highlight class="normal">int32_t<sp/><sp/><ref refid="Driver__IR_8h_1abb4426e6b8730054dc33b4e7c50d4baa" kindref="member">IR_PowerControl</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*res,<sp/><ref refid="Driver__Common_8h_1acbec325fbdaf2e9c14bb4ddcef23d224" kindref="member">CSK_POWER_STATE</ref><sp/>state);</highlight></codeline>
+<codeline lineno="69"><highlight class="normal"></highlight></codeline>
+<codeline lineno="70"><highlight class="normal">int32_t<sp/><sp/><ref refid="Driver__IR_8h_1a7a18da11feea32317a18e6a14f7ea622" kindref="member">IR_Control</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*res,<sp/>uint32_t<sp/>control,<sp/>uint32_t<sp/>arg);</highlight></codeline>
+<codeline lineno="71"><highlight class="normal"></highlight></codeline>
+<codeline lineno="72"><highlight class="normal">int32_t<sp/><sp/><ref refid="Driver__IR_8h_1a5216d2a9b95b6041807c5e2ff415302b" kindref="member">IR_HW_Send</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*res,<sp/><ref refid="Driver__IR_8h_1ae9b85ca6cdb4039d56cbd72c2d80ea62" kindref="member">IR_MODE</ref><sp/><ref refid="lis__ocr_8c_1a78aa289127d1375124bf86f41b213372" kindref="member">mode</ref>,<sp/>uint16_t<sp/>address,<sp/>uint16_t<sp/>command);</highlight></codeline>
+<codeline lineno="73"><highlight class="normal"></highlight></codeline>
+<codeline lineno="74"><highlight class="normal">int32_t<sp/><sp/><ref refid="Driver__IR_8h_1a263e4807c14a5cb94d5a4af9b220dfdc" kindref="member">IR_HW_Receive</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*res,<sp/><ref refid="Driver__IR_8h_1ae9b85ca6cdb4039d56cbd72c2d80ea62" kindref="member">IR_MODE</ref><sp/><ref refid="lis__ocr_8c_1a78aa289127d1375124bf86f41b213372" kindref="member">mode</ref>,<sp/>uint16_t<sp/>*address,<sp/>uint16_t<sp/>*command);</highlight></codeline>
+<codeline lineno="75"><highlight class="normal"></highlight></codeline>
+<codeline lineno="76"><highlight class="normal">int32_t<sp/><sp/><ref refid="Driver__IR_8h_1a76abcf744604922fdea0a85ab7ce9441" kindref="member">IR_SW_Send</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*res,<sp/>uint16_t<sp/>*data,<sp/>uint32_t<sp/>num);</highlight></codeline>
+<codeline lineno="77"><highlight class="normal"></highlight></codeline>
+<codeline lineno="78"><highlight class="normal">int32_t<sp/><sp/><ref refid="Driver__IR_8h_1acc15f9d37d72ee491519ddce054a3d60" kindref="member">IR_SW_Receive</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*res,<sp/>int16_t<sp/>*data,<sp/>uint32_t<sp/>num);</highlight></codeline>
+<codeline lineno="79"><highlight class="normal"></highlight></codeline>
+<codeline lineno="80"><highlight class="normal">uint32_t<sp/><ref refid="Driver__IR_8h_1a5e2598d8ede687cb13dadca418aabee5" kindref="member">IR_GetTxCount</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*res);</highlight></codeline>
+<codeline lineno="81"><highlight class="normal"></highlight></codeline>
+<codeline lineno="82"><highlight class="normal">uint32_t<sp/><ref refid="Driver__IR_8h_1a34b23ba4e62f683514492c25a2dee844" kindref="member">IR_GetRxCount</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*res);</highlight></codeline>
+<codeline lineno="83"><highlight class="normal"></highlight></codeline>
+<codeline lineno="84"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/><ref refid="Driver__IR_8h_1a5917de1bb8446776aff8815d0249fc51" kindref="member">IR0</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="85"><highlight class="normal"></highlight></codeline>
+<codeline lineno="86"><highlight class="normal"></highlight><highlight class="preprocessor">#endif<sp/></highlight><highlight class="comment">/*<sp/>INCLUDE_DRIVER_DRIVER_IR_H_<sp/>*/</highlight><highlight class="preprocessor"></highlight></codeline>
+    </programlisting>
+    <location file="arcs-base/hal/chip/arcs/include/Driver_IR.h"/>
+  </compounddef>
+</doxygen>

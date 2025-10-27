@@ -1,0 +1,8 @@
+var structWIFI__CRM__REG__DYNCFGMMC__CNTL__BITS =
+[
+    [ "DYNCFGMMC_DONE", "structWIFI__CRM__REG__DYNCFGMMC__CNTL__BITS.html#a0298ed0d8f8d8369f54b095def28ce3d", null ],
+    [ "DYNCFGMMC_START", "structWIFI__CRM__REG__DYNCFGMMC__CNTL__BITS.html#aabf07798f0493163040faa5ad3790a57", null ],
+    [ "FMETRE_DONE", "structWIFI__CRM__REG__DYNCFGMMC__CNTL__BITS.html#a4e1083b1cb4c6d36ebce435b73f811f0", null ],
+    [ "FMETRE_START", "structWIFI__CRM__REG__DYNCFGMMC__CNTL__BITS.html#a602a911ccdc1e680cc3ff2755aca4f92", null ],
+    [ "RESV_2_29", "structWIFI__CRM__REG__DYNCFGMMC__CNTL__BITS.html#a1184836719cb0f0187768bb3452c7e5c", null ]
+];

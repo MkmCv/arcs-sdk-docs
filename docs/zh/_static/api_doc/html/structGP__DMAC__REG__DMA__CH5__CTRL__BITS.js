@@ -1,0 +1,27 @@
+var structGP__DMAC__REG__DMA__CH5__CTRL__BITS =
+[
+    [ "CFG_AHB_LOCK_CH5", "structGP__DMAC__REG__DMA__CH5__CTRL__BITS.html#a63d95d2f5fffb899e172312c4c8c2ec9", null ],
+    [ "CFG_BLOCK_FINISH_MASK_CH5", "structGP__DMAC__REG__DMA__CH5__CTRL__BITS.html#a72ce178e22707be54ba0374be1d8debb", null ],
+    [ "CFG_CH_CG_FORCE_ON_CH5", "structGP__DMAC__REG__DMA__CH5__CTRL__BITS.html#a41af187bcbd79a1ad41816e11d8b8ebe", null ],
+    [ "CFG_CH_EN_CH5", "structGP__DMAC__REG__DMA__CH5__CTRL__BITS.html#ab5fc7382f892cfce399e1d2e7c2fbd59", null ],
+    [ "CFG_CH_HS_SEL_CH5", "structGP__DMAC__REG__DMA__CH5__CTRL__BITS.html#a3c9498766159ada8a6fc0b8e41266760", null ],
+    [ "CFG_CH_PRIO_CH5", "structGP__DMAC__REG__DMA__CH5__CTRL__BITS.html#aa402f92e132c84371889ac47cf06889f", null ],
+    [ "CFG_CH_START_CH5", "structGP__DMAC__REG__DMA__CH5__CTRL__BITS.html#a51db366599ab66ecb89632d1b8e1dd9a", null ],
+    [ "CFG_CH_STOP_CH5", "structGP__DMAC__REG__DMA__CH5__CTRL__BITS.html#a704a5f2355366c88539ec267957b5cd6", null ],
+    [ "CFG_CH_STOP_MODE_CH5", "structGP__DMAC__REG__DMA__CH5__CTRL__BITS.html#aa7ebe5d78bef232024d6f871142fec07", null ],
+    [ "CFG_DMA_AUTO_TFR_CH5", "structGP__DMAC__REG__DMA__CH5__CTRL__BITS.html#a0d8f5d90a4a31300f05a8576dfd2bfcd", null ],
+    [ "CFG_DSEN_CH5", "structGP__DMAC__REG__DMA__CH5__CTRL__BITS.html#acbd2c7f0fd6b4a59baf060aa525bfc98", null ],
+    [ "CFG_DST_BURST_LEN_CH5", "structGP__DMAC__REG__DMA__CH5__CTRL__BITS.html#a64a1f58aeefcd6b44fb12697dd929334", null ],
+    [ "CFG_DST_INC_CH5", "structGP__DMAC__REG__DMA__CH5__CTRL__BITS.html#a369c57597df74ba841e24331a25c3f70", null ],
+    [ "CFG_DST_PIPO_CH5", "structGP__DMAC__REG__DMA__CH5__CTRL__BITS.html#ab25224013b32e3d66aa8419069f8808e", null ],
+    [ "CFG_FLOW_CTRL_CH5", "structGP__DMAC__REG__DMA__CH5__CTRL__BITS.html#a1f37d9c721c3bcee5484001ccbf2c63f", null ],
+    [ "CFG_HALF_BLOCK_FINISH_MASK_CH5", "structGP__DMAC__REG__DMA__CH5__CTRL__BITS.html#a136ecd19eb02eb9710ff425e0fc6cb9f", null ],
+    [ "CFG_M2P_PRE_FETCH_EN_CH5", "structGP__DMAC__REG__DMA__CH5__CTRL__BITS.html#a91da7e01f1d40099ec1468479c089452", null ],
+    [ "CFG_READ_DONE_ACK_EN_CH5", "structGP__DMAC__REG__DMA__CH5__CTRL__BITS.html#aa63354abbc46ad65477db8a72cb8d3a9", null ],
+    [ "CFG_SGEN_CH5", "structGP__DMAC__REG__DMA__CH5__CTRL__BITS.html#ae74a71ecdc4a5f794338851670c78863", null ],
+    [ "CFG_SRC_BURST_LEN_CH5", "structGP__DMAC__REG__DMA__CH5__CTRL__BITS.html#afac26bda911a635de7a2e17db539b876", null ],
+    [ "CFG_SRC_INC_CH5", "structGP__DMAC__REG__DMA__CH5__CTRL__BITS.html#aca2aaadfe4786c14d296b1084d22ee61", null ],
+    [ "CFG_SRC_PIPO_CH5", "structGP__DMAC__REG__DMA__CH5__CTRL__BITS.html#a6d91336b4670ad59abd8f8468cabed6f", null ],
+    [ "CFG_TFR_MODE_CH5", "structGP__DMAC__REG__DMA__CH5__CTRL__BITS.html#acf7212beb434ed463e6ec5810c1f783c", null ],
+    [ "CFG_TRANS_SRC_BASE_UNIT_CH5", "structGP__DMAC__REG__DMA__CH5__CTRL__BITS.html#a96139425e69343a633c1bd0486c3d0d9", null ]
+];

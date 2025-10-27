@@ -1,0 +1,5 @@
+var structAON__CTRL__REG__EFU__REGDATA__SRAM__2P__BITS =
+[
+    [ "EFU_REGDATA_SRAM_2P_CONFIG", "structAON__CTRL__REG__EFU__REGDATA__SRAM__2P__BITS.html#a474b080ccb0abaf33c04f18793fe76a3", null ],
+    [ "RESV_12_31", "structAON__CTRL__REG__EFU__REGDATA__SRAM__2P__BITS.html#a36a757278783510b98b259677a8a4dfa", null ]
+];

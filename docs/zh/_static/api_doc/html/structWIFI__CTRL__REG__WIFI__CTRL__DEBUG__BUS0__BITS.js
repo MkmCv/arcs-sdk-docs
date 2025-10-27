@@ -1,0 +1,4 @@
+var structWIFI__CTRL__REG__WIFI__CTRL__DEBUG__BUS0__BITS =
+[
+    [ "WIFI_DEBUG_BUS_0", "structWIFI__CTRL__REG__WIFI__CTRL__DEBUG__BUS0__BITS.html#afd3557e21825f8c2d2b7be6993a9f23c", null ]
+];

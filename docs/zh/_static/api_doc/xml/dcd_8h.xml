@@ -1,0 +1,328 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="dcd_8h" kind="file" language="C++">
+    <compoundname>dcd.h</compoundname>
+    <includes refid="tusb__common_8h" local="yes">common/tusb_common.h</includes>
+    <includedby refid="usb__controller_8c" local="yes">arcs-base/hal/chip/arcs/driver/usb_subsys/controller/usb_controller.c</includedby>
+    <incdepgraph>
+      <node id="2">
+        <label>common/tusb_common.h</label>
+        <link refid="tusb__common_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+        <childnode refid="10" relation="include">
+        </childnode>
+        <childnode refid="11" relation="include">
+        </childnode>
+        <childnode refid="12" relation="include">
+        </childnode>
+        <childnode refid="13" relation="include">
+        </childnode>
+        <childnode refid="14" relation="include">
+        </childnode>
+      </node>
+      <node id="10">
+        <label>tusb_compiler.h</label>
+        <link refid="tusb__compiler_8h"/>
+      </node>
+      <node id="12">
+        <label>tusb_error.h</label>
+        <link refid="tusb__error_8h"/>
+        <childnode refid="8" relation="include">
+        </childnode>
+      </node>
+      <node id="13">
+        <label>tusb_types.h</label>
+        <link refid="tusb__types_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="10" relation="include">
+        </childnode>
+      </node>
+      <node id="11">
+        <label>tusb_verify.h</label>
+        <link refid="tusb__verify_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+        <childnode refid="10" relation="include">
+        </childnode>
+      </node>
+      <node id="1">
+        <label>arcs-base/hal/chip/arcs/driver/usb_subsys/device/dcd.h</label>
+        <link refid="dcd_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+      <node id="9">
+        <label>tusb_config.h</label>
+        <link refid="tusb__config_8h"/>
+      </node>
+      <node id="8">
+        <label>tusb_option.h</label>
+        <link refid="tusb__option_8h"/>
+        <childnode refid="9" relation="include">
+        </childnode>
+      </node>
+      <node id="14">
+        <label>log_print.h</label>
+        <link refid="log__print_8h"/>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="15" relation="include">
+        </childnode>
+      </node>
+      <node id="15">
+        <label>stdarg.h</label>
+      </node>
+      <node id="3">
+        <label>stdbool.h</label>
+      </node>
+      <node id="5">
+        <label>stddef.h</label>
+      </node>
+      <node id="4">
+        <label>stdint.h</label>
+      </node>
+      <node id="7">
+        <label>stdio.h</label>
+      </node>
+      <node id="6">
+        <label>string.h</label>
+      </node>
+    </incdepgraph>
+    <invincdepgraph>
+      <node id="2">
+        <label>arcs-base/hal/chip/arcs/driver/usb_subsys/controller/usb_controller.c</label>
+        <link refid="usb__controller_8c"/>
+      </node>
+      <node id="1">
+        <label>arcs-base/hal/chip/arcs/driver/usb_subsys/device/dcd.h</label>
+        <link refid="dcd_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+    </invincdepgraph>
+    <sectiondef kind="enum">
+      <member refid="group__group__dcd_1ga40f81a8c868f7642365cf759ad1c276c" kind="enum"><name>dcd_eventid_t</name></member>
+    </sectiondef>
+    <sectiondef kind="var">
+      <member refid="group__group__dcd_1gab25c38b50bab414daf2b102d2f664e19" kind="variable"><name>dcd_event_t</name></member>
+    </sectiondef>
+    <sectiondef kind="func">
+      <member refid="group__group__dcd_1gaf1535ada9506cb96e3a4e5058a25e376" kind="function"><name>TU_ATTR_ALIGNED</name></member>
+      <member refid="group__group__dcd_1ga462def231fd49be0acfd1eb4657675a3" kind="function"><name>dcd_init</name></member>
+      <member refid="group__group__dcd_1ga54ac8fe997f0ff525e65f4619e802a34" kind="function"><name>dcd_int_handler</name></member>
+      <member refid="group__group__dcd_1gaf2434e784da26939bb42d610d2a7dc7e" kind="function"><name>dcd_int_enable</name></member>
+      <member refid="group__group__dcd_1ga7cb59e599703b7e84e2afb632efbfdc2" kind="function"><name>dcd_int_disable</name></member>
+      <member refid="group__group__dcd_1gacaa0da4545f1c5627429a7884b3c9847" kind="function"><name>dcd_set_address</name></member>
+      <member refid="group__group__dcd_1gaf44c10b75ea56feeb04b3351ede5687f" kind="function"><name>dcd_remote_wakeup</name></member>
+      <member refid="group__group__dcd_1ga915f3f69650318bcc33c5afa125ff9a4" kind="function"><name>dcd_connect</name></member>
+      <member refid="group__group__dcd_1ga46b68a43174cad4bfd410a89ab6e5483" kind="function"><name>dcd_disconnect</name></member>
+      <member refid="group__group__dcd_1ga1e68b31245b803567ad8ad1b92fefeea" kind="function"><name>dcd_notify_vbus_level_changed</name></member>
+      <member refid="group__group__dcd_1ga0c540593322bd20934d85721ef1a86d7" kind="function"><name>dcd_edpt0_status_complete</name></member>
+      <member refid="group__group__dcd_1ga8130fe447f74050156a455d64af97e6b" kind="function"><name>dcd_edpt_open</name></member>
+      <member refid="group__group__dcd_1ga7ff7942f1e3995fa3bfd1dbab7388f27" kind="function"><name>dcd_edpt_close</name></member>
+      <member refid="group__group__dcd_1ga090ee50943552fe44ba7fe745c989821" kind="function"><name>dcd_edpt_xfer</name></member>
+      <member refid="group__group__dcd_1ga8ccfefc737d2dc19fc101d47a52bfaa3" kind="function"><name>dcd_edpt_cancel_xfer</name></member>
+      <member refid="group__group__dcd_1ga361d8cf98f6428fefad8b32e2f87668a" kind="function"><name>dcd_edpt_stall</name></member>
+      <member refid="group__group__dcd_1ga930adaee00f0c2679beef9684fa72cb7" kind="function"><name>dcd_edpt_clear_stall</name></member>
+      <member refid="group__group__dcd_1gac3826cbb38a8a502f679a7ebeac6fb77" kind="function"><name>dcd_event_handler</name></member>
+      <member refid="group__group__dcd_1ga6435617153e913ac50750ff7a90f1cdf" kind="function"><name>dcd_event_bus_signal</name></member>
+      <member refid="group__group__dcd_1ga60b63a0ee77a4fd35198b6ab7723f18b" kind="function"><name>dcd_event_bus_reset</name></member>
+      <member refid="group__group__dcd_1gaaf49149b894cd223eb5bd46494c4068b" kind="function"><name>dcd_event_setup_received</name></member>
+      <member refid="group__group__dcd_1gab1e6bce2327e7f7c5860f1486ef48fc5" kind="function"><name>dcd_event_xfer_complete</name></member>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1" refid="group__group__dcd_1gaf1535ada9506cb96e3a4e5058a25e376" refkind="member"><highlight class="comment">/*<sp/></highlight></codeline>
+<codeline lineno="2"><highlight class="comment"><sp/>*<sp/>The<sp/>MIT<sp/>License<sp/>(MIT)</highlight></codeline>
+<codeline lineno="3"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="4"><highlight class="comment"><sp/>*<sp/>Copyright<sp/>(c)<sp/>2019<sp/>Ha<sp/>Thach<sp/>(tinyusb.org)</highlight></codeline>
+<codeline lineno="5"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="6"><highlight class="comment"><sp/>*<sp/>Permission<sp/>is<sp/>hereby<sp/>granted,<sp/>free<sp/>of<sp/>charge,<sp/>to<sp/>any<sp/>person<sp/>obtaining<sp/>a<sp/>copy</highlight></codeline>
+<codeline lineno="7"><highlight class="comment"><sp/>*<sp/>of<sp/>this<sp/>software<sp/>and<sp/>associated<sp/>documentation<sp/>files<sp/>(the<sp/>&quot;Software&quot;),<sp/>to<sp/>deal</highlight></codeline>
+<codeline lineno="8"><highlight class="comment"><sp/>*<sp/>in<sp/>the<sp/>Software<sp/>without<sp/>restriction,<sp/>including<sp/>without<sp/>limitation<sp/>the<sp/>rights</highlight></codeline>
+<codeline lineno="9"><highlight class="comment"><sp/>*<sp/>to<sp/>use,<sp/>copy,<sp/>modify,<sp/>merge,<sp/>publish,<sp/>distribute,<sp/>sublicense,<sp/>and/or<sp/>sell</highlight></codeline>
+<codeline lineno="10"><highlight class="comment"><sp/>*<sp/>copies<sp/>of<sp/>the<sp/>Software,<sp/>and<sp/>to<sp/>permit<sp/>persons<sp/>to<sp/>whom<sp/>the<sp/>Software<sp/>is</highlight></codeline>
+<codeline lineno="11"><highlight class="comment"><sp/>*<sp/>furnished<sp/>to<sp/>do<sp/>so,<sp/>subject<sp/>to<sp/>the<sp/>following<sp/>conditions:</highlight></codeline>
+<codeline lineno="12"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="13"><highlight class="comment"><sp/>*<sp/>The<sp/>above<sp/>copyright<sp/>notice<sp/>and<sp/>this<sp/>permission<sp/>notice<sp/>shall<sp/>be<sp/>included<sp/>in</highlight></codeline>
+<codeline lineno="14"><highlight class="comment"><sp/>*<sp/>all<sp/>copies<sp/>or<sp/>substantial<sp/>portions<sp/>of<sp/>the<sp/>Software.</highlight></codeline>
+<codeline lineno="15"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="16"><highlight class="comment"><sp/>*<sp/>THE<sp/>SOFTWARE<sp/>IS<sp/>PROVIDED<sp/>&quot;AS<sp/>IS&quot;,<sp/>WITHOUT<sp/>WARRANTY<sp/>OF<sp/>ANY<sp/>KIND,<sp/>EXPRESS<sp/>OR</highlight></codeline>
+<codeline lineno="17"><highlight class="comment"><sp/>*<sp/>IMPLIED,<sp/>INCLUDING<sp/>BUT<sp/>NOT<sp/>LIMITED<sp/>TO<sp/>THE<sp/>WARRANTIES<sp/>OF<sp/>MERCHANTABILITY,</highlight></codeline>
+<codeline lineno="18"><highlight class="comment"><sp/>*<sp/>FITNESS<sp/>FOR<sp/>A<sp/>PARTICULAR<sp/>PURPOSE<sp/>AND<sp/>NONINFRINGEMENT.<sp/>IN<sp/>NO<sp/>EVENT<sp/>SHALL<sp/>THE</highlight></codeline>
+<codeline lineno="19"><highlight class="comment"><sp/>*<sp/>AUTHORS<sp/>OR<sp/>COPYRIGHT<sp/>HOLDERS<sp/>BE<sp/>LIABLE<sp/>FOR<sp/>ANY<sp/>CLAIM,<sp/>DAMAGES<sp/>OR<sp/>OTHER</highlight></codeline>
+<codeline lineno="20"><highlight class="comment"><sp/>*<sp/>LIABILITY,<sp/>WHETHER<sp/>IN<sp/>AN<sp/>ACTION<sp/>OF<sp/>CONTRACT,<sp/>TORT<sp/>OR<sp/>OTHERWISE,<sp/>ARISING<sp/>FROM,</highlight></codeline>
+<codeline lineno="21"><highlight class="comment"><sp/>*<sp/>OUT<sp/>OF<sp/>OR<sp/>IN<sp/>CONNECTION<sp/>WITH<sp/>THE<sp/>SOFTWARE<sp/>OR<sp/>THE<sp/>USE<sp/>OR<sp/>OTHER<sp/>DEALINGS<sp/>IN</highlight></codeline>
+<codeline lineno="22"><highlight class="comment"><sp/>*<sp/>THE<sp/>SOFTWARE.</highlight></codeline>
+<codeline lineno="23"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="24"><highlight class="comment"><sp/>*<sp/>This<sp/>file<sp/>is<sp/>part<sp/>of<sp/>the<sp/>TinyUSB<sp/>stack.</highlight></codeline>
+<codeline lineno="25"><highlight class="comment"><sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="26"><highlight class="normal"></highlight></codeline>
+<codeline lineno="31"><highlight class="normal"></highlight><highlight class="preprocessor">#ifndef<sp/>_TUSB_DCD_H_</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="32"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>_TUSB_DCD_H_</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="33"><highlight class="normal"></highlight></codeline>
+<codeline lineno="34"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="tusb__common_8h" kindref="compound">common/tusb_common.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="35"><highlight class="normal"></highlight></codeline>
+<codeline lineno="36"><highlight class="normal"></highlight><highlight class="preprocessor">#ifdef<sp/>__cplusplus</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="37"><highlight class="normal"><sp/></highlight><highlight class="keyword">extern</highlight><highlight class="normal"><sp/></highlight><highlight class="stringliteral">&quot;C&quot;</highlight><highlight class="normal"><sp/>{</highlight></codeline>
+<codeline lineno="38"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="39"><highlight class="normal"></highlight></codeline>
+<codeline lineno="40" refid="group__group__dcd_1ga40f81a8c868f7642365cf759ad1c276c" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">enum</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="41"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="42" refid="group__group__dcd_1gga40f81a8c868f7642365cf759ad1c276ca035efceb11a58d7b7a2fbc0035851f24" refkind="member"><highlight class="normal"><sp/><sp/><ref refid="group__group__dcd_1gga40f81a8c868f7642365cf759ad1c276ca035efceb11a58d7b7a2fbc0035851f24" kindref="member">DCD_EVENT_INVALID</ref><sp/>=<sp/>0,</highlight></codeline>
+<codeline lineno="43" refid="group__group__dcd_1gga40f81a8c868f7642365cf759ad1c276ca59544b8a357956012bcd4a489181fcf3" refkind="member"><highlight class="normal"><sp/><sp/><ref refid="group__group__dcd_1gga40f81a8c868f7642365cf759ad1c276ca59544b8a357956012bcd4a489181fcf3" kindref="member">DCD_EVENT_BUS_RESET</ref>,</highlight></codeline>
+<codeline lineno="44" refid="group__group__dcd_1gga40f81a8c868f7642365cf759ad1c276cae2e79126aef85b739525a9d887877df5" refkind="member"><highlight class="normal"><sp/><sp/><ref refid="group__group__dcd_1gga40f81a8c868f7642365cf759ad1c276cae2e79126aef85b739525a9d887877df5" kindref="member">DCD_EVENT_UNPLUGGED</ref>,</highlight></codeline>
+<codeline lineno="45" refid="group__group__dcd_1gga40f81a8c868f7642365cf759ad1c276ca77c0e55ca91c467b2360600cb415cafa" refkind="member"><highlight class="normal"><sp/><sp/><ref refid="group__group__dcd_1gga40f81a8c868f7642365cf759ad1c276ca77c0e55ca91c467b2360600cb415cafa" kindref="member">DCD_EVENT_SOF</ref>,</highlight></codeline>
+<codeline lineno="46" refid="group__group__dcd_1gga40f81a8c868f7642365cf759ad1c276caa7b27f98d22c110a71c87bd2f1175a5a" refkind="member"><highlight class="normal"><sp/><sp/><ref refid="group__group__dcd_1gga40f81a8c868f7642365cf759ad1c276caa7b27f98d22c110a71c87bd2f1175a5a" kindref="member">DCD_EVENT_SUSPEND</ref>,<sp/></highlight><highlight class="comment">//<sp/>TODO<sp/>LPM<sp/>Sleep<sp/>L1<sp/>support</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="47" refid="group__group__dcd_1gga40f81a8c868f7642365cf759ad1c276ca68199bd5f9398fda6fb38920c3cb1491" refkind="member"><highlight class="normal"><sp/><sp/><ref refid="group__group__dcd_1gga40f81a8c868f7642365cf759ad1c276ca68199bd5f9398fda6fb38920c3cb1491" kindref="member">DCD_EVENT_RESUME</ref>,</highlight></codeline>
+<codeline lineno="48"><highlight class="normal"></highlight></codeline>
+<codeline lineno="49" refid="group__group__dcd_1gga40f81a8c868f7642365cf759ad1c276cab0c77d1811b4463fb431d507c26837ea" refkind="member"><highlight class="normal"><sp/><sp/><ref refid="group__group__dcd_1gga40f81a8c868f7642365cf759ad1c276cab0c77d1811b4463fb431d507c26837ea" kindref="member">DCD_EVENT_SETUP_RECEIVED</ref>,</highlight></codeline>
+<codeline lineno="50" refid="group__group__dcd_1gga40f81a8c868f7642365cf759ad1c276ca3fc76ae9fa9bd3feba8cbdeb1635668e" refkind="member"><highlight class="normal"><sp/><sp/><ref refid="group__group__dcd_1gga40f81a8c868f7642365cf759ad1c276ca3fc76ae9fa9bd3feba8cbdeb1635668e" kindref="member">DCD_EVENT_XFER_COMPLETE</ref>,</highlight></codeline>
+<codeline lineno="51"><highlight class="normal"></highlight></codeline>
+<codeline lineno="52"><highlight class="normal"><sp/><sp/></highlight><highlight class="comment">//<sp/>Not<sp/>an<sp/>DCD<sp/>event,<sp/>just<sp/>a<sp/>convenient<sp/>way<sp/>to<sp/>defer<sp/>ISR<sp/>function</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="53" refid="group__group__dcd_1gga40f81a8c868f7642365cf759ad1c276ca2f1a7a5f29cae541d69c936370e9fb44" refkind="member"><highlight class="normal"><sp/><sp/><ref refid="group__group__dcd_1gga40f81a8c868f7642365cf759ad1c276ca2f1a7a5f29cae541d69c936370e9fb44" kindref="member">USBD_EVENT_FUNC_CALL</ref>,</highlight></codeline>
+<codeline lineno="54"><highlight class="normal"></highlight></codeline>
+<codeline lineno="55"><highlight class="normal"><sp/><sp/><ref refid="group__group__dcd_1gga40f81a8c868f7642365cf759ad1c276caa2479aa255333ffbb291d1c78a89e0dc" kindref="member">DCD_EVENT_COUNT</ref></highlight></codeline>
+<codeline lineno="56" refid="group__group__dcd_1gga40f81a8c868f7642365cf759ad1c276caa2479aa255333ffbb291d1c78a89e0dc" refkind="member"><highlight class="normal">}<sp/><ref refid="group__group__dcd_1ga40f81a8c868f7642365cf759ad1c276c" kindref="member">dcd_eventid_t</ref>;</highlight></codeline>
+<codeline lineno="57"><highlight class="normal"></highlight></codeline>
+<codeline lineno="58"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="group__group__dcd_1gaf1535ada9506cb96e3a4e5058a25e376" kindref="member">TU_ATTR_ALIGNED</ref>(4)</highlight></codeline>
+<codeline lineno="59"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="60"><highlight class="normal"><sp/><sp/>uint8_t<sp/>rhport;</highlight></codeline>
+<codeline lineno="61"><highlight class="normal"><sp/><sp/>uint8_t<sp/>event_id;</highlight></codeline>
+<codeline lineno="62"><highlight class="normal"></highlight></codeline>
+<codeline lineno="63"><highlight class="normal"><sp/><sp/></highlight><highlight class="keyword">union</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="64"><highlight class="normal"><sp/><sp/>{</highlight></codeline>
+<codeline lineno="65"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>BUS<sp/>RESET</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="66"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal">{</highlight></codeline>
+<codeline lineno="67"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="group__USBDef__Type_1ga13298e8a91e362e9b4ed452d86f4671b" kindref="member">tusb_speed_t</ref><sp/>speed;</highlight></codeline>
+<codeline lineno="68"><highlight class="normal"><sp/><sp/><sp/><sp/>}<sp/>bus_reset;</highlight></codeline>
+<codeline lineno="69"><highlight class="normal"></highlight></codeline>
+<codeline lineno="70"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>SETUP_RECEIVED</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="71"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="structTU__ATTR__PACKED" kindref="compound">tusb_control_request_t</ref><sp/>setup_received;</highlight></codeline>
+<codeline lineno="72"><highlight class="normal"></highlight></codeline>
+<codeline lineno="73"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>XFER_COMPLETE</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="74"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal">{</highlight></codeline>
+<codeline lineno="75"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/>uint8_t<sp/><sp/>ep_addr;</highlight></codeline>
+<codeline lineno="76"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/>uint8_t<sp/><sp/><ref refid="lis__ocr_8c_1a179b70ad0fead86555368dc8edf9469e" kindref="member">result</ref>;</highlight></codeline>
+<codeline lineno="77"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/>uint32_t<sp/>len;</highlight></codeline>
+<codeline lineno="78"><highlight class="normal"><sp/><sp/><sp/><sp/>}xfer_complete;</highlight></codeline>
+<codeline lineno="79"><highlight class="normal"></highlight></codeline>
+<codeline lineno="80"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>FUNC_CALL</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="81"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal">{</highlight></codeline>
+<codeline lineno="82"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/>void<sp/>(*func)<sp/>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*);</highlight></codeline>
+<codeline lineno="83"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/><ref refid="structparam" kindref="compound">param</ref>;</highlight></codeline>
+<codeline lineno="84"><highlight class="normal"><sp/><sp/><sp/><sp/>}func_call;</highlight></codeline>
+<codeline lineno="85"><highlight class="normal"><sp/><sp/>};</highlight></codeline>
+<codeline lineno="86" refid="group__group__dcd_1gab25c38b50bab414daf2b102d2f664e19" refkind="member"><highlight class="normal">}<sp/><ref refid="group__group__dcd_1gab25c38b50bab414daf2b102d2f664e19" kindref="member">dcd_event_t</ref>;</highlight></codeline>
+<codeline lineno="87"><highlight class="normal"></highlight></codeline>
+<codeline lineno="88"><highlight class="normal"></highlight><highlight class="comment">//TU_VERIFY_STATIC(sizeof(dcd_event_t)<sp/>&lt;=<sp/>12,<sp/>&quot;size<sp/>is<sp/>not<sp/>correct&quot;);</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="89"><highlight class="normal"></highlight></codeline>
+<codeline lineno="90"><highlight class="normal"></highlight><highlight class="comment">//--------------------------------------------------------------------+</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="91"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Controller<sp/>API</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="92"><highlight class="normal"></highlight><highlight class="comment">//--------------------------------------------------------------------+</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="93"><highlight class="normal"></highlight></codeline>
+<codeline lineno="94"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Initialize<sp/>controller<sp/>to<sp/>device<sp/>mode</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="95"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="group__group__dcd_1ga462def231fd49be0acfd1eb4657675a3" kindref="member">dcd_init</ref><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(uint8_t<sp/>rhport);</highlight></codeline>
+<codeline lineno="96"><highlight class="normal"></highlight></codeline>
+<codeline lineno="97"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Interrupt<sp/>Handler</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="98" refid="group__group__dcd_1ga54ac8fe997f0ff525e65f4619e802a34" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="usb__controller_8c_1ad07447c108db4b0f2cb5ebbb6064633e" kindref="member">dcd_int_handler</ref>(uint8_t<sp/>rhport);</highlight></codeline>
+<codeline lineno="99"><highlight class="normal"></highlight></codeline>
+<codeline lineno="100"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Enable<sp/>device<sp/>interrupt</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="101"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="group__group__dcd_1gaf2434e784da26939bb42d610d2a7dc7e" kindref="member">dcd_int_enable</ref><sp/>(uint8_t<sp/>rhport);</highlight></codeline>
+<codeline lineno="102"><highlight class="normal"></highlight></codeline>
+<codeline lineno="103"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Disable<sp/>device<sp/>interrupt</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="104"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="group__group__dcd_1ga7cb59e599703b7e84e2afb632efbfdc2" kindref="member">dcd_int_disable</ref>(uint8_t<sp/>rhport);</highlight></codeline>
+<codeline lineno="105"><highlight class="normal"></highlight></codeline>
+<codeline lineno="106"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Receive<sp/>Set<sp/>Address<sp/>request,<sp/>mcu<sp/>port<sp/>must<sp/>also<sp/>include<sp/>status<sp/>IN<sp/>response</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="107"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="group__group__dcd_1gacaa0da4545f1c5627429a7884b3c9847" kindref="member">dcd_set_address</ref>(uint8_t<sp/>rhport,<sp/>uint8_t<sp/>dev_addr);</highlight></codeline>
+<codeline lineno="108"><highlight class="normal"></highlight></codeline>
+<codeline lineno="109"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Wake<sp/>up<sp/>host</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="110"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="group__group__dcd_1gaf44c10b75ea56feeb04b3351ede5687f" kindref="member">dcd_remote_wakeup</ref>(uint8_t<sp/>rhport);</highlight></codeline>
+<codeline lineno="111"><highlight class="normal"></highlight></codeline>
+<codeline lineno="112"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Connect<sp/>by<sp/>enabling<sp/>internal<sp/>pull-up<sp/>resistor<sp/>on<sp/>D+/D-</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="113"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="group__group__dcd_1ga915f3f69650318bcc33c5afa125ff9a4" kindref="member">dcd_connect</ref>(uint8_t<sp/>rhport)<sp/>TU_ATTR_WEAK;</highlight></codeline>
+<codeline lineno="114"><highlight class="normal"></highlight></codeline>
+<codeline lineno="115"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Disconnect<sp/>by<sp/>disabling<sp/>internal<sp/>pull-up<sp/>resistor<sp/>on<sp/>D+/D-</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="116"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="group__group__dcd_1ga46b68a43174cad4bfd410a89ab6e5483" kindref="member">dcd_disconnect</ref>(uint8_t<sp/>rhport)<sp/>TU_ATTR_WEAK;</highlight></codeline>
+<codeline lineno="117"><highlight class="normal"></highlight></codeline>
+<codeline lineno="118"><highlight class="normal"></highlight><highlight class="comment">//BSD:<sp/>Notify<sp/>that<sp/>VBus<sp/>level<sp/>is<sp/>changed</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="119"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="group__group__dcd_1ga1e68b31245b803567ad8ad1b92fefeea" kindref="member">dcd_notify_vbus_level_changed</ref>(uint8_t<sp/>rhport,<sp/>uint8_t<sp/>vbus_level)<sp/>TU_ATTR_WEAK;</highlight></codeline>
+<codeline lineno="120"><highlight class="normal"></highlight></codeline>
+<codeline lineno="121"><highlight class="normal"></highlight><highlight class="comment">//--------------------------------------------------------------------+</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="122"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Endpoint<sp/>API</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="123"><highlight class="normal"></highlight><highlight class="comment">//--------------------------------------------------------------------+</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="124"><highlight class="normal"></highlight></codeline>
+<codeline lineno="125"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Invoked<sp/>when<sp/>a<sp/>control<sp/>transfer&apos;s<sp/>status<sp/>stage<sp/>is<sp/>complete.</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="126"><highlight class="normal"></highlight><highlight class="comment">//<sp/>May<sp/>help<sp/>DCD<sp/>to<sp/>prepare<sp/>for<sp/>next<sp/>control<sp/>transfer,<sp/>this<sp/>API<sp/>is<sp/>optional.</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="127" refid="group__group__dcd_1ga0c540593322bd20934d85721ef1a86d7" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="group__group__dcd_1ga0c540593322bd20934d85721ef1a86d7" kindref="member">dcd_edpt0_status_complete</ref>(uint8_t<sp/>rhport,<sp/><ref refid="structTU__ATTR__PACKED" kindref="compound">tusb_control_request_t</ref><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>*<sp/>request)<sp/>TU_ATTR_WEAK;</highlight></codeline>
+<codeline lineno="128"><highlight class="normal"></highlight></codeline>
+<codeline lineno="129"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Configure<sp/>endpoint&apos;s<sp/>registers<sp/>according<sp/>to<sp/>descriptor</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="130"><highlight class="normal"></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="group__group__dcd_1ga8130fe447f74050156a455d64af97e6b" kindref="member">dcd_edpt_open</ref><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(uint8_t<sp/>rhport,<sp/><ref refid="structTU__ATTR__PACKED" kindref="compound">tusb_desc_endpoint_t</ref><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>*<sp/>p_endpoint_desc);</highlight></codeline>
+<codeline lineno="131"><highlight class="normal"></highlight></codeline>
+<codeline lineno="132"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Close<sp/>an<sp/>endpoint.</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="133"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Since<sp/>it<sp/>is<sp/>weak,<sp/>caller<sp/>must<sp/>TU_ASSERT<sp/>this<sp/>function&apos;s<sp/>existence<sp/>before<sp/>calling<sp/>it.</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="134"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="group__group__dcd_1ga7ff7942f1e3995fa3bfd1dbab7388f27" kindref="member">dcd_edpt_close</ref><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(uint8_t<sp/>rhport,<sp/>uint8_t<sp/>ep_addr)<sp/>TU_ATTR_WEAK;</highlight></codeline>
+<codeline lineno="135"><highlight class="normal"></highlight></codeline>
+<codeline lineno="136"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Submit<sp/>a<sp/>transfer,<sp/>When<sp/>complete<sp/>dcd_event_xfer_complete()<sp/>is<sp/>invoked<sp/>to<sp/>notify<sp/>the<sp/>stack</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="137"><highlight class="normal"></highlight><highlight class="comment">//bool<sp/>dcd_edpt_xfer<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(uint8_t<sp/>rhport,<sp/>uint8_t<sp/>ep_addr,<sp/>uint8_t<sp/>*<sp/>buffer,<sp/>uint16_t<sp/>total_bytes);</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="138"><highlight class="normal"></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="group__group__dcd_1ga090ee50943552fe44ba7fe745c989821" kindref="member">dcd_edpt_xfer</ref><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(uint8_t<sp/>rhport,<sp/>uint8_t<sp/>ep_addr,<sp/>uint8_t<sp/>*<sp/><ref refid="structbuffer" kindref="compound">buffer</ref>,<sp/>uint32_t<sp/>total_bytes);</highlight></codeline>
+<codeline lineno="139"><highlight class="normal"></highlight></codeline>
+<codeline lineno="140"><highlight class="normal"></highlight><highlight class="comment">//BSD:<sp/>Cancel<sp/>the<sp/>ongoing<sp/>transfer<sp/>on<sp/>some<sp/>endpoint</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="141"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="group__group__dcd_1ga8ccfefc737d2dc19fc101d47a52bfaa3" kindref="member">dcd_edpt_cancel_xfer</ref><sp/>(uint8_t<sp/>rhport,<sp/>uint8_t<sp/>ep_addr);</highlight></codeline>
+<codeline lineno="142"><highlight class="normal"></highlight></codeline>
+<codeline lineno="143"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Stall<sp/>endpoint</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="144"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="group__group__dcd_1ga361d8cf98f6428fefad8b32e2f87668a" kindref="member">dcd_edpt_stall</ref><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(uint8_t<sp/>rhport,<sp/>uint8_t<sp/>ep_addr);</highlight></codeline>
+<codeline lineno="145"><highlight class="normal"></highlight></codeline>
+<codeline lineno="146"><highlight class="normal"></highlight><highlight class="comment">//<sp/>clear<sp/>stall,<sp/>data<sp/>toggle<sp/>is<sp/>also<sp/>reset<sp/>to<sp/>DATA0</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="147"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="group__group__dcd_1ga930adaee00f0c2679beef9684fa72cb7" kindref="member">dcd_edpt_clear_stall</ref><sp/>(uint8_t<sp/>rhport,<sp/>uint8_t<sp/>ep_addr);</highlight></codeline>
+<codeline lineno="148"><highlight class="normal"></highlight></codeline>
+<codeline lineno="149"><highlight class="normal"></highlight><highlight class="comment">//--------------------------------------------------------------------+</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="150"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Event<sp/>API<sp/>(implemented<sp/>by<sp/>stack)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="151"><highlight class="normal"></highlight><highlight class="comment">//--------------------------------------------------------------------+</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="152"><highlight class="normal"></highlight></codeline>
+<codeline lineno="153"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Called<sp/>by<sp/>DCD<sp/>to<sp/>notify<sp/>device<sp/>stack</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="154" refid="group__group__dcd_1gac3826cbb38a8a502f679a7ebeac6fb77" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">extern</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="group__group__dcd_1gac3826cbb38a8a502f679a7ebeac6fb77" kindref="member">dcd_event_handler</ref>(<ref refid="group__group__dcd_1gab25c38b50bab414daf2b102d2f664e19" kindref="member">dcd_event_t</ref><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>*<sp/>event,<sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>in_isr);</highlight></codeline>
+<codeline lineno="155"><highlight class="normal"></highlight></codeline>
+<codeline lineno="156"><highlight class="normal"></highlight><highlight class="comment">//<sp/>helper<sp/>to<sp/>send<sp/>bus<sp/>signal<sp/>event</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="157" refid="group__group__dcd_1ga6435617153e913ac50750ff7a90f1cdf" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">extern</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="group__group__dcd_1ga6435617153e913ac50750ff7a90f1cdf" kindref="member">dcd_event_bus_signal</ref><sp/>(uint8_t<sp/>rhport,<sp/><ref refid="group__group__dcd_1ga40f81a8c868f7642365cf759ad1c276c" kindref="member">dcd_eventid_t</ref><sp/>eid,<sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>in_isr);</highlight></codeline>
+<codeline lineno="158"><highlight class="normal"></highlight></codeline>
+<codeline lineno="159"><highlight class="normal"></highlight><highlight class="comment">//<sp/>helper<sp/>to<sp/>send<sp/>bus<sp/>reset<sp/>event</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="160" refid="group__group__dcd_1ga60b63a0ee77a4fd35198b6ab7723f18b" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">extern</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="group__group__dcd_1ga60b63a0ee77a4fd35198b6ab7723f18b" kindref="member">dcd_event_bus_reset</ref><sp/>(uint8_t<sp/>rhport,<sp/><ref refid="group__USBDef__Type_1ga13298e8a91e362e9b4ed452d86f4671b" kindref="member">tusb_speed_t</ref><sp/>speed,<sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>in_isr);</highlight></codeline>
+<codeline lineno="161"><highlight class="normal"></highlight></codeline>
+<codeline lineno="162"><highlight class="normal"></highlight><highlight class="comment">//<sp/>helper<sp/>to<sp/>send<sp/>setup<sp/>received</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="163" refid="group__group__dcd_1gaaf49149b894cd223eb5bd46494c4068b" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">extern</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="group__group__dcd_1gaaf49149b894cd223eb5bd46494c4068b" kindref="member">dcd_event_setup_received</ref>(uint8_t<sp/>rhport,<sp/>uint8_t<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>*<sp/>setup,<sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>in_isr);</highlight></codeline>
+<codeline lineno="164"><highlight class="normal"></highlight></codeline>
+<codeline lineno="165"><highlight class="normal"></highlight><highlight class="comment">//<sp/>helper<sp/>to<sp/>send<sp/>transfer<sp/>complete<sp/>event</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="166" refid="group__group__dcd_1gab1e6bce2327e7f7c5860f1486ef48fc5" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">extern</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="group__group__dcd_1gab1e6bce2327e7f7c5860f1486ef48fc5" kindref="member">dcd_event_xfer_complete</ref><sp/>(uint8_t<sp/>rhport,<sp/>uint8_t<sp/>ep_addr,<sp/>uint32_t<sp/>xferred_bytes,<sp/>uint8_t<sp/><ref refid="lis__ocr_8c_1a179b70ad0fead86555368dc8edf9469e" kindref="member">result</ref>,<sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>in_isr);</highlight></codeline>
+<codeline lineno="167"><highlight class="normal"></highlight></codeline>
+<codeline lineno="168"><highlight class="normal"></highlight><highlight class="preprocessor">#ifdef<sp/>__cplusplus</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="169"><highlight class="normal"><sp/>}</highlight></codeline>
+<codeline lineno="170"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="171"><highlight class="normal"></highlight></codeline>
+<codeline lineno="172"><highlight class="normal"></highlight><highlight class="preprocessor">#endif<sp/></highlight><highlight class="comment">/*<sp/>_TUSB_DCD_H_<sp/>*/</highlight><highlight class="preprocessor"></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="173"><highlight class="normal"></highlight></codeline>
+    </programlisting>
+    <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/device/dcd.h"/>
+  </compounddef>
+</doxygen>

@@ -1,0 +1,768 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="group__CO__LIST" kind="group">
+    <compoundname>CO_LIST</compoundname>
+    <title>CO_LIST</title>
+    <innerclass refid="structls__list__hdr" prot="public">ls_list_hdr</innerclass>
+    <innerclass refid="structls__list" prot="public">ls_list</innerclass>
+    <sectiondef kind="func">
+      <memberdef kind="function" id="group__CO__LIST_1ga6fd5a6315b69ee3227a91fcf2e8131be" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void ls_list_init</definition>
+        <argsstring>(struct ls_list *list)</argsstring>
+        <name>ls_list_init</name>
+        <param>
+          <type>struct <ref refid="structls__list" kindref="compound">ls_list</ref> *</type>
+          <declname>list</declname>
+        </param>
+        <briefdescription>
+<para>Initialize a list to defaults values. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">list</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pointer to the list structure. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/utils/co_list.h" line="66" column="6" declfile="arcs-base/hal/chip/arcs/include/utils/co_list.h" declline="66" declcolumn="6"/>
+      </memberdef>
+      <memberdef kind="function" id="group__CO__LIST_1gaff6068b45d99fa1b91d636dff0c56eac" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void ls_list_pool_init</definition>
+        <argsstring>(struct ls_list *list, void *pool, size_t elmt_size, uint32_t elmt_cnt, void *default_value)</argsstring>
+        <name>ls_list_pool_init</name>
+        <param>
+          <type>struct <ref refid="structls__list" kindref="compound">ls_list</ref> *</type>
+          <declname>list</declname>
+        </param>
+        <param>
+          <type>void *</type>
+          <declname>pool</declname>
+        </param>
+        <param>
+          <type>size_t</type>
+          <declname>elmt_size</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>elmt_cnt</declname>
+        </param>
+        <param>
+          <type>void *</type>
+          <declname>default_value</declname>
+        </param>
+        <briefdescription>
+<para>Initialize a pool to default values, and initialize the relative free list. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">list</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pointer to the list structure </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="in">pool</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pointer to the pool to be initialized </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="in">elmt_size</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Size of one element of the pool </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="in">elmt_cnt</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Nb of elements available in the pool </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="in">default_value</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pointer to the default value of each element (may be NULL) </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/utils/co_list.h" line="79" column="6" declfile="arcs-base/hal/chip/arcs/include/utils/co_list.h" declline="79" declcolumn="6"/>
+      </memberdef>
+      <memberdef kind="function" id="group__CO__LIST_1gab4c66d9f50c82ebfe4f85ae30cb9628e" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void ls_list_push_back</definition>
+        <argsstring>(struct ls_list *list, struct ls_list_hdr *list_hdr)</argsstring>
+        <name>ls_list_push_back</name>
+        <param>
+          <type>struct <ref refid="structls__list" kindref="compound">ls_list</ref> *</type>
+          <declname>list</declname>
+        </param>
+        <param>
+          <type>struct <ref refid="structls__list__hdr" kindref="compound">ls_list_hdr</ref> *</type>
+          <declname>list_hdr</declname>
+        </param>
+        <briefdescription>
+<para>Add an element as last on the list. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">list</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pointer to the list structure </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="in">list_hdr</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pointer to the header to add at the end of the list </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/utils/co_list.h" line="93" column="6" declfile="arcs-base/hal/chip/arcs/include/utils/co_list.h" declline="93" declcolumn="6"/>
+      </memberdef>
+      <memberdef kind="function" id="group__CO__LIST_1ga16eb025dc33fd325f17752e1bda452f6" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void ls_list_push_front</definition>
+        <argsstring>(struct ls_list *list, struct ls_list_hdr *list_hdr)</argsstring>
+        <name>ls_list_push_front</name>
+        <param>
+          <type>struct <ref refid="structls__list" kindref="compound">ls_list</ref> *</type>
+          <declname>list</declname>
+        </param>
+        <param>
+          <type>struct <ref refid="structls__list__hdr" kindref="compound">ls_list_hdr</ref> *</type>
+          <declname>list_hdr</declname>
+        </param>
+        <briefdescription>
+<para>Add an element as first on the list. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">list</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pointer to the list structure </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="in">list_hdr</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pointer to the header to add at the beginning of the list </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/utils/co_list.h" line="104" column="6" declfile="arcs-base/hal/chip/arcs/include/utils/co_list.h" declline="104" declcolumn="6"/>
+      </memberdef>
+      <memberdef kind="function" id="group__CO__LIST_1gabe3613e6e69563ef0b74638543e183cd" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>struct <ref refid="structls__list__hdr" kindref="compound">ls_list_hdr</ref> *</type>
+        <definition>struct ls_list_hdr * ls_list_pop_front</definition>
+        <argsstring>(struct ls_list *list)</argsstring>
+        <name>ls_list_pop_front</name>
+        <param>
+          <type>struct <ref refid="structls__list" kindref="compound">ls_list</ref> *</type>
+          <declname>list</declname>
+        </param>
+        <briefdescription>
+<para>Extract the first element of the list. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">list</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pointer to the list structure</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>The pointer to the element extracted, and NULL if the list is empty. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/utils/co_list.h" line="115" column="18" declfile="arcs-base/hal/chip/arcs/include/utils/co_list.h" declline="115" declcolumn="18"/>
+      </memberdef>
+      <memberdef kind="function" id="group__CO__LIST_1ga10c160d4b9c3b8666ef17b10f9b870af" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void ls_list_extract</definition>
+        <argsstring>(struct ls_list *list, struct ls_list_hdr *list_hdr)</argsstring>
+        <name>ls_list_extract</name>
+        <param>
+          <type>struct <ref refid="structls__list" kindref="compound">ls_list</ref> *</type>
+          <declname>list</declname>
+        </param>
+        <param>
+          <type>struct <ref refid="structls__list__hdr" kindref="compound">ls_list_hdr</ref> *</type>
+          <declname>list_hdr</declname>
+        </param>
+        <briefdescription>
+<para>Search for a given element in the list, and extract it if found. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">list</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pointer to the list structure </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="in">list_hdr</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pointer to the searched element </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/utils/co_list.h" line="125" column="6" declfile="arcs-base/hal/chip/arcs/include/utils/co_list.h" declline="125" declcolumn="6"/>
+      </memberdef>
+      <memberdef kind="function" id="group__CO__LIST_1ga7481b6974caa1271fb18a80d5efa3313" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool ls_list_find</definition>
+        <argsstring>(struct ls_list *list, struct ls_list_hdr *list_hdr)</argsstring>
+        <name>ls_list_find</name>
+        <param>
+          <type>struct <ref refid="structls__list" kindref="compound">ls_list</ref> *</type>
+          <declname>list</declname>
+        </param>
+        <param>
+          <type>struct <ref refid="structls__list__hdr" kindref="compound">ls_list_hdr</ref> *</type>
+          <declname>list_hdr</declname>
+        </param>
+        <briefdescription>
+<para>Searched a given element in the list. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">list</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pointer to the list structure </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="in">list_hdr</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pointer to the searched element</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>true if the element is found in the list, false otherwise </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/utils/co_list.h" line="138" column="6" declfile="arcs-base/hal/chip/arcs/include/utils/co_list.h" declline="138" declcolumn="6"/>
+      </memberdef>
+      <memberdef kind="function" id="group__CO__LIST_1gad232ac73565a0cf1a2e88efa591c4733" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void ls_list_insert</definition>
+        <argsstring>(struct ls_list *const list, struct ls_list_hdr *const element, bool(*cmp)(struct ls_list_hdr const *elementA, struct ls_list_hdr const *elementB))</argsstring>
+        <name>ls_list_insert</name>
+        <param>
+          <type>struct <ref refid="structls__list" kindref="compound">ls_list</ref> *const</type>
+          <declname>list</declname>
+        </param>
+        <param>
+          <type>struct <ref refid="structls__list__hdr" kindref="compound">ls_list_hdr</ref> *const</type>
+          <declname>element</declname>
+        </param>
+        <param>
+          <type>bool(*)(struct <ref refid="structls__list__hdr" kindref="compound">ls_list_hdr</ref> const *elementA, struct <ref refid="structls__list__hdr" kindref="compound">ls_list_hdr</ref> const *elementB)</type>
+          <declname>cmp</declname>
+        </param>
+        <briefdescription>
+<para>Insert an element in a sorted list. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>This primitive use a comparison function from the parameter list to select where the element must be inserted.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">list</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pointer to the list. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="in">element</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pointer to the element to insert. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="in">cmp</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Comparison function (return true if first element has to be inserted before the second one). </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/utils/co_list.h" line="154" column="6" declfile="arcs-base/hal/chip/arcs/include/utils/co_list.h" declline="154" declcolumn="6"/>
+      </memberdef>
+      <memberdef kind="function" id="group__CO__LIST_1ga9cc2befb7e0af2d699b36306a81f1fd1" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void ls_list_insert_after</definition>
+        <argsstring>(struct ls_list *const list, struct ls_list_hdr *const prev_element, struct ls_list_hdr *const element)</argsstring>
+        <name>ls_list_insert_after</name>
+        <param>
+          <type>struct <ref refid="structls__list" kindref="compound">ls_list</ref> *const</type>
+          <declname>list</declname>
+        </param>
+        <param>
+          <type>struct <ref refid="structls__list__hdr" kindref="compound">ls_list_hdr</ref> *const</type>
+          <declname>prev_element</declname>
+        </param>
+        <param>
+          <type>struct <ref refid="structls__list__hdr" kindref="compound">ls_list_hdr</ref> *const</type>
+          <declname>element</declname>
+        </param>
+        <briefdescription>
+<para>Insert an element in a list after the provided element. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>If <computeroutput>prev_element</computeroutput> is NULL then <computeroutput>element</computeroutput> is added in the front of the list. Otherwise this primitive first ensure that <computeroutput>prev_element</computeroutput> is part of the list before adding <computeroutput>element</computeroutput>, and does nothing if this is not the case.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">list</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pointer to the list. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="in">prev_element</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pointer to the element to find in the list </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="in">element</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pointer to the element to insert. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/utils/co_list.h" line="173" column="6" declfile="arcs-base/hal/chip/arcs/include/utils/co_list.h" declline="173" declcolumn="6"/>
+      </memberdef>
+      <memberdef kind="function" id="group__CO__LIST_1ga7eb3c8b600226e9a9e3d20fe0cb0fdae" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void ls_list_insert_after_fast</definition>
+        <argsstring>(struct ls_list *const list, struct ls_list_hdr *const prev_element, struct ls_list_hdr *const element)</argsstring>
+        <name>ls_list_insert_after_fast</name>
+        <param>
+          <type>struct <ref refid="structls__list" kindref="compound">ls_list</ref> *const</type>
+          <declname>list</declname>
+        </param>
+        <param>
+          <type>struct <ref refid="structls__list__hdr" kindref="compound">ls_list_hdr</ref> *const</type>
+          <declname>prev_element</declname>
+        </param>
+        <param>
+          <type>struct <ref refid="structls__list__hdr" kindref="compound">ls_list_hdr</ref> *const</type>
+          <declname>element</declname>
+        </param>
+        <briefdescription>
+<para>Insert an element in a list after the provided element. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>Same as <ref refid="group__CO__LIST_1ga9cc2befb7e0af2d699b36306a81f1fd1" kindref="member">ls_list_insert_after</ref> except that if <computeroutput>prev_element</computeroutput> is not NULL no check is done to ensure it is part of the list.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">list</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pointer to the list. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="in">prev_element</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pointer to the element after which the new element must be added </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="in">element</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pointer to the element to insert. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/utils/co_list.h" line="191" column="6" declfile="arcs-base/hal/chip/arcs/include/utils/co_list.h" declline="191" declcolumn="6"/>
+      </memberdef>
+      <memberdef kind="function" id="group__CO__LIST_1ga3f573d3c10babb3a36022a4737805f50" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void ls_list_insert_before</definition>
+        <argsstring>(struct ls_list *const list, struct ls_list_hdr *const next_element, struct ls_list_hdr *const element)</argsstring>
+        <name>ls_list_insert_before</name>
+        <param>
+          <type>struct <ref refid="structls__list" kindref="compound">ls_list</ref> *const</type>
+          <declname>list</declname>
+        </param>
+        <param>
+          <type>struct <ref refid="structls__list__hdr" kindref="compound">ls_list_hdr</ref> *const</type>
+          <declname>next_element</declname>
+        </param>
+        <param>
+          <type>struct <ref refid="structls__list__hdr" kindref="compound">ls_list_hdr</ref> *const</type>
+          <declname>element</declname>
+        </param>
+        <briefdescription>
+<para>Insert an element in a sorted list before the provided element. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>This primitive use a comparison function from the parameter list to select where the element must be inserted.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">list</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pointer to the list. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="in">next_element</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pointer to the element to find in the list </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="in">element</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pointer to the element to insert.</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+If next_element is not found, the provided element is not inserted </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/utils/co_list.h" line="209" column="6" declfile="arcs-base/hal/chip/arcs/include/utils/co_list.h" declline="209" declcolumn="6"/>
+      </memberdef>
+      <memberdef kind="function" id="group__CO__LIST_1gaa61b5e64b8d07b51064f6a675480d3fa" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void ls_list_concat</definition>
+        <argsstring>(struct ls_list *list1, struct ls_list *list2)</argsstring>
+        <name>ls_list_concat</name>
+        <param>
+          <type>struct <ref refid="structls__list" kindref="compound">ls_list</ref> *</type>
+          <declname>list1</declname>
+        </param>
+        <param>
+          <type>struct <ref refid="structls__list" kindref="compound">ls_list</ref> *</type>
+          <declname>list2</declname>
+        </param>
+        <briefdescription>
+<para>Concatenate two lists. The resulting list is the list passed as the first parameter. The second list is emptied. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">list1</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>First list (will get the result of the concatenation) </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="in">list2</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Second list (will be emptied after the concatenation) </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/utils/co_list.h" line="223" column="6" declfile="arcs-base/hal/chip/arcs/include/utils/co_list.h" declline="223" declcolumn="6"/>
+      </memberdef>
+      <memberdef kind="function" id="group__CO__LIST_1ga9368e421e9c70b50d76170619e1b07ad" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void ls_list_remove</definition>
+        <argsstring>(struct ls_list *list, struct ls_list_hdr *prev_element, struct ls_list_hdr *element)</argsstring>
+        <name>ls_list_remove</name>
+        <param>
+          <type>struct <ref refid="structls__list" kindref="compound">ls_list</ref> *</type>
+          <declname>list</declname>
+        </param>
+        <param>
+          <type>struct <ref refid="structls__list__hdr" kindref="compound">ls_list_hdr</ref> *</type>
+          <declname>prev_element</declname>
+        </param>
+        <param>
+          <type>struct <ref refid="structls__list__hdr" kindref="compound">ls_list_hdr</ref> *</type>
+          <declname>element</declname>
+        </param>
+        <briefdescription>
+<para>Remove the element in the list after the provided element. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>This primitive removes an element in the list. It is assume that element is part of the list.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">list</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pointer to the list. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="in">prev_element</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pointer to the previous element. NULL if <computeroutput>element</computeroutput> is the first element in the list </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="in">element</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pointer to the element to remove. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/utils/co_list.h" line="239" column="6" declfile="arcs-base/hal/chip/arcs/include/utils/co_list.h" declline="239" declcolumn="6"/>
+      </memberdef>
+      <memberdef kind="function" id="group__CO__LIST_1ga1173a6db33440a305816bc8dd2957eee" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>__INLINE bool</type>
+        <definition>__INLINE bool ls_list_is_empty</definition>
+        <argsstring>(const struct ls_list *list)</argsstring>
+        <name>ls_list_is_empty</name>
+        <param>
+          <type>const struct <ref refid="structls__list" kindref="compound">ls_list</ref> *</type>
+          <declname>list</declname>
+        </param>
+        <briefdescription>
+<para>Test if the list is empty. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">list</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pointer to the list structure.</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>true if the list is empty, false else otherwise. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/utils/co_list.h" line="251" column="15" bodyfile="arcs-base/hal/chip/arcs/include/utils/co_list.h" bodystart="251" bodyend="254"/>
+      </memberdef>
+      <memberdef kind="function" id="group__CO__LIST_1ga575b46037ca878e58b8feb83a2143193" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>uint32_t</type>
+        <definition>uint32_t ls_list_cnt</definition>
+        <argsstring>(const struct ls_list *list)</argsstring>
+        <name>ls_list_cnt</name>
+        <param>
+          <type>const struct <ref refid="structls__list" kindref="compound">ls_list</ref> *</type>
+          <declname>list</declname>
+        </param>
+        <briefdescription>
+<para>Return the number of element of the list. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">list</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pointer to the list structure.</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>The number of elements in the list. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/utils/co_list.h" line="265" column="10" declfile="arcs-base/hal/chip/arcs/include/utils/co_list.h" declline="265" declcolumn="10"/>
+      </memberdef>
+      <memberdef kind="function" id="group__CO__LIST_1ga11a0b2a648326ff4ef84a52125a1e886" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>__INLINE struct <ref refid="structls__list__hdr" kindref="compound">ls_list_hdr</ref> *</type>
+        <definition>__INLINE struct ls_list_hdr * ls_list_pick</definition>
+        <argsstring>(const struct ls_list *const list)</argsstring>
+        <name>ls_list_pick</name>
+        <param>
+          <type>const struct <ref refid="structls__list" kindref="compound">ls_list</ref> *const</type>
+          <declname>list</declname>
+        </param>
+        <briefdescription>
+<para>Pick the first element from the list without removing it. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">list</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pointer to the list structure.</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>First element address. Returns NULL pointer if the list is empty. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/utils/co_list.h" line="276" column="27" bodyfile="arcs-base/hal/chip/arcs/include/utils/co_list.h" bodystart="276" bodyend="279"/>
+      </memberdef>
+      <memberdef kind="function" id="group__CO__LIST_1gae4cfcce868e1a91a45939c4d406f45e5" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>__INLINE struct <ref refid="structls__list__hdr" kindref="compound">ls_list_hdr</ref> *</type>
+        <definition>__INLINE struct ls_list_hdr * ls_list_pick_last</definition>
+        <argsstring>(const struct ls_list *const list)</argsstring>
+        <name>ls_list_pick_last</name>
+        <param>
+          <type>const struct <ref refid="structls__list" kindref="compound">ls_list</ref> *const</type>
+          <declname>list</declname>
+        </param>
+        <briefdescription>
+<para>Pick the last element from the list without removing it. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">list</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pointer to the list structure.</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>Last element address. Returns invalid value if the list is empty. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/utils/co_list.h" line="290" column="27" bodyfile="arcs-base/hal/chip/arcs/include/utils/co_list.h" bodystart="290" bodyend="293"/>
+      </memberdef>
+      <memberdef kind="function" id="group__CO__LIST_1ga20d83572d0689d8ab23c75cb4786b319" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>__INLINE struct <ref refid="structls__list__hdr" kindref="compound">ls_list_hdr</ref> *</type>
+        <definition>__INLINE struct ls_list_hdr * ls_list_next</definition>
+        <argsstring>(const struct ls_list_hdr *const list_hdr)</argsstring>
+        <name>ls_list_next</name>
+        <param>
+          <type>const struct <ref refid="structls__list__hdr" kindref="compound">ls_list_hdr</ref> *const</type>
+          <declname>list_hdr</declname>
+        </param>
+        <briefdescription>
+<para>Return following element of a list element. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">list_hdr</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pointer to the list element.</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>The pointer to the next element. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/utils/co_list.h" line="304" column="27" bodyfile="arcs-base/hal/chip/arcs/include/utils/co_list.h" bodystart="304" bodyend="307"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>List management. </para>
+    </briefdescription>
+    <detaileddescription>
+<para>This module contains the list structures and handling functions. </para>
+    </detaileddescription>
+  </compounddef>
+</doxygen>

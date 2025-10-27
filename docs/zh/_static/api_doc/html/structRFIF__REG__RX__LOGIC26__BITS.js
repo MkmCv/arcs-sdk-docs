@@ -1,0 +1,7 @@
+var structRFIF__REG__RX__LOGIC26__BITS =
+[
+    [ "REG_RF_RX_ABB_DCOC_DACI_WF_BANK1_14", "structRFIF__REG__RX__LOGIC26__BITS.html#ae40ba7b2fc2986fd4de6172c1652aa4e", null ],
+    [ "REG_RF_RX_ABB_DCOC_DACI_WF_BANK1_15", "structRFIF__REG__RX__LOGIC26__BITS.html#a00e0d7beff33d26eedd12c6c656724d8", null ],
+    [ "REG_RF_RX_ABB_DCOC_DACI_WF_BANK1_16", "structRFIF__REG__RX__LOGIC26__BITS.html#a117721504f94d4bded475c0c3491431f", null ],
+    [ "REG_RF_RX_ABB_DCOC_DACI_WF_BANK1_17", "structRFIF__REG__RX__LOGIC26__BITS.html#a2df38ebadf2174a9473175ac67450aba", null ]
+];

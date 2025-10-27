@@ -1,0 +1,1508 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="qspi__sensor__in_8c" kind="file" language="C++">
+    <compoundname>qspi_sensor_in.c</compoundname>
+    <includes local="no">string.h</includes>
+    <includes local="no">stdint.h</includes>
+    <includes local="no">assert.h</includes>
+    <includes refid="arcs__ap_8h" local="yes">arcs_ap.h</includes>
+    <includes refid="ClockManager_8h" local="yes">ClockManager.h</includes>
+    <includes refid="log__print_8h" local="yes">log_print.h</includes>
+    <includes refid="qspi__sensor__in_8h" local="yes">qspi_sensor_in.h</includes>
+    <incdepgraph>
+      <node id="1">
+        <label>arcs-base/hal/chip/arcs/driver/qspi_sensor_in/qspi_sensor_in.c</label>
+        <link refid="qspi__sensor__in_8c"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="58" relation="include">
+        </childnode>
+        <childnode refid="62" relation="include">
+        </childnode>
+        <childnode refid="64" relation="include">
+        </childnode>
+      </node>
+      <node id="64">
+        <label>qspi_sensor_in.h</label>
+        <link refid="qspi__sensor__in_8h"/>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="65" relation="include">
+        </childnode>
+      </node>
+      <node id="58">
+        <label>ClockManager.h</label>
+        <link refid="ClockManager_8h"/>
+        <childnode refid="59" relation="include">
+        </childnode>
+        <childnode refid="61" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+      </node>
+      <node id="59">
+        <label>Driver_Common.h</label>
+        <link refid="Driver__Common_8h"/>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="60" relation="include">
+        </childnode>
+      </node>
+      <node id="65">
+        <label>Driver_QSPI_SENSOR_IN.h</label>
+        <link refid="Driver__QSPI__SENSOR__IN_8h"/>
+        <childnode refid="59" relation="include">
+        </childnode>
+      </node>
+      <node id="5">
+        <label>arcs_ap.h</label>
+        <link refid="arcs__ap_8h"/>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+        <childnode refid="9" relation="include">
+        </childnode>
+        <childnode refid="10" relation="include">
+        </childnode>
+        <childnode refid="11" relation="include">
+        </childnode>
+        <childnode refid="12" relation="include">
+        </childnode>
+        <childnode refid="13" relation="include">
+        </childnode>
+        <childnode refid="14" relation="include">
+        </childnode>
+        <childnode refid="15" relation="include">
+        </childnode>
+        <childnode refid="16" relation="include">
+        </childnode>
+        <childnode refid="17" relation="include">
+        </childnode>
+        <childnode refid="18" relation="include">
+        </childnode>
+        <childnode refid="19" relation="include">
+        </childnode>
+        <childnode refid="20" relation="include">
+        </childnode>
+        <childnode refid="21" relation="include">
+        </childnode>
+        <childnode refid="22" relation="include">
+        </childnode>
+        <childnode refid="23" relation="include">
+        </childnode>
+        <childnode refid="24" relation="include">
+        </childnode>
+        <childnode refid="25" relation="include">
+        </childnode>
+        <childnode refid="26" relation="include">
+        </childnode>
+        <childnode refid="27" relation="include">
+        </childnode>
+        <childnode refid="28" relation="include">
+        </childnode>
+        <childnode refid="29" relation="include">
+        </childnode>
+        <childnode refid="30" relation="include">
+        </childnode>
+        <childnode refid="31" relation="include">
+        </childnode>
+        <childnode refid="32" relation="include">
+        </childnode>
+        <childnode refid="33" relation="include">
+        </childnode>
+        <childnode refid="34" relation="include">
+        </childnode>
+        <childnode refid="35" relation="include">
+        </childnode>
+        <childnode refid="36" relation="include">
+        </childnode>
+        <childnode refid="37" relation="include">
+        </childnode>
+        <childnode refid="38" relation="include">
+        </childnode>
+        <childnode refid="39" relation="include">
+        </childnode>
+        <childnode refid="40" relation="include">
+        </childnode>
+        <childnode refid="41" relation="include">
+        </childnode>
+        <childnode refid="42" relation="include">
+        </childnode>
+        <childnode refid="43" relation="include">
+        </childnode>
+        <childnode refid="44" relation="include">
+        </childnode>
+        <childnode refid="45" relation="include">
+        </childnode>
+        <childnode refid="46" relation="include">
+        </childnode>
+        <childnode refid="47" relation="include">
+        </childnode>
+        <childnode refid="48" relation="include">
+        </childnode>
+        <childnode refid="49" relation="include">
+        </childnode>
+        <childnode refid="50" relation="include">
+        </childnode>
+        <childnode refid="51" relation="include">
+        </childnode>
+        <childnode refid="52" relation="include">
+        </childnode>
+        <childnode refid="53" relation="include">
+        </childnode>
+        <childnode refid="54" relation="include">
+        </childnode>
+        <childnode refid="55" relation="include">
+        </childnode>
+        <childnode refid="56" relation="include">
+        </childnode>
+        <childnode refid="57" relation="include">
+        </childnode>
+      </node>
+      <node id="7">
+        <label>arcs_ap_base.h</label>
+        <link refid="arcs__ap__base_8h"/>
+      </node>
+      <node id="61">
+        <label>clock_config.h</label>
+        <link refid="clock__config_8h"/>
+      </node>
+      <node id="62">
+        <label>log_print.h</label>
+        <link refid="log__print_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="63" relation="include">
+        </childnode>
+      </node>
+      <node id="8">
+        <label>aon_ctrl_reg.h</label>
+        <link refid="aon__ctrl__reg_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="9">
+        <label>aon_iomux_reg.h</label>
+        <link refid="aon__iomux__reg_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="19">
+        <label>aon_timer_reg.h</label>
+        <link refid="aon__timer__reg_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="44">
+        <label>aon_wdt_reg.h</label>
+        <link refid="aon__wdt__reg_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="18">
+        <label>ap_cfg_reg.h</label>
+        <link refid="ap__cfg__reg_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="35">
+        <label>apc_reg.h</label>
+        <link refid="apc__reg_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="36">
+        <label>audio_codec_reg.h</label>
+        <link refid="audio__codec__reg_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="39">
+        <label>bt_ctrl_top_reg.h</label>
+        <link refid="bt__ctrl__top__reg_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="38">
+        <label>bt_modem_reg.h</label>
+        <link refid="bt__modem__reg_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="51">
+        <label>calendar_reg.h</label>
+        <link refid="calendar__reg_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="12">
+        <label>cmn_buscfg_reg.h</label>
+        <link refid="cmn__buscfg__reg_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="47">
+        <label>cmn_mailbox_reg.h</label>
+        <link refid="cmn__mailbox__reg_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="11">
+        <label>cmn_syscfg_reg.h</label>
+        <link refid="cmn__syscfg__reg_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="10">
+        <label>core_iomux_reg.h</label>
+        <link refid="core__iomux__reg_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="40">
+        <label>crypto_aes_reg.h</label>
+        <link refid="crypto__aes__reg_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="41">
+        <label>crypto_ecc_reg.h</label>
+        <link refid="crypto__ecc__reg_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="42">
+        <label>crypto_hsu_reg.h</label>
+        <link refid="crypto__hsu__reg_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="13">
+        <label>dual_timer_reg.h</label>
+        <link refid="dual__timer__reg_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="45">
+        <label>efuse_ctrl_reg.h</label>
+        <link refid="efuse__ctrl__reg_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="37">
+        <label>flashc_reg.h</label>
+        <link refid="flashc__reg_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="46">
+        <label>gp_dmac_reg.h</label>
+        <link refid="gp__dmac__reg_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="25">
+        <label>gpadc_reg.h</label>
+        <link refid="gpadc__reg_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="14">
+        <label>gpio_reg.h</label>
+        <link refid="gpio__reg_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="23">
+        <label>gpt_reg.h</label>
+        <link refid="gpt__reg_8h"/>
+      </node>
+      <node id="26">
+        <label>i2c_reg.h</label>
+        <link refid="i2c__reg_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="33">
+        <label>image_d2blender_reg.h</label>
+        <link refid="image__d2blender__reg_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="31">
+        <label>image_vic_reg.h</label>
+        <link refid="image__vic__reg_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="27">
+        <label>ir_reg.h</label>
+        <link refid="ir__reg_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="32">
+        <label>jpeg_reg.h</label>
+        <link refid="jpeg__reg_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="43">
+        <label>keysense_reg.h</label>
+        <link refid="keysense__reg_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="48">
+        <label>new_dfe_reg.h</label>
+        <link refid="new__dfe__reg_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="15">
+        <label>psram_mc_reg.h</label>
+        <link refid="psram__mc__reg_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="29">
+        <label>qspi_lcd_reg.h</label>
+        <link refid="qspi__lcd__reg_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="30">
+        <label>qspi_sensor_in_reg.h</label>
+        <link refid="qspi__sensor__in__reg_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="16">
+        <label>rfif_reg.h</label>
+        <link refid="rfif__reg_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="34">
+        <label>rgb_interface_reg.h</label>
+        <link refid="rgb__interface__reg_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="22">
+        <label>sdiod_reg.h</label>
+        <link refid="sdiod__reg_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="21">
+        <label>sdioh_reg.h</label>
+        <link refid="sdioh__reg_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="28">
+        <label>spi_reg.h</label>
+        <link refid="spi__reg_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="24">
+        <label>trng_reg.h</label>
+        <link refid="trng__reg_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="17">
+        <label>uart_reg.h</label>
+        <link refid="uart__reg_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="20">
+        <label>usb_reg.h</label>
+        <link refid="usb__reg_8h"/>
+      </node>
+      <node id="50">
+        <label>wdt_reg.h</label>
+        <link refid="wdt__reg_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="52">
+        <label>wifi_crm_reg.h</label>
+        <link refid="wifi__crm__reg_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="49">
+        <label>wifi_ctrl_reg.h</label>
+        <link refid="wifi__ctrl__reg_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="55">
+        <label>wifi_la_reg.h</label>
+        <link refid="wifi__la__reg_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="54">
+        <label>wifi_mac_pl_reg.h</label>
+        <link refid="wifi__mac__pl__reg_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="53">
+        <label>wifi_mac_reg.h</label>
+        <link refid="wifi__mac__reg_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="4">
+        <label>assert.h</label>
+      </node>
+      <node id="56">
+        <label>nmsis_core.h</label>
+      </node>
+      <node id="63">
+        <label>stdarg.h</label>
+      </node>
+      <node id="60">
+        <label>stdbool.h</label>
+      </node>
+      <node id="6">
+        <label>stddef.h</label>
+      </node>
+      <node id="3">
+        <label>stdint.h</label>
+      </node>
+      <node id="2">
+        <label>string.h</label>
+      </node>
+      <node id="57">
+        <label>system_RISCVN300.h</label>
+      </node>
+    </incdepgraph>
+    <sectiondef kind="define">
+      <memberdef kind="define" id="qspi__sensor__in_8c_1a571d51360926bac393fcf9c972a5ffa8" prot="public" static="no">
+        <name>DEBUG_LOG</name>
+        <initializer>1</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/qspi_sensor_in/qspi_sensor_in.c" line="15" column="9" bodyfile="arcs-base/hal/chip/arcs/driver/qspi_sensor_in/qspi_sensor_in.c" bodystart="15" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="qspi__sensor__in_8c_1a81dddc2ac2085537d36f44c3537d9139" prot="public" static="no">
+        <name>DEV_LOG</name>
+        <param><defname>format</defname></param>
+        <param><defname>...</defname></param>
+        <initializer><ref refid="log__print_8h_1af30993283014d4e5d3eddbab2bcee479" kindref="member">CLOGD</ref>(format, ##__VA_ARGS__)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/qspi_sensor_in/qspi_sensor_in.c" line="17" column="9" bodyfile="arcs-base/hal/chip/arcs/driver/qspi_sensor_in/qspi_sensor_in.c" bodystart="17" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="qspi__sensor__in_8c_1a91f0179d05a50566fcf807a602278eb5" prot="public" static="no">
+        <name>CSK_QSPI_SENSOR_IN_DRV_VERSION</name>
+        <initializer><ref refid="Driver__Common_8h_1ad534cba282ac5abf1c7b51aa313cc971" kindref="member">CSK_DRIVER_VERSION_MAJOR_MINOR</ref>(1,0)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/qspi_sensor_in/qspi_sensor_in.c" line="24" column="9" bodyfile="arcs-base/hal/chip/arcs/driver/qspi_sensor_in/qspi_sensor_in.c" bodystart="24" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="var">
+      <memberdef kind="variable" id="qspi__sensor__in_8c_1a02ad558d5b49adbb4624883f6ffdf104" prot="public" static="yes" mutable="no">
+        <type>const <ref refid="Driver__Common_8h_1a5bb0cc88f57371dda97b753ecd447a99" kindref="member">CSK_DRIVER_VERSION</ref></type>
+        <definition>const CSK_DRIVER_VERSION qspi_sensor_in_driver_version</definition>
+        <argsstring></argsstring>
+        <name>qspi_sensor_in_driver_version</name>
+        <initializer>= { <ref refid="Driver__QSPI__SENSOR__IN_8h_1aa91c13784ace96b4506bea5ab08b9e3b" kindref="member">CSK_QSPI_SENSOR_IN_API_VERSION</ref>,  <ref refid="Driver__Common_8h_1ad534cba282ac5abf1c7b51aa313cc971" kindref="member">CSK_DRIVER_VERSION_MAJOR_MINOR</ref>(1,0)  }</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/qspi_sensor_in/qspi_sensor_in.c" line="27" column="20" bodyfile="arcs-base/hal/chip/arcs/driver/qspi_sensor_in/qspi_sensor_in.c" bodystart="27" bodyend="27"/>
+      </memberdef>
+      <memberdef kind="variable" id="qspi__sensor__in_8c_1a8236aee926d4686e1a2cbaaed1ebda5b" prot="public" static="yes" mutable="no">
+        <type>_FAST_DATA_VI <ref refid="qspi__sensor__in_8h_1ab8ed382ecce2fa642819e62c57a779ab" kindref="member">QSPI_SENSOR_IN_DEV</ref></type>
+        <definition>_FAST_DATA_VI QSPI_SENSOR_IN_DEV qspi_sensor_in0_dev</definition>
+        <argsstring></argsstring>
+        <name>qspi_sensor_in0_dev</name>
+        <initializer>= {
+        ((<ref refid="structQSPI__SENSOR__IN__RegDef" kindref="compound">QSPI_SENSOR_IN_RegDef</ref> *)(<ref refid="arcs__ap__base_8h_1a8882b6c9733a4b7fb91165d9b5fe3a73" kindref="member">QSPI_SENSOR_IN_BASE</ref>)),
+        {0},
+        <ref refid="ic__message_8c_1a070d2ce7b6bb7e5c05602aa8c308d0c4" kindref="member">NULL</ref>,
+}</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/qspi_sensor_in/qspi_sensor_in.c" line="32" column="41" bodyfile="arcs-base/hal/chip/arcs/driver/qspi_sensor_in/qspi_sensor_in.c" bodystart="32" bodyend="36"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="func">
+      <memberdef kind="function" id="qspi__sensor__in_8c_1a4f08717842457e39f5dab33457bf28d1" prot="public" static="yes" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>static void ap_cfg_video_clk_enable</definition>
+        <argsstring>(void)</argsstring>
+        <name>ap_cfg_video_clk_enable</name>
+        <param>
+          <type>void</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/qspi_sensor_in/qspi_sensor_in.c" line="40" column="13" bodyfile="arcs-base/hal/chip/arcs/driver/qspi_sensor_in/qspi_sensor_in.c" bodystart="40" bodyend="44"/>
+      </memberdef>
+      <memberdef kind="function" id="qspi__sensor__in_8c_1afea8e96871b36cca410caa532d06a1f5" prot="public" static="yes" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>static void ap_cfg_vic_clk_enable</definition>
+        <argsstring>(void)</argsstring>
+        <name>ap_cfg_vic_clk_enable</name>
+        <param>
+          <type>void</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/qspi_sensor_in/qspi_sensor_in.c" line="46" column="13" bodyfile="arcs-base/hal/chip/arcs/driver/qspi_sensor_in/qspi_sensor_in.c" bodystart="46" bodyend="50"/>
+      </memberdef>
+      <memberdef kind="function" id="qspi__sensor__in_8c_1a1802c79e134e7c97c1b6e4e8ec2e7375" prot="public" static="yes" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>static void ap_cfg_qspi0_clk_enable</definition>
+        <argsstring>(void)</argsstring>
+        <name>ap_cfg_qspi0_clk_enable</name>
+        <param>
+          <type>void</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/qspi_sensor_in/qspi_sensor_in.c" line="52" column="13" bodyfile="arcs-base/hal/chip/arcs/driver/qspi_sensor_in/qspi_sensor_in.c" bodystart="52" bodyend="56"/>
+      </memberdef>
+      <memberdef kind="function" id="qspi__sensor__in_8c_1ae601d2b94b1c2d797afe1a549b618413" prot="public" static="yes" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>static void ap_cfg_dma_sel_qspi_in</definition>
+        <argsstring>(void)</argsstring>
+        <name>ap_cfg_dma_sel_qspi_in</name>
+        <param>
+          <type>void</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/qspi_sensor_in/qspi_sensor_in.c" line="58" column="13" bodyfile="arcs-base/hal/chip/arcs/driver/qspi_sensor_in/qspi_sensor_in.c" bodystart="58" bodyend="61"/>
+      </memberdef>
+      <memberdef kind="function" id="qspi__sensor__in_8c_1adf32ca64900243d47fe1462238a6401c" prot="public" static="yes" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>static void ap_cfg_qspi0_clk_sel</definition>
+        <argsstring>(void)</argsstring>
+        <name>ap_cfg_qspi0_clk_sel</name>
+        <param>
+          <type>void</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/qspi_sensor_in/qspi_sensor_in.c" line="63" column="13" bodyfile="arcs-base/hal/chip/arcs/driver/qspi_sensor_in/qspi_sensor_in.c" bodystart="63" bodyend="67"/>
+      </memberdef>
+      <memberdef kind="function" id="qspi__sensor__in_8c_1ac1af24938578df435f7b2b3286b5fd90" prot="public" static="yes" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>static void ap_cfg_qspi0_clk_div_m</definition>
+        <argsstring>(uint8_t div)</argsstring>
+        <name>ap_cfg_qspi0_clk_div_m</name>
+        <param>
+          <type>uint8_t</type>
+          <declname>div</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/qspi_sensor_in/qspi_sensor_in.c" line="69" column="13" bodyfile="arcs-base/hal/chip/arcs/driver/qspi_sensor_in/qspi_sensor_in.c" bodystart="69" bodyend="74"/>
+      </memberdef>
+      <memberdef kind="function" id="qspi__sensor__in_8c_1a84ca9e0cd750084ac85b8fc134f89654" prot="public" static="yes" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>static void ap_cfg_qspi0_clk_div_n</definition>
+        <argsstring>(uint8_t div)</argsstring>
+        <name>ap_cfg_qspi0_clk_div_n</name>
+        <param>
+          <type>uint8_t</type>
+          <declname>div</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/qspi_sensor_in/qspi_sensor_in.c" line="76" column="13" bodyfile="arcs-base/hal/chip/arcs/driver/qspi_sensor_in/qspi_sensor_in.c" bodystart="76" bodyend="81"/>
+      </memberdef>
+      <memberdef kind="function" id="qspi__sensor__in_8c_1a348f0c5fdfcc0c4273a07ed5a05e9eeb" prot="public" static="yes" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>static void ap_cfg_qspi0_clk_inv</definition>
+        <argsstring>(void)</argsstring>
+        <name>ap_cfg_qspi0_clk_inv</name>
+        <param>
+          <type>void</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/qspi_sensor_in/qspi_sensor_in.c" line="83" column="13" bodyfile="arcs-base/hal/chip/arcs/driver/qspi_sensor_in/qspi_sensor_in.c" bodystart="83" bodyend="87"/>
+      </memberdef>
+      <memberdef kind="function" id="qspi__sensor__in_8c_1a9761ac5ca1323d93022644f7a64b08cd" prot="public" static="yes" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>static void ap_cfg_vic_reset</definition>
+        <argsstring>(void)</argsstring>
+        <name>ap_cfg_vic_reset</name>
+        <param>
+          <type>void</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/qspi_sensor_in/qspi_sensor_in.c" line="89" column="13" bodyfile="arcs-base/hal/chip/arcs/driver/qspi_sensor_in/qspi_sensor_in.c" bodystart="89" bodyend="93"/>
+      </memberdef>
+      <memberdef kind="function" id="qspi__sensor__in_8c_1a4b7b2226421b8c2c4532768533312c24" prot="public" static="yes" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>static void ap_cfg_qspi0_reset</definition>
+        <argsstring>(void)</argsstring>
+        <name>ap_cfg_qspi0_reset</name>
+        <param>
+          <type>void</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/qspi_sensor_in/qspi_sensor_in.c" line="95" column="13" bodyfile="arcs-base/hal/chip/arcs/driver/qspi_sensor_in/qspi_sensor_in.c" bodystart="95" bodyend="99"/>
+      </memberdef>
+      <memberdef kind="function" id="qspi__sensor__in_8c_1a9d987095fe65d2400e06b5ff2cdbb3c3" prot="public" static="yes" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>static void QSPI_SENSOR_IN_Reset</definition>
+        <argsstring>(void)</argsstring>
+        <name>QSPI_SENSOR_IN_Reset</name>
+        <param>
+          <type>void</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/qspi_sensor_in/qspi_sensor_in.c" line="101" column="13" bodyfile="arcs-base/hal/chip/arcs/driver/qspi_sensor_in/qspi_sensor_in.c" bodystart="101" bodyend="113"/>
+      </memberdef>
+      <memberdef kind="function" id="qspi__sensor__in_8c_1ae75412d73e12f8594765c75020e39265" prot="public" static="yes" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="qspi__sensor__in_8h_1ab8ed382ecce2fa642819e62c57a779ab" kindref="member">QSPI_SENSOR_IN_DEV</ref> *</type>
+        <definition>static QSPI_SENSOR_IN_DEV * safe_qspi_sensor_in_dev</definition>
+        <argsstring>(void *qspi_sensor_in_dev)</argsstring>
+        <name>safe_qspi_sensor_in_dev</name>
+        <param>
+          <type>void *</type>
+          <declname>qspi_sensor_in_dev</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/qspi_sensor_in/qspi_sensor_in.c" line="117" column="28" bodyfile="arcs-base/hal/chip/arcs/driver/qspi_sensor_in/qspi_sensor_in.c" bodystart="117" bodyend="132"/>
+      </memberdef>
+      <memberdef kind="function" id="qspi__sensor__in_8c_1aa478b5dde4efd0997fbe0afe09c1919d" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>_FAST_FUNC_RO void</type>
+        <definition>_FAST_FUNC_RO void QSPI_SENSOR_IN_IRQ_Handler</definition>
+        <argsstring>()</argsstring>
+        <name>QSPI_SENSOR_IN_IRQ_Handler</name>
+        <briefdescription>
+<para>Handles QSPI_SENSOR_IN interrupt request. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="retval"><parameteritem>
+<parameternamelist>
+<parametername>None</parametername>
+</parameternamelist>
+<parameterdescription>
+<para></para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/qspi_sensor_in/qspi_sensor_in.c" line="142" column="20" bodyfile="arcs-base/hal/chip/arcs/driver/qspi_sensor_in/qspi_sensor_in.c" bodystart="142" bodyend="216"/>
+      </memberdef>
+      <memberdef kind="function" id="qspi__sensor__in_8c_1a743869169eb6677ec83b00b33e30c87b" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="Driver__Common_8h_1a5bb0cc88f57371dda97b753ecd447a99" kindref="member">CSK_DRIVER_VERSION</ref></type>
+        <definition>CSK_DRIVER_VERSION QSPI_SENSOR_IN_GetVersion</definition>
+        <argsstring>(void)</argsstring>
+        <name>QSPI_SENSOR_IN_GetVersion</name>
+        <param>
+          <type>void</type>
+        </param>
+        <briefdescription>
+<para>Return QSPI_SENSOR_IN driver version. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>Return DVP driver version.</para>
+<para><simplesect kind="return"><para>CSK_DRIVER_VERSION </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/qspi_sensor_in/qspi_sensor_in.c" line="227" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/qspi_sensor_in/qspi_sensor_in.c" bodystart="227" bodyend="230"/>
+      </memberdef>
+      <memberdef kind="function" id="qspi__sensor__in_8c_1afb604b86724b4d0e51fcc864b3eeffaa" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void *</type>
+        <definition>void * QSPI_SENSOR_IN0</definition>
+        <argsstring>(void)</argsstring>
+        <name>QSPI_SENSOR_IN0</name>
+        <param>
+          <type>void</type>
+        </param>
+        <briefdescription>
+<para>Return QSPI_SENSOR_IN instance. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>Return DVP instance.</para>
+<para><simplesect kind="return"><para>Instance of QSPI_SENSOR_IN </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/qspi_sensor_in/qspi_sensor_in.c" line="238" column="6" bodyfile="arcs-base/hal/chip/arcs/driver/qspi_sensor_in/qspi_sensor_in.c" bodystart="238" bodyend="241"/>
+      </memberdef>
+      <memberdef kind="function" id="qspi__sensor__in_8c_1aeb9f5429d13539b540cdbdfd06af9824" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>uint32_t</type>
+        <definition>uint32_t QSPI_SENSOR_IN0_Buf</definition>
+        <argsstring>(void)</argsstring>
+        <name>QSPI_SENSOR_IN0_Buf</name>
+        <param>
+          <type>void</type>
+        </param>
+        <briefdescription>
+<para>Return QSPI_SENSOR_IN BUF instance. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>Return DVP BUF instance.</para>
+<para><simplesect kind="return"><para>Instance of QSPI_SENSOR_IN </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/qspi_sensor_in/qspi_sensor_in.c" line="249" column="10" bodyfile="arcs-base/hal/chip/arcs/driver/qspi_sensor_in/qspi_sensor_in.c" bodystart="249" bodyend="252"/>
+      </memberdef>
+      <memberdef kind="function" id="qspi__sensor__in_8c_1a899e1d9421bef301d1765ecc481c6c2c" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t QSPI_SENSOR_IN_Initialize</definition>
+        <argsstring>(void *pDev, void *pCallback, QSPI_SENSOR_IN_InitTypeDef *pCfg)</argsstring>
+        <name>QSPI_SENSOR_IN_Initialize</name>
+        <param>
+          <type>void *</type>
+          <declname>pDev</declname>
+        </param>
+        <param>
+          <type>void *</type>
+          <declname>pCallback</declname>
+        </param>
+        <param>
+          <type><ref refid="structQSPI__SENSOR__IN__InitTypeDef" kindref="compound">QSPI_SENSOR_IN_InitTypeDef</ref> *</type>
+          <declname>pCfg</declname>
+        </param>
+        <briefdescription>
+<para>Initialize the QSPI_SENSOR_IN (Digital Video Processor) device. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>pDev</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>A pointer to the QSPI_SENSOR_IN device structure. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>pCallback</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The callback function for QSPI_SENSOR_IN events. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>pCfg</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The configuration structure for the QSPI_SENSOR_IN device. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>int32_t Returns CSK_DRIVER_OK if initialization is successful, otherwise returns an error code. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/qspi_sensor_in/qspi_sensor_in.c" line="263" column="9" bodyfile="arcs-base/hal/chip/arcs/driver/qspi_sensor_in/qspi_sensor_in.c" bodystart="263" bodyend="432"/>
+      </memberdef>
+      <memberdef kind="function" id="qspi__sensor__in_8c_1a19ec105d6473c8af9c8f7ee7adce275e" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t QSPI_SENSOR_IN_Uninitialize</definition>
+        <argsstring>(void *pDev)</argsstring>
+        <name>QSPI_SENSOR_IN_Uninitialize</name>
+        <param>
+          <type>void *</type>
+          <declname>pDev</declname>
+        </param>
+        <briefdescription>
+<para>Uninitializes the QSPI_SENSOR_IN device. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>Uninitializes the DVP device.</para>
+<para>This function uninitializes the QSPI_SENSOR_IN device by performing a reset and disabling the VI.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>pDev</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>A pointer to the QSPI_SENSOR_IN device structure. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>CSK_DRIVER_OK if the operation is successful, otherwise returns an error code. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/qspi_sensor_in/qspi_sensor_in.c" line="443" column="9" bodyfile="arcs-base/hal/chip/arcs/driver/qspi_sensor_in/qspi_sensor_in.c" bodystart="443" bodyend="491"/>
+      </memberdef>
+      <memberdef kind="function" id="qspi__sensor__in_8c_1a3557cb7ab93042baeedebd94b57165cc" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t QSPI_SENSOR_IN_Start</definition>
+        <argsstring>(void *pDev)</argsstring>
+        <name>QSPI_SENSOR_IN_Start</name>
+        <param>
+          <type>void *</type>
+          <declname>pDev</declname>
+        </param>
+        <briefdescription>
+<para>Start the QSPI_SENSOR_IN to capture video frames. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>Start the DVP to capture video frames.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>pDev</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>A pointer to the QSPI_SENSOR_IN device structure. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>int32_t Returns CSK_DRIVER_OK if successful, otherwise returns an error code. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/qspi_sensor_in/qspi_sensor_in.c" line="500" column="9" bodyfile="arcs-base/hal/chip/arcs/driver/qspi_sensor_in/qspi_sensor_in.c" bodystart="500" bodyend="517"/>
+      </memberdef>
+      <memberdef kind="function" id="qspi__sensor__in_8c_1aa48a9cf354c9c760a8cc3e88e7bab8a1" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t QSPI_SENSOR_IN_Stop</definition>
+        <argsstring>(void *pDev)</argsstring>
+        <name>QSPI_SENSOR_IN_Stop</name>
+        <param>
+          <type>void *</type>
+          <declname>pDev</declname>
+        </param>
+        <briefdescription>
+<para>Stops the QSPI_SENSOR_IN and releases its resources. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>Stops the DVP and releases its resources.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>pDev</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>A pointer to the QSPI_SENSOR_IN device structure. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>int32_t Returns CSK_DRIVER_OK if successful, otherwise returns an error code. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/qspi_sensor_in/qspi_sensor_in.c" line="526" column="9" bodyfile="arcs-base/hal/chip/arcs/driver/qspi_sensor_in/qspi_sensor_in.c" bodystart="526" bodyend="542"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="comment">/*</highlight></codeline>
+<codeline lineno="2"><highlight class="comment"><sp/>*<sp/>Copyright<sp/>(c)<sp/>2020-2025<sp/>ChipSky<sp/>Technology</highlight></codeline>
+<codeline lineno="3"><highlight class="comment"><sp/>*<sp/>All<sp/>rights<sp/>reserved.</highlight></codeline>
+<codeline lineno="4"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="5"><highlight class="comment"><sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="6"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;string.h&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="7"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;stdint.h&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="8"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;assert.h&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="9"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="arcs__ap_8h" kindref="compound">arcs_ap.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="10"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="ClockManager_8h" kindref="compound">ClockManager.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="11"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="log__print_8h" kindref="compound">log_print.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="12"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="qspi__sensor__in_8h" kindref="compound">qspi_sensor_in.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="13"><highlight class="normal"></highlight></codeline>
+<codeline lineno="14"><highlight class="normal"></highlight></codeline>
+<codeline lineno="15"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>DEBUG_LOG<sp/><sp/><sp/>1</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="16"><highlight class="normal"></highlight><highlight class="preprocessor">#if<sp/>DEBUG_LOG</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="17"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>DEV_LOG(format,<sp/>...)<sp/><sp/><sp/>CLOGD(format,<sp/>##__VA_ARGS__)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="18"><highlight class="normal"></highlight><highlight class="preprocessor">#else</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="19"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>DEV_LOG(format,<sp/>...)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="20"><highlight class="normal"></highlight><highlight class="preprocessor">#endif<sp/></highlight><highlight class="comment">//<sp/>DEBUG_LOG</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="21"><highlight class="normal"></highlight></codeline>
+<codeline lineno="22"><highlight class="normal"></highlight></codeline>
+<codeline lineno="23"><highlight class="normal"></highlight><highlight class="comment">//<sp/>driver<sp/>version</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="24"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_QSPI_SENSOR_IN_DRV_VERSION<sp/>CSK_DRIVER_VERSION_MAJOR_MINOR(1,0)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="25"><highlight class="normal"></highlight></codeline>
+<codeline lineno="26"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="27"><highlight class="normal"><ref refid="Driver__Common_8h_1a5bb0cc88f57371dda97b753ecd447a99" kindref="member">CSK_DRIVER_VERSION</ref><sp/><ref refid="qspi__sensor__in_8c_1a02ad558d5b49adbb4624883f6ffdf104" kindref="member">qspi_sensor_in_driver_version</ref><sp/>=<sp/>{<sp/><ref refid="Driver__QSPI__SENSOR__IN_8h_1aa91c13784ace96b4506bea5ab08b9e3b" kindref="member">CSK_QSPI_SENSOR_IN_API_VERSION</ref>,<sp/><ref refid="qspi__sensor__in_8c_1a91f0179d05a50566fcf807a602278eb5" kindref="member">CSK_QSPI_SENSOR_IN_DRV_VERSION</ref><sp/>};</highlight></codeline>
+<codeline lineno="28"><highlight class="normal"></highlight></codeline>
+<codeline lineno="29"><highlight class="normal"></highlight><highlight class="comment">//------------------------------------------------------------------------------------------</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="30"><highlight class="normal"></highlight></codeline>
+<codeline lineno="31"><highlight class="normal"></highlight></codeline>
+<codeline lineno="32"><highlight class="normal">_FAST_DATA_VI<sp/></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/><ref refid="qspi__sensor__in_8h_1ab8ed382ecce2fa642819e62c57a779ab" kindref="member">QSPI_SENSOR_IN_DEV</ref><sp/><ref refid="qspi__sensor__in_8c_1a8236aee926d4686e1a2cbaaed1ebda5b" kindref="member">qspi_sensor_in0_dev</ref><sp/>=<sp/>{</highlight></codeline>
+<codeline lineno="33"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>((<ref refid="structQSPI__SENSOR__IN__RegDef" kindref="compound">QSPI_SENSOR_IN_RegDef</ref><sp/>*)(<ref refid="arcs__ap__base_8h_1a8882b6c9733a4b7fb91165d9b5fe3a73" kindref="member">QSPI_SENSOR_IN_BASE</ref>)),</highlight></codeline>
+<codeline lineno="34"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>{0},</highlight></codeline>
+<codeline lineno="35"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="ic__message_8c_1a070d2ce7b6bb7e5c05602aa8c308d0c4" kindref="member">NULL</ref>,</highlight></codeline>
+<codeline lineno="36"><highlight class="normal">};</highlight></codeline>
+<codeline lineno="37"><highlight class="normal"></highlight></codeline>
+<codeline lineno="38"><highlight class="normal"></highlight></codeline>
+<codeline lineno="39"><highlight class="normal"></highlight><highlight class="comment">//------------------------------------------------------------------------------------</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="40"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="qspi__sensor__in_8c_1a4f08717842457e39f5dab33457bf28d1" kindref="member">ap_cfg_video_clk_enable</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">)</highlight></codeline>
+<codeline lineno="41"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="42"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//IP_AP_CFG-&gt;REG_CLK_CFG0.bit.ENA_VIDEO_CLK<sp/>=<sp/>0x1;<sp/><sp/>//<sp/>bit15</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="43"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="group__Peripheral__declaration_1ga61858bfe4542fac66f3257b9c16a2b49" kindref="member">IP_AP_CFG</ref>-&gt;REG_CLK_CFG0.all<sp/>|=<sp/>(1&lt;&lt;15);</highlight></codeline>
+<codeline lineno="44"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="45"><highlight class="normal"></highlight></codeline>
+<codeline lineno="46"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="qspi__sensor__in_8c_1afea8e96871b36cca410caa532d06a1f5" kindref="member">ap_cfg_vic_clk_enable</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">)</highlight></codeline>
+<codeline lineno="47"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="48"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//IP_AP_CFG-&gt;REG_CLK_CFG0.bit.ENA_VIC_CLK<sp/>=<sp/>0x1;<sp/><sp/>//<sp/>bit21</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="49"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="group__Peripheral__declaration_1ga61858bfe4542fac66f3257b9c16a2b49" kindref="member">IP_AP_CFG</ref>-&gt;REG_CLK_CFG0.all<sp/>|=<sp/>(1&lt;&lt;21);</highlight></codeline>
+<codeline lineno="50"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="51"><highlight class="normal"></highlight></codeline>
+<codeline lineno="52"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="qspi__sensor__in_8c_1a1802c79e134e7c97c1b6e4e8ec2e7375" kindref="member">ap_cfg_qspi0_clk_enable</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">)</highlight></codeline>
+<codeline lineno="53"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="54"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//IP_AP_CFG-&gt;REG_CLK_CFG1.bit.ENA_QSPI0_CLK<sp/>=<sp/>0x1;<sp/><sp/>//<sp/>bit11</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="55"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="group__Peripheral__declaration_1ga61858bfe4542fac66f3257b9c16a2b49" kindref="member">IP_AP_CFG</ref>-&gt;REG_CLK_CFG1.all<sp/>|=<sp/>(1&lt;&lt;11);</highlight></codeline>
+<codeline lineno="56"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="57"><highlight class="normal"></highlight></codeline>
+<codeline lineno="58"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="qspi__sensor__in_8c_1ae601d2b94b1c2d797afe1a549b618413" kindref="member">ap_cfg_dma_sel_qspi_in</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">)</highlight></codeline>
+<codeline lineno="59"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="60"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="group__Peripheral__declaration_1ga61858bfe4542fac66f3257b9c16a2b49" kindref="member">IP_AP_CFG</ref>-&gt;REG_DMA_SEL.all<sp/>&amp;=<sp/>~(1&lt;&lt;1);<sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>bit1<sp/><sp/>0:qspi_in<sp/><sp/>1:dvp</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="61"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="62"><highlight class="normal"></highlight></codeline>
+<codeline lineno="63"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="qspi__sensor__in_8c_1adf32ca64900243d47fe1462238a6401c" kindref="member">ap_cfg_qspi0_clk_sel</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">)</highlight></codeline>
+<codeline lineno="64"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="65"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//IP_AP_CFG-&gt;REG_CLK_CFG1.bit.SEL_QSPI0_CLK<sp/>=<sp/>0x1;<sp/><sp/>//<sp/>bit10<sp/><sp/>0:XTAL<sp/><sp/>1:syspll_peri_clk</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="66"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="group__Peripheral__declaration_1ga61858bfe4542fac66f3257b9c16a2b49" kindref="member">IP_AP_CFG</ref>-&gt;REG_CLK_CFG1.all<sp/>|=<sp/>(1&lt;&lt;10);</highlight></codeline>
+<codeline lineno="67"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="68"><highlight class="normal"></highlight></codeline>
+<codeline lineno="69"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="qspi__sensor__in_8c_1ac1af24938578df435f7b2b3286b5fd90" kindref="member">ap_cfg_qspi0_clk_div_m</ref>(uint8_t<sp/>div)</highlight></codeline>
+<codeline lineno="70"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="71"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//IP_AP_CFG-&gt;REG_CLK_CFG1.bit.DIV_QSPI0_CLK_M<sp/>=<sp/>0x1;<sp/><sp/>//<sp/>bit12~15</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="72"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="group__Peripheral__declaration_1ga61858bfe4542fac66f3257b9c16a2b49" kindref="member">IP_AP_CFG</ref>-&gt;REG_CLK_CFG1.all<sp/>&amp;=<sp/>~(0xF<sp/>&lt;&lt;<sp/>12);</highlight></codeline>
+<codeline lineno="73"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="group__Peripheral__declaration_1ga61858bfe4542fac66f3257b9c16a2b49" kindref="member">IP_AP_CFG</ref>-&gt;REG_CLK_CFG1.all<sp/>|=<sp/>((div<sp/>&amp;<sp/>0xF)<sp/>&lt;&lt;<sp/>12);</highlight></codeline>
+<codeline lineno="74"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="75"><highlight class="normal"></highlight></codeline>
+<codeline lineno="76"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="qspi__sensor__in_8c_1a84ca9e0cd750084ac85b8fc134f89654" kindref="member">ap_cfg_qspi0_clk_div_n</ref>(uint8_t<sp/>div)</highlight></codeline>
+<codeline lineno="77"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="78"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//IP_AP_CFG-&gt;REG_CLK_CFG1.bit.DIV_QSPI0_CLK_N<sp/>=<sp/>0x1;<sp/><sp/>//<sp/>bit16~18</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="79"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="group__Peripheral__declaration_1ga61858bfe4542fac66f3257b9c16a2b49" kindref="member">IP_AP_CFG</ref>-&gt;REG_CLK_CFG1.all<sp/>&amp;=<sp/>~(0x7<sp/>&lt;&lt;<sp/>16);</highlight></codeline>
+<codeline lineno="80"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="group__Peripheral__declaration_1ga61858bfe4542fac66f3257b9c16a2b49" kindref="member">IP_AP_CFG</ref>-&gt;REG_CLK_CFG1.all<sp/>|=<sp/>((div<sp/>&amp;<sp/>0x7)<sp/>&lt;&lt;<sp/>16);</highlight></codeline>
+<codeline lineno="81"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="82"><highlight class="normal"></highlight></codeline>
+<codeline lineno="83"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="qspi__sensor__in_8c_1a348f0c5fdfcc0c4273a07ed5a05e9eeb" kindref="member">ap_cfg_qspi0_clk_inv</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">)</highlight></codeline>
+<codeline lineno="84"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="85"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//IP_AP_CFG-&gt;REG_CLK_CFG1.bit.DIV_QSPI0_CLK_LD<sp/>=<sp/>0x1;<sp/><sp/>//<sp/>bit19<sp/><sp/>0:normal<sp/><sp/>1:inv</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="86"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="group__Peripheral__declaration_1ga61858bfe4542fac66f3257b9c16a2b49" kindref="member">IP_AP_CFG</ref>-&gt;REG_CLK_CFG1.all<sp/>|=<sp/>(1&lt;&lt;19);</highlight></codeline>
+<codeline lineno="87"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="88"><highlight class="normal"></highlight></codeline>
+<codeline lineno="89"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="qspi__sensor__in_8c_1a9761ac5ca1323d93022644f7a64b08cd" kindref="member">ap_cfg_vic_reset</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">)</highlight></codeline>
+<codeline lineno="90"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="91"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//IP_AP_CFG-&gt;REG_SW_RESET.bit.VIC_RESET<sp/>=<sp/>0x1;<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>//<sp/>bit9</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="92"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="group__Peripheral__declaration_1ga61858bfe4542fac66f3257b9c16a2b49" kindref="member">IP_AP_CFG</ref>-&gt;REG_SW_RESET.all<sp/>|=<sp/>(1&lt;&lt;9);</highlight></codeline>
+<codeline lineno="93"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="94"><highlight class="normal"></highlight></codeline>
+<codeline lineno="95"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="qspi__sensor__in_8c_1a4b7b2226421b8c2c4532768533312c24" kindref="member">ap_cfg_qspi0_reset</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">)</highlight></codeline>
+<codeline lineno="96"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="97"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//IP_AP_CFG-&gt;REG_SW_RESET.bit.QSPI0_RESET<sp/>=<sp/>0x1;<sp/><sp/><sp/><sp/><sp/><sp/>//<sp/>bit10</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="98"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="group__Peripheral__declaration_1ga61858bfe4542fac66f3257b9c16a2b49" kindref="member">IP_AP_CFG</ref>-&gt;REG_SW_RESET.all<sp/>|=<sp/>(1&lt;&lt;10);</highlight></codeline>
+<codeline lineno="99"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="100"><highlight class="normal"></highlight></codeline>
+<codeline lineno="101"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="qspi__sensor__in_8c_1a9d987095fe65d2400e06b5ff2cdbb3c3" kindref="member">QSPI_SENSOR_IN_Reset</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">)</highlight></codeline>
+<codeline lineno="102"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="103"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="qspi__sensor__in_8c_1a4f08717842457e39f5dab33457bf28d1" kindref="member">ap_cfg_video_clk_enable</ref>();</highlight></codeline>
+<codeline lineno="104"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="qspi__sensor__in_8c_1afea8e96871b36cca410caa532d06a1f5" kindref="member">ap_cfg_vic_clk_enable</ref>();</highlight></codeline>
+<codeline lineno="105"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="qspi__sensor__in_8c_1ae601d2b94b1c2d797afe1a549b618413" kindref="member">ap_cfg_dma_sel_qspi_in</ref>();</highlight></codeline>
+<codeline lineno="106"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="qspi__sensor__in_8c_1a1802c79e134e7c97c1b6e4e8ec2e7375" kindref="member">ap_cfg_qspi0_clk_enable</ref>();</highlight></codeline>
+<codeline lineno="107"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="qspi__sensor__in_8c_1adf32ca64900243d47fe1462238a6401c" kindref="member">ap_cfg_qspi0_clk_sel</ref>();</highlight></codeline>
+<codeline lineno="108"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="qspi__sensor__in_8c_1ac1af24938578df435f7b2b3286b5fd90" kindref="member">ap_cfg_qspi0_clk_div_m</ref>(2);</highlight></codeline>
+<codeline lineno="109"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="qspi__sensor__in_8c_1a84ca9e0cd750084ac85b8fc134f89654" kindref="member">ap_cfg_qspi0_clk_div_n</ref>(1);</highlight></codeline>
+<codeline lineno="110"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="qspi__sensor__in_8c_1a348f0c5fdfcc0c4273a07ed5a05e9eeb" kindref="member">ap_cfg_qspi0_clk_inv</ref>();</highlight></codeline>
+<codeline lineno="111"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="qspi__sensor__in_8c_1a9761ac5ca1323d93022644f7a64b08cd" kindref="member">ap_cfg_vic_reset</ref>();</highlight></codeline>
+<codeline lineno="112"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="qspi__sensor__in_8c_1a4b7b2226421b8c2c4532768533312c24" kindref="member">ap_cfg_qspi0_reset</ref>();</highlight></codeline>
+<codeline lineno="113"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="114"><highlight class="normal"></highlight></codeline>
+<codeline lineno="115"><highlight class="normal"></highlight></codeline>
+<codeline lineno="116"><highlight class="normal"></highlight></codeline>
+<codeline lineno="117"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/><ref refid="qspi__sensor__in_8h_1ab8ed382ecce2fa642819e62c57a779ab" kindref="member">QSPI_SENSOR_IN_DEV</ref><sp/>*<sp/><ref refid="qspi__sensor__in_8c_1ae75412d73e12f8594765c75020e39265" kindref="member">safe_qspi_sensor_in_dev</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*qspi_sensor_in_dev)</highlight></codeline>
+<codeline lineno="118"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="119"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//TODO:<sp/>safe<sp/>check<sp/>of<sp/>QSPI_SENSOR_IN<sp/>device<sp/>parameter</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="120"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(qspi_sensor_in_dev<sp/>==<sp/><ref refid="qspi__sensor__in_8c_1afb604b86724b4d0e51fcc864b3eeffaa" kindref="member">QSPI_SENSOR_IN0</ref>())<sp/>{</highlight></codeline>
+<codeline lineno="121"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(((<ref refid="qspi__sensor__in_8h_1ab8ed382ecce2fa642819e62c57a779ab" kindref="member">QSPI_SENSOR_IN_DEV</ref><sp/>*)qspi_sensor_in_dev)-&gt;Instance<sp/>!=<sp/>((<ref refid="structQSPI__SENSOR__IN__RegDef" kindref="compound">QSPI_SENSOR_IN_RegDef</ref><sp/>*)(<ref refid="arcs__ap__base_8h_1a8882b6c9733a4b7fb91165d9b5fe3a73" kindref="member">QSPI_SENSOR_IN_BASE</ref>)))<sp/>{</highlight></codeline>
+<codeline lineno="122"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//CLOGW(&quot;QSPI_SENSOR_IN0<sp/>device<sp/>context<sp/>has<sp/>been<sp/>tampered<sp/>illegally!!\n&quot;);</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="123"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="qspi__sensor__in_8c_1a81dddc2ac2085537d36f44c3537d9139" kindref="member">DEV_LOG</ref>(</highlight><highlight class="stringliteral">&quot;[%s:%d]<sp/>Error<sp/>qspi_sensor_in_dev=%#x<sp/>&quot;</highlight><highlight class="normal">,<sp/>__func__,<sp/>__LINE__,<sp/>qspi_sensor_in_dev);</highlight></codeline>
+<codeline lineno="124"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="ic__message_8c_1a070d2ce7b6bb7e5c05602aa8c308d0c4" kindref="member">NULL</ref>;</highlight></codeline>
+<codeline lineno="125"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="126"><highlight class="normal"><sp/><sp/><sp/><sp/>}<sp/></highlight><highlight class="keywordflow">else</highlight><highlight class="normal"><sp/>{</highlight></codeline>
+<codeline lineno="127"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="qspi__sensor__in_8c_1a81dddc2ac2085537d36f44c3537d9139" kindref="member">DEV_LOG</ref>(</highlight><highlight class="stringliteral">&quot;[%s:%d]<sp/>Error<sp/>qspi_sensor_in_dev=%#x<sp/>&quot;</highlight><highlight class="normal">,<sp/>__func__,<sp/>__LINE__,<sp/>qspi_sensor_in_dev);</highlight></codeline>
+<codeline lineno="128"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="ic__message_8c_1a070d2ce7b6bb7e5c05602aa8c308d0c4" kindref="member">NULL</ref>;</highlight></codeline>
+<codeline lineno="129"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="130"><highlight class="normal"></highlight></codeline>
+<codeline lineno="131"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>(<ref refid="qspi__sensor__in_8h_1ab8ed382ecce2fa642819e62c57a779ab" kindref="member">QSPI_SENSOR_IN_DEV</ref><sp/>*)qspi_sensor_in_dev;</highlight></codeline>
+<codeline lineno="132"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="133"><highlight class="normal"></highlight></codeline>
+<codeline lineno="134"><highlight class="normal"></highlight><highlight class="comment">/*<sp/>Private<sp/>macro<sp/>-------------------------------------------------------------*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="135"><highlight class="normal"></highlight><highlight class="comment">/*<sp/>Private<sp/>variables<sp/>---------------------------------------------------------*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="136"><highlight class="normal"></highlight><highlight class="comment">/*<sp/>Private<sp/>function<sp/>prototypes<sp/>-----------------------------------------------*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="137"><highlight class="normal"></highlight></codeline>
+<codeline lineno="142"><highlight class="normal">_FAST_FUNC_RO<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="qspi__sensor__in_8c_1aa478b5dde4efd0997fbe0afe09c1919d" kindref="member">QSPI_SENSOR_IN_IRQ_Handler</ref>()</highlight></codeline>
+<codeline lineno="143"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="144"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="qspi__sensor__in_8h_1ab8ed382ecce2fa642819e62c57a779ab" kindref="member">QSPI_SENSOR_IN_DEV</ref><sp/>*qspi_sensor_in_dev<sp/>=<sp/>(<ref refid="qspi__sensor__in_8h_1ab8ed382ecce2fa642819e62c57a779ab" kindref="member">QSPI_SENSOR_IN_DEV</ref><sp/>*)<ref refid="qspi__sensor__in_8c_1afb604b86724b4d0e51fcc864b3eeffaa" kindref="member">QSPI_SENSOR_IN0</ref>();</highlight></codeline>
+<codeline lineno="145"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/>status<sp/>=<sp/>qspi_sensor_in_dev-&gt;Instance-&gt;REG_INTRST.all;</highlight></codeline>
+<codeline lineno="146"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//DEV_LOG(&quot;[%s:%d]<sp/>status=0x%x&quot;,<sp/>__func__,<sp/>__LINE__,<sp/>status);</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="147"><highlight class="normal"></highlight></codeline>
+<codeline lineno="148"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">/*<sp/>Clear<sp/>the<sp/>corresponding<sp/>interrupt<sp/>flags<sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="149"><highlight class="normal"><sp/><sp/><sp/><sp/>qspi_sensor_in_dev-&gt;Instance-&gt;REG_INTRST.all=<sp/>status;</highlight></codeline>
+<codeline lineno="150"><highlight class="normal"></highlight></codeline>
+<codeline lineno="151"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal">((status<sp/>&amp;<sp/><ref refid="qspi__sensor__in__reg_8h_1a7a623ad048b45cb07495b64e8f8d2a71" kindref="member">QSPI_SENSOR_IN_INTRST_FRAME_START_INT_Msk</ref>)<sp/>==<sp/><ref refid="qspi__sensor__in__reg_8h_1a7a623ad048b45cb07495b64e8f8d2a71" kindref="member">QSPI_SENSOR_IN_INTRST_FRAME_START_INT_Msk</ref>)</highlight></codeline>
+<codeline lineno="152"><highlight class="normal"><sp/><sp/><sp/><sp/>{</highlight></codeline>
+<codeline lineno="153"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal">(qspi_sensor_in_dev-&gt;cb_event)</highlight></codeline>
+<codeline lineno="154"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>qspi_sensor_in_dev-&gt;cb_event(<ref refid="Driver__QSPI__SENSOR__IN_8h_1a6950cbb94724893befbd331e2b716be4ae93c5855d72f27650a337cf3d724b9c3" kindref="member">QSPI_SENSOR_IN_IRQ_EVENT_FRAME_START</ref>,<sp/>0);</highlight></codeline>
+<codeline lineno="155"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="156"><highlight class="normal"></highlight></codeline>
+<codeline lineno="157"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal">((status<sp/>&amp;<sp/><ref refid="qspi__sensor__in__reg_8h_1a30defad001bef4a50b1977c48e728973" kindref="member">QSPI_SENSOR_IN_INTRST_FRAME_END_INT_Msk</ref>)<sp/>==<sp/><ref refid="qspi__sensor__in__reg_8h_1a30defad001bef4a50b1977c48e728973" kindref="member">QSPI_SENSOR_IN_INTRST_FRAME_END_INT_Msk</ref>)</highlight></codeline>
+<codeline lineno="158"><highlight class="normal"><sp/><sp/><sp/><sp/>{</highlight></codeline>
+<codeline lineno="159"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal">(qspi_sensor_in_dev-&gt;cb_event)</highlight></codeline>
+<codeline lineno="160"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>qspi_sensor_in_dev-&gt;cb_event(<ref refid="Driver__QSPI__SENSOR__IN_8h_1a6950cbb94724893befbd331e2b716be4afff12639a84c06cf34d1baea29c6665f" kindref="member">QSPI_SENSOR_IN_IRQ_EVENT_FRAME_END</ref>,<sp/>0);</highlight></codeline>
+<codeline lineno="161"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="162"><highlight class="normal"></highlight></codeline>
+<codeline lineno="163"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal">((status<sp/>&amp;<sp/><ref refid="qspi__sensor__in__reg_8h_1a18d36287c817ac5149619cc62942b2c9" kindref="member">QSPI_SENSOR_IN_INTRST_LINE_END_INT_Msk</ref>)<sp/>==<sp/><ref refid="qspi__sensor__in__reg_8h_1a18d36287c817ac5149619cc62942b2c9" kindref="member">QSPI_SENSOR_IN_INTRST_LINE_END_INT_Msk</ref>)</highlight></codeline>
+<codeline lineno="164"><highlight class="normal"><sp/><sp/><sp/><sp/>{</highlight></codeline>
+<codeline lineno="165"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal">(qspi_sensor_in_dev-&gt;cb_event)</highlight></codeline>
+<codeline lineno="166"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>qspi_sensor_in_dev-&gt;cb_event(<ref refid="Driver__QSPI__SENSOR__IN_8h_1a6950cbb94724893befbd331e2b716be4a57a73b26f2089fbfb6f4070626bcc2ff" kindref="member">QSPI_SENSOR_IN_IRQ_EVENT_LINE_END</ref>,<sp/>0);</highlight></codeline>
+<codeline lineno="167"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="168"><highlight class="normal"></highlight></codeline>
+<codeline lineno="169"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal">((status<sp/>&amp;<sp/><ref refid="qspi__sensor__in__reg_8h_1acb4f333938a1bb50119b90a257b14d6b" kindref="member">QSPI_SENSOR_IN_INTRST_LINE_START_INT_Msk</ref>)<sp/>==<sp/><ref refid="qspi__sensor__in__reg_8h_1acb4f333938a1bb50119b90a257b14d6b" kindref="member">QSPI_SENSOR_IN_INTRST_LINE_START_INT_Msk</ref>)</highlight></codeline>
+<codeline lineno="170"><highlight class="normal"><sp/><sp/><sp/><sp/>{</highlight></codeline>
+<codeline lineno="171"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal">(qspi_sensor_in_dev-&gt;cb_event)</highlight></codeline>
+<codeline lineno="172"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>qspi_sensor_in_dev-&gt;cb_event(<ref refid="Driver__QSPI__SENSOR__IN_8h_1a6950cbb94724893befbd331e2b716be4a33e47ae690eac8458b5e5b20d8d956ab" kindref="member">QSPI_SENSOR_IN_IRQ_EVENT_LINE_START</ref>,<sp/>0);</highlight></codeline>
+<codeline lineno="173"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="174"><highlight class="normal"></highlight></codeline>
+<codeline lineno="175"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal">((status<sp/>&amp;<sp/><ref refid="qspi__sensor__in__reg_8h_1a5e459306144da09b1657398e06ee5fff" kindref="member">QSPI_SENSOR_IN_INTRST_ERRINT_Msk</ref>)<sp/>==<sp/><ref refid="qspi__sensor__in__reg_8h_1a5e459306144da09b1657398e06ee5fff" kindref="member">QSPI_SENSOR_IN_INTRST_ERRINT_Msk</ref>)</highlight></codeline>
+<codeline lineno="176"><highlight class="normal"><sp/><sp/><sp/><sp/>{</highlight></codeline>
+<codeline lineno="177"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal">(qspi_sensor_in_dev-&gt;cb_event)</highlight></codeline>
+<codeline lineno="178"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>qspi_sensor_in_dev-&gt;cb_event(<ref refid="Driver__QSPI__SENSOR__IN_8h_1a6950cbb94724893befbd331e2b716be4ab190b59d95cdb5c5afb88ec9b38b20af" kindref="member">QSPI_SENSOR_IN_IRQ_EVENT_ERR</ref>,<sp/>0);</highlight></codeline>
+<codeline lineno="179"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="180"><highlight class="normal"></highlight></codeline>
+<codeline lineno="181"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal">((status<sp/>&amp;<sp/><ref refid="qspi__sensor__in__reg_8h_1a91d54f8a399d83e9abcac51fbee6c501" kindref="member">QSPI_SENSOR_IN_INTRST_SLVCMDINT_Msk</ref>)<sp/>==<sp/><ref refid="qspi__sensor__in__reg_8h_1a91d54f8a399d83e9abcac51fbee6c501" kindref="member">QSPI_SENSOR_IN_INTRST_SLVCMDINT_Msk</ref>)</highlight></codeline>
+<codeline lineno="182"><highlight class="normal"><sp/><sp/><sp/><sp/>{</highlight></codeline>
+<codeline lineno="183"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal">(qspi_sensor_in_dev-&gt;cb_event)</highlight></codeline>
+<codeline lineno="184"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>qspi_sensor_in_dev-&gt;cb_event(<ref refid="Driver__QSPI__SENSOR__IN_8h_1a6950cbb94724893befbd331e2b716be4aff79e731ae0169dc9609b9420e2363e3" kindref="member">QSPI_SENSOR_IN_IRQ_EVENT_SLVCMD</ref>,<sp/>0);</highlight></codeline>
+<codeline lineno="185"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="186"><highlight class="normal"></highlight></codeline>
+<codeline lineno="187"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal">((status<sp/>&amp;<sp/><ref refid="qspi__sensor__in__reg_8h_1ac6e013b72a1dbd11afe95d9d97b27a47" kindref="member">QSPI_SENSOR_IN_INTRST_ENDINT_Msk</ref>)<sp/>==<sp/><ref refid="qspi__sensor__in__reg_8h_1ac6e013b72a1dbd11afe95d9d97b27a47" kindref="member">QSPI_SENSOR_IN_INTRST_ENDINT_Msk</ref>)</highlight></codeline>
+<codeline lineno="188"><highlight class="normal"><sp/><sp/><sp/><sp/>{</highlight></codeline>
+<codeline lineno="189"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal">(qspi_sensor_in_dev-&gt;cb_event)</highlight></codeline>
+<codeline lineno="190"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>qspi_sensor_in_dev-&gt;cb_event(<ref refid="Driver__QSPI__SENSOR__IN_8h_1a6950cbb94724893befbd331e2b716be4aa114e7a30821c00a96f19a196225c040" kindref="member">QSPI_SENSOR_IN_IRQ_EVENT_END</ref>,<sp/>0);</highlight></codeline>
+<codeline lineno="191"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="192"><highlight class="normal"></highlight></codeline>
+<codeline lineno="193"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal">((status<sp/>&amp;<sp/><ref refid="qspi__sensor__in__reg_8h_1a3097ec0f4c25af7da092036f52519786" kindref="member">QSPI_SENSOR_IN_INTRST_TXFIFOINT_Msk</ref>)<sp/>==<sp/><ref refid="qspi__sensor__in__reg_8h_1a3097ec0f4c25af7da092036f52519786" kindref="member">QSPI_SENSOR_IN_INTRST_TXFIFOINT_Msk</ref>)</highlight></codeline>
+<codeline lineno="194"><highlight class="normal"><sp/><sp/><sp/><sp/>{</highlight></codeline>
+<codeline lineno="195"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal">(qspi_sensor_in_dev-&gt;cb_event)</highlight></codeline>
+<codeline lineno="196"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>qspi_sensor_in_dev-&gt;cb_event(<ref refid="Driver__QSPI__SENSOR__IN_8h_1a6950cbb94724893befbd331e2b716be4ad2dfd3b91911818fef2b8bc479d848f1" kindref="member">QSPI_SENSOR_IN_IRQ_EVENT_TXFIFO</ref>,<sp/>0);</highlight></codeline>
+<codeline lineno="197"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="198"><highlight class="normal"></highlight></codeline>
+<codeline lineno="199"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal">((status<sp/>&amp;<sp/><ref refid="qspi__sensor__in__reg_8h_1aad0385b16f75486c0af2995993872516" kindref="member">QSPI_SENSOR_IN_INTRST_RXFIFOINT_Msk</ref>)<sp/>==<sp/><ref refid="qspi__sensor__in__reg_8h_1aad0385b16f75486c0af2995993872516" kindref="member">QSPI_SENSOR_IN_INTRST_RXFIFOINT_Msk</ref>)</highlight></codeline>
+<codeline lineno="200"><highlight class="normal"><sp/><sp/><sp/><sp/>{</highlight></codeline>
+<codeline lineno="201"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal">(qspi_sensor_in_dev-&gt;cb_event)</highlight></codeline>
+<codeline lineno="202"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>qspi_sensor_in_dev-&gt;cb_event(<ref refid="Driver__QSPI__SENSOR__IN_8h_1a6950cbb94724893befbd331e2b716be4a8b5c120f200478ace4a17e570c080943" kindref="member">QSPI_SENSOR_IN_IRQ_EVENT_RXFIFO</ref>,<sp/>0);</highlight></codeline>
+<codeline lineno="203"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="204"><highlight class="normal"></highlight></codeline>
+<codeline lineno="205"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal">((status<sp/>&amp;<sp/><ref refid="qspi__sensor__in__reg_8h_1a174fd9092e76da4b495d4972fa0e04d4" kindref="member">QSPI_SENSOR_IN_INTRST_TXFIFOURINT_Msk</ref>)<sp/>==<sp/><ref refid="qspi__sensor__in__reg_8h_1a174fd9092e76da4b495d4972fa0e04d4" kindref="member">QSPI_SENSOR_IN_INTRST_TXFIFOURINT_Msk</ref>)</highlight></codeline>
+<codeline lineno="206"><highlight class="normal"><sp/><sp/><sp/><sp/>{</highlight></codeline>
+<codeline lineno="207"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal">(qspi_sensor_in_dev-&gt;cb_event)</highlight></codeline>
+<codeline lineno="208"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>qspi_sensor_in_dev-&gt;cb_event(<ref refid="Driver__QSPI__SENSOR__IN_8h_1a6950cbb94724893befbd331e2b716be4a3d2371afa743f93030986787b6ceea1b" kindref="member">QSPI_SENSOR_IN_IRQ_EVENT_TXFIFOUR</ref>,<sp/>0);</highlight></codeline>
+<codeline lineno="209"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="210"><highlight class="normal"></highlight></codeline>
+<codeline lineno="211"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal">((status<sp/>&amp;<sp/><ref refid="qspi__sensor__in__reg_8h_1abf25ff6702014f45ea8e412f2cc0dbe8" kindref="member">QSPI_SENSOR_IN_INTRST_RXFIFOORINT_Msk</ref>)<sp/>==<sp/><ref refid="qspi__sensor__in__reg_8h_1abf25ff6702014f45ea8e412f2cc0dbe8" kindref="member">QSPI_SENSOR_IN_INTRST_RXFIFOORINT_Msk</ref>)</highlight></codeline>
+<codeline lineno="212"><highlight class="normal"><sp/><sp/><sp/><sp/>{</highlight></codeline>
+<codeline lineno="213"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal">(qspi_sensor_in_dev-&gt;cb_event)</highlight></codeline>
+<codeline lineno="214"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>qspi_sensor_in_dev-&gt;cb_event(<ref refid="Driver__QSPI__SENSOR__IN_8h_1a6950cbb94724893befbd331e2b716be4a8efeb8d88758d309ea08fc901fcb8f8c" kindref="member">QSPI_SENSOR_IN_IRQ_EVENT_RXFIFOOR</ref>,<sp/>0);</highlight></codeline>
+<codeline lineno="215"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="216"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="217"><highlight class="normal"></highlight></codeline>
+<codeline lineno="218"><highlight class="normal"></highlight><highlight class="comment">/*<sp/>Exported<sp/>functions<sp/>--------------------------------------------------------*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="219"><highlight class="normal"></highlight></codeline>
+<codeline lineno="220"><highlight class="normal"></highlight></codeline>
+<codeline lineno="226"><highlight class="normal"><ref refid="Driver__Common_8h_1a5bb0cc88f57371dda97b753ecd447a99" kindref="member">CSK_DRIVER_VERSION</ref></highlight></codeline>
+<codeline lineno="227"><highlight class="normal"><ref refid="qspi__sensor__in_8c_1a743869169eb6677ec83b00b33e30c87b" kindref="member">QSPI_SENSOR_IN_GetVersion</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">)</highlight></codeline>
+<codeline lineno="228"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="229"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="qspi__sensor__in_8c_1a02ad558d5b49adbb4624883f6ffdf104" kindref="member">qspi_sensor_in_driver_version</ref>;</highlight></codeline>
+<codeline lineno="230"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="231"><highlight class="normal"></highlight></codeline>
+<codeline lineno="232"><highlight class="normal"></highlight></codeline>
+<codeline lineno="238"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/><ref refid="qspi__sensor__in_8c_1afb604b86724b4d0e51fcc864b3eeffaa" kindref="member">QSPI_SENSOR_IN0</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">)</highlight></codeline>
+<codeline lineno="239"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="240"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>&amp;<ref refid="qspi__sensor__in_8c_1a8236aee926d4686e1a2cbaaed1ebda5b" kindref="member">qspi_sensor_in0_dev</ref>;</highlight></codeline>
+<codeline lineno="241"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="242"><highlight class="normal"></highlight></codeline>
+<codeline lineno="243"><highlight class="normal"></highlight></codeline>
+<codeline lineno="249"><highlight class="normal">uint32_t<sp/><ref refid="qspi__sensor__in_8c_1aeb9f5429d13539b540cdbdfd06af9824" kindref="member">QSPI_SENSOR_IN0_Buf</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">)</highlight></codeline>
+<codeline lineno="250"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="251"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="qspi__sensor__in_8h_1a231adb6bda3cd3243fed9631f75786c5" kindref="member">CSK_QSPI_SENSOR_IN_BUF</ref>;</highlight></codeline>
+<codeline lineno="252"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="253"><highlight class="normal"></highlight></codeline>
+<codeline lineno="254"><highlight class="normal"></highlight></codeline>
+<codeline lineno="263"><highlight class="normal">int32_t<sp/><ref refid="qspi__sensor__in_8c_1a899e1d9421bef301d1765ecc481c6c2c" kindref="member">QSPI_SENSOR_IN_Initialize</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*pDev,<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*pCallback,<sp/><ref refid="structQSPI__SENSOR__IN__InitTypeDef" kindref="compound">QSPI_SENSOR_IN_InitTypeDef</ref><sp/>*pCfg)</highlight></codeline>
+<codeline lineno="264"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="265"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="qspi__sensor__in_8h_1ab8ed382ecce2fa642819e62c57a779ab" kindref="member">QSPI_SENSOR_IN_DEV</ref><sp/>*qspi_sensor_in_dev<sp/>=<sp/><ref refid="qspi__sensor__in_8c_1ae75412d73e12f8594765c75020e39265" kindref="member">safe_qspi_sensor_in_dev</ref>(pDev);</highlight></codeline>
+<codeline lineno="266"><highlight class="normal"></highlight></codeline>
+<codeline lineno="267"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">/*<sp/>Check<sp/>the<sp/>QSPI_SENSOR_IN<sp/>instance<sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="268"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal">(qspi_sensor_in_dev<sp/>==<sp/><ref refid="ic__message_8c_1a070d2ce7b6bb7e5c05602aa8c308d0c4" kindref="member">NULL</ref>)</highlight></codeline>
+<codeline lineno="269"><highlight class="normal"><sp/><sp/><sp/><sp/>{</highlight></codeline>
+<codeline lineno="270"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="qspi__sensor__in_8c_1a81dddc2ac2085537d36f44c3537d9139" kindref="member">DEV_LOG</ref>(</highlight><highlight class="stringliteral">&quot;[%s:%d]<sp/>Error<sp/>input:<sp/>pDev<sp/>is<sp/>NULL&quot;</highlight><highlight class="normal">,<sp/>__func__,<sp/>__LINE__);</highlight></codeline>
+<codeline lineno="271"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="Driver__Common_8h_1aaaff51db58d7cbb1fe57868710a2560f" kindref="member">CSK_DRIVER_ERROR_PARAMETER</ref>;</highlight></codeline>
+<codeline lineno="272"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="273"><highlight class="normal"></highlight></codeline>
+<codeline lineno="274"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal">(pCfg<sp/>==<sp/><ref refid="ic__message_8c_1a070d2ce7b6bb7e5c05602aa8c308d0c4" kindref="member">NULL</ref>)</highlight></codeline>
+<codeline lineno="275"><highlight class="normal"><sp/><sp/><sp/><sp/>{</highlight></codeline>
+<codeline lineno="276"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="qspi__sensor__in_8c_1a81dddc2ac2085537d36f44c3537d9139" kindref="member">DEV_LOG</ref>(</highlight><highlight class="stringliteral">&quot;[%s:%d]<sp/>Error<sp/>input:<sp/>pCfg<sp/>is<sp/>NULL&quot;</highlight><highlight class="normal">,<sp/>__func__,<sp/>__LINE__);</highlight></codeline>
+<codeline lineno="277"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="Driver__Common_8h_1aaaff51db58d7cbb1fe57868710a2560f" kindref="member">CSK_DRIVER_ERROR_PARAMETER</ref>;</highlight></codeline>
+<codeline lineno="278"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="279"><highlight class="normal"></highlight></codeline>
+<codeline lineno="280"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="qspi__sensor__in_8c_1a9d987095fe65d2400e06b5ff2cdbb3c3" kindref="member">QSPI_SENSOR_IN_Reset</ref>();</highlight></codeline>
+<codeline lineno="281"><highlight class="normal"></highlight></codeline>
+<codeline lineno="282"><highlight class="normal"><sp/><sp/><sp/><sp/>memcpy(&amp;qspi_sensor_in_dev-&gt;Init,<sp/>pCfg,<sp/></highlight><highlight class="keyword">sizeof</highlight><highlight class="normal">(<ref refid="structQSPI__SENSOR__IN__InitTypeDef" kindref="compound">QSPI_SENSOR_IN_InitTypeDef</ref>));</highlight></codeline>
+<codeline lineno="283"><highlight class="normal"></highlight></codeline>
+<codeline lineno="284"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">/*<sp/>Disable<sp/>QSPI<sp/>first<sp/>before<sp/>configuration<sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="285"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="group__Peripheral__declaration_1ga6a0b9e3c5d39eeb5f5bcac91e488f72a" kindref="member">IP_QSPI_SENSOR_IN</ref>-&gt;REG_CTRL.bit.SPI_CS_FROM_REG<sp/>=<sp/>1;</highlight></codeline>
+<codeline lineno="286"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="group__Peripheral__declaration_1ga6a0b9e3c5d39eeb5f5bcac91e488f72a" kindref="member">IP_QSPI_SENSOR_IN</ref>-&gt;REG_CTRL.bit.SPI_CS_REG_CFG_EN<sp/>=<sp/>1;</highlight></codeline>
+<codeline lineno="287"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="group__Peripheral__declaration_1ga6a0b9e3c5d39eeb5f5bcac91e488f72a" kindref="member">IP_QSPI_SENSOR_IN</ref>-&gt;REG_SLVST.bit.READY<sp/>=<sp/>0;</highlight></codeline>
+<codeline lineno="288"><highlight class="normal"></highlight></codeline>
+<codeline lineno="289"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">/*<sp/>IRQ<sp/>enable<sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="290"><highlight class="normal"><sp/><sp/><sp/><sp/>qspi_sensor_in_dev-&gt;Instance-&gt;REG_INTREN.bit.RXFIFOORINTEN<sp/><sp/><sp/><sp/><sp/><sp/>=<sp/>1;<sp/><sp/></highlight><highlight class="comment">//<sp/>bit<sp/>0~0</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="291"><highlight class="normal"><sp/><sp/><sp/><sp/>qspi_sensor_in_dev-&gt;Instance-&gt;REG_INTREN.bit.TXFIFOURINTEN<sp/><sp/><sp/><sp/><sp/><sp/>=<sp/>0;<sp/><sp/></highlight><highlight class="comment">//<sp/>bit<sp/>1~1</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="292"><highlight class="normal"><sp/><sp/><sp/><sp/>qspi_sensor_in_dev-&gt;Instance-&gt;REG_INTREN.bit.RXFIFOINTEN<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>=<sp/>0;<sp/><sp/></highlight><highlight class="comment">//<sp/>bit<sp/>2~2</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="293"><highlight class="normal"><sp/><sp/><sp/><sp/>qspi_sensor_in_dev-&gt;Instance-&gt;REG_INTREN.bit.TXFIFOINTEN<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>=<sp/>0;<sp/><sp/></highlight><highlight class="comment">//<sp/>bit<sp/>3~3</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="294"><highlight class="normal"><sp/><sp/><sp/><sp/>qspi_sensor_in_dev-&gt;Instance-&gt;REG_INTREN.bit.ENDINTEN<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>=<sp/>1;<sp/><sp/></highlight><highlight class="comment">//<sp/>bit<sp/>4~4</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="295"><highlight class="normal"><sp/><sp/><sp/><sp/>qspi_sensor_in_dev-&gt;Instance-&gt;REG_INTREN.bit.SLVCMDEN<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>=<sp/>1;<sp/><sp/></highlight><highlight class="comment">//<sp/>bit<sp/>5~5</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="296"><highlight class="normal"><sp/><sp/><sp/><sp/>qspi_sensor_in_dev-&gt;Instance-&gt;REG_INTREN.bit.ERRINTEN<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>=<sp/>1;<sp/><sp/></highlight><highlight class="comment">//<sp/>bit<sp/>6~6</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="297"><highlight class="normal"><sp/><sp/><sp/><sp/>qspi_sensor_in_dev-&gt;Instance-&gt;REG_INTREN.bit.FRAME_START_INT_EN<sp/>=<sp/>1;<sp/><sp/></highlight><highlight class="comment">//<sp/>bit<sp/>7~7</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="298"><highlight class="normal"><sp/><sp/><sp/><sp/>qspi_sensor_in_dev-&gt;Instance-&gt;REG_INTREN.bit.FRAME_END_INT_EN<sp/><sp/><sp/>=<sp/>1;<sp/><sp/></highlight><highlight class="comment">//<sp/>bit<sp/>8~8</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="299"><highlight class="normal"><sp/><sp/><sp/><sp/>qspi_sensor_in_dev-&gt;Instance-&gt;REG_INTREN.bit.LINE_END_INT_EN<sp/><sp/><sp/><sp/>=<sp/>0;<sp/><sp/></highlight><highlight class="comment">//<sp/>bit<sp/>9~9</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="300"><highlight class="normal"><sp/><sp/><sp/><sp/>qspi_sensor_in_dev-&gt;Instance-&gt;REG_INTREN.bit.LINE_START_INT_EN<sp/><sp/>=<sp/>0;<sp/><sp/></highlight><highlight class="comment">//<sp/>bit<sp/>10~10</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="301"><highlight class="normal"></highlight></codeline>
+<codeline lineno="302"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">/*<sp/>IRQ<sp/>Clear<sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="303"><highlight class="normal"><sp/><sp/><sp/><sp/>qspi_sensor_in_dev-&gt;Instance-&gt;REG_INTRST.bit.RXFIFOORINT<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>=<sp/>1;<sp/><sp/></highlight><highlight class="comment">//<sp/>bit<sp/>0~0</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="304"><highlight class="normal"><sp/><sp/><sp/><sp/>qspi_sensor_in_dev-&gt;Instance-&gt;REG_INTRST.bit.TXFIFOURINT<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>=<sp/>1;<sp/><sp/></highlight><highlight class="comment">//<sp/>bit<sp/>1~1</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="305"><highlight class="normal"><sp/><sp/><sp/><sp/>qspi_sensor_in_dev-&gt;Instance-&gt;REG_INTRST.bit.RXFIFOINT<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>=<sp/>1;<sp/><sp/></highlight><highlight class="comment">//<sp/>bit<sp/>2~2</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="306"><highlight class="normal"><sp/><sp/><sp/><sp/>qspi_sensor_in_dev-&gt;Instance-&gt;REG_INTRST.bit.TXFIFOINT<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>=<sp/>1;<sp/><sp/></highlight><highlight class="comment">//<sp/>bit<sp/>3~3</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="307"><highlight class="normal"><sp/><sp/><sp/><sp/>qspi_sensor_in_dev-&gt;Instance-&gt;REG_INTRST.bit.ENDINT<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>=<sp/>1;<sp/><sp/></highlight><highlight class="comment">//<sp/>bit<sp/>4~4</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="308"><highlight class="normal"><sp/><sp/><sp/><sp/>qspi_sensor_in_dev-&gt;Instance-&gt;REG_INTRST.bit.SLVCMDINT<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>=<sp/>1;<sp/><sp/></highlight><highlight class="comment">//<sp/>bit<sp/>5~5</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="309"><highlight class="normal"><sp/><sp/><sp/><sp/>qspi_sensor_in_dev-&gt;Instance-&gt;REG_INTRST.bit.ERRINT<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>=<sp/>1;<sp/><sp/></highlight><highlight class="comment">//<sp/>bit<sp/>6~6</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="310"><highlight class="normal"><sp/><sp/><sp/><sp/>qspi_sensor_in_dev-&gt;Instance-&gt;REG_INTRST.bit.FRAME_START_INT<sp/><sp/><sp/><sp/>=<sp/>1;<sp/><sp/></highlight><highlight class="comment">//<sp/>bit<sp/>7~7</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="311"><highlight class="normal"><sp/><sp/><sp/><sp/>qspi_sensor_in_dev-&gt;Instance-&gt;REG_INTRST.bit.FRAME_END_INT<sp/><sp/><sp/><sp/><sp/><sp/>=<sp/>1;<sp/><sp/></highlight><highlight class="comment">//<sp/>bit<sp/>8~8</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="312"><highlight class="normal"><sp/><sp/><sp/><sp/>qspi_sensor_in_dev-&gt;Instance-&gt;REG_INTRST.bit.LINE_END_INT<sp/><sp/><sp/><sp/><sp/><sp/><sp/>=<sp/>1;<sp/><sp/></highlight><highlight class="comment">//<sp/>bit<sp/>9~9</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="313"><highlight class="normal"><sp/><sp/><sp/><sp/>qspi_sensor_in_dev-&gt;Instance-&gt;REG_INTRST.bit.LINE_START_INT<sp/><sp/><sp/><sp/><sp/>=<sp/>1;<sp/><sp/></highlight><highlight class="comment">//<sp/>bit<sp/>10~10</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="314"><highlight class="normal"></highlight></codeline>
+<codeline lineno="315"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">switch</highlight><highlight class="normal"><sp/>(pCfg-&gt;<ref refid="structQSPI__SENSOR__IN__InitTypeDef_1ad01214219e2afa8cd6326c883636f4f6" kindref="member">lane_num</ref>)</highlight></codeline>
+<codeline lineno="316"><highlight class="normal"><sp/><sp/><sp/><sp/>{</highlight></codeline>
+<codeline lineno="317"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">case</highlight><highlight class="normal"><sp/>1:</highlight></codeline>
+<codeline lineno="318"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>qspi_sensor_in_dev-&gt;Instance-&gt;REG_TRANSCTRL.bit.DUALQUAD<sp/>=<sp/><ref refid="qspi__sensor__in_8h_1ac0ec74a64c5c00c7fc0581e60c87bfa9" kindref="member">CSK_QSPI_SENSOR_IN_TRANSMODE_SINGLE</ref>;</highlight></codeline>
+<codeline lineno="319"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">break</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="320"><highlight class="normal"></highlight></codeline>
+<codeline lineno="321"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">case</highlight><highlight class="normal"><sp/>2:</highlight></codeline>
+<codeline lineno="322"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>qspi_sensor_in_dev-&gt;Instance-&gt;REG_TRANSCTRL.bit.DUALQUAD<sp/>=<sp/><ref refid="qspi__sensor__in_8h_1a7c57c5ec7658383c7977495f42d6b237" kindref="member">CSK_QSPI_SENSOR_IN_TRANSMODE_DUAL</ref>;</highlight></codeline>
+<codeline lineno="323"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">break</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="324"><highlight class="normal"></highlight></codeline>
+<codeline lineno="325"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">case</highlight><highlight class="normal"><sp/>4:</highlight></codeline>
+<codeline lineno="326"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>qspi_sensor_in_dev-&gt;Instance-&gt;REG_TRANSCTRL.bit.DUALQUAD<sp/>=<sp/><ref refid="qspi__sensor__in_8h_1aa9063a9ce4f67fd01f8bc12b835191c6" kindref="member">CSK_QSPI_SENSOR_IN_TRANSMODE_QUAD</ref>;</highlight></codeline>
+<codeline lineno="327"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">break</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="328"><highlight class="normal"></highlight></codeline>
+<codeline lineno="329"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">default</highlight><highlight class="normal">:</highlight></codeline>
+<codeline lineno="330"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="Driver__Common_8h_1a22e1f2877855140033f6edd9908bd817" kindref="member">CSK_DRIVER_ERROR_UNSUPPORTED</ref>;</highlight></codeline>
+<codeline lineno="331"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="332"><highlight class="normal"></highlight></codeline>
+<codeline lineno="333"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">switch</highlight><highlight class="normal"><sp/>(pCfg-&gt;<ref refid="structQSPI__SENSOR__IN__InitTypeDef_1adaa24abecc1e0fa57960569b02d994e5" kindref="member">cp</ref>)</highlight></codeline>
+<codeline lineno="334"><highlight class="normal"><sp/><sp/><sp/><sp/>{</highlight></codeline>
+<codeline lineno="335"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">case</highlight><highlight class="normal"><sp/><ref refid="Driver__QSPI__SENSOR__IN_8h_1a0b64b863312e15f080330e015d2125f9a37c805aa64ea463f2f31beda23cec17b" kindref="member">QSPI_SENSOR_IN_CPOL0_CPOH0</ref>:</highlight></codeline>
+<codeline lineno="336"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>qspi_sensor_in_dev-&gt;Instance-&gt;REG_TRANSFMT.bit.CPOL<sp/>=<sp/>0;</highlight></codeline>
+<codeline lineno="337"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>qspi_sensor_in_dev-&gt;Instance-&gt;REG_TRANSFMT.bit.CPHA<sp/>=<sp/>0;</highlight></codeline>
+<codeline lineno="338"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">break</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="339"><highlight class="normal"></highlight></codeline>
+<codeline lineno="340"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">case</highlight><highlight class="normal"><sp/><ref refid="Driver__QSPI__SENSOR__IN_8h_1a0b64b863312e15f080330e015d2125f9a70000bc1a4aeec9254a5e2d75bf255f4" kindref="member">QSPI_SENSOR_IN_CPOL0_CPOH1</ref>:</highlight></codeline>
+<codeline lineno="341"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>qspi_sensor_in_dev-&gt;Instance-&gt;REG_TRANSFMT.bit.CPOL<sp/>=<sp/>0;</highlight></codeline>
+<codeline lineno="342"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>qspi_sensor_in_dev-&gt;Instance-&gt;REG_TRANSFMT.bit.CPHA<sp/>=<sp/>1;</highlight></codeline>
+<codeline lineno="343"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">break</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="344"><highlight class="normal"></highlight></codeline>
+<codeline lineno="345"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">case</highlight><highlight class="normal"><sp/><ref refid="Driver__QSPI__SENSOR__IN_8h_1a0b64b863312e15f080330e015d2125f9a9475ab4ec885fd22ea1080741bcfe22c" kindref="member">QSPI_SENSOR_IN_CPOL1_CPOH0</ref>:</highlight></codeline>
+<codeline lineno="346"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>qspi_sensor_in_dev-&gt;Instance-&gt;REG_TRANSFMT.bit.CPOL<sp/>=<sp/>1;</highlight></codeline>
+<codeline lineno="347"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>qspi_sensor_in_dev-&gt;Instance-&gt;REG_TRANSFMT.bit.CPHA<sp/>=<sp/>0;</highlight></codeline>
+<codeline lineno="348"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">break</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="349"><highlight class="normal"></highlight></codeline>
+<codeline lineno="350"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">case</highlight><highlight class="normal"><sp/><ref refid="Driver__QSPI__SENSOR__IN_8h_1a0b64b863312e15f080330e015d2125f9ac03d6ce41783c413a37191c9be566139" kindref="member">QSPI_SENSOR_IN_CPOL1_CPOH1</ref>:</highlight></codeline>
+<codeline lineno="351"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>qspi_sensor_in_dev-&gt;Instance-&gt;REG_TRANSFMT.bit.CPOL<sp/>=<sp/>1;</highlight></codeline>
+<codeline lineno="352"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>qspi_sensor_in_dev-&gt;Instance-&gt;REG_TRANSFMT.bit.CPHA<sp/>=<sp/>1;</highlight></codeline>
+<codeline lineno="353"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">break</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="354"><highlight class="normal"></highlight></codeline>
+<codeline lineno="355"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">default</highlight><highlight class="normal">:</highlight></codeline>
+<codeline lineno="356"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="Driver__Common_8h_1a22e1f2877855140033f6edd9908bd817" kindref="member">CSK_DRIVER_ERROR_UNSUPPORTED</ref>;</highlight></codeline>
+<codeline lineno="357"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="358"><highlight class="normal"></highlight></codeline>
+<codeline lineno="359"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">switch</highlight><highlight class="normal"><sp/>(pCfg-&gt;<ref refid="structQSPI__SENSOR__IN__InitTypeDef_1acb24c78c65e809b712c0de9a4b099b2f" kindref="member">mode</ref>)</highlight></codeline>
+<codeline lineno="360"><highlight class="normal"><sp/><sp/><sp/><sp/>{</highlight></codeline>
+<codeline lineno="361"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">case</highlight><highlight class="normal"><sp/><ref refid="Driver__QSPI__SENSOR__IN_8h_1a6723f580ef2913224ec428981299b220a8c2f61fbc3338c82e48c1c237c0b51ca" kindref="member">QSPI_SENSOR_IN_SYNC_MODE_SPRD</ref>:</highlight></codeline>
+<codeline lineno="362"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>qspi_sensor_in_dev-&gt;Instance-&gt;REG_SPI_CAMERA_CTRL.bit.MTK<sp/>=<sp/>0;</highlight></codeline>
+<codeline lineno="363"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>qspi_sensor_in_dev-&gt;Instance-&gt;REG_SPI_CAMERA_CTRL.bit.ALL_DATA_REC_EN<sp/>=<sp/>0;</highlight></codeline>
+<codeline lineno="364"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>qspi_sensor_in_dev-&gt;Instance-&gt;REG_SPI_CAMERA_CTRL.bit.FRAME_START_EN<sp/>=<sp/>1;</highlight></codeline>
+<codeline lineno="365"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>qspi_sensor_in_dev-&gt;Instance-&gt;REG_SPI_CAMERA_CTRL.bit.FRAME_END_EN<sp/>=<sp/>1;</highlight></codeline>
+<codeline lineno="366"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>qspi_sensor_in_dev-&gt;Instance-&gt;REG_SPI_CAMERA_CTRL.bit.LINE_START_EN<sp/>=<sp/>1;</highlight></codeline>
+<codeline lineno="367"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>qspi_sensor_in_dev-&gt;Instance-&gt;REG_SPI_CAMERA_CTRL.bit.LINE_END_EN<sp/>=<sp/>1;</highlight></codeline>
+<codeline lineno="368"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//DEV_LOG(&quot;[%s:%d]<sp/>QSPI_IN_SYNC_MODE_SPRD&quot;,<sp/>__func__,<sp/>__LINE__);</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="369"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">break</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="370"><highlight class="normal"></highlight></codeline>
+<codeline lineno="371"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">case</highlight><highlight class="normal"><sp/><ref refid="Driver__QSPI__SENSOR__IN_8h_1a6723f580ef2913224ec428981299b220a378ac9e53d641a1f915188e4f7cd1af2" kindref="member">QSPI_SENSOR_IN_SYNC_MODE_MTK</ref>:</highlight></codeline>
+<codeline lineno="372"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>qspi_sensor_in_dev-&gt;Instance-&gt;REG_SPI_CAMERA_CTRL.bit.MTK<sp/>=<sp/>1;</highlight></codeline>
+<codeline lineno="373"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>qspi_sensor_in_dev-&gt;Instance-&gt;REG_SPI_CAMERA_CTRL.bit.ALL_DATA_REC_EN<sp/>=<sp/>0;</highlight></codeline>
+<codeline lineno="374"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>qspi_sensor_in_dev-&gt;Instance-&gt;REG_SPI_CAMERA_CTRL.bit.FRAME_START_EN<sp/>=<sp/>1;</highlight></codeline>
+<codeline lineno="375"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>qspi_sensor_in_dev-&gt;Instance-&gt;REG_SPI_CAMERA_CTRL.bit.FRAME_END_EN<sp/>=<sp/>1;</highlight></codeline>
+<codeline lineno="376"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>qspi_sensor_in_dev-&gt;Instance-&gt;REG_SPI_CAMERA_CTRL.bit.LINE_START_EN<sp/>=<sp/>1;</highlight></codeline>
+<codeline lineno="377"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>qspi_sensor_in_dev-&gt;Instance-&gt;REG_SPI_CAMERA_CTRL.bit.LINE_END_EN<sp/>=<sp/>1;</highlight></codeline>
+<codeline lineno="378"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//DEV_LOG(&quot;[%s:%d]<sp/>QSPI_IN_SYNC_MODE_MTK&quot;,<sp/>__func__,<sp/>__LINE__);</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="379"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">break</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="380"><highlight class="normal"></highlight></codeline>
+<codeline lineno="381"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">case</highlight><highlight class="normal"><sp/><ref refid="Driver__QSPI__SENSOR__IN_8h_1a6723f580ef2913224ec428981299b220aedd9596c7fa6b980dc63a79ef8fedc22" kindref="member">QSPI_SENSOR_IN_SYNC_MODE_ALL</ref>:</highlight></codeline>
+<codeline lineno="382"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>qspi_sensor_in_dev-&gt;Instance-&gt;REG_SPI_CAMERA_CTRL.bit.ALL_DATA_REC_EN<sp/>=<sp/>1;</highlight></codeline>
+<codeline lineno="383"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//DEV_LOG(&quot;[%s:%d]<sp/>QSPI_IN_SYNC_MODE_ALL&quot;,<sp/>__func__,<sp/>__LINE__);</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="384"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">break</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="385"><highlight class="normal"></highlight></codeline>
+<codeline lineno="386"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">default</highlight><highlight class="normal">:</highlight></codeline>
+<codeline lineno="387"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="Driver__Common_8h_1aaaff51db58d7cbb1fe57868710a2560f" kindref="member">CSK_DRIVER_ERROR_PARAMETER</ref>;</highlight></codeline>
+<codeline lineno="388"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="389"><highlight class="normal"><sp/><sp/><sp/><sp/>qspi_sensor_in_dev-&gt;Instance-&gt;REG_SYNC_CODE.all<sp/>=<sp/>pCfg-&gt;<ref refid="structQSPI__SENSOR__IN__InitTypeDef_1af1d04e2eca74f21e2cf8d54b8df35dc7" kindref="member">sync_code</ref>.<ref refid="structQSPI__SENSOR__IN__SyncCode__t_1ade57bc4f04daca3b7c701535c0214ee6" kindref="member">sync_code</ref>;</highlight></codeline>
+<codeline lineno="390"><highlight class="normal"><sp/><sp/><sp/><sp/>qspi_sensor_in_dev-&gt;Instance-&gt;REG_PACKET_ID.all<sp/>=<sp/>(pCfg-&gt;<ref refid="structQSPI__SENSOR__IN__InitTypeDef_1af1d04e2eca74f21e2cf8d54b8df35dc7" kindref="member">sync_code</ref>.<ref refid="structQSPI__SENSOR__IN__SyncCode__t_1add545e92c9e173b23c1a8d9d2098d043" kindref="member">eof</ref><sp/>&lt;&lt;<sp/>24)<sp/>|<sp/>(pCfg-&gt;<ref refid="structQSPI__SENSOR__IN__InitTypeDef_1af1d04e2eca74f21e2cf8d54b8df35dc7" kindref="member">sync_code</ref>.<ref refid="structQSPI__SENSOR__IN__SyncCode__t_1a4d653a10dca3b40e82f55b24b534feca" kindref="member">eol</ref><sp/>&lt;&lt;<sp/>16)<sp/>|<sp/>\</highlight></codeline>
+<codeline lineno="391"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(pCfg-&gt;<ref refid="structQSPI__SENSOR__IN__InitTypeDef_1af1d04e2eca74f21e2cf8d54b8df35dc7" kindref="member">sync_code</ref>.<ref refid="structQSPI__SENSOR__IN__SyncCode__t_1a51cf69ffbf80fb635d2564bfc3731186" kindref="member">sol</ref><sp/>&lt;&lt;<sp/>8)<sp/>|<sp/>(pCfg-&gt;<ref refid="structQSPI__SENSOR__IN__InitTypeDef_1af1d04e2eca74f21e2cf8d54b8df35dc7" kindref="member">sync_code</ref>.<ref refid="structQSPI__SENSOR__IN__SyncCode__t_1a093f226a61ab195ae2f104967a35e0ab" kindref="member">sof</ref>);</highlight></codeline>
+<codeline lineno="392"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>sync_code<sp/>=<sp/>{0xFF0000AB,<sp/>0xFF0000B6,<sp/>0xFF000080,<sp/>0xFF00009D},<sp/>//<sp/>sof/eof/sol/eol</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="393"><highlight class="normal"></highlight></codeline>
+<codeline lineno="394"><highlight class="normal"><sp/><sp/><sp/><sp/>qspi_sensor_in_dev-&gt;Instance-&gt;REG_TRANSFMT.bit.DATALEN<sp/>=<sp/>31;</highlight></codeline>
+<codeline lineno="395"><highlight class="normal"></highlight></codeline>
+<codeline lineno="396"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(</highlight><highlight class="keyword">true</highlight><highlight class="normal"><sp/>==<sp/>pCfg-&gt;<ref refid="structQSPI__SENSOR__IN__InitTypeDef_1a03e437c53ba2f466e856be8a11512515" kindref="member">is_lsb</ref>)<sp/>{</highlight></codeline>
+<codeline lineno="397"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>qspi_sensor_in_dev-&gt;Instance-&gt;REG_TRANSFMT.bit.LSB<sp/>=<sp/>1;</highlight></codeline>
+<codeline lineno="398"><highlight class="normal"><sp/><sp/><sp/><sp/>}<sp/></highlight><highlight class="keywordflow">else</highlight><highlight class="normal"><sp/>{</highlight></codeline>
+<codeline lineno="399"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>qspi_sensor_in_dev-&gt;Instance-&gt;REG_TRANSFMT.bit.LSB<sp/>=<sp/>0;</highlight></codeline>
+<codeline lineno="400"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="401"><highlight class="normal"></highlight></codeline>
+<codeline lineno="402"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(</highlight><highlight class="keyword">true</highlight><highlight class="normal"><sp/>==<sp/>pCfg-&gt;<ref refid="structQSPI__SENSOR__IN__InitTypeDef_1a5c5e2c2593533d5f61ea88acc6b664e2" kindref="member">data_merge</ref>)<sp/>{</highlight></codeline>
+<codeline lineno="403"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>qspi_sensor_in_dev-&gt;Instance-&gt;REG_TRANSFMT.bit.DATAMERGE<sp/>=<sp/>1;</highlight></codeline>
+<codeline lineno="404"><highlight class="normal"><sp/><sp/><sp/><sp/>}<sp/></highlight><highlight class="keywordflow">else</highlight><highlight class="normal"><sp/>{</highlight></codeline>
+<codeline lineno="405"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>qspi_sensor_in_dev-&gt;Instance-&gt;REG_TRANSFMT.bit.DATAMERGE<sp/>=<sp/>0;</highlight></codeline>
+<codeline lineno="406"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="407"><highlight class="normal"></highlight></codeline>
+<codeline lineno="408"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(</highlight><highlight class="keyword">true</highlight><highlight class="normal"><sp/>==<sp/>pCfg-&gt;<ref refid="structQSPI__SENSOR__IN__InitTypeDef_1ac1b680b7912accf8c9429eb1af71bffa" kindref="member">wire_order</ref>)<sp/>{</highlight></codeline>
+<codeline lineno="409"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>qspi_sensor_in_dev-&gt;Instance-&gt;REG_CMD.bit.WIRE_TYPE<sp/>=<sp/>1;</highlight></codeline>
+<codeline lineno="410"><highlight class="normal"><sp/><sp/><sp/><sp/>}<sp/></highlight><highlight class="keywordflow">else</highlight><highlight class="normal"><sp/>{</highlight></codeline>
+<codeline lineno="411"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>qspi_sensor_in_dev-&gt;Instance-&gt;REG_CMD.bit.WIRE_TYPE<sp/>=<sp/>0;</highlight></codeline>
+<codeline lineno="412"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="413"><highlight class="normal"></highlight></codeline>
+<codeline lineno="414"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">/*<sp/>0x70<sp/>bit7<sp/>sync_code_lsb<sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="415"><highlight class="normal"><sp/><sp/><sp/><sp/>qspi_sensor_in_dev-&gt;Instance-&gt;REG_SPI_CAMERA_CTRL.bit.SYNC_CODE_LSB<sp/>=<sp/>1;</highlight></codeline>
+<codeline lineno="416"><highlight class="normal"></highlight></codeline>
+<codeline lineno="417"><highlight class="normal"><sp/><sp/><sp/><sp/>qspi_sensor_in_dev-&gt;Instance-&gt;REG_TRANSFMT.bit.SLVMODE<sp/>=<sp/>1;</highlight></codeline>
+<codeline lineno="418"><highlight class="normal"><sp/><sp/><sp/><sp/>qspi_sensor_in_dev-&gt;Instance-&gt;REG_TRANSCTRL.bit.TRANSMODE<sp/>=<sp/>2;</highlight></codeline>
+<codeline lineno="419"><highlight class="normal"><sp/><sp/><sp/><sp/>qspi_sensor_in_dev-&gt;Instance-&gt;REG_CTRL.bit.RXDMAEN<sp/>=<sp/>1;</highlight></codeline>
+<codeline lineno="420"><highlight class="normal"><sp/><sp/><sp/><sp/>qspi_sensor_in_dev-&gt;Instance-&gt;REG_CTRL.bit.RXTHRES<sp/>=<sp/>8;</highlight></codeline>
+<codeline lineno="421"><highlight class="normal"></highlight></codeline>
+<codeline lineno="422"><highlight class="normal"><sp/><sp/><sp/><sp/>qspi_sensor_in_dev-&gt;Instance-&gt;REG_SPI_CAMERA_CTRL.bit.ERR_INT_EN<sp/>=<sp/>1;</highlight></codeline>
+<codeline lineno="423"><highlight class="normal"></highlight></codeline>
+<codeline lineno="424"><highlight class="normal"><sp/><sp/><sp/><sp/>qspi_sensor_in_dev-&gt;cb_event<sp/>=<sp/>pCallback;</highlight></codeline>
+<codeline lineno="425"><highlight class="normal"></highlight></codeline>
+<codeline lineno="426"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">/*<sp/>Init<sp/>the<sp/>low<sp/>level<sp/>hardware<sp/>and<sp/>interrupt<sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="427"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="arcs__ap_8h_1a44584597521cf11c4f6c017ad79bc3b1" kindref="member">register_ISR</ref>(<ref refid="arcs__ap__base_8h_1a3ac2027349dece3846d0d92f5f431eb4" kindref="member">IRQ_QSPI_IN_VECTOR</ref>,<sp/>(<ref refid="arcs__ap_8h_1a40eacbc38dc576a0d9a623a83beeeeec" kindref="member">ISR</ref>)<ref refid="qspi__sensor__in_8c_1aa478b5dde4efd0997fbe0afe09c1919d" kindref="member">QSPI_SENSOR_IN_IRQ_Handler</ref>,<sp/><ref refid="ic__message_8c_1a070d2ce7b6bb7e5c05602aa8c308d0c4" kindref="member">NULL</ref>);</highlight></codeline>
+<codeline lineno="428"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="arcs__ap_8h_1a9508a48a8c36301871fbfb347c0107ad" kindref="member">clear_IRQ</ref>(<ref refid="arcs__ap__base_8h_1a3ac2027349dece3846d0d92f5f431eb4" kindref="member">IRQ_QSPI_IN_VECTOR</ref>);</highlight></codeline>
+<codeline lineno="429"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="arcs__ap_8h_1adb89f47da1d0176270f34faa9058b589" kindref="member">enable_IRQ</ref>(<ref refid="arcs__ap__base_8h_1a3ac2027349dece3846d0d92f5f431eb4" kindref="member">IRQ_QSPI_IN_VECTOR</ref>);</highlight></codeline>
+<codeline lineno="430"><highlight class="normal"></highlight></codeline>
+<codeline lineno="431"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="Driver__Common_8h_1a0efb6fb309163d946a4deeabf13f1e49" kindref="member">CSK_DRIVER_OK</ref>;</highlight></codeline>
+<codeline lineno="432"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="433"><highlight class="normal"></highlight></codeline>
+<codeline lineno="434"><highlight class="normal"></highlight></codeline>
+<codeline lineno="443"><highlight class="normal">int32_t<sp/><ref refid="qspi__sensor__in_8c_1a19ec105d6473c8af9c8f7ee7adce275e" kindref="member">QSPI_SENSOR_IN_Uninitialize</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*pDev)</highlight></codeline>
+<codeline lineno="444"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="445"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="qspi__sensor__in_8h_1ab8ed382ecce2fa642819e62c57a779ab" kindref="member">QSPI_SENSOR_IN_DEV</ref><sp/>*qspi_sensor_in_dev<sp/>=<sp/><ref refid="qspi__sensor__in_8c_1ae75412d73e12f8594765c75020e39265" kindref="member">safe_qspi_sensor_in_dev</ref>(pDev);</highlight></codeline>
+<codeline lineno="446"><highlight class="normal"></highlight></codeline>
+<codeline lineno="447"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">/*<sp/>Check<sp/>the<sp/>QSPI_SENSOR_IN<sp/>instance<sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="448"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal">(qspi_sensor_in_dev<sp/>==<sp/><ref refid="ic__message_8c_1a070d2ce7b6bb7e5c05602aa8c308d0c4" kindref="member">NULL</ref>)</highlight></codeline>
+<codeline lineno="449"><highlight class="normal"><sp/><sp/><sp/><sp/>{</highlight></codeline>
+<codeline lineno="450"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="qspi__sensor__in_8c_1a81dddc2ac2085537d36f44c3537d9139" kindref="member">DEV_LOG</ref>(</highlight><highlight class="stringliteral">&quot;[%s:%d]<sp/>Error<sp/>input:<sp/>pDev<sp/>is<sp/>NULL&quot;</highlight><highlight class="normal">,<sp/>__func__,<sp/>__LINE__);</highlight></codeline>
+<codeline lineno="451"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="Driver__Common_8h_1aaaff51db58d7cbb1fe57868710a2560f" kindref="member">CSK_DRIVER_ERROR_PARAMETER</ref>;</highlight></codeline>
+<codeline lineno="452"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="453"><highlight class="normal"></highlight></codeline>
+<codeline lineno="454"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">/*<sp/>Disable<sp/>QSPI_SENSOR_IN<sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="455"><highlight class="normal"><sp/><sp/><sp/><sp/>qspi_sensor_in_dev-&gt;Instance-&gt;REG_SPI_CAMERA_CTRL.bit.ERR_INT_EN<sp/>=<sp/>0;</highlight></codeline>
+<codeline lineno="456"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="group__Peripheral__declaration_1ga6a0b9e3c5d39eeb5f5bcac91e488f72a" kindref="member">IP_QSPI_SENSOR_IN</ref>-&gt;REG_CTRL.bit.SPI_CS_FROM_REG<sp/>=<sp/>1;</highlight></codeline>
+<codeline lineno="457"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="group__Peripheral__declaration_1ga6a0b9e3c5d39eeb5f5bcac91e488f72a" kindref="member">IP_QSPI_SENSOR_IN</ref>-&gt;REG_CTRL.bit.SPI_CS_REG_CFG_EN<sp/>=<sp/>1;</highlight></codeline>
+<codeline lineno="458"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="group__Peripheral__declaration_1ga6a0b9e3c5d39eeb5f5bcac91e488f72a" kindref="member">IP_QSPI_SENSOR_IN</ref>-&gt;REG_SLVST.bit.READY<sp/>=<sp/>0;</highlight></codeline>
+<codeline lineno="459"><highlight class="normal"></highlight></codeline>
+<codeline lineno="460"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="arcs__ap_8h_1a565269ceca61fc713a7d6ed81b94b931" kindref="member">disable_IRQ</ref>(<ref refid="arcs__ap__base_8h_1a3ac2027349dece3846d0d92f5f431eb4" kindref="member">IRQ_QSPI_IN_VECTOR</ref>);</highlight></codeline>
+<codeline lineno="461"><highlight class="normal"></highlight></codeline>
+<codeline lineno="462"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">/*<sp/>IRQ<sp/>disable<sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="463"><highlight class="normal"><sp/><sp/><sp/><sp/>qspi_sensor_in_dev-&gt;Instance-&gt;REG_INTREN.bit.RXFIFOORINTEN<sp/><sp/><sp/><sp/><sp/><sp/>=<sp/>0;<sp/><sp/></highlight><highlight class="comment">//<sp/>bit<sp/>0~0</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="464"><highlight class="normal"><sp/><sp/><sp/><sp/>qspi_sensor_in_dev-&gt;Instance-&gt;REG_INTREN.bit.TXFIFOURINTEN<sp/><sp/><sp/><sp/><sp/><sp/>=<sp/>0;<sp/><sp/></highlight><highlight class="comment">//<sp/>bit<sp/>1~1</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="465"><highlight class="normal"><sp/><sp/><sp/><sp/>qspi_sensor_in_dev-&gt;Instance-&gt;REG_INTREN.bit.RXFIFOINTEN<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>=<sp/>0;<sp/><sp/></highlight><highlight class="comment">//<sp/>bit<sp/>2~2</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="466"><highlight class="normal"><sp/><sp/><sp/><sp/>qspi_sensor_in_dev-&gt;Instance-&gt;REG_INTREN.bit.TXFIFOINTEN<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>=<sp/>0;<sp/><sp/></highlight><highlight class="comment">//<sp/>bit<sp/>3~3</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="467"><highlight class="normal"><sp/><sp/><sp/><sp/>qspi_sensor_in_dev-&gt;Instance-&gt;REG_INTREN.bit.ENDINTEN<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>=<sp/>0;<sp/><sp/></highlight><highlight class="comment">//<sp/>bit<sp/>4~4</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="468"><highlight class="normal"><sp/><sp/><sp/><sp/>qspi_sensor_in_dev-&gt;Instance-&gt;REG_INTREN.bit.SLVCMDEN<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>=<sp/>0;<sp/><sp/></highlight><highlight class="comment">//<sp/>bit<sp/>5~5</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="469"><highlight class="normal"><sp/><sp/><sp/><sp/>qspi_sensor_in_dev-&gt;Instance-&gt;REG_INTREN.bit.ERRINTEN<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>=<sp/>0;<sp/><sp/></highlight><highlight class="comment">//<sp/>bit<sp/>6~6</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="470"><highlight class="normal"><sp/><sp/><sp/><sp/>qspi_sensor_in_dev-&gt;Instance-&gt;REG_INTREN.bit.FRAME_START_INT_EN<sp/>=<sp/>0;<sp/><sp/></highlight><highlight class="comment">//<sp/>bit<sp/>7~7</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="471"><highlight class="normal"><sp/><sp/><sp/><sp/>qspi_sensor_in_dev-&gt;Instance-&gt;REG_INTREN.bit.FRAME_END_INT_EN<sp/><sp/><sp/>=<sp/>0;<sp/><sp/></highlight><highlight class="comment">//<sp/>bit<sp/>8~8</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="472"><highlight class="normal"><sp/><sp/><sp/><sp/>qspi_sensor_in_dev-&gt;Instance-&gt;REG_INTREN.bit.LINE_END_INT_EN<sp/><sp/><sp/><sp/>=<sp/>0;<sp/><sp/></highlight><highlight class="comment">//<sp/>bit<sp/>9~9</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="473"><highlight class="normal"><sp/><sp/><sp/><sp/>qspi_sensor_in_dev-&gt;Instance-&gt;REG_INTREN.bit.LINE_START_INT_EN<sp/><sp/>=<sp/>0;<sp/><sp/></highlight><highlight class="comment">//<sp/>bit<sp/>10~10</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="474"><highlight class="normal"></highlight></codeline>
+<codeline lineno="475"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">/*<sp/>IRQ<sp/>Clear<sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="476"><highlight class="normal"><sp/><sp/><sp/><sp/>qspi_sensor_in_dev-&gt;Instance-&gt;REG_INTRST.bit.RXFIFOORINT<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>=<sp/>1;<sp/><sp/></highlight><highlight class="comment">//<sp/>bit<sp/>0~0</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="477"><highlight class="normal"><sp/><sp/><sp/><sp/>qspi_sensor_in_dev-&gt;Instance-&gt;REG_INTRST.bit.TXFIFOURINT<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>=<sp/>1;<sp/><sp/></highlight><highlight class="comment">//<sp/>bit<sp/>1~1</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="478"><highlight class="normal"><sp/><sp/><sp/><sp/>qspi_sensor_in_dev-&gt;Instance-&gt;REG_INTRST.bit.RXFIFOINT<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>=<sp/>1;<sp/><sp/></highlight><highlight class="comment">//<sp/>bit<sp/>2~2</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="479"><highlight class="normal"><sp/><sp/><sp/><sp/>qspi_sensor_in_dev-&gt;Instance-&gt;REG_INTRST.bit.TXFIFOINT<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>=<sp/>1;<sp/><sp/></highlight><highlight class="comment">//<sp/>bit<sp/>3~3</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="480"><highlight class="normal"><sp/><sp/><sp/><sp/>qspi_sensor_in_dev-&gt;Instance-&gt;REG_INTRST.bit.ENDINT<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>=<sp/>1;<sp/><sp/></highlight><highlight class="comment">//<sp/>bit<sp/>4~4</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="481"><highlight class="normal"><sp/><sp/><sp/><sp/>qspi_sensor_in_dev-&gt;Instance-&gt;REG_INTRST.bit.SLVCMDINT<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>=<sp/>1;<sp/><sp/></highlight><highlight class="comment">//<sp/>bit<sp/>5~5</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="482"><highlight class="normal"><sp/><sp/><sp/><sp/>qspi_sensor_in_dev-&gt;Instance-&gt;REG_INTRST.bit.ERRINT<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>=<sp/>1;<sp/><sp/></highlight><highlight class="comment">//<sp/>bit<sp/>6~6</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="483"><highlight class="normal"><sp/><sp/><sp/><sp/>qspi_sensor_in_dev-&gt;Instance-&gt;REG_INTRST.bit.FRAME_START_INT<sp/><sp/><sp/><sp/>=<sp/>1;<sp/><sp/></highlight><highlight class="comment">//<sp/>bit<sp/>7~7</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="484"><highlight class="normal"><sp/><sp/><sp/><sp/>qspi_sensor_in_dev-&gt;Instance-&gt;REG_INTRST.bit.FRAME_END_INT<sp/><sp/><sp/><sp/><sp/><sp/>=<sp/>1;<sp/><sp/></highlight><highlight class="comment">//<sp/>bit<sp/>8~8</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="485"><highlight class="normal"><sp/><sp/><sp/><sp/>qspi_sensor_in_dev-&gt;Instance-&gt;REG_INTRST.bit.LINE_END_INT<sp/><sp/><sp/><sp/><sp/><sp/><sp/>=<sp/>1;<sp/><sp/></highlight><highlight class="comment">//<sp/>bit<sp/>9~9</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="486"><highlight class="normal"><sp/><sp/><sp/><sp/>qspi_sensor_in_dev-&gt;Instance-&gt;REG_INTRST.bit.LINE_START_INT<sp/><sp/><sp/><sp/><sp/>=<sp/>1;<sp/><sp/></highlight><highlight class="comment">//<sp/>bit<sp/>10~10</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="487"><highlight class="normal"></highlight></codeline>
+<codeline lineno="488"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//QSPI_SENSOR_IN_Reset();</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="489"><highlight class="normal"></highlight></codeline>
+<codeline lineno="490"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="Driver__Common_8h_1a0efb6fb309163d946a4deeabf13f1e49" kindref="member">CSK_DRIVER_OK</ref>;</highlight></codeline>
+<codeline lineno="491"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="492"><highlight class="normal"></highlight></codeline>
+<codeline lineno="493"><highlight class="normal"></highlight></codeline>
+<codeline lineno="500"><highlight class="normal">int32_t<sp/><ref refid="qspi__sensor__in_8c_1a3557cb7ab93042baeedebd94b57165cc" kindref="member">QSPI_SENSOR_IN_Start</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*pDev)</highlight></codeline>
+<codeline lineno="501"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="502"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="qspi__sensor__in_8h_1ab8ed382ecce2fa642819e62c57a779ab" kindref="member">QSPI_SENSOR_IN_DEV</ref><sp/>*qspi_sensor_in_dev<sp/>=<sp/><ref refid="qspi__sensor__in_8c_1ae75412d73e12f8594765c75020e39265" kindref="member">safe_qspi_sensor_in_dev</ref>(pDev);</highlight></codeline>
+<codeline lineno="503"><highlight class="normal"></highlight></codeline>
+<codeline lineno="504"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">/*<sp/>Check<sp/>the<sp/>QSPI_SENSOR_IN<sp/>instance<sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="505"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal">(qspi_sensor_in_dev<sp/>==<sp/><ref refid="ic__message_8c_1a070d2ce7b6bb7e5c05602aa8c308d0c4" kindref="member">NULL</ref>)</highlight></codeline>
+<codeline lineno="506"><highlight class="normal"><sp/><sp/><sp/><sp/>{</highlight></codeline>
+<codeline lineno="507"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="qspi__sensor__in_8c_1a81dddc2ac2085537d36f44c3537d9139" kindref="member">DEV_LOG</ref>(</highlight><highlight class="stringliteral">&quot;[%s:%d]<sp/>Error<sp/>input:<sp/>pDev<sp/>is<sp/>NULL&quot;</highlight><highlight class="normal">,<sp/>__func__,<sp/>__LINE__);</highlight></codeline>
+<codeline lineno="508"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="Driver__Common_8h_1aaaff51db58d7cbb1fe57868710a2560f" kindref="member">CSK_DRIVER_ERROR_PARAMETER</ref>;</highlight></codeline>
+<codeline lineno="509"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="510"><highlight class="normal"></highlight></codeline>
+<codeline lineno="511"><highlight class="normal"><sp/><sp/><sp/><sp/>qspi_sensor_in_dev-&gt;Instance-&gt;REG_CTRL.bit.SPI_CS_FROM_REG<sp/>=<sp/>0;</highlight></codeline>
+<codeline lineno="512"><highlight class="normal"><sp/><sp/><sp/><sp/>qspi_sensor_in_dev-&gt;Instance-&gt;REG_CTRL.bit.SPI_CS_REG_CFG_EN<sp/>=<sp/>1;</highlight></codeline>
+<codeline lineno="513"><highlight class="normal"><sp/><sp/><sp/><sp/>qspi_sensor_in_dev-&gt;Instance-&gt;REG_SLVST.bit.READY<sp/>=<sp/>1;</highlight></codeline>
+<codeline lineno="514"><highlight class="normal"></highlight></codeline>
+<codeline lineno="515"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">/*<sp/>Return<sp/>function<sp/>status<sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="516"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="Driver__Common_8h_1a0efb6fb309163d946a4deeabf13f1e49" kindref="member">CSK_DRIVER_OK</ref>;</highlight></codeline>
+<codeline lineno="517"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="518"><highlight class="normal"></highlight></codeline>
+<codeline lineno="519"><highlight class="normal"></highlight></codeline>
+<codeline lineno="526"><highlight class="normal">int32_t<sp/><ref refid="qspi__sensor__in_8c_1aa48a9cf354c9c760a8cc3e88e7bab8a1" kindref="member">QSPI_SENSOR_IN_Stop</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*pDev)</highlight></codeline>
+<codeline lineno="527"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="528"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="qspi__sensor__in_8h_1ab8ed382ecce2fa642819e62c57a779ab" kindref="member">QSPI_SENSOR_IN_DEV</ref><sp/>*qspi_sensor_in_dev<sp/>=<sp/><ref refid="qspi__sensor__in_8c_1ae75412d73e12f8594765c75020e39265" kindref="member">safe_qspi_sensor_in_dev</ref>(pDev);</highlight></codeline>
+<codeline lineno="529"><highlight class="normal"></highlight></codeline>
+<codeline lineno="530"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">/*<sp/>Check<sp/>the<sp/>QSPI_SENSOR_IN<sp/>instance<sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="531"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal">(qspi_sensor_in_dev<sp/>==<sp/><ref refid="ic__message_8c_1a070d2ce7b6bb7e5c05602aa8c308d0c4" kindref="member">NULL</ref>)</highlight></codeline>
+<codeline lineno="532"><highlight class="normal"><sp/><sp/><sp/><sp/>{</highlight></codeline>
+<codeline lineno="533"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="qspi__sensor__in_8c_1a81dddc2ac2085537d36f44c3537d9139" kindref="member">DEV_LOG</ref>(</highlight><highlight class="stringliteral">&quot;[%s:%d]<sp/>Error<sp/>input:<sp/>pDev<sp/>is<sp/>NULL&quot;</highlight><highlight class="normal">,<sp/>__func__,<sp/>__LINE__);</highlight></codeline>
+<codeline lineno="534"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="Driver__Common_8h_1aaaff51db58d7cbb1fe57868710a2560f" kindref="member">CSK_DRIVER_ERROR_PARAMETER</ref>;</highlight></codeline>
+<codeline lineno="535"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="536"><highlight class="normal"></highlight></codeline>
+<codeline lineno="537"><highlight class="normal"><sp/><sp/><sp/><sp/>qspi_sensor_in_dev-&gt;Instance-&gt;REG_CTRL.bit.SPI_CS_FROM_REG<sp/>=<sp/>1;</highlight></codeline>
+<codeline lineno="538"><highlight class="normal"><sp/><sp/><sp/><sp/>qspi_sensor_in_dev-&gt;Instance-&gt;REG_CTRL.bit.SPI_CS_REG_CFG_EN<sp/>=<sp/>1;</highlight></codeline>
+<codeline lineno="539"><highlight class="normal"><sp/><sp/><sp/><sp/>qspi_sensor_in_dev-&gt;Instance-&gt;REG_SLVST.bit.READY<sp/>=<sp/>0;</highlight></codeline>
+<codeline lineno="540"><highlight class="normal"></highlight></codeline>
+<codeline lineno="541"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="Driver__Common_8h_1a0efb6fb309163d946a4deeabf13f1e49" kindref="member">CSK_DRIVER_OK</ref>;</highlight></codeline>
+<codeline lineno="542"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="543"><highlight class="normal"></highlight></codeline>
+<codeline lineno="544"><highlight class="normal"></highlight></codeline>
+    </programlisting>
+    <location file="arcs-base/hal/chip/arcs/driver/qspi_sensor_in/qspi_sensor_in.c"/>
+  </compounddef>
+</doxygen>

@@ -1,0 +1,9 @@
+var structNEW__DFE__REG__PEAK__TIMES__DELTA__TRIGGER__BITS =
+[
+    [ "REG_FAIL_DIS_TRIGGER", "structNEW__DFE__REG__PEAK__TIMES__DELTA__TRIGGER__BITS.html#a68e4f48f98d66e1eae3db37f89a6cde2", null ],
+    [ "REG_PEAK_TIMES_TRIGGER", "structNEW__DFE__REG__PEAK__TIMES__DELTA__TRIGGER__BITS.html#a89c20629e897e1f8c37227ec8ae976d5", null ],
+    [ "REG_WIDTH_DELTA_TRIGGER", "structNEW__DFE__REG__PEAK__TIMES__DELTA__TRIGGER__BITS.html#a273c23e189bcb5cdefc0c023a1994ebf", null ],
+    [ "RESV_12_15", "structNEW__DFE__REG__PEAK__TIMES__DELTA__TRIGGER__BITS.html#a3145b67f310b155bd8ac312c875b1b1c", null ],
+    [ "RESV_21_31", "structNEW__DFE__REG__PEAK__TIMES__DELTA__TRIGGER__BITS.html#a065ab4cfe7f31ff7f72e3ca1dbd82f95", null ],
+    [ "RESV_2_7", "structNEW__DFE__REG__PEAK__TIMES__DELTA__TRIGGER__BITS.html#a76d8c9ae43b92f26373864f0fa7b8c27", null ]
+];

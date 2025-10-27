@@ -1,0 +1,4 @@
+var structWIFI__MAC__REG__MACADDRLOWREG__BITS =
+[
+    [ "MACADDRLOW", "structWIFI__MAC__REG__MACADDRLOWREG__BITS.html#a502be52401266f11a4d12ec462012aa0", null ]
+];

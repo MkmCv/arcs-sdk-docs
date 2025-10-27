@@ -1,0 +1,27 @@
+var ftsdc021__ops_8c =
+[
+    [ "ftsdc021_ops_all_send_cid", "ftsdc021__ops_8c.html#a336be9c56e5117e329255dcfa2dc7529", null ],
+    [ "ftsdc021_ops_app_repo_wr_num", "ftsdc021__ops_8c.html#ae71bbd005307b9eb8de59365de61f13a", null ],
+    [ "ftsdc021_ops_app_send_scr", "ftsdc021__ops_8c.html#a3f26d2ab2799d291737b9c0eb477b823", null ],
+    [ "ftsdc021_ops_app_set_bus_width", "ftsdc021__ops_8c.html#a64a1043d5920a0efeed824e246d974ba", null ],
+    [ "ftsdc021_ops_app_set_wr_blk_cnt", "ftsdc021__ops_8c.html#a71e297a7cb4f80deb4b534ca4f8e61b5", null ],
+    [ "ftsdc021_ops_go_idle_state", "ftsdc021__ops_8c.html#abaddfeb2eec3c8de164d28a5250c7649", null ],
+    [ "ftsdc021_ops_mmc_switch", "ftsdc021__ops_8c.html#a178a3f612ce374b5596d0e7369b6498b", null ],
+    [ "ftsdc021_ops_register_int_func", "ftsdc021__ops_8c.html#a1f6f1e56c55aff897aea5b5734b30456", null ],
+    [ "ftsdc021_ops_remove_int_func", "ftsdc021__ops_8c.html#ad8b1a12bd8d0893b1a32d3d3f1b34286", null ],
+    [ "ftsdc021_ops_sd_switch", "ftsdc021__ops_8c.html#a9dacc9b216e13341e940ea5f47f6e124", null ],
+    [ "ftsdc021_ops_select_card", "ftsdc021__ops_8c.html#a6b2a45ee14dbd4f6c00e59f58bd9c472", null ],
+    [ "ftsdc021_ops_send_app_op_cond", "ftsdc021__ops_8c.html#a4784ca55be097882aa80fbc37bfce76d", null ],
+    [ "ftsdc021_ops_send_card_status", "ftsdc021__ops_8c.html#a5a58fb7db85ddc1e37b376423a024d77", null ],
+    [ "ftsdc021_ops_send_csd", "ftsdc021__ops_8c.html#af15d3e4868c90419690c0630443ee278", null ],
+    [ "ftsdc021_ops_send_ext_csd", "ftsdc021__ops_8c.html#a4d8ae437b59755645b291dd3fa07a11b", null ],
+    [ "ftsdc021_ops_send_if_cond", "ftsdc021__ops_8c.html#aa3d58c70d02d263535eb4cedce21728e", null ],
+    [ "ftsdc021_ops_send_io_op_cond", "ftsdc021__ops_8c.html#a49452f88cce94d0403b9c82f15319302", null ],
+    [ "ftsdc021_ops_send_op_cond", "ftsdc021__ops_8c.html#a60a64de019fa5369c4c34cfa5c64da3a", null ],
+    [ "ftsdc021_ops_send_rca", "ftsdc021__ops_8c.html#abb9ed61bdbecbf30d5db064afa02da91", null ],
+    [ "ftsdc021_ops_send_sd_status", "ftsdc021__ops_8c.html#a3967e80dbe4e3b01786b4b9a4ef6c3c1", null ],
+    [ "ftsdc021_ops_send_tune_block", "ftsdc021__ops_8c.html#a7cbf57b45252a0c211588a8349cd9443", null ],
+    [ "ftsdc021_ops_send_voltage_switch", "ftsdc021__ops_8c.html#a259455133b5774f91aca206504b11504", null ],
+    [ "gpRegSDC", "ftsdc021__ops_8c.html#a99b2141f87dacda4fadc6973b909b995", null ],
+    [ "sdc_jiffies", "ftsdc021__ops_8c.html#a0c27e302566856dc72bd0cdc49f6672c", null ]
+];

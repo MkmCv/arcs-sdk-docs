@@ -1,0 +1,9 @@
+var structWIFI__CTRL__REG__WIFI__CTRL__TDFO__CTRL__5__BITS =
+[
+    [ "CFGREGPEAKSEARCHDELTA", "structWIFI__CTRL__REG__WIFI__CTRL__TDFO__CTRL__5__BITS.html#a524c74ea47ae3170c8d0d0426cb71505", null ],
+    [ "CFGREGPEAKSEARCHNDLEN", "structWIFI__CTRL__REG__WIFI__CTRL__TDFO__CTRL__5__BITS.html#a97fb1a9f258db992c05d9010d6ffd3b8", null ],
+    [ "CFGREGPEAKSEARCHSTOP", "structWIFI__CTRL__REG__WIFI__CTRL__TDFO__CTRL__5__BITS.html#a6d680f85823519a0cf8c4af2b02e1a0b", null ],
+    [ "RESV_13_15", "structWIFI__CTRL__REG__WIFI__CTRL__TDFO__CTRL__5__BITS.html#af4d2e4b29950e12792b3a3090589de2c", null ],
+    [ "RESV_17_31", "structWIFI__CTRL__REG__WIFI__CTRL__TDFO__CTRL__5__BITS.html#a01dec99e1faf7beafbfef7a9dfe2c200", null ],
+    [ "RESV_7_7", "structWIFI__CTRL__REG__WIFI__CTRL__TDFO__CTRL__5__BITS.html#ad73d1eb80b64c308c2319e1b863b3246", null ]
+];

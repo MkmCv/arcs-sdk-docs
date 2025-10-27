@@ -1,0 +1,25 @@
+var structQSPI__LCD__RegDef =
+[
+    [ "REG_ADDR", "structQSPI__LCD__RegDef.html#a7ec83f1c82382cfa48ca9598b1b4647d", null ],
+    [ "REG_CMD", "structQSPI__LCD__RegDef.html#a3bd2d27b7d1ac4aa470af8b96b4f4bac", null ],
+    [ "REG_CONFIG", "structQSPI__LCD__RegDef.html#a5581863ed09b27355c8c9be8fceaab2a", null ],
+    [ "REG_CTRL", "structQSPI__LCD__RegDef.html#ac0b16956437bcb202e5796f51b9b5748", null ],
+    [ "REG_DATA", "structQSPI__LCD__RegDef.html#a2312b222fd08be4e9b78568227464a4a", null ],
+    [ "REG_DIRECTIO", "structQSPI__LCD__RegDef.html#a634a8be60c7caa5ae57bf3db1293cadc", null ],
+    [ "REG_IDREV", "structQSPI__LCD__RegDef.html#a63dd9d2196d8a8a6a9476081d29c7377", null ],
+    [ "REG_INTREN", "structQSPI__LCD__RegDef.html#aaae29e86b6505ca7cf68cf997155f2d1", null ],
+    [ "REG_INTRST", "structQSPI__LCD__RegDef.html#a31065a529b0f3f06c98964e5f0c92557", null ],
+    [ "REG_LCD_TX", "structQSPI__LCD__RegDef.html#a3b4e83b7f6f859d40b559ab2c1dc36ed", null ],
+    [ "REG_MEMCTRL", "structQSPI__LCD__RegDef.html#ab15bf71f7608c61b6dbbf0b76281fb6d", null ],
+    [ "REG_RESV_0X18_0X1C", "structQSPI__LCD__RegDef.html#a9f623714cb03a017eeb33f358dea16d2", null ],
+    [ "REG_RESV_0X44_0X4C", "structQSPI__LCD__RegDef.html#aa29f68a2b106eb01c8632e3cfb6fc872", null ],
+    [ "REG_RESV_0X4_0XC", "structQSPI__LCD__RegDef.html#a5475d6ef37507f88c75b1a29af6d436b", null ],
+    [ "REG_RESV_0X54_0X5C", "structQSPI__LCD__RegDef.html#a037ca0e6eb5c04b8fd1d6c5d37d6eb53", null ],
+    [ "REG_RESV_0X6C_0X78", "structQSPI__LCD__RegDef.html#af4ba76d4f7e60a2261ba297e82218a68", null ],
+    [ "REG_SLVDATACNT", "structQSPI__LCD__RegDef.html#ad3fd591d9ee36a3aeed250258370f351", null ],
+    [ "REG_SLVST", "structQSPI__LCD__RegDef.html#a2e1b466d5de4034f87b32bc37f18e20d", null ],
+    [ "REG_STATUS", "structQSPI__LCD__RegDef.html#a5f79dafca09a6e12fcbb1a8b21112b26", null ],
+    [ "REG_TIMING", "structQSPI__LCD__RegDef.html#ad2a5fdfc74c5802156a397b6522f6ab4", null ],
+    [ "REG_TRANSCTRL", "structQSPI__LCD__RegDef.html#aaf3f960d5b17cc3c77f2705e766f9b79", null ],
+    [ "REG_TRANSFMT", "structQSPI__LCD__RegDef.html#a142cd99c50d5541d7d1cd9f9982e68f6", null ]
+];

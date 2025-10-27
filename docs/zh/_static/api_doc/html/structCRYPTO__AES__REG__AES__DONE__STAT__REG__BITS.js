@@ -1,0 +1,6 @@
+var structCRYPTO__AES__REG__AES__DONE__STAT__REG__BITS =
+[
+    [ "AES_DONE", "structCRYPTO__AES__REG__AES__DONE__STAT__REG__BITS.html#a50548eef3b22ce1d4c6551606087659e", null ],
+    [ "AES_MAC_VALID", "structCRYPTO__AES__REG__AES__DONE__STAT__REG__BITS.html#a37a5b24dd48c345dd01534033fde520b", null ],
+    [ "RESV_2_31", "structCRYPTO__AES__REG__AES__DONE__STAT__REG__BITS.html#af87b2b43b7f474362e8072f5c316826c", null ]
+];

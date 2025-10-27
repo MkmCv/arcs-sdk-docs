@@ -1,0 +1,5 @@
+var structNEW__DFE__REG__FORCE__ARB__PUMPING__DATA__BITS =
+[
+    [ "REG_FORCE_ARB_PUMPING_DATA", "structNEW__DFE__REG__FORCE__ARB__PUMPING__DATA__BITS.html#aac8b256a8f7437a3d744f49502e629e9", null ],
+    [ "RESV_1_31", "structNEW__DFE__REG__FORCE__ARB__PUMPING__DATA__BITS.html#aef3cb5eddf1244d66526aedc37fed6e8", null ]
+];

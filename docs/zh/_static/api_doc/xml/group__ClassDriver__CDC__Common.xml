@@ -1,0 +1,1269 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="group__ClassDriver__CDC__Common" kind="group">
+    <compoundname>ClassDriver_CDC_Common</compoundname>
+    <title>Common Definitions</title>
+    <innerclass refid="structTU__ATTR__PACKED" prot="public">TU_ATTR_PACKED</innerclass>
+    <sectiondef kind="enum">
+      <memberdef kind="enum" id="group__ClassDriver__CDC__Common_1ga8664e955870c947f08f6601901243b6f" prot="public" static="no" strong="no">
+        <type></type>
+        <name>cdc_pipeid_t</name>
+        <enumvalue id="group__ClassDriver__CDC__Common_1gga8664e955870c947f08f6601901243b6facfc9a1a0edff873a6bc0d44e7377683f" prot="public">
+          <name>CDC_PIPE_NOTIFICATION</name>
+          <briefdescription>
+<para>Notification pipe. </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__ClassDriver__CDC__Common_1gga8664e955870c947f08f6601901243b6fa65c6ea721ead66bcb523223790461f91" prot="public">
+          <name>CDC_PIPE_DATA_IN</name>
+          <briefdescription>
+<para>Data in pipe. </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__ClassDriver__CDC__Common_1gga8664e955870c947f08f6601901243b6fa2a843cd2b7aa1687945794b190eecb5e" prot="public">
+          <name>CDC_PIPE_DATA_OUT</name>
+          <briefdescription>
+<para>Data out pipe. </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__ClassDriver__CDC__Common_1gga8664e955870c947f08f6601901243b6fa839413d02f9e60162138cff14a59da2e" prot="public">
+          <name>CDC_PIPE_ERROR</name>
+          <briefdescription>
+<para>Invalid Pipe ID. </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <briefdescription>
+<para>CDC Pipe ID, used to indicate which pipe the API is addressing to (Notification, Out, In) </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/class/cdc/cdc.h" line="46" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/usb_subsys/class/cdc/cdc.h" bodystart="47" bodyend="52"/>
+      </memberdef>
+      <memberdef kind="enum" id="group__ClassDriver__CDC__Common_1ga48d58906ad33c9e53b2f7d6306ebced2" prot="public" static="no" strong="no">
+        <type></type>
+        <name>cdc_comm_sublcass_type_t</name>
+        <enumvalue id="group__ClassDriver__CDC__Common_1gga48d58906ad33c9e53b2f7d6306ebced2a53ce6239644f89af12b104b9a99fc866" prot="public">
+          <name>CDC_COMM_SUBCLASS_DIRECT_LINE_CONTROL_MODEL</name>
+          <initializer>= 0x01</initializer>
+          <briefdescription>
+<para>Direct Line Control Model [USBPSTN1.2]. </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__ClassDriver__CDC__Common_1gga48d58906ad33c9e53b2f7d6306ebced2a53661271012c020a3d2373044f0c319a" prot="public">
+          <name>CDC_COMM_SUBCLASS_ABSTRACT_CONTROL_MODEL</name>
+          <briefdescription>
+<para>Abstract Control Model [USBPSTN1.2]. </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__ClassDriver__CDC__Common_1gga48d58906ad33c9e53b2f7d6306ebced2a0bf27dc92f1bc15ee28997fb40881933" prot="public">
+          <name>CDC_COMM_SUBCLASS_TELEPHONE_CONTROL_MODEL</name>
+          <briefdescription>
+<para>Telephone Control Model [USBPSTN1.2]. </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__ClassDriver__CDC__Common_1gga48d58906ad33c9e53b2f7d6306ebced2ad26e8899ac487127276b236987258090" prot="public">
+          <name>CDC_COMM_SUBCLASS_MULTICHANNEL_CONTROL_MODEL</name>
+          <briefdescription>
+<para>Multi-Channel Control Model [USBISDN1.2]. </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__ClassDriver__CDC__Common_1gga48d58906ad33c9e53b2f7d6306ebced2a1cce93820d7eeda74a7bfb5e5b7b9175" prot="public">
+          <name>CDC_COMM_SUBCLASS_CAPI_CONTROL_MODEL</name>
+          <briefdescription>
+<para>CAPI Control Model [USBISDN1.2]. </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__ClassDriver__CDC__Common_1gga48d58906ad33c9e53b2f7d6306ebced2a0280beaef2569fb1216edf933f4e8017" prot="public">
+          <name>CDC_COMM_SUBCLASS_ETHERNET_CONTROL_MODEL</name>
+          <briefdescription>
+<para>Ethernet Networking Control Model [USBECM1.2]. </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__ClassDriver__CDC__Common_1gga48d58906ad33c9e53b2f7d6306ebced2a921e3d4cf79fcdbb2ec3860af22aab63" prot="public">
+          <name>CDC_COMM_SUBCLASS_ATM_NETWORKING_CONTROL_MODEL</name>
+          <briefdescription>
+<para>ATM Networking Control Model [USBATM1.2]. </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__ClassDriver__CDC__Common_1gga48d58906ad33c9e53b2f7d6306ebced2af935820bcb4e595c3ae73ac41f016425" prot="public">
+          <name>CDC_COMM_SUBCLASS_WIRELESS_HANDSET_CONTROL_MODEL</name>
+          <briefdescription>
+<para>Wireless Handset Control Model [USBWMC1.1]. </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__ClassDriver__CDC__Common_1gga48d58906ad33c9e53b2f7d6306ebced2a1ab397664d53650924f82bf7f544a022" prot="public">
+          <name>CDC_COMM_SUBCLASS_DEVICE_MANAGEMENT</name>
+          <briefdescription>
+<para>Device Management [USBWMC1.1]. </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__ClassDriver__CDC__Common_1gga48d58906ad33c9e53b2f7d6306ebced2ad7bbd7b736e44f78d01b7d6c5619e02d" prot="public">
+          <name>CDC_COMM_SUBCLASS_MOBILE_DIRECT_LINE_MODEL</name>
+          <briefdescription>
+<para>Mobile Direct Line Model [USBWMC1.1]. </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__ClassDriver__CDC__Common_1gga48d58906ad33c9e53b2f7d6306ebced2a4f62590243217cb0f179a403294da287" prot="public">
+          <name>CDC_COMM_SUBCLASS_OBEX</name>
+          <briefdescription>
+<para>OBEX [USBWMC1.1]. </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__ClassDriver__CDC__Common_1gga48d58906ad33c9e53b2f7d6306ebced2ae2377f76c14d05a20d125367a770bf42" prot="public">
+          <name>CDC_COMM_SUBCLASS_ETHERNET_EMULATION_MODEL</name>
+          <briefdescription>
+<para>Ethernet Emulation Model [USBEEM1.0]. </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <briefdescription>
+<para>Communication Interface Subclass Codes. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/class/cdc/cdc.h" line="59" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/usb_subsys/class/cdc/cdc.h" bodystart="60" bodyend="73"/>
+      </memberdef>
+      <memberdef kind="enum" id="group__ClassDriver__CDC__Common_1ga8925914b195491f5369642d68482ba8d" prot="public" static="no" strong="no">
+        <type></type>
+        <name>cdc_comm_protocol_type_t</name>
+        <enumvalue id="group__ClassDriver__CDC__Common_1gga8925914b195491f5369642d68482ba8da03a827dfa703e070e55d464b1bf9f34b" prot="public">
+          <name>CDC_COMM_PROTOCOL_NONE</name>
+          <initializer>= 0x00</initializer>
+          <briefdescription>
+<para>No specific protocol. </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__ClassDriver__CDC__Common_1gga8925914b195491f5369642d68482ba8da3257a6e2c00e14e46fbd83026b9cb73b" prot="public">
+          <name>CDC_COMM_PROTOCOL_ATCOMMAND</name>
+          <briefdescription>
+<para>AT Commands: V.250 etc. </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__ClassDriver__CDC__Common_1gga8925914b195491f5369642d68482ba8dacd1c4585dc8e8b2529552522d057d66d" prot="public">
+          <name>CDC_COMM_PROTOCOL_ATCOMMAND_PCCA_101</name>
+          <briefdescription>
+<para>AT Commands defined by PCCA-101. </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__ClassDriver__CDC__Common_1gga8925914b195491f5369642d68482ba8da37c9fd9ec25bf5c5ff102c882f3ebd3f" prot="public">
+          <name>CDC_COMM_PROTOCOL_ATCOMMAND_PCCA_101_AND_ANNEXO</name>
+          <briefdescription>
+<para>AT Commands defined by PCCA-101 &amp; Annex O. </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__ClassDriver__CDC__Common_1gga8925914b195491f5369642d68482ba8da203690a8f4ce71028a80da74276f38a8" prot="public">
+          <name>CDC_COMM_PROTOCOL_ATCOMMAND_GSM_707</name>
+          <briefdescription>
+<para>AT Commands defined by GSM 07.07. </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__ClassDriver__CDC__Common_1gga8925914b195491f5369642d68482ba8daa8bb444144dbcf12258d48107f73d711" prot="public">
+          <name>CDC_COMM_PROTOCOL_ATCOMMAND_3GPP_27007</name>
+          <briefdescription>
+<para>AT Commands defined by 3GPP 27.007. </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__ClassDriver__CDC__Common_1gga8925914b195491f5369642d68482ba8dadcc8abdb42b9b29d0213634b918d5c01" prot="public">
+          <name>CDC_COMM_PROTOCOL_ATCOMMAND_CDMA</name>
+          <briefdescription>
+<para>AT Commands defined by TIA for CDMA. </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__ClassDriver__CDC__Common_1gga8925914b195491f5369642d68482ba8da4744fd74c5f0487c909600a6f0bd69e6" prot="public">
+          <name>CDC_COMM_PROTOCOL_ETHERNET_EMULATION_MODEL</name>
+          <briefdescription>
+<para>Ethernet Emulation Model. </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <briefdescription>
+<para>Communication Interface Protocol Codes. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/class/cdc/cdc.h" line="76" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/usb_subsys/class/cdc/cdc.h" bodystart="77" bodyend="86"/>
+      </memberdef>
+      <memberdef kind="enum" id="group__ClassDriver__CDC__Common_1gae6a80ac81974bf75a55eeda33f6abfbd" prot="public" static="no" strong="no">
+        <type></type>
+        <name>cdc_func_desc_type_t</name>
+        <enumvalue id="group__ClassDriver__CDC__Common_1ggae6a80ac81974bf75a55eeda33f6abfbda8f107c0c2af8fd2eb5ff588955051e2d" prot="public">
+          <name>CDC_FUNC_DESC_HEADER</name>
+          <initializer>= 0x00</initializer>
+          <briefdescription>
+<para>Header Functional Descriptor, which marks the beginning of the concatenated set of functional descriptors for the interface. </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__ClassDriver__CDC__Common_1ggae6a80ac81974bf75a55eeda33f6abfbda8ef3f689d9d939f4107d5b352970ffce" prot="public">
+          <name>CDC_FUNC_DESC_CALL_MANAGEMENT</name>
+          <initializer>= 0x01</initializer>
+          <briefdescription>
+<para>Call Management Functional Descriptor. </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__ClassDriver__CDC__Common_1ggae6a80ac81974bf75a55eeda33f6abfbda39a0247cdc8ef3294d27b67d1f25af38" prot="public">
+          <name>CDC_FUNC_DESC_ABSTRACT_CONTROL_MANAGEMENT</name>
+          <initializer>= 0x02</initializer>
+          <briefdescription>
+<para>Abstract Control Management Functional Descriptor. </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__ClassDriver__CDC__Common_1ggae6a80ac81974bf75a55eeda33f6abfbda15f54d1c916a9f44b50d06b181803545" prot="public">
+          <name>CDC_FUNC_DESC_DIRECT_LINE_MANAGEMENT</name>
+          <initializer>= 0x03</initializer>
+          <briefdescription>
+<para>Direct Line Management Functional Descriptor. </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__ClassDriver__CDC__Common_1ggae6a80ac81974bf75a55eeda33f6abfbda2e59eee438091c27b1ff6194cbbf4e37" prot="public">
+          <name>CDC_FUNC_DESC_TELEPHONE_RINGER</name>
+          <initializer>= 0x04</initializer>
+          <briefdescription>
+<para>Telephone Ringer Functional Descriptor. </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__ClassDriver__CDC__Common_1ggae6a80ac81974bf75a55eeda33f6abfbdadc5657dffa9f777356e221675666ae84" prot="public">
+          <name>CDC_FUNC_DESC_TELEPHONE_CALL_AND_LINE_STATE_REPORTING_CAPACITY</name>
+          <initializer>= 0x05</initializer>
+          <briefdescription>
+<para>Telephone Call and Line State Reporting Capabilities Functional Descriptor. </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__ClassDriver__CDC__Common_1ggae6a80ac81974bf75a55eeda33f6abfbda2ab53e3439dca53cd04fbf5ac8fa0eca" prot="public">
+          <name>CDC_FUNC_DESC_UNION</name>
+          <initializer>= 0x06</initializer>
+          <briefdescription>
+<para>Union Functional Descriptor. </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__ClassDriver__CDC__Common_1ggae6a80ac81974bf75a55eeda33f6abfbdaabb12dc2757f2afe1d5dadfcd0f1e9d4" prot="public">
+          <name>CDC_FUNC_DESC_COUNTRY_SELECTION</name>
+          <initializer>= 0x07</initializer>
+          <briefdescription>
+<para>Country Selection Functional Descriptor. </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__ClassDriver__CDC__Common_1ggae6a80ac81974bf75a55eeda33f6abfbdafe1b52f8f7367ca44a8fc319987a2537" prot="public">
+          <name>CDC_FUNC_DESC_TELEPHONE_OPERATIONAL_MODES</name>
+          <initializer>= 0x08</initializer>
+          <briefdescription>
+<para>Telephone Operational ModesFunctional Descriptor. </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__ClassDriver__CDC__Common_1ggae6a80ac81974bf75a55eeda33f6abfbda95d4e83980748261a20bdb3e4d11b4cb" prot="public">
+          <name>CDC_FUNC_DESC_USB_TERMINAL</name>
+          <initializer>= 0x09</initializer>
+          <briefdescription>
+<para>USB Terminal Functional Descriptor. </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__ClassDriver__CDC__Common_1ggae6a80ac81974bf75a55eeda33f6abfbdaeca33259ce474e563c819f584cd0c77e" prot="public">
+          <name>CDC_FUNC_DESC_NETWORK_CHANNEL_TERMINAL</name>
+          <initializer>= 0x0A</initializer>
+          <briefdescription>
+<para>Network Channel Terminal Descriptor. </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__ClassDriver__CDC__Common_1ggae6a80ac81974bf75a55eeda33f6abfbdafff671211a5434a1f61eb847281bc950" prot="public">
+          <name>CDC_FUNC_DESC_PROTOCOL_UNIT</name>
+          <initializer>= 0x0B</initializer>
+          <briefdescription>
+<para>Protocol Unit Functional Descriptor. </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__ClassDriver__CDC__Common_1ggae6a80ac81974bf75a55eeda33f6abfbdaa0d3ec0c81e477e22ab86892cb65ccc3" prot="public">
+          <name>CDC_FUNC_DESC_EXTENSION_UNIT</name>
+          <initializer>= 0x0C</initializer>
+          <briefdescription>
+<para>Extension Unit Functional Descriptor. </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__ClassDriver__CDC__Common_1ggae6a80ac81974bf75a55eeda33f6abfbda090f96f1c26c0ad3d3993240fa30fd84" prot="public">
+          <name>CDC_FUNC_DESC_MULTICHANEL_MANAGEMENT</name>
+          <initializer>= 0x0D</initializer>
+          <briefdescription>
+<para>Multi-Channel Management Functional Descriptor. </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__ClassDriver__CDC__Common_1ggae6a80ac81974bf75a55eeda33f6abfbda6066034d957750929134ca010dfae6e3" prot="public">
+          <name>CDC_FUNC_DESC_CAPI_CONTROL_MANAGEMENT</name>
+          <initializer>= 0x0E</initializer>
+          <briefdescription>
+<para>CAPI Control Management Functional Descriptor. </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__ClassDriver__CDC__Common_1ggae6a80ac81974bf75a55eeda33f6abfbdae157dfb9f13298bafab2b3a579df47a0" prot="public">
+          <name>CDC_FUNC_DESC_ETHERNET_NETWORKING</name>
+          <initializer>= 0x0F</initializer>
+          <briefdescription>
+<para>Ethernet Networking Functional Descriptor. </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__ClassDriver__CDC__Common_1ggae6a80ac81974bf75a55eeda33f6abfbda6184e18aed05b945b1214b6e0aac9b8f" prot="public">
+          <name>CDC_FUNC_DESC_ATM_NETWORKING</name>
+          <initializer>= 0x10</initializer>
+          <briefdescription>
+<para>ATM Networking Functional Descriptor. </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__ClassDriver__CDC__Common_1ggae6a80ac81974bf75a55eeda33f6abfbdaf45af1e47ce2748c906a7152a1a064a1" prot="public">
+          <name>CDC_FUNC_DESC_WIRELESS_HANDSET_CONTROL_MODEL</name>
+          <initializer>= 0x11</initializer>
+          <briefdescription>
+<para>Wireless Handset Control Model Functional Descriptor. </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__ClassDriver__CDC__Common_1ggae6a80ac81974bf75a55eeda33f6abfbda72d28ee918de35c368c555a90618147f" prot="public">
+          <name>CDC_FUNC_DESC_MOBILE_DIRECT_LINE_MODEL</name>
+          <initializer>= 0x12</initializer>
+          <briefdescription>
+<para>Mobile Direct Line Model Functional Descriptor. </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__ClassDriver__CDC__Common_1ggae6a80ac81974bf75a55eeda33f6abfbda3d27d21591f9372e6cfcafe6d3f4a151" prot="public">
+          <name>CDC_FUNC_DESC_MOBILE_DIRECT_LINE_MODEL_DETAIL</name>
+          <initializer>= 0x13</initializer>
+          <briefdescription>
+<para>MDLM Detail Functional Descriptor. </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__ClassDriver__CDC__Common_1ggae6a80ac81974bf75a55eeda33f6abfbdaaa1adc2711bedf4a00b6b4e6bdc94b8c" prot="public">
+          <name>CDC_FUNC_DESC_DEVICE_MANAGEMENT_MODEL</name>
+          <initializer>= 0x14</initializer>
+          <briefdescription>
+<para>Device Management Model Functional Descriptor. </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__ClassDriver__CDC__Common_1ggae6a80ac81974bf75a55eeda33f6abfbda0fef3d5263a68e103b96e9035251baab" prot="public">
+          <name>CDC_FUNC_DESC_OBEX</name>
+          <initializer>= 0x15</initializer>
+          <briefdescription>
+<para>OBEX Functional Descriptor. </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__ClassDriver__CDC__Common_1ggae6a80ac81974bf75a55eeda33f6abfbda65a7bae418d86989c1b00d8f0b0519f4" prot="public">
+          <name>CDC_FUNC_DESC_COMMAND_SET</name>
+          <initializer>= 0x16</initializer>
+          <briefdescription>
+<para>Command Set Functional Descriptor. </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__ClassDriver__CDC__Common_1ggae6a80ac81974bf75a55eeda33f6abfbda2a3255421bce28cf07ec766cb73c35fe" prot="public">
+          <name>CDC_FUNC_DESC_COMMAND_SET_DETAIL</name>
+          <initializer>= 0x17</initializer>
+          <briefdescription>
+<para>Command Set Detail Functional Descriptor. </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__ClassDriver__CDC__Common_1ggae6a80ac81974bf75a55eeda33f6abfbda1618ae01b07313192ff4aba1225e48a9" prot="public">
+          <name>CDC_FUNC_DESC_TELEPHONE_CONTROL_MODEL</name>
+          <initializer>= 0x18</initializer>
+          <briefdescription>
+<para>Telephone Control Model Functional Descriptor. </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__ClassDriver__CDC__Common_1ggae6a80ac81974bf75a55eeda33f6abfbda02390b1fea65d825e4e29e011a4d31de" prot="public">
+          <name>CDC_FUNC_DESC_OBEX_SERVICE_IDENTIFIER</name>
+          <initializer>= 0x19</initializer>
+          <briefdescription>
+<para>OBEX Service Identifier Functional Descriptor. </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <briefdescription>
+<para>Communication Interface SubType Descriptor. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/class/cdc/cdc.h" line="90" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/usb_subsys/class/cdc/cdc.h" bodystart="91" bodyend="118"/>
+      </memberdef>
+      <memberdef kind="enum" id="group__ClassDriver__CDC__Common_1ga020ae63208fc27e10bf15c6d06186b33" prot="public" static="no" strong="no">
+        <type></type>
+        <name>cdc_data_protocol_type_t</name>
+        <enumvalue id="group__ClassDriver__CDC__Common_1gga020ae63208fc27e10bf15c6d06186b33a8e0ec24598741f079b504d1f34f88018" prot="public">
+          <name>CDC_DATA_PROTOCOL_ISDN_BRI</name>
+          <initializer>= 0x30</initializer>
+          <briefdescription>
+<para>Physical interface protocol for ISDN BRI. </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__ClassDriver__CDC__Common_1gga020ae63208fc27e10bf15c6d06186b33a6367aaca812e8b4b719dda4797bd3cea" prot="public">
+          <name>CDC_DATA_PROTOCOL_HDLC</name>
+          <initializer>= 0x31</initializer>
+          <briefdescription>
+<para>HDLC. </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__ClassDriver__CDC__Common_1gga020ae63208fc27e10bf15c6d06186b33aa3db97eb8bbc1427b8df57f646ca9ef0" prot="public">
+          <name>CDC_DATA_PROTOCOL_TRANSPARENT</name>
+          <initializer>= 0x32</initializer>
+          <briefdescription>
+<para>Transparent. </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__ClassDriver__CDC__Common_1gga020ae63208fc27e10bf15c6d06186b33a6521588760e0033af2306f4c5d29a030" prot="public">
+          <name>CDC_DATA_PROTOCOL_Q921_MANAGEMENT</name>
+          <initializer>= 0x50</initializer>
+          <briefdescription>
+<para>Management protocol for Q.921 data link protocol. </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__ClassDriver__CDC__Common_1gga020ae63208fc27e10bf15c6d06186b33a594cac59ef452d6d7dda00bdf594ee2d" prot="public">
+          <name>CDC_DATA_PROTOCOL_Q921_DATA_LINK</name>
+          <initializer>= 0x51</initializer>
+          <briefdescription>
+<para>Data link protocol for Q.931. </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__ClassDriver__CDC__Common_1gga020ae63208fc27e10bf15c6d06186b33a96dd840c7e2f34ef12643f0b7aa56613" prot="public">
+          <name>CDC_DATA_PROTOCOL_Q921_TEI_MULTIPLEXOR</name>
+          <initializer>= 0x52</initializer>
+          <briefdescription>
+<para>TEI-multiplexor for Q.921 data link protocol. </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__ClassDriver__CDC__Common_1gga020ae63208fc27e10bf15c6d06186b33a2c22ebce1e654b034ebdd970f7b95c89" prot="public">
+          <name>CDC_DATA_PROTOCOL_V42BIS_DATA_COMPRESSION</name>
+          <initializer>= 0x90</initializer>
+          <briefdescription>
+<para>Data compression procedures. </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__ClassDriver__CDC__Common_1gga020ae63208fc27e10bf15c6d06186b33a180758eb36ed1ea045f9c66748de7fff" prot="public">
+          <name>CDC_DATA_PROTOCOL_EURO_ISDN</name>
+          <initializer>= 0x91</initializer>
+          <briefdescription>
+<para>Euro-ISDN protocol control. </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__ClassDriver__CDC__Common_1gga020ae63208fc27e10bf15c6d06186b33a6d33b3afe5df94a3567f2615ab649bf8" prot="public">
+          <name>CDC_DATA_PROTOCOL_V24_RATE_ADAPTION_TO_ISDN</name>
+          <initializer>= 0x92</initializer>
+          <briefdescription>
+<para>V.24 rate adaptation to ISDN. </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__ClassDriver__CDC__Common_1gga020ae63208fc27e10bf15c6d06186b33a52b8a9a77cd30e2706182df93131b180" prot="public">
+          <name>CDC_DATA_PROTOCOL_CAPI_COMMAND</name>
+          <initializer>= 0x93</initializer>
+          <briefdescription>
+<para>CAPI Commands. </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__ClassDriver__CDC__Common_1gga020ae63208fc27e10bf15c6d06186b33acfa8e97a0e4ad8efda348589175b9881" prot="public">
+          <name>CDC_DATA_PROTOCOL_HOST_BASED_DRIVER</name>
+          <initializer>= 0xFD</initializer>
+          <briefdescription>
+<para>Host based driver. Note: This protocol code should only be used in messages between host and device to identify the host driver portion of a protocol stack. </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__ClassDriver__CDC__Common_1gga020ae63208fc27e10bf15c6d06186b33a04e2d73df166bf52511dd1a96ccabac1" prot="public">
+          <name>CDC_DATA_PROTOCOL_IN_PROTOCOL_UNIT_FUNCTIONAL_DESCRIPTOR</name>
+          <initializer>= 0xFE</initializer>
+          <briefdescription>
+<para>The protocol(s) are described using a ProtocolUnit Functional Descriptors on Communications Class Interface. </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <briefdescription>
+<para>Data Interface Protocol Codes. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/class/cdc/cdc.h" line="126" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/usb_subsys/class/cdc/cdc.h" bodystart="126" bodyend="139"/>
+      </memberdef>
+      <memberdef kind="enum" id="group__ClassDriver__CDC__Common_1ga2a389fb44d9e4275e44370e34303476f" prot="public" static="no" strong="no">
+        <type></type>
+        <name>cdc_management_request_t</name>
+        <enumvalue id="group__ClassDriver__CDC__Common_1gga2a389fb44d9e4275e44370e34303476fa8088573b5b7b4c544af1f84f258fb7be" prot="public">
+          <name>CDC_REQUEST_SEND_ENCAPSULATED_COMMAND</name>
+          <initializer>= 0x00</initializer>
+          <briefdescription>
+<para>is used to issue a command in the format of the supported control protocol of the Communications Class interface </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__ClassDriver__CDC__Common_1gga2a389fb44d9e4275e44370e34303476faad12f262ac806e26502830bdde26be4d" prot="public">
+          <name>CDC_REQUEST_GET_ENCAPSULATED_RESPONSE</name>
+          <initializer>= 0x01</initializer>
+          <briefdescription>
+<para>is used to request a response in the format of the supported control protocol of the Communications Class interface. </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__ClassDriver__CDC__Common_1gga2a389fb44d9e4275e44370e34303476facd8f0de93e438524015f89ad04a5ac97" prot="public">
+          <name>CDC_REQUEST_SET_COMM_FEATURE</name>
+          <initializer>= 0x02</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__ClassDriver__CDC__Common_1gga2a389fb44d9e4275e44370e34303476fafc6f8fccbd0c0a10fed46317517e8a5a" prot="public">
+          <name>CDC_REQUEST_GET_COMM_FEATURE</name>
+          <initializer>= 0x03</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__ClassDriver__CDC__Common_1gga2a389fb44d9e4275e44370e34303476fa4bbf83f92cba333a93399050551f8ea2" prot="public">
+          <name>CDC_REQUEST_CLEAR_COMM_FEATURE</name>
+          <initializer>= 0x04</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__ClassDriver__CDC__Common_1gga2a389fb44d9e4275e44370e34303476fa94035f90a8af3f40f8489019ba2a638d" prot="public">
+          <name>CDC_REQUEST_SET_AUX_LINE_STATE</name>
+          <initializer>= 0x10</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__ClassDriver__CDC__Common_1gga2a389fb44d9e4275e44370e34303476fac99e1b845655d15954fc090987c889d6" prot="public">
+          <name>CDC_REQUEST_SET_HOOK_STATE</name>
+          <initializer>= 0x11</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__ClassDriver__CDC__Common_1gga2a389fb44d9e4275e44370e34303476fa8bd0f34e0e1f2a7aaf38e2772c65b472" prot="public">
+          <name>CDC_REQUEST_PULSE_SETUP</name>
+          <initializer>= 0x12</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__ClassDriver__CDC__Common_1gga2a389fb44d9e4275e44370e34303476fa23f6e2a9e8500fe5d790a3d98f4631f4" prot="public">
+          <name>CDC_REQUEST_SEND_PULSE</name>
+          <initializer>= 0x13</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__ClassDriver__CDC__Common_1gga2a389fb44d9e4275e44370e34303476fa99e9dac42720cc493db7fd7dbfbe11b5" prot="public">
+          <name>CDC_REQUEST_SET_PULSE_TIME</name>
+          <initializer>= 0x14</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__ClassDriver__CDC__Common_1gga2a389fb44d9e4275e44370e34303476fac4bad952f0d5af9f2244894dbadd4639" prot="public">
+          <name>CDC_REQUEST_RING_AUX_JACK</name>
+          <initializer>= 0x15</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__ClassDriver__CDC__Common_1gga2a389fb44d9e4275e44370e34303476fa4b0aedd8bde38098e2d34de389b87e46" prot="public">
+          <name>CDC_REQUEST_SET_LINE_CODING</name>
+          <initializer>= 0x20</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__ClassDriver__CDC__Common_1gga2a389fb44d9e4275e44370e34303476fac699acc87d67568809034a495619fa82" prot="public">
+          <name>CDC_REQUEST_GET_LINE_CODING</name>
+          <initializer>= 0x21</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__ClassDriver__CDC__Common_1gga2a389fb44d9e4275e44370e34303476faea81ac297a5bd26df302f28ebed218c0" prot="public">
+          <name>CDC_REQUEST_SET_CONTROL_LINE_STATE</name>
+          <initializer>= 0x22</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__ClassDriver__CDC__Common_1gga2a389fb44d9e4275e44370e34303476fad3777aa5f50e4ec7ae55bbc38392ca35" prot="public">
+          <name>CDC_REQUEST_SEND_BREAK</name>
+          <initializer>= 0x23</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__ClassDriver__CDC__Common_1gga2a389fb44d9e4275e44370e34303476fa5f52170c69acd53d252f7ba92682e32d" prot="public">
+          <name>CDC_REQUEST_SET_RINGER_PARMS</name>
+          <initializer>= 0x30</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__ClassDriver__CDC__Common_1gga2a389fb44d9e4275e44370e34303476fab32e2101679356f0fb00771985aad39b" prot="public">
+          <name>CDC_REQUEST_GET_RINGER_PARMS</name>
+          <initializer>= 0x31</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__ClassDriver__CDC__Common_1gga2a389fb44d9e4275e44370e34303476faaa6f95483a1b1881b87675d3c6b5d3d5" prot="public">
+          <name>CDC_REQUEST_SET_OPERATION_PARMS</name>
+          <initializer>= 0x32</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__ClassDriver__CDC__Common_1gga2a389fb44d9e4275e44370e34303476faa30673d2c6f8788d3abe18c592e2f687" prot="public">
+          <name>CDC_REQUEST_GET_OPERATION_PARMS</name>
+          <initializer>= 0x33</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__ClassDriver__CDC__Common_1gga2a389fb44d9e4275e44370e34303476fa48ab09a6a94e077bc15ad1355a3f2812" prot="public">
+          <name>CDC_REQUEST_SET_LINE_PARMS</name>
+          <initializer>= 0x34</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__ClassDriver__CDC__Common_1gga2a389fb44d9e4275e44370e34303476fab2ad206bf3643004009191de747a4e94" prot="public">
+          <name>CDC_REQUEST_GET_LINE_PARMS</name>
+          <initializer>= 0x35</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__ClassDriver__CDC__Common_1gga2a389fb44d9e4275e44370e34303476fa214ba0dcd2cffd1a4e9b534370d2d7a5" prot="public">
+          <name>CDC_REQUEST_DIAL_DIGITS</name>
+          <initializer>= 0x36</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__ClassDriver__CDC__Common_1gga2a389fb44d9e4275e44370e34303476fa3d5ed6b11e404b9296e5a02ee754e964" prot="public">
+          <name>CDC_REQUEST_SET_UNIT_PARAMETER</name>
+          <initializer>= 0x37</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__ClassDriver__CDC__Common_1gga2a389fb44d9e4275e44370e34303476fa7eebfa3826d9cfb718a1e4cc7cf9135a" prot="public">
+          <name>CDC_REQUEST_GET_UNIT_PARAMETER</name>
+          <initializer>= 0x38</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__ClassDriver__CDC__Common_1gga2a389fb44d9e4275e44370e34303476fa8500040744711972cfe6cc7f23702fb9" prot="public">
+          <name>CDC_REQUEST_CLEAR_UNIT_PARAMETER</name>
+          <initializer>= 0x39</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__ClassDriver__CDC__Common_1gga2a389fb44d9e4275e44370e34303476fabd084564e3c2b7982eb310a8e82b6340" prot="public">
+          <name>CDC_REQUEST_GET_PROFILE</name>
+          <initializer>= 0x3A</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__ClassDriver__CDC__Common_1gga2a389fb44d9e4275e44370e34303476fa3d5fe90a684d96416d3620f716266d30" prot="public">
+          <name>CDC_REQUEST_SET_ETHERNET_MULTICAST_FILTERS</name>
+          <initializer>= 0x40</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__ClassDriver__CDC__Common_1gga2a389fb44d9e4275e44370e34303476fa7c2a95b012c6f310c7ed7315d29e12c9" prot="public">
+          <name>CDC_REQUEST_SET_ETHERNET_POWER_MANAGEMENT_PATTERN_FILTER</name>
+          <initializer>= 0x41</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__ClassDriver__CDC__Common_1gga2a389fb44d9e4275e44370e34303476fafc42db5eeb9b99666aa99e58d3fcba61" prot="public">
+          <name>CDC_REQUEST_GET_ETHERNET_POWER_MANAGEMENT_PATTERN_FILTER</name>
+          <initializer>= 0x42</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__ClassDriver__CDC__Common_1gga2a389fb44d9e4275e44370e34303476fa3470e8948547bcb60b36132221b8fbaf" prot="public">
+          <name>CDC_REQUEST_SET_ETHERNET_PACKET_FILTER</name>
+          <initializer>= 0x43</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__ClassDriver__CDC__Common_1gga2a389fb44d9e4275e44370e34303476fadfb796f1682cdf37c6d9c4f6cd8036ee" prot="public">
+          <name>CDC_REQUEST_GET_ETHERNET_STATISTIC</name>
+          <initializer>= 0x44</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__ClassDriver__CDC__Common_1gga2a389fb44d9e4275e44370e34303476fa5294c114736609b810c85982bc783df6" prot="public">
+          <name>CDC_REQUEST_SET_ATM_DATA_FORMAT</name>
+          <initializer>= 0x50</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__ClassDriver__CDC__Common_1gga2a389fb44d9e4275e44370e34303476fa781c66d851fb55150c3931c0bcf1c260" prot="public">
+          <name>CDC_REQUEST_GET_ATM_DEVICE_STATISTICS</name>
+          <initializer>= 0x51</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__ClassDriver__CDC__Common_1gga2a389fb44d9e4275e44370e34303476fa33c74ed5c119b9a31520399cd4686fd1" prot="public">
+          <name>CDC_REQUEST_SET_ATM_DEFAULT_VC</name>
+          <initializer>= 0x52</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__ClassDriver__CDC__Common_1gga2a389fb44d9e4275e44370e34303476fa7254186af10af00b4fb2f31b9d1c68a5" prot="public">
+          <name>CDC_REQUEST_GET_ATM_VC_STATISTICS</name>
+          <initializer>= 0x53</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__ClassDriver__CDC__Common_1gga2a389fb44d9e4275e44370e34303476fa5a5fb5bb388bdca5c3820caa7ab9ed28" prot="public">
+          <name>CDC_REQUEST_MDLM_SEMANTIC_MODEL</name>
+          <initializer>= 0x60</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <briefdescription>
+<para>Communication Interface Management Element Request Codes. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/class/cdc/cdc.h" line="146" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/usb_subsys/class/cdc/cdc.h" bodystart="147" bodyend="191"/>
+      </memberdef>
+      <memberdef kind="enum" id="group__ClassDriver__CDC__Common_1gafe51e6ac2b0028e0d33de1cbb4739e6f" prot="public" static="no" strong="no">
+        <type></type>
+        <name>cdc_notification_request_t</name>
+        <enumvalue id="group__ClassDriver__CDC__Common_1ggafe51e6ac2b0028e0d33de1cbb4739e6faa146d594ca0988d95fd3bd88efdc8ec0" prot="public">
+          <name>NETWORK_CONNECTION</name>
+          <initializer>= 0x00</initializer>
+          <briefdescription>
+<para>This notification allows the device to notify the host about network connection status. </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__ClassDriver__CDC__Common_1ggafe51e6ac2b0028e0d33de1cbb4739e6fa4fa6052a18b9742a8c5a321434a11fab" prot="public">
+          <name>RESPONSE_AVAILABLE</name>
+          <initializer>= 0x01</initializer>
+          <briefdescription>
+<para>This notification allows the device to notify the hostthat a response is available. This response can be retrieved with a subsequent <ref refid="group__ClassDriver__CDC__Common_1gga2a389fb44d9e4275e44370e34303476faad12f262ac806e26502830bdde26be4d" kindref="member">CDC_REQUEST_GET_ENCAPSULATED_RESPONSE</ref> request. </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__ClassDriver__CDC__Common_1ggafe51e6ac2b0028e0d33de1cbb4739e6fafe4ed25efa0f560ebbf39c3357a77844" prot="public">
+          <name>AUX_JACK_HOOK_STATE</name>
+          <initializer>= 0x08</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__ClassDriver__CDC__Common_1ggafe51e6ac2b0028e0d33de1cbb4739e6faa656b09593945174eccd36c41a7ac647" prot="public">
+          <name>RING_DETECT</name>
+          <initializer>= 0x09</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__ClassDriver__CDC__Common_1ggafe51e6ac2b0028e0d33de1cbb4739e6fa6c3a1b1df6a17c7a48fbff9b32c2cbc0" prot="public">
+          <name>SERIAL_STATE</name>
+          <initializer>= 0x20</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__ClassDriver__CDC__Common_1ggafe51e6ac2b0028e0d33de1cbb4739e6fa3c1e8630d77b0ad9a633da8f2617d14a" prot="public">
+          <name>CALL_STATE_CHANGE</name>
+          <initializer>= 0x28</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__ClassDriver__CDC__Common_1ggafe51e6ac2b0028e0d33de1cbb4739e6faa003e0c594b69642e2b3e4af9a5a938e" prot="public">
+          <name>LINE_STATE_CHANGE</name>
+          <initializer>= 0x29</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__ClassDriver__CDC__Common_1ggafe51e6ac2b0028e0d33de1cbb4739e6fa396f8875eac6a9948fd4e5ae378cd093" prot="public">
+          <name>CONNECTION_SPEED_CHANGE</name>
+          <initializer>= 0x2A</initializer>
+          <briefdescription>
+<para>This notification allows the device to inform the host-networking driver that a change in either the upstream or the downstream bit rate of the connection has occurred. </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__ClassDriver__CDC__Common_1ggafe51e6ac2b0028e0d33de1cbb4739e6fa90522e4b2f6bdd460a65a5cae516a0d3" prot="public">
+          <name>MDLM_SEMANTIC_MODEL_NOTIFICATION</name>
+          <initializer>= 0x40</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <briefdescription>
+<para>Communication Interface Management Element Notification Codes. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/class/cdc/cdc.h" line="198" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/usb_subsys/class/cdc/cdc.h" bodystart="199" bodyend="212"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="typedef">
+      <memberdef kind="typedef" id="group__ClassDriver__CDC__Common_1ga962bf7d2acd2c818cc5df8e35768de2d" prot="public" static="no">
+        <type>struct <ref refid="structTU__ATTR__PACKED" kindref="compound">TU_ATTR_PACKED</ref></type>
+        <definition>typedef struct TU_ATTR_PACKED cdc_desc_func_header_t</definition>
+        <argsstring></argsstring>
+        <name>cdc_desc_func_header_t</name>
+        <briefdescription>
+<para>Header Functional Descriptor (Communication Interface) </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/class/cdc/cdc.h" line="225" column="23"/>
+      </memberdef>
+      <memberdef kind="typedef" id="group__ClassDriver__CDC__Common_1ga2aab42e09a46860135203c84eab780e5" prot="public" static="no">
+        <type>struct <ref refid="structTU__ATTR__PACKED" kindref="compound">TU_ATTR_PACKED</ref></type>
+        <definition>typedef struct TU_ATTR_PACKED cdc_desc_func_union_t</definition>
+        <argsstring></argsstring>
+        <name>cdc_desc_func_union_t</name>
+        <briefdescription>
+<para>Union Functional Descriptor (Communication Interface) </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/class/cdc/cdc.h" line="235" column="22"/>
+      </memberdef>
+      <memberdef kind="typedef" id="group__ClassDriver__CDC__Common_1gada28612e6eed79ce8bb7eebae906c862" prot="public" static="no">
+        <type>struct <ref refid="structTU__ATTR__PACKED" kindref="compound">TU_ATTR_PACKED</ref></type>
+        <definition>typedef struct TU_ATTR_PACKED cdc_desc_func_country_selection_t</definition>
+        <argsstring></argsstring>
+        <name>cdc_desc_func_country_selection_t</name>
+        <briefdescription>
+<para>Country Selection Functional Descriptor (Communication Interface) </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/class/cdc/cdc.h" line="254" column="34"/>
+      </memberdef>
+      <memberdef kind="typedef" id="group__ClassDriver__CDC__Common_1ga9c2316cc9387902bc6829371681ecb7e" prot="public" static="no">
+        <type>struct <ref refid="structTU__ATTR__PACKED" kindref="compound">TU_ATTR_PACKED</ref></type>
+        <definition>typedef struct TU_ATTR_PACKED cdc_desc_func_call_management_t</definition>
+        <argsstring></argsstring>
+        <name>cdc_desc_func_call_management_t</name>
+        <briefdescription>
+<para>Call Management Functional Descriptor. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>This functional descriptor describes the processing of calls for the Communications Class interface. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/class/cdc/cdc.h" line="284" column="32"/>
+      </memberdef>
+      <memberdef kind="typedef" id="group__ClassDriver__CDC__Common_1ga3a7c83544ea027d21bbbd515a3b08e32" prot="public" static="no">
+        <type>struct <ref refid="structTU__ATTR__PACKED" kindref="compound">TU_ATTR_PACKED</ref></type>
+        <definition>typedef struct TU_ATTR_PACKED cdc_acm_capability_t</definition>
+        <argsstring></argsstring>
+        <name>cdc_acm_capability_t</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/class/cdc/cdc.h" line="294" column="21"/>
+      </memberdef>
+      <memberdef kind="typedef" id="group__ClassDriver__CDC__Common_1gaaf09d5c3ff646c800a6d4b7730f2247d" prot="public" static="no">
+        <type>struct <ref refid="structTU__ATTR__PACKED" kindref="compound">TU_ATTR_PACKED</ref></type>
+        <definition>typedef struct TU_ATTR_PACKED cdc_desc_func_acm_t</definition>
+        <argsstring></argsstring>
+        <name>cdc_desc_func_acm_t</name>
+        <briefdescription>
+<para>Abstract Control Management Functional Descriptor. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>This functional descriptor describes the commands supported by by the Communications Class interface with SubClass code of <ref refid="group__ClassDriver__CDC__Common_1gga48d58906ad33c9e53b2f7d6306ebced2a53661271012c020a3d2373044f0c319a" kindref="member">CDC_COMM_SUBCLASS_ABSTRACT_CONTROL_MODEL</ref> </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/class/cdc/cdc.h" line="306" column="20"/>
+      </memberdef>
+      <memberdef kind="typedef" id="group__ClassDriver__CDC__Common_1ga578759e6090c0c573a41e90073f8325c" prot="public" static="no">
+        <type>struct <ref refid="structTU__ATTR__PACKED" kindref="compound">TU_ATTR_PACKED</ref></type>
+        <definition>typedef struct TU_ATTR_PACKED cdc_desc_func_direct_line_management_t</definition>
+        <argsstring></argsstring>
+        <name>cdc_desc_func_direct_line_management_t</name>
+        <briefdescription>
+<para>Direct Line Management Functional Descriptor. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>This functional descriptor describes the commands supported by the Communications Class interface with SubClass code of <ref refid="group__ClassDriver__CDC__Common_1ggae6a80ac81974bf75a55eeda33f6abfbda15f54d1c916a9f44b50d06b181803545" kindref="member">CDC_FUNC_DESC_DIRECT_LINE_MANAGEMENT</ref> </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/class/cdc/cdc.h" line="321" column="39"/>
+      </memberdef>
+      <memberdef kind="typedef" id="group__ClassDriver__CDC__Common_1ga86b1dd34e55382ce7ccb324309b7b6d7" prot="public" static="no">
+        <type>struct <ref refid="structTU__ATTR__PACKED" kindref="compound">TU_ATTR_PACKED</ref></type>
+        <definition>typedef struct TU_ATTR_PACKED cdc_desc_func_telephone_ringer_t</definition>
+        <argsstring></argsstring>
+        <name>cdc_desc_func_telephone_ringer_t</name>
+        <briefdescription>
+<para>Telephone Ringer Functional Descriptor. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>The Telephone Ringer functional descriptor describes the ringer capabilities supported by the Communications Class interface, with the SubClass code of <ref refid="group__ClassDriver__CDC__Common_1gga48d58906ad33c9e53b2f7d6306ebced2a0bf27dc92f1bc15ee28997fb40881933" kindref="member">CDC_COMM_SUBCLASS_TELEPHONE_CONTROL_MODEL</ref> </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/class/cdc/cdc.h" line="333" column="33"/>
+      </memberdef>
+      <memberdef kind="typedef" id="group__ClassDriver__CDC__Common_1ga13e71c506886bbaa54ad59c0537df59b" prot="public" static="no">
+        <type>struct <ref refid="structTU__ATTR__PACKED" kindref="compound">TU_ATTR_PACKED</ref></type>
+        <definition>typedef struct TU_ATTR_PACKED cdc_desc_func_telephone_operational_modes_t</definition>
+        <argsstring></argsstring>
+        <name>cdc_desc_func_telephone_operational_modes_t</name>
+        <briefdescription>
+<para>Telephone Operational Modes Functional Descriptor. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>The Telephone Operational Modes functional descriptor describes the operational modes supported by the Communications Class interface, with the SubClass code of <ref refid="group__ClassDriver__CDC__Common_1gga48d58906ad33c9e53b2f7d6306ebced2a0bf27dc92f1bc15ee28997fb40881933" kindref="member">CDC_COMM_SUBCLASS_TELEPHONE_CONTROL_MODEL</ref> </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/class/cdc/cdc.h" line="349" column="44"/>
+      </memberdef>
+      <memberdef kind="typedef" id="group__ClassDriver__CDC__Common_1ga481dd61a34b5d619f6b1e0b3689ac5e1" prot="public" static="no">
+        <type>struct <ref refid="structTU__ATTR__PACKED" kindref="compound">TU_ATTR_PACKED</ref></type>
+        <definition>typedef struct TU_ATTR_PACKED cdc_desc_func_telephone_call_state_reporting_capabilities_t</definition>
+        <argsstring></argsstring>
+        <name>cdc_desc_func_telephone_call_state_reporting_capabilities_t</name>
+        <briefdescription>
+<para>Telephone Call and Line State Reporting Capabilities Descriptor. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>The Telephone Call and Line State Reporting Capabilities functional descriptor describes the abilities of a telephone device to report optional call and line states. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/class/cdc/cdc.h" line="368" column="60"/>
+      </memberdef>
+      <memberdef kind="typedef" id="group__ClassDriver__CDC__Common_1ga9f6723547172ced59af094d65044951d" prot="public" static="no">
+        <type>struct <ref refid="structTU__ATTR__PACKED" kindref="compound">TU_ATTR_PACKED</ref></type>
+        <definition>typedef struct TU_ATTR_PACKED cdc_line_coding_t</definition>
+        <argsstring></argsstring>
+        <name>cdc_line_coding_t</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/class/cdc/cdc.h" line="384" column="19"/>
+      </memberdef>
+      <memberdef kind="typedef" id="group__ClassDriver__CDC__Common_1gaa32df691e11f9918cc1070f4eb6c4d95" prot="public" static="no">
+        <type>struct <ref refid="structTU__ATTR__PACKED" kindref="compound">TU_ATTR_PACKED</ref></type>
+        <definition>typedef struct TU_ATTR_PACKED cdc_line_control_state_t</definition>
+        <argsstring></argsstring>
+        <name>cdc_line_control_state_t</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/class/cdc/cdc.h" line="393" column="26"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="func">
+      <memberdef kind="function" id="group__ClassDriver__CDC__Common_1ga1f1cbb9b6df240ce5645f04dfa09f1d9" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TU_VERIFY_STATIC</definition>
+        <argsstring>(sizeof(cdc_acm_capability_t)==1, &quot;mostly problem with compiler&quot;)</argsstring>
+        <name>TU_VERIFY_STATIC</name>
+        <param>
+          <type>sizeof(<ref refid="group__ClassDriver__CDC__Common_1ga3a7c83544ea027d21bbbd515a3b08e32" kindref="member">cdc_acm_capability_t</ref>)</type>
+          <defval>=1</defval>
+        </param>
+        <param>
+          <type>&quot;mostly problem with compiler&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/class/cdc/cdc.h" line="296" column="1" declfile="arcs-base/hal/chip/arcs/driver/usb_subsys/class/cdc/cdc.h" declline="296" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="group__ClassDriver__CDC__Common_1gade837ca5a3595c03ce64204ab78b8f28" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>uint8_t</type>
+        <definition>static uint8_t cdc_functional_desc_typeof</definition>
+        <argsstring>(uint8_t const *p_desc)</argsstring>
+        <name>cdc_functional_desc_typeof</name>
+        <param>
+          <type>uint8_t const *</type>
+          <declname>p_desc</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/class/cdc/cdc.h" line="370" column="23" bodyfile="arcs-base/hal/chip/arcs/driver/usb_subsys/class/cdc/cdc.h" bodystart="370" bodyend="373"/>
+      </memberdef>
+      <memberdef kind="function" id="group__ClassDriver__CDC__Common_1ga317a36afafa7b889be7fcb751653658f" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>TU_VERIFY_STATIC</definition>
+        <argsstring>(sizeof(cdc_line_coding_t)==7, &quot;size is not correct&quot;)</argsstring>
+        <name>TU_VERIFY_STATIC</name>
+        <param>
+          <type>sizeof(<ref refid="group__ClassDriver__CDC__Common_1ga9f6723547172ced59af094d65044951d" kindref="member">cdc_line_coding_t</ref>)</type>
+          <defval>=7</defval>
+        </param>
+        <param>
+          <type>&quot;size is not correct&quot;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/class/cdc/cdc.h" line="386" column="1" declfile="arcs-base/hal/chip/arcs/driver/usb_subsys/class/cdc/cdc.h" declline="386" declcolumn="1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="define">
+      <memberdef kind="define" id="group__ClassDriver__CDC__Common_1ga29ccf583ef04a55dc98840c05bb87c0e" prot="public" static="no">
+        <name>cdc_desc_func_union_n_t</name>
+        <param><defname>no_slave</defname></param>
+        <initializer> struct <ref refid="structTU__ATTR__PACKED" kindref="compound">TU_ATTR_PACKED</ref> { \
+  uint8_t bLength                         ;\
+  uint8_t bDescriptorType                 ;\
+  uint8_t bDescriptorSubType              ;\
+  uint8_t bControlInterface               ;\
+  uint8_t bSubordinateInterface[no_slave] ;\
+}</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/class/cdc/cdc.h" line="237" column="9" bodyfile="arcs-base/hal/chip/arcs/driver/usb_subsys/class/cdc/cdc.h" bodystart="237" bodyend="244"/>
+      </memberdef>
+      <memberdef kind="define" id="group__ClassDriver__CDC__Common_1ga3475dfc03c699cb4bcc7726429226130" prot="public" static="no">
+        <name>cdc_desc_func_country_selection_n_t</name>
+        <param><defname>no_country</defname></param>
+        <initializer>  struct <ref refid="structTU__ATTR__PACKED" kindref="compound">TU_ATTR_PACKED</ref> {\
+  uint8_t bLength                   ;\
+  uint8_t bDescriptorType           ;\
+  uint8_t bDescriptorSubType        ;\
+  uint8_t iCountryCodeRelDate       ;\
+  uint16_t wCountryCode[no_country] ;\
+}</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/class/cdc/cdc.h" line="256" column="9" bodyfile="arcs-base/hal/chip/arcs/driver/usb_subsys/class/cdc/cdc.h" bodystart="256" bodyend="263"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+  </compounddef>
+</doxygen>

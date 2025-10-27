@@ -1,0 +1,5 @@
+var structSDIOD__REG__SMID__RD__FN2__TXFRCNT__BITS =
+[
+    [ "FUNCTION2_READ_COUNT", "structSDIOD__REG__SMID__RD__FN2__TXFRCNT__BITS.html#a9e01d0c12cd5c2df1bea7182e5069200", null ],
+    [ "RESV_16_31", "structSDIOD__REG__SMID__RD__FN2__TXFRCNT__BITS.html#a5b095239ded758b5341a9c1427d3ff3f", null ]
+];

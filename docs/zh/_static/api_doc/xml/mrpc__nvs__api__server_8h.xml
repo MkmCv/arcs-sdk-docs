@@ -1,0 +1,118 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="mrpc__nvs__api__server_8h" kind="file" language="C++">
+    <compoundname>mrpc_nvs_api_server.h</compoundname>
+    <includes refid="mrpc__server_8h" local="yes">mrpc_server.h</includes>
+    <incdepgraph>
+      <node id="4">
+        <label>mrpc.h</label>
+        <link refid="mrpc_8h"/>
+      </node>
+      <node id="1">
+        <label>arcs-base/hal/chip/arcs/include/ipc/mrpc_nvs_api_server.h</label>
+        <link refid="mrpc__nvs__api__server_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>mrpc_server.h</label>
+        <link refid="mrpc__server_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+      </node>
+      <node id="3">
+        <label>ls_err.h</label>
+      </node>
+    </incdepgraph>
+    <sectiondef kind="enum">
+      <memberdef kind="enum" id="mrpc__nvs__api__server_8h_1a5fcd302ebabbb835ca71e1eb418d4084" prot="public" static="no" strong="no">
+        <type></type>
+        <name>ipc_msg_id_nvs_t</name>
+        <enumvalue id="mrpc__nvs__api__server_8h_1a5fcd302ebabbb835ca71e1eb418d4084a48796cfb2e3560f4db7d01170af6a0fc" prot="public">
+          <name>MRPC_MSG_ID_NVS_START</name>
+          <initializer>= MRPC_SERVICE_TYPE_NVS &lt;&lt; 24</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="mrpc__nvs__api__server_8h_1a5fcd302ebabbb835ca71e1eb418d4084ac31e8cba3f3b97e7551315ff74752c04" prot="public">
+          <name>MRPC_MSG_ID_IPC_NVDS_GET</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="mrpc__nvs__api__server_8h_1a5fcd302ebabbb835ca71e1eb418d4084aaf46e4ffeac9ff9206941da61ec923dc" prot="public">
+          <name>MRPC_MSG_ID_IPC_NVDS_PUT</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="mrpc__nvs__api__server_8h_1a5fcd302ebabbb835ca71e1eb418d4084ad9f7b18f0d7232414e8292fff1f41905" prot="public">
+          <name>MRPC_MSG_ID_IPC_NVDS_DEL</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="mrpc__nvs__api__server_8h_1a5fcd302ebabbb835ca71e1eb418d4084ab91e532a1cabe15796013441feee286a" prot="public">
+          <name>MRPC_MSG_ID_NVS_MAX</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/ipc/mrpc_nvs_api_server.h" line="6" column="1" bodyfile="arcs-base/hal/chip/arcs/include/ipc/mrpc_nvs_api_server.h" bodystart="7" bodyend="13"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="var">
+      <memberdef kind="variable" id="mrpc__nvs__api__server_8h_1a29f1e62e90303cc5c13efc01756f2641" prot="public" static="no" extern="yes" mutable="no">
+        <type><ref refid="mrpc__server_8h_1ac7f6e892b9a3eeba9c992700be661025" kindref="member">mrpc_msg_handler_t</ref></type>
+        <definition>mrpc_msg_handler_t mrpc_msg_nvs_handlers[MRPC_MSG_ID_NVS_MAX - MRPC_MSG_ID_NVS_START]</definition>
+        <argsstring>[MRPC_MSG_ID_NVS_MAX - MRPC_MSG_ID_NVS_START]</argsstring>
+        <name>mrpc_msg_nvs_handlers</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/ipc/mrpc_nvs_api_server.h" line="15" column="27" declfile="arcs-base/hal/chip/arcs/include/ipc/mrpc_nvs_api_server.h" declline="15" declcolumn="27"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="preprocessor">#ifndef<sp/>__MRPC_NVS_API_SERVER_H__</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="2"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>__MRPC_NVS_API_SERVER_H__</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="3"><highlight class="normal"></highlight></codeline>
+<codeline lineno="4"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="mrpc__server_8h" kindref="compound">mrpc_server.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="5"><highlight class="normal"></highlight></codeline>
+<codeline lineno="6" refid="mrpc__nvs__api__server_8h_1a5fcd302ebabbb835ca71e1eb418d4084" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">enum</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="7"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="8" refid="mrpc__nvs__api__server_8h_1a5fcd302ebabbb835ca71e1eb418d4084a48796cfb2e3560f4db7d01170af6a0fc" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="mrpc__nvs__api__server_8h_1a5fcd302ebabbb835ca71e1eb418d4084a48796cfb2e3560f4db7d01170af6a0fc" kindref="member">MRPC_MSG_ID_NVS_START</ref><sp/>=<sp/><ref refid="mrpc_8h_1a83e8bc15645f9d99ab91a152bb3dc8ceabeb602a64335b4b3cd4ff94d64c3b911" kindref="member">MRPC_SERVICE_TYPE_NVS</ref><sp/>&lt;&lt;<sp/>24,</highlight></codeline>
+<codeline lineno="9" refid="mrpc__nvs__api__server_8h_1a5fcd302ebabbb835ca71e1eb418d4084ac31e8cba3f3b97e7551315ff74752c04" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="mrpc__nvs__api__server_8h_1a5fcd302ebabbb835ca71e1eb418d4084ac31e8cba3f3b97e7551315ff74752c04" kindref="member">MRPC_MSG_ID_IPC_NVDS_GET</ref>,</highlight></codeline>
+<codeline lineno="10" refid="mrpc__nvs__api__server_8h_1a5fcd302ebabbb835ca71e1eb418d4084aaf46e4ffeac9ff9206941da61ec923dc" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="mrpc__nvs__api__server_8h_1a5fcd302ebabbb835ca71e1eb418d4084aaf46e4ffeac9ff9206941da61ec923dc" kindref="member">MRPC_MSG_ID_IPC_NVDS_PUT</ref>,</highlight></codeline>
+<codeline lineno="11" refid="mrpc__nvs__api__server_8h_1a5fcd302ebabbb835ca71e1eb418d4084ad9f7b18f0d7232414e8292fff1f41905" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="mrpc__nvs__api__server_8h_1a5fcd302ebabbb835ca71e1eb418d4084ad9f7b18f0d7232414e8292fff1f41905" kindref="member">MRPC_MSG_ID_IPC_NVDS_DEL</ref>,</highlight></codeline>
+<codeline lineno="12"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="mrpc__nvs__api__server_8h_1a5fcd302ebabbb835ca71e1eb418d4084ab91e532a1cabe15796013441feee286a" kindref="member">MRPC_MSG_ID_NVS_MAX</ref></highlight></codeline>
+<codeline lineno="13" refid="mrpc__nvs__api__server_8h_1a5fcd302ebabbb835ca71e1eb418d4084ab91e532a1cabe15796013441feee286a" refkind="member"><highlight class="normal">}<sp/><ref refid="mrpc__nvs__api__server_8h_1a5fcd302ebabbb835ca71e1eb418d4084" kindref="member">ipc_msg_id_nvs_t</ref>;</highlight></codeline>
+<codeline lineno="14"><highlight class="normal"></highlight></codeline>
+<codeline lineno="15"><highlight class="normal"></highlight><highlight class="keyword">extern</highlight><highlight class="normal"><sp/><ref refid="mrpc__server_8h_1ac7f6e892b9a3eeba9c992700be661025" kindref="member">mrpc_msg_handler_t</ref><sp/><ref refid="mrpc__nvs__api__server_8h_1a29f1e62e90303cc5c13efc01756f2641" kindref="member">mrpc_msg_nvs_handlers</ref>[<ref refid="mrpc__nvs__api__server_8h_1a5fcd302ebabbb835ca71e1eb418d4084ab91e532a1cabe15796013441feee286a" kindref="member">MRPC_MSG_ID_NVS_MAX</ref><sp/>-<sp/><ref refid="mrpc__nvs__api__server_8h_1a5fcd302ebabbb835ca71e1eb418d4084a48796cfb2e3560f4db7d01170af6a0fc" kindref="member">MRPC_MSG_ID_NVS_START</ref>];</highlight></codeline>
+<codeline lineno="16"><highlight class="normal"></highlight></codeline>
+<codeline lineno="17"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight></codeline>
+    </programlisting>
+    <location file="arcs-base/hal/chip/arcs/include/ipc/mrpc_nvs_api_server.h"/>
+  </compounddef>
+</doxygen>

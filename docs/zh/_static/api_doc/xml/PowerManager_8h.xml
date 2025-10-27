@@ -1,0 +1,948 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="PowerManager_8h" kind="file" language="C++">
+    <compoundname>PowerManager.h</compoundname>
+    <includes refid="Driver__Common_8h" local="yes">Driver_Common.h</includes>
+    <includes refid="arcs__ap_8h" local="yes">arcs_ap.h</includes>
+    <includedby refid="aon__timer_8c" local="yes">arcs-base/hal/chip/arcs/driver/aon_timer/aon_timer.c</includedby>
+    <includedby refid="gpadc_8c" local="yes">arcs-base/hal/chip/arcs/driver/gpadc/gpadc.c</includedby>
+    <includedby refid="gpt_8c" local="yes">arcs-base/hal/chip/arcs/driver/gpt/gpt.c</includedby>
+    <includedby refid="i2c_8c" local="yes">arcs-base/hal/chip/arcs/driver/i2c/i2c.c</includedby>
+    <includedby refid="ir_8c" local="yes">arcs-base/hal/chip/arcs/driver/ir/ir.c</includedby>
+    <includedby refid="PowerManager_8c" local="yes">arcs-base/hal/chip/arcs/driver/pmu/PowerManager.c</includedby>
+    <includedby refid="uart_8c" local="yes">arcs-base/hal/chip/arcs/driver/uart/uart.c</includedby>
+    <includedby refid="Driver__PMU_8h" local="yes">arcs-base/hal/chip/arcs/include/Driver_PMU.h</includedby>
+    <incdepgraph>
+      <node id="2">
+        <label>Driver_Common.h</label>
+        <link refid="Driver__Common_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+      </node>
+      <node id="1">
+        <label>arcs-base/hal/chip/arcs/include/PowerManager.h</label>
+        <link refid="PowerManager_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+      </node>
+      <node id="6">
+        <label>arcs_ap.h</label>
+        <link refid="arcs__ap_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+        <childnode refid="9" relation="include">
+        </childnode>
+        <childnode refid="10" relation="include">
+        </childnode>
+        <childnode refid="11" relation="include">
+        </childnode>
+        <childnode refid="12" relation="include">
+        </childnode>
+        <childnode refid="13" relation="include">
+        </childnode>
+        <childnode refid="14" relation="include">
+        </childnode>
+        <childnode refid="15" relation="include">
+        </childnode>
+        <childnode refid="16" relation="include">
+        </childnode>
+        <childnode refid="17" relation="include">
+        </childnode>
+        <childnode refid="18" relation="include">
+        </childnode>
+        <childnode refid="19" relation="include">
+        </childnode>
+        <childnode refid="20" relation="include">
+        </childnode>
+        <childnode refid="21" relation="include">
+        </childnode>
+        <childnode refid="22" relation="include">
+        </childnode>
+        <childnode refid="23" relation="include">
+        </childnode>
+        <childnode refid="24" relation="include">
+        </childnode>
+        <childnode refid="25" relation="include">
+        </childnode>
+        <childnode refid="26" relation="include">
+        </childnode>
+        <childnode refid="27" relation="include">
+        </childnode>
+        <childnode refid="28" relation="include">
+        </childnode>
+        <childnode refid="29" relation="include">
+        </childnode>
+        <childnode refid="30" relation="include">
+        </childnode>
+        <childnode refid="31" relation="include">
+        </childnode>
+        <childnode refid="32" relation="include">
+        </childnode>
+        <childnode refid="33" relation="include">
+        </childnode>
+        <childnode refid="34" relation="include">
+        </childnode>
+        <childnode refid="35" relation="include">
+        </childnode>
+        <childnode refid="36" relation="include">
+        </childnode>
+        <childnode refid="37" relation="include">
+        </childnode>
+        <childnode refid="38" relation="include">
+        </childnode>
+        <childnode refid="39" relation="include">
+        </childnode>
+        <childnode refid="40" relation="include">
+        </childnode>
+        <childnode refid="41" relation="include">
+        </childnode>
+        <childnode refid="42" relation="include">
+        </childnode>
+        <childnode refid="43" relation="include">
+        </childnode>
+        <childnode refid="44" relation="include">
+        </childnode>
+        <childnode refid="45" relation="include">
+        </childnode>
+        <childnode refid="46" relation="include">
+        </childnode>
+        <childnode refid="47" relation="include">
+        </childnode>
+        <childnode refid="48" relation="include">
+        </childnode>
+        <childnode refid="49" relation="include">
+        </childnode>
+        <childnode refid="50" relation="include">
+        </childnode>
+        <childnode refid="51" relation="include">
+        </childnode>
+        <childnode refid="52" relation="include">
+        </childnode>
+        <childnode refid="53" relation="include">
+        </childnode>
+        <childnode refid="54" relation="include">
+        </childnode>
+        <childnode refid="55" relation="include">
+        </childnode>
+        <childnode refid="56" relation="include">
+        </childnode>
+        <childnode refid="57" relation="include">
+        </childnode>
+      </node>
+      <node id="7">
+        <label>arcs_ap_base.h</label>
+        <link refid="arcs__ap__base_8h"/>
+      </node>
+      <node id="8">
+        <label>aon_ctrl_reg.h</label>
+        <link refid="aon__ctrl__reg_8h"/>
+        <childnode refid="4" relation="include">
+        </childnode>
+      </node>
+      <node id="9">
+        <label>aon_iomux_reg.h</label>
+        <link refid="aon__iomux__reg_8h"/>
+        <childnode refid="4" relation="include">
+        </childnode>
+      </node>
+      <node id="19">
+        <label>aon_timer_reg.h</label>
+        <link refid="aon__timer__reg_8h"/>
+        <childnode refid="4" relation="include">
+        </childnode>
+      </node>
+      <node id="44">
+        <label>aon_wdt_reg.h</label>
+        <link refid="aon__wdt__reg_8h"/>
+        <childnode refid="4" relation="include">
+        </childnode>
+      </node>
+      <node id="18">
+        <label>ap_cfg_reg.h</label>
+        <link refid="ap__cfg__reg_8h"/>
+        <childnode refid="4" relation="include">
+        </childnode>
+      </node>
+      <node id="35">
+        <label>apc_reg.h</label>
+        <link refid="apc__reg_8h"/>
+        <childnode refid="4" relation="include">
+        </childnode>
+      </node>
+      <node id="36">
+        <label>audio_codec_reg.h</label>
+        <link refid="audio__codec__reg_8h"/>
+        <childnode refid="4" relation="include">
+        </childnode>
+      </node>
+      <node id="39">
+        <label>bt_ctrl_top_reg.h</label>
+        <link refid="bt__ctrl__top__reg_8h"/>
+        <childnode refid="4" relation="include">
+        </childnode>
+      </node>
+      <node id="38">
+        <label>bt_modem_reg.h</label>
+        <link refid="bt__modem__reg_8h"/>
+        <childnode refid="4" relation="include">
+        </childnode>
+      </node>
+      <node id="51">
+        <label>calendar_reg.h</label>
+        <link refid="calendar__reg_8h"/>
+        <childnode refid="4" relation="include">
+        </childnode>
+      </node>
+      <node id="12">
+        <label>cmn_buscfg_reg.h</label>
+        <link refid="cmn__buscfg__reg_8h"/>
+        <childnode refid="4" relation="include">
+        </childnode>
+      </node>
+      <node id="47">
+        <label>cmn_mailbox_reg.h</label>
+        <link refid="cmn__mailbox__reg_8h"/>
+        <childnode refid="4" relation="include">
+        </childnode>
+      </node>
+      <node id="11">
+        <label>cmn_syscfg_reg.h</label>
+        <link refid="cmn__syscfg__reg_8h"/>
+        <childnode refid="4" relation="include">
+        </childnode>
+      </node>
+      <node id="10">
+        <label>core_iomux_reg.h</label>
+        <link refid="core__iomux__reg_8h"/>
+        <childnode refid="4" relation="include">
+        </childnode>
+      </node>
+      <node id="40">
+        <label>crypto_aes_reg.h</label>
+        <link refid="crypto__aes__reg_8h"/>
+        <childnode refid="4" relation="include">
+        </childnode>
+      </node>
+      <node id="41">
+        <label>crypto_ecc_reg.h</label>
+        <link refid="crypto__ecc__reg_8h"/>
+        <childnode refid="4" relation="include">
+        </childnode>
+      </node>
+      <node id="42">
+        <label>crypto_hsu_reg.h</label>
+        <link refid="crypto__hsu__reg_8h"/>
+        <childnode refid="4" relation="include">
+        </childnode>
+      </node>
+      <node id="13">
+        <label>dual_timer_reg.h</label>
+        <link refid="dual__timer__reg_8h"/>
+        <childnode refid="4" relation="include">
+        </childnode>
+      </node>
+      <node id="45">
+        <label>efuse_ctrl_reg.h</label>
+        <link refid="efuse__ctrl__reg_8h"/>
+        <childnode refid="4" relation="include">
+        </childnode>
+      </node>
+      <node id="37">
+        <label>flashc_reg.h</label>
+        <link refid="flashc__reg_8h"/>
+        <childnode refid="4" relation="include">
+        </childnode>
+      </node>
+      <node id="46">
+        <label>gp_dmac_reg.h</label>
+        <link refid="gp__dmac__reg_8h"/>
+        <childnode refid="4" relation="include">
+        </childnode>
+      </node>
+      <node id="25">
+        <label>gpadc_reg.h</label>
+        <link refid="gpadc__reg_8h"/>
+        <childnode refid="4" relation="include">
+        </childnode>
+      </node>
+      <node id="14">
+        <label>gpio_reg.h</label>
+        <link refid="gpio__reg_8h"/>
+        <childnode refid="4" relation="include">
+        </childnode>
+      </node>
+      <node id="23">
+        <label>gpt_reg.h</label>
+        <link refid="gpt__reg_8h"/>
+      </node>
+      <node id="26">
+        <label>i2c_reg.h</label>
+        <link refid="i2c__reg_8h"/>
+        <childnode refid="4" relation="include">
+        </childnode>
+      </node>
+      <node id="33">
+        <label>image_d2blender_reg.h</label>
+        <link refid="image__d2blender__reg_8h"/>
+        <childnode refid="4" relation="include">
+        </childnode>
+      </node>
+      <node id="31">
+        <label>image_vic_reg.h</label>
+        <link refid="image__vic__reg_8h"/>
+        <childnode refid="4" relation="include">
+        </childnode>
+      </node>
+      <node id="27">
+        <label>ir_reg.h</label>
+        <link refid="ir__reg_8h"/>
+        <childnode refid="4" relation="include">
+        </childnode>
+      </node>
+      <node id="32">
+        <label>jpeg_reg.h</label>
+        <link refid="jpeg__reg_8h"/>
+        <childnode refid="4" relation="include">
+        </childnode>
+      </node>
+      <node id="43">
+        <label>keysense_reg.h</label>
+        <link refid="keysense__reg_8h"/>
+        <childnode refid="4" relation="include">
+        </childnode>
+      </node>
+      <node id="48">
+        <label>new_dfe_reg.h</label>
+        <link refid="new__dfe__reg_8h"/>
+        <childnode refid="4" relation="include">
+        </childnode>
+      </node>
+      <node id="15">
+        <label>psram_mc_reg.h</label>
+        <link refid="psram__mc__reg_8h"/>
+        <childnode refid="4" relation="include">
+        </childnode>
+      </node>
+      <node id="29">
+        <label>qspi_lcd_reg.h</label>
+        <link refid="qspi__lcd__reg_8h"/>
+        <childnode refid="4" relation="include">
+        </childnode>
+      </node>
+      <node id="30">
+        <label>qspi_sensor_in_reg.h</label>
+        <link refid="qspi__sensor__in__reg_8h"/>
+        <childnode refid="4" relation="include">
+        </childnode>
+      </node>
+      <node id="16">
+        <label>rfif_reg.h</label>
+        <link refid="rfif__reg_8h"/>
+        <childnode refid="4" relation="include">
+        </childnode>
+      </node>
+      <node id="34">
+        <label>rgb_interface_reg.h</label>
+        <link refid="rgb__interface__reg_8h"/>
+        <childnode refid="4" relation="include">
+        </childnode>
+      </node>
+      <node id="22">
+        <label>sdiod_reg.h</label>
+        <link refid="sdiod__reg_8h"/>
+        <childnode refid="4" relation="include">
+        </childnode>
+      </node>
+      <node id="21">
+        <label>sdioh_reg.h</label>
+        <link refid="sdioh__reg_8h"/>
+        <childnode refid="4" relation="include">
+        </childnode>
+      </node>
+      <node id="28">
+        <label>spi_reg.h</label>
+        <link refid="spi__reg_8h"/>
+        <childnode refid="4" relation="include">
+        </childnode>
+      </node>
+      <node id="24">
+        <label>trng_reg.h</label>
+        <link refid="trng__reg_8h"/>
+        <childnode refid="4" relation="include">
+        </childnode>
+      </node>
+      <node id="17">
+        <label>uart_reg.h</label>
+        <link refid="uart__reg_8h"/>
+        <childnode refid="4" relation="include">
+        </childnode>
+      </node>
+      <node id="20">
+        <label>usb_reg.h</label>
+        <link refid="usb__reg_8h"/>
+      </node>
+      <node id="50">
+        <label>wdt_reg.h</label>
+        <link refid="wdt__reg_8h"/>
+        <childnode refid="4" relation="include">
+        </childnode>
+      </node>
+      <node id="52">
+        <label>wifi_crm_reg.h</label>
+        <link refid="wifi__crm__reg_8h"/>
+        <childnode refid="4" relation="include">
+        </childnode>
+      </node>
+      <node id="49">
+        <label>wifi_ctrl_reg.h</label>
+        <link refid="wifi__ctrl__reg_8h"/>
+        <childnode refid="4" relation="include">
+        </childnode>
+      </node>
+      <node id="55">
+        <label>wifi_la_reg.h</label>
+        <link refid="wifi__la__reg_8h"/>
+        <childnode refid="4" relation="include">
+        </childnode>
+      </node>
+      <node id="54">
+        <label>wifi_mac_pl_reg.h</label>
+        <link refid="wifi__mac__pl__reg_8h"/>
+        <childnode refid="4" relation="include">
+        </childnode>
+      </node>
+      <node id="53">
+        <label>wifi_mac_reg.h</label>
+        <link refid="wifi__mac__reg_8h"/>
+        <childnode refid="4" relation="include">
+        </childnode>
+      </node>
+      <node id="56">
+        <label>nmsis_core.h</label>
+      </node>
+      <node id="5">
+        <label>stdbool.h</label>
+      </node>
+      <node id="3">
+        <label>stddef.h</label>
+      </node>
+      <node id="4">
+        <label>stdint.h</label>
+      </node>
+      <node id="57">
+        <label>system_RISCVN300.h</label>
+      </node>
+    </incdepgraph>
+    <invincdepgraph>
+      <node id="2">
+        <label>arcs-base/hal/chip/arcs/driver/aon_timer/aon_timer.c</label>
+        <link refid="aon__timer_8c"/>
+      </node>
+      <node id="3">
+        <label>arcs-base/hal/chip/arcs/driver/gpadc/gpadc.c</label>
+        <link refid="gpadc_8c"/>
+      </node>
+      <node id="4">
+        <label>arcs-base/hal/chip/arcs/driver/gpt/gpt.c</label>
+        <link refid="gpt_8c"/>
+      </node>
+      <node id="5">
+        <label>arcs-base/hal/chip/arcs/driver/i2c/i2c.c</label>
+        <link refid="i2c_8c"/>
+      </node>
+      <node id="6">
+        <label>arcs-base/hal/chip/arcs/driver/ir/ir.c</label>
+        <link refid="ir_8c"/>
+      </node>
+      <node id="7">
+        <label>arcs-base/hal/chip/arcs/driver/pmu/PowerManager.c</label>
+        <link refid="PowerManager_8c"/>
+      </node>
+      <node id="8">
+        <label>arcs-base/hal/chip/arcs/driver/uart/uart.c</label>
+        <link refid="uart_8c"/>
+      </node>
+      <node id="9">
+        <label>arcs-base/hal/chip/arcs/include/Driver_PMU.h</label>
+        <link refid="Driver__PMU_8h"/>
+      </node>
+      <node id="1">
+        <label>arcs-base/hal/chip/arcs/include/PowerManager.h</label>
+        <link refid="PowerManager_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+        <childnode refid="9" relation="include">
+        </childnode>
+      </node>
+    </invincdepgraph>
+    <sectiondef kind="define">
+      <member refid="group__PMU__Exported__Constants_1ga026e94c40b2efb650f1daeefe2328244" kind="define"><name>CSK_PMU_API_VERSION</name></member>
+      <member refid="group__PMU__Exported__Constants_1ga7e9dd714904b0c3b01c51f7e7945213a" kind="define"><name>CSK_PMU_DRV_VERSION</name></member>
+      <member refid="group__PMU__HOLD__mode__entry_1ga2ac9b529d5702de13a195a26e0f30f29" kind="define"><name>PMU_HOLDENTRY_WFI</name></member>
+      <member refid="group__PMU__HOLD__mode__entry_1gafa25d3123c16cf4ca0f029410288c414" kind="define"><name>PMU_HOLDENTRY_WFE</name></member>
+      <member refid="group__PMU__LIGHTSLEEP__mode__entry_1ga81c083069dcb1dae1573b0f7cd89f406" kind="define"><name>PMU_LIGHTSLEEPENTRY_WFI</name></member>
+      <member refid="group__PMU__LIGHTSLEEP__mode__entry_1ga4320c372eeac37b45f188de2a5f2e9bf" kind="define"><name>PMU_LIGHTSLEEPENTRY_WFE</name></member>
+      <member refid="group__PMU__DEEPSLEEP__mode__entry_1gaf4b6ff1bc8b91fbc1e01e25d7b2aebcb" kind="define"><name>PMU_DEEPSLEEPENTRY_WFI</name></member>
+      <member refid="group__PMU__DEEPSLEEP__mode__entry_1ga835baafe80acf2e1a2b3c19189d0e95d" kind="define"><name>PMU_DEEPSLEEPENTRY_WFE</name></member>
+    </sectiondef>
+    <sectiondef kind="typedef">
+      <member refid="group__PMU__Exported__Types_1gaeee451ca90165747e148b2a1f4d9d14a" kind="typedef"><name>pmu_sleepmode_t</name></member>
+      <member refid="group__PMU__Exported__Types_1ga0a8ed8ce0bf410292df498da6b185d40" kind="typedef"><name>pmu_wakeupsrc_t</name></member>
+      <member refid="group__PMU__Exported__Types_1ga5665c2536f14da13a4e945f959b85d87" kind="typedef"><name>pmu_rambank_t</name></member>
+      <member refid="group__PMU__Exported__Types_1ga87d9a2c0a91297ea0f16f9b214f13267" kind="typedef"><name>pmu_rstsrc_t</name></member>
+      <member refid="group__PMU__Exported__Types_1gab425a6aace56f2164ab4a9ce53370e8c" kind="typedef"><name>pmu_gpio_src_t</name></member>
+      <member refid="group__PMU__Exported__Types_1ga97076ff36a2b40c15226257c51c9c27e" kind="typedef"><name>pmu_sleep_trigger_t</name></member>
+    </sectiondef>
+    <sectiondef kind="func">
+      <member refid="group__PMU__Exported__Functions__Group2_1ga0dc2c3792ec4ca06399a183a21f72d38" kind="function"><name>HAL_PMU_GetSysResetCause</name></member>
+      <member refid="group__PMU__Exported__Functions__Group2_1ga8ff64d5ce555e1f1b25de5927604d30b" kind="function"><name>HAL_PMU_GetWakeUpCause</name></member>
+      <member refid="group__PMU__Exported__Functions__Group2_1gab7955a7c88f5dd3ec88c24d00efd48c2" kind="function"><name>HAL_PMU_ClearSysResetCause</name></member>
+      <member refid="group__PMU__Exported__Functions__Group2_1ga132e872362becbc470efb2281320717f" kind="function"><name>HAL_PMU_ClearWakeUpCause</name></member>
+      <member refid="group__PMU__Exported__Functions__Group2_1gaa98988cce1909bba7446c9dce6c80661" kind="function"><name>HAL_PMU_EnableWakeUpSrc</name></member>
+      <member refid="group__PMU__Exported__Functions__Group2_1ga6ad6e8097cebce4c207d9da193751b30" kind="function"><name>HAL_PMU_DisableWakeUpSrc</name></member>
+      <member refid="group__PMU__Exported__Functions__Group2_1gae8ecc05e353f37db01ebf9afd9662b19" kind="function"><name>HAL_PMU_EnableRamRetention</name></member>
+      <member refid="group__PMU__Exported__Functions__Group2_1ga36f28af1f059949d117cc1bb20569029" kind="function"><name>HAL_PMU_DisableRamRetention</name></member>
+      <member refid="group__PMU__Exported__Functions__Group2_1ga545016b0a029d888fe7e9b8d9a4e7b1b" kind="function"><name>HAL_PMU_EnableWakeUpSrcIrq</name></member>
+      <member refid="group__PMU__Exported__Functions__Group2_1ga13f9bb252aa7422d4bafa0d6cc23f64a" kind="function"><name>HAL_PMU_DisableWakeUpSrcIrq</name></member>
+      <member refid="group__PMU__Exported__Functions__Group2_1ga3967d5ec6a30f02409e3ee416af41199" kind="function"><name>HAL_PMU_GPIOPolaritySelect</name></member>
+      <member refid="group__PMU__Exported__Functions__Group2_1ga64208c333794ef4cda15cc7fafeda145" kind="function"><name>HAL_PMU_EnterHoldMode</name></member>
+      <member refid="group__PMU__Exported__Functions__Group2_1ga716d1ca65ee05ca313173258f2a3e314" kind="function"><name>HAL_PMU_PreConfigSleepTrigger</name></member>
+      <member refid="group__PMU__Exported__Functions__Group2_1ga19eb87122be0a80a737ebdec77b20012" kind="function"><name>HAL_PMU_ConfigDeepSleepMode</name></member>
+      <member refid="group__PMU__Exported__Functions__Group2_1gac14a20c101b1d3cf5c3d7bbb2cf90f29" kind="function"><name>HAL_PMU_EnterDeepSleepMode</name></member>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="normal"></highlight></codeline>
+<codeline lineno="21"><highlight class="normal"></highlight><highlight class="comment">/*<sp/>Define<sp/>to<sp/>prevent<sp/>recursive<sp/>inclusion<sp/>-------------------------------------*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="22"><highlight class="normal"></highlight><highlight class="preprocessor">#ifndef<sp/>__CSK_DRIVER_PMU_H</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="23"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>__CSK_DRIVER_PMU_H</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="24"><highlight class="normal"></highlight></codeline>
+<codeline lineno="25"><highlight class="normal"></highlight></codeline>
+<codeline lineno="26"><highlight class="normal"></highlight><highlight class="preprocessor">#ifdef<sp/>__cplusplus</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="27"><highlight class="normal"><sp/></highlight><highlight class="keyword">extern</highlight><highlight class="normal"><sp/></highlight><highlight class="stringliteral">&quot;C&quot;</highlight><highlight class="normal"><sp/>{</highlight></codeline>
+<codeline lineno="28"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="29"><highlight class="normal"></highlight></codeline>
+<codeline lineno="30"><highlight class="normal"></highlight></codeline>
+<codeline lineno="31"><highlight class="normal"></highlight><highlight class="comment">/*<sp/>Includes<sp/>------------------------------------------------------------------*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="32"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="Driver__Common_8h" kindref="compound">Driver_Common.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="33"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="arcs__ap_8h" kindref="compound">arcs_ap.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="34"><highlight class="normal"></highlight></codeline>
+<codeline lineno="44"><highlight class="normal"></highlight><highlight class="comment">/*<sp/>Exported<sp/>types<sp/>------------------------------------------------------------*/</highlight></codeline>
+<codeline lineno="54"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">enum</highlight><highlight class="normal"><sp/>_pmu_sleepmode<sp/>{</highlight></codeline>
+<codeline lineno="55" refid="PowerManager_8h_1ade3a806720473110b16071b6e23215d4" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="PowerManager_8h_1ade3a806720473110b16071b6e23215d4" kindref="member">PMU_SLEEPMODE_MODE1</ref><sp/>=<sp/>0x1U,</highlight></codeline>
+<codeline lineno="56" refid="PowerManager_8h_1ac6c7107494a1d48dfbd3f815be509a0c" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="PowerManager_8h_1ac6c7107494a1d48dfbd3f815be509a0c" kindref="member">PMU_SLEEPMODE_MODE2</ref>,<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//aon_sub<sp/>module<sp/>can<sp/>wake<sp/>up<sp/>this<sp/>sleep<sp/>mode</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="57" refid="PowerManager_8h_1a401c0bb3c129bc7eea3b56b08e0bb946" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="PowerManager_8h_1a401c0bb3c129bc7eea3b56b08e0bb946" kindref="member">PMU_SLEEPMODE_MODE3</ref>,<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//only<sp/>GPIOB&amp;KEYSENSE<sp/>can<sp/>wake<sp/>up<sp/>this<sp/>sleep<sp/>mode</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="58" refid="group__PMU__Exported__Types_1gaeee451ca90165747e148b2a1f4d9d14a" refkind="member"><highlight class="normal">}<ref refid="group__PMU__Exported__Types_1gaeee451ca90165747e148b2a1f4d9d14a" kindref="member">pmu_sleepmode_t</ref>;</highlight></codeline>
+<codeline lineno="59"><highlight class="normal"></highlight></codeline>
+<codeline lineno="60"><highlight class="normal"></highlight></codeline>
+<codeline lineno="61"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">enum</highlight><highlight class="normal"><sp/>_pmu_wakeupsrc<sp/>{</highlight></codeline>
+<codeline lineno="62" refid="PowerManager_8h_1a675b960aa936c7ad31fa371c885a03bb" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="PowerManager_8h_1a675b960aa936c7ad31fa371c885a03bb" kindref="member">PMU_WAKEUP_TIMER</ref><sp/>=<sp/>0,</highlight></codeline>
+<codeline lineno="63" refid="PowerManager_8h_1a7a8addffdaf5b3a7f43201e4afa3bc28" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="PowerManager_8h_1a7a8addffdaf5b3a7f43201e4afa3bc28" kindref="member">PMU_WAKEUP_IWDT</ref>,</highlight></codeline>
+<codeline lineno="64" refid="PowerManager_8h_1a634883e7a13c90eb863b39bd7028c2ae" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="PowerManager_8h_1a634883e7a13c90eb863b39bd7028c2ae" kindref="member">PMU_WAKEUP_KEY0</ref>,</highlight></codeline>
+<codeline lineno="65" refid="PowerManager_8h_1aaacfe99e9374ca64389991a25cbdfa91" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="PowerManager_8h_1aaacfe99e9374ca64389991a25cbdfa91" kindref="member">PMU_WAKEUP_KEY1</ref>,</highlight></codeline>
+<codeline lineno="66" refid="PowerManager_8h_1a19d886c8af6b582d3ccf530230fc7567" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="PowerManager_8h_1a19d886c8af6b582d3ccf530230fc7567" kindref="member">PMU_WAKEUP_RTC</ref>,</highlight></codeline>
+<codeline lineno="67" refid="PowerManager_8h_1ad1687abf8b81f78d17287f88ba4c7629" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="PowerManager_8h_1ad1687abf8b81f78d17287f88ba4c7629" kindref="member">PMU_WAKEUP_BT</ref>,</highlight></codeline>
+<codeline lineno="68" refid="PowerManager_8h_1a57f62cf3f39b4fc0c7f0ddb2ffbfcf1e" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="PowerManager_8h_1a57f62cf3f39b4fc0c7f0ddb2ffbfcf1e" kindref="member">PMU_WAKEUP_WIFI</ref>,</highlight></codeline>
+<codeline lineno="69" refid="PowerManager_8h_1a37a459550391ae88a0a676d91b0c8955" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="PowerManager_8h_1a37a459550391ae88a0a676d91b0c8955" kindref="member">PMU_WAKEUP_GPIOB_00</ref><sp/>=<sp/>16U,</highlight></codeline>
+<codeline lineno="70" refid="PowerManager_8h_1aa4f5b1fc63bed6d31a8faab0b5f89150" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="PowerManager_8h_1aa4f5b1fc63bed6d31a8faab0b5f89150" kindref="member">PMU_WAKEUP_GPIOB_01</ref>,</highlight></codeline>
+<codeline lineno="71" refid="PowerManager_8h_1aa8ad819b96e32958bec2e8dce2e8a16b" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="PowerManager_8h_1aa8ad819b96e32958bec2e8dce2e8a16b" kindref="member">PMU_WAKEUP_GPIOB_02</ref>,</highlight></codeline>
+<codeline lineno="72" refid="PowerManager_8h_1aff185023c3872421a3dbc9a59b00b077" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="PowerManager_8h_1aff185023c3872421a3dbc9a59b00b077" kindref="member">PMU_WAKEUP_GPIOB_03</ref>,</highlight></codeline>
+<codeline lineno="73" refid="PowerManager_8h_1a1d2e65d06f0b5c31b48e7727007585ef" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="PowerManager_8h_1a1d2e65d06f0b5c31b48e7727007585ef" kindref="member">PMU_WAKEUP_GPIOB_04</ref>,</highlight></codeline>
+<codeline lineno="74" refid="PowerManager_8h_1a526e69214d9cb80d16010c0a6237b3e8" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="PowerManager_8h_1a526e69214d9cb80d16010c0a6237b3e8" kindref="member">PMU_WAKEUP_GPIOB_05</ref>,</highlight></codeline>
+<codeline lineno="75" refid="PowerManager_8h_1aa2407144dd05f0ef3082c7cb253366c1" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="PowerManager_8h_1aa2407144dd05f0ef3082c7cb253366c1" kindref="member">PMU_WAKEUP_GPIOB_06</ref>,</highlight></codeline>
+<codeline lineno="76" refid="PowerManager_8h_1a50cc2ca0484b44701c8d3f15a9a0b038" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="PowerManager_8h_1a50cc2ca0484b44701c8d3f15a9a0b038" kindref="member">PMU_WAKEUP_GPIOB_07</ref>,</highlight></codeline>
+<codeline lineno="77" refid="PowerManager_8h_1a2f9e74867454a26c7f9cc99394a0904d" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="PowerManager_8h_1a2f9e74867454a26c7f9cc99394a0904d" kindref="member">PMU_WAKEUP_GPIOB_08</ref>,</highlight></codeline>
+<codeline lineno="78" refid="PowerManager_8h_1aa2a57e04b6931018bed3cfd9671722b8" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="PowerManager_8h_1aa2a57e04b6931018bed3cfd9671722b8" kindref="member">PMU_WAKEUP_GPIOB_09</ref>,</highlight></codeline>
+<codeline lineno="79" refid="PowerManager_8h_1a75faa7c3dee6884a54c4f78bd9de3413" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="PowerManager_8h_1a75faa7c3dee6884a54c4f78bd9de3413" kindref="member">PMU_WAKEUP_NONE</ref><sp/>=<sp/>0xFFU,</highlight></codeline>
+<codeline lineno="80" refid="group__PMU__Exported__Types_1ga0a8ed8ce0bf410292df498da6b185d40" refkind="member"><highlight class="normal">}<ref refid="group__PMU__Exported__Types_1ga0a8ed8ce0bf410292df498da6b185d40" kindref="member">pmu_wakeupsrc_t</ref>;</highlight></codeline>
+<codeline lineno="81"><highlight class="normal"></highlight></codeline>
+<codeline lineno="82"><highlight class="normal"></highlight></codeline>
+<codeline lineno="88"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">enum</highlight><highlight class="normal"><sp/>_pmu_rambank<sp/>{</highlight></codeline>
+<codeline lineno="89" refid="PowerManager_8h_1a796f039e75ea75afe7643ef5f3a762ba" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="PowerManager_8h_1a796f039e75ea75afe7643ef5f3a762ba" kindref="member">PMU_WIFI_SUB_RAMBANK0</ref><sp/>=<sp/>0U,</highlight></codeline>
+<codeline lineno="90" refid="PowerManager_8h_1a17bf615e03e81922211e1f97d404681c" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="PowerManager_8h_1a17bf615e03e81922211e1f97d404681c" kindref="member">PMU_WIFI_SUB_RAMBANK1</ref>,</highlight></codeline>
+<codeline lineno="91" refid="PowerManager_8h_1a3397bb2ffcaaec8eb2cd62e492c77fe0" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="PowerManager_8h_1a3397bb2ffcaaec8eb2cd62e492c77fe0" kindref="member">PMU_WIFI_SUB_RAMBANK2</ref>,</highlight></codeline>
+<codeline lineno="92" refid="PowerManager_8h_1a79a2009d847eb1bd80d554944dd2a116" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="PowerManager_8h_1a79a2009d847eb1bd80d554944dd2a116" kindref="member">PMU_WIFI_SUB_RAMBANK3</ref>,</highlight></codeline>
+<codeline lineno="93" refid="PowerManager_8h_1a24f422c4c8c3cd7abdcb4a8ce8982401" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="PowerManager_8h_1a24f422c4c8c3cd7abdcb4a8ce8982401" kindref="member">PMU_WIFI_SUB_RAMBANK4</ref>,</highlight></codeline>
+<codeline lineno="94" refid="PowerManager_8h_1afe17b7bca065994b88361d3fac819a92" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="PowerManager_8h_1afe17b7bca065994b88361d3fac819a92" kindref="member">PMU_WIFI_SUB_RAMBANK5</ref>,</highlight></codeline>
+<codeline lineno="95" refid="PowerManager_8h_1a7dfcc430b4cce1e82b8bbce236929350" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="PowerManager_8h_1a7dfcc430b4cce1e82b8bbce236929350" kindref="member">PMU_WIFI_SUB_RAMBANK6</ref>,</highlight></codeline>
+<codeline lineno="96" refid="PowerManager_8h_1ae8d370a77d35faa805dfca913bc3d77b" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="PowerManager_8h_1ae8d370a77d35faa805dfca913bc3d77b" kindref="member">PMU_WIFI_SUB_RAMBANK7</ref>,</highlight></codeline>
+<codeline lineno="97" refid="PowerManager_8h_1aa504e85db6c3e574c980d3acf046cbc3" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="PowerManager_8h_1aa504e85db6c3e574c980d3acf046cbc3" kindref="member">PMU_WIFI_KEY_RAMBANK</ref>,</highlight></codeline>
+<codeline lineno="98" refid="PowerManager_8h_1afcbb962b5046d375d5c84ce22aa4edf6" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="PowerManager_8h_1afcbb962b5046d375d5c84ce22aa4edf6" kindref="member">PMU_BT_RAMBANK0</ref>,</highlight></codeline>
+<codeline lineno="99" refid="PowerManager_8h_1ac6da6646ee154c3ac7cc2534f9cc655a" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="PowerManager_8h_1ac6da6646ee154c3ac7cc2534f9cc655a" kindref="member">PMU_CP_RAMBANK0</ref>,</highlight></codeline>
+<codeline lineno="100" refid="PowerManager_8h_1ab008c728a325a0bdd75d06a1a1497157" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="PowerManager_8h_1ab008c728a325a0bdd75d06a1a1497157" kindref="member">PMU_CP_RAMBANK1</ref>,</highlight></codeline>
+<codeline lineno="101" refid="PowerManager_8h_1ad153ee42a671fead992a35c7ac31d955" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="PowerManager_8h_1ad153ee42a671fead992a35c7ac31d955" kindref="member">PMU_RAMBANK_NONE</ref><sp/>=<sp/>0xFFU,</highlight></codeline>
+<codeline lineno="102" refid="group__PMU__Exported__Types_1ga5665c2536f14da13a4e945f959b85d87" refkind="member"><highlight class="normal">}<ref refid="group__PMU__Exported__Types_1ga5665c2536f14da13a4e945f959b85d87" kindref="member">pmu_rambank_t</ref>;</highlight></codeline>
+<codeline lineno="103"><highlight class="normal"></highlight></codeline>
+<codeline lineno="104"><highlight class="normal"></highlight></codeline>
+<codeline lineno="105"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">enum</highlight><highlight class="normal"><sp/>_pmu_rstsrc<sp/>{</highlight></codeline>
+<codeline lineno="106" refid="PowerManager_8h_1aee332b987ebe565fe7833a4df2cc7581" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="PowerManager_8h_1aee332b987ebe565fe7833a4df2cc7581" kindref="member">PMU_RST_POR</ref><sp/>=<sp/>0U,</highlight></codeline>
+<codeline lineno="107" refid="PowerManager_8h_1ab9fada6de17d3796df9297ff77c4e963" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="PowerManager_8h_1ab9fada6de17d3796df9297ff77c4e963" kindref="member">PMU_RST_AON</ref><sp/>=<sp/>1U,</highlight></codeline>
+<codeline lineno="108" refid="PowerManager_8h_1a0148e17f67548a8f0c64ddeb1a4d7994" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="PowerManager_8h_1a0148e17f67548a8f0c64ddeb1a4d7994" kindref="member">PMU_RST_CP_WDT</ref><sp/>=<sp/>16U,</highlight></codeline>
+<codeline lineno="109" refid="PowerManager_8h_1ae1ec11f4095795b8fed131558971dd05" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="PowerManager_8h_1ae1ec11f4095795b8fed131558971dd05" kindref="member">PMU_RST_CMN</ref>,</highlight></codeline>
+<codeline lineno="110" refid="PowerManager_8h_1ac3e31fe71675ba9d66bdffb8e364474b" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="PowerManager_8h_1ac3e31fe71675ba9d66bdffb8e364474b" kindref="member">PMU_RST_CP_SW</ref>,</highlight></codeline>
+<codeline lineno="111" refid="PowerManager_8h_1a3ee9603e48e6af251780647e25f21b40" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="PowerManager_8h_1a3ee9603e48e6af251780647e25f21b40" kindref="member">PMU_RST_AP_SW_WDT</ref>,</highlight></codeline>
+<codeline lineno="112" refid="PowerManager_8h_1ad90192c1986d42144b0d1ba4e5bb5345" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="PowerManager_8h_1ad90192c1986d42144b0d1ba4e5bb5345" kindref="member">PMU_RST_NONE</ref><sp/>=<sp/>0xFFU,</highlight></codeline>
+<codeline lineno="113" refid="group__PMU__Exported__Types_1ga87d9a2c0a91297ea0f16f9b214f13267" refkind="member"><highlight class="normal">}<ref refid="group__PMU__Exported__Types_1ga87d9a2c0a91297ea0f16f9b214f13267" kindref="member">pmu_rstsrc_t</ref>;</highlight></codeline>
+<codeline lineno="114"><highlight class="normal"></highlight></codeline>
+<codeline lineno="115"><highlight class="normal"></highlight></codeline>
+<codeline lineno="116"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">enum</highlight><highlight class="normal"><sp/>_pmu_gpio_src<sp/>{</highlight></codeline>
+<codeline lineno="117" refid="PowerManager_8h_1a603d7d2a2a993729186065ccd1d05f17" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="PowerManager_8h_1a603d7d2a2a993729186065ccd1d05f17" kindref="member">PMU_POLARITY_GPIOB_00</ref><sp/>=<sp/>0x0U,</highlight></codeline>
+<codeline lineno="118" refid="PowerManager_8h_1a8f43fef1bda0caab84d52a617e52e0e7" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="PowerManager_8h_1a8f43fef1bda0caab84d52a617e52e0e7" kindref="member">PMU_POLARITY_GPIOB_01</ref>,</highlight></codeline>
+<codeline lineno="119" refid="PowerManager_8h_1aa5646ee15a19879749587d412c4c01a9" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="PowerManager_8h_1aa5646ee15a19879749587d412c4c01a9" kindref="member">PMU_POLARITY_GPIOB_02</ref>,</highlight></codeline>
+<codeline lineno="120" refid="PowerManager_8h_1a52579eddeefe077d1a580c7bda92d0ca" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="PowerManager_8h_1a52579eddeefe077d1a580c7bda92d0ca" kindref="member">PMU_POLARITY_GPIOB_03</ref>,</highlight></codeline>
+<codeline lineno="121" refid="PowerManager_8h_1ac5244a39183dda98133a415d6d14e9e2" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="PowerManager_8h_1ac5244a39183dda98133a415d6d14e9e2" kindref="member">PMU_POLARITY_GPIOB_04</ref>,</highlight></codeline>
+<codeline lineno="122" refid="PowerManager_8h_1a27c6506d9fbc640f9b69c91bb5393bfa" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="PowerManager_8h_1a27c6506d9fbc640f9b69c91bb5393bfa" kindref="member">PMU_POLARITY_GPIOB_05</ref>,</highlight></codeline>
+<codeline lineno="123" refid="PowerManager_8h_1a37ff3a538d9b7ebf7eec1297c4f8018a" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="PowerManager_8h_1a37ff3a538d9b7ebf7eec1297c4f8018a" kindref="member">PMU_POLARITY_GPIOB_06</ref>,</highlight></codeline>
+<codeline lineno="124" refid="PowerManager_8h_1aef101861919ffd133fc8b13609c72194" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="PowerManager_8h_1aef101861919ffd133fc8b13609c72194" kindref="member">PMU_POLARITY_GPIOB_07</ref>,</highlight></codeline>
+<codeline lineno="125" refid="PowerManager_8h_1a52a3fd13e9c4cffcafd4c76fabca2786" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="PowerManager_8h_1a52a3fd13e9c4cffcafd4c76fabca2786" kindref="member">PMU_POLARITY_GPIOB_08</ref>,</highlight></codeline>
+<codeline lineno="126" refid="PowerManager_8h_1ae33ee4810c76324acaa9a23a90a81b6e" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="PowerManager_8h_1ae33ee4810c76324acaa9a23a90a81b6e" kindref="member">PMU_POLARITY_GPIOB_09</ref>,</highlight></codeline>
+<codeline lineno="127" refid="group__PMU__Exported__Types_1gab425a6aace56f2164ab4a9ce53370e8c" refkind="member"><highlight class="normal">}<ref refid="group__PMU__Exported__Types_1gab425a6aace56f2164ab4a9ce53370e8c" kindref="member">pmu_gpio_src_t</ref>;</highlight></codeline>
+<codeline lineno="128"><highlight class="normal"></highlight></codeline>
+<codeline lineno="129"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">enum</highlight><highlight class="normal"><sp/>_pmu_sleep_trigger<sp/>{</highlight></codeline>
+<codeline lineno="130" refid="PowerManager_8h_1aa563d776483a580af35d238cdada5fe1" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="PowerManager_8h_1aa563d776483a580af35d238cdada5fe1" kindref="member">PMU_SLEEP_NONE</ref><sp/>=<sp/>0U,</highlight></codeline>
+<codeline lineno="131" refid="PowerManager_8h_1a9d5f712be66037ea6c537a39dd2238a3" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="PowerManager_8h_1a9d5f712be66037ea6c537a39dd2238a3" kindref="member">PMU_SLEEP_CMD_BY_AP</ref>,</highlight></codeline>
+<codeline lineno="132" refid="PowerManager_8h_1ad4c3d44b1ac25cc862904eb55c44c58e" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="PowerManager_8h_1ad4c3d44b1ac25cc862904eb55c44c58e" kindref="member">PMU_SLEEP_CMD_BY_CP</ref>,</highlight></codeline>
+<codeline lineno="133"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="PowerManager_8h_1a3d17bf7c0a03f1f8a6df5ffeecdff154" kindref="member">PMU_SLEEP_AP_AND_CP</ref></highlight></codeline>
+<codeline lineno="134" refid="PowerManager_8h_1a3d17bf7c0a03f1f8a6df5ffeecdff154" refkind="member"><highlight class="normal">}<ref refid="group__PMU__Exported__Types_1ga97076ff36a2b40c15226257c51c9c27e" kindref="member">pmu_sleep_trigger_t</ref>;</highlight></codeline>
+<codeline lineno="135"><highlight class="normal"></highlight></codeline>
+<codeline lineno="140"><highlight class="normal"></highlight><highlight class="comment">/*<sp/>Exported<sp/>constants<sp/>--------------------------------------------------------*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="141"><highlight class="normal"></highlight></codeline>
+<codeline lineno="145" refid="group__PMU__Exported__Constants_1ga026e94c40b2efb650f1daeefe2328244" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_PMU_API_VERSION<sp/>CSK_DRIVER_VERSION_MAJOR_MINOR(1,0)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="146" refid="group__PMU__Exported__Constants_1ga7e9dd714904b0c3b01c51f7e7945213a" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_PMU_DRV_VERSION<sp/>CSK_DRIVER_VERSION_MAJOR_MINOR(1,1)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="147"><highlight class="normal"></highlight></codeline>
+<codeline lineno="148"><highlight class="normal"></highlight></codeline>
+<codeline lineno="149"><highlight class="normal"></highlight><highlight class="comment">/*---------------------Control<sp/>mode<sp/>for<sp/>application---------------------------------*/</highlight></codeline>
+<codeline lineno="153" refid="group__PMU__HOLD__mode__entry_1ga2ac9b529d5702de13a195a26e0f30f29" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>PMU_HOLDENTRY_WFI<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>((uint8_t)0x01)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="154" refid="group__PMU__HOLD__mode__entry_1gafa25d3123c16cf4ca0f029410288c414" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>PMU_HOLDENTRY_WFE<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>((uint8_t)0x02)</highlight></codeline>
+<codeline lineno="163" refid="group__PMU__LIGHTSLEEP__mode__entry_1ga81c083069dcb1dae1573b0f7cd89f406" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>PMU_LIGHTSLEEPENTRY_WFI<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>((uint8_t)0x01)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="164" refid="group__PMU__LIGHTSLEEP__mode__entry_1ga4320c372eeac37b45f188de2a5f2e9bf" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>PMU_LIGHTSLEEPENTRY_WFE<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>((uint8_t)0x02)</highlight></codeline>
+<codeline lineno="172" refid="group__PMU__DEEPSLEEP__mode__entry_1gaf4b6ff1bc8b91fbc1e01e25d7b2aebcb" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>PMU_DEEPSLEEPENTRY_WFI<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>((uint8_t)0x01)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="173" refid="group__PMU__DEEPSLEEP__mode__entry_1ga835baafe80acf2e1a2b3c19189d0e95d" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>PMU_DEEPSLEEPENTRY_WFE<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>((uint8_t)0x02)</highlight></codeline>
+<codeline lineno="183"><highlight class="normal"></highlight><highlight class="comment">/*<sp/>Exported<sp/>macro<sp/>------------------------------------------------------------*/</highlight></codeline>
+<codeline lineno="194"><highlight class="normal"></highlight><highlight class="comment">/*<sp/>Exported<sp/>functions<sp/>--------------------------------------------------------*/</highlight></codeline>
+<codeline lineno="212"><highlight class="normal"><ref refid="group__PMU__Exported__Types_1ga87d9a2c0a91297ea0f16f9b214f13267" kindref="member">pmu_rstsrc_t</ref><sp/><ref refid="group__PMU__Exported__Functions__Group2_1ga0dc2c3792ec4ca06399a183a21f72d38" kindref="member">HAL_PMU_GetSysResetCause</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="213"><highlight class="normal"></highlight></codeline>
+<codeline lineno="214"><highlight class="normal"></highlight></codeline>
+<codeline lineno="224"><highlight class="normal"><ref refid="group__PMU__Exported__Types_1ga0a8ed8ce0bf410292df498da6b185d40" kindref="member">pmu_wakeupsrc_t</ref><sp/><ref refid="group__PMU__Exported__Functions__Group2_1ga8ff64d5ce555e1f1b25de5927604d30b" kindref="member">HAL_PMU_GetWakeUpCause</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="225"><highlight class="normal"></highlight></codeline>
+<codeline lineno="226"><highlight class="normal"></highlight></codeline>
+<codeline lineno="232"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="group__PMU__Exported__Functions__Group2_1gab7955a7c88f5dd3ec88c24d00efd48c2" kindref="member">HAL_PMU_ClearSysResetCause</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="233"><highlight class="normal"></highlight></codeline>
+<codeline lineno="234"><highlight class="normal"></highlight></codeline>
+<codeline lineno="240"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="group__PMU__Exported__Functions__Group2_1ga132e872362becbc470efb2281320717f" kindref="member">HAL_PMU_ClearWakeUpCause</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="241"><highlight class="normal"></highlight></codeline>
+<codeline lineno="242"><highlight class="normal"></highlight></codeline>
+<codeline lineno="250"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="group__PMU__Exported__Functions__Group2_1gaa98988cce1909bba7446c9dce6c80661" kindref="member">HAL_PMU_EnableWakeUpSrc</ref>(<ref refid="group__PMU__Exported__Types_1ga0a8ed8ce0bf410292df498da6b185d40" kindref="member">pmu_wakeupsrc_t</ref><sp/>WakeUpSrc);</highlight></codeline>
+<codeline lineno="251"><highlight class="normal"></highlight></codeline>
+<codeline lineno="252"><highlight class="normal"></highlight></codeline>
+<codeline lineno="260"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="group__PMU__Exported__Functions__Group2_1ga6ad6e8097cebce4c207d9da193751b30" kindref="member">HAL_PMU_DisableWakeUpSrc</ref>(<ref refid="group__PMU__Exported__Types_1ga0a8ed8ce0bf410292df498da6b185d40" kindref="member">pmu_wakeupsrc_t</ref><sp/>WakeUpSrc);</highlight></codeline>
+<codeline lineno="261"><highlight class="normal"></highlight></codeline>
+<codeline lineno="262"><highlight class="normal"></highlight></codeline>
+<codeline lineno="279"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="group__PMU__Exported__Functions__Group2_1gae8ecc05e353f37db01ebf9afd9662b19" kindref="member">HAL_PMU_EnableRamRetention</ref>(<ref refid="group__PMU__Exported__Types_1ga5665c2536f14da13a4e945f959b85d87" kindref="member">pmu_rambank_t</ref><sp/>RamBank);</highlight></codeline>
+<codeline lineno="280"><highlight class="normal"></highlight></codeline>
+<codeline lineno="281"><highlight class="normal"></highlight></codeline>
+<codeline lineno="299"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="group__PMU__Exported__Functions__Group2_1ga36f28af1f059949d117cc1bb20569029" kindref="member">HAL_PMU_DisableRamRetention</ref>(<ref refid="group__PMU__Exported__Types_1ga5665c2536f14da13a4e945f959b85d87" kindref="member">pmu_rambank_t</ref><sp/>RamBank);</highlight></codeline>
+<codeline lineno="300"><highlight class="normal"></highlight></codeline>
+<codeline lineno="301"><highlight class="normal"></highlight></codeline>
+<codeline lineno="310"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="group__PMU__Exported__Functions__Group2_1ga545016b0a029d888fe7e9b8d9a4e7b1b" kindref="member">HAL_PMU_EnableWakeUpSrcIrq</ref>(<ref refid="group__PMU__Exported__Types_1ga0a8ed8ce0bf410292df498da6b185d40" kindref="member">pmu_wakeupsrc_t</ref><sp/>WakeUpSrc);</highlight></codeline>
+<codeline lineno="311"><highlight class="normal"></highlight></codeline>
+<codeline lineno="312"><highlight class="normal"></highlight></codeline>
+<codeline lineno="321"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="group__PMU__Exported__Functions__Group2_1ga13f9bb252aa7422d4bafa0d6cc23f64a" kindref="member">HAL_PMU_DisableWakeUpSrcIrq</ref>(<ref refid="group__PMU__Exported__Types_1ga0a8ed8ce0bf410292df498da6b185d40" kindref="member">pmu_wakeupsrc_t</ref><sp/>WakeUpSrc);</highlight></codeline>
+<codeline lineno="322"><highlight class="normal"></highlight></codeline>
+<codeline lineno="323"><highlight class="normal"></highlight></codeline>
+<codeline lineno="335"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="group__PMU__Exported__Functions__Group2_1ga3967d5ec6a30f02409e3ee416af41199" kindref="member">HAL_PMU_GPIOPolaritySelect</ref>(<ref refid="group__PMU__Exported__Types_1gab425a6aace56f2164ab4a9ce53370e8c" kindref="member">pmu_gpio_src_t</ref><sp/>GpioPos,<sp/>uint8_t<sp/>polarity);</highlight></codeline>
+<codeline lineno="336"><highlight class="normal"></highlight></codeline>
+<codeline lineno="337"><highlight class="normal"></highlight></codeline>
+<codeline lineno="338"><highlight class="normal"></highlight></codeline>
+<codeline lineno="348"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="group__PMU__Exported__Functions__Group2_1ga64208c333794ef4cda15cc7fafeda145" kindref="member">HAL_PMU_EnterHoldMode</ref>(uint8_t<sp/>SLEEPEntry);</highlight></codeline>
+<codeline lineno="349"><highlight class="normal"></highlight></codeline>
+<codeline lineno="362"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="group__PMU__Exported__Functions__Group2_1ga716d1ca65ee05ca313173258f2a3e314" kindref="member">HAL_PMU_PreConfigSleepTrigger</ref>(<ref refid="group__PMU__Exported__Types_1ga97076ff36a2b40c15226257c51c9c27e" kindref="member">pmu_sleep_trigger_t</ref><sp/>sleepTrigger);</highlight></codeline>
+<codeline lineno="363"><highlight class="normal"></highlight></codeline>
+<codeline lineno="364"><highlight class="normal"></highlight></codeline>
+<codeline lineno="365"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="group__PMU__Exported__Functions__Group2_1ga19eb87122be0a80a737ebdec77b20012" kindref="member">HAL_PMU_ConfigDeepSleepMode</ref>(<ref refid="group__PMU__Exported__Types_1gaeee451ca90165747e148b2a1f4d9d14a" kindref="member">pmu_sleepmode_t</ref><sp/>SleepMode,<sp/>uint8_t<sp/>SLEEPEntry);</highlight></codeline>
+<codeline lineno="393"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="group__PMU__Exported__Functions__Group2_1gac14a20c101b1d3cf5c3d7bbb2cf90f29" kindref="member">HAL_PMU_EnterDeepSleepMode</ref>(<ref refid="group__PMU__Exported__Types_1gaeee451ca90165747e148b2a1f4d9d14a" kindref="member">pmu_sleepmode_t</ref><sp/>SleepMode,<sp/>uint8_t<sp/>SLEEPEntry);</highlight></codeline>
+<codeline lineno="394"><highlight class="normal"></highlight></codeline>
+<codeline lineno="395"><highlight class="normal"></highlight></codeline>
+<codeline lineno="402"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>__HAL_PMU_UART0_RST_ENABLE()<sp/><sp/><sp/><sp/>\</highlight></codeline>
+<codeline lineno="403"><highlight class="preprocessor">do<sp/>{<sp/>\</highlight></codeline>
+<codeline lineno="404"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>IP_SYSCTRL-&gt;REG_SW_RESET_CP2.bit.UART0_RESET<sp/>=<sp/>0x1;<sp/>\</highlight></codeline>
+<codeline lineno="405"><highlight class="preprocessor">}<sp/>while(0)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="406"><highlight class="normal"></highlight></codeline>
+<codeline lineno="407"><highlight class="normal"></highlight></codeline>
+<codeline lineno="414"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>__HAL_PMU_UART1_RST_ENABLE()<sp/><sp/><sp/><sp/>\</highlight></codeline>
+<codeline lineno="415"><highlight class="preprocessor">do<sp/>{<sp/>\</highlight></codeline>
+<codeline lineno="416"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>IP_SYSCTRL-&gt;REG_SW_RESET_CP2.bit.UART1_RESET<sp/>=<sp/>0x1;<sp/>\</highlight></codeline>
+<codeline lineno="417"><highlight class="preprocessor">}<sp/>while(0)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="418"><highlight class="normal"></highlight></codeline>
+<codeline lineno="419"><highlight class="normal"></highlight></codeline>
+<codeline lineno="426"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>__HAL_PMU_UART2_RST_ENABLE()<sp/><sp/><sp/><sp/>\</highlight></codeline>
+<codeline lineno="427"><highlight class="preprocessor">do<sp/>{<sp/>\</highlight></codeline>
+<codeline lineno="428"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>IP_SYSCTRL-&gt;REG_SW_RESET_CP2.bit.UART2_RESET<sp/>=<sp/>0x1;<sp/>\</highlight></codeline>
+<codeline lineno="429"><highlight class="preprocessor">}<sp/>while(0)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="430"><highlight class="normal"></highlight></codeline>
+<codeline lineno="431"><highlight class="normal"></highlight></codeline>
+<codeline lineno="438"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>__HAL_PMU_IR_RST_ENABLE()<sp/><sp/><sp/><sp/>\</highlight></codeline>
+<codeline lineno="439"><highlight class="preprocessor">do<sp/>{<sp/>\</highlight></codeline>
+<codeline lineno="440"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>IP_SYSCTRL-&gt;REG_SW_RESET_CP2.bit.IR_RESET<sp/>=<sp/>0x1;<sp/>\</highlight></codeline>
+<codeline lineno="441"><highlight class="preprocessor">}<sp/>while(0)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="442"><highlight class="normal"></highlight></codeline>
+<codeline lineno="443"><highlight class="normal"></highlight></codeline>
+<codeline lineno="450"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>__HAL_PMU_SPI0_RST_ENABLE()<sp/><sp/><sp/><sp/>\</highlight></codeline>
+<codeline lineno="451"><highlight class="preprocessor">do<sp/>{<sp/>\</highlight></codeline>
+<codeline lineno="452"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>IP_SYSCTRL-&gt;REG_SW_RESET_CP2.bit.SPI0_RESET<sp/>=<sp/>0x1;<sp/>\</highlight></codeline>
+<codeline lineno="453"><highlight class="preprocessor">}<sp/>while(0)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="454"><highlight class="normal"></highlight></codeline>
+<codeline lineno="455"><highlight class="normal"></highlight></codeline>
+<codeline lineno="462"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>__HAL_PMU_SPI1_RST_ENABLE()<sp/><sp/><sp/><sp/>\</highlight></codeline>
+<codeline lineno="463"><highlight class="preprocessor">do<sp/>{<sp/>\</highlight></codeline>
+<codeline lineno="464"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>IP_SYSCTRL-&gt;REG_SW_RESET_CP2.bit.SPI1_RESET<sp/>=<sp/>0x1;<sp/>\</highlight></codeline>
+<codeline lineno="465"><highlight class="preprocessor">}<sp/>while(0)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="466"><highlight class="normal"></highlight></codeline>
+<codeline lineno="467"><highlight class="normal"></highlight></codeline>
+<codeline lineno="474"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>__HAL_PMU_SPI2_RST_ENABLE()<sp/><sp/><sp/><sp/>\</highlight></codeline>
+<codeline lineno="475"><highlight class="preprocessor">do<sp/>{<sp/>\</highlight></codeline>
+<codeline lineno="476"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>IP_SYSCTRL-&gt;REG_SW_RESET_CP2.bit.SPI2_RESET<sp/>=<sp/>0x1;<sp/>\</highlight></codeline>
+<codeline lineno="477"><highlight class="preprocessor">}<sp/>while(0)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="478"><highlight class="normal"></highlight></codeline>
+<codeline lineno="479"><highlight class="normal"></highlight></codeline>
+<codeline lineno="486"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>__HAL_PMU_I2C0_RST_ENABLE()<sp/><sp/><sp/><sp/>\</highlight></codeline>
+<codeline lineno="487"><highlight class="preprocessor">do<sp/>{<sp/>\</highlight></codeline>
+<codeline lineno="488"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>IP_SYSCTRL-&gt;REG_SW_RESET_CP2.bit.I2C0_RESET<sp/>=<sp/>0x1;<sp/>\</highlight></codeline>
+<codeline lineno="489"><highlight class="preprocessor">}<sp/>while(0)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="490"><highlight class="normal"></highlight></codeline>
+<codeline lineno="491"><highlight class="normal"></highlight></codeline>
+<codeline lineno="498"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>__HAL_PMU_I2C1_RST_ENABLE()<sp/><sp/><sp/><sp/>\</highlight></codeline>
+<codeline lineno="499"><highlight class="preprocessor">do<sp/>{<sp/>\</highlight></codeline>
+<codeline lineno="500"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>IP_SYSCTRL-&gt;REG_SW_RESET_CP2.bit.I2C1_RESET<sp/>=<sp/>0x1;<sp/>\</highlight></codeline>
+<codeline lineno="501"><highlight class="preprocessor">}<sp/>while(0)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="502"><highlight class="normal"></highlight></codeline>
+<codeline lineno="503"><highlight class="normal"></highlight></codeline>
+<codeline lineno="510"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>__HAL_PMU_GPIO0_RST_ENABLE()<sp/><sp/><sp/><sp/>\</highlight></codeline>
+<codeline lineno="511"><highlight class="preprocessor">do<sp/>{<sp/>\</highlight></codeline>
+<codeline lineno="512"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>IP_SYSCTRL-&gt;REG_SW_RESET_CP2.bit.GPIO0_RESET<sp/>=<sp/>0x1;<sp/>\</highlight></codeline>
+<codeline lineno="513"><highlight class="preprocessor">}<sp/>while(0)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="514"><highlight class="normal"></highlight></codeline>
+<codeline lineno="515"><highlight class="normal"></highlight></codeline>
+<codeline lineno="522"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>__HAL_PMU_GPIO1_RST_ENABLE()<sp/><sp/><sp/><sp/>\</highlight></codeline>
+<codeline lineno="523"><highlight class="preprocessor">do<sp/>{<sp/>\</highlight></codeline>
+<codeline lineno="524"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>IP_SYSCTRL-&gt;REG_SW_RESET_CP2.bit.GPIO1_RESET<sp/>=<sp/>0x1;<sp/>\</highlight></codeline>
+<codeline lineno="525"><highlight class="preprocessor">}<sp/>while(0)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="526"><highlight class="normal"></highlight></codeline>
+<codeline lineno="527"><highlight class="normal"></highlight></codeline>
+<codeline lineno="534"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>__HAL_PMU_GPADC_RST_ENABLE()<sp/><sp/><sp/><sp/>\</highlight></codeline>
+<codeline lineno="535"><highlight class="preprocessor">do<sp/>{<sp/>\</highlight></codeline>
+<codeline lineno="536"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>IP_SYSCTRL-&gt;REG_SW_RESET_CP2.bit.GPADC_RESET<sp/>=<sp/>0x1;<sp/>\</highlight></codeline>
+<codeline lineno="537"><highlight class="preprocessor">}<sp/>while(0)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="538"><highlight class="normal"></highlight></codeline>
+<codeline lineno="539"><highlight class="normal"></highlight></codeline>
+<codeline lineno="546"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>__HAL_PMU_DMA_RST_ENABLE()<sp/><sp/><sp/><sp/>\</highlight></codeline>
+<codeline lineno="547"><highlight class="preprocessor">do<sp/>{<sp/>\</highlight></codeline>
+<codeline lineno="548"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>IP_SYSCTRL-&gt;REG_SW_RESET_CP2.bit.DMA_RESET<sp/>=<sp/>0x1;<sp/>\</highlight></codeline>
+<codeline lineno="549"><highlight class="preprocessor">}<sp/>while(0)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="550"><highlight class="normal"></highlight></codeline>
+<codeline lineno="551"><highlight class="normal"></highlight></codeline>
+<codeline lineno="558"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>__HAL_PMU_FLASHC_RST_ENABLE()<sp/><sp/><sp/><sp/>\</highlight></codeline>
+<codeline lineno="559"><highlight class="preprocessor">do<sp/>{<sp/>\</highlight></codeline>
+<codeline lineno="560"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>IP_SYSCTRL-&gt;REG_SW_RESET_CP2.bit.FLASH_CTRL_RESET<sp/>=<sp/>0x1;<sp/>\</highlight></codeline>
+<codeline lineno="561"><highlight class="preprocessor">}<sp/>while(0)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="562"><highlight class="normal"></highlight></codeline>
+<codeline lineno="563"><highlight class="normal"></highlight></codeline>
+<codeline lineno="570"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>__HAL_PMU_GPT_RST_ENABLE()<sp/><sp/><sp/><sp/>\</highlight></codeline>
+<codeline lineno="571"><highlight class="preprocessor">do<sp/>{<sp/>\</highlight></codeline>
+<codeline lineno="572"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>IP_SYSCTRL-&gt;REG_SW_RESET_CP2.bit.GPT_RESET<sp/>=<sp/>0x1;<sp/>\</highlight></codeline>
+<codeline lineno="573"><highlight class="preprocessor">}<sp/>while(0)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="574"><highlight class="normal"></highlight></codeline>
+<codeline lineno="575"><highlight class="normal"></highlight></codeline>
+<codeline lineno="582"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>__HAL_PMU_I2S_RST_ENABLE()<sp/><sp/><sp/><sp/>\</highlight></codeline>
+<codeline lineno="583"><highlight class="preprocessor">do<sp/>{<sp/>\</highlight></codeline>
+<codeline lineno="584"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>IP_SYSCTRL-&gt;REG_SW_RESET_CP2.bit.TRNG_RESET<sp/>=<sp/>0x1;<sp/>\</highlight></codeline>
+<codeline lineno="585"><highlight class="preprocessor">}<sp/>while(0)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="586"><highlight class="normal"></highlight></codeline>
+<codeline lineno="587"><highlight class="normal"></highlight></codeline>
+<codeline lineno="594"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>__HAL_PMU_CODEC_RST_ENABLE()<sp/><sp/><sp/><sp/>\</highlight></codeline>
+<codeline lineno="595"><highlight class="preprocessor">do<sp/>{<sp/>\</highlight></codeline>
+<codeline lineno="596"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>IP_SYSCTRL-&gt;REG_SW_RESET_CP2.bit.TRNG_RESET<sp/>=<sp/>0x1;<sp/>\</highlight></codeline>
+<codeline lineno="597"><highlight class="preprocessor">}<sp/>while(0)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="598"><highlight class="normal"></highlight></codeline>
+<codeline lineno="599"><highlight class="normal"></highlight></codeline>
+<codeline lineno="606"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>__HAL_PMU_CODEC_ASYNC_RST_ENABLE()<sp/><sp/><sp/><sp/>\</highlight></codeline>
+<codeline lineno="607"><highlight class="preprocessor">do<sp/>{<sp/>\</highlight></codeline>
+<codeline lineno="608"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>IP_SYSCTRL-&gt;REG_SW_RESET_CP2.bit.TRNG_RESET<sp/>=<sp/>0x1;<sp/>\</highlight></codeline>
+<codeline lineno="609"><highlight class="preprocessor">}<sp/>while(0)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="610"><highlight class="normal"></highlight></codeline>
+<codeline lineno="611"><highlight class="normal"></highlight></codeline>
+<codeline lineno="618"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>__HAL_PMU_APC_REG_RST_ENABLE()<sp/><sp/><sp/><sp/>\</highlight></codeline>
+<codeline lineno="619"><highlight class="preprocessor">do<sp/>{<sp/>\</highlight></codeline>
+<codeline lineno="620"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>IP_SYSCTRL-&gt;REG_SW_RESET_CP2.bit.TRNG_RESET<sp/>=<sp/>0x1;<sp/>\</highlight></codeline>
+<codeline lineno="621"><highlight class="preprocessor">}<sp/>while(0)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="622"><highlight class="normal"></highlight></codeline>
+<codeline lineno="623"><highlight class="normal"></highlight></codeline>
+<codeline lineno="630"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>__HAL_PMU_APC_CORE_RST_ENABLE()<sp/><sp/><sp/><sp/>\</highlight></codeline>
+<codeline lineno="631"><highlight class="preprocessor">do<sp/>{<sp/>\</highlight></codeline>
+<codeline lineno="632"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>IP_SYSCTRL-&gt;REG_SW_RESET_CP2.bit.TRNG_RESET<sp/>=<sp/>0x1;<sp/>\</highlight></codeline>
+<codeline lineno="633"><highlight class="preprocessor">}<sp/>while(0)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="634"><highlight class="normal"></highlight></codeline>
+<codeline lineno="635"><highlight class="normal"></highlight></codeline>
+<codeline lineno="642"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>__HAL_PMU_MCU_CORE_RST_ENABLE()<sp/><sp/><sp/><sp/>\</highlight></codeline>
+<codeline lineno="643"><highlight class="preprocessor">do<sp/>{<sp/>\</highlight></codeline>
+<codeline lineno="644"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>IP_SYSCTRL-&gt;REG_SW_RESET_CP2.bit.TRNG_RESET<sp/>=<sp/>0x1;<sp/>\</highlight></codeline>
+<codeline lineno="645"><highlight class="preprocessor">}<sp/>while(0)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="646"><highlight class="normal"></highlight></codeline>
+<codeline lineno="647"><highlight class="normal"></highlight></codeline>
+<codeline lineno="654"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>__HAL_PMU_LUNA_RST_ENABLE()<sp/><sp/><sp/><sp/>\</highlight></codeline>
+<codeline lineno="655"><highlight class="preprocessor">do<sp/>{<sp/>\</highlight></codeline>
+<codeline lineno="656"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>IP_SYSCTRL-&gt;REG_SW_RESET_CP2.bit.TRNG_RESET<sp/>=<sp/>0x1;<sp/>\</highlight></codeline>
+<codeline lineno="657"><highlight class="preprocessor">}<sp/>while(0)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="658"><highlight class="normal"></highlight></codeline>
+<codeline lineno="659"><highlight class="normal"></highlight></codeline>
+<codeline lineno="660"><highlight class="normal"></highlight></codeline>
+<codeline lineno="665"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>__HAL_PMU_AP_RST_ENABLE()<sp/><sp/><sp/><sp/>\</highlight></codeline>
+<codeline lineno="666"><highlight class="preprocessor">do<sp/>{<sp/>\</highlight></codeline>
+<codeline lineno="667"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>IP_AP_CFG-&gt;REG_SW_RESET.bit.APSW2APSOC_RST_EN<sp/>=<sp/>0x1;<sp/>\</highlight></codeline>
+<codeline lineno="668"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>IP_AP_CFG-&gt;REG_AP_RESET.bit.AP_RESET<sp/>=<sp/>0x1;<sp/><sp/>\</highlight></codeline>
+<codeline lineno="669"><highlight class="preprocessor">}<sp/>while(0)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="670"><highlight class="normal"></highlight></codeline>
+<codeline lineno="675"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>__HAL_PMU_CP_RST_ENABLE()<sp/><sp/><sp/><sp/>\</highlight></codeline>
+<codeline lineno="676"><highlight class="preprocessor">do<sp/>{<sp/>\</highlight></codeline>
+<codeline lineno="677"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>IP_SYSCTRL-&gt;REG_SW_RESET_CP1.bit.CMNSW2AP_RST_EN<sp/>=<sp/>0x1;<sp/>\</highlight></codeline>
+<codeline lineno="678"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>IP_SYSCTRL-&gt;REG_SW_RESET_CP0.bit.SYS_RESET<sp/>=<sp/>0xCAFE000A;<sp/><sp/>\</highlight></codeline>
+<codeline lineno="679"><highlight class="preprocessor">}<sp/>while(0)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="680"><highlight class="normal"></highlight></codeline>
+<codeline lineno="685"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>__HAL_PMU_WholeChip_RST_ENABLE()<sp/><sp/><sp/><sp/>\</highlight></codeline>
+<codeline lineno="686"><highlight class="preprocessor">do<sp/>{<sp/>\</highlight></codeline>
+<codeline lineno="687"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>IP_SYSCTRL-&gt;REG_SW_RESET_CP1.bit.CMNSW2AP_RST_EN<sp/>=<sp/>0x1;<sp/>\</highlight></codeline>
+<codeline lineno="688"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>IP_SYSCTRL-&gt;REG_SW_RESET_CP1.bit.CMNSW2CP_RST_EN<sp/>=<sp/>0x1;<sp/>\</highlight></codeline>
+<codeline lineno="689"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>IP_SYSCTRL-&gt;REG_SW_RESET_CP1.bit.CMNSW2CMN_RST_EN<sp/>=<sp/>0x1;<sp/>\</highlight></codeline>
+<codeline lineno="690"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>IP_SYSCTRL-&gt;REG_SW_RESET_CP0.bit.SYS_RESET<sp/>=<sp/>0xCAFE000A;<sp/><sp/>\</highlight></codeline>
+<codeline lineno="691"><highlight class="preprocessor">}<sp/>while(0)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="692"><highlight class="normal"></highlight></codeline>
+<codeline lineno="693"><highlight class="normal"></highlight></codeline>
+<codeline lineno="700"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>__HAL_PMU_AON_TIMER_ENABLE()<sp/><sp/><sp/><sp/>\</highlight></codeline>
+<codeline lineno="701"><highlight class="preprocessor">do<sp/>{<sp/>\</highlight></codeline>
+<codeline lineno="702"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>IP_AON_CTRL-&gt;REG_AON_RST_CTRL.bit.AON_TIMER_RESET<sp/>=<sp/>0x1;<sp/>\</highlight></codeline>
+<codeline lineno="703"><highlight class="preprocessor">}<sp/>while(0)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="704"><highlight class="normal"></highlight></codeline>
+<codeline lineno="705"><highlight class="normal"></highlight></codeline>
+<codeline lineno="712"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>__HAL_PMU_KEYSENSE_ENABLE()<sp/><sp/><sp/><sp/>\</highlight></codeline>
+<codeline lineno="713"><highlight class="preprocessor">do<sp/>{<sp/>\</highlight></codeline>
+<codeline lineno="714"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>IP_AON_CTRL-&gt;REG_AON_RST_CTRL.bit.KEYSENSE0_RESET<sp/>=<sp/>0x1;<sp/>\</highlight></codeline>
+<codeline lineno="715"><highlight class="preprocessor">}<sp/>while(0)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="716"><highlight class="normal"></highlight></codeline>
+<codeline lineno="717"><highlight class="normal"></highlight></codeline>
+<codeline lineno="724"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>__HAL_PMU_KEYSENSE1_ENABLE()<sp/><sp/><sp/><sp/>\</highlight></codeline>
+<codeline lineno="725"><highlight class="preprocessor">do<sp/>{<sp/>\</highlight></codeline>
+<codeline lineno="726"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>IP_AON_CTRL-&gt;REG_AON_RST_CTRL.bit.KEYSENSE1_RESET<sp/>=<sp/>0x1;<sp/>\</highlight></codeline>
+<codeline lineno="727"><highlight class="preprocessor">}<sp/>while(0)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="728"><highlight class="normal"></highlight></codeline>
+<codeline lineno="729"><highlight class="normal"></highlight></codeline>
+<codeline lineno="736"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>__HAL_PMU_AON_IOMUX_ENABLE()<sp/><sp/><sp/><sp/>\</highlight></codeline>
+<codeline lineno="737"><highlight class="preprocessor">do<sp/>{<sp/>\</highlight></codeline>
+<codeline lineno="738"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>IP_AON_CTRL-&gt;REG_AON_RST_CTRL.bit.AON_IOMUX_RESET<sp/>=<sp/>1;<sp/>\</highlight></codeline>
+<codeline lineno="739"><highlight class="preprocessor">}<sp/>while(0)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="740"><highlight class="normal"></highlight></codeline>
+<codeline lineno="741"><highlight class="normal"></highlight></codeline>
+<codeline lineno="748"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>__HAL_PMU_EFUSE_ENABLE()<sp/><sp/><sp/><sp/>\</highlight></codeline>
+<codeline lineno="749"><highlight class="preprocessor">do<sp/>{<sp/>\</highlight></codeline>
+<codeline lineno="750"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>IP_AON_CTRL-&gt;REG_AON_RST_CTRL.bit.EFUSE_RESET<sp/>=<sp/>1;<sp/>\</highlight></codeline>
+<codeline lineno="751"><highlight class="preprocessor">}<sp/>while(0)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="752"><highlight class="normal"></highlight></codeline>
+<codeline lineno="753"><highlight class="normal"></highlight></codeline>
+<codeline lineno="760"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>__HAL_PMU_CALENDAR_ENABLE()<sp/><sp/><sp/><sp/>\</highlight></codeline>
+<codeline lineno="761"><highlight class="preprocessor">do<sp/>{<sp/>\</highlight></codeline>
+<codeline lineno="762"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>IP_AON_CTRL-&gt;REG_AON_RST_CTRL.bit.CALENDAR_RESET<sp/>=<sp/>1;<sp/>\</highlight></codeline>
+<codeline lineno="763"><highlight class="preprocessor">}<sp/>while(0)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="764"><highlight class="normal"></highlight></codeline>
+<codeline lineno="765"><highlight class="normal"></highlight></codeline>
+<codeline lineno="772"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>__HAL_PMU_LDO_CORE_ENABLE()<sp/><sp/><sp/><sp/>\</highlight></codeline>
+<codeline lineno="773"><highlight class="preprocessor">do<sp/>{<sp/>\</highlight></codeline>
+<codeline lineno="774"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>IP_AON_CTRL-&gt;REG_AON_FRC_CTRL1.bit.EN_LDO_CORE_FORCEDATA<sp/>=<sp/>0x1;<sp/>\</highlight></codeline>
+<codeline lineno="775"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>IP_AON_CTRL-&gt;REG_AON_FRC_CTRL1.bit.EN_LDO_CORE_FORCE<sp/>=<sp/>0x1;<sp/>\</highlight></codeline>
+<codeline lineno="776"><highlight class="preprocessor">}<sp/>while(0)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="777"><highlight class="normal"></highlight></codeline>
+<codeline lineno="778"><highlight class="normal"></highlight></codeline>
+<codeline lineno="785"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>__HAL_PMU_LDO_CORE_DISABLE()<sp/><sp/><sp/><sp/>\</highlight></codeline>
+<codeline lineno="786"><highlight class="preprocessor">do<sp/>{<sp/>\</highlight></codeline>
+<codeline lineno="787"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>IP_AON_CTRL-&gt;REG_AON_FRC_CTRL1.bit.EN_LDO_CORE_FORCEDATA<sp/>=<sp/>0x0;<sp/>\</highlight></codeline>
+<codeline lineno="788"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>IP_AON_CTRL-&gt;REG_AON_FRC_CTRL1.bit.EN_LDO_CORE_FORCE<sp/>=<sp/>0x1;<sp/>\</highlight></codeline>
+<codeline lineno="789"><highlight class="preprocessor">}<sp/>while(0)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="790"><highlight class="normal"></highlight></codeline>
+<codeline lineno="791"><highlight class="normal"></highlight></codeline>
+<codeline lineno="799"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>__HAL_PMU_UVLO_VIO_ENABLE()<sp/><sp/><sp/><sp/>\</highlight></codeline>
+<codeline lineno="800"><highlight class="preprocessor">do<sp/>{<sp/>\</highlight></codeline>
+<codeline lineno="801"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>IP_AON_CTRL-&gt;REG_AON_FRC_CTRL1.bit.EN_UVLO_FORCEDATA<sp/>=<sp/>0x1;<sp/>\</highlight></codeline>
+<codeline lineno="802"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>IP_AON_CTRL-&gt;REG_AON_FRC_CTRL1.bit.EN_LDO_CORE_FORCE<sp/>=<sp/>0x1;<sp/>\</highlight></codeline>
+<codeline lineno="803"><highlight class="preprocessor">}<sp/>while(0)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="804"><highlight class="normal"></highlight></codeline>
+<codeline lineno="811"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>__HAL_PMU_DET_VBAT_ENABLE()<sp/><sp/><sp/><sp/>\</highlight></codeline>
+<codeline lineno="812"><highlight class="preprocessor">do<sp/>{<sp/>\</highlight></codeline>
+<codeline lineno="813"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>IP_AON_CTRL-&gt;REG_AON_FRC_CTRL1.bit.EN_DET_VBAT_FORCEDATA<sp/>=<sp/>0x1;<sp/>\</highlight></codeline>
+<codeline lineno="814"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>IP_AON_CTRL-&gt;REG_AON_FRC_CTRL1.bit.EN_DET_VBAT_FORCE<sp/>=<sp/>0x1;<sp/>\</highlight></codeline>
+<codeline lineno="815"><highlight class="preprocessor">}<sp/>while(0)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="816"><highlight class="normal"></highlight></codeline>
+<codeline lineno="817"><highlight class="normal"></highlight></codeline>
+<codeline lineno="824"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>__HAL_PMU_DET_VBAT_DISABLE()<sp/><sp/><sp/><sp/>\</highlight></codeline>
+<codeline lineno="825"><highlight class="preprocessor">do<sp/>{<sp/>\</highlight></codeline>
+<codeline lineno="826"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>IP_AON_CTRL-&gt;REG_AON_FRC_CTRL1.bit.EN_DET_VBAT_FORCEDATA<sp/>=<sp/>0x0;<sp/>\</highlight></codeline>
+<codeline lineno="827"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>IP_AON_CTRL-&gt;REG_AON_FRC_CTRL1.bit.EN_DET_VBAT_FORCE<sp/>=<sp/>0x1;<sp/>\</highlight></codeline>
+<codeline lineno="828"><highlight class="preprocessor">}<sp/>while(0)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="829"><highlight class="normal"></highlight></codeline>
+<codeline lineno="830"><highlight class="normal"></highlight></codeline>
+<codeline lineno="837"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>__HAL_PMU_XO24M_ENABLE()<sp/><sp/><sp/><sp/>\</highlight></codeline>
+<codeline lineno="838"><highlight class="preprocessor">do<sp/>{<sp/>\</highlight></codeline>
+<codeline lineno="839"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>IP_AON_CTRL-&gt;REG_POWER_WKUP_CTRL0.bit.PW_MODE_24M_FORCE_ON<sp/>=<sp/>0x1;<sp/>\</highlight></codeline>
+<codeline lineno="840"><highlight class="preprocessor">}<sp/>while(0)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="841"><highlight class="normal"></highlight></codeline>
+<codeline lineno="842"><highlight class="normal"></highlight></codeline>
+<codeline lineno="849"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>__HAL_PMU_XO24M_DISABLE()<sp/><sp/><sp/><sp/>\</highlight></codeline>
+<codeline lineno="850"><highlight class="preprocessor">do<sp/>{<sp/>\</highlight></codeline>
+<codeline lineno="851"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>IP_AON_CTRL-&gt;REG_POWER_WKUP_CTRL0.bit.PW_MODE_24M_FORCE_ON<sp/>=<sp/>0x0;<sp/>\</highlight></codeline>
+<codeline lineno="852"><highlight class="preprocessor">}<sp/>while(0)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="853"><highlight class="normal"></highlight></codeline>
+<codeline lineno="854"><highlight class="normal"></highlight></codeline>
+<codeline lineno="861"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>__HAL_PMU_RC32K_ENABLE()<sp/><sp/><sp/><sp/>\</highlight></codeline>
+<codeline lineno="862"><highlight class="preprocessor">do<sp/>{<sp/>\</highlight></codeline>
+<codeline lineno="863"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>IP_AON_CTRL-&gt;REG_POWER_WKUP_CTRL0.bit.PD_RCO32K_IN_PW_MODE3<sp/>=<sp/>0x0;<sp/>\</highlight></codeline>
+<codeline lineno="864"><highlight class="preprocessor">}<sp/>while(0)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="865"><highlight class="normal"></highlight></codeline>
+<codeline lineno="872"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>__HAL_PMU_RC32K_DISABLE()<sp/><sp/><sp/><sp/>\</highlight></codeline>
+<codeline lineno="873"><highlight class="preprocessor">do<sp/>{<sp/>\</highlight></codeline>
+<codeline lineno="874"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>IP_AON_CTRL-&gt;REG_POWER_WKUP_CTRL0.bit.PD_RCO32K_IN_PW_MODE3<sp/>=<sp/>0x1;<sp/>\</highlight></codeline>
+<codeline lineno="875"><highlight class="preprocessor">}<sp/>while(0)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="876"><highlight class="normal"></highlight></codeline>
+<codeline lineno="877"><highlight class="normal"></highlight></codeline>
+<codeline lineno="895"><highlight class="normal"></highlight><highlight class="preprocessor">#ifdef<sp/>__cplusplus</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="896"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="897"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="898"><highlight class="normal"></highlight></codeline>
+<codeline lineno="899"><highlight class="normal"></highlight><highlight class="preprocessor">#endif<sp/></highlight><highlight class="comment">/*<sp/>__CSK_DRIVER_PMU_H<sp/>*/</highlight><highlight class="preprocessor"></highlight></codeline>
+    </programlisting>
+    <location file="arcs-base/hal/chip/arcs/include/PowerManager.h"/>
+  </compounddef>
+</doxygen>

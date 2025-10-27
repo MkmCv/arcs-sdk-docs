@@ -1,0 +1,187 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="group____CRM__HCLK" kind="group">
+    <compoundname>_CRM_HCLK</compoundname>
+    <title>HCLK_CLK_FUNC</title>
+    <sectiondef kind="func">
+      <memberdef kind="function" id="group____CRM__HCLK_1ga892f18ef3dd7b64c2b924ef8a79228a2" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>uint32_t</type>
+        <definition>uint32_t HAL_CRM_SetHclkClkSrc</definition>
+        <argsstring>(clock_src_name_t src)</argsstring>
+        <name>HAL_CRM_SetHclkClkSrc</name>
+        <param>
+          <type><ref refid="ClockManager_8h_1a2f21205c9d591004d16d621fbd37ff02" kindref="member">clock_src_name_t</ref></type>
+          <declname>src</declname>
+        </param>
+        <briefdescription>
+<para>Sets the clock source for the Hclk. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>This function configures the system&apos;s Hclk to use a specific clock source as defined by the &apos;src&apos; parameter. The &apos;src&apos; parameter should be one of the values defined in the &apos;clock_src_name_t&apos; enumeration, representing the various clock sources available in the system. Changing the Hclk source can be crucial for system performance tuning, power management, or adapting to different operational modes.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>src</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The desired clock source for Hclk. It should be a value from the &apos;clock_src_name_t&apos; enumeration that specifies which clock source to use, can choose this source -&gt; [CRM_IpSrcXtalClk, CRM_IpSrcCoreClk, ]</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>uint32_t Returns 0 on success, or a non-zero error code on failure. The error code can indicate issues such as an invalid clock source or failure in applying the new clock source setting.</para>
+</simplesect>
+<simplesect kind="note"><para>The function&apos;s ability to change the clock source may depend on the current state of Hclk and the system&apos;s overall clock configuration. It is advisable to ensure that the system is in a suitable state to change the clock source without disrupting operational stability.</para>
+</simplesect>
+<simplesect kind="warning"><para>Using an incorrect or unsupported clock source for Hclk can lead to system instability or malfunction. Ensure that the selected clock source is compatible with the system&apos;s requirements and that any dependent subsystems are appropriately configured to handle the change in clock source. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/ClockManager.h" line="6027" column="10" bodyfile="arcs-base/hal/chip/arcs/driver/cmu/ClockManager.c" bodystart="3050" bodyend="3061" declfile="arcs-base/hal/chip/arcs/include/ClockManager.h" declline="6027" declcolumn="10"/>
+      </memberdef>
+      <memberdef kind="function" id="group____CRM__HCLK_1ga9eb258e7d85114c22c6eb1af24d0a15d" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t HAL_CRM_SetHclkClkDiv</definition>
+        <argsstring>(uint32_t div_n, uint32_t div_m)</argsstring>
+        <name>HAL_CRM_SetHclkClkDiv</name>
+        <param>
+          <type>uint32_t</type>
+          <declname>div_n</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>div_m</declname>
+        </param>
+        <briefdescription>
+<para>Sets the clock divider for the Hclk. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>This function configures the clock division for the Hclk using the specified divider ratios. The division is determined by &apos;div_n&apos; and &apos;div_m&apos;. These parameters define how the input clock frequency is divided to obtain the desired Hclk clock frequency.<itemizedlist>
+<listitem><para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>div_n</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The numerator part of the clock division ratio. It specifies the upper part of the division ratio, controlling how much the input clock frequency is divided, the div_n select range from [1 - 15].</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+</listitem><listitem><para>*<parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>div_m</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The denominator part of the clock division ratio. It specifies the lower part of the division ratio, contributing to the final clock frequency calculation, The div_m select range from [1 - 31]</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+</listitem><listitem><para><simplesect kind="return"><para>void This function does not return a value. Any errors or status conditions may be handled internally or reported through other mechanisms, as per the hardware design and system requirements.</para>
+</simplesect>
+<simplesect kind="note"><para>The behavior and constraints of the division ratio are dependent on the hardware capabilities and current clock configuration. It is important to ensure that the values for &apos;div_n&apos; and &apos;div_m&apos; are within the acceptable range for the system&apos;s hardware.</para>
+</simplesect>
+<simplesect kind="warning"><para>Incorrect configuration of the clock divider can affect the operation of the Hclk and connected bus. Ensure that &apos;div_n&apos; and &apos;div_m&apos; are set to values that are appropriate for the desired clock frequency and compatible with the peripheral&apos;s operational requirements. </para>
+</simplesect>
+</para>
+</listitem></itemizedlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/ClockManager.h" line="6053" column="9" bodyfile="arcs-base/hal/chip/arcs/driver/cmu/ClockManager.c" bodystart="3007" bodyend="3022" declfile="arcs-base/hal/chip/arcs/include/ClockManager.h" declline="6053" declcolumn="9"/>
+      </memberdef>
+      <memberdef kind="function" id="group____CRM__HCLK_1ga34071f4c7728723cd9faba13df11f119" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>static void HAL_CRM_GetHclkClkConfig</definition>
+        <argsstring>(clock_src_name_t *src, uint32_t *div_n, uint32_t *div_m)</argsstring>
+        <name>HAL_CRM_GetHclkClkConfig</name>
+        <param>
+          <type><ref refid="ClockManager_8h_1a2f21205c9d591004d16d621fbd37ff02" kindref="member">clock_src_name_t</ref> *</type>
+          <declname>src</declname>
+        </param>
+        <param>
+          <type>uint32_t *</type>
+          <declname>div_n</declname>
+        </param>
+        <param>
+          <type>uint32_t *</type>
+          <declname>div_m</declname>
+        </param>
+        <briefdescription>
+<para>Retrieves the clock configuration for HCLK. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>This inline static function obtains the current clock source and division factors for the HCLK module. The clock source and divider values are returned through the pointer parameters &apos;src&apos;, &apos;div_n&apos;, and&apos;div_m&apos;.<itemizedlist>
+<listitem><para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="out">src</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pointer to a &apos;clock_src_name_t&apos; variable where the clock source will be stored. The clock source is indicated as an enumeration value of type &apos;clock_src_name_t&apos;.</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+</listitem><listitem><para>*<parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="out">div_n</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pointer to a &apos;uint32_t&apos; variable where the numerator of the clock division ratio will be stored.</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+</listitem><listitem><para>*<parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="out">div_m</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pointer to a &apos;uint32_t&apos; variable where the denominator of the clock division ratio will be stored.</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+</listitem><listitem><para><simplesect kind="note"><para>Being an inline function, &apos;HAL_CRM_GetHCLKClkConfig()&apos; is expanded at each point of call, which can increase code size but typically reduces execution time by avoiding a function call overhead. Use this function judiciously where performance is critical.</para>
+</simplesect>
+<simplesect kind="warning"><para>Ensure that the pointers passed to this function are valid and point to appropriate memory locations. Passing invalid pointers may lead to undefined behavior, including crashes. Also, consider the potential for race conditions if the clock configuration can be changed by other parts of the program while this function is being executed. </para>
+</simplesect>
+</para>
+</listitem></itemizedlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/ClockManager.h" line="6074" column="20" bodyfile="arcs-base/hal/chip/arcs/include/ClockManager.h" bodystart="6074" bodyend="6088"/>
+      </memberdef>
+      <memberdef kind="function" id="group____CRM__HCLK_1ga5bd69498821210119473d2975e159f94" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>uint32_t</type>
+        <definition>uint32_t CRM_GetHclkFreq</definition>
+        <argsstring>()</argsstring>
+        <name>CRM_GetHclkFreq</name>
+        <briefdescription>
+<para>Retrieves the current operating frequency of the Hclk. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>This function returns the frequency (in Hz) at which the Hclk is currently operating. its frequency is crucial for determining the performance and timing characteristics of various system components. The frequency is determined by the current configuration of the system&apos;s clock sources and any relevant clock dividers.</para>
+<para><simplesect kind="return"><para>uint32_t The operating frequency of Hclk in Hertz. If the frequency cannot be determined, or if Hclk is not properly configured, the function may return 0.</para>
+</simplesect>
+<simplesect kind="note"><para>The returned frequency value is dependent on the current state of the system&apos;s clock configuration. Changes in clock source or divider settings can affect the Hclk frequency.</para>
+</simplesect>
+<simplesect kind="warning"><para>This function can call anywhere which get the Hclk clock frequency. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/ClockManager.h" line="6107" column="10" bodyfile="arcs-base/hal/chip/arcs/driver/cmu/ClockManager.c" bodystart="3079" bodyend="3088" declfile="arcs-base/hal/chip/arcs/include/ClockManager.h" declline="6107" declcolumn="10"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>HCLK clock control function which can enable, disable or get status from corresponding source clock, set core clock source, set core clock divider, or get core clock configuration, help you calculate the core divider parameter when having core reference clock and desire clock. </para>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+  </compounddef>
+</doxygen>

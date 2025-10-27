@@ -1,0 +1,5 @@
+var unionWIFI__MAC__REG__ENCRMACADDRHIGHREG =
+[
+    [ "all", "unionWIFI__MAC__REG__ENCRMACADDRHIGHREG.html#a1d6c2428f83d4603bcb86d2484940c24", null ],
+    [ "bit", "unionWIFI__MAC__REG__ENCRMACADDRHIGHREG.html#a99c048f8403c2cdd8f16b9868ce54372", null ]
+];

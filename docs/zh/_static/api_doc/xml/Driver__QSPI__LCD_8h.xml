@@ -1,0 +1,2027 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="Driver__QSPI__LCD_8h" kind="file" language="C++">
+    <compoundname>Driver_QSPI_LCD.h</compoundname>
+    <includes refid="Driver__Common_8h" local="yes">Driver_Common.h</includes>
+    <includedby refid="qspi__lcd_8h" local="yes">arcs-base/hal/chip/arcs/driver/qspi_lcd/qspi_lcd.h</includedby>
+    <includedby refid="display__st77926_8c" local="yes">components/display/display_st77926.c</includedby>
+    <includedby refid="qspi__trans_8c" local="yes">components/display/trans_ctx/qspi_trans.c</includedby>
+    <incdepgraph>
+      <node id="2">
+        <label>Driver_Common.h</label>
+        <link refid="Driver__Common_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+      </node>
+      <node id="1">
+        <label>arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h</label>
+        <link refid="Driver__QSPI__LCD_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+      <node id="5">
+        <label>stdbool.h</label>
+      </node>
+      <node id="3">
+        <label>stddef.h</label>
+      </node>
+      <node id="4">
+        <label>stdint.h</label>
+      </node>
+    </incdepgraph>
+    <invincdepgraph>
+      <node id="3">
+        <label>arcs-base/hal/chip/arcs/driver/qspi_lcd/qspi_lcd.c</label>
+        <link refid="qspi__lcd_8c"/>
+      </node>
+      <node id="2">
+        <label>arcs-base/hal/chip/arcs/driver/qspi_lcd/qspi_lcd.h</label>
+        <link refid="qspi__lcd_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="1">
+        <label>arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h</label>
+        <link refid="Driver__QSPI__LCD_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+      </node>
+      <node id="4">
+        <label>components/display/display_st77926.c</label>
+        <link refid="display__st77926_8c"/>
+      </node>
+      <node id="5">
+        <label>components/display/trans_ctx/qspi_trans.c</label>
+        <link refid="qspi__trans_8c"/>
+      </node>
+    </invincdepgraph>
+    <innerclass refid="unionCSK__QSPI__LCD__STATUS" prot="public">CSK_QSPI_LCD_STATUS</innerclass>
+    <sectiondef kind="define">
+      <memberdef kind="define" id="Driver__QSPI__LCD_8h_1a1c649920d5bf5292a177e3bf390ba4d0" prot="public" static="no">
+        <name>CSK_QSPI_LCD_API_VERSION</name>
+        <initializer><ref refid="Driver__Common_8h_1ad534cba282ac5abf1c7b51aa313cc971" kindref="member">CSK_DRIVER_VERSION_MAJOR_MINOR</ref>(1,0)  /* API version */</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" line="10" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" bodystart="10" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__QSPI__LCD_8h_1abfb822bdfe0b2bbfad8376ebc5200413" prot="public" static="no">
+        <name>CSK_QSPI_LCD_SUPPORT_8BIT_DATA_MERGE</name>
+        <initializer>0</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" line="11" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" bodystart="11" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__QSPI__LCD_8h_1a846f908486e64b997f852162b6f8712b" prot="public" static="no">
+        <name>CSK_QSPI_LCD_DMA_TX</name>
+        <initializer>(0x0)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" line="31" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" bodystart="31" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__QSPI__LCD_8h_1a4f272e8accaafcbdf6971cdb6cd0de99" prot="public" static="no">
+        <name>CSK_QSPI_LCD_DMA_RX</name>
+        <initializer>(0x1)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" line="32" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" bodystart="32" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__QSPI__LCD_8h_1a9b5216b839d13fdf8b1a23b8ac924d1e" prot="public" static="no">
+        <name>CSK_QSPI_LCD_DMA_BOTH</name>
+        <initializer>(0x2)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" line="33" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" bodystart="33" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__QSPI__LCD_8h_1a58a2f34b0141fe83e3418c3e29225b82" prot="public" static="no">
+        <name>CSK_QSPI_LCD_MODE_Pos</name>
+        <initializer>0</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" line="36" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" bodystart="36" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__QSPI__LCD_8h_1aeb65c587703cdfae56c301aa83677b62" prot="public" static="no">
+        <name>CSK_QSPI_LCD_MODE_Msk</name>
+        <initializer>(0xFUL &lt;&lt; <ref refid="Driver__QSPI__LCD_8h_1a58a2f34b0141fe83e3418c3e29225b82" kindref="member">CSK_QSPI_LCD_MODE_Pos</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" line="37" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" bodystart="37" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__QSPI__LCD_8h_1ab7d7378339e4e49d180d61a28f953d59" prot="public" static="no">
+        <name>CSK_QSPI_LCD_MODE_UNSET</name>
+        <initializer>(0x00UL &lt;&lt; <ref refid="Driver__QSPI__LCD_8h_1a58a2f34b0141fe83e3418c3e29225b82" kindref="member">CSK_QSPI_LCD_MODE_Pos</ref>)</initializer>
+        <briefdescription>
+<para>SPI Mode is kept unchanged. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" line="38" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" bodystart="38" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__QSPI__LCD_8h_1a2fc23e291623235732b2667548953002" prot="public" static="no">
+        <name>CSK_QSPI_LCD_MODE_MASTER</name>
+        <initializer>(0x01UL &lt;&lt; <ref refid="Driver__QSPI__LCD_8h_1a58a2f34b0141fe83e3418c3e29225b82" kindref="member">CSK_QSPI_LCD_MODE_Pos</ref>)</initializer>
+        <briefdescription>
+<para>SPI Master (Output on MOSI, Input on MISO); arg = Bus Speed in bps. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" line="39" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" bodystart="39" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__QSPI__LCD_8h_1acf85105079721c4714145e0c9babd38b" prot="public" static="no">
+        <name>CSK_QSPI_LCD_MODE_SLAVE</name>
+        <initializer>(0x02UL &lt;&lt; <ref refid="Driver__QSPI__LCD_8h_1a58a2f34b0141fe83e3418c3e29225b82" kindref="member">CSK_QSPI_LCD_MODE_Pos</ref>)</initializer>
+        <briefdescription>
+<para>SPI Slave (Output on MISO, Input on MOSI) </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" line="40" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" bodystart="40" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__QSPI__LCD_8h_1ad7cbeb9b720e7c9203f336f66e9c2862" prot="public" static="no">
+        <name>CSK_QSPI_LCD_TXIO_Pos</name>
+        <initializer>4</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" line="43" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" bodystart="43" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__QSPI__LCD_8h_1a3f57ff13fa0914f5091590026e878ba2" prot="public" static="no">
+        <name>CSK_QSPI_LCD_TXIO_Msk</name>
+        <initializer>(3UL &lt;&lt; <ref refid="Driver__QSPI__LCD_8h_1ad7cbeb9b720e7c9203f336f66e9c2862" kindref="member">CSK_QSPI_LCD_TXIO_Pos</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" line="44" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" bodystart="44" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__QSPI__LCD_8h_1a1854b8c7c130be8f1dab181060395d35" prot="public" static="no">
+        <name>CSK_QSPI_LCD_TXIO_UNSET</name>
+        <initializer>(0x00UL &lt;&lt; <ref refid="Driver__QSPI__LCD_8h_1ad7cbeb9b720e7c9203f336f66e9c2862" kindref="member">CSK_QSPI_LCD_TXIO_Pos</ref>)</initializer>
+        <briefdescription>
+<para>SPI TX IO is kept unchanged or default (AUTO) </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" line="45" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" bodystart="45" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__QSPI__LCD_8h_1a922dac9506b2306d94e76d422fabe7d7" prot="public" static="no">
+        <name>CSK_QSPI_LCD_TXIO_DMA</name>
+        <initializer>(0x01UL &lt;&lt; <ref refid="Driver__QSPI__LCD_8h_1ad7cbeb9b720e7c9203f336f66e9c2862" kindref="member">CSK_QSPI_LCD_TXIO_Pos</ref>)</initializer>
+        <briefdescription>
+<para>SPI TX with DMA. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" line="46" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" bodystart="46" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__QSPI__LCD_8h_1a9f5e02a46061a804e1525fd8d9a5d1d0" prot="public" static="no">
+        <name>CSK_QSPI_LCD_TXIO_PIO</name>
+        <initializer>(0x02UL &lt;&lt; <ref refid="Driver__QSPI__LCD_8h_1ad7cbeb9b720e7c9203f336f66e9c2862" kindref="member">CSK_QSPI_LCD_TXIO_Pos</ref>)</initializer>
+        <briefdescription>
+<para>SPI TX with PIO. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" line="47" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" bodystart="47" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__QSPI__LCD_8h_1a2ef5d8b308ded2a068bccbfc05b7c51c" prot="public" static="no">
+        <name>CSK_QSPI_LCD_TXIO_BOTH</name>
+        <initializer>(<ref refid="Driver__QSPI__LCD_8h_1a922dac9506b2306d94e76d422fabe7d7" kindref="member">CSK_QSPI_LCD_TXIO_DMA</ref> | <ref refid="Driver__QSPI__LCD_8h_1a9f5e02a46061a804e1525fd8d9a5d1d0" kindref="member">CSK_QSPI_LCD_TXIO_PIO</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" line="48" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" bodystart="48" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__QSPI__LCD_8h_1a5e31d5631d1a7e0e8bace23c7dbfe67a" prot="public" static="no">
+        <name>CSK_QSPI_LCD_TXIO_AUTO</name>
+        <initializer><ref refid="Driver__QSPI__LCD_8h_1a2ef5d8b308ded2a068bccbfc05b7c51c" kindref="member">CSK_QSPI_LCD_TXIO_BOTH</ref></initializer>
+        <briefdescription>
+<para>SPI TX: DMA preferred, PIO if DMA unavailable. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" line="49" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" bodystart="49" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__QSPI__LCD_8h_1a54448cccf63e96a4981e5f63825c8420" prot="public" static="no">
+        <name>CSK_QSPI_LCD_RXIO_Pos</name>
+        <initializer>6</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" line="53" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" bodystart="53" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__QSPI__LCD_8h_1a6ba583d8834755682617d36db0a96a6d" prot="public" static="no">
+        <name>CSK_QSPI_LCD_RXIO_Msk</name>
+        <initializer>(3UL &lt;&lt; <ref refid="Driver__QSPI__LCD_8h_1a54448cccf63e96a4981e5f63825c8420" kindref="member">CSK_QSPI_LCD_RXIO_Pos</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" line="54" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" bodystart="54" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__QSPI__LCD_8h_1a6c86d43c9b58851c61a9f93f9feabfef" prot="public" static="no">
+        <name>CSK_QSPI_LCD_RXIO_UNSET</name>
+        <initializer>(0x00UL &lt;&lt; <ref refid="Driver__QSPI__LCD_8h_1a54448cccf63e96a4981e5f63825c8420" kindref="member">CSK_QSPI_LCD_RXIO_Pos</ref>)</initializer>
+        <briefdescription>
+<para>SPI RX IO is kept unchanged or default (AUTO) </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" line="55" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" bodystart="55" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__QSPI__LCD_8h_1a5155b6b2bbda84a27ae8e932f44d21b6" prot="public" static="no">
+        <name>CSK_QSPI_LCD_RXIO_DMA</name>
+        <initializer>(0x01UL &lt;&lt; <ref refid="Driver__QSPI__LCD_8h_1a54448cccf63e96a4981e5f63825c8420" kindref="member">CSK_QSPI_LCD_RXIO_Pos</ref>)</initializer>
+        <briefdescription>
+<para>SPI RX with DMA. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" line="56" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" bodystart="56" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__QSPI__LCD_8h_1aab9db64b0c4c667d24f029e49de10a86" prot="public" static="no">
+        <name>CSK_QSPI_LCD_RXIO_PIO</name>
+        <initializer>(0x02UL &lt;&lt; <ref refid="Driver__QSPI__LCD_8h_1a54448cccf63e96a4981e5f63825c8420" kindref="member">CSK_QSPI_LCD_RXIO_Pos</ref>)</initializer>
+        <briefdescription>
+<para>SPI RX with PIO. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" line="57" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" bodystart="57" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__QSPI__LCD_8h_1aa6e8455dc3e469a8c3bfc201d425411a" prot="public" static="no">
+        <name>CSK_QSPI_LCD_RXIO_BOTH</name>
+        <initializer>(<ref refid="Driver__QSPI__LCD_8h_1a5155b6b2bbda84a27ae8e932f44d21b6" kindref="member">CSK_QSPI_LCD_RXIO_DMA</ref> | <ref refid="Driver__QSPI__LCD_8h_1aab9db64b0c4c667d24f029e49de10a86" kindref="member">CSK_QSPI_LCD_RXIO_PIO</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" line="58" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" bodystart="58" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__QSPI__LCD_8h_1aed16d4340b6dd4b758a361c207030fc7" prot="public" static="no">
+        <name>CSK_QSPI_LCD_RXIO_AUTO</name>
+        <initializer><ref refid="Driver__QSPI__LCD_8h_1aa6e8455dc3e469a8c3bfc201d425411a" kindref="member">CSK_QSPI_LCD_RXIO_BOTH</ref></initializer>
+        <briefdescription>
+<para>SPI RX: DMA preferred, PIO if DMA unavailable. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" line="59" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" bodystart="59" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__QSPI__LCD_8h_1ac7714804caacf19b64a4b0c768ea0d95" prot="public" static="no">
+        <name>CSK_QSPI_LCD_FRAME_FORMAT_Pos</name>
+        <initializer>8</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" line="63" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" bodystart="63" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__QSPI__LCD_8h_1ade10233d932775c0d1d6ddcf89b89a62" prot="public" static="no">
+        <name>CSK_QSPI_LCD_FRAME_FORMAT_Msk</name>
+        <initializer>(0xFUL &lt;&lt; <ref refid="Driver__QSPI__LCD_8h_1ac7714804caacf19b64a4b0c768ea0d95" kindref="member">CSK_QSPI_LCD_FRAME_FORMAT_Pos</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" line="64" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" bodystart="64" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__QSPI__LCD_8h_1a9726da6d78e78a654ef7bee83e4d159c" prot="public" static="no">
+        <name>CSK_QSPI_LCD_FRM_FMT_UNSET</name>
+        <initializer>(0UL &lt;&lt; <ref refid="Driver__QSPI__LCD_8h_1ac7714804caacf19b64a4b0c768ea0d95" kindref="member">CSK_QSPI_LCD_FRAME_FORMAT_Pos</ref>)</initializer>
+        <briefdescription>
+<para>SPI Frame Format is kept unchanged or default. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" line="65" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" bodystart="65" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__QSPI__LCD_8h_1af7d087599f2bdf165e802527a288885d" prot="public" static="no">
+        <name>CSK_QSPI_LCD_CPOL0_CPHA0</name>
+        <initializer>(1UL &lt;&lt; <ref refid="Driver__QSPI__LCD_8h_1ac7714804caacf19b64a4b0c768ea0d95" kindref="member">CSK_QSPI_LCD_FRAME_FORMAT_Pos</ref>)</initializer>
+        <briefdescription>
+<para>Clock Polarity 0, Clock Phase 0 (default) </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" line="66" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" bodystart="66" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__QSPI__LCD_8h_1a3dc70810128e890352b42a0a04d3ed1e" prot="public" static="no">
+        <name>CSK_QSPI_LCD_CPOL0_CPHA1</name>
+        <initializer>(2UL &lt;&lt; <ref refid="Driver__QSPI__LCD_8h_1ac7714804caacf19b64a4b0c768ea0d95" kindref="member">CSK_QSPI_LCD_FRAME_FORMAT_Pos</ref>)</initializer>
+        <briefdescription>
+<para>Clock Polarity 0, Clock Phase 1. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" line="67" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" bodystart="67" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__QSPI__LCD_8h_1a57434e145b359474dd4c4d93febb2641" prot="public" static="no">
+        <name>CSK_QSPI_LCD_CPOL1_CPHA0</name>
+        <initializer>(3UL &lt;&lt; <ref refid="Driver__QSPI__LCD_8h_1ac7714804caacf19b64a4b0c768ea0d95" kindref="member">CSK_QSPI_LCD_FRAME_FORMAT_Pos</ref>)</initializer>
+        <briefdescription>
+<para>Clock Polarity 1, Clock Phase 0. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" line="68" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" bodystart="68" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__QSPI__LCD_8h_1a8d7136b6fad4c20940554427de48c03a" prot="public" static="no">
+        <name>CSK_QSPI_LCD_CPOL1_CPHA1</name>
+        <initializer>(4UL &lt;&lt; <ref refid="Driver__QSPI__LCD_8h_1ac7714804caacf19b64a4b0c768ea0d95" kindref="member">CSK_QSPI_LCD_FRAME_FORMAT_Pos</ref>)</initializer>
+        <briefdescription>
+<para>Clock Polarity 1, Clock Phase 1. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" line="69" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" bodystart="69" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__QSPI__LCD_8h_1a4904bbfa71996abc36ab83bfa09ee4b6" prot="public" static="no">
+        <name>CSK_QSPI_LCD_DATA_BITS_Pos</name>
+        <initializer>12</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" line="74" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" bodystart="74" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__QSPI__LCD_8h_1af6b777592a95a4b5ee28abd0bc657c31" prot="public" static="no">
+        <name>CSK_QSPI_LCD_DATA_BITS_Msk</name>
+        <initializer>(0x3FUL &lt;&lt; <ref refid="Driver__QSPI__LCD_8h_1a4904bbfa71996abc36ab83bfa09ee4b6" kindref="member">CSK_QSPI_LCD_DATA_BITS_Pos</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" line="75" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" bodystart="75" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__QSPI__LCD_8h_1a1d5f1e6c6529c1bb5acd28c708d015ea" prot="public" static="no">
+        <name>CSK_QSPI_LCD_DATA_BITS_UNSET</name>
+        <initializer>(0UL &lt;&lt; <ref refid="Driver__QSPI__LCD_8h_1a4904bbfa71996abc36ab83bfa09ee4b6" kindref="member">CSK_QSPI_LCD_DATA_BITS_Pos</ref>)</initializer>
+        <briefdescription>
+<para>Number of Data bits is kept unchanged. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" line="76" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" bodystart="76" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__QSPI__LCD_8h_1acaa7cbd101abb1c0ddda9916750bbadd" prot="public" static="no">
+        <name>CSK_QSPI_LCD_DATA_BITS</name>
+        <param><defname>n</defname></param>
+        <initializer>(((n) &amp; 0x3F) &lt;&lt; <ref refid="Driver__QSPI__LCD_8h_1a4904bbfa71996abc36ab83bfa09ee4b6" kindref="member">CSK_QSPI_LCD_DATA_BITS_Pos</ref>)</initializer>
+        <briefdescription>
+<para>exception is 40(8+32), it means 8bit with DATA_MERGE </para>
+        </briefdescription>
+        <detaileddescription>
+<para>Number of Data bits, generally 1 &lt;= n &lt;= 32, the only </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" line="77" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" bodystart="77" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__QSPI__LCD_8h_1a971e2a4ab20c24774fd2a96cc7e568d8" prot="public" static="no">
+        <name>CSK_QSPI_LCD_BIT_ORDER_Pos</name>
+        <initializer>18</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" line="81" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" bodystart="81" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__QSPI__LCD_8h_1a848c43c2be7b52db8682a3e9322adaba" prot="public" static="no">
+        <name>CSK_QSPI_LCD_BIT_ORDER_Msk</name>
+        <initializer>(3UL &lt;&lt; <ref refid="Driver__QSPI__LCD_8h_1a971e2a4ab20c24774fd2a96cc7e568d8" kindref="member">CSK_QSPI_LCD_BIT_ORDER_Pos</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" line="82" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" bodystart="82" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__QSPI__LCD_8h_1a19388f12aabe260ed07a42f181990488" prot="public" static="no">
+        <name>CSK_QSPI_LCD_BIT_ORDER_UNSET</name>
+        <initializer>(0UL &lt;&lt; <ref refid="Driver__QSPI__LCD_8h_1a971e2a4ab20c24774fd2a96cc7e568d8" kindref="member">CSK_QSPI_LCD_BIT_ORDER_Pos</ref>)</initializer>
+        <briefdescription>
+<para>SPI Bit order is kept unchanged or default. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" line="83" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" bodystart="83" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__QSPI__LCD_8h_1a25d91f8271f25a37c8809b8f9be41d44" prot="public" static="no">
+        <name>CSK_QSPI_LCD_MSB_LSB</name>
+        <initializer>(1UL &lt;&lt; <ref refid="Driver__QSPI__LCD_8h_1a971e2a4ab20c24774fd2a96cc7e568d8" kindref="member">CSK_QSPI_LCD_BIT_ORDER_Pos</ref>)</initializer>
+        <briefdescription>
+<para>SPI Bit order from MSB to LSB (default) </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" line="84" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" bodystart="84" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__QSPI__LCD_8h_1a716951cf5b02273ed9d76bb498dd68f9" prot="public" static="no">
+        <name>CSK_QSPI_LCD_LSB_MSB</name>
+        <initializer>(2UL &lt;&lt; <ref refid="Driver__QSPI__LCD_8h_1a971e2a4ab20c24774fd2a96cc7e568d8" kindref="member">CSK_QSPI_LCD_BIT_ORDER_Pos</ref>)</initializer>
+        <briefdescription>
+<para>SPI Bit order from LSB to MSB. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" line="85" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" bodystart="85" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__QSPI__LCD_8h_1aa9b7a9d4772110a337f4e03e4a8d3a8c" prot="public" static="no">
+        <name>CSK_QSPI_LCD_CMD_PHASE_Pos</name>
+        <initializer>20</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" line="89" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" bodystart="89" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__QSPI__LCD_8h_1a076301e0e5df490bfe6d0b4878e32008" prot="public" static="no">
+        <name>CSK_QSPI_LCD_CMD_PHASE_Msk</name>
+        <initializer>(0x1UL &lt;&lt; <ref refid="Driver__QSPI__LCD_8h_1aa9b7a9d4772110a337f4e03e4a8d3a8c" kindref="member">CSK_QSPI_LCD_CMD_PHASE_Pos</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" line="90" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" bodystart="90" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__QSPI__LCD_8h_1a73c2a42c416639426ad89a8b2033b854" prot="public" static="no">
+        <name>CSK_QSPI_LCD_CMD_PHASE_DISABLE</name>
+        <initializer>(0x0UL &lt;&lt; <ref refid="Driver__QSPI__LCD_8h_1aa9b7a9d4772110a337f4e03e4a8d3a8c" kindref="member">CSK_QSPI_LCD_CMD_PHASE_Pos</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" line="91" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" bodystart="91" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__QSPI__LCD_8h_1a1b47b50a967dbfd97402f49214f6d909" prot="public" static="no">
+        <name>CSK_QSPI_LCD_CMD_PHASE_ENABLE</name>
+        <initializer>(0x1UL &lt;&lt; <ref refid="Driver__QSPI__LCD_8h_1aa9b7a9d4772110a337f4e03e4a8d3a8c" kindref="member">CSK_QSPI_LCD_CMD_PHASE_Pos</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" line="92" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" bodystart="92" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__QSPI__LCD_8h_1a1c513a6841f8ae04bc75fccb89158af6" prot="public" static="no">
+        <name>CSK_QSPI_LCD_ADDR_PHASE_Pos</name>
+        <initializer>21</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" line="95" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" bodystart="95" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__QSPI__LCD_8h_1a20e717efd72b9478c5996203e288f80e" prot="public" static="no">
+        <name>CSK_QSPI_LCD_ADDR_PHASE_Msk</name>
+        <initializer>(0x1UL &lt;&lt; <ref refid="Driver__QSPI__LCD_8h_1a1c513a6841f8ae04bc75fccb89158af6" kindref="member">CSK_QSPI_LCD_ADDR_PHASE_Pos</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" line="96" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" bodystart="96" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__QSPI__LCD_8h_1aaa6c25ea9b2e60c0eda627e91ea0de03" prot="public" static="no">
+        <name>CSK_QSPI_LCD_ADDR_PHASE_DISABLE</name>
+        <initializer>(0x0UL &lt;&lt; <ref refid="Driver__QSPI__LCD_8h_1a1c513a6841f8ae04bc75fccb89158af6" kindref="member">CSK_QSPI_LCD_ADDR_PHASE_Pos</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" line="97" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" bodystart="97" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__QSPI__LCD_8h_1ab9d783a670e9d5cde2c8dcf02bc04585" prot="public" static="no">
+        <name>CSK_QSPI_LCD_ADDR_PHASE_ENABLE</name>
+        <initializer>(0x1UL &lt;&lt; <ref refid="Driver__QSPI__LCD_8h_1a1c513a6841f8ae04bc75fccb89158af6" kindref="member">CSK_QSPI_LCD_ADDR_PHASE_Pos</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" line="98" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" bodystart="98" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__QSPI__LCD_8h_1ac123a83768d84c029eb70d00521b50d4" prot="public" static="no">
+        <name>CSK_QSPI_LCD_ADDR_PHASE_FMT_Pos</name>
+        <initializer>22</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" line="99" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" bodystart="99" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__QSPI__LCD_8h_1a9ca42f1d78b951bfb8792a970eaa0ffd" prot="public" static="no">
+        <name>CSK_QSPI_LCD_ADDR_PHASE_FMT_Msk</name>
+        <initializer>(0x3UL &lt;&lt; <ref refid="Driver__QSPI__LCD_8h_1ac123a83768d84c029eb70d00521b50d4" kindref="member">CSK_QSPI_LCD_ADDR_PHASE_FMT_Pos</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" line="100" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" bodystart="100" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__QSPI__LCD_8h_1a0430ee6ae3cf09b329933fe017cc8fa5" prot="public" static="no">
+        <name>CSK_QSPI_LCD_ADDR_PHASE_1BYTES</name>
+        <initializer>(0x0UL &lt;&lt; <ref refid="Driver__QSPI__LCD_8h_1ac123a83768d84c029eb70d00521b50d4" kindref="member">CSK_QSPI_LCD_ADDR_PHASE_FMT_Pos</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" line="101" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" bodystart="101" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__QSPI__LCD_8h_1ab9433971649918746a9b3b382ba60735" prot="public" static="no">
+        <name>CSK_QSPI_LCD_ADDR_PHASE_2BYTES</name>
+        <initializer>(0x1UL &lt;&lt; <ref refid="Driver__QSPI__LCD_8h_1ac123a83768d84c029eb70d00521b50d4" kindref="member">CSK_QSPI_LCD_ADDR_PHASE_FMT_Pos</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" line="102" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" bodystart="102" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__QSPI__LCD_8h_1ac64e85be5f8e57027af56cc390bdf7d7" prot="public" static="no">
+        <name>CSK_QSPI_LCD_ADDR_PHASE_3BYTES</name>
+        <initializer>(0x2UL &lt;&lt; <ref refid="Driver__QSPI__LCD_8h_1ac123a83768d84c029eb70d00521b50d4" kindref="member">CSK_QSPI_LCD_ADDR_PHASE_FMT_Pos</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" line="103" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" bodystart="103" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__QSPI__LCD_8h_1a3b1fe983915ccbe38d3b3bc1ce199931" prot="public" static="no">
+        <name>CSK_QSPI_LCD_ADDR_PHASE_4BYTES</name>
+        <initializer>(0x3UL &lt;&lt; <ref refid="Driver__QSPI__LCD_8h_1ac123a83768d84c029eb70d00521b50d4" kindref="member">CSK_QSPI_LCD_ADDR_PHASE_FMT_Pos</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" line="104" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" bodystart="104" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__QSPI__LCD_8h_1a52c56f0578068f6f89c374ebeb8c31ee" prot="public" static="no">
+        <name>CSK_QSPI_LCD_REG_ADDR_PHASE_FMT_Pos</name>
+        <initializer>16</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" line="105" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" bodystart="105" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__QSPI__LCD_8h_1aa12f52e2acd324d0eed40b6a05506a0c" prot="public" static="no">
+        <name>CSK_QSPI_LCD_EXCL_OP_Pos</name>
+        <initializer>24</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" line="110" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" bodystart="110" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__QSPI__LCD_8h_1a7324debd239fe1e719743f6c3ced6ff7" prot="public" static="no">
+        <name>CSK_QSPI_LCD_EXCL_OP_Msk</name>
+        <initializer>(0xFUL &lt;&lt; <ref refid="Driver__QSPI__LCD_8h_1aa12f52e2acd324d0eed40b6a05506a0c" kindref="member">CSK_QSPI_LCD_EXCL_OP_Pos</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" line="111" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" bodystart="111" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__QSPI__LCD_8h_1a66e8713b1116e650a0583e77b23ba16d" prot="public" static="no">
+        <name>CSK_QSPI_LCD_EXCL_OP_UNSET</name>
+        <initializer>(0UL &lt;&lt; <ref refid="Driver__QSPI__LCD_8h_1aa12f52e2acd324d0eed40b6a05506a0c" kindref="member">CSK_QSPI_LCD_EXCL_OP_Pos</ref>)</initializer>
+        <briefdescription>
+<para>NO exclusive operations. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" line="112" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" bodystart="112" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__QSPI__LCD_8h_1ab0b67d10e3605810d3b8994c07dc6839" prot="public" static="no">
+        <name>CSK_QSPI_LCD_SET_BUS_SPEED</name>
+        <initializer>(1UL &lt;&lt; <ref refid="Driver__QSPI__LCD_8h_1aa12f52e2acd324d0eed40b6a05506a0c" kindref="member">CSK_QSPI_LCD_EXCL_OP_Pos</ref>)</initializer>
+        <briefdescription>
+<para>Set Bus Speed in bps; arg = value. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" line="113" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" bodystart="113" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__QSPI__LCD_8h_1aafea6332dc079576d955e1c160c66728" prot="public" static="no">
+        <name>CSK_QSPI_LCD_GET_BUS_SPEED</name>
+        <initializer>(2UL &lt;&lt; <ref refid="Driver__QSPI__LCD_8h_1aa12f52e2acd324d0eed40b6a05506a0c" kindref="member">CSK_QSPI_LCD_EXCL_OP_Pos</ref>)</initializer>
+        <briefdescription>
+<para>Get Bus Speed in bps. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" line="114" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" bodystart="114" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__QSPI__LCD_8h_1acc6b33ecd32bb28ee2c2d7d3b85a322f" prot="public" static="no">
+        <name>CSK_QSPI_LCD_ABORT_TRANSFER</name>
+        <initializer>(3UL &lt;&lt; <ref refid="Driver__QSPI__LCD_8h_1aa12f52e2acd324d0eed40b6a05506a0c" kindref="member">CSK_QSPI_LCD_EXCL_OP_Pos</ref>)</initializer>
+        <briefdescription>
+<para>Abort current data transfer, arg: </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" line="115" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" bodystart="115" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__QSPI__LCD_8h_1aaa1d9728c31619d648eabe07c96128cd" prot="public" static="no">
+        <name>CSK_QSPI_LCD_RESET_FIFO</name>
+        <initializer>(4UL &lt;&lt; <ref refid="Driver__QSPI__LCD_8h_1aa12f52e2acd324d0eed40b6a05506a0c" kindref="member">CSK_QSPI_LCD_EXCL_OP_Pos</ref>)</initializer>
+        <briefdescription>
+<para>Reset RX/TX FIFO, arg=1: RX FIFO,. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" line="117" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" bodystart="117" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__QSPI__LCD_8h_1ada509882bcc82e8ebf043d5127b78e64" prot="public" static="no">
+        <name>CSK_QSPI_LCD_SET_ADV_ATTR</name>
+        <initializer>(5UL &lt;&lt; <ref refid="Driver__QSPI__LCD_8h_1aa12f52e2acd324d0eed40b6a05506a0c" kindref="member">CSK_QSPI_LCD_EXCL_OP_Pos</ref>)</initializer>
+        <briefdescription>
+<para>Set advanced attributes, arg = pointer to <ref refid="structSPI__ADV__ATTR" kindref="compound">SPI_ADV_ATTR</ref>. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" line="119" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" bodystart="119" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__QSPI__LCD_8h_1ad080db14317c93acdea170b949bd977f" prot="public" static="no">
+        <name>CSK_QSPI_LCD_DMA_Pos</name>
+        <initializer>28</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" line="122" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" bodystart="122" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__QSPI__LCD_8h_1ac26efde970b68107d2bbe2cb8dfacbe6" prot="public" static="no">
+        <name>CSK_QSPI_LCD_DMA_Msk</name>
+        <initializer>(0x3UL &lt;&lt; <ref refid="Driver__QSPI__LCD_8h_1ad080db14317c93acdea170b949bd977f" kindref="member">CSK_QSPI_LCD_DMA_Pos</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" line="123" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" bodystart="123" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__QSPI__LCD_8h_1ad8cfb44a7c9222feb637435fd800ec1e" prot="public" static="no">
+        <name>CSK_QSPI_LCD_DMA_UNSET</name>
+        <initializer>(0x0UL &lt;&lt; <ref refid="Driver__QSPI__LCD_8h_1ad080db14317c93acdea170b949bd977f" kindref="member">CSK_QSPI_LCD_DMA_Pos</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" line="124" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" bodystart="124" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__QSPI__LCD_8h_1a89cebbb16586069147f5c423a030d708" prot="public" static="no">
+        <name>CSK_QSPI_LCD_DMA_ENABLE</name>
+        <initializer>(0x1UL &lt;&lt; <ref refid="Driver__QSPI__LCD_8h_1ad080db14317c93acdea170b949bd977f" kindref="member">CSK_QSPI_LCD_DMA_Pos</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" line="125" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" bodystart="125" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__QSPI__LCD_8h_1a8d26c3fc43fe0f48b57177e055878b13" prot="public" static="no">
+        <name>CSK_QSPI_LCD_DMA_DISABLE</name>
+        <initializer>(0x2UL &lt;&lt; <ref refid="Driver__QSPI__LCD_8h_1ad080db14317c93acdea170b949bd977f" kindref="member">CSK_QSPI_LCD_DMA_Pos</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" line="126" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" bodystart="126" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__QSPI__LCD_8h_1a35dcf17f421dc4fd65260e8c99199d89" prot="public" static="no">
+        <name>CSK_QSPI_LCD_DMA_SIZE</name>
+        <initializer>(0x3UL &lt;&lt; <ref refid="Driver__QSPI__LCD_8h_1ad080db14317c93acdea170b949bd977f" kindref="member">CSK_QSPI_LCD_DMA_Pos</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" line="127" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" bodystart="127" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__QSPI__LCD_8h_1a420e7fae62128badd3b133a8e986c21b" prot="public" static="no">
+        <name>CSK_QSPI_LCD_ERROR_MODE</name>
+        <initializer>(<ref refid="Driver__Common_8h_1ac896598d5b16628436914bc6fa295259" kindref="member">CSK_DRIVER_ERROR_SPECIFIC</ref> - 1)</initializer>
+        <briefdescription>
+<para>Specified Mode not supported. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" line="131" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" bodystart="131" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__QSPI__LCD_8h_1ae7603e37f4e0df23623ed2666f86b816" prot="public" static="no">
+        <name>CSK_QSPI_LCD_ERROR_FRAME_FORMAT</name>
+        <initializer>(<ref refid="Driver__Common_8h_1ac896598d5b16628436914bc6fa295259" kindref="member">CSK_DRIVER_ERROR_SPECIFIC</ref> - 2)</initializer>
+        <briefdescription>
+<para>Specified Frame Format not supported. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" line="132" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" bodystart="132" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__QSPI__LCD_8h_1a638387d2d7481c07334c90534e9aa406" prot="public" static="no">
+        <name>CSK_QSPI_LCD_ERROR_DATA_BITS</name>
+        <initializer>(<ref refid="Driver__Common_8h_1ac896598d5b16628436914bc6fa295259" kindref="member">CSK_DRIVER_ERROR_SPECIFIC</ref> - 3)</initializer>
+        <briefdescription>
+<para>Specified number of Data bits not supported. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" line="133" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" bodystart="133" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__QSPI__LCD_8h_1a12dfb8ca59b43ee663a9b7af91c2350a" prot="public" static="no">
+        <name>CSK_QSPI_LCD_ERROR_BIT_ORDER</name>
+        <initializer>(<ref refid="Driver__Common_8h_1ac896598d5b16628436914bc6fa295259" kindref="member">CSK_DRIVER_ERROR_SPECIFIC</ref> - 4)</initializer>
+        <briefdescription>
+<para>Specified Bit order not supported. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" line="134" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" bodystart="134" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__QSPI__LCD_8h_1afb5013100f0618aa19c028c68de78817" prot="public" static="no">
+        <name>CSK_QSPI_LCD_STS_BUSY_MASK</name>
+        <initializer>(0x1 &lt;&lt; 0)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" line="159" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" bodystart="159" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__QSPI__LCD_8h_1aa1db509d1d3ff921b1747d66709d86cd" prot="public" static="no">
+        <name>CSK_QSPI_LCD_STS_NEND_MASK</name>
+        <initializer>(0x1 &lt;&lt; 1)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" line="160" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" bodystart="160" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__QSPI__LCD_8h_1a8aef5290f0873561c61537fc13d4e120" prot="public" static="no">
+        <name>CSK_QSPI_LCD_STS_OVF_MASK</name>
+        <initializer>(0x1 &lt;&lt; 2)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" line="161" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" bodystart="161" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__QSPI__LCD_8h_1a3e169ba5a234f05d6c737774d7b3982f" prot="public" static="no">
+        <name>CSK_QSPI_LCD_STS_UNF_MASK</name>
+        <initializer>(0x1 &lt;&lt; 3)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" line="162" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" bodystart="162" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__QSPI__LCD_8h_1a7b6a9bca5d21277e8841f0083fe04d37" prot="public" static="no">
+        <name>CSK_QSPI_LCD_STS_RXSYNC_MASK</name>
+        <initializer>(0x1 &lt;&lt; 8)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" line="163" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" bodystart="163" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__QSPI__LCD_8h_1a4ced6a1183f3f9df8f4b6ee01aab7a0d" prot="public" static="no">
+        <name>CSK_QSPI_LCD_STS_TX_MODE_OFFSET</name>
+        <initializer>(4)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" line="165" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" bodystart="165" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__QSPI__LCD_8h_1a32408de137e7bf8056355b64a224a288" prot="public" static="no">
+        <name>CSK_QSPI_LCD_STS_RX_MODE_OFFSET</name>
+        <initializer>(6)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" line="166" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" bodystart="166" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__QSPI__LCD_8h_1a89e7f4ba43f18f4cb9178ed64d966279" prot="public" static="no">
+        <name>CSK_QSPI_LCD_STS_TX_MODE</name>
+        <param><defname>status</defname></param>
+        <initializer>(((status) &gt;&gt; <ref refid="Driver__QSPI__LCD_8h_1a4ced6a1183f3f9df8f4b6ee01aab7a0d" kindref="member">CSK_QSPI_LCD_STS_TX_MODE_OFFSET</ref>) &amp; 0x3)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" line="167" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" bodystart="167" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__QSPI__LCD_8h_1aa3adc1f4f2d789edcd3f776bfb8a989d" prot="public" static="no">
+        <name>CSK_QSPI_LCD_STS_RX_MODE</name>
+        <param><defname>status</defname></param>
+        <initializer>(((status) &gt;&gt; <ref refid="Driver__QSPI__LCD_8h_1a32408de137e7bf8056355b64a224a288" kindref="member">CSK_QSPI_LCD_STS_RX_MODE_OFFSET</ref>) &amp; 0x3)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" line="168" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" bodystart="168" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__QSPI__LCD_8h_1a74edf535754ed45b8e911ce5997d2da1" prot="public" static="no">
+        <name>CSK_QSPI_LCD_ATTR_RX_NSYNCA</name>
+        <initializer>(1 &lt;&lt; 0)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" line="178" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" bodystart="178" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__QSPI__LCD_8h_1aa5cdcf6bbeef872b6b911d1c52445032" prot="public" static="no">
+        <name>CSK_QSPI_LCD_ATTR_TX_NSYNCA</name>
+        <initializer>(1 &lt;&lt; 1)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" line="179" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" bodystart="179" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__QSPI__LCD_8h_1aa1cebb74d8186077ec9266c345b801f3" prot="public" static="no">
+        <name>CSK_QSPI_LCD_ATTR_RX_DMACH_PRIO</name>
+        <initializer>(1 &lt;&lt; 2)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" line="180" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" bodystart="180" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__QSPI__LCD_8h_1a62aa74f3111481a9c545c10b60cdc2a7" prot="public" static="no">
+        <name>CSK_QSPI_LCD_ATTR_TX_DMACH_PRIO</name>
+        <initializer>(1 &lt;&lt; 3)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" line="181" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" bodystart="181" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__QSPI__LCD_8h_1a61bff46cac9d21a10e5233258e69712e" prot="public" static="no">
+        <name>CSK_QSPI_LCD_ATTR_RX_DMACH_RSVD</name>
+        <initializer>(1 &lt;&lt; 4)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" line="182" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" bodystart="182" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__QSPI__LCD_8h_1ad6f5ae4da12c050a609b5f383c4a7da6" prot="public" static="no">
+        <name>CSK_QSPI_LCD_ATTR_TX_DMACH_RSVD</name>
+        <initializer>(1 &lt;&lt; 5)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" line="183" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" bodystart="183" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__QSPI__LCD_8h_1a8b8a81bbe4692257ac1c50a03a95b30f" prot="public" static="no">
+        <name>CSK_QSPI_LCD_ATTR_RX_DMA_BSIZE</name>
+        <initializer>(1 &lt;&lt; 6)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" line="184" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" bodystart="184" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__QSPI__LCD_8h_1a44a9326f81f8b22eae9c5b590f19718d" prot="public" static="no">
+        <name>CSK_QSPI_LCD_ATTR_TX_DMA_BSIZE</name>
+        <initializer>(1 &lt;&lt; 7)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" line="185" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" bodystart="185" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__QSPI__LCD_8h_1a0b576b64e4fc1b3af70342612cba1bbc" prot="public" static="no">
+        <name>CSK_QSPI_LCD_ATTR_RXDMA_WAIT_ODDS</name>
+        <initializer>(1 &lt;&lt; 8)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" line="186" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" bodystart="186" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__QSPI__LCD_8h_1abfd5c9a5f19c36992e888bbc86c1f8eb" prot="public" static="no">
+        <name>CSK_QSPI_LCD_EVENT_TRANSFER_COMPLETE</name>
+        <initializer>(1UL &lt;&lt; 0)</initializer>
+        <briefdescription>
+<para><zwj/>****** SPI Event *****<zwj/>/ </para>
+        </briefdescription>
+        <detaileddescription>
+<para>Data Transfer completed </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" line="191" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" bodystart="191" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__QSPI__LCD_8h_1a45737748cea8e1f619d4d46230a71edc" prot="public" static="no">
+        <name>CSK_QSPI_LCD_EVENT_DATA_LOST</name>
+        <initializer>(1UL &lt;&lt; 1)</initializer>
+        <briefdescription>
+<para>Data lost: Receive overflow / Transmit underflow. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" line="192" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" bodystart="192" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__QSPI__LCD_8h_1a894ee58d69d1ff3c5e23b6ccf2798879" prot="public" static="no">
+        <name>CSK_QSPI_LCD_EVENT_SLV_CMD_R</name>
+        <initializer>(1UL &lt;&lt; 3)</initializer>
+        <briefdescription>
+<para>Slave mode, receive read command. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" line="193" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" bodystart="193" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__QSPI__LCD_8h_1a30d11691c9d6d09e294a932d0aecfa4c" prot="public" static="no">
+        <name>CSK_QSPI_LCD_EVENT_SLV_CMD_W</name>
+        <initializer>(1UL &lt;&lt; 4)</initializer>
+        <briefdescription>
+<para>Slave mode, receive write command. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" line="194" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" bodystart="194" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__QSPI__LCD_8h_1a6274a932f07e4c6a7c8e0f1250f32908" prot="public" static="no">
+        <name>CSK_QSPI_LCD_EVENT_SLV_CMD_S</name>
+        <initializer>(1UL &lt;&lt; 5)</initializer>
+        <briefdescription>
+<para>Slave mode, receive read status command. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" line="195" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" bodystart="195" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="enum">
+      <memberdef kind="enum" id="Driver__QSPI__LCD_8h_1a76996e79bd80427caa21c0a1d3d08289" prot="public" static="no" strong="no">
+        <type></type>
+        <name>em_CSK_QSPI_LCD_LANE_NUM</name>
+        <enumvalue id="Driver__QSPI__LCD_8h_1a76996e79bd80427caa21c0a1d3d08289a39abb901e13948c831f388243b377ddc" prot="public">
+          <name>CSK_QSPI_LCD_LANE_NUM_SINGLE</name>
+          <initializer>= 0</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="Driver__QSPI__LCD_8h_1a76996e79bd80427caa21c0a1d3d08289af336d465378484c99170b5c1a999e1d4" prot="public">
+          <name>CSK_QSPI_LCD_LANE_NUM_DUAL</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="Driver__QSPI__LCD_8h_1a76996e79bd80427caa21c0a1d3d08289af2d0094fa60c14835357ae97990499db" prot="public">
+          <name>CSK_QSPI_LCD_LANE_NUM_QUAD</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="Driver__QSPI__LCD_8h_1a76996e79bd80427caa21c0a1d3d08289a2f88f0bb165bcb4f242d0036067ba561" prot="public">
+          <name>CSK_QSPI_LCD_LANE_NUM_BUTT</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" line="14" column="1" bodyfile="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" bodystart="14" bodyend="19"/>
+      </memberdef>
+      <memberdef kind="enum" id="Driver__QSPI__LCD_8h_1afbb098fc89f09e9c768fa549a364553c" prot="public" static="no" strong="no">
+        <type></type>
+        <name>em_CSK_QSPI_LCD_Mode</name>
+        <enumvalue id="Driver__QSPI__LCD_8h_1afbb098fc89f09e9c768fa549a364553cab42d07990612379324ba0887c38c304f" prot="public">
+          <name>CSK_QSPI_LCD_MODE_NORMAL</name>
+          <initializer>= 0</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="Driver__QSPI__LCD_8h_1afbb098fc89f09e9c768fa549a364553ca2313e246d5fafc92861c4d2f4987f5c6" prot="public">
+          <name>CSK_QSPI_LCD_MODE_888_TO_666</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="Driver__QSPI__LCD_8h_1afbb098fc89f09e9c768fa549a364553cab5e53f429cbc6304885c3db8d1336677" prot="public">
+          <name>CSK_QSPI_LCD_MODE_ARGB_TO_666</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="Driver__QSPI__LCD_8h_1afbb098fc89f09e9c768fa549a364553ca790c661e825b726f71a634a23dbc8524" prot="public">
+          <name>CSK_QSPI_LCD_MODE_ARGB_TO_888</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="Driver__QSPI__LCD_8h_1afbb098fc89f09e9c768fa549a364553ca9c2771375ca0f708de37d5522e69188b" prot="public">
+          <name>CSK_QSPI_LCD_MODE_BUTT</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" line="22" column="1" bodyfile="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" bodystart="22" bodyend="28"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="typedef">
+      <memberdef kind="typedef" id="Driver__QSPI__LCD_8h_1a2954f61068626eaa43f918fca5eace35" prot="public" static="no">
+        <type>enum _em_CSK_QSPI_LCD_IOMode</type>
+        <definition>typedef enum _em_CSK_QSPI_LCD_IOMode em_CSK_QSPI_LCD_IOMode</definition>
+        <argsstring></argsstring>
+        <name>em_CSK_QSPI_LCD_IOMode</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" line="141" column="24"/>
+      </memberdef>
+      <memberdef kind="typedef" id="Driver__QSPI__LCD_8h_1a2a6453fbf9dc3f9a2c8cebbdbd0a6c4a" prot="public" static="no">
+        <type>struct _CSK_QSPI_LCD_STATUS_BIT</type>
+        <definition>typedef struct _CSK_QSPI_LCD_STATUS_BIT CSK_QSPI_LCD_STATUS_BIT</definition>
+        <argsstring></argsstring>
+        <name>CSK_QSPI_LCD_STATUS_BIT</name>
+        <briefdescription>
+<para>SPI Status. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" line="157" column="25"/>
+      </memberdef>
+      <memberdef kind="typedef" id="Driver__QSPI__LCD_8h_1a67d78aaf6148b4e2515febad2840c8a9" prot="public" static="no">
+        <type>void(*</type>
+        <definition>void QSPI_LCD_SignalEvent_t</definition>
+        <argsstring>)(uint32_t event, uint32_t usr_param)</argsstring>
+        <name>QSPI_LCD_SignalEvent_t</name>
+        <briefdescription>
+<para>Signal SPI Events. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">event</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>SPI event notification mask </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="in">usr_param</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>user parameter </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>none </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" line="205" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" bodystart="206" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="func">
+      <memberdef kind="function" id="Driver__QSPI__LCD_8h_1a65143158fa94c362494e05bae3830b87" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="Driver__Common_8h_1a5bb0cc88f57371dda97b753ecd447a99" kindref="member">CSK_DRIVER_VERSION</ref></type>
+        <definition>CSK_DRIVER_VERSION QSPI_LCD_GetVersion</definition>
+        <argsstring>()</argsstring>
+        <name>QSPI_LCD_GetVersion</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" line="215" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/qspi_lcd/qspi_lcd.c" bodystart="208" bodyend="211" declfile="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" declline="215" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__QSPI__LCD_8h_1a131213419af0384619783fed7763d137" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void *</type>
+        <definition>void * QSPI_LCD</definition>
+        <argsstring>()</argsstring>
+        <name>QSPI_LCD</name>
+        <briefdescription>
+<para>Get QSPI_LCD device instance. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="return"><para>QSPI_LCD device instance </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" line="223" column="6" bodyfile="arcs-base/hal/chip/arcs/driver/qspi_lcd/qspi_lcd.c" bodystart="69" bodyend="69" declfile="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" declline="223" declcolumn="6"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__QSPI__LCD_8h_1abfa938fa681ad1c99585d91fd7f7801c" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>uint32_t</type>
+        <definition>uint32_t QSPI_LCD_Buf</definition>
+        <argsstring>(void)</argsstring>
+        <name>QSPI_LCD_Buf</name>
+        <param>
+          <type>void</type>
+        </param>
+        <briefdescription>
+<para>Return RGB BUF instance. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="return"><para>Instance of RGB </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" line="231" column="10" bodyfile="arcs-base/hal/chip/arcs/driver/qspi_lcd/qspi_lcd.c" bodystart="72" bodyend="75" declfile="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" declline="231" declcolumn="10"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__QSPI__LCD_8h_1accc586d1caea2457a23b598e1d1cf39d" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t QSPI_LCD_Initialize</definition>
+        <argsstring>(void *spi_dev, QSPI_LCD_SignalEvent_t cb_event, uint32_t usr_param)</argsstring>
+        <name>QSPI_LCD_Initialize</name>
+        <param>
+          <type>void *</type>
+          <declname>spi_dev</declname>
+        </param>
+        <param>
+          <type><ref refid="Driver__QSPI__LCD_8h_1a67d78aaf6148b4e2515febad2840c8a9" kindref="member">QSPI_LCD_SignalEvent_t</ref></type>
+          <declname>cb_event</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>usr_param</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" line="243" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/qspi_lcd/qspi_lcd.c" bodystart="247" bodyend="263" declfile="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" declline="243" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__QSPI__LCD_8h_1a6f77415381a848b7421ae98577043509" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t QSPI_LCD_Uninitialize</definition>
+        <argsstring>(void *spi_dev)</argsstring>
+        <name>QSPI_LCD_Uninitialize</name>
+        <param>
+          <type>void *</type>
+          <declname>spi_dev</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" line="253" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/qspi_lcd/qspi_lcd.c" bodystart="268" bodyend="285" declfile="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" declline="253" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__QSPI__LCD_8h_1ada72d7119d4027fa49580d94aa3e5246" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t QSPI_LCD_Send</definition>
+        <argsstring>(void *spi_dev, const void *data, uint32_t num)</argsstring>
+        <name>QSPI_LCD_Send</name>
+        <param>
+          <type>void *</type>
+          <declname>spi_dev</declname>
+        </param>
+        <param>
+          <type>const void *</type>
+          <declname>data</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>num</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" line="265" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/qspi_lcd/qspi_lcd.c" bodystart="425" bodyend="529" declfile="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" declline="265" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__QSPI__LCD_8h_1ad076e0803479900cb498fac1880ac4a2" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void QSPI_LCD_Wait_Done</definition>
+        <argsstring>(void *spi_dev)</argsstring>
+        <name>QSPI_LCD_Wait_Done</name>
+        <param>
+          <type>void *</type>
+          <declname>spi_dev</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" line="272" column="6" bodyfile="arcs-base/hal/chip/arcs/driver/qspi_lcd/qspi_lcd.c" bodystart="533" bodyend="556" declfile="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" declline="272" declcolumn="6"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__QSPI__LCD_8h_1aae603208e44ee9658a603e34620ca1bf" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t QSPI_LCD_PowerControl</definition>
+        <argsstring>(void *spi_dev, CSK_POWER_STATE state)</argsstring>
+        <name>QSPI_LCD_PowerControl</name>
+        <param>
+          <type>void *</type>
+          <declname>spi_dev</declname>
+        </param>
+        <param>
+          <type><ref refid="Driver__Common_8h_1acbec325fbdaf2e9c14bb4ddcef23d224" kindref="member">CSK_POWER_STATE</ref></type>
+          <declname>state</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" line="283" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/qspi_lcd/qspi_lcd.c" bodystart="290" bodyend="382" declfile="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" declline="283" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__QSPI__LCD_8h_1adf6be93587fdf8dbd5087228ff2feca0" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t QSPI_LCD_Control</definition>
+        <argsstring>(void *spi_dev, uint32_t control, uint32_t arg)</argsstring>
+        <name>QSPI_LCD_Control</name>
+        <param>
+          <type>void *</type>
+          <declname>spi_dev</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>control</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>arg</declname>
+        </param>
+        <briefdescription>
+<para>Control QSPI Interface. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">spi_dev</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pointer to SPI device instance </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="in">control</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Operation </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="in">arg</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Argument of operation (optional) </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>common execution_status and driver specific spi_execution_status </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" line="295" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/qspi_lcd/qspi_lcd.c" bodystart="604" bodyend="788" declfile="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" declline="295" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__QSPI__LCD_8h_1ae2c479fce0c4b8405e29efe189b57f5d" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>uint32_t</type>
+        <definition>uint32_t QSPI_LCD_SetLaneNum</definition>
+        <argsstring>(void *spi_dev, em_CSK_QSPI_LCD_LANE_NUM lane_num)</argsstring>
+        <name>QSPI_LCD_SetLaneNum</name>
+        <param>
+          <type>void *</type>
+          <declname>spi_dev</declname>
+        </param>
+        <param>
+          <type><ref refid="Driver__QSPI__LCD_8h_1a76996e79bd80427caa21c0a1d3d08289" kindref="member">em_CSK_QSPI_LCD_LANE_NUM</ref></type>
+          <declname>lane_num</declname>
+        </param>
+        <briefdescription>
+<para>Set QSPI transfer single or dual or quad. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">spi_dev</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pointer to SPI device instance </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="in">CSK_QSPI_LCD_LANE_NUM_QUAD/</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>CSK_QSPI_LCD_LANE_NUM_DUAL/ CSK_QSPI_LCD_LANE_NUM_QUAD </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>execution_status </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" line="306" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/qspi_lcd/qspi_lcd.c" bodystart="977" bodyend="985" declfile="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" declline="306" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__QSPI__LCD_8h_1a4644b15a8814ee274a56f6eb7d8c5d7f" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>uint32_t</type>
+        <definition>uint32_t QSPI_LCD_SetDatLength</definition>
+        <argsstring>(void *spi_dev, uint8_t length)</argsstring>
+        <name>QSPI_LCD_SetDatLength</name>
+        <param>
+          <type>void *</type>
+          <declname>spi_dev</declname>
+        </param>
+        <param>
+          <type>uint8_t</type>
+          <declname>length</declname>
+        </param>
+        <briefdescription>
+<para>Set QSPI transfer data length. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">spi_dev</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pointer to SPI device instance </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="in">format</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>8/16/24/32 </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>execution_status </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" line="317" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/qspi_lcd/qspi_lcd.c" bodystart="989" bodyend="1003" declfile="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" declline="317" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__QSPI__LCD_8h_1a3a1665f0441134c7acaf1f67614ae90e" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>uint32_t</type>
+        <definition>uint32_t QSPI_LCD_SetLcdMode</definition>
+        <argsstring>(void *spi_dev, em_CSK_QSPI_LCD_Mode mode)</argsstring>
+        <name>QSPI_LCD_SetLcdMode</name>
+        <param>
+          <type>void *</type>
+          <declname>spi_dev</declname>
+        </param>
+        <param>
+          <type><ref refid="Driver__QSPI__LCD_8h_1afbb098fc89f09e9c768fa549a364553c" kindref="member">em_CSK_QSPI_LCD_Mode</ref></type>
+          <declname>mode</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" line="328" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/qspi_lcd/qspi_lcd.c" bodystart="1007" bodyend="1015" declfile="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" declline="328" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__QSPI__LCD_8h_1a0f50c82007ce77b42a1fec94d4049b36" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t QSPI_LCD_GetStatus</definition>
+        <argsstring>(void *spi_dev, CSK_QSPI_LCD_STATUS *status)</argsstring>
+        <name>QSPI_LCD_GetStatus</name>
+        <param>
+          <type>void *</type>
+          <declname>spi_dev</declname>
+        </param>
+        <param>
+          <type><ref refid="unionCSK__QSPI__LCD__STATUS" kindref="compound">CSK_QSPI_LCD_STATUS</ref> *</type>
+          <declname>status</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" line="339" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/qspi_lcd/qspi_lcd.c" bodystart="852" bodyend="862" declfile="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" declline="339" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__QSPI__LCD_8h_1aa2c7864d31c72490a987759d854f995c" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>QSPI_LCD_SetDMASize</definition>
+        <argsstring>(void *spi_dev, uint32_t num)</argsstring>
+        <name>QSPI_LCD_SetDMASize</name>
+        <param>
+          <type>void *</type>
+          <declname>spi_dev</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>num</declname>
+        </param>
+        <briefdescription>
+<para>Get DMA size. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">spi_dev</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pointer to SPI device instance </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="in">num</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>DMA TX num </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>execution_status </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" line="350" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/qspi_lcd/qspi_lcd.c" bodystart="792" bodyend="807" declfile="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" declline="350" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__QSPI__LCD_8h_1a673bfb2c9e8cd2e2079257510e9fb449" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>QSPI_LCD_DMAEnable</definition>
+        <argsstring>(void *spi_dev)</argsstring>
+        <name>QSPI_LCD_DMAEnable</name>
+        <param>
+          <type>void *</type>
+          <declname>spi_dev</declname>
+        </param>
+        <briefdescription>
+<para>DMA enable. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">spi_dev</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pointer to SPI device instance </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>execution_status </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" line="360" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/qspi_lcd/qspi_lcd.c" bodystart="811" bodyend="826" declfile="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" declline="360" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__QSPI__LCD_8h_1a6fcddcfa9dfb1d857739deedd4ea19c8" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>QSPI_LCD_DMADisable</definition>
+        <argsstring>(void *spi_dev)</argsstring>
+        <name>QSPI_LCD_DMADisable</name>
+        <param>
+          <type>void *</type>
+          <declname>spi_dev</declname>
+        </param>
+        <briefdescription>
+<para>DMA disable. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">spi_dev</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pointer to SPI device instance </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>execution_status </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" line="370" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/qspi_lcd/qspi_lcd.c" bodystart="830" bodyend="847" declfile="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h" declline="370" declcolumn="1"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="comment">/*</highlight></codeline>
+<codeline lineno="2"><highlight class="comment"><sp/>*<sp/>Project:<sp/><sp/><sp/><sp/><sp/><sp/>QSPI_LCD<sp/>(Serial<sp/>Peripheral<sp/>Interface)<sp/>Driver<sp/>definitions</highlight></codeline>
+<codeline lineno="3"><highlight class="comment"><sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="4"><highlight class="normal"></highlight></codeline>
+<codeline lineno="5"><highlight class="normal"></highlight><highlight class="preprocessor">#ifndef<sp/>__INCLUDE_DRIVER_QSPI_LCD_H</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="6"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>__INCLUDE_DRIVER_QSPI_LCD_H</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="7"><highlight class="normal"></highlight></codeline>
+<codeline lineno="8"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="Driver__Common_8h" kindref="compound">Driver_Common.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="9"><highlight class="normal"></highlight></codeline>
+<codeline lineno="10" refid="Driver__QSPI__LCD_8h_1a1c649920d5bf5292a177e3bf390ba4d0" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_QSPI_LCD_API_VERSION<sp/>CSK_DRIVER_VERSION_MAJOR_MINOR(1,0)<sp/><sp/></highlight><highlight class="comment">/*<sp/>API<sp/>version<sp/>*/</highlight><highlight class="preprocessor"></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="11" refid="Driver__QSPI__LCD_8h_1abfb822bdfe0b2bbfad8376ebc5200413" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_QSPI_LCD_SUPPORT_8BIT_DATA_MERGE<sp/><sp/><sp/><sp/><sp/>0<sp/></highlight><highlight class="comment">//<sp/>1</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="12"><highlight class="normal"></highlight></codeline>
+<codeline lineno="13"><highlight class="normal"></highlight><highlight class="comment">/*-----<sp/>QSPI<sp/>Transfer<sp/>mode<sp/>-----*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="14" refid="Driver__QSPI__LCD_8h_1a76996e79bd80427caa21c0a1d3d08289" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">enum</highlight><highlight class="normal"><sp/>{</highlight></codeline>
+<codeline lineno="15" refid="Driver__QSPI__LCD_8h_1a76996e79bd80427caa21c0a1d3d08289a39abb901e13948c831f388243b377ddc" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__QSPI__LCD_8h_1a76996e79bd80427caa21c0a1d3d08289a39abb901e13948c831f388243b377ddc" kindref="member">CSK_QSPI_LCD_LANE_NUM_SINGLE</ref><sp/>=<sp/>0,</highlight></codeline>
+<codeline lineno="16" refid="Driver__QSPI__LCD_8h_1a76996e79bd80427caa21c0a1d3d08289af336d465378484c99170b5c1a999e1d4" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__QSPI__LCD_8h_1a76996e79bd80427caa21c0a1d3d08289af336d465378484c99170b5c1a999e1d4" kindref="member">CSK_QSPI_LCD_LANE_NUM_DUAL</ref>,</highlight></codeline>
+<codeline lineno="17" refid="Driver__QSPI__LCD_8h_1a76996e79bd80427caa21c0a1d3d08289af2d0094fa60c14835357ae97990499db" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__QSPI__LCD_8h_1a76996e79bd80427caa21c0a1d3d08289af2d0094fa60c14835357ae97990499db" kindref="member">CSK_QSPI_LCD_LANE_NUM_QUAD</ref>,</highlight></codeline>
+<codeline lineno="18" refid="Driver__QSPI__LCD_8h_1a76996e79bd80427caa21c0a1d3d08289a2f88f0bb165bcb4f242d0036067ba561" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__QSPI__LCD_8h_1a76996e79bd80427caa21c0a1d3d08289a2f88f0bb165bcb4f242d0036067ba561" kindref="member">CSK_QSPI_LCD_LANE_NUM_BUTT</ref>,</highlight></codeline>
+<codeline lineno="19"><highlight class="normal">}<sp/><ref refid="Driver__QSPI__LCD_8h_1a76996e79bd80427caa21c0a1d3d08289" kindref="member">em_CSK_QSPI_LCD_LANE_NUM</ref>;</highlight></codeline>
+<codeline lineno="20"><highlight class="normal"></highlight></codeline>
+<codeline lineno="21"><highlight class="normal"></highlight><highlight class="comment">/*-----<sp/>QSPI<sp/>LCD<sp/>mode<sp/>-----*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="22" refid="Driver__QSPI__LCD_8h_1afbb098fc89f09e9c768fa549a364553c" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">enum</highlight><highlight class="normal"><sp/>{</highlight></codeline>
+<codeline lineno="23" refid="Driver__QSPI__LCD_8h_1afbb098fc89f09e9c768fa549a364553cab42d07990612379324ba0887c38c304f" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__QSPI__LCD_8h_1afbb098fc89f09e9c768fa549a364553cab42d07990612379324ba0887c38c304f" kindref="member">CSK_QSPI_LCD_MODE_NORMAL</ref><sp/>=<sp/>0,</highlight></codeline>
+<codeline lineno="24" refid="Driver__QSPI__LCD_8h_1afbb098fc89f09e9c768fa549a364553ca2313e246d5fafc92861c4d2f4987f5c6" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__QSPI__LCD_8h_1afbb098fc89f09e9c768fa549a364553ca2313e246d5fafc92861c4d2f4987f5c6" kindref="member">CSK_QSPI_LCD_MODE_888_TO_666</ref>,</highlight></codeline>
+<codeline lineno="25" refid="Driver__QSPI__LCD_8h_1afbb098fc89f09e9c768fa549a364553cab5e53f429cbc6304885c3db8d1336677" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__QSPI__LCD_8h_1afbb098fc89f09e9c768fa549a364553cab5e53f429cbc6304885c3db8d1336677" kindref="member">CSK_QSPI_LCD_MODE_ARGB_TO_666</ref>,</highlight></codeline>
+<codeline lineno="26" refid="Driver__QSPI__LCD_8h_1afbb098fc89f09e9c768fa549a364553ca790c661e825b726f71a634a23dbc8524" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__QSPI__LCD_8h_1afbb098fc89f09e9c768fa549a364553ca790c661e825b726f71a634a23dbc8524" kindref="member">CSK_QSPI_LCD_MODE_ARGB_TO_888</ref>,</highlight></codeline>
+<codeline lineno="27" refid="Driver__QSPI__LCD_8h_1afbb098fc89f09e9c768fa549a364553ca9c2771375ca0f708de37d5522e69188b" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__QSPI__LCD_8h_1afbb098fc89f09e9c768fa549a364553ca9c2771375ca0f708de37d5522e69188b" kindref="member">CSK_QSPI_LCD_MODE_BUTT</ref>,</highlight></codeline>
+<codeline lineno="28"><highlight class="normal">}<sp/><ref refid="Driver__QSPI__LCD_8h_1afbb098fc89f09e9c768fa549a364553c" kindref="member">em_CSK_QSPI_LCD_Mode</ref>;</highlight></codeline>
+<codeline lineno="29"><highlight class="normal"></highlight></codeline>
+<codeline lineno="30"><highlight class="normal"></highlight><highlight class="comment">/*-----<sp/>QSPI<sp/>DMA<sp/>mode<sp/>-----*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="31" refid="Driver__QSPI__LCD_8h_1a846f908486e64b997f852162b6f8712b" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_QSPI_LCD_DMA_TX<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x0)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="32" refid="Driver__QSPI__LCD_8h_1a4f272e8accaafcbdf6971cdb6cd0de99" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_QSPI_LCD_DMA_RX<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x1)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="33" refid="Driver__QSPI__LCD_8h_1a9b5216b839d13fdf8b1a23b8ac924d1e" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_QSPI_LCD_DMA_BOTH<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x2)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="34"><highlight class="normal"></highlight></codeline>
+<codeline lineno="35"><highlight class="normal"></highlight><highlight class="comment">/*-----<sp/>SPI<sp/>Control<sp/>Codes:<sp/>Mode<sp/>-----*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="36" refid="Driver__QSPI__LCD_8h_1a58a2f34b0141fe83e3418c3e29225b82" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_QSPI_LCD_MODE_Pos<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>0</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="37" refid="Driver__QSPI__LCD_8h_1aeb65c587703cdfae56c301aa83677b62" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_QSPI_LCD_MODE_Msk<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0xFUL<sp/>&lt;&lt;<sp/>CSK_QSPI_LCD_MODE_Pos)<sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>bit[3:0]</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="38" refid="Driver__QSPI__LCD_8h_1ab7d7378339e4e49d180d61a28f953d59" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_QSPI_LCD_MODE_UNSET<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x00UL<sp/>&lt;&lt;<sp/>CSK_QSPI_LCD_MODE_Pos)<sp/><sp/><sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="39" refid="Driver__QSPI__LCD_8h_1a2fc23e291623235732b2667548953002" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_QSPI_LCD_MODE_MASTER<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x01UL<sp/>&lt;&lt;<sp/>CSK_QSPI_LCD_MODE_Pos)<sp/><sp/><sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="40" refid="Driver__QSPI__LCD_8h_1acf85105079721c4714145e0c9babd38b" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_QSPI_LCD_MODE_SLAVE<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x02UL<sp/>&lt;&lt;<sp/>CSK_QSPI_LCD_MODE_Pos)<sp/><sp/><sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="41"><highlight class="normal"></highlight></codeline>
+<codeline lineno="42"><highlight class="normal"></highlight><highlight class="comment">/*-----<sp/>SPI<sp/>Control<sp/>Codes:<sp/>TX<sp/>I/O<sp/>-----*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="43" refid="Driver__QSPI__LCD_8h_1ad7cbeb9b720e7c9203f336f66e9c2862" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_QSPI_LCD_TXIO_Pos<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>4</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="44" refid="Driver__QSPI__LCD_8h_1a3f57ff13fa0914f5091590026e878ba2" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_QSPI_LCD_TXIO_Msk<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(3UL<sp/>&lt;&lt;<sp/>CSK_QSPI_LCD_TXIO_Pos)<sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>bit[5:4]</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="45" refid="Driver__QSPI__LCD_8h_1a1854b8c7c130be8f1dab181060395d35" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_QSPI_LCD_TXIO_UNSET<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x00UL<sp/>&lt;&lt;<sp/>CSK_QSPI_LCD_TXIO_Pos)<sp/><sp/><sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="46" refid="Driver__QSPI__LCD_8h_1a922dac9506b2306d94e76d422fabe7d7" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_QSPI_LCD_TXIO_DMA<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x01UL<sp/>&lt;&lt;<sp/>CSK_QSPI_LCD_TXIO_Pos)<sp/><sp/><sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="47" refid="Driver__QSPI__LCD_8h_1a9f5e02a46061a804e1525fd8d9a5d1d0" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_QSPI_LCD_TXIO_PIO<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x02UL<sp/>&lt;&lt;<sp/>CSK_QSPI_LCD_TXIO_Pos)<sp/><sp/><sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="48" refid="Driver__QSPI__LCD_8h_1a2ef5d8b308ded2a068bccbfc05b7c51c" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_QSPI_LCD_TXIO_BOTH<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(CSK_QSPI_LCD_TXIO_DMA<sp/>|<sp/>CSK_QSPI_LCD_TXIO_PIO)<sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>SPI<sp/>TX<sp/>with<sp/>DMA<sp/>&amp;<sp/>PIO</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="49" refid="Driver__QSPI__LCD_8h_1a5e31d5631d1a7e0e8bace23c7dbfe67a" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_QSPI_LCD_TXIO_AUTO<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>CSK_QSPI_LCD_TXIO_BOTH<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="50"><highlight class="normal"></highlight><highlight class="comment">//#define<sp/>CSK_QSPI_LCD_TXIO_AUTO<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x03UL<sp/>&lt;&lt;<sp/>CSK_QSPI_LCD_TXIO_Pos)<sp/><sp/><sp/><sp/>///&lt;<sp/>SPI<sp/>TX:<sp/>DMA<sp/>preferred,<sp/>PIO<sp/>if<sp/>DMA<sp/>unavailable</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="51"><highlight class="normal"></highlight></codeline>
+<codeline lineno="52"><highlight class="normal"></highlight><highlight class="comment">/*-----<sp/>SPI<sp/>Control<sp/>Codes:<sp/>RX<sp/>I/O<sp/>-----*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="53" refid="Driver__QSPI__LCD_8h_1a54448cccf63e96a4981e5f63825c8420" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_QSPI_LCD_RXIO_Pos<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>6</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="54" refid="Driver__QSPI__LCD_8h_1a6ba583d8834755682617d36db0a96a6d" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_QSPI_LCD_RXIO_Msk<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(3UL<sp/>&lt;&lt;<sp/>CSK_QSPI_LCD_RXIO_Pos)<sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>bit[7:6]</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="55" refid="Driver__QSPI__LCD_8h_1a6c86d43c9b58851c61a9f93f9feabfef" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_QSPI_LCD_RXIO_UNSET<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x00UL<sp/>&lt;&lt;<sp/>CSK_QSPI_LCD_RXIO_Pos)<sp/><sp/><sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="56" refid="Driver__QSPI__LCD_8h_1a5155b6b2bbda84a27ae8e932f44d21b6" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_QSPI_LCD_RXIO_DMA<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x01UL<sp/>&lt;&lt;<sp/>CSK_QSPI_LCD_RXIO_Pos)<sp/><sp/><sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="57" refid="Driver__QSPI__LCD_8h_1aab9db64b0c4c667d24f029e49de10a86" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_QSPI_LCD_RXIO_PIO<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x02UL<sp/>&lt;&lt;<sp/>CSK_QSPI_LCD_RXIO_Pos)<sp/><sp/><sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="58" refid="Driver__QSPI__LCD_8h_1aa6e8455dc3e469a8c3bfc201d425411a" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_QSPI_LCD_RXIO_BOTH<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(CSK_QSPI_LCD_RXIO_DMA<sp/>|<sp/>CSK_QSPI_LCD_RXIO_PIO)<sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>SPI<sp/>RX<sp/>with<sp/>DMA<sp/>&amp;<sp/>PIO</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="59" refid="Driver__QSPI__LCD_8h_1aed16d4340b6dd4b758a361c207030fc7" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_QSPI_LCD_RXIO_AUTO<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>CSK_QSPI_LCD_RXIO_BOTH<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="60"><highlight class="normal"></highlight><highlight class="comment">//#define<sp/>CSK_QSPI_LCD_RXIO_AUTO<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x03UL<sp/>&lt;&lt;<sp/>CSK_QSPI_LCD_RXIO_Pos)<sp/><sp/><sp/><sp/>///&lt;<sp/>SPI<sp/>RX:<sp/>DMA<sp/>preferred,<sp/>PIO<sp/>if<sp/>DMA<sp/>unavailable</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="61"><highlight class="normal"></highlight></codeline>
+<codeline lineno="62"><highlight class="normal"></highlight><highlight class="comment">/*-----<sp/>SPI<sp/>Control<sp/>Codes:<sp/>Mode<sp/>Parameters:<sp/>Frame<sp/>Format<sp/>-----*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="63" refid="Driver__QSPI__LCD_8h_1ac7714804caacf19b64a4b0c768ea0d95" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_QSPI_LCD_FRAME_FORMAT_Pos<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>8</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="64" refid="Driver__QSPI__LCD_8h_1ade10233d932775c0d1d6ddcf89b89a62" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_QSPI_LCD_FRAME_FORMAT_Msk<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0xFUL<sp/>&lt;&lt;<sp/>CSK_QSPI_LCD_FRAME_FORMAT_Pos)<sp/></highlight><highlight class="comment">//<sp/>bit[11:8]</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="65" refid="Driver__QSPI__LCD_8h_1a9726da6d78e78a654ef7bee83e4d159c" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_QSPI_LCD_FRM_FMT_UNSET<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0UL<sp/>&lt;&lt;<sp/>CSK_QSPI_LCD_FRAME_FORMAT_Pos)<sp/><sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="66" refid="Driver__QSPI__LCD_8h_1af7d087599f2bdf165e802527a288885d" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_QSPI_LCD_CPOL0_CPHA0<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(1UL<sp/>&lt;&lt;<sp/>CSK_QSPI_LCD_FRAME_FORMAT_Pos)<sp/><sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="67" refid="Driver__QSPI__LCD_8h_1a3dc70810128e890352b42a0a04d3ed1e" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_QSPI_LCD_CPOL0_CPHA1<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(2UL<sp/>&lt;&lt;<sp/>CSK_QSPI_LCD_FRAME_FORMAT_Pos)<sp/><sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="68" refid="Driver__QSPI__LCD_8h_1a57434e145b359474dd4c4d93febb2641" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_QSPI_LCD_CPOL1_CPHA0<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(3UL<sp/>&lt;&lt;<sp/>CSK_QSPI_LCD_FRAME_FORMAT_Pos)<sp/><sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="69" refid="Driver__QSPI__LCD_8h_1a8d7136b6fad4c20940554427de48c03a" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_QSPI_LCD_CPOL1_CPHA1<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(4UL<sp/>&lt;&lt;<sp/>CSK_QSPI_LCD_FRAME_FORMAT_Pos)<sp/><sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="70"><highlight class="normal"></highlight><highlight class="comment">//#define<sp/>CSK_QSPI_LCD_TI_SSI<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(5UL<sp/>&lt;&lt;<sp/>CSK_QSPI_LCD_FRAME_FORMAT_Pos)<sp/><sp/><sp/>///&lt;<sp/>Texas<sp/>Instruments<sp/>Frame<sp/>Format</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="71"><highlight class="normal"></highlight><highlight class="comment">//#define<sp/>CSK_QSPI_LCD_MICROWIRE<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(6UL<sp/>&lt;&lt;<sp/>CSK_QSPI_LCD_FRAME_FORMAT_Pos)<sp/><sp/><sp/>///&lt;<sp/>National<sp/>Microwire<sp/>Frame<sp/>Format</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="72"><highlight class="normal"></highlight></codeline>
+<codeline lineno="73"><highlight class="normal"></highlight><highlight class="comment">/*-----<sp/>SPI<sp/>Control<sp/>Codes:<sp/>Mode<sp/>Parameters:<sp/>Data<sp/>Bits<sp/>-----*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="74" refid="Driver__QSPI__LCD_8h_1a4904bbfa71996abc36ab83bfa09ee4b6" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_QSPI_LCD_DATA_BITS_Pos<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>12</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="75" refid="Driver__QSPI__LCD_8h_1af6b777592a95a4b5ee28abd0bc657c31" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_QSPI_LCD_DATA_BITS_Msk<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x3FUL<sp/>&lt;&lt;<sp/>CSK_QSPI_LCD_DATA_BITS_Pos)<sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>bit[17:12]</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="76" refid="Driver__QSPI__LCD_8h_1a1d5f1e6c6529c1bb5acd28c708d015ea" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_QSPI_LCD_DATA_BITS_UNSET<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0UL<sp/>&lt;&lt;<sp/>CSK_QSPI_LCD_DATA_BITS_Pos)<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="77"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_QSPI_LCD_DATA_BITS(n)<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(((n)<sp/>&amp;<sp/>0x3F)<sp/>&lt;&lt;<sp/>CSK_QSPI_LCD_DATA_BITS_Pos)<sp/></highlight></codeline>
+<codeline lineno="79"><highlight class="normal"></highlight></codeline>
+<codeline lineno="80"><highlight class="normal"></highlight><highlight class="comment">/*-----<sp/>SPI<sp/>Control<sp/>Codes:<sp/>Mode<sp/>Parameters:<sp/>Bit<sp/>Order<sp/>-----*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="81" refid="Driver__QSPI__LCD_8h_1a971e2a4ab20c24774fd2a96cc7e568d8" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_QSPI_LCD_BIT_ORDER_Pos<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>18</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="82" refid="Driver__QSPI__LCD_8h_1a848c43c2be7b52db8682a3e9322adaba" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_QSPI_LCD_BIT_ORDER_Msk<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(3UL<sp/>&lt;&lt;<sp/>CSK_QSPI_LCD_BIT_ORDER_Pos)<sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>bit[19:18]</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="83" refid="Driver__QSPI__LCD_8h_1a19388f12aabe260ed07a42f181990488" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_QSPI_LCD_BIT_ORDER_UNSET<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0UL<sp/>&lt;&lt;<sp/>CSK_QSPI_LCD_BIT_ORDER_Pos)<sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="84" refid="Driver__QSPI__LCD_8h_1a25d91f8271f25a37c8809b8f9be41d44" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_QSPI_LCD_MSB_LSB<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(1UL<sp/>&lt;&lt;<sp/>CSK_QSPI_LCD_BIT_ORDER_Pos)<sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="85" refid="Driver__QSPI__LCD_8h_1a716951cf5b02273ed9d76bb498dd68f9" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_QSPI_LCD_LSB_MSB<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(2UL<sp/>&lt;&lt;<sp/>CSK_QSPI_LCD_BIT_ORDER_Pos)<sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="86"><highlight class="normal"></highlight></codeline>
+<codeline lineno="87"><highlight class="normal"></highlight><highlight class="comment">/*-----<sp/>SPI<sp/>Control<sp/>Codes:<sp/>Transfer<sp/>Controls<sp/>-----*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="88"><highlight class="normal"></highlight><highlight class="comment">/*-----<sp/>command<sp/>phase<sp/>enable/disable<sp/>-----*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="89" refid="Driver__QSPI__LCD_8h_1aa9b7a9d4772110a337f4e03e4a8d3a8c" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_QSPI_LCD_CMD_PHASE_Pos<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>20</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="90" refid="Driver__QSPI__LCD_8h_1a076301e0e5df490bfe6d0b4878e32008" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_QSPI_LCD_CMD_PHASE_Msk<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x1UL<sp/>&lt;&lt;<sp/>CSK_QSPI_LCD_CMD_PHASE_Pos)<sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>bit[20:20]</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="91" refid="Driver__QSPI__LCD_8h_1a73c2a42c416639426ad89a8b2033b854" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_QSPI_LCD_CMD_PHASE_DISABLE<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x0UL<sp/>&lt;&lt;<sp/>CSK_QSPI_LCD_CMD_PHASE_Pos)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="92" refid="Driver__QSPI__LCD_8h_1a1b47b50a967dbfd97402f49214f6d909" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_QSPI_LCD_CMD_PHASE_ENABLE<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x1UL<sp/>&lt;&lt;<sp/>CSK_QSPI_LCD_CMD_PHASE_Pos)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="93"><highlight class="normal"></highlight></codeline>
+<codeline lineno="94"><highlight class="normal"></highlight><highlight class="comment">/*-----<sp/>Address<sp/>phase<sp/>enable/disable,<sp/>Address<sp/>length<sp/>-----*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="95" refid="Driver__QSPI__LCD_8h_1a1c513a6841f8ae04bc75fccb89158af6" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_QSPI_LCD_ADDR_PHASE_Pos<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>21</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="96" refid="Driver__QSPI__LCD_8h_1a20e717efd72b9478c5996203e288f80e" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_QSPI_LCD_ADDR_PHASE_Msk<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x1UL<sp/>&lt;&lt;<sp/>CSK_QSPI_LCD_ADDR_PHASE_Pos)<sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>bit[21:21]</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="97" refid="Driver__QSPI__LCD_8h_1aaa6c25ea9b2e60c0eda627e91ea0de03" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_QSPI_LCD_ADDR_PHASE_DISABLE<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x0UL<sp/>&lt;&lt;<sp/>CSK_QSPI_LCD_ADDR_PHASE_Pos)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="98" refid="Driver__QSPI__LCD_8h_1ab9d783a670e9d5cde2c8dcf02bc04585" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_QSPI_LCD_ADDR_PHASE_ENABLE<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x1UL<sp/>&lt;&lt;<sp/>CSK_QSPI_LCD_ADDR_PHASE_Pos)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="99" refid="Driver__QSPI__LCD_8h_1ac123a83768d84c029eb70d00521b50d4" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_QSPI_LCD_ADDR_PHASE_FMT_Pos<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>22<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>bit[23:22]</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="100" refid="Driver__QSPI__LCD_8h_1a9ca42f1d78b951bfb8792a970eaa0ffd" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_QSPI_LCD_ADDR_PHASE_FMT_Msk<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x3UL<sp/>&lt;&lt;<sp/>CSK_QSPI_LCD_ADDR_PHASE_FMT_Pos)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="101" refid="Driver__QSPI__LCD_8h_1a0430ee6ae3cf09b329933fe017cc8fa5" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_QSPI_LCD_ADDR_PHASE_1BYTES<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x0UL<sp/>&lt;&lt;<sp/>CSK_QSPI_LCD_ADDR_PHASE_FMT_Pos)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="102" refid="Driver__QSPI__LCD_8h_1ab9433971649918746a9b3b382ba60735" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_QSPI_LCD_ADDR_PHASE_2BYTES<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x1UL<sp/>&lt;&lt;<sp/>CSK_QSPI_LCD_ADDR_PHASE_FMT_Pos)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="103" refid="Driver__QSPI__LCD_8h_1ac64e85be5f8e57027af56cc390bdf7d7" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_QSPI_LCD_ADDR_PHASE_3BYTES<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x2UL<sp/>&lt;&lt;<sp/>CSK_QSPI_LCD_ADDR_PHASE_FMT_Pos)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="104" refid="Driver__QSPI__LCD_8h_1a3b1fe983915ccbe38d3b3bc1ce199931" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_QSPI_LCD_ADDR_PHASE_4BYTES<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x3UL<sp/>&lt;&lt;<sp/>CSK_QSPI_LCD_ADDR_PHASE_FMT_Pos)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="105" refid="Driver__QSPI__LCD_8h_1a52c56f0578068f6f89c374ebeb8c31ee" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_QSPI_LCD_REG_ADDR_PHASE_FMT_Pos<sp/><sp/><sp/><sp/>16</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="106"><highlight class="normal"></highlight></codeline>
+<codeline lineno="107"><highlight class="normal"></highlight></codeline>
+<codeline lineno="108"><highlight class="normal"></highlight><highlight class="comment">/*-----<sp/>SPI<sp/>Control<sp/>Codes:<sp/>Exclusive<sp/>Controls<sp/>-----*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="109"><highlight class="normal"></highlight><highlight class="comment">/*-----<sp/>exclusive<sp/>operations,<sp/>CANNOT<sp/>coexist<sp/>with<sp/>other<sp/>Control<sp/>Codes<sp/>-----*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="110" refid="Driver__QSPI__LCD_8h_1aa12f52e2acd324d0eed40b6a05506a0c" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_QSPI_LCD_EXCL_OP_Pos<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>24</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="111" refid="Driver__QSPI__LCD_8h_1a7324debd239fe1e719743f6c3ced6ff7" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_QSPI_LCD_EXCL_OP_Msk<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0xFUL<sp/>&lt;&lt;<sp/>CSK_QSPI_LCD_EXCL_OP_Pos)<sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>bit[27:24]</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="112" refid="Driver__QSPI__LCD_8h_1a66e8713b1116e650a0583e77b23ba16d" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_QSPI_LCD_EXCL_OP_UNSET<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0UL<sp/>&lt;&lt;<sp/>CSK_QSPI_LCD_EXCL_OP_Pos)<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="113" refid="Driver__QSPI__LCD_8h_1ab0b67d10e3605810d3b8994c07dc6839" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_QSPI_LCD_SET_BUS_SPEED<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(1UL<sp/>&lt;&lt;<sp/>CSK_QSPI_LCD_EXCL_OP_Pos)<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="114" refid="Driver__QSPI__LCD_8h_1aafea6332dc079576d955e1c160c66728" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_QSPI_LCD_GET_BUS_SPEED<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(2UL<sp/>&lt;&lt;<sp/>CSK_QSPI_LCD_EXCL_OP_Pos)<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="115" refid="Driver__QSPI__LCD_8h_1acc6b33ecd32bb28ee2c2d7d3b85a322f" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_QSPI_LCD_ABORT_TRANSFER<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(3UL<sp/>&lt;&lt;<sp/>CSK_QSPI_LCD_EXCL_OP_Pos)<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="116"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>1<sp/>=<sp/>remain<sp/>state;<sp/>0<sp/>=<sp/>clean<sp/>state</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="117" refid="Driver__QSPI__LCD_8h_1aaa1d9728c31619d648eabe07c96128cd" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_QSPI_LCD_RESET_FIFO<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(4UL<sp/>&lt;&lt;<sp/>CSK_QSPI_LCD_EXCL_OP_Pos)<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="118"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>arg=2:<sp/>TX<sp/>FIFO,<sp/>arg=3:<sp/>RX<sp/>&amp;<sp/>TX<sp/>FIFO</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="119" refid="Driver__QSPI__LCD_8h_1ada509882bcc82e8ebf043d5127b78e64" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_QSPI_LCD_SET_ADV_ATTR<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(5UL<sp/>&lt;&lt;<sp/>CSK_QSPI_LCD_EXCL_OP_Pos)<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="120"><highlight class="normal"></highlight></codeline>
+<codeline lineno="121"><highlight class="normal"></highlight><highlight class="comment">/*-----<sp/>SPI<sp/>Control<sp/>Codes:<sp/>DMA<sp/>enable/disable/size<sp/>-----*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="122" refid="Driver__QSPI__LCD_8h_1ad080db14317c93acdea170b949bd977f" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_QSPI_LCD_DMA_Pos<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>28</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="123" refid="Driver__QSPI__LCD_8h_1ac26efde970b68107d2bbe2cb8dfacbe6" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_QSPI_LCD_DMA_Msk<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x3UL<sp/>&lt;&lt;<sp/>CSK_QSPI_LCD_DMA_Pos)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="124" refid="Driver__QSPI__LCD_8h_1ad8cfb44a7c9222feb637435fd800ec1e" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_QSPI_LCD_DMA_UNSET<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x0UL<sp/>&lt;&lt;<sp/>CSK_QSPI_LCD_DMA_Pos)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="125" refid="Driver__QSPI__LCD_8h_1a89cebbb16586069147f5c423a030d708" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_QSPI_LCD_DMA_ENABLE<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x1UL<sp/>&lt;&lt;<sp/>CSK_QSPI_LCD_DMA_Pos)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="126" refid="Driver__QSPI__LCD_8h_1a8d26c3fc43fe0f48b57177e055878b13" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_QSPI_LCD_DMA_DISABLE<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x2UL<sp/>&lt;&lt;<sp/>CSK_QSPI_LCD_DMA_Pos)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="127" refid="Driver__QSPI__LCD_8h_1a35dcf17f421dc4fd65260e8c99199d89" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_QSPI_LCD_DMA_SIZE<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x3UL<sp/>&lt;&lt;<sp/>CSK_QSPI_LCD_DMA_Pos)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="128"><highlight class="normal"></highlight></codeline>
+<codeline lineno="129"><highlight class="normal"></highlight></codeline>
+<codeline lineno="130"><highlight class="normal"></highlight><highlight class="comment">/******<sp/>SPI<sp/>specific<sp/>error<sp/>codes<sp/>*****/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="131" refid="Driver__QSPI__LCD_8h_1a420e7fae62128badd3b133a8e986c21b" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_QSPI_LCD_ERROR_MODE<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(CSK_DRIVER_ERROR_SPECIFIC<sp/>-<sp/>1)<sp/><sp/><sp/><sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="132" refid="Driver__QSPI__LCD_8h_1ae7603e37f4e0df23623ed2666f86b816" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_QSPI_LCD_ERROR_FRAME_FORMAT<sp/><sp/><sp/><sp/><sp/><sp/>(CSK_DRIVER_ERROR_SPECIFIC<sp/>-<sp/>2)<sp/><sp/><sp/><sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="133" refid="Driver__QSPI__LCD_8h_1a638387d2d7481c07334c90534e9aa406" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_QSPI_LCD_ERROR_DATA_BITS<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(CSK_DRIVER_ERROR_SPECIFIC<sp/>-<sp/>3)<sp/><sp/><sp/><sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="134" refid="Driver__QSPI__LCD_8h_1a12dfb8ca59b43ee663a9b7af91c2350a" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_QSPI_LCD_ERROR_BIT_ORDER<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(CSK_DRIVER_ERROR_SPECIFIC<sp/>-<sp/>4)<sp/><sp/><sp/><sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="135"><highlight class="normal"></highlight></codeline>
+<codeline lineno="136"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">enum</highlight><highlight class="normal"><sp/>_em_CSK_QSPI_LCD_IOMode<sp/>{</highlight></codeline>
+<codeline lineno="137" refid="Driver__QSPI__LCD_8h_1a0621326a436bc6f14ddeafd913fe5ecf" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__QSPI__LCD_8h_1a0621326a436bc6f14ddeafd913fe5ecf" kindref="member">CSK_QSPI_LCD_NO_IO</ref><sp/>=<sp/>0,</highlight></codeline>
+<codeline lineno="138" refid="Driver__QSPI__LCD_8h_1aa9fc82a763db185841248e439a9909d0" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__QSPI__LCD_8h_1aa9fc82a763db185841248e439a9909d0" kindref="member">CSK_QSPI_LCD_DMA_IO</ref><sp/>=<sp/>1,</highlight></codeline>
+<codeline lineno="139" refid="Driver__QSPI__LCD_8h_1a409e5a4ae178348af7cc27e7da2b2b9f" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__QSPI__LCD_8h_1a409e5a4ae178348af7cc27e7da2b2b9f" kindref="member">CSK_QSPI_LCD_PIO_IO</ref><sp/>=<sp/>2,</highlight></codeline>
+<codeline lineno="140"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__QSPI__LCD_8h_1ab4522c836f320ac69dd4668b086a10a3" kindref="member">CSK_QSPI_LCD_NUM_IO</ref><sp/>=<sp/>3<sp/></highlight><highlight class="comment">//<sp/>Total<sp/>Number<sp/>of<sp/>IO<sp/>Mode</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="141" refid="Driver__QSPI__LCD_8h_1ab4522c836f320ac69dd4668b086a10a3" refkind="member"><highlight class="normal">}<sp/><ref refid="Driver__QSPI__LCD_8h_1a2954f61068626eaa43f918fca5eace35" kindref="member">em_CSK_QSPI_LCD_IOMode</ref>;</highlight></codeline>
+<codeline lineno="142"><highlight class="normal"></highlight></codeline>
+<codeline lineno="146"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal">_CSK_QSPI_LCD_STATUS_BIT</highlight></codeline>
+<codeline lineno="147"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="148"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/>busy<sp/>:1;<sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="149"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/>no_endint<sp/>:1;<sp/><sp/></highlight></codeline>
+<codeline lineno="150"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/>data_ovf<sp/>:1;<sp/><sp/></highlight></codeline>
+<codeline lineno="151"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/>data_unf<sp/>:1;<sp/><sp/></highlight></codeline>
+<codeline lineno="152"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/>tx_mode<sp/>:2;<sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="153"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/>rx_mode<sp/>:2;<sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="154"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/>rx_sync<sp/>:1;<sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="155"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//uint32_t<sp/>dma_merge<sp/>:1;<sp/>///&lt;<sp/>use<sp/>WORD<sp/>data_width<sp/>of<sp/>DMA<sp/>when<sp/>8bit<sp/>DATA<sp/>MERGE<sp/>if<sp/>set<sp/>to<sp/>1</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="156"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//TODO:<sp/>add<sp/>other<sp/>status<sp/>flags?</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="157" refid="Driver__QSPI__LCD_8h_1a2a6453fbf9dc3f9a2c8cebbdbd0a6c4a" refkind="member"><highlight class="normal">}<sp/><ref refid="Driver__QSPI__LCD_8h_1a2a6453fbf9dc3f9a2c8cebbdbd0a6c4a" kindref="member">CSK_QSPI_LCD_STATUS_BIT</ref>;</highlight></codeline>
+<codeline lineno="158"><highlight class="normal"></highlight></codeline>
+<codeline lineno="159" refid="Driver__QSPI__LCD_8h_1afb5013100f0618aa19c028c68de78817" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_QSPI_LCD_STS_BUSY_MASK<sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x1<sp/>&lt;&lt;<sp/>0)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="160" refid="Driver__QSPI__LCD_8h_1aa1db509d1d3ff921b1747d66709d86cd" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_QSPI_LCD_STS_NEND_MASK<sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x1<sp/>&lt;&lt;<sp/>1)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="161" refid="Driver__QSPI__LCD_8h_1a8aef5290f0873561c61537fc13d4e120" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_QSPI_LCD_STS_OVF_MASK<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x1<sp/>&lt;&lt;<sp/>2)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="162" refid="Driver__QSPI__LCD_8h_1a3e169ba5a234f05d6c737774d7b3982f" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_QSPI_LCD_STS_UNF_MASK<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x1<sp/>&lt;&lt;<sp/>3)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="163" refid="Driver__QSPI__LCD_8h_1a7b6a9bca5d21277e8841f0083fe04d37" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_QSPI_LCD_STS_RXSYNC_MASK<sp/><sp/><sp/><sp/><sp/>(0x1<sp/>&lt;&lt;<sp/>8)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="164"><highlight class="normal"></highlight></codeline>
+<codeline lineno="165" refid="Driver__QSPI__LCD_8h_1a4ced6a1183f3f9df8f4b6ee01aab7a0d" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_QSPI_LCD_STS_TX_MODE_OFFSET<sp/><sp/><sp/><sp/><sp/><sp/>(4)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="166" refid="Driver__QSPI__LCD_8h_1a32408de137e7bf8056355b64a224a288" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_QSPI_LCD_STS_RX_MODE_OFFSET<sp/><sp/><sp/><sp/><sp/><sp/>(6)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="167" refid="Driver__QSPI__LCD_8h_1a89e7f4ba43f18f4cb9178ed64d966279" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_QSPI_LCD_STS_TX_MODE(status)<sp/><sp/><sp/><sp/><sp/>(((status)<sp/>&gt;&gt;<sp/>CSK_QSPI_LCD_STS_TX_MODE_OFFSET)<sp/>&amp;<sp/>0x3)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="168" refid="Driver__QSPI__LCD_8h_1aa3adc1f4f2d789edcd3f776bfb8a989d" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_QSPI_LCD_STS_RX_MODE(status)<sp/><sp/><sp/><sp/><sp/>(((status)<sp/>&gt;&gt;<sp/>CSK_QSPI_LCD_STS_RX_MODE_OFFSET)<sp/>&amp;<sp/>0x3)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="169"><highlight class="normal"></highlight></codeline>
+<codeline lineno="170"><highlight class="normal"></highlight><highlight class="comment">//<sp/>SPI<sp/>status</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="171" refid="unionCSK__QSPI__LCD__STATUS" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">union<sp/></highlight><highlight class="normal">{</highlight></codeline>
+<codeline lineno="172" refid="unionCSK__QSPI__LCD__STATUS_1aa7a6e8b83557b4057306d1bed28f4bb9" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/><ref refid="unionCSK__QSPI__LCD__STATUS_1aa7a6e8b83557b4057306d1bed28f4bb9" kindref="member">all</ref>;</highlight></codeline>
+<codeline lineno="173" refid="unionCSK__QSPI__LCD__STATUS_1a800ab9260bc0ba7ff332669db64f7035" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__QSPI__LCD_8h_1a2a6453fbf9dc3f9a2c8cebbdbd0a6c4a" kindref="member">CSK_QSPI_LCD_STATUS_BIT</ref><sp/><ref refid="unionCSK__QSPI__LCD__STATUS_1a800ab9260bc0ba7ff332669db64f7035" kindref="member">bit</ref>;</highlight></codeline>
+<codeline lineno="174"><highlight class="normal">}<sp/><ref refid="unionCSK__QSPI__LCD__STATUS" kindref="compound">CSK_QSPI_LCD_STATUS</ref>;</highlight></codeline>
+<codeline lineno="175"><highlight class="normal"></highlight></codeline>
+<codeline lineno="176"><highlight class="normal"></highlight><highlight class="comment">//----------------------------------------</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="177"><highlight class="normal"></highlight><highlight class="comment">//<sp/>SPI<sp/>advanced<sp/>attributes</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="178" refid="Driver__QSPI__LCD_8h_1a74edf535754ed45b8e911ce5997d2da1" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_QSPI_LCD_ATTR_RX_NSYNCA<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(1<sp/>&lt;&lt;<sp/>0)<sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>don&apos;t<sp/>sync<sp/>cache<sp/>for<sp/>RX<sp/>DMA</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="179" refid="Driver__QSPI__LCD_8h_1aa5cdcf6bbeef872b6b911d1c52445032" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_QSPI_LCD_ATTR_TX_NSYNCA<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(1<sp/>&lt;&lt;<sp/>1)<sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>don&apos;t<sp/>sync<sp/>cache<sp/>for<sp/>RX<sp/>DMA</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="180" refid="Driver__QSPI__LCD_8h_1aa1cebb74d8186077ec9266c345b801f3" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_QSPI_LCD_ATTR_RX_DMACH_PRIO<sp/><sp/><sp/><sp/><sp/><sp/>(1<sp/>&lt;&lt;<sp/>2)<sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>RX<sp/>DMA<sp/>channel&apos;s<sp/>priority</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="181" refid="Driver__QSPI__LCD_8h_1a62aa74f3111481a9c545c10b60cdc2a7" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_QSPI_LCD_ATTR_TX_DMACH_PRIO<sp/><sp/><sp/><sp/><sp/><sp/>(1<sp/>&lt;&lt;<sp/>3)<sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>TX<sp/>DMA<sp/>channel&apos;s<sp/>priority</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="182" refid="Driver__QSPI__LCD_8h_1a61bff46cac9d21a10e5233258e69712e" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_QSPI_LCD_ATTR_RX_DMACH_RSVD<sp/><sp/><sp/><sp/><sp/><sp/>(1<sp/>&lt;&lt;<sp/>4)<sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>reserve<sp/>RX<sp/>DMA<sp/>channel</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="183" refid="Driver__QSPI__LCD_8h_1ad6f5ae4da12c050a609b5f383c4a7da6" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_QSPI_LCD_ATTR_TX_DMACH_RSVD<sp/><sp/><sp/><sp/><sp/><sp/>(1<sp/>&lt;&lt;<sp/>5)<sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>reserve<sp/>TX<sp/>DMA<sp/>channel</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="184" refid="Driver__QSPI__LCD_8h_1a8b8a81bbe4692257ac1c50a03a95b30f" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_QSPI_LCD_ATTR_RX_DMA_BSIZE<sp/><sp/><sp/><sp/><sp/><sp/><sp/>(1<sp/>&lt;&lt;<sp/>6)<sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>RX<sp/>DMA<sp/>burst<sp/>size</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="185" refid="Driver__QSPI__LCD_8h_1a44a9326f81f8b22eae9c5b590f19718d" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_QSPI_LCD_ATTR_TX_DMA_BSIZE<sp/><sp/><sp/><sp/><sp/><sp/><sp/>(1<sp/>&lt;&lt;<sp/>7)<sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>TX<sp/>DMA<sp/>burst<sp/>size</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="186" refid="Driver__QSPI__LCD_8h_1a0b576b64e4fc1b3af70342612cba1bbc" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_QSPI_LCD_ATTR_RXDMA_WAIT_ODDS<sp/><sp/><sp/><sp/>(1<sp/>&lt;&lt;<sp/>8)<sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>wait<sp/>for<sp/>odd<sp/>data<sp/>when<sp/>RX<sp/>DMA<sp/>is<sp/>done</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="187"><highlight class="normal"></highlight></codeline>
+<codeline lineno="188"><highlight class="normal"></highlight></codeline>
+<codeline lineno="189"><highlight class="normal"></highlight><highlight class="comment">//------------------------------------------------------------------------------------------</highlight></codeline>
+<codeline lineno="191" refid="Driver__QSPI__LCD_8h_1abfd5c9a5f19c36992e888bbc86c1f8eb" refkind="member"><highlight class="preprocessor">#define<sp/>CSK_QSPI_LCD_EVENT_TRANSFER_COMPLETE<sp/>(1UL<sp/>&lt;&lt;<sp/>0)<sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="192" refid="Driver__QSPI__LCD_8h_1a45737748cea8e1f619d4d46230a71edc" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_QSPI_LCD_EVENT_DATA_LOST<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(1UL<sp/>&lt;&lt;<sp/>1)<sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="193" refid="Driver__QSPI__LCD_8h_1a894ee58d69d1ff3c5e23b6ccf2798879" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_QSPI_LCD_EVENT_SLV_CMD_R<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(1UL<sp/>&lt;&lt;<sp/>3)<sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="194" refid="Driver__QSPI__LCD_8h_1a30d11691c9d6d09e294a932d0aecfa4c" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_QSPI_LCD_EVENT_SLV_CMD_W<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(1UL<sp/>&lt;&lt;<sp/>4)<sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="195" refid="Driver__QSPI__LCD_8h_1a6274a932f07e4c6a7c8e0f1250f32908" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_QSPI_LCD_EVENT_SLV_CMD_S<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(1UL<sp/>&lt;&lt;<sp/>5)<sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="196"><highlight class="normal"></highlight></codeline>
+<codeline lineno="197"><highlight class="normal"></highlight></codeline>
+<codeline lineno="205" refid="Driver__QSPI__LCD_8h_1a67d78aaf6148b4e2515febad2840c8a9" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/>void</highlight></codeline>
+<codeline lineno="206"><highlight class="normal">(*<ref refid="Driver__QSPI__LCD_8h_1a67d78aaf6148b4e2515febad2840c8a9" kindref="member">QSPI_LCD_SignalEvent_t</ref>)(uint32_t<sp/>event,<sp/>uint32_t<sp/>usr_param);</highlight></codeline>
+<codeline lineno="207"><highlight class="normal"></highlight></codeline>
+<codeline lineno="208"><highlight class="normal"></highlight><highlight class="comment">//------------------------------------------------------------------------------------------</highlight></codeline>
+<codeline lineno="214"><highlight class="normal"><ref refid="Driver__Common_8h_1a5bb0cc88f57371dda97b753ecd447a99" kindref="member">CSK_DRIVER_VERSION</ref></highlight></codeline>
+<codeline lineno="215"><highlight class="normal"><ref refid="Driver__QSPI__LCD_8h_1a65143158fa94c362494e05bae3830b87" kindref="member">QSPI_LCD_GetVersion</ref>();</highlight></codeline>
+<codeline lineno="216"><highlight class="normal"></highlight></codeline>
+<codeline lineno="217"><highlight class="normal"></highlight></codeline>
+<codeline lineno="223"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/><ref refid="Driver__QSPI__LCD_8h_1a131213419af0384619783fed7763d137" kindref="member">QSPI_LCD</ref>();</highlight></codeline>
+<codeline lineno="224"><highlight class="normal"></highlight></codeline>
+<codeline lineno="225"><highlight class="normal"></highlight></codeline>
+<codeline lineno="231"><highlight class="normal">uint32_t<sp/><ref refid="Driver__QSPI__LCD_8h_1abfa938fa681ad1c99585d91fd7f7801c" kindref="member">QSPI_LCD_Buf</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="232"><highlight class="normal"></highlight></codeline>
+<codeline lineno="233"><highlight class="normal"></highlight></codeline>
+<codeline lineno="242"><highlight class="normal">int32_t</highlight></codeline>
+<codeline lineno="243"><highlight class="normal"><ref refid="Driver__QSPI__LCD_8h_1accc586d1caea2457a23b598e1d1cf39d" kindref="member">QSPI_LCD_Initialize</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*<ref refid="spi__normal__xfer_8c_1a9c6730cd6a55b6ad0b5a0f6ea350e89e" kindref="member">spi_dev</ref>,<sp/><ref refid="Driver__QSPI__LCD_8h_1a67d78aaf6148b4e2515febad2840c8a9" kindref="member">QSPI_LCD_SignalEvent_t</ref><sp/>cb_event,<sp/>uint32_t<sp/>usr_param);</highlight></codeline>
+<codeline lineno="244"><highlight class="normal"></highlight></codeline>
+<codeline lineno="245"><highlight class="normal"></highlight></codeline>
+<codeline lineno="252"><highlight class="normal">int32_t</highlight></codeline>
+<codeline lineno="253"><highlight class="normal"><ref refid="Driver__QSPI__LCD_8h_1a6f77415381a848b7421ae98577043509" kindref="member">QSPI_LCD_Uninitialize</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*<ref refid="spi__normal__xfer_8c_1a9c6730cd6a55b6ad0b5a0f6ea350e89e" kindref="member">spi_dev</ref>);</highlight></codeline>
+<codeline lineno="254"><highlight class="normal"></highlight></codeline>
+<codeline lineno="255"><highlight class="normal"></highlight></codeline>
+<codeline lineno="264"><highlight class="normal">int32_t</highlight></codeline>
+<codeline lineno="265"><highlight class="normal"><ref refid="Driver__QSPI__LCD_8h_1ada72d7119d4027fa49580d94aa3e5246" kindref="member">QSPI_LCD_Send</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*<ref refid="spi__normal__xfer_8c_1a9c6730cd6a55b6ad0b5a0f6ea350e89e" kindref="member">spi_dev</ref>,<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*data,<sp/>uint32_t<sp/>num);</highlight></codeline>
+<codeline lineno="266"><highlight class="normal"></highlight></codeline>
+<codeline lineno="267"><highlight class="normal"></highlight></codeline>
+<codeline lineno="268"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Experimental<sp/>API:<sp/>SPI_Wait_Done</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="269"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Wait<sp/>for<sp/>SPI<sp/>operation<sp/>(Send/Receive/Transfer)<sp/>done...</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="270"><highlight class="normal"></highlight><highlight class="comment">//<sp/>NOTE:<sp/>This<sp/>API<sp/>function<sp/>can<sp/>be<sp/>called<sp/>in<sp/>TASK<sp/>context<sp/>ONLY!!</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="271"><highlight class="normal"></highlight><highlight class="comment">//<sp/><sp/><sp/><sp/><sp/><sp/>And<sp/>it<sp/>may<sp/>cause<sp/>dead<sp/>lock<sp/>when<sp/>called<sp/>in<sp/>ISR<sp/>context...</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="272"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="Driver__QSPI__LCD_8h_1ad076e0803479900cb498fac1880ac4a2" kindref="member">QSPI_LCD_Wait_Done</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*<ref refid="spi__normal__xfer_8c_1a9c6730cd6a55b6ad0b5a0f6ea350e89e" kindref="member">spi_dev</ref>);</highlight></codeline>
+<codeline lineno="273"><highlight class="normal"></highlight></codeline>
+<codeline lineno="274"><highlight class="normal"></highlight></codeline>
+<codeline lineno="282"><highlight class="normal">int32_t</highlight></codeline>
+<codeline lineno="283"><highlight class="normal"><ref refid="Driver__QSPI__LCD_8h_1aae603208e44ee9658a603e34620ca1bf" kindref="member">QSPI_LCD_PowerControl</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*<ref refid="spi__normal__xfer_8c_1a9c6730cd6a55b6ad0b5a0f6ea350e89e" kindref="member">spi_dev</ref>,<sp/><ref refid="Driver__Common_8h_1acbec325fbdaf2e9c14bb4ddcef23d224" kindref="member">CSK_POWER_STATE</ref><sp/>state);</highlight></codeline>
+<codeline lineno="284"><highlight class="normal"></highlight></codeline>
+<codeline lineno="285"><highlight class="normal"></highlight></codeline>
+<codeline lineno="294"><highlight class="normal">int32_t</highlight></codeline>
+<codeline lineno="295"><highlight class="normal"><ref refid="Driver__QSPI__LCD_8h_1adf6be93587fdf8dbd5087228ff2feca0" kindref="member">QSPI_LCD_Control</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*<ref refid="spi__normal__xfer_8c_1a9c6730cd6a55b6ad0b5a0f6ea350e89e" kindref="member">spi_dev</ref>,<sp/>uint32_t<sp/>control,<sp/>uint32_t<sp/>arg);</highlight></codeline>
+<codeline lineno="296"><highlight class="normal"></highlight></codeline>
+<codeline lineno="297"><highlight class="normal"></highlight></codeline>
+<codeline lineno="305"><highlight class="normal">uint32_t</highlight></codeline>
+<codeline lineno="306"><highlight class="normal"><ref refid="Driver__QSPI__LCD_8h_1ae2c479fce0c4b8405e29efe189b57f5d" kindref="member">QSPI_LCD_SetLaneNum</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*<ref refid="spi__normal__xfer_8c_1a9c6730cd6a55b6ad0b5a0f6ea350e89e" kindref="member">spi_dev</ref>,<sp/><ref refid="Driver__QSPI__LCD_8h_1a76996e79bd80427caa21c0a1d3d08289" kindref="member">em_CSK_QSPI_LCD_LANE_NUM</ref><sp/>lane_num);</highlight></codeline>
+<codeline lineno="307"><highlight class="normal"></highlight></codeline>
+<codeline lineno="308"><highlight class="normal"></highlight></codeline>
+<codeline lineno="316"><highlight class="normal">uint32_t</highlight></codeline>
+<codeline lineno="317"><highlight class="normal"><ref refid="Driver__QSPI__LCD_8h_1a4644b15a8814ee274a56f6eb7d8c5d7f" kindref="member">QSPI_LCD_SetDatLength</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*<ref refid="spi__normal__xfer_8c_1a9c6730cd6a55b6ad0b5a0f6ea350e89e" kindref="member">spi_dev</ref>,<sp/>uint8_t<sp/><ref refid="crypto__rsa_8c_1ab2b3adeb2a67e656ff030b56727fd0ac" kindref="member">length</ref>);</highlight></codeline>
+<codeline lineno="318"><highlight class="normal"></highlight></codeline>
+<codeline lineno="319"><highlight class="normal"></highlight></codeline>
+<codeline lineno="327"><highlight class="normal">uint32_t</highlight></codeline>
+<codeline lineno="328"><highlight class="normal"><ref refid="Driver__QSPI__LCD_8h_1a3a1665f0441134c7acaf1f67614ae90e" kindref="member">QSPI_LCD_SetLcdMode</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*<ref refid="spi__normal__xfer_8c_1a9c6730cd6a55b6ad0b5a0f6ea350e89e" kindref="member">spi_dev</ref>,<sp/><ref refid="Driver__QSPI__LCD_8h_1afbb098fc89f09e9c768fa549a364553c" kindref="member">em_CSK_QSPI_LCD_Mode</ref><sp/><ref refid="lis__ocr_8c_1a78aa289127d1375124bf86f41b213372" kindref="member">mode</ref>);</highlight></codeline>
+<codeline lineno="329"><highlight class="normal"></highlight></codeline>
+<codeline lineno="330"><highlight class="normal"></highlight></codeline>
+<codeline lineno="338"><highlight class="normal">int32_t</highlight></codeline>
+<codeline lineno="339"><highlight class="normal"><ref refid="Driver__QSPI__LCD_8h_1a0f50c82007ce77b42a1fec94d4049b36" kindref="member">QSPI_LCD_GetStatus</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*<ref refid="spi__normal__xfer_8c_1a9c6730cd6a55b6ad0b5a0f6ea350e89e" kindref="member">spi_dev</ref>,<sp/><ref refid="unionCSK__QSPI__LCD__STATUS" kindref="compound">CSK_QSPI_LCD_STATUS</ref><sp/>*status);</highlight></codeline>
+<codeline lineno="340"><highlight class="normal"></highlight></codeline>
+<codeline lineno="341"><highlight class="normal"></highlight></codeline>
+<codeline lineno="349"><highlight class="normal">int32_t</highlight></codeline>
+<codeline lineno="350"><highlight class="normal"><ref refid="Driver__QSPI__LCD_8h_1aa2c7864d31c72490a987759d854f995c" kindref="member">QSPI_LCD_SetDMASize</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*<ref refid="spi__normal__xfer_8c_1a9c6730cd6a55b6ad0b5a0f6ea350e89e" kindref="member">spi_dev</ref>,<sp/>uint32_t<sp/>num);</highlight></codeline>
+<codeline lineno="351"><highlight class="normal"></highlight></codeline>
+<codeline lineno="352"><highlight class="normal"></highlight></codeline>
+<codeline lineno="359"><highlight class="normal">int32_t</highlight></codeline>
+<codeline lineno="360"><highlight class="normal"><ref refid="Driver__QSPI__LCD_8h_1a673bfb2c9e8cd2e2079257510e9fb449" kindref="member">QSPI_LCD_DMAEnable</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*<ref refid="spi__normal__xfer_8c_1a9c6730cd6a55b6ad0b5a0f6ea350e89e" kindref="member">spi_dev</ref>);</highlight></codeline>
+<codeline lineno="361"><highlight class="normal"></highlight></codeline>
+<codeline lineno="362"><highlight class="normal"></highlight></codeline>
+<codeline lineno="369"><highlight class="normal">int32_t</highlight></codeline>
+<codeline lineno="370"><highlight class="normal"><ref refid="Driver__QSPI__LCD_8h_1a6fcddcfa9dfb1d857739deedd4ea19c8" kindref="member">QSPI_LCD_DMADisable</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*<ref refid="spi__normal__xfer_8c_1a9c6730cd6a55b6ad0b5a0f6ea350e89e" kindref="member">spi_dev</ref>);</highlight></codeline>
+<codeline lineno="371"><highlight class="normal"></highlight></codeline>
+<codeline lineno="372"><highlight class="normal"></highlight></codeline>
+<codeline lineno="373"><highlight class="normal"></highlight><highlight class="preprocessor">#endif<sp/></highlight><highlight class="comment">/*<sp/>__DRIVER_QSPI_LCD_H<sp/>*/</highlight><highlight class="preprocessor"></highlight></codeline>
+    </programlisting>
+    <location file="arcs-base/hal/chip/arcs/include/Driver_QSPI_LCD.h"/>
+  </compounddef>
+</doxygen>

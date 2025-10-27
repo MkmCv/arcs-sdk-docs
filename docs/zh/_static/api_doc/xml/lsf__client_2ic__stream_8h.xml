@@ -1,0 +1,797 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="lsf__client_2ic__stream_8h" kind="file" language="C++">
+    <compoundname>ic_stream.h</compoundname>
+    <includes refid="lsf__client_2ic__common_8h" local="yes">ic_common.h</includes>
+    <includes local="yes">FreeRTOS.h</includes>
+    <includes local="yes">task.h</includes>
+    <includes local="yes">semphr.h</includes>
+    <includes local="no">stdint.h</includes>
+    <includes local="no">stddef.h</includes>
+    <includes local="no">stdbool.h</includes>
+    <includes local="no">string.h</includes>
+    <includes local="yes">fifo.h</includes>
+    <includedby refid="ic__proxy_8h" local="yes">arcs-base/hal/chip/arcs/include/lsf_client/ic_proxy.h</includedby>
+    <incdepgraph>
+      <node id="2">
+        <label>ic_common.h</label>
+        <link refid="lsf__client_2ic__common_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+      </node>
+      <node id="1">
+        <label>arcs-base/hal/chip/arcs/include/lsf_client/ic_stream.h</label>
+        <link refid="lsf__client_2ic__stream_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="9" relation="include">
+        </childnode>
+        <childnode refid="10" relation="include">
+        </childnode>
+      </node>
+      <node id="6">
+        <label>FreeRTOS.h</label>
+      </node>
+      <node id="10">
+        <label>fifo.h</label>
+      </node>
+      <node id="8">
+        <label>semphr.h</label>
+      </node>
+      <node id="5">
+        <label>stdbool.h</label>
+      </node>
+      <node id="4">
+        <label>stddef.h</label>
+      </node>
+      <node id="3">
+        <label>stdint.h</label>
+      </node>
+      <node id="9">
+        <label>string.h</label>
+      </node>
+      <node id="7">
+        <label>task.h</label>
+      </node>
+    </incdepgraph>
+    <invincdepgraph>
+      <node id="2">
+        <label>arcs-base/hal/chip/arcs/include/lsf_client/ic_proxy.h</label>
+        <link refid="ic__proxy_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+      </node>
+      <node id="1">
+        <label>arcs-base/hal/chip/arcs/include/lsf_client/ic_stream.h</label>
+        <link refid="lsf__client_2ic__stream_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+      <node id="3">
+        <label>components/lis_algo/algo/xttsservice/xtts_app.c</label>
+        <link refid="xtts__app_8c"/>
+      </node>
+      <node id="4">
+        <label>components/lis_algo/algo/xttsservice/xtts_service.c</label>
+        <link refid="xtts__service_8c"/>
+      </node>
+    </invincdepgraph>
+    <innerclass refid="structICStreamShare" prot="public">ICStreamShare</innerclass>
+    <sectiondef kind="define">
+      <memberdef kind="define" id="lsf__client_2ic__stream_8h_1a0fa22268a523488d3318c312cd3e44d6" prot="public" static="no">
+        <name>MACROS_TO_INLINES</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/lsf_client/ic_stream.h" line="22" column="9" bodyfile="arcs-base/hal/chip/arcs/include/lsf_client/ic_stream.h" bodystart="22" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="lsf__client_2ic__stream_8h_1a718749e18d63ca0d6b0d1b918efb41d6" prot="public" static="no">
+        <name>STATIC_INLINE</name>
+        <initializer>static inline</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/lsf_client/ic_stream.h" line="23" column="9" bodyfile="arcs-base/hal/chip/arcs/include/lsf_client/ic_stream.h" bodystart="23" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="lsf__client_2ic__stream_8h_1aa8cecfc5c5c054d2875c03e77b7be15d" prot="public" static="no">
+        <name>TRUE</name>
+        <initializer>1</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/lsf_client/ic_stream.h" line="25" column="9" bodyfile="arcs-base/hal/chip/arcs/include/lsf_client/ic_stream.h" bodystart="25" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="lsf__client_2ic__stream_8h_1aa93f0eb578d23995850d61f7d61c55c1" prot="public" static="no">
+        <name>FALSE</name>
+        <initializer>0</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/lsf_client/ic_stream.h" line="26" column="9" bodyfile="arcs-base/hal/chip/arcs/include/lsf_client/ic_stream.h" bodystart="26" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="lsf__client_2ic__stream_8h_1a92c2dfcfada1b56811b841ce8f462cad" prot="public" static="no">
+        <name>FIFO_T</name>
+        <initializer>ICStreamFifo</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/lsf_client/ic_stream.h" line="28" column="9" bodyfile="arcs-base/hal/chip/arcs/include/lsf_client/ic_stream.h" bodystart="28" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="lsf__client_2ic__stream_8h_1af81ae74ef747d5ab0e52be537a90a1a0" prot="public" static="no">
+        <name>FIFO_NO_DS</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/lsf_client/ic_stream.h" line="30" column="9" bodyfile="arcs-base/hal/chip/arcs/include/lsf_client/ic_stream.h" bodystart="30" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="enum">
+      <memberdef kind="enum" id="lsf__client_2ic__stream_8h_1a70ad55be767ca0a42c9150d24618e4ca" prot="public" static="no" strong="no">
+        <type></type>
+        <name></name>
+        <enumvalue id="lsf__client_2ic__stream_8h_1a70ad55be767ca0a42c9150d24618e4caa665de47588e62a85f084bb3f310ac9f0" prot="public">
+          <name>ICSTREAM_MODE_CONSUMER</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="lsf__client_2ic__stream_8h_1a70ad55be767ca0a42c9150d24618e4caa222bf1d922d3d157432124bfeb3890da" prot="public">
+          <name>ICSTREAM_MODE_PRODUCER</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/lsf_client/ic_stream.h" line="59" column="1" bodyfile="arcs-base/hal/chip/arcs/include/lsf_client/ic_stream.h" bodystart="59" bodyend="62"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="typedef">
+      <memberdef kind="typedef" id="lsf__client_2ic__stream_8h_1a050c65e107f0c828f856a231f4b4e788" prot="public" static="no">
+        <type>int</type>
+        <definition>typedef int BOOL</definition>
+        <argsstring></argsstring>
+        <name>BOOL</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/lsf_client/ic_stream.h" line="24" column="13" bodyfile="arcs-base/hal/chip/arcs/include/lsf_client/ic_stream.h" bodystart="24" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="typedef" id="lsf__client_2ic__stream_8h_1a0b8310f90164d5edc461aca927abe21b" prot="public" static="no">
+        <type>int</type>
+        <definition>typedef int FIFO_SIZE_T</definition>
+        <argsstring></argsstring>
+        <name>FIFO_SIZE_T</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/lsf_client/ic_stream.h" line="27" column="13" bodyfile="arcs-base/hal/chip/arcs/include/lsf_client/ic_stream.h" bodystart="27" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="typedef" id="lsf__client_2ic__stream_8h_1a36cd8bd51b4262abc50a8d9d0dfe9ec2" prot="public" static="no">
+        <type>uint8_t</type>
+        <definition>typedef uint8_t FIFO_CELL_T</definition>
+        <argsstring></argsstring>
+        <name>FIFO_CELL_T</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/lsf_client/ic_stream.h" line="29" column="17" bodyfile="arcs-base/hal/chip/arcs/include/lsf_client/ic_stream.h" bodystart="29" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="typedef" id="lsf__client_2ic__stream_8h_1aa4531da6c399f866b573940ddfe5e0a8" prot="public" static="no">
+        <type>struct _tag_ICStream_Config</type>
+        <definition>typedef struct _tag_ICStream_Config ICStream_Config</definition>
+        <argsstring></argsstring>
+        <name>ICStream_Config</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/lsf_client/ic_stream.h" line="77" column="17"/>
+      </memberdef>
+      <memberdef kind="typedef" id="lsf__client_2ic__stream_8h_1ab8b8af48986648b999b863eded3662e7" prot="public" static="no">
+        <type>struct _ICStream</type>
+        <definition>typedef struct _ICStream ICStream</definition>
+        <argsstring></argsstring>
+        <name>ICStream</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/lsf_client/ic_stream.h" line="79" column="24" bodyfile="arcs-base/hal/chip/arcs/include/lsf_client/ic_stream.h" bodystart="79" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="func">
+      <memberdef kind="function" id="lsf__client_2ic__stream_8h_1a9835f89064ffc3d7130c5a72b7f55138" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="lsf__client_2ic__stream_8h_1ab8b8af48986648b999b863eded3662e7" kindref="member">ICStream</ref> *</type>
+        <definition>ICStream * ICStreamCreator_createObj</definition>
+        <argsstring>(ICStream *addr, int objID, struct ICStreamShare *remoteShare, int mode)</argsstring>
+        <name>ICStreamCreator_createObj</name>
+        <param>
+          <type><ref refid="lsf__client_2ic__stream_8h_1ab8b8af48986648b999b863eded3662e7" kindref="member">ICStream</ref> *</type>
+          <declname>addr</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>objID</declname>
+        </param>
+        <param>
+          <type>struct <ref refid="structICStreamShare" kindref="compound">ICStreamShare</ref> *</type>
+          <declname>remoteShare</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>mode</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/lsf_client/ic_stream.h" line="103" column="10" declfile="arcs-base/hal/chip/arcs/include/lsf_client/ic_stream.h" declline="103" declcolumn="10"/>
+      </memberdef>
+      <memberdef kind="function" id="lsf__client_2ic__stream_8h_1a420c28727dfe304af875ada2c7ce1b39" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int ICStream_dtor</definition>
+        <argsstring>(ICStream *self)</argsstring>
+        <name>ICStream_dtor</name>
+        <param>
+          <type><ref refid="lsf__client_2ic__stream_8h_1ab8b8af48986648b999b863eded3662e7" kindref="member">ICStream</ref> *</type>
+          <declname>self</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/lsf_client/ic_stream.h" line="105" column="5" declfile="arcs-base/hal/chip/arcs/include/lsf_client/ic_stream.h" declline="105" declcolumn="5"/>
+      </memberdef>
+      <memberdef kind="function" id="lsf__client_2ic__stream_8h_1a9ebb9cc6d732b6b1c5093bfd0ce4ad99" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int ICStream_detach</definition>
+        <argsstring>(ICStream *self)</argsstring>
+        <name>ICStream_detach</name>
+        <param>
+          <type><ref refid="lsf__client_2ic__stream_8h_1ab8b8af48986648b999b863eded3662e7" kindref="member">ICStream</ref> *</type>
+          <declname>self</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/lsf_client/ic_stream.h" line="108" column="5" declfile="arcs-base/hal/chip/arcs/include/lsf_client/ic_stream.h" declline="108" declcolumn="5"/>
+      </memberdef>
+      <memberdef kind="function" id="lsf__client_2ic__stream_8h_1a833c43d90615f2af056ed02f9d2bdf19" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int ICStream_reconfig</definition>
+        <argsstring>(ICStream *self)</argsstring>
+        <name>ICStream_reconfig</name>
+        <param>
+          <type><ref refid="lsf__client_2ic__stream_8h_1ab8b8af48986648b999b863eded3662e7" kindref="member">ICStream</ref> *</type>
+          <declname>self</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/lsf_client/ic_stream.h" line="112" column="5" declfile="arcs-base/hal/chip/arcs/include/lsf_client/ic_stream.h" declline="112" declcolumn="5"/>
+      </memberdef>
+      <memberdef kind="function" id="lsf__client_2ic__stream_8h_1a6bd858035c181707e574e90d2e74c8c1" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int ICStream_Producer_syncWithConsumer</definition>
+        <argsstring>(ICStream *self)</argsstring>
+        <name>ICStream_Producer_syncWithConsumer</name>
+        <param>
+          <type><ref refid="lsf__client_2ic__stream_8h_1ab8b8af48986648b999b863eded3662e7" kindref="member">ICStream</ref> *</type>
+          <declname>self</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/lsf_client/ic_stream.h" line="116" column="5" declfile="arcs-base/hal/chip/arcs/include/lsf_client/ic_stream.h" declline="116" declcolumn="5"/>
+      </memberdef>
+      <memberdef kind="function" id="lsf__client_2ic__stream_8h_1af6bc23f25019babd278eef40897af5d1" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int ICStream_Producer_fetchRemote</definition>
+        <argsstring>(ICStream *self)</argsstring>
+        <name>ICStream_Producer_fetchRemote</name>
+        <param>
+          <type><ref refid="lsf__client_2ic__stream_8h_1ab8b8af48986648b999b863eded3662e7" kindref="member">ICStream</ref> *</type>
+          <declname>self</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/lsf_client/ic_stream.h" line="118" column="5" declfile="arcs-base/hal/chip/arcs/include/lsf_client/ic_stream.h" declline="118" declcolumn="5"/>
+      </memberdef>
+      <memberdef kind="function" id="lsf__client_2ic__stream_8h_1affb5604ba5ef0882bfe2185a9433795f" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool ICStream_Producer_isFull</definition>
+        <argsstring>(ICStream *self)</argsstring>
+        <name>ICStream_Producer_isFull</name>
+        <param>
+          <type><ref refid="lsf__client_2ic__stream_8h_1ab8b8af48986648b999b863eded3662e7" kindref="member">ICStream</ref> *</type>
+          <declname>self</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/lsf_client/ic_stream.h" line="120" column="6" declfile="arcs-base/hal/chip/arcs/include/lsf_client/ic_stream.h" declline="120" declcolumn="6"/>
+      </memberdef>
+      <memberdef kind="function" id="lsf__client_2ic__stream_8h_1addd36beb35c92f9d48dc73da6f16a182" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t ICStream_Producer_emptySampleCount</definition>
+        <argsstring>(ICStream *self)</argsstring>
+        <name>ICStream_Producer_emptySampleCount</name>
+        <param>
+          <type><ref refid="lsf__client_2ic__stream_8h_1ab8b8af48986648b999b863eded3662e7" kindref="member">ICStream</ref> *</type>
+          <declname>self</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/lsf_client/ic_stream.h" line="123" column="9" declfile="arcs-base/hal/chip/arcs/include/lsf_client/ic_stream.h" declline="123" declcolumn="9"/>
+      </memberdef>
+      <memberdef kind="function" id="lsf__client_2ic__stream_8h_1a290e8e8dd79d35f56e646757a5bab3d7" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int ICStream_Producer_waitFrame_timeOut</definition>
+        <argsstring>(ICStream *self, int timeOutMs)</argsstring>
+        <name>ICStream_Producer_waitFrame_timeOut</name>
+        <param>
+          <type><ref refid="lsf__client_2ic__stream_8h_1ab8b8af48986648b999b863eded3662e7" kindref="member">ICStream</ref> *</type>
+          <declname>self</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>timeOutMs</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/lsf_client/ic_stream.h" line="126" column="5" declfile="arcs-base/hal/chip/arcs/include/lsf_client/ic_stream.h" declline="126" declcolumn="5"/>
+      </memberdef>
+      <memberdef kind="function" id="lsf__client_2ic__stream_8h_1a363885a53e31448a281aafb6239d493a" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int ICStream_Producer_waitFrame</definition>
+        <argsstring>(ICStream *self)</argsstring>
+        <name>ICStream_Producer_waitFrame</name>
+        <param>
+          <type><ref refid="lsf__client_2ic__stream_8h_1ab8b8af48986648b999b863eded3662e7" kindref="member">ICStream</ref> *</type>
+          <declname>self</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/lsf_client/ic_stream.h" line="128" column="5" declfile="arcs-base/hal/chip/arcs/include/lsf_client/ic_stream.h" declline="128" declcolumn="5"/>
+      </memberdef>
+      <memberdef kind="function" id="lsf__client_2ic__stream_8h_1ad1ad7502998077315b28d0d46b956e19" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int ICStream_Producer_acquireFrame</definition>
+        <argsstring>(ICStream *self, void **out_frame)</argsstring>
+        <name>ICStream_Producer_acquireFrame</name>
+        <param>
+          <type><ref refid="lsf__client_2ic__stream_8h_1ab8b8af48986648b999b863eded3662e7" kindref="member">ICStream</ref> *</type>
+          <declname>self</declname>
+        </param>
+        <param>
+          <type>void **</type>
+          <declname>out_frame</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/lsf_client/ic_stream.h" line="130" column="5" declfile="arcs-base/hal/chip/arcs/include/lsf_client/ic_stream.h" declline="130" declcolumn="5"/>
+      </memberdef>
+      <memberdef kind="function" id="lsf__client_2ic__stream_8h_1a03edf840de7f4e4ad9327d8a8aa1b6d4" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int ICStream_Producer_releaseFrame</definition>
+        <argsstring>(ICStream *self, void *in_frame)</argsstring>
+        <name>ICStream_Producer_releaseFrame</name>
+        <param>
+          <type><ref refid="lsf__client_2ic__stream_8h_1ab8b8af48986648b999b863eded3662e7" kindref="member">ICStream</ref> *</type>
+          <declname>self</declname>
+        </param>
+        <param>
+          <type>void *</type>
+          <declname>in_frame</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/lsf_client/ic_stream.h" line="133" column="5" declfile="arcs-base/hal/chip/arcs/include/lsf_client/ic_stream.h" declline="133" declcolumn="5"/>
+      </memberdef>
+      <memberdef kind="function" id="lsf__client_2ic__stream_8h_1a39efddc8bfe66327462bb330057871a6" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int ICStream_Producer_commitRemote</definition>
+        <argsstring>(ICStream *self)</argsstring>
+        <name>ICStream_Producer_commitRemote</name>
+        <param>
+          <type><ref refid="lsf__client_2ic__stream_8h_1ab8b8af48986648b999b863eded3662e7" kindref="member">ICStream</ref> *</type>
+          <declname>self</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/lsf_client/ic_stream.h" line="135" column="5" declfile="arcs-base/hal/chip/arcs/include/lsf_client/ic_stream.h" declline="135" declcolumn="5"/>
+      </memberdef>
+      <memberdef kind="function" id="lsf__client_2ic__stream_8h_1a54196407e7865c9493b3f9ee2a01c1ae" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int ICStream_Consumer_syncWithProducer</definition>
+        <argsstring>(ICStream *self)</argsstring>
+        <name>ICStream_Consumer_syncWithProducer</name>
+        <param>
+          <type><ref refid="lsf__client_2ic__stream_8h_1ab8b8af48986648b999b863eded3662e7" kindref="member">ICStream</ref> *</type>
+          <declname>self</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/lsf_client/ic_stream.h" line="139" column="5" declfile="arcs-base/hal/chip/arcs/include/lsf_client/ic_stream.h" declline="139" declcolumn="5"/>
+      </memberdef>
+      <memberdef kind="function" id="lsf__client_2ic__stream_8h_1a207ee0278ea3c64e9e34cc36a4cceb57" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int ICStream_Consumer_fetchRemote</definition>
+        <argsstring>(ICStream *self)</argsstring>
+        <name>ICStream_Consumer_fetchRemote</name>
+        <param>
+          <type><ref refid="lsf__client_2ic__stream_8h_1ab8b8af48986648b999b863eded3662e7" kindref="member">ICStream</ref> *</type>
+          <declname>self</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/lsf_client/ic_stream.h" line="141" column="5" declfile="arcs-base/hal/chip/arcs/include/lsf_client/ic_stream.h" declline="141" declcolumn="5"/>
+      </memberdef>
+      <memberdef kind="function" id="lsf__client_2ic__stream_8h_1a16b00425648e4aa2cebeea9ffd4da3e6" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool ICStream_Consumer_isEmpty</definition>
+        <argsstring>(ICStream *self)</argsstring>
+        <name>ICStream_Consumer_isEmpty</name>
+        <param>
+          <type><ref refid="lsf__client_2ic__stream_8h_1ab8b8af48986648b999b863eded3662e7" kindref="member">ICStream</ref> *</type>
+          <declname>self</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/lsf_client/ic_stream.h" line="143" column="6" declfile="arcs-base/hal/chip/arcs/include/lsf_client/ic_stream.h" declline="143" declcolumn="6"/>
+      </memberdef>
+      <memberdef kind="function" id="lsf__client_2ic__stream_8h_1a721658fa066f037ba1571e7e3048e95c" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int ICStream_Consumer_waitFrame</definition>
+        <argsstring>(ICStream *self)</argsstring>
+        <name>ICStream_Consumer_waitFrame</name>
+        <param>
+          <type><ref refid="lsf__client_2ic__stream_8h_1ab8b8af48986648b999b863eded3662e7" kindref="member">ICStream</ref> *</type>
+          <declname>self</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/lsf_client/ic_stream.h" line="145" column="5" declfile="arcs-base/hal/chip/arcs/include/lsf_client/ic_stream.h" declline="145" declcolumn="5"/>
+      </memberdef>
+      <memberdef kind="function" id="lsf__client_2ic__stream_8h_1ab46f3dd8c2259cfe4128f0ef7ef8b232" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int ICStream_Consumer_acquireFrame</definition>
+        <argsstring>(ICStream *self, void **out_frameBuf)</argsstring>
+        <name>ICStream_Consumer_acquireFrame</name>
+        <param>
+          <type><ref refid="lsf__client_2ic__stream_8h_1ab8b8af48986648b999b863eded3662e7" kindref="member">ICStream</ref> *</type>
+          <declname>self</declname>
+        </param>
+        <param>
+          <type>void **</type>
+          <declname>out_frameBuf</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/lsf_client/ic_stream.h" line="147" column="5" declfile="arcs-base/hal/chip/arcs/include/lsf_client/ic_stream.h" declline="147" declcolumn="5"/>
+      </memberdef>
+      <memberdef kind="function" id="lsf__client_2ic__stream_8h_1a45d6672b9a8cb0b01aaf76bd70181ae9" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int ICStream_Consumer_releaseFrame</definition>
+        <argsstring>(ICStream *self, void *in_buffer)</argsstring>
+        <name>ICStream_Consumer_releaseFrame</name>
+        <param>
+          <type><ref refid="lsf__client_2ic__stream_8h_1ab8b8af48986648b999b863eded3662e7" kindref="member">ICStream</ref> *</type>
+          <declname>self</declname>
+        </param>
+        <param>
+          <type>void *</type>
+          <declname>in_buffer</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/lsf_client/ic_stream.h" line="149" column="5" declfile="arcs-base/hal/chip/arcs/include/lsf_client/ic_stream.h" declline="149" declcolumn="5"/>
+      </memberdef>
+      <memberdef kind="function" id="lsf__client_2ic__stream_8h_1a37109e27cdd556eebee04b4abae934b6" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int ICStream_Consumer_commitRemote</definition>
+        <argsstring>(ICStream *self)</argsstring>
+        <name>ICStream_Consumer_commitRemote</name>
+        <param>
+          <type><ref refid="lsf__client_2ic__stream_8h_1ab8b8af48986648b999b863eded3662e7" kindref="member">ICStream</ref> *</type>
+          <declname>self</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/lsf_client/ic_stream.h" line="151" column="5" declfile="arcs-base/hal/chip/arcs/include/lsf_client/ic_stream.h" declline="151" declcolumn="5"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="preprocessor">#ifndef<sp/>__IC_STREAM_H__</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="2"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>__IC_STREAM_H__</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="3"><highlight class="normal"></highlight></codeline>
+<codeline lineno="4"><highlight class="normal"></highlight><highlight class="preprocessor">#ifdef<sp/>__cplusplus</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="5"><highlight class="normal"></highlight><highlight class="keyword">extern</highlight><highlight class="normal"><sp/></highlight><highlight class="stringliteral">&quot;C&quot;</highlight><highlight class="normal"><sp/>{</highlight></codeline>
+<codeline lineno="6"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="7"><highlight class="normal"></highlight></codeline>
+<codeline lineno="8"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="lsf__server_2ic__common_8h" kindref="compound">ic_common.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="9"><highlight class="normal"></highlight></codeline>
+<codeline lineno="10"><highlight class="normal"></highlight><highlight class="comment">//<sp/>平台</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="11"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;FreeRTOS.h&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="12"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;task.h&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="13"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;semphr.h&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="14"><highlight class="normal"></highlight></codeline>
+<codeline lineno="15"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;stdint.h&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="16"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;stddef.h&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="17"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;stdbool.h&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="18"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;string.h&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="19"><highlight class="normal"></highlight></codeline>
+<codeline lineno="20"><highlight class="normal"></highlight><highlight class="comment">//------------------------------------------------------------</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="21"><highlight class="normal"></highlight><highlight class="comment">//<sp/>ICStreamFifo<sp/>FIFO配置</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="22" refid="lsf__client_2ic__stream_8h_1a0fa22268a523488d3318c312cd3e44d6" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>MACROS_TO_INLINES</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="23" refid="lsf__client_2ic__stream_8h_1a718749e18d63ca0d6b0d1b918efb41d6" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>STATIC_INLINE<sp/>static<sp/>inline</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="24" refid="lsf__client_2ic__stream_8h_1a050c65e107f0c828f856a231f4b4e788" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="lsf__client_2ic__stream_8h_1a050c65e107f0c828f856a231f4b4e788" kindref="member">BOOL</ref>;</highlight></codeline>
+<codeline lineno="25" refid="lsf__client_2ic__stream_8h_1aa8cecfc5c5c054d2875c03e77b7be15d" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>TRUE<sp/>1</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="26" refid="lsf__client_2ic__stream_8h_1aa93f0eb578d23995850d61f7d61c55c1" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>FALSE<sp/>0</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="27" refid="lsf__client_2ic__stream_8h_1a0b8310f90164d5edc461aca927abe21b" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="lsf__client_2ic__stream_8h_1a0b8310f90164d5edc461aca927abe21b" kindref="member">FIFO_SIZE_T</ref>;<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>optional:<sp/>some<sp/>signed<sp/>type</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="28" refid="lsf__client_2ic__stream_8h_1a92c2dfcfada1b56811b841ce8f462cad" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>FIFO_T<sp/>ICStreamFifo<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>optional,<sp/>name<sp/>of<sp/>queue<sp/>type</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="29" refid="lsf__client_2ic__stream_8h_1a36cd8bd51b4262abc50a8d9d0dfe9ec2" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/>uint8_t<sp/><ref refid="lsf__client_2ic__stream_8h_1a36cd8bd51b4262abc50a8d9d0dfe9ec2" kindref="member">FIFO_CELL_T</ref>;<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>true<sp/>unit<sp/>in<sp/>fifo<sp/>=<sp/>byte</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="30" refid="lsf__client_2ic__stream_8h_1af81ae74ef747d5ab0e52be537a90a1a0" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>FIFO_NO_DS</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="31"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;fifo.h&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="32"><highlight class="normal"></highlight><highlight class="comment">//------------------------------------------------------------</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="33"><highlight class="normal"></highlight></codeline>
+<codeline lineno="34"><highlight class="normal"></highlight><highlight class="comment">//<sp/>对象的核间共享部分,<sp/>用于传递对象时,<sp/>核间直接内存地址映射</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="35" refid="structICStreamShare" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="structICStreamShare" kindref="compound">ICStreamShare</ref><sp/>{</highlight></codeline>
+<codeline lineno="36" refid="structICStreamShare_1adff284561f0113646ab21cb7d09f2fd9" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>ICStreamFifo<sp/><ref refid="structICStreamShare_1adff284561f0113646ab21cb7d09f2fd9" kindref="member">fifo</ref>;</highlight></codeline>
+<codeline lineno="37" refid="structICStreamShare_1ad17bd1576efdf35f50d6dae3195b7308" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="structICStreamShare_1ad17bd1576efdf35f50d6dae3195b7308" kindref="member">frameCount_InternalBuf</ref>;</highlight></codeline>
+<codeline lineno="38"><highlight class="normal"></highlight></codeline>
+<codeline lineno="39" refid="structICStreamShare_1a04455a27910affb36c39072e6704c0ff" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="structICStreamShare_1a04455a27910affb36c39072e6704c0ff" kindref="member">cellSize</ref>;</highlight></codeline>
+<codeline lineno="40" refid="structICStreamShare_1a2ac2b714b8e46201d36c80e50a5e4eed" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="structICStreamShare_1a2ac2b714b8e46201d36c80e50a5e4eed" kindref="member">channelCount</ref>;</highlight></codeline>
+<codeline lineno="41"><highlight class="normal"></highlight></codeline>
+<codeline lineno="42" refid="structICStreamShare_1a67da7dadca493e36212d4544a34fd300" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="structICStreamShare_1a67da7dadca493e36212d4544a34fd300" kindref="member">sampleCountPerFrame</ref>;</highlight></codeline>
+<codeline lineno="43" refid="structICStreamShare_1a618509872d6e00f84e8d9f12a2f033e4" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="structICStreamShare_1a618509872d6e00f84e8d9f12a2f033e4" kindref="member">frameCount_In</ref>;</highlight></codeline>
+<codeline lineno="44" refid="structICStreamShare_1a11831ae85df2041da8ceb580d8fd9c0f" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="structICStreamShare_1a11831ae85df2041da8ceb580d8fd9c0f" kindref="member">frameCount_Out</ref>;</highlight></codeline>
+<codeline lineno="45"><highlight class="normal"></highlight></codeline>
+<codeline lineno="46"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>private</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="47" refid="structICStreamShare_1a4c93fc2a356d9aed829bcda89ac81e6c" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="structICStreamShare_1a4c93fc2a356d9aed829bcda89ac81e6c" kindref="member">in_sampleCount</ref>;<sp/></highlight><highlight class="comment">//<sp/>frameCount_In<sp/>*<sp/>sampleCountPerFrame</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="48" refid="structICStreamShare_1a4185db35add51ed2857c09c7a151a57d" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="structICStreamShare_1a4185db35add51ed2857c09c7a151a57d" kindref="member">out_sampleCount</ref>;<sp/></highlight><highlight class="comment">//<sp/>frameCount_Out<sp/>*<sp/>sampleCountPerFrame</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="49"><highlight class="normal"></highlight></codeline>
+<codeline lineno="50" refid="structICStreamShare_1abfc737383302712bf503ab5e2288fd14" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="structICStreamShare_1abfc737383302712bf503ab5e2288fd14" kindref="member">fifoUnitCountPerSample</ref>;</highlight></codeline>
+<codeline lineno="51" refid="structICStreamShare_1a21434cf9f137beaba1f979767a1a0da5" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="structICStreamShare_1a21434cf9f137beaba1f979767a1a0da5" kindref="member">fifoUnitCountPerFrame</ref>;</highlight></codeline>
+<codeline lineno="52"><highlight class="normal"></highlight></codeline>
+<codeline lineno="53" refid="structICStreamShare_1a7e081b5bca99da6e497086196a7ee16c" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="structICStreamShare_1a7e081b5bca99da6e497086196a7ee16c" kindref="member">in_fifoUnitCount</ref>;</highlight></codeline>
+<codeline lineno="54" refid="structICStreamShare_1a2a6a3e454538ad3d8cd0dfd97f59da03" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="structICStreamShare_1a2a6a3e454538ad3d8cd0dfd97f59da03" kindref="member">out_fifoUnitCount</ref>;</highlight></codeline>
+<codeline lineno="55"><highlight class="normal"></highlight></codeline>
+<codeline lineno="56" refid="structICStreamShare_1a1c89922a9e1726cc6d3fdaebf84781e4" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="structICStreamShare_1a1c89922a9e1726cc6d3fdaebf84781e4" kindref="member">apAddrOffset</ref>;</highlight></codeline>
+<codeline lineno="57"><highlight class="normal">};</highlight></codeline>
+<codeline lineno="58"><highlight class="normal"></highlight></codeline>
+<codeline lineno="59"><highlight class="normal"></highlight><highlight class="keyword">enum</highlight><highlight class="normal"><sp/>{</highlight></codeline>
+<codeline lineno="60" refid="lsf__client_2ic__stream_8h_1a70ad55be767ca0a42c9150d24618e4caa665de47588e62a85f084bb3f310ac9f0" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lsf__client_2ic__stream_8h_1a70ad55be767ca0a42c9150d24618e4caa665de47588e62a85f084bb3f310ac9f0" kindref="member">ICSTREAM_MODE_CONSUMER</ref>,</highlight></codeline>
+<codeline lineno="61" refid="lsf__client_2ic__stream_8h_1a70ad55be767ca0a42c9150d24618e4caa222bf1d922d3d157432124bfeb3890da" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lsf__client_2ic__stream_8h_1a70ad55be767ca0a42c9150d24618e4caa222bf1d922d3d157432124bfeb3890da" kindref="member">ICSTREAM_MODE_PRODUCER</ref>,</highlight></codeline>
+<codeline lineno="62"><highlight class="normal">};</highlight></codeline>
+<codeline lineno="63"><highlight class="normal"></highlight></codeline>
+<codeline lineno="64"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal">_tag_ICStream_Config</highlight></codeline>
+<codeline lineno="65"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="66"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="lis__ocr_8c_1a78aa289127d1375124bf86f41b213372" kindref="member">mode</ref>;<sp/></highlight><highlight class="comment">//<sp/>0:consumer;<sp/>1:producer</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="67"><highlight class="normal"></highlight></codeline>
+<codeline lineno="68"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="structICStreamShare" kindref="compound">ICStreamShare</ref><sp/>*share;</highlight></codeline>
+<codeline lineno="69"><highlight class="normal"></highlight></codeline>
+<codeline lineno="70"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>cellSize;<sp/></highlight><highlight class="comment">//<sp/>in<sp/>bytes</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="71"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>channelCount;</highlight></codeline>
+<codeline lineno="72"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>sampleCountPerFrame;</highlight></codeline>
+<codeline lineno="73"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>frameCount_In;</highlight></codeline>
+<codeline lineno="74"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>frameCount_Out;</highlight></codeline>
+<codeline lineno="75"><highlight class="normal"></highlight></codeline>
+<codeline lineno="76"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>frameCount_InternalBuf;</highlight></codeline>
+<codeline lineno="77" refid="lsf__client_2ic__stream_8h_1aa4531da6c399f866b573940ddfe5e0a8" refkind="member"><highlight class="normal">}<sp/><ref refid="lsf__client_2ic__stream_8h_1aa4531da6c399f866b573940ddfe5e0a8" kindref="member">ICStream_Config</ref>;</highlight></codeline>
+<codeline lineno="78"><highlight class="normal"></highlight></codeline>
+<codeline lineno="79" refid="lsf__client_2ic__stream_8h_1ab8b8af48986648b999b863eded3662e7" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal">_ICStream<sp/><ref refid="lsf__client_2ic__stream_8h_1ab8b8af48986648b999b863eded3662e7" kindref="member">ICStream</ref>;</highlight></codeline>
+<codeline lineno="80"><highlight class="normal"></highlight></codeline>
+<codeline lineno="81"><highlight class="normal"></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal">_ICStream<sp/>{</highlight></codeline>
+<codeline lineno="82"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>对象ID,<sp/>用来索引查找对象实例</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="83"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>ID;</highlight></codeline>
+<codeline lineno="84"><highlight class="normal"></highlight></codeline>
+<codeline lineno="85"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>consumer<sp/>或者<sp/>producer</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="86"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="lis__ocr_8c_1a78aa289127d1375124bf86f41b213372" kindref="member">mode</ref>;</highlight></codeline>
+<codeline lineno="87"><highlight class="normal"></highlight></codeline>
+<codeline lineno="88"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>共享部分</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="89"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="structICStreamShare" kindref="compound">ICStreamShare</ref><sp/>*share;</highlight></codeline>
+<codeline lineno="90"><highlight class="normal"></highlight></codeline>
+<codeline lineno="91"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">union<sp/></highlight><highlight class="normal">{</highlight></codeline>
+<codeline lineno="92"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>对象的单核consumer私有部分</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="93"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>远程同步信号量:<sp/>数据帧数量.<sp/>本端consumer等待,<sp/>由对端通知唤醒.</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="94"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>SemaphoreHandle_t<sp/>sema_consumerDataFrames;</highlight></codeline>
+<codeline lineno="95"><highlight class="normal"></highlight></codeline>
+<codeline lineno="96"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>对象的单核producer私有部分</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="97"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>远程同步信号量:<sp/>空帧数量.<sp/>本端producer等待,<sp/>由对端通知唤醒.</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="98"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>SemaphoreHandle_t<sp/>sema_producerEmptyFrames;</highlight></codeline>
+<codeline lineno="99"><highlight class="normal"><sp/><sp/><sp/><sp/>};</highlight></codeline>
+<codeline lineno="100"><highlight class="normal">};</highlight></codeline>
+<codeline lineno="101"><highlight class="normal"></highlight></codeline>
+<codeline lineno="102"><highlight class="normal"></highlight><highlight class="comment">//<sp/>类静态函数,<sp/>在反序列化时构造对象.</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="103" refid="lsf__client_2ic__stream_8h_1a9835f89064ffc3d7130c5a72b7f55138" refkind="member"><highlight class="normal"><ref refid="lsf__client_2ic__stream_8h_1ab8b8af48986648b999b863eded3662e7" kindref="member">ICStream</ref><sp/>*<ref refid="lsf__client_2ic__stream_8h_1a9835f89064ffc3d7130c5a72b7f55138" kindref="member">ICStreamCreator_createObj</ref>(<ref refid="lsf__client_2ic__stream_8h_1ab8b8af48986648b999b863eded3662e7" kindref="member">ICStream</ref><sp/>*<ref refid="img__stream_8h_1ab439e3a90339e2e8ca8f82d4557a34e5" kindref="member">addr</ref>,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>objID,<sp/></highlight><highlight class="keyword">struct</highlight><highlight class="normal"><sp/><ref refid="structICStreamShare" kindref="compound">ICStreamShare</ref><sp/>*remoteShare,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="lis__ocr_8c_1a78aa289127d1375124bf86f41b213372" kindref="member">mode</ref>);</highlight></codeline>
+<codeline lineno="104"><highlight class="normal"></highlight></codeline>
+<codeline lineno="105" refid="lsf__client_2ic__stream_8h_1a420c28727dfe304af875ada2c7ce1b39" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="lsf__client_2ic__stream_8h_1a420c28727dfe304af875ada2c7ce1b39" kindref="member">ICStream_dtor</ref>(<ref refid="lsf__client_2ic__stream_8h_1ab8b8af48986648b999b863eded3662e7" kindref="member">ICStream</ref><sp/>*self);</highlight></codeline>
+<codeline lineno="106"><highlight class="normal"></highlight></codeline>
+<codeline lineno="107"><highlight class="normal"></highlight><highlight class="comment">//<sp/>从本端detach,<sp/>不再使用.<sp/>但并不析构,<sp/>后续复用.</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="108" refid="lsf__client_2ic__stream_8h_1a9ebb9cc6d732b6b1c5093bfd0ce4ad99" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="lsf__client_2ic__stream_8h_1a9ebb9cc6d732b6b1c5093bfd0ce4ad99" kindref="member">ICStream_detach</ref>(<ref refid="lsf__client_2ic__stream_8h_1ab8b8af48986648b999b863eded3662e7" kindref="member">ICStream</ref><sp/>*self);</highlight></codeline>
+<codeline lineno="109"><highlight class="normal"></highlight></codeline>
+<codeline lineno="110"><highlight class="normal"></highlight><highlight class="comment">//<sp/>re-config,<sp/>更新config,<sp/>只改变传输参数,<sp/>其余不变.</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="111"><highlight class="normal"></highlight><highlight class="comment">//<sp/>约定:<sp/>参数:<sp/>有效的ICStream</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="112" refid="lsf__client_2ic__stream_8h_1a833c43d90615f2af056ed02f9d2bdf19" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="lsf__client_2ic__stream_8h_1a833c43d90615f2af056ed02f9d2bdf19" kindref="member">ICStream_reconfig</ref>(<ref refid="lsf__client_2ic__stream_8h_1ab8b8af48986648b999b863eded3662e7" kindref="member">ICStream</ref><sp/>*self);</highlight></codeline>
+<codeline lineno="113"><highlight class="normal"></highlight></codeline>
+<codeline lineno="114"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Producer:<sp/>按frame------------------------------------------------------------</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="115"><highlight class="normal"></highlight></codeline>
+<codeline lineno="116" refid="lsf__client_2ic__stream_8h_1a6bd858035c181707e574e90d2e74c8c1" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="lsf__client_2ic__stream_8h_1a6bd858035c181707e574e90d2e74c8c1" kindref="member">ICStream_Producer_syncWithConsumer</ref>(<ref refid="lsf__client_2ic__stream_8h_1ab8b8af48986648b999b863eded3662e7" kindref="member">ICStream</ref><sp/>*self);</highlight></codeline>
+<codeline lineno="117"><highlight class="normal"></highlight></codeline>
+<codeline lineno="118" refid="lsf__client_2ic__stream_8h_1af6bc23f25019babd278eef40897af5d1" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="lsf__client_2ic__stream_8h_1af6bc23f25019babd278eef40897af5d1" kindref="member">ICStream_Producer_fetchRemote</ref>(<ref refid="lsf__client_2ic__stream_8h_1ab8b8af48986648b999b863eded3662e7" kindref="member">ICStream</ref><sp/>*self);</highlight></codeline>
+<codeline lineno="119"><highlight class="normal"></highlight></codeline>
+<codeline lineno="120" refid="lsf__client_2ic__stream_8h_1affb5604ba5ef0882bfe2185a9433795f" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="lsf__client_2ic__stream_8h_1affb5604ba5ef0882bfe2185a9433795f" kindref="member">ICStream_Producer_isFull</ref>(<ref refid="lsf__client_2ic__stream_8h_1ab8b8af48986648b999b863eded3662e7" kindref="member">ICStream</ref><sp/>*self);</highlight></codeline>
+<codeline lineno="121"><highlight class="normal"></highlight></codeline>
+<codeline lineno="122"><highlight class="normal"></highlight><highlight class="comment">//<sp/>(非连续)可用空余的大小,<sp/>按sample[c0,<sp/>c1,<sp/>c2...]计数</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="123" refid="lsf__client_2ic__stream_8h_1addd36beb35c92f9d48dc73da6f16a182" refkind="member"><highlight class="normal">int32_t<sp/><ref refid="lsf__client_2ic__stream_8h_1addd36beb35c92f9d48dc73da6f16a182" kindref="member">ICStream_Producer_emptySampleCount</ref>(<ref refid="lsf__client_2ic__stream_8h_1ab8b8af48986648b999b863eded3662e7" kindref="member">ICStream</ref><sp/>*self);</highlight></codeline>
+<codeline lineno="124"><highlight class="normal"></highlight></codeline>
+<codeline lineno="125"><highlight class="normal"></highlight><highlight class="comment">//<sp/>timeOut:<sp/>必须是有效值,<sp/>[1<sp/>-<sp/>max_int32]<sp/>毫秒,</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="126" refid="lsf__client_2ic__stream_8h_1a290e8e8dd79d35f56e646757a5bab3d7" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="lsf__client_2ic__stream_8h_1a290e8e8dd79d35f56e646757a5bab3d7" kindref="member">ICStream_Producer_waitFrame_timeOut</ref>(<ref refid="lsf__client_2ic__stream_8h_1ab8b8af48986648b999b863eded3662e7" kindref="member">ICStream</ref><sp/>*self,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>timeOutMs);</highlight></codeline>
+<codeline lineno="127"><highlight class="normal"></highlight></codeline>
+<codeline lineno="128" refid="lsf__client_2ic__stream_8h_1a363885a53e31448a281aafb6239d493a" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="lsf__client_2ic__stream_8h_1a363885a53e31448a281aafb6239d493a" kindref="member">ICStream_Producer_waitFrame</ref>(<ref refid="lsf__client_2ic__stream_8h_1ab8b8af48986648b999b863eded3662e7" kindref="member">ICStream</ref><sp/>*self);</highlight></codeline>
+<codeline lineno="129"><highlight class="normal"></highlight></codeline>
+<codeline lineno="130" refid="lsf__client_2ic__stream_8h_1ad1ad7502998077315b28d0d46b956e19" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="lsf__client_2ic__stream_8h_1ad1ad7502998077315b28d0d46b956e19" kindref="member">ICStream_Producer_acquireFrame</ref>(<ref refid="lsf__client_2ic__stream_8h_1ab8b8af48986648b999b863eded3662e7" kindref="member">ICStream</ref><sp/>*self,<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>**out_frame);</highlight></codeline>
+<codeline lineno="131"><highlight class="normal"></highlight></codeline>
+<codeline lineno="132"><highlight class="normal"></highlight><highlight class="comment">//<sp/>in_frame供调试校验，等于head</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="133" refid="lsf__client_2ic__stream_8h_1a03edf840de7f4e4ad9327d8a8aa1b6d4" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="lsf__client_2ic__stream_8h_1a03edf840de7f4e4ad9327d8a8aa1b6d4" kindref="member">ICStream_Producer_releaseFrame</ref>(<ref refid="lsf__client_2ic__stream_8h_1ab8b8af48986648b999b863eded3662e7" kindref="member">ICStream</ref><sp/>*self,<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*in_frame);</highlight></codeline>
+<codeline lineno="134"><highlight class="normal"></highlight></codeline>
+<codeline lineno="135" refid="lsf__client_2ic__stream_8h_1a39efddc8bfe66327462bb330057871a6" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="lsf__client_2ic__stream_8h_1a39efddc8bfe66327462bb330057871a6" kindref="member">ICStream_Producer_commitRemote</ref>(<ref refid="lsf__client_2ic__stream_8h_1ab8b8af48986648b999b863eded3662e7" kindref="member">ICStream</ref><sp/>*self);</highlight></codeline>
+<codeline lineno="136"><highlight class="normal"></highlight></codeline>
+<codeline lineno="137"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Consumer:<sp/>按frame<sp/>------------------------------------------------------------</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="138"><highlight class="normal"></highlight></codeline>
+<codeline lineno="139" refid="lsf__client_2ic__stream_8h_1a54196407e7865c9493b3f9ee2a01c1ae" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="lsf__client_2ic__stream_8h_1a54196407e7865c9493b3f9ee2a01c1ae" kindref="member">ICStream_Consumer_syncWithProducer</ref>(<ref refid="lsf__client_2ic__stream_8h_1ab8b8af48986648b999b863eded3662e7" kindref="member">ICStream</ref><sp/>*self);</highlight></codeline>
+<codeline lineno="140"><highlight class="normal"></highlight></codeline>
+<codeline lineno="141" refid="lsf__client_2ic__stream_8h_1a207ee0278ea3c64e9e34cc36a4cceb57" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="lsf__client_2ic__stream_8h_1a207ee0278ea3c64e9e34cc36a4cceb57" kindref="member">ICStream_Consumer_fetchRemote</ref>(<ref refid="lsf__client_2ic__stream_8h_1ab8b8af48986648b999b863eded3662e7" kindref="member">ICStream</ref><sp/>*self);</highlight></codeline>
+<codeline lineno="142"><highlight class="normal"></highlight></codeline>
+<codeline lineno="143" refid="lsf__client_2ic__stream_8h_1a16b00425648e4aa2cebeea9ffd4da3e6" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="lsf__client_2ic__stream_8h_1a16b00425648e4aa2cebeea9ffd4da3e6" kindref="member">ICStream_Consumer_isEmpty</ref>(<ref refid="lsf__client_2ic__stream_8h_1ab8b8af48986648b999b863eded3662e7" kindref="member">ICStream</ref><sp/>*self);</highlight></codeline>
+<codeline lineno="144"><highlight class="normal"></highlight></codeline>
+<codeline lineno="145" refid="lsf__client_2ic__stream_8h_1a721658fa066f037ba1571e7e3048e95c" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="lsf__client_2ic__stream_8h_1a721658fa066f037ba1571e7e3048e95c" kindref="member">ICStream_Consumer_waitFrame</ref>(<ref refid="lsf__client_2ic__stream_8h_1ab8b8af48986648b999b863eded3662e7" kindref="member">ICStream</ref><sp/>*self);</highlight></codeline>
+<codeline lineno="146"><highlight class="normal"></highlight></codeline>
+<codeline lineno="147" refid="lsf__client_2ic__stream_8h_1ab46f3dd8c2259cfe4128f0ef7ef8b232" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="lsf__client_2ic__stream_8h_1ab46f3dd8c2259cfe4128f0ef7ef8b232" kindref="member">ICStream_Consumer_acquireFrame</ref>(<ref refid="lsf__client_2ic__stream_8h_1ab8b8af48986648b999b863eded3662e7" kindref="member">ICStream</ref><sp/>*self,<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>**out_frameBuf);</highlight></codeline>
+<codeline lineno="148"><highlight class="normal"></highlight></codeline>
+<codeline lineno="149" refid="lsf__client_2ic__stream_8h_1a45d6672b9a8cb0b01aaf76bd70181ae9" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="lsf__client_2ic__stream_8h_1a45d6672b9a8cb0b01aaf76bd70181ae9" kindref="member">ICStream_Consumer_releaseFrame</ref>(<ref refid="lsf__client_2ic__stream_8h_1ab8b8af48986648b999b863eded3662e7" kindref="member">ICStream</ref><sp/>*self,<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*in_buffer);</highlight></codeline>
+<codeline lineno="150"><highlight class="normal"></highlight></codeline>
+<codeline lineno="151" refid="lsf__client_2ic__stream_8h_1a37109e27cdd556eebee04b4abae934b6" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="lsf__client_2ic__stream_8h_1a37109e27cdd556eebee04b4abae934b6" kindref="member">ICStream_Consumer_commitRemote</ref>(<ref refid="lsf__client_2ic__stream_8h_1ab8b8af48986648b999b863eded3662e7" kindref="member">ICStream</ref><sp/>*self);</highlight></codeline>
+<codeline lineno="152"><highlight class="normal"></highlight></codeline>
+<codeline lineno="153"><highlight class="normal"></highlight><highlight class="preprocessor">#ifdef<sp/>__cplusplus</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="154"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="155"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="156"><highlight class="normal"></highlight></codeline>
+<codeline lineno="157"><highlight class="normal"></highlight><highlight class="preprocessor">#endif<sp/></highlight><highlight class="comment">/*<sp/>__IC_STREAM_H__<sp/>*/</highlight><highlight class="preprocessor"></highlight></codeline>
+    </programlisting>
+    <location file="arcs-base/hal/chip/arcs/include/lsf_client/ic_stream.h"/>
+  </compounddef>
+</doxygen>

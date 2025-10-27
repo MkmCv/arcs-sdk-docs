@@ -1,0 +1,4 @@
+var structWIFI__MACBYPASS__REG__STAT__PHYERR__BITS =
+[
+    [ "STAT_PHYERR", "structWIFI__MACBYPASS__REG__STAT__PHYERR__BITS.html#a837e27b61a536b87142318760b6bdca8", null ]
+];

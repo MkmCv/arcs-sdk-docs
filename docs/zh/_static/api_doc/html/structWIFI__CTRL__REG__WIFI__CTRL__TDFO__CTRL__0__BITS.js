@@ -1,0 +1,7 @@
+var structWIFI__CTRL__REG__WIFI__CTRL__TDFO__CTRL__0__BITS =
+[
+    [ "CFGREGCOARSECORREND", "structWIFI__CTRL__REG__WIFI__CTRL__TDFO__CTRL__0__BITS.html#a19d9c42524ceeefa9c6799da20934494", null ],
+    [ "CFGREGCOARSECORRSTART", "structWIFI__CTRL__REG__WIFI__CTRL__TDFO__CTRL__0__BITS.html#a0a18d47c1e9db0135e57f9d550e31dd1", null ],
+    [ "RESV_21_31", "structWIFI__CTRL__REG__WIFI__CTRL__TDFO__CTRL__0__BITS.html#ab7f19720bdb37c17e24eec9afccf5104", null ],
+    [ "RESV_9_11", "structWIFI__CTRL__REG__WIFI__CTRL__TDFO__CTRL__0__BITS.html#a33ade03ffc2e012915d669afb58a45d2", null ]
+];

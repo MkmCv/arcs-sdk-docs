@@ -1,0 +1,4 @@
+var structWIFI__MAC__PL__REG__TSFHIREG__BITS =
+[
+    [ "TSFTIMERHIGH", "structWIFI__MAC__PL__REG__TSFHIREG__BITS.html#ad544316262d78c499f2719e1ec1f9f31", null ]
+];

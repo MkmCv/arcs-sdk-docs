@@ -1,0 +1,7 @@
+var structWIFI__RIU__REG__RWNXFERXIQCOMP1__BITS =
+[
+    [ "RESV_11_15", "structWIFI__RIU__REG__RWNXFERXIQCOMP1__BITS.html#ae453b4d478c60e35b624e63bba33c484", null ],
+    [ "RESV_25_31", "structWIFI__RIU__REG__RWNXFERXIQCOMP1__BITS.html#a415233f5d2f7dcb2961ebae0526f4a3d", null ],
+    [ "RXIQGAIN1", "structWIFI__RIU__REG__RWNXFERXIQCOMP1__BITS.html#ae6c451bd9462ef450c74a8adb999aea9", null ],
+    [ "RXIQPHASE1", "structWIFI__RIU__REG__RWNXFERXIQCOMP1__BITS.html#a9df16ec9634a1224ce2712ebc32c9d57", null ]
+];

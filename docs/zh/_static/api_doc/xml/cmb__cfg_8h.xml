@@ -1,0 +1,124 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="cmb__cfg_8h" kind="file" language="C++">
+    <compoundname>cmb_cfg.h</compoundname>
+    <sectiondef kind="define">
+      <memberdef kind="define" id="cmb__cfg_8h_1ac827ac417539720f93e5cb12ea650fba" prot="public" static="no">
+        <name>cmb_println</name>
+        <param><defname>...</defname></param>
+        <initializer><ref refid="arcs-base_2hal_2chip_2arcs_2driver_2spiflash_2platform_8c_1a0f459d16901ef591acaafa4b67fd4be5" kindref="member">printf</ref>(__VA_ARGS__);<ref refid="arcs-base_2hal_2chip_2arcs_2driver_2spiflash_2platform_8c_1a0f459d16901ef591acaafa4b67fd4be5" kindref="member">printf</ref>(&quot;\r\n&quot;)/* e.g., <ref refid="arcs-base_2hal_2chip_2arcs_2driver_2spiflash_2platform_8c_1a0f459d16901ef591acaafa4b67fd4be5" kindref="member">printf</ref>(__VA_ARGS__);<ref refid="arcs-base_2hal_2chip_2arcs_2driver_2spiflash_2platform_8c_1a0f459d16901ef591acaafa4b67fd4be5" kindref="member">printf</ref>(&quot;\r\n&quot;) */</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/cmb_cfg.h" line="33" column="9" bodyfile="arcs-base/hal/chip/arcs/include/cmb_cfg.h" bodystart="33" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="cmb__cfg_8h_1a73805e4f62e4344d563179f487b0ad94" prot="public" static="no">
+        <name>CMB_USING_BARE_METAL_PLATFORM</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/cmb_cfg.h" line="38" column="9" bodyfile="arcs-base/hal/chip/arcs/include/cmb_cfg.h" bodystart="38" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="cmb__cfg_8h_1a148f0aa1deea312d768511d245c4897f" prot="public" static="no">
+        <name>CMB_CPU_PLATFORM_TYPE</name>
+        <initializer>CMB_CPU_ARM_CORTEX_M33 /* CMB_CPU_ARM_CORTEX_M0 or CMB_CPU_ARM_CORTEX_M3 or CMB_CPU_ARM_CORTEX_M4 or CMB_CPU_ARM_CORTEX_M7 */</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/cmb_cfg.h" line="48" column="9" bodyfile="arcs-base/hal/chip/arcs/include/cmb_cfg.h" bodystart="48" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="cmb__cfg_8h_1a256bfb7b2429193942a21b6717de9a4c" prot="public" static="no">
+        <name>CMB_USING_DUMP_STACK_INFO</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/cmb_cfg.h" line="51" column="9" bodyfile="arcs-base/hal/chip/arcs/include/cmb_cfg.h" bodystart="51" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="cmb__cfg_8h_1abe2d230621bcd37ee5a1523532f2938c" prot="public" static="no">
+        <name>CMB_PRINT_LANGUAGE</name>
+        <initializer>CMB_PRINT_LANGUAGE_ENGLISH</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/cmb_cfg.h" line="54" column="9" bodyfile="arcs-base/hal/chip/arcs/include/cmb_cfg.h" bodystart="54" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="comment">/*</highlight></codeline>
+<codeline lineno="2"><highlight class="comment"><sp/>*<sp/>This<sp/>file<sp/>is<sp/>part<sp/>of<sp/>the<sp/>CmBacktrace<sp/>Library.</highlight></codeline>
+<codeline lineno="3"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="4"><highlight class="comment"><sp/>*<sp/>Copyright<sp/>(c)<sp/>2016,<sp/>Armink,<sp/>&lt;armink.ztl@gmail.com&gt;</highlight></codeline>
+<codeline lineno="5"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="6"><highlight class="comment"><sp/>*<sp/>Permission<sp/>is<sp/>hereby<sp/>granted,<sp/>free<sp/>of<sp/>charge,<sp/>to<sp/>any<sp/>person<sp/>obtaining</highlight></codeline>
+<codeline lineno="7"><highlight class="comment"><sp/>*<sp/>a<sp/>copy<sp/>of<sp/>this<sp/>software<sp/>and<sp/>associated<sp/>documentation<sp/>files<sp/>(the</highlight></codeline>
+<codeline lineno="8"><highlight class="comment"><sp/>*<sp/>&apos;Software&apos;),<sp/>to<sp/>deal<sp/>in<sp/>the<sp/>Software<sp/>without<sp/>restriction,<sp/>including</highlight></codeline>
+<codeline lineno="9"><highlight class="comment"><sp/>*<sp/>without<sp/>limitation<sp/>the<sp/>rights<sp/>to<sp/>use,<sp/>copy,<sp/>modify,<sp/>merge,<sp/>publish,</highlight></codeline>
+<codeline lineno="10"><highlight class="comment"><sp/>*<sp/>distribute,<sp/>sublicense,<sp/>and/or<sp/>sell<sp/>copies<sp/>of<sp/>the<sp/>Software,<sp/>and<sp/>to</highlight></codeline>
+<codeline lineno="11"><highlight class="comment"><sp/>*<sp/>permit<sp/>persons<sp/>to<sp/>whom<sp/>the<sp/>Software<sp/>is<sp/>furnished<sp/>to<sp/>do<sp/>so,<sp/>subject<sp/>to</highlight></codeline>
+<codeline lineno="12"><highlight class="comment"><sp/>*<sp/>the<sp/>following<sp/>conditions:</highlight></codeline>
+<codeline lineno="13"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="14"><highlight class="comment"><sp/>*<sp/>The<sp/>above<sp/>copyright<sp/>notice<sp/>and<sp/>this<sp/>permission<sp/>notice<sp/>shall<sp/>be</highlight></codeline>
+<codeline lineno="15"><highlight class="comment"><sp/>*<sp/>included<sp/>in<sp/>all<sp/>copies<sp/>or<sp/>substantial<sp/>portions<sp/>of<sp/>the<sp/>Software.</highlight></codeline>
+<codeline lineno="16"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="17"><highlight class="comment"><sp/>*<sp/>THE<sp/>SOFTWARE<sp/>IS<sp/>PROVIDED<sp/>&apos;AS<sp/>IS&apos;,<sp/>WITHOUT<sp/>WARRANTY<sp/>OF<sp/>ANY<sp/>KIND,</highlight></codeline>
+<codeline lineno="18"><highlight class="comment"><sp/>*<sp/>EXPRESS<sp/>OR<sp/>IMPLIED,<sp/>INCLUDING<sp/>BUT<sp/>NOT<sp/>LIMITED<sp/>TO<sp/>THE<sp/>WARRANTIES<sp/>OF</highlight></codeline>
+<codeline lineno="19"><highlight class="comment"><sp/>*<sp/>MERCHANTABILITY,<sp/>FITNESS<sp/>FOR<sp/>A<sp/>PARTICULAR<sp/>PURPOSE<sp/>AND<sp/>NONINFRINGEMENT.</highlight></codeline>
+<codeline lineno="20"><highlight class="comment"><sp/>*<sp/>IN<sp/>NO<sp/>EVENT<sp/>SHALL<sp/>THE<sp/>AUTHORS<sp/>OR<sp/>COPYRIGHT<sp/>HOLDERS<sp/>BE<sp/>LIABLE<sp/>FOR<sp/>ANY</highlight></codeline>
+<codeline lineno="21"><highlight class="comment"><sp/>*<sp/>CLAIM,<sp/>DAMAGES<sp/>OR<sp/>OTHER<sp/>LIABILITY,<sp/>WHETHER<sp/>IN<sp/>AN<sp/>ACTION<sp/>OF<sp/>CONTRACT,</highlight></codeline>
+<codeline lineno="22"><highlight class="comment"><sp/>*<sp/>TORT<sp/>OR<sp/>OTHERWISE,<sp/>ARISING<sp/>FROM,<sp/>OUT<sp/>OF<sp/>OR<sp/>IN<sp/>CONNECTION<sp/>WITH<sp/>THE</highlight></codeline>
+<codeline lineno="23"><highlight class="comment"><sp/>*<sp/>SOFTWARE<sp/>OR<sp/>THE<sp/>USE<sp/>OR<sp/>OTHER<sp/>DEALINGS<sp/>IN<sp/>THE<sp/>SOFTWARE.</highlight></codeline>
+<codeline lineno="24"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="25"><highlight class="comment"><sp/>*<sp/>Function:<sp/>It<sp/>is<sp/>the<sp/>configure<sp/>head<sp/>file<sp/>for<sp/>this<sp/>library.</highlight></codeline>
+<codeline lineno="26"><highlight class="comment"><sp/>*<sp/>Created<sp/>on:<sp/>2016-12-15</highlight></codeline>
+<codeline lineno="27"><highlight class="comment"><sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="28"><highlight class="normal"></highlight></codeline>
+<codeline lineno="29"><highlight class="normal"></highlight><highlight class="preprocessor">#ifndef<sp/>_CMB_CFG_H_</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="30"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>_CMB_CFG_H_</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="31"><highlight class="normal"></highlight></codeline>
+<codeline lineno="32"><highlight class="normal"></highlight><highlight class="comment">/*<sp/>print<sp/>line,<sp/>must<sp/>config<sp/>by<sp/>user<sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="33" refid="cmb__cfg_8h_1ac827ac417539720f93e5cb12ea650fba" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>cmb_println(...)<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>printf(__VA_ARGS__);printf(&quot;\r\n&quot;)</highlight><highlight class="comment">/*<sp/>e.g.,<sp/>printf(__VA_ARGS__);printf(&quot;\r\n&quot;)<sp/>*/</highlight><highlight class="preprocessor"></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="34"><highlight class="normal"></highlight></codeline>
+<codeline lineno="35"><highlight class="normal"></highlight><highlight class="preprocessor">#ifndef<sp/>CFG_RTOS</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="36"><highlight class="normal"></highlight><highlight class="comment">/*<sp/>enable<sp/>bare<sp/>metal(no<sp/>OS)<sp/>platform<sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="37"><highlight class="normal"></highlight><highlight class="comment">/*<sp/>#define<sp/>CMB_USING_BARE_METAL_PLATFORM<sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="38" refid="cmb__cfg_8h_1a73805e4f62e4344d563179f487b0ad94" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CMB_USING_BARE_METAL_PLATFORM</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="39"><highlight class="normal"></highlight><highlight class="preprocessor">#else</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="40"><highlight class="normal"></highlight><highlight class="comment">/*<sp/>enable<sp/>OS<sp/>platform<sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="41"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CMB_USING_OS_PLATFORM</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="42"><highlight class="normal"></highlight><highlight class="comment">/*<sp/>OS<sp/>platform<sp/>type,<sp/>must<sp/>config<sp/>when<sp/>CMB_USING_OS_PLATFORM<sp/>is<sp/>enable<sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="43"><highlight class="normal"></highlight><highlight class="comment">/*<sp/>#define<sp/>CMB_OS_PLATFORM_TYPE<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>CMB_OS_PLATFORM_RTT<sp/>or<sp/>CMB_OS_PLATFORM_UCOSII<sp/>or<sp/>CMB_OS_PLATFORM_UCOSIII<sp/>or<sp/>CMB_OS_PLATFORM_FREERTOS<sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="44"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CMB_OS_PLATFORM_TYPE<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>CMB_OS_PLATFORM_FREERTOS</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="45"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="46"><highlight class="normal"></highlight></codeline>
+<codeline lineno="47"><highlight class="normal"></highlight><highlight class="comment">/*<sp/>cpu<sp/>platform<sp/>type,<sp/>must<sp/>config<sp/>by<sp/>user<sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="48" refid="cmb__cfg_8h_1a148f0aa1deea312d768511d245c4897f" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CMB_CPU_PLATFORM_TYPE<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>CMB_CPU_ARM_CORTEX_M33<sp/></highlight><highlight class="comment">/*<sp/>CMB_CPU_ARM_CORTEX_M0<sp/>or<sp/>CMB_CPU_ARM_CORTEX_M3<sp/>or<sp/>CMB_CPU_ARM_CORTEX_M4<sp/>or<sp/>CMB_CPU_ARM_CORTEX_M7<sp/>*/</highlight><highlight class="preprocessor"></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="49"><highlight class="normal"></highlight><highlight class="comment">/*<sp/>enable<sp/>dump<sp/>stack<sp/>information<sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="50"><highlight class="normal"></highlight><highlight class="comment">/*<sp/>#define<sp/>CMB_USING_DUMP_STACK_INFO<sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="51" refid="cmb__cfg_8h_1a256bfb7b2429193942a21b6717de9a4c" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CMB_USING_DUMP_STACK_INFO</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="52"><highlight class="normal"></highlight><highlight class="comment">/*<sp/>language<sp/>of<sp/>print<sp/>information<sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="53"><highlight class="normal"></highlight><highlight class="comment">/*<sp/>#define<sp/>CMB_PRINT_LANGUAGE<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>CMB_PRINT_LANGUAGE_ENGLISH(default)<sp/>or<sp/>CMB_PRINT_LANGUAGE_CHINESE<sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="54" refid="cmb__cfg_8h_1abe2d230621bcd37ee5a1523532f2938c" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CMB_PRINT_LANGUAGE<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>CMB_PRINT_LANGUAGE_ENGLISH</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="55"><highlight class="normal"></highlight><highlight class="preprocessor">#endif<sp/></highlight><highlight class="comment">/*<sp/>_CMB_CFG_H_<sp/>*/</highlight><highlight class="preprocessor"></highlight></codeline>
+    </programlisting>
+    <location file="arcs-base/hal/chip/arcs/include/cmb_cfg.h"/>
+  </compounddef>
+</doxygen>

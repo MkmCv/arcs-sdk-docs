@@ -1,0 +1,4 @@
+var structBT__MODEM__REG__BT__NOTCH__SPUR__EN__EDR__1__BITS =
+[
+    [ "RX_NOTCH_SPUR_EN_EDR_1", "structBT__MODEM__REG__BT__NOTCH__SPUR__EN__EDR__1__BITS.html#a069f06b803566596c5561b94229b925b", null ]
+];

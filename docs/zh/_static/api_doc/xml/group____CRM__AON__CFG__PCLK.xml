@@ -1,0 +1,138 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="group____CRM__AON__CFG__PCLK" kind="group">
+    <compoundname>_CRM_AON_CFG_PCLK</compoundname>
+    <title>AON_CFG_PCLK_CLK_FUNC</title>
+    <sectiondef kind="func">
+      <memberdef kind="function" id="group____CRM__AON__CFG__PCLK_1ga6535533f1ad46eb1eda641f096bddb1b" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t HAL_CRM_SetAon_cfg_pclkClkDiv</definition>
+        <argsstring>(uint32_t div_n, uint32_t div_m)</argsstring>
+        <name>HAL_CRM_SetAon_cfg_pclkClkDiv</name>
+        <param>
+          <type>uint32_t</type>
+          <declname>div_n</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>div_m</declname>
+        </param>
+        <briefdescription>
+<para>Sets the clock divider for the Aon_cfg_pclk. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>This function configures the clock division for the Aon_cfg_pclk using the specified divider ratios. The division is determined by &apos;div_n&apos; and &apos;div_m&apos;. These parameters define how the input clock frequency is divided to obtain the desired Aon_cfg_pclk clock frequency.<itemizedlist>
+<listitem><para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>div_n</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The numerator part of the clock division ratio. It specifies the upper part of the division ratio, controlling how much the input clock frequency is divided, the div_n select range from [1 - 31].</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+</listitem><listitem><para>*<parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>div_m</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The denominator part of the clock division ratio. It specifies the lower part of the division ratio, contributing to the final clock frequency calculation, The div_m select range from [1 - 63]</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+</listitem><listitem><para><simplesect kind="return"><para>void This function does not return a value. Any errors or status conditions may be handled internally or reported through other mechanisms, as per the hardware design and system requirements.</para>
+</simplesect>
+<simplesect kind="note"><para>The behavior and constraints of the division ratio are dependent on the hardware capabilities and current clock configuration. It is important to ensure that the values for &apos;div_n&apos; and &apos;div_m&apos; are within the acceptable range for the system&apos;s hardware.</para>
+</simplesect>
+<simplesect kind="warning"><para>Incorrect configuration of the clock divider can affect the operation of the Aon_cfg_pclk and connected bus. Ensure that &apos;div_n&apos; and &apos;div_m&apos; are set to values that are appropriate for the desired clock frequency and compatible with the peripheral&apos;s operational requirements. </para>
+</simplesect>
+</para>
+</listitem></itemizedlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/ClockManager.h" line="5872" column="9" bodyfile="arcs-base/hal/chip/arcs/driver/cmu/ClockManager.c" bodystart="2873" bodyend="2888" declfile="arcs-base/hal/chip/arcs/include/ClockManager.h" declline="5872" declcolumn="9"/>
+      </memberdef>
+      <memberdef kind="function" id="group____CRM__AON__CFG__PCLK_1ga2e6975ddfc36ebb2a258692b534b40e7" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>static void HAL_CRM_GetAon_cfg_pclkClkConfig</definition>
+        <argsstring>(uint32_t *div_n, uint32_t *div_m)</argsstring>
+        <name>HAL_CRM_GetAon_cfg_pclkClkConfig</name>
+        <param>
+          <type>uint32_t *</type>
+          <declname>div_n</declname>
+        </param>
+        <param>
+          <type>uint32_t *</type>
+          <declname>div_m</declname>
+        </param>
+        <briefdescription>
+<para>Retrieves the clock configuration for AON_CFG_PCLK. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>This inline static function obtains the current clock source and division factors for the AON_CFG_PCLK module. The clock source and divider values are returned through the pointer parameters &apos;div_n&apos;, and&apos;div_m&apos;.<itemizedlist>
+<listitem><para>*<parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="out">div_n</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pointer to a &apos;uint32_t&apos; variable where the numerator of the clock division ratio will be stored.</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+</listitem><listitem><para>*<parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="out">div_m</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pointer to a &apos;uint32_t&apos; variable where the denominator of the clock division ratio will be stored.</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+</listitem><listitem><para><simplesect kind="note"><para>Being an inline function, &apos;HAL_CRM_GetAON_CFG_PCLKClkConfig()&apos; is expanded at each point of call, which can increase code size but typically reduces execution time by avoiding a function call overhead. Use this function judiciously where performance is critical.</para>
+</simplesect>
+<simplesect kind="warning"><para>Ensure that the pointers passed to this function are valid and point to appropriate memory locations. Passing invalid pointers may lead to undefined behavior, including crashes. Also, consider the potential for race conditions if the clock configuration can be changed by other parts of the program while this function is being executed. </para>
+</simplesect>
+</para>
+</listitem></itemizedlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/ClockManager.h" line="5891" column="20" bodyfile="arcs-base/hal/chip/arcs/include/ClockManager.h" bodystart="5891" bodyend="5894"/>
+      </memberdef>
+      <memberdef kind="function" id="group____CRM__AON__CFG__PCLK_1gae10ff89f9a1991197c8c9aed2bc785f8" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>uint32_t</type>
+        <definition>uint32_t CRM_GetAon_cfg_pclkFreq</definition>
+        <argsstring>()</argsstring>
+        <name>CRM_GetAon_cfg_pclkFreq</name>
+        <briefdescription>
+<para>Retrieves the current operating frequency of the Aon_cfg_pclk. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>This function returns the frequency (in Hz) at which the Aon_cfg_pclk is currently operating. its frequency is crucial for determining the performance and timing characteristics of various system components. The frequency is determined by the current configuration of the system&apos;s clock sources and any relevant clock dividers.</para>
+<para><simplesect kind="return"><para>uint32_t The operating frequency of Aon_cfg_pclk in Hertz. If the frequency cannot be determined, or if Aon_cfg_pclk is not properly configured, the function may return 0.</para>
+</simplesect>
+<simplesect kind="note"><para>The returned frequency value is dependent on the current state of the system&apos;s clock configuration. Changes in clock source or divider settings can affect the Aon_cfg_pclk frequency.</para>
+</simplesect>
+<simplesect kind="warning"><para>This function can call anywhere which get the Aon_cfg_pclk clock frequency. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/ClockManager.h" line="5913" column="10" bodyfile="arcs-base/hal/chip/arcs/driver/cmu/ClockManager.c" bodystart="2907" bodyend="2913" declfile="arcs-base/hal/chip/arcs/include/ClockManager.h" declline="5913" declcolumn="10"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>AON_CFG_PCLK clock control function which can enable, disable or get status from corresponding source clock, set core clock source, set core clock divider, or get core clock configuration, help you calculate the core divider parameter when having core reference clock and desire clock. </para>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+  </compounddef>
+</doxygen>

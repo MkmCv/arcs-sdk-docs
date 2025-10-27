@@ -1,0 +1,26 @@
+var structQSPI__LCD__REG__DIRECTIO__BITS =
+[
+    [ "CS_I", "structQSPI__LCD__REG__DIRECTIO__BITS.html#a62c8c1ed6f26ad50c5ec70903c8f593c", null ],
+    [ "CS_O", "structQSPI__LCD__REG__DIRECTIO__BITS.html#a05b616e3c67550824ada7395ff2f24a2", null ],
+    [ "CS_OE", "structQSPI__LCD__REG__DIRECTIO__BITS.html#a8779f5d8211a1790de570b3c933bcf0f", null ],
+    [ "DIRECTIOEN", "structQSPI__LCD__REG__DIRECTIO__BITS.html#acdff625fed589ef2a2cf074d686a05b9", null ],
+    [ "HOLD_I", "structQSPI__LCD__REG__DIRECTIO__BITS.html#a0f94bc4bc46c0d7ba2310f543b599b1f", null ],
+    [ "HOLD_O", "structQSPI__LCD__REG__DIRECTIO__BITS.html#a0830f852618078aa114e4a940793527e", null ],
+    [ "HOLD_OE", "structQSPI__LCD__REG__DIRECTIO__BITS.html#ab250f8f48d96d07565a4fc3992085ca3", null ],
+    [ "MISO_I", "structQSPI__LCD__REG__DIRECTIO__BITS.html#aa118b673528643a9d5f01c7938e81731", null ],
+    [ "MISO_O", "structQSPI__LCD__REG__DIRECTIO__BITS.html#a6ff06c99a6036655d875e4b571183517", null ],
+    [ "MISO_OE", "structQSPI__LCD__REG__DIRECTIO__BITS.html#aa389b60ecf8b2ae6730f8da26dbc27d7", null ],
+    [ "MOSI_I", "structQSPI__LCD__REG__DIRECTIO__BITS.html#a9385159aed1a264579e376593da5aa07", null ],
+    [ "MOSI_O", "structQSPI__LCD__REG__DIRECTIO__BITS.html#a2dbbaf84bd9ae41da1eedad0492cd14c", null ],
+    [ "MOSI_OE", "structQSPI__LCD__REG__DIRECTIO__BITS.html#a0118f7219c9c1c91c7574b9f7c1f05d2", null ],
+    [ "RESV_14_15", "structQSPI__LCD__REG__DIRECTIO__BITS.html#a368d006e80a75904da3bc7069967f3ab", null ],
+    [ "RESV_22_23", "structQSPI__LCD__REG__DIRECTIO__BITS.html#a4115a193448cda1080ce9b36191d898f", null ],
+    [ "RESV_25_31", "structQSPI__LCD__REG__DIRECTIO__BITS.html#af7af2039c49cc969e7a0f8cec4df62e7", null ],
+    [ "RESV_6_7", "structQSPI__LCD__REG__DIRECTIO__BITS.html#a1bf720b8c12da0fae9f57ccb75759738", null ],
+    [ "SCLK_I", "structQSPI__LCD__REG__DIRECTIO__BITS.html#aa935d468a70b3523aaaab744d138dea4", null ],
+    [ "SCLK_O", "structQSPI__LCD__REG__DIRECTIO__BITS.html#afcecf2961e1f36e0c3e413ecbe406329", null ],
+    [ "SCLK_OE", "structQSPI__LCD__REG__DIRECTIO__BITS.html#ad7b738393b6bb6240142472ed317066c", null ],
+    [ "WP_I", "structQSPI__LCD__REG__DIRECTIO__BITS.html#a48f0d557768f4f66db9deb03832b1d90", null ],
+    [ "WP_O", "structQSPI__LCD__REG__DIRECTIO__BITS.html#aa449f2b02eab5c1c7ae4f037e1faa087", null ],
+    [ "WP_OE", "structQSPI__LCD__REG__DIRECTIO__BITS.html#aeb57b12f3a01c56420e431def073e13f", null ]
+];

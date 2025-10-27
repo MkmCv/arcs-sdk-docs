@@ -1,0 +1,7 @@
+var structBT__REG__ESCOCURRENTTXPTR2__BITS =
+[
+    [ "ESCO2PTRTX0", "structBT__REG__ESCOCURRENTTXPTR2__BITS.html#a20bcb64b0805cfbac00a922141b95882", null ],
+    [ "ESCO2PTRTX1", "structBT__REG__ESCOCURRENTTXPTR2__BITS.html#a529d89fa16746c602c49f6d43314d6f2", null ],
+    [ "RESV_14_15", "structBT__REG__ESCOCURRENTTXPTR2__BITS.html#aa070b861be82fb09cb1a53f399c25325", null ],
+    [ "RESV_30_31", "structBT__REG__ESCOCURRENTTXPTR2__BITS.html#af6dc64ab7a7d8de702d94e94688f07ed", null ]
+];

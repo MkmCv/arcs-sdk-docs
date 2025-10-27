@@ -1,0 +1,2091 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="Driver__DAC_8h" kind="file" language="C++">
+    <compoundname>Driver_DAC.h</compoundname>
+    <includes refid="Driver__Common_8h" local="yes">Driver_Common.h</includes>
+    <includedby refid="dac_8c" local="yes">arcs-base/hal/chip/arcs/driver/dac/dac.c</includedby>
+    <includedby refid="dac_8h" local="yes">arcs-base/hal/chip/arcs/driver/dac/dac.h</includedby>
+    <includedby refid="lite__dac_8c" local="yes">components/lite_dac/lite_dac.c</includedby>
+    <incdepgraph>
+      <node id="2">
+        <label>Driver_Common.h</label>
+        <link refid="Driver__Common_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+      </node>
+      <node id="1">
+        <label>arcs-base/hal/chip/arcs/include/Driver_DAC.h</label>
+        <link refid="Driver__DAC_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+      <node id="5">
+        <label>stdbool.h</label>
+      </node>
+      <node id="3">
+        <label>stddef.h</label>
+      </node>
+      <node id="4">
+        <label>stdint.h</label>
+      </node>
+    </incdepgraph>
+    <invincdepgraph>
+      <node id="2">
+        <label>arcs-base/hal/chip/arcs/driver/dac/dac.c</label>
+        <link refid="dac_8c"/>
+      </node>
+      <node id="3">
+        <label>arcs-base/hal/chip/arcs/driver/dac/dac.h</label>
+        <link refid="dac_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+      <node id="1">
+        <label>arcs-base/hal/chip/arcs/include/Driver_DAC.h</label>
+        <link refid="Driver__DAC_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+      </node>
+      <node id="4">
+        <label>components/lite_dac/lite_dac.c</label>
+        <link refid="lite__dac_8c"/>
+      </node>
+    </invincdepgraph>
+    <innerclass refid="unionCSK__DAC__STATUS" prot="public">CSK_DAC_STATUS</innerclass>
+    <innerclass refid="structDAC__DMA__CHS" prot="public">DAC_DMA_CHS</innerclass>
+    <sectiondef kind="define">
+      <memberdef kind="define" id="Driver__DAC_8h_1a26c40a3a6ee51afc30a0c6c979224342" prot="public" static="no">
+        <name>CSK_DAC_API_VERSION</name>
+        <initializer><ref refid="Driver__Common_8h_1ad534cba282ac5abf1c7b51aa313cc971" kindref="member">CSK_DRIVER_VERSION_MAJOR_MINOR</ref>(1,0)  /* API version */</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DAC.h" line="13" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_DAC.h" bodystart="13" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__DAC_8h_1a210bb790d91ac41b5f7e932d8b59d52b" prot="public" static="no">
+        <name>CSK_DAC_SR_Pos</name>
+        <initializer>0</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DAC.h" line="18" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_DAC.h" bodystart="18" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__DAC_8h_1ad52ded3d8f9743e4e5d45e7fd33902bc" prot="public" static="no">
+        <name>CSK_DAC_SR_Msk</name>
+        <initializer>(0xFUL &lt;&lt; <ref refid="Driver__DAC_8h_1a210bb790d91ac41b5f7e932d8b59d52b" kindref="member">CSK_DAC_SR_Pos</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DAC.h" line="19" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_DAC.h" bodystart="19" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__DAC_8h_1aae820b99ce1b56cc996a65febce871b1" prot="public" static="no">
+        <name>CSK_DAC_SR_UNSET</name>
+        <initializer>(0x0UL &lt;&lt; <ref refid="Driver__DAC_8h_1a210bb790d91ac41b5f7e932d8b59d52b" kindref="member">CSK_DAC_SR_Pos</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DAC.h" line="20" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_DAC.h" bodystart="20" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__DAC_8h_1afbe0b7ee16ca1ff23101df9c73ea2d20" prot="public" static="no">
+        <name>CSK_DAC_SR_8KHZ</name>
+        <initializer>(0x1UL &lt;&lt; <ref refid="Driver__DAC_8h_1a210bb790d91ac41b5f7e932d8b59d52b" kindref="member">CSK_DAC_SR_Pos</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DAC.h" line="21" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_DAC.h" bodystart="21" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__DAC_8h_1a5abbc84161a877e44e00dc1f08305b2f" prot="public" static="no">
+        <name>CSK_DAC_SR_16KHZ</name>
+        <initializer>(0x4UL &lt;&lt; <ref refid="Driver__DAC_8h_1a210bb790d91ac41b5f7e932d8b59d52b" kindref="member">CSK_DAC_SR_Pos</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DAC.h" line="24" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_DAC.h" bodystart="24" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__DAC_8h_1ad9309e4357a551754f873c74c89ec7fa" prot="public" static="no">
+        <name>CSK_DAC_SR_24KHZ</name>
+        <initializer>(0x6UL &lt;&lt; <ref refid="Driver__DAC_8h_1a210bb790d91ac41b5f7e932d8b59d52b" kindref="member">CSK_DAC_SR_Pos</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DAC.h" line="26" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_DAC.h" bodystart="26" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__DAC_8h_1addc19f9b6af7e0cb83341cb4b4a63208" prot="public" static="no">
+        <name>CSK_DAC_SR_32KHZ</name>
+        <initializer>(0x7UL &lt;&lt; <ref refid="Driver__DAC_8h_1a210bb790d91ac41b5f7e932d8b59d52b" kindref="member">CSK_DAC_SR_Pos</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DAC.h" line="27" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_DAC.h" bodystart="27" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__DAC_8h_1a8cc19710cd2db298a4239f909641f97f" prot="public" static="no">
+        <name>CSK_DAC_SR_48KHZ</name>
+        <initializer>(0x9UL &lt;&lt; <ref refid="Driver__DAC_8h_1a210bb790d91ac41b5f7e932d8b59d52b" kindref="member">CSK_DAC_SR_Pos</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DAC.h" line="29" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_DAC.h" bodystart="29" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__DAC_8h_1a022cdb144139271f2b4d7aeef00a3f65" prot="public" static="no">
+        <name>CSK_DAC_SR_96KHZ</name>
+        <initializer>(0xAUL &lt;&lt; <ref refid="Driver__DAC_8h_1a210bb790d91ac41b5f7e932d8b59d52b" kindref="member">CSK_DAC_SR_Pos</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DAC.h" line="30" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_DAC.h" bodystart="30" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__DAC_8h_1a9418d4d8312176da87d2d0d33aa528a0" prot="public" static="no">
+        <name>CSK_DAC_OSR_Pos</name>
+        <initializer>4</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DAC.h" line="33" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_DAC.h" bodystart="33" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__DAC_8h_1a55ed35d7f63d97233e11fbf2dc507db7" prot="public" static="no">
+        <name>CSK_DAC_OSR_Msk</name>
+        <initializer>(0x3UL &lt;&lt; <ref refid="Driver__DAC_8h_1a9418d4d8312176da87d2d0d33aa528a0" kindref="member">CSK_DAC_OSR_Pos</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DAC.h" line="34" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_DAC.h" bodystart="34" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__DAC_8h_1aee01eafbba933b59908ef812bd26d568" prot="public" static="no">
+        <name>CSK_DAC_OSR_UNSET</name>
+        <initializer>(0x0UL &lt;&lt; <ref refid="Driver__DAC_8h_1a9418d4d8312176da87d2d0d33aa528a0" kindref="member">CSK_DAC_OSR_Pos</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DAC.h" line="35" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_DAC.h" bodystart="35" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__DAC_8h_1a6433022c7bc86db26b6e46a088d36688" prot="public" static="no">
+        <name>CSK_DAC_OSR_250</name>
+        <initializer>(0x1UL &lt;&lt; <ref refid="Driver__DAC_8h_1a9418d4d8312176da87d2d0d33aa528a0" kindref="member">CSK_DAC_OSR_Pos</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DAC.h" line="36" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_DAC.h" bodystart="36" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__DAC_8h_1aa35e0dcf4030e4c52d2a96becda1f6c4" prot="public" static="no">
+        <name>CSK_DAC_OSR_125</name>
+        <initializer>(0x2UL &lt;&lt; <ref refid="Driver__DAC_8h_1a9418d4d8312176da87d2d0d33aa528a0" kindref="member">CSK_DAC_OSR_Pos</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DAC.h" line="37" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_DAC.h" bodystart="37" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__DAC_8h_1a51766484efd159e0d37046837f1aee6a" prot="public" static="no">
+        <name>CSK_DAC_ARG_SOFT_MUTE_EN</name>
+        <initializer>(1 &lt;&lt; 4)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DAC.h" line="44" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_DAC.h" bodystart="44" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__DAC_8h_1a01ba56132d367746b266fe7aa9f790dd" prot="public" static="no">
+        <name>CSK_DAC_ARG_SOFT_MUTE_SPD</name>
+        <param><defname>n</defname></param>
+        <initializer>(((n) &amp; 0xF) &lt;&lt; 0)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DAC.h" line="45" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_DAC.h" bodystart="45" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__DAC_8h_1a9c6ffa8d630d00a95e8d1ffa1ad8fd23" prot="public" static="no">
+        <name>CSK_DAC_SOFT_MUTE_Pos</name>
+        <initializer>6</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DAC.h" line="47" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_DAC.h" bodystart="47" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__DAC_8h_1a8938196817ce8bc4249d674c305249e8" prot="public" static="no">
+        <name>CSK_DAC_SOFT_MUTE_Msk</name>
+        <initializer>(0x1UL &lt;&lt; <ref refid="Driver__DAC_8h_1a9c6ffa8d630d00a95e8d1ffa1ad8fd23" kindref="member">CSK_DAC_SOFT_MUTE_Pos</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DAC.h" line="48" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_DAC.h" bodystart="48" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__DAC_8h_1a561b1e3c4461a88011d12c24fad343e8" prot="public" static="no">
+        <name>CSK_DAC_SOFT_MUTE_UNSET</name>
+        <initializer>(0x0UL &lt;&lt; <ref refid="Driver__DAC_8h_1a9c6ffa8d630d00a95e8d1ffa1ad8fd23" kindref="member">CSK_DAC_SOFT_MUTE_Pos</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DAC.h" line="49" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_DAC.h" bodystart="49" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__DAC_8h_1a9d44d72deeba95bc1eca8ea80f830ddd" prot="public" static="no">
+        <name>CSK_DAC_SOFT_MUTE_SET</name>
+        <initializer>(0x1UL &lt;&lt; <ref refid="Driver__DAC_8h_1a9c6ffa8d630d00a95e8d1ffa1ad8fd23" kindref="member">CSK_DAC_SOFT_MUTE_Pos</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DAC.h" line="50" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_DAC.h" bodystart="50" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__DAC_8h_1ae2bb7ebae69ccf2dfccae815a249e0db" prot="public" static="no">
+        <name>CSK_DAC_ARG_AUTO_MUTE_EN</name>
+        <initializer>(1 &lt;&lt; 8)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DAC.h" line="56" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_DAC.h" bodystart="56" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__DAC_8h_1a01faefdefa53f7f63d7da83a7515c4e7" prot="public" static="no">
+        <name>CSK_DAC_ARG_AUTO_MUTE_THR</name>
+        <param><defname>n</defname></param>
+        <initializer>(((n) &amp; 0x7) &lt;&lt; 5)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DAC.h" line="57" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_DAC.h" bodystart="57" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__DAC_8h_1a0b666fd23742bdb6e7287aeb7b6a7adc" prot="public" static="no">
+        <name>CSK_DAC_AUTO_MUTE_Pos</name>
+        <initializer>7</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DAC.h" line="59" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_DAC.h" bodystart="59" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__DAC_8h_1a4decdc310d20d860b90654b90914a77f" prot="public" static="no">
+        <name>CSK_DAC_AUTO_MUTE_Msk</name>
+        <initializer>(0x1UL &lt;&lt; <ref refid="Driver__DAC_8h_1a0b666fd23742bdb6e7287aeb7b6a7adc" kindref="member">CSK_DAC_AUTO_MUTE_Pos</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DAC.h" line="60" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_DAC.h" bodystart="60" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__DAC_8h_1adcf8aaabd4ee9f93106b1d7a6787a763" prot="public" static="no">
+        <name>CSK_DAC_AUTO_MUTE_UNSET</name>
+        <initializer>(0x0UL &lt;&lt; <ref refid="Driver__DAC_8h_1a0b666fd23742bdb6e7287aeb7b6a7adc" kindref="member">CSK_DAC_AUTO_MUTE_Pos</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DAC.h" line="61" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_DAC.h" bodystart="61" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__DAC_8h_1a271c9e7ef2ded6c57fa4da0a6d08ad1c" prot="public" static="no">
+        <name>CSK_DAC_AUTO_MUTE_SET</name>
+        <initializer>(0x1UL &lt;&lt; <ref refid="Driver__DAC_8h_1a0b666fd23742bdb6e7287aeb7b6a7adc" kindref="member">CSK_DAC_AUTO_MUTE_Pos</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DAC.h" line="62" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_DAC.h" bodystart="62" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__DAC_8h_1a6f10ef90d511e5d7f07e14f0cc8551cb" prot="public" static="no">
+        <name>CSK_DAC_EXCL_OP_Pos</name>
+        <initializer>29</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DAC.h" line="81" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_DAC.h" bodystart="81" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__DAC_8h_1ad57c9358df0cb62f8adb928494694a9a" prot="public" static="no">
+        <name>CSK_DAC_EXCL_OP_Msk</name>
+        <initializer>(0x7UL &lt;&lt; <ref refid="Driver__DAC_8h_1a6f10ef90d511e5d7f07e14f0cc8551cb" kindref="member">CSK_DAC_EXCL_OP_Pos</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DAC.h" line="82" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_DAC.h" bodystart="82" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__DAC_8h_1a3bdf3bb3d119d81b19c81176d562d00c" prot="public" static="no">
+        <name>CSK_DAC_EXCL_OP_UNSET</name>
+        <initializer>(0x0UL &lt;&lt; <ref refid="Driver__DAC_8h_1a6f10ef90d511e5d7f07e14f0cc8551cb" kindref="member">CSK_DAC_EXCL_OP_Pos</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DAC.h" line="83" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_DAC.h" bodystart="83" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__DAC_8h_1a41e5d7fbda680ddb37c5b63ac974ee5f" prot="public" static="no">
+        <name>CSK_DAC_ABORT_TRANSFER</name>
+        <initializer>(0x1UL &lt;&lt; <ref refid="Driver__DAC_8h_1a6f10ef90d511e5d7f07e14f0cc8551cb" kindref="member">CSK_DAC_EXCL_OP_Pos</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DAC.h" line="84" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_DAC.h" bodystart="84" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__DAC_8h_1ad39d1545445bc946ff158e3ca3565e1c" prot="public" static="no">
+        <name>CSK_DAC_GET_SAMP_RATE</name>
+        <initializer>(0x2UL &lt;&lt; <ref refid="Driver__DAC_8h_1a6f10ef90d511e5d7f07e14f0cc8551cb" kindref="member">CSK_DAC_EXCL_OP_Pos</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DAC.h" line="86" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_DAC.h" bodystart="86" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__DAC_8h_1aee05cd4f89ed22ec69bd3102aa8e322a" prot="public" static="no">
+        <name>CSK_DAC_SET_ECHO_PARAMS</name>
+        <initializer>(0x3UL &lt;&lt; <ref refid="Driver__DAC_8h_1a6f10ef90d511e5d7f07e14f0cc8551cb" kindref="member">CSK_DAC_EXCL_OP_Pos</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DAC.h" line="87" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_DAC.h" bodystart="87" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__DAC_8h_1a6787b68dea6c6f9bb845dbda42008338" prot="public" static="no">
+        <name>CSK_DAC_ERROR_SAMP_RATE</name>
+        <initializer>(<ref refid="Driver__Common_8h_1ac896598d5b16628436914bc6fa295259" kindref="member">CSK_DRIVER_ERROR_SPECIFIC</ref> - 1)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DAC.h" line="92" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_DAC.h" bodystart="92" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__DAC_8h_1aad2441aa25c7aea8d55c5b770265534f" prot="public" static="no">
+        <name>CSK_DAC_ERROR_OVER_SAMP_RATIO</name>
+        <initializer>(<ref refid="Driver__Common_8h_1ac896598d5b16628436914bc6fa295259" kindref="member">CSK_DRIVER_ERROR_SPECIFIC</ref> - 2)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DAC.h" line="93" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_DAC.h" bodystart="93" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__DAC_8h_1ad77475e406df6d42645a742c1cd66f5a" prot="public" static="no">
+        <name>CSK_DAC_ERROR_SR_OSR_PAIR</name>
+        <initializer>(<ref refid="Driver__Common_8h_1ac896598d5b16628436914bc6fa295259" kindref="member">CSK_DRIVER_ERROR_SPECIFIC</ref> - 3)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DAC.h" line="94" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_DAC.h" bodystart="94" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__DAC_8h_1ab219b48b8b4e14616facab948fe6e418" prot="public" static="no">
+        <name>CSK_DAC_ERROR_TXCFG</name>
+        <initializer>(<ref refid="Driver__Common_8h_1ac896598d5b16628436914bc6fa295259" kindref="member">CSK_DRIVER_ERROR_SPECIFIC</ref> - 4)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DAC.h" line="95" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_DAC.h" bodystart="95" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__DAC_8h_1a80d4f9e3337709ac983df12c526e524e" prot="public" static="no">
+        <name>CSK_DAC_ERROR_INITED_ALREADY</name>
+        <initializer>(<ref refid="Driver__Common_8h_1ac896598d5b16628436914bc6fa295259" kindref="member">CSK_DRIVER_ERROR_SPECIFIC</ref> - 8)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DAC.h" line="97" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_DAC.h" bodystart="97" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__DAC_8h_1ab1bcd1c76cb87294f33ecba4fa4f4339" prot="public" static="no">
+        <name>CSK_DAC_EVENT_SEND_COMPLETE</name>
+        <initializer>(0x1UL &lt;&lt; 0)</initializer>
+        <briefdescription>
+<para><zwj/>****** DAC Event *****<zwj/>/ </para>
+        </briefdescription>
+        <detaileddescription>
+<para>Data Send completed </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DAC.h" line="120" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_DAC.h" bodystart="120" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__DAC_8h_1ad2bc0615c0e8fa4e0fa1a4140be693ba" prot="public" static="no">
+        <name>CSK_DAC_EVENT_TX_FIFO_UNDERRUN</name>
+        <initializer>(0x1UL &lt;&lt; 1)</initializer>
+        <briefdescription>
+<para>Data TX FIFO underflow. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DAC.h" line="121" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_DAC.h" bodystart="121" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__DAC_8h_1a0c6ef4961e68d161d5752210a0a2cf77" prot="public" static="no">
+        <name>CSK_DAC_EVENT_TX_FIFO_EMPTY</name>
+        <initializer>(0x1UL &lt;&lt; 2)</initializer>
+        <briefdescription>
+<para>Data TX FIFO empty. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DAC.h" line="122" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_DAC.h" bodystart="122" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__DAC_8h_1af5dc6d07091c667b818b10621dca658c" prot="public" static="no">
+        <name>CSK_DAC_EVENT_TX_PING_DONE</name>
+        <initializer>(0x1UL &lt;&lt; 3)</initializer>
+        <briefdescription>
+<para>Data TX Ping Transfer Done. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DAC.h" line="123" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_DAC.h" bodystart="123" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__DAC_8h_1aa6faa1d98eda2e031a46b1a35022759e" prot="public" static="no">
+        <name>CSK_DAC_EVENT_TX_PONG_DONE</name>
+        <initializer>(0x1UL &lt;&lt; 4)</initializer>
+        <briefdescription>
+<para>Data TX Pong Transfer Done. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DAC.h" line="124" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_DAC.h" bodystart="124" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__DAC_8h_1a14411f51747fa30033cae48e4f63a58b" prot="public" static="no">
+        <name>CSK_DAC_EVENT_BLOCK_COMPLETE</name>
+        <initializer>(<ref refid="Driver__DAC_8h_1af5dc6d07091c667b818b10621dca658c" kindref="member">CSK_DAC_EVENT_TX_PING_DONE</ref> | <ref refid="Driver__DAC_8h_1aa6faa1d98eda2e031a46b1a35022759e" kindref="member">CSK_DAC_EVENT_TX_PONG_DONE</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DAC.h" line="125" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_DAC.h" bodystart="125" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__DAC_8h_1abab1c45d19dbbc314b1af0ba4ed26fda" prot="public" static="no">
+        <name>CSK_DAC_EVENT_ECHO_RX_COMPLETE</name>
+        <initializer>(0x1UL &lt;&lt; 6)</initializer>
+        <briefdescription>
+<para>ECHO Data Receive completed. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DAC.h" line="127" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_DAC.h" bodystart="127" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__DAC_8h_1a79c6ba04d5a1a89e720cc3ab25721573" prot="public" static="no">
+        <name>CSK_DAC_EVENT_ECHO_RX_FIFO_OVERRUN</name>
+        <initializer>(0x1UL &lt;&lt; 7)</initializer>
+        <briefdescription>
+<para>ECHO Data RX FIFO overflow. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DAC.h" line="128" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_DAC.h" bodystart="128" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__DAC_8h_1a2d90dc1391ff7d4327cda0d275a08959" prot="public" static="no">
+        <name>CSK_DAC_EVENT_ECHO_RX_PING_DONE</name>
+        <initializer>(0x1UL &lt;&lt; 8)</initializer>
+        <briefdescription>
+<para>Echo Data RX Ping Transfer Done. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DAC.h" line="129" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_DAC.h" bodystart="129" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__DAC_8h_1af379fbff295cf049b904c18d3b0721ab" prot="public" static="no">
+        <name>CSK_DAC_EVENT_ECHO_RX_PONG_DONE</name>
+        <initializer>(0x1UL &lt;&lt; 9)</initializer>
+        <briefdescription>
+<para>Echo Data RX Pong Transfer Done. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DAC.h" line="130" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_DAC.h" bodystart="130" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__DAC_8h_1a3e38019126eab63908846fbea78ae8a6" prot="public" static="no">
+        <name>CSK_DAC_EVENT_ECHO_BLOCK_COMPLETE</name>
+        <initializer>                                             (<ref refid="Driver__DAC_8h_1a2d90dc1391ff7d4327cda0d275a08959" kindref="member">CSK_DAC_EVENT_ECHO_RX_PING_DONE</ref> | \
+                                             <ref refid="Driver__DAC_8h_1af379fbff295cf049b904c18d3b0721ab" kindref="member">CSK_DAC_EVENT_ECHO_RX_PONG_DONE</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DAC.h" line="131" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_DAC.h" bodystart="131" bodyend="132"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__DAC_8h_1a78cdbbfe7bc4ef618ad837b98c82de8f" prot="public" static="no">
+        <name>CSK_DAC_EVENT_OTHER_ERROR</name>
+        <initializer>(0x1UL &lt;&lt; 10)</initializer>
+        <briefdescription>
+<para>Other Error. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DAC.h" line="134" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_DAC.h" bodystart="134" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__DAC_8h_1a5f7652c69c2d78275dffbee1fb9ef249" prot="public" static="no">
+        <name>CSK_DAC_EVENT_HIGHEST_POS</name>
+        <initializer>13</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DAC.h" line="151" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_DAC.h" bodystart="151" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__DAC_8h_1a19c6a2a99a5589ebb6891a02bb66250f" prot="public" static="no">
+        <name>CSK_DAC_EVENT_MASK</name>
+        <initializer>((0x1UL &lt;&lt; (<ref refid="Driver__DAC_8h_1a5f7652c69c2d78275dffbee1fb9ef249" kindref="member">CSK_DAC_EVENT_HIGHEST_POS</ref> + 1)) - 1)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DAC.h" line="152" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_DAC.h" bodystart="152" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__DAC_8h_1aed4b510107f34d844e1d39f9c3ade7ff" prot="public" static="no">
+        <name>CSK_DAC_EVENT_CH_POS</name>
+        <initializer>(<ref refid="Driver__DAC_8h_1a5f7652c69c2d78275dffbee1fb9ef249" kindref="member">CSK_DAC_EVENT_HIGHEST_POS</ref> + 1)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DAC.h" line="153" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_DAC.h" bodystart="153" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__DAC_8h_1a30596f1ae60be5970f3385f12fd02730" prot="public" static="no">
+        <name>CSK_DAC_EVENT_APC_DCH_POS</name>
+        <initializer>(<ref refid="Driver__DAC_8h_1a5f7652c69c2d78275dffbee1fb9ef249" kindref="member">CSK_DAC_EVENT_HIGHEST_POS</ref> + 3)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DAC.h" line="154" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_DAC.h" bodystart="154" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__DAC_8h_1ad833a736d3e2091d8e1dc46fcbc217d9" prot="public" static="no">
+        <name>CSK_DAC_EVENT_CH_MASK</name>
+        <initializer>(0x3)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DAC.h" line="155" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_DAC.h" bodystart="155" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__DAC_8h_1a52af9cedd48e608458bccace1b37ed9e" prot="public" static="no">
+        <name>CSK_DAC_EVENT_APC_DCH_MASK</name>
+        <initializer>(0xFF)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DAC.h" line="156" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_DAC.h" bodystart="156" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__DAC_8h_1afeffefddc523c6564658fd765e9520bf" prot="public" static="no">
+        <name>CSK_DAC_SAMPLE_BITS</name>
+        <initializer>24</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DAC.h" line="159" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_DAC.h" bodystart="159" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__DAC_8h_1a42eb84f6b0622f94e845972cbca67f77" prot="public" static="no">
+        <name>DAC_BMP_LEFT</name>
+        <initializer><ref refid="Driver__Common_8h_1ab65eb3290fb6069b60bcec8f04bb94f5" kindref="member">CH_BMP_LEFT</ref></initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DAC.h" line="170" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_DAC.h" bodystart="170" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__DAC_8h_1ac3d55aef1e84a6a7333f6f5cd77e865d" prot="public" static="no">
+        <name>DAC_BMP_RIGHT</name>
+        <initializer><ref refid="Driver__Common_8h_1ae5ef9f4d2a05a05636c404a037b31406" kindref="member">CH_BMP_RIGHT</ref></initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DAC.h" line="171" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_DAC.h" bodystart="171" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__DAC_8h_1abcfa95aea0c93795fc18e5b9bf04f9dd" prot="public" static="no">
+        <name>DAC_BMP_STEREO</name>
+        <initializer><ref refid="Driver__Common_8h_1a50c9064fe6532211b66d3136291bdb09" kindref="member">CH_BMP_STEREO</ref></initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DAC.h" line="172" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_DAC.h" bodystart="172" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__DAC_8h_1a88a5d7e2dc5fef40b3654af9e9ebe888" prot="public" static="no">
+        <name>DAC_BMP_FLAG_OUT_LEFT</name>
+        <initializer>(0x1 &lt;&lt; 0)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DAC.h" line="199" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_DAC.h" bodystart="199" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__DAC_8h_1aad985779a12506e16a67ca81e1bc9b49" prot="public" static="no">
+        <name>DAC_BMP_FLAG_OUT_RIGHT</name>
+        <initializer>(0x1 &lt;&lt; 1)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DAC.h" line="200" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_DAC.h" bodystart="200" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__DAC_8h_1a24b95c708ef8de344e9f508e4f3cea8d" prot="public" static="no">
+        <name>DAC_BMP_FLAG_OUT_STEREO</name>
+        <initializer>(0x3 &lt;&lt; 0)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DAC.h" line="201" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_DAC.h" bodystart="201" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__DAC_8h_1a202d7650fe6c738fc35a7b2edf760919" prot="public" static="no">
+        <name>DAC_BMP_FLAG_ECHO_LEFT</name>
+        <initializer>(0x1 &lt;&lt; 2)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DAC.h" line="204" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_DAC.h" bodystart="204" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__DAC_8h_1a0e138d79ac8b1c7a2bad6bb2d2cb6037" prot="public" static="no">
+        <name>DAC_BMP_FLAG_ECHO_RIGHT</name>
+        <initializer>(0x1 &lt;&lt; 3)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DAC.h" line="205" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_DAC.h" bodystart="205" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__DAC_8h_1ac2bb6a8695abfbd37babaea3d9c50b36" prot="public" static="no">
+        <name>DAC_BMP_FLAG_ECHO_STEREO</name>
+        <initializer>(0x3 &lt;&lt; 2)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DAC.h" line="206" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_DAC.h" bodystart="206" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__DAC_8h_1a1ce6dbc2f8919528587301973756a48e" prot="public" static="no">
+        <name>DAC_BMP_FLAG_USE_16BITS</name>
+        <initializer>(0x1 &lt;&lt; 4)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DAC.h" line="208" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_DAC.h" bodystart="208" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__DAC_8h_1a64af3397335d3960447c588bccaaf164" prot="public" static="no">
+        <name>DAC_BMP_FLAG_OUT_POS</name>
+        <initializer>0</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DAC.h" line="210" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_DAC.h" bodystart="210" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__DAC_8h_1a4e485e80679a456f05aa515ac3b40917" prot="public" static="no">
+        <name>DAC_BMP_FLAG_ECHO_POS</name>
+        <initializer>2</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DAC.h" line="211" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_DAC.h" bodystart="211" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__DAC_8h_1a7fafb3394e3172916a2bead4b82d0c51" prot="public" static="no">
+        <name>DAC_TX_FLAG_START_NOW</name>
+        <initializer>(0x1 &lt;&lt; 0)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DAC.h" line="261" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_DAC.h" bodystart="261" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__DAC_8h_1acbdfe82d4403d99d7729fc58d2da4bfd" prot="public" static="no">
+        <name>DAC_TX_FLAG_NSYNCA</name>
+        <initializer>(0x1 &lt;&lt; 1)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DAC.h" line="264" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_DAC.h" bodystart="264" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__DAC_8h_1abe96d6b39967634ae8719f0af6b85e76" prot="public" static="no">
+        <name>DAC_VOL_FLAG_A_LEFT</name>
+        <initializer>0x1UL</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DAC.h" line="439" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_DAC.h" bodystart="439" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__DAC_8h_1a63c61bd609ef60b1e7e22511ff5073b8" prot="public" static="no">
+        <name>DAC_VOL_FLAG_A_RIGHT</name>
+        <initializer>0x2UL</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DAC.h" line="440" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_DAC.h" bodystart="440" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__DAC_8h_1ad8372bc8de176b0bf3f6e24822b6448b" prot="public" static="no">
+        <name>DAC_VOL_FLAG_D_LEFT</name>
+        <initializer>0x4UL</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DAC.h" line="441" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_DAC.h" bodystart="441" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__DAC_8h_1a391d9552929361802756324cb8b1e559" prot="public" static="no">
+        <name>DAC_VOL_FLAG_D_RIGHT</name>
+        <initializer>0x8UL</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DAC.h" line="442" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_DAC.h" bodystart="442" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__DAC_8h_1a2d813f6e445c754210d7148d99f3054d" prot="public" static="no">
+        <name>DAC_GAIN_A_MAX_DB</name>
+        <initializer>6</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DAC.h" line="445" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_DAC.h" bodystart="445" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__DAC_8h_1a47d7cdaeb99ec3f486eddd2ba18737b7" prot="public" static="no">
+        <name>DAC_GAIN_A_MIN_DB</name>
+        <initializer>-24</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DAC.h" line="446" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_DAC.h" bodystart="446" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__DAC_8h_1aeb1e7094e4526887dc60269974982798" prot="public" static="no">
+        <name>DAC_GAIN_A_DEF_DB</name>
+        <initializer>-6</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DAC.h" line="447" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_DAC.h" bodystart="447" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__DAC_8h_1a9b031babb931db3c99247228f6d8f723" prot="public" static="no">
+        <name>DAC_GAIN_A_DB_STEP</name>
+        <initializer>2</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DAC.h" line="448" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_DAC.h" bodystart="448" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__DAC_8h_1a8eab60c2db282adc2e41fd990e8eda1a" prot="public" static="no">
+        <name>DAC_GAIN_A_MAX_VAL</name>
+        <initializer>0xF</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DAC.h" line="450" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_DAC.h" bodystart="450" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__DAC_8h_1afbd72de35bdecd6c84ec639e3c00fbdb" prot="public" static="no">
+        <name>DAC_GAIN_A_MIN_VAL</name>
+        <initializer>0x0</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DAC.h" line="451" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_DAC.h" bodystart="451" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__DAC_8h_1a33a499408e77aa61b0f60ebafbb3248a" prot="public" static="no">
+        <name>DAC_GAIN_A_DEF_VAL</name>
+        <initializer>0x9</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DAC.h" line="452" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_DAC.h" bodystart="452" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__DAC_8h_1a8af6340524cf0be87901aef116f694ef" prot="public" static="no">
+        <name>DAC_GAIN_A_VAL</name>
+        <param><defname>dB</defname></param>
+        <initializer>                                ((<ref refid="Driver__DAC_8h_1afbd72de35bdecd6c84ec639e3c00fbdb" kindref="member">DAC_GAIN_A_MIN_VAL</ref> + \
+                                (dB - <ref refid="Driver__DAC_8h_1a47d7cdaeb99ec3f486eddd2ba18737b7" kindref="member">DAC_GAIN_A_MIN_DB</ref> + <ref refid="Driver__DAC_8h_1a9b031babb931db3c99247228f6d8f723" kindref="member">DAC_GAIN_A_DB_STEP</ref> - 1) / <ref refid="Driver__DAC_8h_1a9b031babb931db3c99247228f6d8f723" kindref="member">DAC_GAIN_A_DB_STEP</ref>) &amp; 0xF)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DAC.h" line="453" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_DAC.h" bodystart="453" bodyend="454"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__DAC_8h_1a7e8461b56e11ad21e2061e2c1415fda8" prot="public" static="no">
+        <name>DAC_GAIN_D_MAX_DB</name>
+        <initializer>30</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DAC.h" line="457" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_DAC.h" bodystart="457" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__DAC_8h_1ad24ba29d7fda7f4b99fb76087ef15bc1" prot="public" static="no">
+        <name>DAC_GAIN_D_MIN_DB</name>
+        <initializer>-113</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DAC.h" line="458" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_DAC.h" bodystart="458" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__DAC_8h_1ae4b55bef1f61327ad8b3709007aa5e62" prot="public" static="no">
+        <name>DAC_GAIN_D_DEF_DB</name>
+        <initializer>0</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DAC.h" line="459" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_DAC.h" bodystart="459" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__DAC_8h_1a8ec4bcd951b67253bf41de775ef1acdc" prot="public" static="no">
+        <name>DAC_GAIN_D_DB_STEP</name>
+        <initializer>1</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DAC.h" line="460" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_DAC.h" bodystart="460" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__DAC_8h_1aaab01b9d35ff4aae103d8100f25b49a9" prot="public" static="no">
+        <name>DAC_GAIN_D_MAX_VAL</name>
+        <initializer>0xFF</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DAC.h" line="462" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_DAC.h" bodystart="462" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__DAC_8h_1a68be581355c7879fa6b77914430985b5" prot="public" static="no">
+        <name>DAC_GAIN_D_MIN_VAL</name>
+        <initializer>0x70</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DAC.h" line="463" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_DAC.h" bodystart="463" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__DAC_8h_1a3cabbfc944c4e76e2dae7a5f733a8ae4" prot="public" static="no">
+        <name>DAC_GAIN_D_DEF_VAL</name>
+        <initializer>0xE1</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DAC.h" line="464" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_DAC.h" bodystart="464" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__DAC_8h_1a70be77cd162f4e745db4828d9402a17e" prot="public" static="no">
+        <name>DAC_GAIN_D_VAL</name>
+        <param><defname>dB</defname></param>
+        <initializer>                                ((<ref refid="Driver__DAC_8h_1a68be581355c7879fa6b77914430985b5" kindref="member">DAC_GAIN_D_MIN_VAL</ref> + \
+                                (dB - <ref refid="Driver__DAC_8h_1ad24ba29d7fda7f4b99fb76087ef15bc1" kindref="member">DAC_GAIN_D_MIN_DB</ref> + <ref refid="Driver__DAC_8h_1a8ec4bcd951b67253bf41de775ef1acdc" kindref="member">DAC_GAIN_D_DB_STEP</ref> - 1) / <ref refid="Driver__DAC_8h_1a8ec4bcd951b67253bf41de775ef1acdc" kindref="member">DAC_GAIN_D_DB_STEP</ref>) &amp; 0xFF)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DAC.h" line="465" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_DAC.h" bodystart="465" bodyend="466"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="typedef">
+      <memberdef kind="typedef" id="Driver__DAC_8h_1a2bd814d8300d9a749d8dcc4c03cdc1cd" prot="public" static="no">
+        <type>struct _CSK_DAC_STATUS_BIT</type>
+        <definition>typedef struct _CSK_DAC_STATUS_BIT CSK_DAC_STATUS_BIT</definition>
+        <argsstring></argsstring>
+        <name>CSK_DAC_STATUS_BIT</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DAC.h" line="111" column="20"/>
+      </memberdef>
+      <memberdef kind="typedef" id="Driver__DAC_8h_1abe6f1d1ea22625bace9e2f9c3a596e37" prot="public" static="no">
+        <type>void(*</type>
+        <definition>void CSK_DAC_SignalEvent_t</definition>
+        <argsstring>)(uint32_t event_info, uint32_t usr_param)</argsstring>
+        <name>CSK_DAC_SignalEvent_t</name>
+        <briefdescription>
+<para>Signal DAC Events. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">event_info</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>DAC event and channel information bit[13:0] is event type, bit[15:14] is DAC/channel number (0=DAC0/Left, 1=DAC1/Right) bit[23:16] indicate APC dual_channel number </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="in">usr_param</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>user parameter </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>none </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DAC.h" line="148" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_DAC.h" bodystart="149" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="func">
+      <memberdef kind="function" id="Driver__DAC_8h_1a1de4477133b54995807ee0312f5d3899" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="Driver__Common_8h_1a5bb0cc88f57371dda97b753ecd447a99" kindref="member">CSK_DRIVER_VERSION</ref></type>
+        <definition>CSK_DRIVER_VERSION DAC_GetVersion</definition>
+        <argsstring>()</argsstring>
+        <name>DAC_GetVersion</name>
+        <briefdescription>
+<para>Get driver version. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="return"><para><ref refid="Driver__Common_8h_1a5bb0cc88f57371dda97b753ecd447a99" kindref="member">CSK_DRIVER_VERSION</ref> </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DAC.h" line="168" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/dac/dac.c" bodystart="174" bodyend="177" declfile="arcs-base/hal/chip/arcs/include/Driver_DAC.h" declline="168" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__DAC_8h_1a6e0c5095058724b21c0668f4ce1a7b4e" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t DAC_Initialize</definition>
+        <argsstring>(void *dac_grp, CSK_DAC_SignalEvent_t cb_event, uint32_t usr_param, uint8_t dev_bmp_flag, DAC_DMA_CHS *dma_chs_p)</argsstring>
+        <name>DAC_Initialize</name>
+        <param>
+          <type>void *</type>
+          <declname>dac_grp</declname>
+        </param>
+        <param>
+          <type><ref refid="Driver__DAC_8h_1abe6f1d1ea22625bace9e2f9c3a596e37" kindref="member">CSK_DAC_SignalEvent_t</ref></type>
+          <declname>cb_event</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>usr_param</declname>
+        </param>
+        <param>
+          <type>uint8_t</type>
+          <declname>dev_bmp_flag</declname>
+        </param>
+        <param>
+          <type><ref refid="structDAC__DMA__CHS" kindref="compound">DAC_DMA_CHS</ref> *</type>
+          <declname>dma_chs_p</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DAC.h" line="224" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/dac/dac.c" bodystart="201" bodyend="267" declfile="arcs-base/hal/chip/arcs/include/Driver_DAC.h" declline="224" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__DAC_8h_1a73ed5d94abe684dc9416f4725f07040d" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t DAC_Uninitialize</definition>
+        <argsstring>(void *dac_grp)</argsstring>
+        <name>DAC_Uninitialize</name>
+        <param>
+          <type>void *</type>
+          <declname>dac_grp</declname>
+        </param>
+        <briefdescription>
+<para>De-initialize DAC device group. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">dac_grp</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pointer to DAC device group instance </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>execution_status </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DAC.h" line="234" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/dac/dac.c" bodystart="277" bodyend="310" declfile="arcs-base/hal/chip/arcs/include/Driver_DAC.h" declline="234" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__DAC_8h_1a226fd21d358047ec5c3ffc5a6ec6ab31" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t DAC_PowerControl</definition>
+        <argsstring>(void *dac_grp, CSK_POWER_STATE state)</argsstring>
+        <name>DAC_PowerControl</name>
+        <param>
+          <type>void *</type>
+          <declname>dac_grp</declname>
+        </param>
+        <param>
+          <type><ref refid="Driver__Common_8h_1acbec325fbdaf2e9c14bb4ddcef23d224" kindref="member">CSK_POWER_STATE</ref></type>
+          <declname>state</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DAC.h" line="244" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/dac/dac.c" bodystart="321" bodyend="383" declfile="arcs-base/hal/chip/arcs/include/Driver_DAC.h" declline="244" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__DAC_8h_1a07d904591db6390da5536473f419ec41" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t DAC_Send</definition>
+        <argsstring>(void *dac_grp, const uint32_t *data, uint32_t num, uint8_t dev_bmp, uint8_t tx_flag)</argsstring>
+        <name>DAC_Send</name>
+        <param>
+          <type>void *</type>
+          <declname>dac_grp</declname>
+        </param>
+        <param>
+          <type>const uint32_t *</type>
+          <declname>data</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>num</declname>
+        </param>
+        <param>
+          <type>uint8_t</type>
+          <declname>dev_bmp</declname>
+        </param>
+        <param>
+          <type>uint8_t</type>
+          <declname>tx_flag</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DAC.h" line="267" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/dac/dac.c" bodystart="551" bodyend="555" declfile="arcs-base/hal/chip/arcs/include/Driver_DAC.h" declline="267" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__DAC_8h_1a63c7d48f4a11c8043b324df09726ef20" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t DAC_Send_PiPo</definition>
+        <argsstring>(void *dac_grp, PIPO_OUT_BLOCK *blks, uint8_t *blk_cnt_p, uint8_t dev_bmp, uint8_t tx_flag)</argsstring>
+        <name>DAC_Send_PiPo</name>
+        <param>
+          <type>void *</type>
+          <declname>dac_grp</declname>
+        </param>
+        <param>
+          <type><ref refid="structPIPO__OUT__BLOCK" kindref="compound">PIPO_OUT_BLOCK</ref> *</type>
+          <declname>blks</declname>
+        </param>
+        <param>
+          <type>uint8_t *</type>
+          <declname>blk_cnt_p</declname>
+        </param>
+        <param>
+          <type>uint8_t</type>
+          <declname>dev_bmp</declname>
+        </param>
+        <param>
+          <type>uint8_t</type>
+          <declname>tx_flag</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DAC.h" line="276" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/dac/dac.c" bodystart="561" bodyend="622" declfile="arcs-base/hal/chip/arcs/include/Driver_DAC.h" declline="276" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__DAC_8h_1a6ddea57477dc90b3b47f948997e26f92" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t DAC_PiPo_Xferred_Blocks</definition>
+        <argsstring>(void *dac_grp, PIPO_OUT_BLOCK *blks, uint8_t blk_cnt, uint8_t dev_bmp)</argsstring>
+        <name>DAC_PiPo_Xferred_Blocks</name>
+        <param>
+          <type>void *</type>
+          <declname>dac_grp</declname>
+        </param>
+        <param>
+          <type><ref refid="structPIPO__OUT__BLOCK" kindref="compound">PIPO_OUT_BLOCK</ref> *</type>
+          <declname>blks</declname>
+        </param>
+        <param>
+          <type>uint8_t</type>
+          <declname>blk_cnt</declname>
+        </param>
+        <param>
+          <type>uint8_t</type>
+          <declname>dev_bmp</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DAC.h" line="284" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/dac/dac.c" bodystart="627" bodyend="645" declfile="arcs-base/hal/chip/arcs/include/Driver_DAC.h" declline="284" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__DAC_8h_1ac448aaded636c4a5b89775229ffcc55e" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t DAC_Echo_Receive</definition>
+        <argsstring>(void *dac_grp, uint32_t *data, uint32_t num, uint8_t echo_bmp)</argsstring>
+        <name>DAC_Echo_Receive</name>
+        <param>
+          <type>void *</type>
+          <declname>dac_grp</declname>
+        </param>
+        <param>
+          <type>uint32_t *</type>
+          <declname>data</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>num</declname>
+        </param>
+        <param>
+          <type>uint8_t</type>
+          <declname>echo_bmp</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DAC.h" line="315" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/dac/dac.c" bodystart="803" bodyend="855" declfile="arcs-base/hal/chip/arcs/include/Driver_DAC.h" declline="315" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__DAC_8h_1a064070cfddcf7ce39ce2b44fc35895a6" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t DAC_Echo_Receive_PiPo</definition>
+        <argsstring>(void *dac_grp, PIPO_IN_BLOCK *blks, uint8_t *blk_cnt_p, uint8_t echo_bmp)</argsstring>
+        <name>DAC_Echo_Receive_PiPo</name>
+        <param>
+          <type>void *</type>
+          <declname>dac_grp</declname>
+        </param>
+        <param>
+          <type><ref refid="structPIPO__IN__BLOCK" kindref="compound">PIPO_IN_BLOCK</ref> *</type>
+          <declname>blks</declname>
+        </param>
+        <param>
+          <type>uint8_t *</type>
+          <declname>blk_cnt_p</declname>
+        </param>
+        <param>
+          <type>uint8_t</type>
+          <declname>echo_bmp</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DAC.h" line="320" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/dac/dac.c" bodystart="861" bodyend="908" declfile="arcs-base/hal/chip/arcs/include/Driver_DAC.h" declline="320" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__DAC_8h_1ae32ca3fa63c19e528372c8bdd8652fcb" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t DAC_Echo_PiPo_Xferred_Blocks</definition>
+        <argsstring>(void *dac_grp, PIPO_IN_BLOCK *blks, uint8_t blk_cnt, uint8_t echo_bmp)</argsstring>
+        <name>DAC_Echo_PiPo_Xferred_Blocks</name>
+        <param>
+          <type>void *</type>
+          <declname>dac_grp</declname>
+        </param>
+        <param>
+          <type><ref refid="structPIPO__IN__BLOCK" kindref="compound">PIPO_IN_BLOCK</ref> *</type>
+          <declname>blks</declname>
+        </param>
+        <param>
+          <type>uint8_t</type>
+          <declname>blk_cnt</declname>
+        </param>
+        <param>
+          <type>uint8_t</type>
+          <declname>echo_bmp</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DAC.h" line="327" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/dac/dac.c" bodystart="915" bodyend="933" declfile="arcs-base/hal/chip/arcs/include/Driver_DAC.h" declline="327" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__DAC_8h_1a39fcee300d2713eccc91c48080bb2e3b" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t DAC_Enable</definition>
+        <argsstring>(void *dac_grp, uint8_t dev_bmp, uint8_t echo_bmp)</argsstring>
+        <name>DAC_Enable</name>
+        <param>
+          <type>void *</type>
+          <declname>dac_grp</declname>
+        </param>
+        <param>
+          <type>uint8_t</type>
+          <declname>dev_bmp</declname>
+        </param>
+        <param>
+          <type>uint8_t</type>
+          <declname>echo_bmp</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DAC.h" line="357" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/dac/dac.c" bodystart="1012" bodyend="1042" declfile="arcs-base/hal/chip/arcs/include/Driver_DAC.h" declline="357" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__DAC_8h_1a6667b52d93c0b1c503d9efb22f134a9a" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t DAC_Disable</definition>
+        <argsstring>(void *dac_grp, uint8_t dev_bmp, uint8_t echo_bmp)</argsstring>
+        <name>DAC_Disable</name>
+        <param>
+          <type>void *</type>
+          <declname>dac_grp</declname>
+        </param>
+        <param>
+          <type>uint8_t</type>
+          <declname>dev_bmp</declname>
+        </param>
+        <param>
+          <type>uint8_t</type>
+          <declname>echo_bmp</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DAC.h" line="372" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/dac/dac.c" bodystart="1058" bodyend="1088" declfile="arcs-base/hal/chip/arcs/include/Driver_DAC.h" declline="372" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__DAC_8h_1abff9d9e56d8f1da7e2f9df891b069c68" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t DAC_Abort</definition>
+        <argsstring>(void *dac_grp, uint8_t dev_bmp, uint8_t echo_bmp)</argsstring>
+        <name>DAC_Abort</name>
+        <param>
+          <type>void *</type>
+          <declname>dac_grp</declname>
+        </param>
+        <param>
+          <type>uint8_t</type>
+          <declname>dev_bmp</declname>
+        </param>
+        <param>
+          <type>uint8_t</type>
+          <declname>echo_bmp</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DAC.h" line="387" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/dac/dac.c" bodystart="1104" bodyend="1149" declfile="arcs-base/hal/chip/arcs/include/Driver_DAC.h" declline="387" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__DAC_8h_1aad70df22163199250c9c883a9b1b696c" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t DAC_GetTxCount</definition>
+        <argsstring>(void *dac_grp, uint8_t dev_bmp)</argsstring>
+        <name>DAC_GetTxCount</name>
+        <param>
+          <type>void *</type>
+          <declname>dac_grp</declname>
+        </param>
+        <param>
+          <type>uint8_t</type>
+          <declname>dev_bmp</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DAC.h" line="399" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/dac/dac.c" bodystart="1162" bodyend="1199" declfile="arcs-base/hal/chip/arcs/include/Driver_DAC.h" declline="399" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__DAC_8h_1a8476223cbf03d0fbb799928c599940d9" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t DAC_GetEchoCount</definition>
+        <argsstring>(void *dac_grp, uint8_t echo_bmp)</argsstring>
+        <name>DAC_GetEchoCount</name>
+        <param>
+          <type>void *</type>
+          <declname>dac_grp</declname>
+        </param>
+        <param>
+          <type>uint8_t</type>
+          <declname>echo_bmp</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DAC.h" line="412" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/dac/dac.c" bodystart="1213" bodyend="1255" declfile="arcs-base/hal/chip/arcs/include/Driver_DAC.h" declline="412" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__DAC_8h_1a64018cd756a1e3aedca0d576f2ed7afc" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t DAC_Control</definition>
+        <argsstring>(void *dac_grp, uint32_t control, uint32_t arg)</argsstring>
+        <name>DAC_Control</name>
+        <param>
+          <type>void *</type>
+          <declname>dac_grp</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>control</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>arg</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DAC.h" line="423" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/dac/dac.c" bodystart="1357" bodyend="1711" declfile="arcs-base/hal/chip/arcs/include/Driver_DAC.h" declline="423" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__DAC_8h_1a1b195a2c77178d40c392bdc2b1e342ec" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t DAC_SetVolume</definition>
+        <argsstring>(void *dac_grp, uint32_t a_gain, uint32_t d_gain, uint32_t vol_flag)</argsstring>
+        <name>DAC_SetVolume</name>
+        <param>
+          <type>void *</type>
+          <declname>dac_grp</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>a_gain</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>d_gain</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>vol_flag</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DAC.h" line="470" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/dac/dac.c" bodystart="1728" bodyend="1827" declfile="arcs-base/hal/chip/arcs/include/Driver_DAC.h" declline="470" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__DAC_8h_1ae43f8d9ef857dc5544498676a6df1e15" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t DAC_SetMute</definition>
+        <argsstring>(void *dac_grp, uint8_t mute_val, uint8_t dev_bmp)</argsstring>
+        <name>DAC_SetMute</name>
+        <param>
+          <type>void *</type>
+          <declname>dac_grp</declname>
+        </param>
+        <param>
+          <type>uint8_t</type>
+          <declname>mute_val</declname>
+        </param>
+        <param>
+          <type>uint8_t</type>
+          <declname>dev_bmp</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DAC.h" line="485" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/dac/dac.c" bodystart="1842" bodyend="1904" declfile="arcs-base/hal/chip/arcs/include/Driver_DAC.h" declline="485" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__DAC_8h_1ac533e03a093f4994961c8c9e010cfb64" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t DAC_GetStatus</definition>
+        <argsstring>(void *dac_grp, CSK_DAC_STATUS *status)</argsstring>
+        <name>DAC_GetStatus</name>
+        <param>
+          <type>void *</type>
+          <declname>dac_grp</declname>
+        </param>
+        <param>
+          <type><ref refid="unionCSK__DAC__STATUS" kindref="compound">CSK_DAC_STATUS</ref> *</type>
+          <declname>status</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DAC.h" line="495" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/dac/dac.c" bodystart="1915" bodyend="1924" declfile="arcs-base/hal/chip/arcs/include/Driver_DAC.h" declline="495" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__DAC_8h_1a0b48fe0f359d2db6cae7328298aa217f" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t DAC_EQ_Set_Coef_Array</definition>
+        <argsstring>(void *dac_grp, uint32_t *eqcoefs, uint32_t num)</argsstring>
+        <name>DAC_EQ_Set_Coef_Array</name>
+        <param>
+          <type>void *</type>
+          <declname>dac_grp</declname>
+        </param>
+        <param>
+          <type>uint32_t *</type>
+          <declname>eqcoefs</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>num</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DAC.h" line="499" column="9" bodyfile="arcs-base/hal/chip/arcs/driver/dac/dac.c" bodystart="1928" bodyend="1934" declfile="arcs-base/hal/chip/arcs/include/Driver_DAC.h" declline="499" declcolumn="9"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__DAC_8h_1ac060ec77542a5773ed5626a415326fbf" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t DAC_EQ_Set_Coef</definition>
+        <argsstring>(void *dac_grp, uint32_t index, uint32_t eqcoef)</argsstring>
+        <name>DAC_EQ_Set_Coef</name>
+        <param>
+          <type>void *</type>
+          <declname>dac_grp</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>index</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>eqcoef</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DAC.h" line="501" column="9" bodyfile="arcs-base/hal/chip/arcs/driver/dac/dac.c" bodystart="1937" bodyend="1943" declfile="arcs-base/hal/chip/arcs/include/Driver_DAC.h" declline="501" declcolumn="9"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__DAC_8h_1a5734395e5a2f6e65963b8f755770f5ea" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t DAC_EQ_Enable</definition>
+        <argsstring>(void *dac_grp, uint32_t stages)</argsstring>
+        <name>DAC_EQ_Enable</name>
+        <param>
+          <type>void *</type>
+          <declname>dac_grp</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>stages</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DAC.h" line="503" column="9" bodyfile="arcs-base/hal/chip/arcs/driver/dac/dac.c" bodystart="1946" bodyend="1952" declfile="arcs-base/hal/chip/arcs/include/Driver_DAC.h" declline="503" declcolumn="9"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__DAC_8h_1ac62b6af95fb988f3dc41f0f5f4f84ac5" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t DAC_EQ_Disble</definition>
+        <argsstring>(void *dac_grp)</argsstring>
+        <name>DAC_EQ_Disble</name>
+        <param>
+          <type>void *</type>
+          <declname>dac_grp</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DAC.h" line="505" column="9" bodyfile="arcs-base/hal/chip/arcs/driver/dac/dac.c" bodystart="1955" bodyend="1961" declfile="arcs-base/hal/chip/arcs/include/Driver_DAC.h" declline="505" declcolumn="9"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__DAC_8h_1a1da5779e096cac16b414c2e4132b41c7" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t DAC_EQ_Clear</definition>
+        <argsstring>(void *dac_grp, uint8_t wait_done)</argsstring>
+        <name>DAC_EQ_Clear</name>
+        <param>
+          <type>void *</type>
+          <declname>dac_grp</declname>
+        </param>
+        <param>
+          <type>uint8_t</type>
+          <declname>wait_done</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DAC.h" line="507" column="9" bodyfile="arcs-base/hal/chip/arcs/driver/dac/dac.c" bodystart="1964" bodyend="1970" declfile="arcs-base/hal/chip/arcs/include/Driver_DAC.h" declline="507" declcolumn="9"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__DAC_8h_1ac278b383e5db46e0c6a0419518d5d2ac" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void *</type>
+        <definition>void * DAC01</definition>
+        <argsstring>()</argsstring>
+        <name>DAC01</name>
+        <briefdescription>
+<para>Get DAC01 device group instance. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="return"><para>DAC01 device instance </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DAC.h" line="515" column="6" bodyfile="arcs-base/hal/chip/arcs/driver/dac/dac.c" bodystart="49" bodyend="49" declfile="arcs-base/hal/chip/arcs/include/Driver_DAC.h" declline="515" declcolumn="6"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="comment">/*</highlight></codeline>
+<codeline lineno="2"><highlight class="comment"><sp/>*<sp/>Driver_DAC.h</highlight></codeline>
+<codeline lineno="3"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="4"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="5"><highlight class="comment"><sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="6"><highlight class="normal"></highlight></codeline>
+<codeline lineno="7"><highlight class="normal"></highlight><highlight class="preprocessor">#ifndef<sp/>__DRIVER_DAC_H</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="8"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>__DRIVER_DAC_H</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="9"><highlight class="normal"></highlight></codeline>
+<codeline lineno="10"><highlight class="normal"></highlight></codeline>
+<codeline lineno="11"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="Driver__Common_8h" kindref="compound">Driver_Common.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="12"><highlight class="normal"></highlight></codeline>
+<codeline lineno="13" refid="Driver__DAC_8h_1a26c40a3a6ee51afc30a0c6c979224342" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_DAC_API_VERSION<sp/>CSK_DRIVER_VERSION_MAJOR_MINOR(1,0)<sp/><sp/></highlight><highlight class="comment">/*<sp/>API<sp/>version<sp/>*/</highlight><highlight class="preprocessor"></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="14"><highlight class="normal"></highlight></codeline>
+<codeline lineno="15"><highlight class="normal"></highlight><highlight class="comment">/******<sp/>DAC<sp/>Control<sp/>Codes<sp/>*****/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="16"><highlight class="normal"></highlight></codeline>
+<codeline lineno="17"><highlight class="normal"></highlight><highlight class="comment">/*-----<sp/>DAC<sp/>Control<sp/>Codes:<sp/>Configuration<sp/>Parameters:<sp/>Sample<sp/>Rate<sp/>-----*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="18" refid="Driver__DAC_8h_1a210bb790d91ac41b5f7e932d8b59d52b" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_DAC_SR_Pos<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>0</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="19" refid="Driver__DAC_8h_1ad52ded3d8f9743e4e5d45e7fd33902bc" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_DAC_SR_Msk<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0xFUL<sp/>&lt;&lt;<sp/>CSK_DAC_SR_Pos)<sp/></highlight><highlight class="comment">//<sp/>bit[3:0],<sp/>4<sp/>bits</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="20" refid="Driver__DAC_8h_1aae820b99ce1b56cc996a65febce871b1" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_DAC_SR_UNSET<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x0UL<sp/>&lt;&lt;<sp/>CSK_DAC_SR_Pos)<sp/></highlight><highlight class="comment">//<sp/>Sample<sp/>Rate<sp/>is<sp/>kept<sp/>unchanged<sp/>or<sp/>default</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="21" refid="Driver__DAC_8h_1afbe0b7ee16ca1ff23101df9c73ea2d20" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_DAC_SR_8KHZ<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x1UL<sp/>&lt;&lt;<sp/>CSK_DAC_SR_Pos)<sp/></highlight><highlight class="comment">//<sp/>Sample<sp/>Rate<sp/>=<sp/>8KHz</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="22"><highlight class="normal"></highlight><highlight class="comment">//#define<sp/>CSK_DAC_SR_11P025KHZ<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x2UL<sp/>&lt;&lt;<sp/>CSK_DAC_SR_Pos)<sp/>//<sp/>Sample<sp/>Rate<sp/>=<sp/>11.025KHz</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="23"><highlight class="normal"></highlight><highlight class="comment">//#define<sp/>CSK_DAC_SR_12KHZ<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x3UL<sp/>&lt;&lt;<sp/>CSK_DAC_SR_Pos)<sp/>//<sp/>Sample<sp/>Rate<sp/>=<sp/>12KHz</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="24" refid="Driver__DAC_8h_1a5abbc84161a877e44e00dc1f08305b2f" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_DAC_SR_16KHZ<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x4UL<sp/>&lt;&lt;<sp/>CSK_DAC_SR_Pos)<sp/></highlight><highlight class="comment">//<sp/>Sample<sp/>Rate<sp/>=<sp/>16KHz</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="25"><highlight class="normal"></highlight><highlight class="comment">//#define<sp/>CSK_DAC_SR_22P05KHZ<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x5UL<sp/>&lt;&lt;<sp/>CSK_DAC_SR_Pos)<sp/>//<sp/>Sample<sp/>Rate<sp/>=<sp/>22.05KHz</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="26" refid="Driver__DAC_8h_1ad9309e4357a551754f873c74c89ec7fa" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_DAC_SR_24KHZ<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x6UL<sp/>&lt;&lt;<sp/>CSK_DAC_SR_Pos)<sp/></highlight><highlight class="comment">//<sp/>Sample<sp/>Rate<sp/>=<sp/>24KHz</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="27" refid="Driver__DAC_8h_1addc19f9b6af7e0cb83341cb4b4a63208" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_DAC_SR_32KHZ<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x7UL<sp/>&lt;&lt;<sp/>CSK_DAC_SR_Pos)<sp/></highlight><highlight class="comment">//<sp/>Sample<sp/>Rate<sp/>=<sp/>32KHz</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="28"><highlight class="normal"></highlight><highlight class="comment">//#define<sp/>CSK_DAC_SR_44P1KHZ<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x8UL<sp/>&lt;&lt;<sp/>CSK_DAC_SR_Pos)<sp/>//<sp/>Sample<sp/>Rate<sp/>=<sp/>44.1KHz</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="29" refid="Driver__DAC_8h_1a8cc19710cd2db298a4239f909641f97f" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_DAC_SR_48KHZ<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x9UL<sp/>&lt;&lt;<sp/>CSK_DAC_SR_Pos)<sp/></highlight><highlight class="comment">//<sp/>Sample<sp/>Rate<sp/>=<sp/>48KHz</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="30" refid="Driver__DAC_8h_1a022cdb144139271f2b4d7aeef00a3f65" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_DAC_SR_96KHZ<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0xAUL<sp/>&lt;&lt;<sp/>CSK_DAC_SR_Pos)<sp/></highlight><highlight class="comment">//<sp/>Sample<sp/>Rate<sp/>=<sp/>96KHz</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="31"><highlight class="normal"></highlight></codeline>
+<codeline lineno="32"><highlight class="normal"></highlight><highlight class="comment">/*-----<sp/>DAC<sp/>Control<sp/>Codes:<sp/>Configuration<sp/>Parameters:<sp/>Over<sp/>Sample<sp/>Ratio<sp/>-----*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="33" refid="Driver__DAC_8h_1a9418d4d8312176da87d2d0d33aa528a0" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_DAC_OSR_Pos<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>4</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="34" refid="Driver__DAC_8h_1a55ed35d7f63d97233e11fbf2dc507db7" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_DAC_OSR_Msk<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x3UL<sp/>&lt;&lt;<sp/>CSK_DAC_OSR_Pos)<sp/></highlight><highlight class="comment">//<sp/>bit[5:4],<sp/>2<sp/>bits</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="35" refid="Driver__DAC_8h_1aee01eafbba933b59908ef812bd26d568" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_DAC_OSR_UNSET<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x0UL<sp/>&lt;&lt;<sp/>CSK_DAC_OSR_Pos)<sp/></highlight><highlight class="comment">//<sp/>Over<sp/>Sample<sp/>Ratio<sp/>is<sp/>kept<sp/>unchanged<sp/>or<sp/>default</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="36" refid="Driver__DAC_8h_1a6433022c7bc86db26b6e46a088d36688" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_DAC_OSR_250<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x1UL<sp/>&lt;&lt;<sp/>CSK_DAC_OSR_Pos)<sp/></highlight><highlight class="comment">//<sp/>Over<sp/>Sample<sp/>Ratio<sp/>=<sp/>250</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="37" refid="Driver__DAC_8h_1aa35e0dcf4030e4c52d2a96becda1f6c4" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_DAC_OSR_125<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x2UL<sp/>&lt;&lt;<sp/>CSK_DAC_OSR_Pos)<sp/></highlight><highlight class="comment">//<sp/>Over<sp/>Sample<sp/>Ratio<sp/>=<sp/>125</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="38"><highlight class="normal"></highlight></codeline>
+<codeline lineno="39"><highlight class="normal"></highlight><highlight class="comment">/*-----<sp/>DAC<sp/>Control<sp/>Codes:<sp/>Configuration<sp/>Parameters:<sp/>Soft<sp/>Mute<sp/>Setting<sp/>-----*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="40"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Soft<sp/>Mute<sp/>Setting<sp/>@<sp/>arg:</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="41"><highlight class="normal"></highlight><highlight class="comment">//<sp/>bit[4]<sp/>enable/disable<sp/>soft<sp/>mute,<sp/>1<sp/>=<sp/>enable,<sp/>0<sp/>=<sp/>disable.<sp/>Soft<sp/>Mute<sp/>is<sp/>enabled<sp/>by<sp/>default.</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="42"><highlight class="normal"></highlight><highlight class="comment">//<sp/>bit[3:0]<sp/>soft<sp/>mute<sp/>speed,<sp/>0000b<sp/>means<sp/>1dB<sp/>adjust<sp/>/<sp/>(2<sp/>LRCK<sp/>cycles),<sp/>0001b<sp/>means<sp/>1dB<sp/>adjust<sp/>/<sp/>(4<sp/>LRCK<sp/>cycles),</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="43"><highlight class="normal"></highlight><highlight class="comment">//<sp/>till<sp/>to<sp/>1111b<sp/>means<sp/>1dB<sp/>adjust<sp/>/<sp/>(2^16<sp/>LRCK<sp/>cycles),<sp/>double<sp/>adjust<sp/>time<sp/>per<sp/>step.<sp/>default<sp/>0000b.</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="44" refid="Driver__DAC_8h_1a51766484efd159e0d37046837f1aee6a" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_DAC_ARG_SOFT_MUTE_EN<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(1<sp/>&lt;&lt;<sp/>4)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="45" refid="Driver__DAC_8h_1a01ba56132d367746b266fe7aa9f790dd" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_DAC_ARG_SOFT_MUTE_SPD(n)<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(((n)<sp/>&amp;<sp/>0xF)<sp/>&lt;&lt;<sp/>0)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="46"><highlight class="normal"></highlight></codeline>
+<codeline lineno="47" refid="Driver__DAC_8h_1a9c6ffa8d630d00a95e8d1ffa1ad8fd23" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_DAC_SOFT_MUTE_Pos<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>6</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="48" refid="Driver__DAC_8h_1a8938196817ce8bc4249d674c305249e8" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_DAC_SOFT_MUTE_Msk<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x1UL<sp/>&lt;&lt;<sp/>CSK_DAC_SOFT_MUTE_Pos)<sp/></highlight><highlight class="comment">//<sp/>bit[6],<sp/>1<sp/>bit</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="49" refid="Driver__DAC_8h_1a561b1e3c4461a88011d12c24fad343e8" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_DAC_SOFT_MUTE_UNSET<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x0UL<sp/>&lt;&lt;<sp/>CSK_DAC_SOFT_MUTE_Pos)<sp/></highlight><highlight class="comment">//<sp/>Soft<sp/>Mute<sp/>Setting<sp/>is<sp/>kept<sp/>unchanged<sp/>or<sp/>default</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="50" refid="Driver__DAC_8h_1a9d44d72deeba95bc1eca8ea80f830ddd" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_DAC_SOFT_MUTE_SET<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x1UL<sp/>&lt;&lt;<sp/>CSK_DAC_SOFT_MUTE_Pos)<sp/></highlight><highlight class="comment">//<sp/>Soft<sp/>Mute<sp/>Setting<sp/>@<sp/>arg<sp/>bit[4:0],<sp/>see<sp/>comment<sp/>above</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="51"><highlight class="normal"></highlight></codeline>
+<codeline lineno="52"><highlight class="normal"></highlight><highlight class="comment">/*-----<sp/>DAC<sp/>Control<sp/>Codes:<sp/>Configuration<sp/>Parameters:<sp/>Auto<sp/>Mute<sp/>Setting<sp/>-----*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="53"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Auto<sp/>Mute<sp/>Setting<sp/>@<sp/>arg:</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="54"><highlight class="normal"></highlight><highlight class="comment">//<sp/>bit[8]<sp/>enable/disable<sp/>auto<sp/>mute<sp/>(SDM<sp/>auto<sp/>bypass<sp/>when<sp/>all<sp/>zero&apos;s<sp/>input),<sp/>1<sp/>=<sp/>enable,<sp/>0<sp/>=<sp/>disable;<sp/>Auto<sp/>Mute<sp/>is<sp/>enabled<sp/>by<sp/>default.</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="55"><highlight class="normal"></highlight><highlight class="comment">//<sp/>bit[7:5]<sp/>auto<sp/>mute<sp/>threshold,<sp/>000b<sp/>~<sp/>101b<sp/>(more<sp/>bigger,<sp/>more<sp/>longer,<sp/>default<sp/>010b),<sp/>other<sp/>values<sp/>are<sp/>not<sp/>used.</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="56" refid="Driver__DAC_8h_1ae2bb7ebae69ccf2dfccae815a249e0db" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_DAC_ARG_AUTO_MUTE_EN<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(1<sp/>&lt;&lt;<sp/>8)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="57" refid="Driver__DAC_8h_1a01faefdefa53f7f63d7da83a7515c4e7" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_DAC_ARG_AUTO_MUTE_THR(n)<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(((n)<sp/>&amp;<sp/>0x7)<sp/>&lt;&lt;<sp/>5)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="58"><highlight class="normal"></highlight></codeline>
+<codeline lineno="59" refid="Driver__DAC_8h_1a0b666fd23742bdb6e7287aeb7b6a7adc" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_DAC_AUTO_MUTE_Pos<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>7</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="60" refid="Driver__DAC_8h_1a4decdc310d20d860b90654b90914a77f" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_DAC_AUTO_MUTE_Msk<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x1UL<sp/>&lt;&lt;<sp/>CSK_DAC_AUTO_MUTE_Pos)<sp/></highlight><highlight class="comment">//<sp/>bit[7],<sp/>1<sp/>bit</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="61" refid="Driver__DAC_8h_1adcf8aaabd4ee9f93106b1d7a6787a763" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_DAC_AUTO_MUTE_UNSET<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x0UL<sp/>&lt;&lt;<sp/>CSK_DAC_AUTO_MUTE_Pos)<sp/></highlight><highlight class="comment">//<sp/>Auto<sp/>Mute<sp/>Setting<sp/>is<sp/>kept<sp/>unchanged<sp/>or<sp/>default</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="62" refid="Driver__DAC_8h_1a271c9e7ef2ded6c57fa4da0a6d08ad1c" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_DAC_AUTO_MUTE_SET<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x1UL<sp/>&lt;&lt;<sp/>CSK_DAC_AUTO_MUTE_Pos)<sp/></highlight><highlight class="comment">//<sp/>Auto<sp/>Mute<sp/>Setting<sp/>@<sp/>arg[8:5],<sp/>see<sp/>comment<sp/>above</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="63"><highlight class="normal"></highlight></codeline>
+<codeline lineno="64"><highlight class="normal"></highlight><highlight class="comment">/*-----<sp/>DAC<sp/>Control<sp/>Codes:<sp/>Configuration<sp/>Parameters:<sp/>TX<sp/>config.<sp/>(mono/stereo<sp/>input,<sp/>mixed<sp/>output<sp/>or<sp/>not?)<sp/>-----*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="65"><highlight class="normal"></highlight><highlight class="comment">//#define<sp/>CSK_DAC_TXCFG_Pos<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>8</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="66"><highlight class="normal"></highlight><highlight class="comment">//#define<sp/>CSK_DAC_TXCFG_Msk<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x3UL<sp/>&lt;&lt;<sp/>CSK_DAC_TXCFG_Pos)<sp/>//<sp/>bit[9:8],<sp/>2<sp/>bits</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="67"><highlight class="normal"></highlight><highlight class="comment">//<sp/>//<sp/>TX<sp/>config<sp/>(mono/stereo,<sp/>mixed<sp/>or<sp/>not)<sp/>is<sp/>kept<sp/>unchanged<sp/>or<sp/>default</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="68"><highlight class="normal"></highlight><highlight class="comment">//#define<sp/>CSK_DAC_TXCFG_UNSET<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x0UL<sp/>&lt;&lt;<sp/>CSK_DAC_TXCFG_Pos)</highlight></codeline>
+<codeline lineno="70"><highlight class="comment">//#define<sp/>CSK_DAC_TXCFG_MONO_SRC_MONO<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x1UL<sp/>&lt;&lt;<sp/>CSK_DAC_TXCFG_Pos)</highlight></codeline>
+<codeline lineno="72"><highlight class="comment">//#define<sp/>CSK_DAC_TXCFG_STEREO_SRC_MONO<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x2UL<sp/>&lt;&lt;<sp/>CSK_DAC_TXCFG_Pos)</highlight></codeline>
+<codeline lineno="74"><highlight class="comment">//#define<sp/>CSK_DAC_TXCFG_STEREO_SRC_STEREO<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x3UL<sp/>&lt;&lt;<sp/>CSK_DAC_TXCFG_Pos)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="75"><highlight class="normal"></highlight></codeline>
+<codeline lineno="76"><highlight class="normal"></highlight></codeline>
+<codeline lineno="77"><highlight class="normal"></highlight><highlight class="comment">//TODO/FIXME:<sp/>other<sp/>control<sp/>codes...</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="78"><highlight class="normal"></highlight></codeline>
+<codeline lineno="79"><highlight class="normal"></highlight><highlight class="comment">/*-----<sp/>DAC<sp/>Control<sp/>Codes:<sp/>Exclusive<sp/>Controls<sp/>-----*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="80"><highlight class="normal"></highlight><highlight class="comment">/*-----<sp/>exclusive<sp/>operations,<sp/>CANNOT<sp/>coexist<sp/>with<sp/>other<sp/>Control<sp/>Codes<sp/>-----*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="81" refid="Driver__DAC_8h_1a6f10ef90d511e5d7f07e14f0cc8551cb" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_DAC_EXCL_OP_Pos<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>29</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="82" refid="Driver__DAC_8h_1ad57c9358df0cb62f8adb928494694a9a" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_DAC_EXCL_OP_Msk<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x7UL<sp/>&lt;&lt;<sp/>CSK_DAC_EXCL_OP_Pos)<sp/></highlight><highlight class="comment">//<sp/>bit[31:29],<sp/>3<sp/>bits</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="83" refid="Driver__DAC_8h_1a3bdf3bb3d119d81b19c81176d562d00c" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_DAC_EXCL_OP_UNSET<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x0UL<sp/>&lt;&lt;<sp/>CSK_DAC_EXCL_OP_Pos)<sp/></highlight><highlight class="comment">//<sp/>NO<sp/>exclusive<sp/>operations</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="84" refid="Driver__DAC_8h_1a41e5d7fbda680ddb37c5b63ac974ee5f" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_DAC_ABORT_TRANSFER<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x1UL<sp/>&lt;&lt;<sp/>CSK_DAC_EXCL_OP_Pos)<sp/></highlight><highlight class="comment">//<sp/>Abort<sp/>current<sp/>data<sp/>transfer,</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="85"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>arg<sp/>bit[1:0]<sp/>=<sp/>dev_bmp,<sp/>arg<sp/>bit[9:8]<sp/>=<sp/>echo_bmp</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="86" refid="Driver__DAC_8h_1ad39d1545445bc946ff158e3ca3565e1c" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_DAC_GET_SAMP_RATE<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x2UL<sp/>&lt;&lt;<sp/>CSK_DAC_EXCL_OP_Pos)<sp/></highlight><highlight class="comment">//<sp/>Get<sp/>sample<sp/>rate,<sp/>return<sp/>sample<sp/>rate</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="87" refid="Driver__DAC_8h_1aee05cd4f89ed22ec69bd3102aa8e322a" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_DAC_SET_ECHO_PARAMS<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x3UL<sp/>&lt;&lt;<sp/>CSK_DAC_EXCL_OP_Pos)<sp/></highlight><highlight class="comment">//<sp/>Set<sp/>ECHO<sp/>parameters,<sp/>arg<sp/>=<sp/>pointer<sp/>to<sp/>ECHO_PARAMS</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="88"><highlight class="normal"></highlight></codeline>
+<codeline lineno="89"><highlight class="normal"></highlight><highlight class="comment">//TODO:<sp/>other<sp/>exclusive<sp/>operation<sp/>code...</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="90"><highlight class="normal"></highlight></codeline>
+<codeline lineno="91"><highlight class="normal"></highlight><highlight class="comment">/******<sp/>DAC<sp/>specific<sp/>error<sp/>codes<sp/>*****/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="92" refid="Driver__DAC_8h_1a6787b68dea6c6f9bb845dbda42008338" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_DAC_ERROR_SAMP_RATE<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(CSK_DRIVER_ERROR_SPECIFIC<sp/>-<sp/>1)<sp/></highlight><highlight class="comment">//<sp/>Specified<sp/>Sample<sp/>Rate<sp/>not<sp/>supported</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="93" refid="Driver__DAC_8h_1aad2441aa25c7aea8d55c5b770265534f" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_DAC_ERROR_OVER_SAMP_RATIO<sp/><sp/><sp/><sp/><sp/><sp/><sp/>(CSK_DRIVER_ERROR_SPECIFIC<sp/>-<sp/>2)<sp/></highlight><highlight class="comment">//<sp/>Specified<sp/>Over<sp/>Sample<sp/>Ratio<sp/>not<sp/>supported</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="94" refid="Driver__DAC_8h_1ad77475e406df6d42645a742c1cd66f5a" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_DAC_ERROR_SR_OSR_PAIR<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(CSK_DRIVER_ERROR_SPECIFIC<sp/>-<sp/>3)<sp/></highlight><highlight class="comment">//<sp/>Specified<sp/>combination<sp/>of<sp/>Sample<sp/>Rate<sp/>&amp;<sp/>Over<sp/>Sample<sp/>Ratio<sp/>not<sp/>supported</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="95" refid="Driver__DAC_8h_1ab219b48b8b4e14616facab948fe6e418" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_DAC_ERROR_TXCFG<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(CSK_DRIVER_ERROR_SPECIFIC<sp/>-<sp/>4)<sp/></highlight><highlight class="comment">//<sp/>Specified<sp/>TX<sp/>Config<sp/>(mono/stereo,<sp/>mixed<sp/>or<sp/>not)<sp/>not<sp/>supported</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="96"><highlight class="normal"></highlight><highlight class="comment">//#define<sp/>CSK_DAC_ERROR_MCLK_SEL<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(CSK_DRIVER_ERROR_SPECIFIC<sp/>-<sp/>5)<sp/>//<sp/>Specified<sp/>Main<sp/>clock<sp/>not<sp/>supported</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="97" refid="Driver__DAC_8h_1a80d4f9e3337709ac983df12c526e524e" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_DAC_ERROR_INITED_ALREADY<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(CSK_DRIVER_ERROR_SPECIFIC<sp/>-<sp/>8)<sp/></highlight><highlight class="comment">//<sp/>DAC<sp/>has<sp/>already<sp/>been<sp/>initialized</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="98"><highlight class="normal"></highlight></codeline>
+<codeline lineno="99"><highlight class="normal"></highlight></codeline>
+<codeline lineno="100"><highlight class="normal"></highlight><highlight class="comment">//<sp/>DAC<sp/>status<sp/>bit<sp/>definitions</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="101"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal">_CSK_DAC_STATUS_BIT</highlight></codeline>
+<codeline lineno="102"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="103"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/>busy<sp/>:2;<sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Send<sp/>busy<sp/>flag,<sp/>bit[0]<sp/>for<sp/>left<sp/>channel,<sp/>bit[1]<sp/>for<sp/>right<sp/>channel</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="104"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/>tx_emp<sp/>:1;<sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Send<sp/>TX<sp/>FIFO<sp/>empty<sp/>(cleared<sp/>on<sp/>start<sp/>of<sp/>transfer<sp/>operation)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="105"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/>tx_undf<sp/>:1;<sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Send<sp/>TX<sp/>FIFO<sp/>underflow<sp/>(cleared<sp/>on<sp/>start<sp/>of<sp/>transfer<sp/>operation)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="106"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/>l_mute<sp/>:1;<sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>DAC0<sp/>(left<sp/>channel)<sp/>is<sp/>mute<sp/>or<sp/>not,<sp/>1<sp/>means<sp/>mute</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="107"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/>r_mute<sp/>:1;<sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>DAC1<sp/>(right<sp/>channel)<sp/>is<sp/>mute<sp/>or<sp/>not,<sp/>1<sp/>means<sp/>mute</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="108"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/>ech_busy<sp/>:2;<sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>ECHO<sp/>receive<sp/>busy<sp/>flag,<sp/>bit[0]<sp/>for<sp/>left<sp/>channel,<sp/>bit[1]<sp/>for<sp/>right<sp/>channel</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="109"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/>ech_ovf<sp/>:1;<sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>ECHO<sp/>Receiver<sp/>overflow<sp/>(cleared<sp/>on<sp/>start<sp/>of<sp/>ECHO<sp/>Receive<sp/>operation)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="110"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/><ref refid="client_2disk__mem_8h_1aa43c4c21b173ada1b6b7568956f0d650" kindref="member">reserved</ref><sp/>:23;</highlight></codeline>
+<codeline lineno="111" refid="Driver__DAC_8h_1a2bd814d8300d9a749d8dcc4c03cdc1cd" refkind="member"><highlight class="normal">}<sp/><ref refid="Driver__DAC_8h_1a2bd814d8300d9a749d8dcc4c03cdc1cd" kindref="member">CSK_DAC_STATUS_BIT</ref>;</highlight></codeline>
+<codeline lineno="112"><highlight class="normal"></highlight></codeline>
+<codeline lineno="113"><highlight class="normal"></highlight><highlight class="comment">//<sp/>DAC<sp/>status</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="114" refid="unionCSK__DAC__STATUS" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">union<sp/></highlight><highlight class="normal">{</highlight></codeline>
+<codeline lineno="115" refid="unionCSK__DAC__STATUS_1a3e690608c97132125cd9c889a34aebc9" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/><ref refid="unionCSK__DAC__STATUS_1a3e690608c97132125cd9c889a34aebc9" kindref="member">all</ref>;</highlight></codeline>
+<codeline lineno="116" refid="unionCSK__DAC__STATUS_1ad643405425e65caa7186f1fc3061b1f9" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__DAC_8h_1a2bd814d8300d9a749d8dcc4c03cdc1cd" kindref="member">CSK_DAC_STATUS_BIT</ref><sp/><ref refid="unionCSK__DAC__STATUS_1ad643405425e65caa7186f1fc3061b1f9" kindref="member">bit</ref>;</highlight></codeline>
+<codeline lineno="117"><highlight class="normal">}<sp/><ref refid="unionCSK__DAC__STATUS" kindref="compound">CSK_DAC_STATUS</ref>;</highlight></codeline>
+<codeline lineno="118"><highlight class="normal"></highlight></codeline>
+<codeline lineno="120" refid="Driver__DAC_8h_1ab1bcd1c76cb87294f33ecba4fa4f4339" refkind="member"><highlight class="preprocessor">#define<sp/>CSK_DAC_EVENT_SEND_COMPLETE<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x1UL<sp/>&lt;&lt;<sp/>0)<sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="121" refid="Driver__DAC_8h_1ad2bc0615c0e8fa4e0fa1a4140be693ba" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_DAC_EVENT_TX_FIFO_UNDERRUN<sp/><sp/><sp/><sp/><sp/><sp/>(0x1UL<sp/>&lt;&lt;<sp/>1)<sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="122" refid="Driver__DAC_8h_1a0c6ef4961e68d161d5752210a0a2cf77" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_DAC_EVENT_TX_FIFO_EMPTY<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x1UL<sp/>&lt;&lt;<sp/>2)<sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="123" refid="Driver__DAC_8h_1af5dc6d07091c667b818b10621dca658c" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_DAC_EVENT_TX_PING_DONE<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x1UL<sp/>&lt;&lt;<sp/>3)<sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="124" refid="Driver__DAC_8h_1aa6faa1d98eda2e031a46b1a35022759e" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_DAC_EVENT_TX_PONG_DONE<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x1UL<sp/>&lt;&lt;<sp/>4)<sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="125" refid="Driver__DAC_8h_1a14411f51747fa30033cae48e4f63a58b" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_DAC_EVENT_BLOCK_COMPLETE<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(CSK_DAC_EVENT_TX_PING_DONE<sp/>|<sp/>CSK_DAC_EVENT_TX_PONG_DONE)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="126"><highlight class="normal"></highlight></codeline>
+<codeline lineno="127" refid="Driver__DAC_8h_1abab1c45d19dbbc314b1af0ba4ed26fda" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_DAC_EVENT_ECHO_RX_COMPLETE<sp/><sp/><sp/><sp/><sp/><sp/>(0x1UL<sp/>&lt;&lt;<sp/>6)<sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="128" refid="Driver__DAC_8h_1a79c6ba04d5a1a89e720cc3ab25721573" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_DAC_EVENT_ECHO_RX_FIFO_OVERRUN<sp/><sp/>(0x1UL<sp/>&lt;&lt;<sp/>7)<sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="129" refid="Driver__DAC_8h_1a2d90dc1391ff7d4327cda0d275a08959" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_DAC_EVENT_ECHO_RX_PING_DONE<sp/><sp/><sp/><sp/><sp/>(0x1UL<sp/>&lt;&lt;<sp/>8)<sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="130" refid="Driver__DAC_8h_1af379fbff295cf049b904c18d3b0721ab" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_DAC_EVENT_ECHO_RX_PONG_DONE<sp/><sp/><sp/><sp/><sp/>(0x1UL<sp/>&lt;&lt;<sp/>9)<sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="131" refid="Driver__DAC_8h_1a3e38019126eab63908846fbea78ae8a6" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_DAC_EVENT_ECHO_BLOCK_COMPLETE<sp/><sp/><sp/>(CSK_DAC_EVENT_ECHO_RX_PING_DONE<sp/>|<sp/>\</highlight></codeline>
+<codeline lineno="132"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>CSK_DAC_EVENT_ECHO_RX_PONG_DONE)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="133"><highlight class="normal"></highlight></codeline>
+<codeline lineno="134" refid="Driver__DAC_8h_1a78cdbbfe7bc4ef618ad837b98c82de8f" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_DAC_EVENT_OTHER_ERROR<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x1UL<sp/>&lt;&lt;<sp/>10)<sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="135"><highlight class="normal"></highlight></codeline>
+<codeline lineno="136"><highlight class="normal"></highlight><highlight class="comment">//FIXME:<sp/>Add<sp/>following<sp/>events...</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="137"><highlight class="normal"></highlight></codeline>
+<codeline lineno="138"><highlight class="normal"></highlight></codeline>
+<codeline lineno="148" refid="Driver__DAC_8h_1abe6f1d1ea22625bace9e2f9c3a596e37" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/>void</highlight></codeline>
+<codeline lineno="149"><highlight class="normal">(*<ref refid="Driver__DAC_8h_1abe6f1d1ea22625bace9e2f9c3a596e37" kindref="member">CSK_DAC_SignalEvent_t</ref>)(uint32_t<sp/>event_info,<sp/>uint32_t<sp/>usr_param);</highlight></codeline>
+<codeline lineno="150"><highlight class="normal"></highlight></codeline>
+<codeline lineno="151" refid="Driver__DAC_8h_1a5f7652c69c2d78275dffbee1fb9ef249" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_DAC_EVENT_HIGHEST_POS<sp/><sp/><sp/><sp/><sp/><sp/><sp/>13</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="152" refid="Driver__DAC_8h_1a19c6a2a99a5589ebb6891a02bb66250f" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_DAC_EVENT_MASK<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>((0x1UL<sp/>&lt;&lt;<sp/>(CSK_DAC_EVENT_HIGHEST_POS<sp/>+<sp/>1))<sp/>-<sp/>1)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="153" refid="Driver__DAC_8h_1aed4b510107f34d844e1d39f9c3ade7ff" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_DAC_EVENT_CH_POS<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(CSK_DAC_EVENT_HIGHEST_POS<sp/>+<sp/>1)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="154" refid="Driver__DAC_8h_1a30596f1ae60be5970f3385f12fd02730" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_DAC_EVENT_APC_DCH_POS<sp/><sp/><sp/><sp/><sp/><sp/><sp/>(CSK_DAC_EVENT_HIGHEST_POS<sp/>+<sp/>3)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="155" refid="Driver__DAC_8h_1ad833a736d3e2091d8e1dc46fcbc217d9" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_DAC_EVENT_CH_MASK<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x3)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="156" refid="Driver__DAC_8h_1a52af9cedd48e608458bccace1b37ed9e" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_DAC_EVENT_APC_DCH_MASK<sp/><sp/><sp/><sp/><sp/><sp/>(0xFF)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="157"><highlight class="normal"></highlight></codeline>
+<codeline lineno="158"><highlight class="normal"></highlight><highlight class="comment">/*<sp/>NOTE:<sp/>ONLY<sp/>24<sp/>bits<sp/>of<sp/>sample<sp/>is<sp/>supported<sp/>with<sp/>PDM_DMIC,<sp/>ADC<sp/>and<sp/>DAC<sp/>!!<sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="159" refid="Driver__DAC_8h_1afeffefddc523c6564658fd765e9520bf" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_DAC_SAMPLE_BITS<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>24</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="160"><highlight class="normal"></highlight></codeline>
+<codeline lineno="161"><highlight class="normal"></highlight><highlight class="comment">//------------------------------------------------------------------------------------------</highlight></codeline>
+<codeline lineno="167"><highlight class="normal"><ref refid="Driver__Common_8h_1a5bb0cc88f57371dda97b753ecd447a99" kindref="member">CSK_DRIVER_VERSION</ref></highlight></codeline>
+<codeline lineno="168"><highlight class="normal"><ref refid="Driver__DAC_8h_1a1de4477133b54995807ee0312f5d3899" kindref="member">DAC_GetVersion</ref>();</highlight></codeline>
+<codeline lineno="169"><highlight class="normal"></highlight></codeline>
+<codeline lineno="170" refid="Driver__DAC_8h_1a42eb84f6b0622f94e845972cbca67f77" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>DAC_BMP_LEFT<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>CH_BMP_LEFT<sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>(0x1<sp/>&lt;&lt;<sp/>0)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="171" refid="Driver__DAC_8h_1ac3d55aef1e84a6a7333f6f5cd77e865d" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>DAC_BMP_RIGHT<sp/><sp/><sp/><sp/><sp/><sp/><sp/>CH_BMP_RIGHT<sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>(0x1<sp/>&lt;&lt;<sp/>1)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="172" refid="Driver__DAC_8h_1abcfa95aea0c93795fc18e5b9bf04f9dd" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>DAC_BMP_STEREO<sp/><sp/><sp/><sp/><sp/><sp/>CH_BMP_STEREO<sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>(0x3<sp/>&lt;&lt;<sp/>0)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="173"><highlight class="normal"></highlight></codeline>
+<codeline lineno="192"><highlight class="normal"></highlight><highlight class="comment">//#define<sp/>DAC_USE_16BITS<sp/><sp/><sp/><sp/><sp/><sp/>(0x1<sp/>&lt;&lt;<sp/>0)<sp/>//<sp/>bit[0]<sp/>=<sp/>1<sp/>indicates<sp/>16bits<sp/>sample,<sp/>else<sp/>32bits</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="193"><highlight class="normal"></highlight><highlight class="comment">//</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="194"><highlight class="normal"></highlight><highlight class="comment">//int32_t</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="195"><highlight class="normal"></highlight><highlight class="comment">//DAC_Initialize(void<sp/>*dac_grp,<sp/>CSK_DAC_SignalEvent_t<sp/>cb_event,<sp/>uint32_t<sp/>usr_param,</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="196"><highlight class="normal"></highlight><highlight class="comment">//<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>uint8_t<sp/>dev_bmp,<sp/>uint8_t<sp/>echo_bmp,<sp/>uint8_t<sp/>init_flags);</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="197"><highlight class="normal"></highlight></codeline>
+<codeline lineno="198"><highlight class="normal"></highlight><highlight class="comment">//<sp/>bit<sp/>flag<sp/>of<sp/>the<sp/>parameter<sp/>&apos;dev_bmp_flag&apos;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="199" refid="Driver__DAC_8h_1a88a5d7e2dc5fef40b3654af9e9ebe888" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>DAC_BMP_FLAG_OUT_LEFT<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x1<sp/>&lt;&lt;<sp/>0)<sp/></highlight><highlight class="comment">//<sp/>bit[0]<sp/>for<sp/>DAC<sp/>Left<sp/>Channel<sp/>(ONLY<sp/>DAC0<sp/>on<sp/>ARCS!)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="200" refid="Driver__DAC_8h_1aad985779a12506e16a67ca81e1bc9b49" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>DAC_BMP_FLAG_OUT_RIGHT<sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x1<sp/>&lt;&lt;<sp/>1)<sp/></highlight><highlight class="comment">//<sp/>bit[1]<sp/>for<sp/>DAC<sp/>Channel<sp/>(NO<sp/>DAC1)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="201" refid="Driver__DAC_8h_1a24b95c708ef8de344e9f508e4f3cea8d" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>DAC_BMP_FLAG_OUT_STEREO<sp/><sp/><sp/><sp/><sp/><sp/>(0x3<sp/>&lt;&lt;<sp/>0)<sp/></highlight><highlight class="comment">//<sp/>bit[1:0]<sp/>for<sp/>DAC<sp/>Left<sp/>Channel<sp/>(DAC0)<sp/>&amp;<sp/>Right<sp/>Channel<sp/>(DAC1)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="202"><highlight class="normal"></highlight></codeline>
+<codeline lineno="203"><highlight class="normal"></highlight><highlight class="comment">//<sp/>ECHO<sp/>channels<sp/>are<sp/>handled<sp/>in<sp/>the<sp/>ADC_PDM<sp/>driver<sp/>or<sp/>DAC<sp/>driver?</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="204" refid="Driver__DAC_8h_1a202d7650fe6c738fc35a7b2edf760919" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>DAC_BMP_FLAG_ECHO_LEFT<sp/><sp/><sp/><sp/><sp/><sp/>(0x1<sp/>&lt;&lt;<sp/>2)<sp/></highlight><highlight class="comment">//<sp/>bit[2]<sp/>for<sp/>ECHO<sp/>Left<sp/>Channel</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="205" refid="Driver__DAC_8h_1a0e138d79ac8b1c7a2bad6bb2d2cb6037" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>DAC_BMP_FLAG_ECHO_RIGHT<sp/><sp/><sp/><sp/><sp/>(0x1<sp/>&lt;&lt;<sp/>3)<sp/></highlight><highlight class="comment">//<sp/>bit[3]<sp/>for<sp/>ECHO<sp/>Right<sp/>Channel</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="206" refid="Driver__DAC_8h_1ac2bb6a8695abfbd37babaea3d9c50b36" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>DAC_BMP_FLAG_ECHO_STEREO<sp/><sp/><sp/><sp/>(0x3<sp/>&lt;&lt;<sp/>2)<sp/></highlight><highlight class="comment">//<sp/>bit[3:2]<sp/>for<sp/>ECHO<sp/>Left<sp/>&amp;<sp/>Right<sp/>Channels</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="207"><highlight class="normal"></highlight></codeline>
+<codeline lineno="208" refid="Driver__DAC_8h_1a1ce6dbc2f8919528587301973756a48e" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>DAC_BMP_FLAG_USE_16BITS<sp/><sp/><sp/><sp/><sp/>(0x1<sp/>&lt;&lt;<sp/>4)<sp/></highlight><highlight class="comment">//<sp/>bit[4]<sp/>=<sp/>1<sp/>indicates<sp/>16bits<sp/>sample,<sp/>else<sp/>32bits</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="209"><highlight class="normal"></highlight></codeline>
+<codeline lineno="210" refid="Driver__DAC_8h_1a64af3397335d3960447c588bccaaf164" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>DAC_BMP_FLAG_OUT_POS<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>0<sp/></highlight><highlight class="comment">//<sp/>bit[1:0]<sp/>for<sp/>DAC</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="211" refid="Driver__DAC_8h_1a4e485e80679a456f05aa515ac3b40917" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>DAC_BMP_FLAG_ECHO_POS<sp/><sp/><sp/><sp/><sp/><sp/><sp/>2<sp/></highlight><highlight class="comment">//<sp/>bit[3:2]<sp/>for<sp/>ECHO</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="212"><highlight class="normal"></highlight></codeline>
+<codeline lineno="213"><highlight class="normal"></highlight><highlight class="comment">//<sp/>DMA<sp/>channels<sp/>specified<sp/>by<sp/>user,<sp/>set<sp/>to<sp/>0xFF<sp/>if<sp/>ignored<sp/>or<sp/>NOT<sp/>used.</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="214" refid="structDAC__DMA__CHS" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal">{</highlight></codeline>
+<codeline lineno="215" refid="structDAC__DMA__CHS_1a160b0297314d38b0469fb5b8a8350986" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/><ref refid="structDAC__DMA__CHS_1a160b0297314d38b0469fb5b8a8350986" kindref="member">dma_ch_out_left</ref><sp/>:<sp/>8;<sp/></highlight><highlight class="comment">//<sp/>DMA<sp/>channel<sp/>no.<sp/>for<sp/>DAC<sp/>OUT<sp/>Left<sp/>channel</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="216"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//uint32_t<sp/>dma_ch_in_right<sp/>:<sp/>8;<sp/>//<sp/>DMA<sp/>channel<sp/>no.<sp/>for<sp/>DAC<sp/>OUT<sp/>Right<sp/>channel</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="217" refid="structDAC__DMA__CHS_1aa7638f5864d802472bffaec34358e5f0" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/><ref refid="structDAC__DMA__CHS_1aa7638f5864d802472bffaec34358e5f0" kindref="member">rsvd0</ref><sp/>:<sp/>8;</highlight></codeline>
+<codeline lineno="218" refid="structDAC__DMA__CHS_1a89a7806c96f2dae6fc7c02b76f5b7961" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/><ref refid="structDAC__DMA__CHS_1a89a7806c96f2dae6fc7c02b76f5b7961" kindref="member">dma_ch_echo_left</ref><sp/>:<sp/>8;<sp/></highlight><highlight class="comment">//<sp/>DMA<sp/>channel<sp/>no.<sp/>for<sp/>ECHO<sp/>Left<sp/>channel<sp/>//TODO/FIXME:</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="219"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//uint32_t<sp/>dma_ch_echo_right<sp/>:<sp/>8;<sp/>//<sp/>DMA<sp/>channel<sp/>no.<sp/>for<sp/>ECHO<sp/>Right<sp/>channel</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="220" refid="structDAC__DMA__CHS_1a7e02f0a72a7368198443aa40665111ec" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/><ref refid="structDAC__DMA__CHS_1a7e02f0a72a7368198443aa40665111ec" kindref="member">rsvd1</ref><sp/>:<sp/>8;</highlight></codeline>
+<codeline lineno="221"><highlight class="normal">}<sp/><ref refid="structDAC__DMA__CHS" kindref="compound">DAC_DMA_CHS</ref>;</highlight></codeline>
+<codeline lineno="222"><highlight class="normal"></highlight></codeline>
+<codeline lineno="223"><highlight class="normal">int32_t</highlight></codeline>
+<codeline lineno="224"><highlight class="normal"><ref refid="Driver__DAC_8h_1a6e0c5095058724b21c0668f4ce1a7b4e" kindref="member">DAC_Initialize</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*dac_grp,<sp/><ref refid="Driver__DAC_8h_1abe6f1d1ea22625bace9e2f9c3a596e37" kindref="member">CSK_DAC_SignalEvent_t</ref><sp/>cb_event,<sp/>uint32_t<sp/>usr_param,</highlight></codeline>
+<codeline lineno="225"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>uint8_t<sp/>dev_bmp_flag,<sp/><ref refid="structDAC__DMA__CHS" kindref="compound">DAC_DMA_CHS</ref><sp/>*dma_chs_p);</highlight></codeline>
+<codeline lineno="226"><highlight class="normal"></highlight></codeline>
+<codeline lineno="233"><highlight class="normal">int32_t</highlight></codeline>
+<codeline lineno="234"><highlight class="normal"><ref refid="Driver__DAC_8h_1a73ed5d94abe684dc9416f4725f07040d" kindref="member">DAC_Uninitialize</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*dac_grp);</highlight></codeline>
+<codeline lineno="235"><highlight class="normal"></highlight></codeline>
+<codeline lineno="243"><highlight class="normal">int32_t</highlight></codeline>
+<codeline lineno="244"><highlight class="normal"><ref refid="Driver__DAC_8h_1a226fd21d358047ec5c3ffc5a6ec6ab31" kindref="member">DAC_PowerControl</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*dac_grp,<sp/><ref refid="Driver__Common_8h_1acbec325fbdaf2e9c14bb4ddcef23d224" kindref="member">CSK_POWER_STATE</ref><sp/>state);</highlight></codeline>
+<codeline lineno="245"><highlight class="normal"></highlight></codeline>
+<codeline lineno="259"><highlight class="normal"></highlight><highlight class="comment">//<sp/>bit[0]=1<sp/>indicates<sp/>Start<sp/>sending<sp/>immediately,<sp/>or<sp/>else</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="260"><highlight class="normal"></highlight><highlight class="comment">//<sp/><sp/>it<sp/>will<sp/>NOT<sp/>transfer<sp/>data<sp/>until<sp/>DAC_Enable<sp/>is<sp/>called</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="261" refid="Driver__DAC_8h_1a7fafb3394e3172916a2bead4b82d0c51" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>DAC_TX_FLAG_START_NOW<sp/><sp/><sp/>(0x1<sp/>&lt;&lt;<sp/>0)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="262"><highlight class="normal"></highlight></codeline>
+<codeline lineno="263"><highlight class="normal"></highlight><highlight class="comment">//<sp/>bit[1]=1<sp/>indicates<sp/>don&apos;t<sp/>sync<sp/>cache<sp/>internally<sp/>for<sp/>SEND</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="264" refid="Driver__DAC_8h_1acbdfe82d4403d99d7729fc58d2da4bfd" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>DAC_TX_FLAG_NSYNCA<sp/><sp/><sp/><sp/><sp/><sp/>(0x1<sp/>&lt;&lt;<sp/>1)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="265"><highlight class="normal"></highlight></codeline>
+<codeline lineno="266"><highlight class="normal">int32_t</highlight></codeline>
+<codeline lineno="267"><highlight class="normal"><ref refid="Driver__DAC_8h_1a07d904591db6390da5536473f419ec41" kindref="member">DAC_Send</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*dac_grp,<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>uint32_t<sp/>*data,<sp/>uint32_t<sp/>num,</highlight></codeline>
+<codeline lineno="268"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>uint8_t<sp/>dev_bmp,<sp/>uint8_t<sp/>tx_flag);</highlight></codeline>
+<codeline lineno="269"><highlight class="normal"></highlight></codeline>
+<codeline lineno="270"><highlight class="normal"></highlight><highlight class="comment">//<sp/>bit[7]=1<sp/>indicates<sp/>parameters<sp/>are<sp/>fully<sp/>checked</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="271"><highlight class="normal"></highlight><highlight class="comment">//#define<sp/>DAC_TX_FLAG_QUICK_CHECK<sp/><sp/>(0x1<sp/>&lt;&lt;<sp/>7)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="272"><highlight class="normal"></highlight></codeline>
+<codeline lineno="273"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Send<sp/>data<sp/>via<sp/>DAC<sp/>interface<sp/>in<sp/>the<sp/>Ping/Pong<sp/>mode</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="274"><highlight class="normal"></highlight><highlight class="comment">//<sp/>[IN<sp/>&amp;<sp/>OUT]<sp/>blk_cnt_p<sp/><sp/><sp/>Number<sp/>of<sp/>PIPO_OUT_BLOCK<sp/>in<sp/>the<sp/>array<sp/>(*blk_cnt_p<sp/>&lt;=<sp/>2<sp/>on<sp/>ARCS)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="275"><highlight class="normal">int32_t</highlight></codeline>
+<codeline lineno="276"><highlight class="normal"><ref refid="Driver__DAC_8h_1a63c7d48f4a11c8043b324df09726ef20" kindref="member">DAC_Send_PiPo</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*dac_grp,<sp/><ref refid="structPIPO__OUT__BLOCK" kindref="compound">PIPO_OUT_BLOCK</ref><sp/>*blks,<sp/>uint8_t<sp/>*blk_cnt_p,</highlight></codeline>
+<codeline lineno="277"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>uint8_t<sp/>dev_bmp,<sp/>uint8_t<sp/>tx_flag);</highlight></codeline>
+<codeline lineno="278"><highlight class="normal"></highlight></codeline>
+<codeline lineno="279"><highlight class="normal"></highlight></codeline>
+<codeline lineno="280"><highlight class="normal"></highlight><highlight class="comment">//[OUT]<sp/><sp/>blks<sp/><sp/>Pointer<sp/>to<sp/>array<sp/>of<sp/>PIPO_OUT_BLOCK<sp/>to<sp/>hold<sp/>transferred<sp/>block<sp/>descriptors</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="281"><highlight class="normal"></highlight><highlight class="comment">//[IN]<sp/><sp/><sp/>blk_cnt<sp/><sp/>Number<sp/>of<sp/>PIPO_OUT_BLOCK<sp/>in<sp/>the<sp/>array</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="282"><highlight class="normal"></highlight><highlight class="comment">//<sp/>return<sp/>count<sp/>of<sp/>transferred<sp/>block<sp/>if<sp/>&gt;=<sp/>0,<sp/>else<sp/>return<sp/>the<sp/>error<sp/>value.</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="283"><highlight class="normal">int32_t</highlight></codeline>
+<codeline lineno="284"><highlight class="normal"><ref refid="Driver__DAC_8h_1a6ddea57477dc90b3b47f948997e26f92" kindref="member">DAC_PiPo_Xferred_Blocks</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*dac_grp,<sp/><ref refid="structPIPO__OUT__BLOCK" kindref="compound">PIPO_OUT_BLOCK</ref><sp/>*blks,<sp/>uint8_t<sp/>blk_cnt,<sp/>uint8_t<sp/>dev_bmp);</highlight></codeline>
+<codeline lineno="285"><highlight class="normal"></highlight></codeline>
+<codeline lineno="286"><highlight class="normal"></highlight></codeline>
+<codeline lineno="299"><highlight class="normal"></highlight><highlight class="comment">//int32_t</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="300"><highlight class="normal"></highlight><highlight class="comment">//DAC_Send_LLP(void<sp/>*dac_grp,<sp/>AUDIO_BUFFER_USER<sp/>*bufs,<sp/>uint32_t<sp/>buf_cnt,</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="301"><highlight class="normal"></highlight><highlight class="comment">//<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>uint8_t<sp/>dev_bmp,<sp/>uint8_t<sp/>tx_flag);</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="302"><highlight class="normal"></highlight></codeline>
+<codeline lineno="314"><highlight class="normal">int32_t</highlight></codeline>
+<codeline lineno="315"><highlight class="normal"><ref refid="Driver__DAC_8h_1ac448aaded636c4a5b89775229ffcc55e" kindref="member">DAC_Echo_Receive</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*dac_grp,<sp/>uint32_t<sp/>*data,<sp/>uint32_t<sp/>num,<sp/>uint8_t<sp/>echo_bmp);</highlight></codeline>
+<codeline lineno="316"><highlight class="normal"></highlight></codeline>
+<codeline lineno="317"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Receive<sp/>echo<sp/>data<sp/>in<sp/>the<sp/>Ping/Pong<sp/>mode</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="318"><highlight class="normal"></highlight><highlight class="comment">//<sp/>[IN<sp/>&amp;<sp/>OUT]<sp/>blk_cnt_p<sp/><sp/><sp/>Number<sp/>of<sp/>PIPO_IN_BLOCK<sp/>in<sp/>the<sp/>array<sp/>(*blk_cnt_p<sp/>&lt;=<sp/>2<sp/>on<sp/>ARCS)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="319"><highlight class="normal">int32_t</highlight></codeline>
+<codeline lineno="320"><highlight class="normal"><ref refid="Driver__DAC_8h_1a064070cfddcf7ce39ce2b44fc35895a6" kindref="member">DAC_Echo_Receive_PiPo</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*dac_grp,<sp/><ref refid="structPIPO__IN__BLOCK" kindref="compound">PIPO_IN_BLOCK</ref><sp/>*blks,<sp/>uint8_t<sp/>*blk_cnt_p,<sp/>uint8_t<sp/>echo_bmp);</highlight></codeline>
+<codeline lineno="321"><highlight class="normal"></highlight></codeline>
+<codeline lineno="322"><highlight class="normal"></highlight></codeline>
+<codeline lineno="323"><highlight class="normal"></highlight><highlight class="comment">//[OUT]<sp/><sp/>blks<sp/><sp/>Pointer<sp/>to<sp/>array<sp/>of<sp/>PIPO_IN_BLOCK<sp/>to<sp/>hold<sp/>transferred<sp/>block<sp/>descriptors</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="324"><highlight class="normal"></highlight><highlight class="comment">//[IN]<sp/><sp/><sp/>blk_cnt<sp/><sp/>Number<sp/>of<sp/>PIPO_IN_BLOCK<sp/>in<sp/>the<sp/>array</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="325"><highlight class="normal"></highlight><highlight class="comment">//<sp/>return<sp/>count<sp/>of<sp/>transferred<sp/>block<sp/>if<sp/>&gt;=<sp/>0,<sp/>else<sp/>return<sp/>the<sp/>error<sp/>value.</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="326"><highlight class="normal">int32_t</highlight></codeline>
+<codeline lineno="327"><highlight class="normal"><ref refid="Driver__DAC_8h_1ae32ca3fa63c19e528372c8bdd8652fcb" kindref="member">DAC_Echo_PiPo_Xferred_Blocks</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*dac_grp,<sp/><ref refid="structPIPO__IN__BLOCK" kindref="compound">PIPO_IN_BLOCK</ref><sp/>*blks,<sp/>uint8_t<sp/>blk_cnt,<sp/>uint8_t<sp/>echo_bmp);</highlight></codeline>
+<codeline lineno="328"><highlight class="normal"></highlight></codeline>
+<codeline lineno="340"><highlight class="normal"></highlight><highlight class="comment">//int32_t</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="341"><highlight class="normal"></highlight><highlight class="comment">//DAC_Echo_Receive_LLP(void<sp/>*dac_grp,<sp/>AUDIO_BUFFER_USER<sp/>*bufs,<sp/>uint32_t<sp/>buf_cnt,<sp/>uint8_t<sp/>echo_bmp);</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="342"><highlight class="normal"></highlight></codeline>
+<codeline lineno="356"><highlight class="normal">int32_t</highlight></codeline>
+<codeline lineno="357"><highlight class="normal"><ref refid="Driver__DAC_8h_1a39fcee300d2713eccc91c48080bb2e3b" kindref="member">DAC_Enable</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*dac_grp,<sp/>uint8_t<sp/>dev_bmp,<sp/>uint8_t<sp/>echo_bmp);</highlight></codeline>
+<codeline lineno="358"><highlight class="normal"></highlight></codeline>
+<codeline lineno="371"><highlight class="normal">int32_t</highlight></codeline>
+<codeline lineno="372"><highlight class="normal"><ref refid="Driver__DAC_8h_1a6667b52d93c0b1c503d9efb22f134a9a" kindref="member">DAC_Disable</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*dac_grp,<sp/>uint8_t<sp/>dev_bmp,<sp/>uint8_t<sp/>echo_bmp);</highlight></codeline>
+<codeline lineno="373"><highlight class="normal"></highlight></codeline>
+<codeline lineno="386"><highlight class="normal">int32_t</highlight></codeline>
+<codeline lineno="387"><highlight class="normal"><ref refid="Driver__DAC_8h_1abff9d9e56d8f1da7e2f9df891b069c68" kindref="member">DAC_Abort</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*dac_grp,<sp/>uint8_t<sp/>dev_bmp,<sp/>uint8_t<sp/>echo_bmp);</highlight></codeline>
+<codeline lineno="388"><highlight class="normal"></highlight></codeline>
+<codeline lineno="398"><highlight class="normal">int32_t</highlight></codeline>
+<codeline lineno="399"><highlight class="normal"><ref refid="Driver__DAC_8h_1aad70df22163199250c9c883a9b1b696c" kindref="member">DAC_GetTxCount</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*dac_grp,<sp/>uint8_t<sp/>dev_bmp);</highlight></codeline>
+<codeline lineno="400"><highlight class="normal"></highlight></codeline>
+<codeline lineno="411"><highlight class="normal">int32_t</highlight></codeline>
+<codeline lineno="412"><highlight class="normal"><ref refid="Driver__DAC_8h_1a8476223cbf03d0fbb799928c599940d9" kindref="member">DAC_GetEchoCount</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*dac_grp,<sp/>uint8_t<sp/>echo_bmp);</highlight></codeline>
+<codeline lineno="413"><highlight class="normal"></highlight></codeline>
+<codeline lineno="422"><highlight class="normal">int32_t</highlight></codeline>
+<codeline lineno="423"><highlight class="normal"><ref refid="Driver__DAC_8h_1a64018cd756a1e3aedca0d576f2ed7afc" kindref="member">DAC_Control</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*dac_grp,<sp/>uint32_t<sp/>control,<sp/>uint32_t<sp/>arg);</highlight></codeline>
+<codeline lineno="424"><highlight class="normal"></highlight></codeline>
+<codeline lineno="439" refid="Driver__DAC_8h_1abe96d6b39967634ae8719f0af6b85e76" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>DAC_VOL_FLAG_A_LEFT<sp/><sp/><sp/><sp/><sp/>0x1UL<sp/></highlight><highlight class="comment">//<sp/>Analog<sp/>(Line<sp/>out)<sp/>Gain<sp/>of<sp/>Left<sp/>Channel<sp/>(DAC0,<sp/>@<sp/>a_gain[15:0])</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="440" refid="Driver__DAC_8h_1a63c61bd609ef60b1e7e22511ff5073b8" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>DAC_VOL_FLAG_A_RIGHT<sp/><sp/><sp/><sp/>0x2UL<sp/></highlight><highlight class="comment">//<sp/>Analog<sp/>(Line<sp/>out)<sp/>Gain<sp/>of<sp/>Right<sp/>Channel<sp/>(DAC1,<sp/>@<sp/>a_gain[31:16])</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="441" refid="Driver__DAC_8h_1ad8372bc8de176b0bf3f6e24822b6448b" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>DAC_VOL_FLAG_D_LEFT<sp/><sp/><sp/><sp/><sp/>0x4UL<sp/></highlight><highlight class="comment">//<sp/>Digital<sp/>Gain<sp/>of<sp/>Left<sp/>Channel<sp/>(DAC0,<sp/>@<sp/>d_gain[15:0])</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="442" refid="Driver__DAC_8h_1a391d9552929361802756324cb8b1e559" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>DAC_VOL_FLAG_D_RIGHT<sp/><sp/><sp/><sp/>0x8UL<sp/></highlight><highlight class="comment">//<sp/>Digital<sp/>Gain<sp/>of<sp/>Right<sp/>Channel<sp/>(DAC1,<sp/>@<sp/>d_gain[31:16])</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="443"><highlight class="normal"></highlight></codeline>
+<codeline lineno="444"><highlight class="normal"></highlight><highlight class="comment">//<sp/>analog<sp/>gain:<sp/>dB<sp/>=&gt;<sp/>register<sp/>value</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="445" refid="Driver__DAC_8h_1a2d813f6e445c754210d7148d99f3054d" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>DAC_GAIN_A_MAX_DB<sp/><sp/><sp/><sp/><sp/><sp/><sp/>6</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="446" refid="Driver__DAC_8h_1a47d7cdaeb99ec3f486eddd2ba18737b7" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>DAC_GAIN_A_MIN_DB<sp/><sp/><sp/><sp/><sp/><sp/><sp/>-24</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="447" refid="Driver__DAC_8h_1aeb1e7094e4526887dc60269974982798" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>DAC_GAIN_A_DEF_DB<sp/><sp/><sp/><sp/><sp/><sp/><sp/>-6</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="448" refid="Driver__DAC_8h_1a9b031babb931db3c99247228f6d8f723" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>DAC_GAIN_A_DB_STEP<sp/><sp/><sp/><sp/><sp/><sp/>2</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="449"><highlight class="normal"></highlight></codeline>
+<codeline lineno="450" refid="Driver__DAC_8h_1a8eab60c2db282adc2e41fd990e8eda1a" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>DAC_GAIN_A_MAX_VAL<sp/><sp/><sp/><sp/><sp/><sp/>0xF</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="451" refid="Driver__DAC_8h_1afbd72de35bdecd6c84ec639e3c00fbdb" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>DAC_GAIN_A_MIN_VAL<sp/><sp/><sp/><sp/><sp/><sp/>0x0</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="452" refid="Driver__DAC_8h_1a33a499408e77aa61b0f60ebafbb3248a" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>DAC_GAIN_A_DEF_VAL<sp/><sp/><sp/><sp/><sp/><sp/>0x9</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="453" refid="Driver__DAC_8h_1a8af6340524cf0be87901aef116f694ef" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>DAC_GAIN_A_VAL(dB)<sp/><sp/><sp/><sp/><sp/><sp/>((DAC_GAIN_A_MIN_VAL<sp/>+<sp/>\</highlight></codeline>
+<codeline lineno="454"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(dB<sp/>-<sp/>DAC_GAIN_A_MIN_DB<sp/>+<sp/>DAC_GAIN_A_DB_STEP<sp/>-<sp/>1)<sp/>/<sp/>DAC_GAIN_A_DB_STEP)<sp/>&amp;<sp/>0xF)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="455"><highlight class="normal"></highlight></codeline>
+<codeline lineno="456"><highlight class="normal"></highlight><highlight class="comment">//<sp/>digital<sp/>gain:<sp/>dB<sp/>=&gt;<sp/>register<sp/>value</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="457" refid="Driver__DAC_8h_1a7e8461b56e11ad21e2061e2c1415fda8" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>DAC_GAIN_D_MAX_DB<sp/><sp/><sp/><sp/><sp/><sp/><sp/>30</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="458" refid="Driver__DAC_8h_1ad24ba29d7fda7f4b99fb76087ef15bc1" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>DAC_GAIN_D_MIN_DB<sp/><sp/><sp/><sp/><sp/><sp/><sp/>-113</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="459" refid="Driver__DAC_8h_1ae4b55bef1f61327ad8b3709007aa5e62" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>DAC_GAIN_D_DEF_DB<sp/><sp/><sp/><sp/><sp/><sp/><sp/>0</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="460" refid="Driver__DAC_8h_1a8ec4bcd951b67253bf41de775ef1acdc" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>DAC_GAIN_D_DB_STEP<sp/><sp/><sp/><sp/><sp/><sp/>1</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="461"><highlight class="normal"></highlight></codeline>
+<codeline lineno="462" refid="Driver__DAC_8h_1aaab01b9d35ff4aae103d8100f25b49a9" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>DAC_GAIN_D_MAX_VAL<sp/><sp/><sp/><sp/><sp/><sp/>0xFF</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="463" refid="Driver__DAC_8h_1a68be581355c7879fa6b77914430985b5" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>DAC_GAIN_D_MIN_VAL<sp/><sp/><sp/><sp/><sp/><sp/>0x70</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="464" refid="Driver__DAC_8h_1a3cabbfc944c4e76e2dae7a5f733a8ae4" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>DAC_GAIN_D_DEF_VAL<sp/><sp/><sp/><sp/><sp/><sp/>0xE1</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="465" refid="Driver__DAC_8h_1a70be77cd162f4e745db4828d9402a17e" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>DAC_GAIN_D_VAL(dB)<sp/><sp/><sp/><sp/><sp/><sp/>((DAC_GAIN_D_MIN_VAL<sp/>+<sp/>\</highlight></codeline>
+<codeline lineno="466"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(dB<sp/>-<sp/>DAC_GAIN_D_MIN_DB<sp/>+<sp/>DAC_GAIN_D_DB_STEP<sp/>-<sp/>1)<sp/>/<sp/>DAC_GAIN_D_DB_STEP)<sp/>&amp;<sp/>0xFF)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="467"><highlight class="normal"></highlight></codeline>
+<codeline lineno="468"><highlight class="normal"></highlight><highlight class="comment">//NOTE:<sp/>ONLY<sp/>1<sp/>DAC<sp/>(Left<sp/>channel)<sp/>on<sp/>ARCS!</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="469"><highlight class="normal">int32_t</highlight></codeline>
+<codeline lineno="470"><highlight class="normal"><ref refid="Driver__DAC_8h_1a1b195a2c77178d40c392bdc2b1e342ec" kindref="member">DAC_SetVolume</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*dac_grp,<sp/>uint32_t<sp/><ref refid="lite__dac_8c_1a8a8cb3b5d05f2db5d88ef26c7e4a67b5" kindref="member">a_gain</ref>,<sp/>uint32_t<sp/><ref refid="lite__dac_8c_1a54ad5188e8ed8d41d55550de12e7a97a" kindref="member">d_gain</ref>,<sp/>uint32_t<sp/>vol_flag);</highlight></codeline>
+<codeline lineno="471"><highlight class="normal"></highlight></codeline>
+<codeline lineno="483"><highlight class="normal"></highlight><highlight class="comment">//NOTE:<sp/>ONLY<sp/>1<sp/>DAC<sp/>(Left<sp/>channel)<sp/>on<sp/>ARCS!</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="484"><highlight class="normal">int32_t</highlight></codeline>
+<codeline lineno="485"><highlight class="normal"><ref refid="Driver__DAC_8h_1ae43f8d9ef857dc5544498676a6df1e15" kindref="member">DAC_SetMute</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*dac_grp,<sp/>uint8_t<sp/>mute_val,<sp/>uint8_t<sp/>dev_bmp);</highlight></codeline>
+<codeline lineno="486"><highlight class="normal"></highlight></codeline>
+<codeline lineno="494"><highlight class="normal">int32_t</highlight></codeline>
+<codeline lineno="495"><highlight class="normal"><ref refid="Driver__DAC_8h_1ac533e03a093f4994961c8c9e010cfb64" kindref="member">DAC_GetStatus</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*dac_grp,<sp/><ref refid="unionCSK__DAC__STATUS" kindref="compound">CSK_DAC_STATUS</ref><sp/>*status);</highlight></codeline>
+<codeline lineno="496"><highlight class="normal"></highlight></codeline>
+<codeline lineno="497"><highlight class="normal"></highlight><highlight class="comment">//<sp/>EQ<sp/>API</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="498"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Set<sp/>a<sp/>series<sp/>of<sp/>EQ<sp/>coefficient(s)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="499"><highlight class="normal">int32_t<sp/><ref refid="Driver__DAC_8h_1a0b48fe0f359d2db6cae7328298aa217f" kindref="member">DAC_EQ_Set_Coef_Array</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*dac_grp,<sp/>uint32_t<sp/>*eqcoefs,<sp/>uint32_t<sp/>num);</highlight></codeline>
+<codeline lineno="500"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Set<sp/>some<sp/>EQ<sp/>coefficient<sp/>of<sp/>specified<sp/>index</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="501"><highlight class="normal">int32_t<sp/><ref refid="Driver__DAC_8h_1ac060ec77542a5773ed5626a415326fbf" kindref="member">DAC_EQ_Set_Coef</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*dac_grp,<sp/>uint32_t<sp/>index,<sp/>uint32_t<sp/>eqcoef);</highlight></codeline>
+<codeline lineno="502"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Enable<sp/>EQ<sp/>functions</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="503"><highlight class="normal">int32_t<sp/><ref refid="Driver__DAC_8h_1a5734395e5a2f6e65963b8f755770f5ea" kindref="member">DAC_EQ_Enable</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*dac_grp,<sp/>uint32_t<sp/>stages);</highlight></codeline>
+<codeline lineno="504"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Disable<sp/>EQ<sp/>functions</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="505"><highlight class="normal">int32_t<sp/><ref refid="Driver__DAC_8h_1ac62b6af95fb988f3dc41f0f5f4f84ac5" kindref="member">DAC_EQ_Disble</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*dac_grp);</highlight></codeline>
+<codeline lineno="506"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Clear<sp/>EQ<sp/>coefficients</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="507"><highlight class="normal">int32_t<sp/><ref refid="Driver__DAC_8h_1a1da5779e096cac16b414c2e4132b41c7" kindref="member">DAC_EQ_Clear</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*dac_grp,<sp/>uint8_t<sp/>wait_done);</highlight></codeline>
+<codeline lineno="508"><highlight class="normal"></highlight></codeline>
+<codeline lineno="509"><highlight class="normal"></highlight><highlight class="comment">//------------------------------------------------------------------------------------------</highlight></codeline>
+<codeline lineno="515"><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/><ref refid="Driver__DAC_8h_1ac278b383e5db46e0c6a0419518d5d2ac" kindref="member">DAC01</ref>();</highlight></codeline>
+<codeline lineno="516"><highlight class="normal"></highlight></codeline>
+<codeline lineno="517"><highlight class="normal"></highlight></codeline>
+<codeline lineno="518"><highlight class="normal"></highlight><highlight class="preprocessor">#endif<sp/></highlight><highlight class="comment">/*<sp/>__DRIVER_DAC_H<sp/>*/</highlight><highlight class="preprocessor"></highlight></codeline>
+    </programlisting>
+    <location file="arcs-base/hal/chip/arcs/include/Driver_DAC.h"/>
+  </compounddef>
+</doxygen>

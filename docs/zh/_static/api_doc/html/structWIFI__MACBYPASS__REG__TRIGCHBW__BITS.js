@@ -1,0 +1,6 @@
+var structWIFI__MACBYPASS__REG__TRIGCHBW__BITS =
+[
+    [ "RESV_3_30", "structWIFI__MACBYPASS__REG__TRIGCHBW__BITS.html#afb18415a119a59bc55663bd170a8adf8", null ],
+    [ "TRIG_CHBW", "structWIFI__MACBYPASS__REG__TRIGCHBW__BITS.html#a23ebbb1880f19cc921423a7ce433d89a", null ],
+    [ "TRIG_CHBW_EN", "structWIFI__MACBYPASS__REG__TRIGCHBW__BITS.html#acf568439f0a5a348c4071eb6925157b9", null ]
+];

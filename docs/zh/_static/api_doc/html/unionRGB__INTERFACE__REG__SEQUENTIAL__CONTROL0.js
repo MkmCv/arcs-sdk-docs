@@ -1,0 +1,5 @@
+var unionRGB__INTERFACE__REG__SEQUENTIAL__CONTROL0 =
+[
+    [ "all", "unionRGB__INTERFACE__REG__SEQUENTIAL__CONTROL0.html#a80af2341d0cf1da72f4110fca6d1878b", null ],
+    [ "bit", "unionRGB__INTERFACE__REG__SEQUENTIAL__CONTROL0.html#a24deff88a4247b57d0d2923458d74526", null ]
+];

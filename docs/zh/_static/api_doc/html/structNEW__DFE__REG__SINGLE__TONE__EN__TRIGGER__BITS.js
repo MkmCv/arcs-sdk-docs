@@ -1,0 +1,5 @@
+var structNEW__DFE__REG__SINGLE__TONE__EN__TRIGGER__BITS =
+[
+    [ "REG_SIGTONE_EN_TRIGGER", "structNEW__DFE__REG__SINGLE__TONE__EN__TRIGGER__BITS.html#af5ea7b0ba7e8d3f24b1b26e6ec1c75d7", null ],
+    [ "RESV_1_31", "structNEW__DFE__REG__SINGLE__TONE__EN__TRIGGER__BITS.html#a401ea4c7f853588a3503dc5d7706d850", null ]
+];

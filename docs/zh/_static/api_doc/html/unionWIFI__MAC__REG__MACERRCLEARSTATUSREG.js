@@ -1,0 +1,5 @@
+var unionWIFI__MAC__REG__MACERRCLEARSTATUSREG =
+[
+    [ "all", "unionWIFI__MAC__REG__MACERRCLEARSTATUSREG.html#ae7097e2911431a291d2db7b133f5e7aa", null ],
+    [ "bit", "unionWIFI__MAC__REG__MACERRCLEARSTATUSREG.html#a7d4d04343ba143e077a0d431eb230e05", null ]
+];

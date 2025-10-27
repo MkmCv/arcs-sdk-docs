@@ -1,0 +1,187 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="Driver__TRNG_8h" kind="file" language="C++">
+    <compoundname>Driver_TRNG.h</compoundname>
+    <includes refid="Driver__Common_8h" local="yes">Driver_Common.h</includes>
+    <includedby refid="trng_8c" local="yes">arcs-base/hal/chip/arcs/driver/trng/trng.c</includedby>
+    <incdepgraph>
+      <node id="2">
+        <label>Driver_Common.h</label>
+        <link refid="Driver__Common_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+      </node>
+      <node id="1">
+        <label>arcs-base/hal/chip/arcs/include/Driver_TRNG.h</label>
+        <link refid="Driver__TRNG_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+      <node id="5">
+        <label>stdbool.h</label>
+      </node>
+      <node id="3">
+        <label>stddef.h</label>
+      </node>
+      <node id="4">
+        <label>stdint.h</label>
+      </node>
+    </incdepgraph>
+    <invincdepgraph>
+      <node id="2">
+        <label>arcs-base/hal/chip/arcs/driver/trng/trng.c</label>
+        <link refid="trng_8c"/>
+      </node>
+      <node id="1">
+        <label>arcs-base/hal/chip/arcs/include/Driver_TRNG.h</label>
+        <link refid="Driver__TRNG_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+    </invincdepgraph>
+    <sectiondef kind="define">
+      <member refid="group__TRNG__Exported__Constants_1ga3effca31035d4d6b1953a574cb92b3cf" kind="define"><name>CSK_TRNG_API_VERSION</name></member>
+      <member refid="group__TRNG__Exported__Constants_1ga2c468ab89047ad05b85e5479555d9dd2" kind="define"><name>CSK_TRNG_DRV_VERSION</name></member>
+      <member refid="group__TRNG__Exported__Constants_1ga070d2ce7b6bb7e5c05602aa8c308d0c4" kind="define"><name>NULL</name></member>
+      <member refid="group__TRNG__Exported__Constants_1gaacaee01e20557baabba28bdb4397dc99" kind="define"><name>CSK_TRNG_COLDTIME_CONTROL_Pos</name></member>
+      <member refid="group__TRNG__Exported__Constants_1ga9b85c5555dd9a4fbe1fabb2e604efe4d" kind="define"><name>CSK_TRNG_COLDTIME_CONTROL_Msk</name></member>
+      <member refid="group__TRNG__Exported__Constants_1ga955b7e0a839a479d2f87bf7ac1ec9fb0" kind="define"><name>CSK_TRNG_COLDTIME_2_22</name></member>
+      <member refid="group__TRNG__Exported__Constants_1ga658484851ed8b8ae1d827d5b6cb93625" kind="define"><name>CSK_TRNG_COLDTIME_2_23</name></member>
+      <member refid="group__TRNG__Exported__Constants_1ga99db18b0bc78dcc7b351632901a40902" kind="define"><name>CSK_TRNG_COLDTIME_2_24</name></member>
+      <member refid="group__TRNG__Exported__Constants_1ga952fb91a1ef1e7ff55d062b1125e1e23" kind="define"><name>CSK_TRNG_COLDTIME_2_25</name></member>
+      <member refid="group__TRNG__Exported__Constants_1ga2841783d8cd1ebe2ecdb4c88b9887603" kind="define"><name>CSK_TRNG_HOTTIME_CONTROL_Pos</name></member>
+      <member refid="group__TRNG__Exported__Constants_1ga5fd5e34dc707c1fbc335c949942571ef" kind="define"><name>CSK_TRNG_HOTTIME_CONTROL_Msk</name></member>
+      <member refid="group__TRNG__Exported__Constants_1ga9d7b7a9160c306ea92616c45f488307e" kind="define"><name>CSK_TRNG_HOTTIME_2_16</name></member>
+      <member refid="group__TRNG__Exported__Constants_1gad1bce8675de88a87f1257325f8dbb4a3" kind="define"><name>CSK_TRNG_HOTTIME_2_17</name></member>
+      <member refid="group__TRNG__Exported__Constants_1gad2a33b97b8b5be29eef390705e67ecf4" kind="define"><name>CSK_TRNG_HOTTIME_2_18</name></member>
+      <member refid="group__TRNG__Exported__Constants_1gafa4b3b5e7aa792c9067ad3353eaae702" kind="define"><name>CSK_TRNG_HOTTIME_2_19</name></member>
+      <member refid="group__TRNG__Exported__Constants_1gae35c075636c6e1f0e780f9cd2c68872b" kind="define"><name>CSK_TRNG_DELAYTIME_CONTROL_Pos</name></member>
+      <member refid="group__TRNG__Exported__Constants_1ga126f65e1ca83e3683a0f36fbbaadbcf1" kind="define"><name>CSK_TRNG_DELAYTIME_CONTROL_Msk</name></member>
+      <member refid="group__TRNG__Exported__Constants_1gaec733460b6be29932c3a82777b14be75" kind="define"><name>CSK_TRNG_DELAYTIME_2_09</name></member>
+      <member refid="group__TRNG__Exported__Constants_1ga87d86b16cf943e83c64deb1f5f0eedb0" kind="define"><name>CSK_TRNG_DELAYTIME_2_10</name></member>
+      <member refid="group__TRNG__Exported__Constants_1gab5b740e1848b1b5d0c4484313074ffe6" kind="define"><name>CSK_TRNG_DELAYTIME_2_11</name></member>
+      <member refid="group__TRNG__Exported__Constants_1gaa0b638569b66a6c4b1201bd85b2cdc72" kind="define"><name>CSK_TRNG_DELAYTIME_2_12</name></member>
+      <member refid="group__TRNG__Exported__Constants_1gac55938ee824f1d0a688ddf25009bc675" kind="define"><name>CSK_TRNG_DELAYTIME_2_13</name></member>
+      <member refid="group__TRNG__Exported__Constants_1ga6782dd4818ff6e6b86f8e67de65d98c2" kind="define"><name>CSK_TRNG_DELAYTIME_2_14</name></member>
+      <member refid="group__TRNG__Exported__Constants_1ga27130e3dc4cf0d436db7f44a95204570" kind="define"><name>CSK_TRNG_DELAYTIME_2_15</name></member>
+      <member refid="group__TRNG__Exported__Constants_1ga9bef2b1b27301b3eafbee68997942759" kind="define"><name>CSK_TRNG_DELAYTIME_2_16</name></member>
+    </sectiondef>
+    <sectiondef kind="typedef">
+      <member refid="group__TRNG__Exported__Types_1gadd000ab5dc1c49e3f772db0efa825724" kind="typedef"><name>CSK_TRNG_SignalEvent_t</name></member>
+    </sectiondef>
+    <sectiondef kind="func">
+      <member refid="group__TRNG__Exported__Functions__Group1_1gabefbd1acba0a1a8f8b60077dd8381d1f" kind="function"><name>TRNG</name></member>
+      <member refid="group__TRNG__Exported__Functions__Group1_1ga0148096aa7541df1c376a8832200eff3" kind="function"><name>HAL_TRNG_Initialize</name></member>
+      <member refid="group__TRNG__Exported__Functions__Group1_1ga3ed404fa90c1660dc48ab2dc0b04afad" kind="function"><name>HAL_TRNG_Uninitialize</name></member>
+      <member refid="group__TRNG__Exported__Functions__Group1_1gabcb2dfc5002688db681d3944571fef34" kind="function"><name>HAL_TRNG_PowerControl</name></member>
+      <member refid="group__TRNG__Exported__Functions__Group1_1gacf3b8c746c87f53b08cae7838f0f1809" kind="function"><name>HAL_TRNG_Control</name></member>
+      <member refid="group__TRNG__Exported__Functions__Group2_1ga9176caa1e32acd18fe784468341dad9c" kind="function"><name>HAL_TRNG_GetVersion</name></member>
+      <member refid="group__TRNG__Exported__Functions__Group2_1ga9c3906271b9683affff3838e58061931" kind="function"><name>HAL_TRNG_InterruptEnable</name></member>
+      <member refid="group__TRNG__Exported__Functions__Group2_1gadb66fe1fc2387f4b5e48d44b457c2250" kind="function"><name>HAL_TRNG_InterruptDisable</name></member>
+      <member refid="group__TRNG__Exported__Functions__Group2_1gab7895f30b91c98dd91d0b9da1efa4717" kind="function"><name>HAL_TRNG_Enable</name></member>
+      <member refid="group__TRNG__Exported__Functions__Group2_1ga2564642a68d1912cc548d57432848c6f" kind="function"><name>HAL_TRNG_Disable</name></member>
+      <member refid="group__TRNG__Exported__Functions__Group2_1ga7d964531fdf78d61de2152da248e1fe7" kind="function"><name>HAL_TRNG_GetData</name></member>
+      <member refid="group__TRNG__Exported__Functions__Group2_1gad06e9415642954c16aecd6dd1d1ca3a4" kind="function"><name>HAL_TRNG_GetDataReady</name></member>
+      <member refid="group__TRNG__Exported__Functions__Group2_1gaac53068e79abde9e4c0e4680b0e08a2f" kind="function"><name>HAL_TRNG_RegisterCallback</name></member>
+    </sectiondef>
+    <briefdescription>
+<para>Header file of TRNG HAL module. </para>
+    </briefdescription>
+    <detaileddescription>
+<para><simplesect kind="author"><para>ListenAI Application Team </para>
+</simplesect>
+<simplesect kind="attention"><para></para>
+</simplesect>
+<heading level="2"><center><copy/> Copyright (c) 2021 ListenAI. All rights reserved.</center></heading>
+</para>
+<para>This software component is licensed by ListenAI under BSD 3-Clause license, the &quot;License&quot;; You may not use this file except in compliance with the License. You may obtain a copy of the License at: opensource.org/licenses/BSD-3-Clause </para>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="normal"></highlight></codeline>
+<codeline lineno="21"><highlight class="normal"></highlight><highlight class="comment">/*<sp/>Define<sp/>to<sp/>prevent<sp/>recursive<sp/>inclusion<sp/>-------------------------------------*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="22"><highlight class="normal"></highlight><highlight class="preprocessor">#ifndef<sp/>__CSK_DRIVER_TRNG_H</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="23"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>__CSK_DRIVER_TRNG_H</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="24"><highlight class="normal"></highlight></codeline>
+<codeline lineno="25"><highlight class="normal"></highlight></codeline>
+<codeline lineno="26"><highlight class="normal"></highlight><highlight class="preprocessor">#ifdef<sp/>__cplusplus</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="27"><highlight class="normal"><sp/></highlight><highlight class="keyword">extern</highlight><highlight class="normal"><sp/></highlight><highlight class="stringliteral">&quot;C&quot;</highlight><highlight class="normal"><sp/>{</highlight></codeline>
+<codeline lineno="28"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="29"><highlight class="normal"></highlight></codeline>
+<codeline lineno="30"><highlight class="normal"></highlight></codeline>
+<codeline lineno="31"><highlight class="normal"></highlight><highlight class="comment">/*<sp/>Includes<sp/>------------------------------------------------------------------*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="32"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="Driver__Common_8h" kindref="compound">Driver_Common.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="33"><highlight class="normal"></highlight></codeline>
+<codeline lineno="34"><highlight class="normal"></highlight></codeline>
+<codeline lineno="44"><highlight class="normal"></highlight><highlight class="comment">/*<sp/>Exported<sp/>types<sp/>------------------------------------------------------------*/</highlight></codeline>
+<codeline lineno="52" refid="group__TRNG__Exported__Types_1gadd000ab5dc1c49e3f772db0efa825724" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/>void<sp/>(*<ref refid="group__TRNG__Exported__Types_1gadd000ab5dc1c49e3f772db0efa825724" kindref="member">CSK_TRNG_SignalEvent_t</ref>)<sp/>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/>workspace);</highlight></codeline>
+<codeline lineno="53"><highlight class="normal"></highlight></codeline>
+<codeline lineno="58"><highlight class="normal"></highlight><highlight class="comment">/*<sp/>Exported<sp/>constants<sp/>--------------------------------------------------------*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="59"><highlight class="normal"></highlight></codeline>
+<codeline lineno="63" refid="group__TRNG__Exported__Constants_1ga3effca31035d4d6b1953a574cb92b3cf" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_TRNG_API_VERSION<sp/>CSK_DRIVER_VERSION_MAJOR_MINOR(1,0)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="64" refid="group__TRNG__Exported__Constants_1ga2c468ab89047ad05b85e5479555d9dd2" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_TRNG_DRV_VERSION<sp/>CSK_DRIVER_VERSION_MAJOR_MINOR(1,1)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="65"><highlight class="normal"></highlight></codeline>
+<codeline lineno="66"><highlight class="normal"></highlight><highlight class="preprocessor">#ifndef<sp/>NULL</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="67" refid="group__TRNG__Exported__Constants_1ga070d2ce7b6bb7e5c05602aa8c308d0c4" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>NULL<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(void<sp/>*)0</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="68"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="69"><highlight class="normal"></highlight></codeline>
+<codeline lineno="70"><highlight class="normal"></highlight><highlight class="comment">/*---------------------Control<sp/>mode<sp/>for<sp/>application---------------------------------*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="71"><highlight class="normal"></highlight><highlight class="comment">/*-----<sp/>TRNG<sp/>cold<sp/>warm<sp/>up<sp/>time<sp/>in<sp/>apb<sp/>clock<sp/>:<sp/>0/1/2/3<sp/>represents<sp/>2^22/2^23/2^24/2^25<sp/>-----*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="72" refid="group__TRNG__Exported__Constants_1gaacaee01e20557baabba28bdb4397dc99" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_TRNG_COLDTIME_CONTROL_Pos<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>0</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="73" refid="group__TRNG__Exported__Constants_1ga9b85c5555dd9a4fbe1fabb2e604efe4d" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_TRNG_COLDTIME_CONTROL_Msk<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x03UL<sp/>&lt;&lt;<sp/>CSK_TRNG_COLDTIME_CONTROL_Pos)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="74" refid="group__TRNG__Exported__Constants_1ga955b7e0a839a479d2f87bf7ac1ec9fb0" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_TRNG_COLDTIME_2_22<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x00UL<sp/>&lt;&lt;<sp/>CSK_TRNG_COLDTIME_CONTROL_Pos)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="75" refid="group__TRNG__Exported__Constants_1ga658484851ed8b8ae1d827d5b6cb93625" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_TRNG_COLDTIME_2_23<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x01UL<sp/>&lt;&lt;<sp/>CSK_TRNG_COLDTIME_CONTROL_Pos)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="76" refid="group__TRNG__Exported__Constants_1ga99db18b0bc78dcc7b351632901a40902" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_TRNG_COLDTIME_2_24<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x02UL<sp/>&lt;&lt;<sp/>CSK_TRNG_COLDTIME_CONTROL_Pos)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="77" refid="group__TRNG__Exported__Constants_1ga952fb91a1ef1e7ff55d062b1125e1e23" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_TRNG_COLDTIME_2_25<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x03UL<sp/>&lt;&lt;<sp/>CSK_TRNG_COLDTIME_CONTROL_Pos)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="78"><highlight class="normal"></highlight></codeline>
+<codeline lineno="79"><highlight class="normal"></highlight><highlight class="comment">/*-----<sp/>TRNG<sp/>hot<sp/>warm<sp/>up<sp/>time<sp/>in<sp/>apb<sp/>clock<sp/>:<sp/>0/1/2/3<sp/>represents<sp/>2^16/2^17/2^18/2^19<sp/>-----*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="80" refid="group__TRNG__Exported__Constants_1ga2841783d8cd1ebe2ecdb4c88b9887603" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_TRNG_HOTTIME_CONTROL_Pos<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>2</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="81" refid="group__TRNG__Exported__Constants_1ga5fd5e34dc707c1fbc335c949942571ef" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_TRNG_HOTTIME_CONTROL_Msk<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x03UL<sp/>&lt;&lt;<sp/>CSK_TRNG_HOTTIME_CONTROL_Pos)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="82" refid="group__TRNG__Exported__Constants_1ga9d7b7a9160c306ea92616c45f488307e" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_TRNG_HOTTIME_2_16<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x00UL<sp/>&lt;&lt;<sp/>CSK_TRNG_HOTTIME_CONTROL_Pos)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="83" refid="group__TRNG__Exported__Constants_1gad1bce8675de88a87f1257325f8dbb4a3" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_TRNG_HOTTIME_2_17<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x01UL<sp/>&lt;&lt;<sp/>CSK_TRNG_HOTTIME_CONTROL_Pos)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="84" refid="group__TRNG__Exported__Constants_1gad2a33b97b8b5be29eef390705e67ecf4" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_TRNG_HOTTIME_2_18<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x02UL<sp/>&lt;&lt;<sp/>CSK_TRNG_HOTTIME_CONTROL_Pos)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="85" refid="group__TRNG__Exported__Constants_1gafa4b3b5e7aa792c9067ad3353eaae702" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_TRNG_HOTTIME_2_19<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x03UL<sp/>&lt;&lt;<sp/>CSK_TRNG_HOTTIME_CONTROL_Pos)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="86"><highlight class="normal"></highlight></codeline>
+<codeline lineno="87"><highlight class="normal"></highlight><highlight class="comment">/*-----<sp/>TRNG<sp/>delay<sp/>time<sp/>in<sp/>apb<sp/>clock<sp/>:<sp/>0/1/2/3/4/5/6/7<sp/>represents<sp/>2^9/2^10/2^11/2^12/2^13/2^14/2^15/2^16<sp/>-----*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="88" refid="group__TRNG__Exported__Constants_1gae35c075636c6e1f0e780f9cd2c68872b" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_TRNG_DELAYTIME_CONTROL_Pos<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>4</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="89" refid="group__TRNG__Exported__Constants_1ga126f65e1ca83e3683a0f36fbbaadbcf1" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_TRNG_DELAYTIME_CONTROL_Msk<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x07UL<sp/>&lt;&lt;<sp/>CSK_TRNG_DELAYTIME_CONTROL_Pos)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="90" refid="group__TRNG__Exported__Constants_1gaec733460b6be29932c3a82777b14be75" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_TRNG_DELAYTIME_2_09<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x00UL<sp/>&lt;&lt;<sp/>CSK_TRNG_DELAYTIME_CONTROL_Pos)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="91" refid="group__TRNG__Exported__Constants_1ga87d86b16cf943e83c64deb1f5f0eedb0" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_TRNG_DELAYTIME_2_10<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x01UL<sp/>&lt;&lt;<sp/>CSK_TRNG_DELAYTIME_CONTROL_Pos)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="92" refid="group__TRNG__Exported__Constants_1gab5b740e1848b1b5d0c4484313074ffe6" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_TRNG_DELAYTIME_2_11<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x02UL<sp/>&lt;&lt;<sp/>CSK_TRNG_DELAYTIME_CONTROL_Pos)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="93" refid="group__TRNG__Exported__Constants_1gaa0b638569b66a6c4b1201bd85b2cdc72" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_TRNG_DELAYTIME_2_12<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x03UL<sp/>&lt;&lt;<sp/>CSK_TRNG_DELAYTIME_CONTROL_Pos)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="94" refid="group__TRNG__Exported__Constants_1gac55938ee824f1d0a688ddf25009bc675" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_TRNG_DELAYTIME_2_13<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x04UL<sp/>&lt;&lt;<sp/>CSK_TRNG_DELAYTIME_CONTROL_Pos)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="95" refid="group__TRNG__Exported__Constants_1ga6782dd4818ff6e6b86f8e67de65d98c2" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_TRNG_DELAYTIME_2_14<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x05UL<sp/>&lt;&lt;<sp/>CSK_TRNG_DELAYTIME_CONTROL_Pos)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="96" refid="group__TRNG__Exported__Constants_1ga27130e3dc4cf0d436db7f44a95204570" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_TRNG_DELAYTIME_2_15<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x06UL<sp/>&lt;&lt;<sp/>CSK_TRNG_DELAYTIME_CONTROL_Pos)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="97" refid="group__TRNG__Exported__Constants_1ga9bef2b1b27301b3eafbee68997942759" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_TRNG_DELAYTIME_2_16<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x07UL<sp/>&lt;&lt;<sp/>CSK_TRNG_DELAYTIME_CONTROL_Pos)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="98"><highlight class="normal"></highlight></codeline>
+<codeline lineno="99"><highlight class="normal"></highlight></codeline>
+<codeline lineno="100"><highlight class="normal"></highlight><highlight class="comment">/*-----<sp/>TRNG<sp/>interrupt<sp/>mode<sp/>:<sp/>-----*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="101"><highlight class="normal"></highlight></codeline>
+<codeline lineno="106"><highlight class="normal"></highlight><highlight class="comment">/*<sp/>Exported<sp/>macro<sp/>------------------------------------------------------------*/</highlight></codeline>
+<codeline lineno="116"><highlight class="normal"></highlight><highlight class="comment">/*<sp/>Exported<sp/>functions<sp/>--------------------------------------------------------*/</highlight></codeline>
+<codeline lineno="124"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/><ref refid="group__TRNG__Exported__Functions__Group1_1gabefbd1acba0a1a8f8b60077dd8381d1f" kindref="member">TRNG</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="125"><highlight class="normal">int32_t<sp/><ref refid="group__TRNG__Exported__Functions__Group1_1ga0148096aa7541df1c376a8832200eff3" kindref="member">HAL_TRNG_Initialize</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*res);</highlight></codeline>
+<codeline lineno="126"><highlight class="normal">int32_t<sp/><ref refid="group__TRNG__Exported__Functions__Group1_1ga3ed404fa90c1660dc48ab2dc0b04afad" kindref="member">HAL_TRNG_Uninitialize</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*res);</highlight></codeline>
+<codeline lineno="127"><highlight class="normal">int32_t<sp/><ref refid="group__TRNG__Exported__Functions__Group1_1gabcb2dfc5002688db681d3944571fef34" kindref="member">HAL_TRNG_PowerControl</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*res,<sp/><ref refid="Driver__Common_8h_1acbec325fbdaf2e9c14bb4ddcef23d224" kindref="member">CSK_POWER_STATE</ref><sp/>state);</highlight></codeline>
+<codeline lineno="128"><highlight class="normal">int32_t<sp/><ref refid="group__TRNG__Exported__Functions__Group1_1gacf3b8c746c87f53b08cae7838f0f1809" kindref="member">HAL_TRNG_Control</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/>res,<sp/>uint32_t<sp/>control);</highlight></codeline>
+<codeline lineno="137"><highlight class="normal"><ref refid="Driver__Common_8h_1a5bb0cc88f57371dda97b753ecd447a99" kindref="member">CSK_DRIVER_VERSION</ref><sp/><ref refid="group__TRNG__Exported__Functions__Group2_1ga9176caa1e32acd18fe784468341dad9c" kindref="member">HAL_TRNG_GetVersion</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="138"><highlight class="normal">int32_t<sp/><ref refid="group__TRNG__Exported__Functions__Group2_1ga9c3906271b9683affff3838e58061931" kindref="member">HAL_TRNG_InterruptEnable</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/>res);</highlight></codeline>
+<codeline lineno="139"><highlight class="normal">int32_t<sp/><ref refid="group__TRNG__Exported__Functions__Group2_1gadb66fe1fc2387f4b5e48d44b457c2250" kindref="member">HAL_TRNG_InterruptDisable</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/>res);</highlight></codeline>
+<codeline lineno="140"><highlight class="normal">int32_t<sp/><ref refid="group__TRNG__Exported__Functions__Group2_1gab7895f30b91c98dd91d0b9da1efa4717" kindref="member">HAL_TRNG_Enable</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/>res);</highlight></codeline>
+<codeline lineno="141"><highlight class="normal">int32_t<sp/><ref refid="group__TRNG__Exported__Functions__Group2_1ga2564642a68d1912cc548d57432848c6f" kindref="member">HAL_TRNG_Disable</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/>res);</highlight></codeline>
+<codeline lineno="142"><highlight class="normal">int32_t<sp/><ref refid="group__TRNG__Exported__Functions__Group2_1ga7d964531fdf78d61de2152da248e1fe7" kindref="member">HAL_TRNG_GetData</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/>res);</highlight></codeline>
+<codeline lineno="143"><highlight class="normal">int32_t<sp/><ref refid="group__TRNG__Exported__Functions__Group2_1gad06e9415642954c16aecd6dd1d1ca3a4" kindref="member">HAL_TRNG_GetDataReady</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/>res);</highlight></codeline>
+<codeline lineno="144"><highlight class="normal">int32_t<sp/><ref refid="group__TRNG__Exported__Functions__Group2_1gaac53068e79abde9e4c0e4680b0e08a2f" kindref="member">HAL_TRNG_RegisterCallback</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*res,<sp/><ref refid="group__TRNG__Exported__Types_1gadd000ab5dc1c49e3f772db0efa825724" kindref="member">CSK_TRNG_SignalEvent_t</ref><sp/>cb_event);</highlight></codeline>
+<codeline lineno="145"><highlight class="normal"></highlight></codeline>
+<codeline lineno="163"><highlight class="normal"></highlight><highlight class="preprocessor">#ifdef<sp/>__cplusplus</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="164"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="165"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="166"><highlight class="normal"></highlight></codeline>
+<codeline lineno="167"><highlight class="normal"></highlight><highlight class="preprocessor">#endif<sp/></highlight><highlight class="comment">/*<sp/>__CSK_DRIVER_TRNG_H<sp/>*/</highlight><highlight class="preprocessor"></highlight></codeline>
+    </programlisting>
+    <location file="arcs-base/hal/chip/arcs/include/Driver_TRNG.h"/>
+  </compounddef>
+</doxygen>

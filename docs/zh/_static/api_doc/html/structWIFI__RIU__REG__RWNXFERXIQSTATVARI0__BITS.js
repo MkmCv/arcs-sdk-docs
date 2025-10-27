@@ -1,0 +1,5 @@
+var structWIFI__RIU__REG__RWNXFERXIQSTATVARI0__BITS =
+[
+    [ "RESV_22_31", "structWIFI__RIU__REG__RWNXFERXIQSTATVARI0__BITS.html#ab32e9da037cce68fb3640e6addcdf0fd", null ],
+    [ "RXIQVARI0", "structWIFI__RIU__REG__RWNXFERXIQSTATVARI0__BITS.html#a95d2d572d912489bf3225add47d1bc4c", null ]
+];

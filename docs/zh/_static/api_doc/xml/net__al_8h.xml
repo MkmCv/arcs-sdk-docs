@@ -1,0 +1,285 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="net__al_8h" kind="file" language="C++">
+    <compoundname>net_al.h</compoundname>
+    <includes refid="net__def_8h" local="yes">net_def.h</includes>
+    <includes refid="ls__wifi__type_8h" local="yes">ls_wifi_type.h</includes>
+    <incdepgraph>
+      <node id="1">
+        <label>arcs-base/hal/chip/arcs/include/net/net_al.h</label>
+        <link refid="net__al_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>net_def.h</label>
+        <link refid="net__def_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="6">
+        <label>ls_err.h</label>
+        <link refid="wifi_2ls__err_8h"/>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+      </node>
+      <node id="4">
+        <label>ls_wifi_type.h</label>
+        <link refid="ls__wifi__type_8h"/>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+      </node>
+      <node id="3">
+        <label>lwip/tcpip.h</label>
+      </node>
+      <node id="5">
+        <label>stdbool.h</label>
+      </node>
+      <node id="8">
+        <label>stddef.h</label>
+      </node>
+      <node id="7">
+        <label>stdint.h</label>
+      </node>
+    </incdepgraph>
+    <innerclass refid="structnetif__handle" prot="public">netif_handle</innerclass>
+    <innerclass refid="structnet__if__call__fun__t" prot="public">net_if_call_fun_t</innerclass>
+    <innerclass refid="structnet__tx__buf__head" prot="public">net_tx_buf_head</innerclass>
+    <innerclass refid="structnet__tx__buf__tag" prot="public">net_tx_buf_tag</innerclass>
+    <innerclass refid="structnet__short__tx__buf__tag" prot="public">net_short_tx_buf_tag</innerclass>
+    <innerclass refid="structnet__simsoc__tx__buf__tag" prot="public">net_simsoc_tx_buf_tag</innerclass>
+    <sectiondef kind="define">
+      <member refid="group__FHOST__NET__AL_1ga636a28faf9462cc01fdb1ec11ad0475a" kind="define"><name>NET_AL_TX_HEADROOM</name></member>
+      <member refid="group__FHOST__NET__AL_1ga24b88ea94277a70fe4b24b3f47f9eb25" kind="define"><name>NET_TX_BUF_DESC_LEN</name></member>
+      <member refid="group__FHOST__NET__AL_1ga66cf5b4c7f570a831103aaa26455331a" kind="define"><name>NET_TX_BUF_UNIT_SIZE</name></member>
+      <member refid="group__FHOST__NET__AL_1ga5c5c5df0f594937065ea13a471cac035" kind="define"><name>NET_TX_BUF_CNT</name></member>
+      <member refid="group__FHOST__NET__AL_1ga77d3ce1a9015bf450c99a27f86ef5a56" kind="define"><name>NET_SHORT_TX_BUF_UNIT_SIZE</name></member>
+      <member refid="group__FHOST__NET__AL_1gae0d27b5d72fe90d919d2e749c15caba2" kind="define"><name>NET_SHORT_TX_BUF_CNT</name></member>
+      <member refid="group__FHOST__NET__AL_1ga981266d0d5982e317b4970503b148649" kind="define"><name>NET_SIMSOC_TX_BUF_UNIT_SIZE</name></member>
+      <member refid="group__FHOST__NET__AL_1ga5b666745d257864507a8087d134c0acc" kind="define"><name>NET_SIMSOC_TX_BUF_CNT</name></member>
+      <member refid="group__FHOST__NET__AL_1gaa773ef5258e6ff55357aa02fde3e1bc9" kind="define"><name>TX_BUF_COPY_RETRY_TIMES</name></member>
+      <member refid="group__FHOST__NET__AL_1ga1e74881673a16d0562d9beb29887b03c" kind="define"><name>TX_BUF_COPY_RETRY_DELAY_MS</name></member>
+    </sectiondef>
+    <sectiondef kind="typedef">
+      <member refid="group__FHOST__NET__AL_1ga09a156cc89944191260fed6bf8f02683" kind="typedef"><name>netif_handle_t</name></member>
+      <member refid="group__FHOST__NET__AL_1ga1174bb05fd2196d24c6b461a4c4f7a73" kind="typedef"><name>net_buf_free_fn</name></member>
+      <member refid="group__FHOST__NET__AL_1gae01949823a19ebc58241b37aff9b64e7" kind="typedef"><name>cb_fhost_tx</name></member>
+      <member refid="group__FHOST__NET__AL_1ga4e29e727494bb458841bedd1d8f3d394" kind="typedef"><name>net_if_call_fun</name></member>
+    </sectiondef>
+    <sectiondef kind="func">
+      <member refid="group__FHOST__NET__AL_1gaca2433489aa40c652ea4f6ffb3493ffb" kind="function"><name>net_ip_chksum</name></member>
+      <member refid="group__FHOST__NET__AL_1gaeaabafb7da3e099d0125f74ee1df58bf" kind="function"><name>net_if_add</name></member>
+      <member refid="group__FHOST__NET__AL_1gaa70eb912b3f701d4ed6ce876f9902cc3" kind="function"><name>net_if_get_mac_addr</name></member>
+      <member refid="group__FHOST__NET__AL_1ga40d6ada9be31916345191c9081845050" kind="function"><name>net_if_find_from_name</name></member>
+      <member refid="group__FHOST__NET__AL_1gab58d48328547fc59e50526f44dad773e" kind="function"><name>net_if_get_name</name></member>
+      <member refid="group__FHOST__NET__AL_1gaf5f7a93c0d13e2e5727bfe58763ecbd7" kind="function"><name>net_if_up</name></member>
+      <member refid="group__FHOST__NET__AL_1ga5599e8b209719b824b7ceaf9d28df6f1" kind="function"><name>net_if_down</name></member>
+      <member refid="group__FHOST__NET__AL_1gae158b5a62000097a420e1d991dc86504" kind="function"><name>net_if_input</name></member>
+      <member refid="group__FHOST__NET__AL_1ga663804c47921cb7c0a6e67e3e9a3b2c4" kind="function"><name>net_if_vif_info</name></member>
+      <member refid="group__FHOST__NET__AL_1ga60540e0c51a57e7479fd6ac446482e3a" kind="function"><name>net_buf_tx_alloc</name></member>
+      <member refid="group__FHOST__NET__AL_1ga8a5171a39edb11f8aa052c592a02b99d" kind="function"><name>net_buf_tx_alloc_ref</name></member>
+      <member refid="group__FHOST__NET__AL_1gaff93b2546fa9c9f623f3ba7c7892f794" kind="function"><name>net_buf_tx_info</name></member>
+      <member refid="group__FHOST__NET__AL_1gac4354da30eef95ab74bd27a9360f077b" kind="function"><name>net_buf_tx_free</name></member>
+      <member refid="group__FHOST__NET__AL_1gaea9d396872da4d427b1c3359b4e89a9a" kind="function"><name>net_init</name></member>
+      <member refid="group__FHOST__NET__AL_1ga47c68040d679b42468aec735ef837d12" kind="function"><name>net_l2_send</name></member>
+      <member refid="group__FHOST__NET__AL_1ga5b062e092424181db266bddf82638bf0" kind="function"><name>net_l2_socket_create</name></member>
+      <member refid="group__FHOST__NET__AL_1gae821f843d1eb6e4a9701204473b0d235" kind="function"><name>net_l2_socket_delete</name></member>
+      <member refid="group__FHOST__NET__AL_1ga7ad2b45d2ab0441b3a5bccec73c271c2" kind="function"><name>net_if_set_default</name></member>
+      <member refid="group__FHOST__NET__AL_1ga968a598e6ee6144f30b5f3a21e150363" kind="function"><name>net_if_set_ip</name></member>
+      <member refid="group__FHOST__NET__AL_1ga61fe7bbf8f1c36c8f5d457abc770766b" kind="function"><name>net_if_get_ip</name></member>
+      <member refid="group__FHOST__NET__AL_1ga0fba9de76d49a30a636f6a9c42272dcd" kind="function"><name>net_dhcp_start</name></member>
+      <member refid="group__FHOST__NET__AL_1gafbbbad3d0aad2580862e526b435339de" kind="function"><name>net_dhcp_stop</name></member>
+      <member refid="group__FHOST__NET__AL_1gaada1f10aeb0829b87ba30e7e2e8a7f29" kind="function"><name>net_dhcp_release</name></member>
+      <member refid="group__FHOST__NET__AL_1ga06ebd0ff9dde3f26a6620744df666eff" kind="function"><name>net_dhcp_address_obtained</name></member>
+      <member refid="group__FHOST__NET__AL_1ga842dc742c633e97e3d71a14f374e8e43" kind="function"><name>net_set_dns</name></member>
+      <member refid="group__FHOST__NET__AL_1ga54abaa2364bfb6f34440865d80f6ffdc" kind="function"><name>net_get_dns</name></member>
+      <member refid="group__FHOST__NET__AL_1ga2c3425c1eea65233958ea2591b4610b8" kind="function"><name>net_buf_tx_cat</name></member>
+      <member refid="group__FHOST__NET__AL_1gae6fb998b0290434d038a47731e059940" kind="function"><name>net_ipc_rx_cfm</name></member>
+      <member refid="group__FHOST__NET__AL_1ga718257032b77325d501b5f2763301851" kind="function"><name>net_ipc_send</name></member>
+      <member refid="group__FHOST__NET__AL_1ga201c2f23e7992374f43645ee29b6fc9f" kind="function"><name>net_ipc_send_cfm</name></member>
+      <member refid="group__FHOST__NET__AL_1gabbccf532052d6cca2ad1c3707b141abf" kind="function"><name>netif_alloc</name></member>
+      <member refid="group__FHOST__NET__AL_1ga49326292ebdc7f3e50aa38b56ae0ced8" kind="function"><name>net_if_get</name></member>
+      <member refid="group__FHOST__NET__AL_1ga3877e50ff0dc5c5c8ccb332e5386782d" kind="function"><name>net_if_to_idx</name></member>
+      <member refid="group__FHOST__NET__AL_1ga715e015c184f101026423074ca4f8989" kind="function"><name>net_ip_task_avail</name></member>
+      <member refid="group__FHOST__NET__AL_1gaa8327ce110b5675e8b2bdd2c34e43637" kind="function"><name>net_tx_cfm</name></member>
+      <member refid="group__FHOST__NET__AL_1ga7040c9d230310928b2d5302beb731a8d" kind="function"><name>net_dhcps_start</name></member>
+      <member refid="group__FHOST__NET__AL_1gaba5a67ed97c9f2d9c8e894f051248372" kind="function"><name>net_dhcps_stop</name></member>
+      <member refid="group__FHOST__NET__AL_1gafe3964f55389b2a3d20a07e00e6ae08d" kind="function"><name>net_wifi_init_done</name></member>
+      <member refid="group__FHOST__NET__AL_1ga5112f011159538f42140be0515f40116" kind="function"><name>lwip_pbuf_alloc</name></member>
+      <member refid="group__FHOST__NET__AL_1ga04bec68998aa512dea25c35b84f73238" kind="function"><name>lwip_pbuf_free</name></member>
+      <member refid="group__FHOST__NET__AL_1gad8c6e2bc2a11ca2adab554a8c1c72720" kind="function"><name>net_tx_release_mac_buf</name></member>
+      <member refid="group__FHOST__NET__AL_1ga74d394a4193f9a1cba4a8f112888dd66" kind="function"><name>net_tx_alloc_mac_buf</name></member>
+      <member refid="group__FHOST__NET__AL_1gaa037e4d7539065355ff1d74f16c25993" kind="function"><name>net_is_tx_buf_copy</name></member>
+      <member refid="group__FHOST__NET__AL_1gacd4c3920c5e0369182706be19db1025b" kind="function"><name>net_get_monitor_name</name></member>
+    </sectiondef>
+    <briefdescription>
+<para>Declaration of the networking stack abstraction layer. The functions declared here shall be implemented in the networking stack and call the corresponding functions. </para>
+    </briefdescription>
+    <detaileddescription>
+<para>Copyright (C) ListenAI 2024-2025 </para>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="normal"></highlight></codeline>
+<codeline lineno="15"><highlight class="normal"></highlight><highlight class="preprocessor">#ifndef<sp/>NET_AL_H_</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="16"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>NET_AL_H_</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="17"><highlight class="normal"></highlight></codeline>
+<codeline lineno="80"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="net__def_8h" kindref="compound">net_def.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="81"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="ls__wifi__type_8h" kindref="compound">ls_wifi_type.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="82"><highlight class="normal"></highlight></codeline>
+<codeline lineno="84"><highlight class="preprocessor">#ifdef<sp/>TX_BUF_COPY</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="85"><highlight class="normal"></highlight><highlight class="preprocessor">#if<sp/>NX_WAPI</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="86"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>NET_AL_TX_HEADROOM<sp/>72</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="87"><highlight class="normal"></highlight><highlight class="preprocessor">#else</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="88"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>NET_AL_TX_HEADROOM<sp/>64</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="89"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="90"><highlight class="normal"></highlight><highlight class="preprocessor">#else</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="91"><highlight class="normal"></highlight><highlight class="preprocessor">#if<sp/>NX_WAPI</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="92"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>NET_AL_TX_HEADROOM<sp/>400</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="93"><highlight class="normal"></highlight><highlight class="preprocessor">#else</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="94" refid="group__FHOST__NET__AL_1ga636a28faf9462cc01fdb1ec11ad0475a" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>NET_AL_TX_HEADROOM<sp/>392</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="95"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="96"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="97"><highlight class="normal"></highlight></codeline>
+<codeline lineno="99" refid="structnetif__handle" refkind="compound"><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="structnetif__handle" kindref="compound">netif_handle</ref></highlight></codeline>
+<codeline lineno="100"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="101" refid="structnetif__handle_1ab673c36457dc0fb9e41d0f760ae74bb1" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="net__def_8h_1a2fccafddd2d0e288c0d811f67847861e" kindref="member">net_if_t</ref><sp/>*<ref refid="structnetif__handle_1ab673c36457dc0fb9e41d0f760ae74bb1" kindref="member">netif</ref>[<ref refid="ls__wifi__type_8h_1a0c62b509caddde87e3e85d736d7c3910a8aea65dcc04e58fc83c6866c1fbca8b1" kindref="member">WLIF_IDX_MAX</ref>];</highlight></codeline>
+<codeline lineno="102" refid="group__FHOST__NET__AL_1ga09a156cc89944191260fed6bf8f02683" refkind="member"><highlight class="normal">}<sp/><ref refid="group__FHOST__NET__AL_1ga09a156cc89944191260fed6bf8f02683" kindref="member">netif_handle_t</ref>;</highlight></codeline>
+<codeline lineno="104" refid="group__FHOST__NET__AL_1ga1174bb05fd2196d24c6b461a4c4f7a73" refkind="member"><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/>void<sp/>(*<ref refid="group__FHOST__NET__AL_1ga1174bb05fd2196d24c6b461a4c4f7a73" kindref="member">net_buf_free_fn</ref>)(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*net_buf);</highlight></codeline>
+<codeline lineno="105"><highlight class="normal"></highlight></codeline>
+<codeline lineno="106" refid="group__FHOST__NET__AL_1gae01949823a19ebc58241b37aff9b64e7" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/>void<sp/>(*<ref refid="group__FHOST__NET__AL_1gae01949823a19ebc58241b37aff9b64e7" kindref="member">cb_fhost_tx</ref>)(uint32_t<sp/>frame_id,<sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>acknowledged,<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*arg);</highlight></codeline>
+<codeline lineno="107"><highlight class="normal"></highlight></codeline>
+<codeline lineno="108" refid="structnet__if__call__fun__t" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="structnet__if__call__fun__t" kindref="compound">net_if_call_fun_t</ref></highlight></codeline>
+<codeline lineno="109"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="110" refid="structnet__if__call__fun__t_1afc57e5226869f74ce9dfc8ef2f1328b2" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>void<sp/>(*<ref refid="structnet__if__call__fun__t_1afc57e5226869f74ce9dfc8ef2f1328b2" kindref="member">net_init_done_cb</ref>)(void);</highlight></codeline>
+<codeline lineno="111" refid="structnet__if__call__fun__t_1a12711de124fb98f3ef4af25f8449c313" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>int<sp/>(*<ref refid="structnet__if__call__fun__t_1a12711de124fb98f3ef4af25f8449c313" kindref="member">tx_start_fn</ref>)(<ref refid="net__def_8h_1a2fccafddd2d0e288c0d811f67847861e" kindref="member">net_if_t</ref><sp/>*net_if,<sp/><ref refid="net__def_8h_1aa82db040d9768ea6354a09b849301aff" kindref="member">net_buf_tx_t</ref><sp/>*net_buf,</highlight></codeline>
+<codeline lineno="112"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="group__FHOST__NET__AL_1gae01949823a19ebc58241b37aff9b64e7" kindref="member">cb_fhost_tx</ref><sp/>cfm_cb,<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*cfm_cb_arg);</highlight></codeline>
+<codeline lineno="113" refid="structnet__if__call__fun__t_1a552c9ad9aa59319fb698fd1d0f047b38" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>int32_t<sp/>(*<ref refid="structnet__if__call__fun__t_1a552c9ad9aa59319fb698fd1d0f047b38" kindref="member">tx_start_from_ipc</ref>)(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*<ref refid="structparam" kindref="compound">param</ref>);</highlight></codeline>
+<codeline lineno="114" refid="structnet__if__call__fun__t_1afcdc75e51493f564676d17c5889951ac" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>void<sp/>(*<ref refid="structnet__if__call__fun__t_1afcdc75e51493f564676d17c5889951ac" kindref="member">rx_push_from_ipc</ref>)(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*net_buf);</highlight></codeline>
+<codeline lineno="115" refid="group__FHOST__NET__AL_1ga4e29e727494bb458841bedd1d8f3d394" refkind="member"><highlight class="normal">}<sp/><ref refid="group__FHOST__NET__AL_1ga4e29e727494bb458841bedd1d8f3d394" kindref="member">net_if_call_fun</ref>;</highlight></codeline>
+<codeline lineno="116"><highlight class="normal"></highlight></codeline>
+<codeline lineno="118" refid="group__FHOST__NET__AL_1ga24b88ea94277a70fe4b24b3f47f9eb25" refkind="member"><highlight class="preprocessor">#define<sp/>NET_TX_BUF_DESC_LEN<sp/>388</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="119" refid="structnet__tx__buf__head" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="structnet__tx__buf__head" kindref="compound">net_tx_buf_head</ref></highlight></codeline>
+<codeline lineno="120"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="121" refid="structnet__tx__buf__head_1a2d04d87193553d1f602504b52e5d1aa6" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*<ref refid="structnet__tx__buf__head_1a2d04d87193553d1f602504b52e5d1aa6" kindref="member">next</ref>;</highlight></codeline>
+<codeline lineno="122" refid="structnet__tx__buf__head_1aaa64153ed3dea00bc217d852ec42390f" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint8_t<sp/><ref refid="structnet__tx__buf__head_1aaa64153ed3dea00bc217d852ec42390f" kindref="member">is_short</ref>;</highlight></codeline>
+<codeline lineno="123" refid="structnet__tx__buf__head_1ab73c9b90b2dc03d141b55439567bc7ee" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint8_t<sp/><ref refid="structnet__tx__buf__head_1ab73c9b90b2dc03d141b55439567bc7ee" kindref="member">is_master_core</ref>;</highlight></codeline>
+<codeline lineno="124" refid="structnet__tx__buf__head_1a239271e81365163b8fdee9def0921c50" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint16_t<sp/><ref refid="structnet__tx__buf__head_1a239271e81365163b8fdee9def0921c50" kindref="member">buf_len</ref>;</highlight></codeline>
+<codeline lineno="125" refid="structnet__tx__buf__head_1a9f1f6a100a8a6ea2da95362908a2067c" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint8_t<sp/><ref refid="structnet__tx__buf__head_1a9f1f6a100a8a6ea2da95362908a2067c" kindref="member">tx_desc_rsv</ref>[<ref refid="group__FHOST__NET__AL_1ga24b88ea94277a70fe4b24b3f47f9eb25" kindref="member">NET_TX_BUF_DESC_LEN</ref>];</highlight></codeline>
+<codeline lineno="126"><highlight class="normal">};</highlight></codeline>
+<codeline lineno="127"><highlight class="normal"></highlight></codeline>
+<codeline lineno="128" refid="group__FHOST__NET__AL_1ga66cf5b4c7f570a831103aaa26455331a" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>NET_TX_BUF_UNIT_SIZE<sp/>1536</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="129" refid="group__FHOST__NET__AL_1ga5c5c5df0f594937065ea13a471cac035" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>NET_TX_BUF_CNT<sp/>10</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="130" refid="structnet__tx__buf__tag" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="structnet__tx__buf__tag" kindref="compound">net_tx_buf_tag</ref></highlight></codeline>
+<codeline lineno="131"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="132" refid="structnet__tx__buf__tag_1a56d0552b3b8cfc4c6146773d041c7f94" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="structnet__tx__buf__head" kindref="compound">net_tx_buf_head</ref><sp/><ref refid="structnet__tx__buf__tag_1a56d0552b3b8cfc4c6146773d041c7f94" kindref="member">head</ref>;</highlight></codeline>
+<codeline lineno="133" refid="structnet__tx__buf__tag_1aad2c9e5c9c899b1439585a9365c5dd03" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint8_t<sp/><ref refid="structnet__tx__buf__tag_1aad2c9e5c9c899b1439585a9365c5dd03" kindref="member">buf</ref>[<ref refid="group__FHOST__NET__AL_1ga66cf5b4c7f570a831103aaa26455331a" kindref="member">NET_TX_BUF_UNIT_SIZE</ref>];</highlight></codeline>
+<codeline lineno="134"><highlight class="normal">};</highlight></codeline>
+<codeline lineno="135"><highlight class="normal"></highlight></codeline>
+<codeline lineno="136" refid="group__FHOST__NET__AL_1ga77d3ce1a9015bf450c99a27f86ef5a56" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>NET_SHORT_TX_BUF_UNIT_SIZE<sp/>128</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="137" refid="group__FHOST__NET__AL_1gae0d27b5d72fe90d919d2e749c15caba2" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>NET_SHORT_TX_BUF_CNT<sp/>6</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="138" refid="structnet__short__tx__buf__tag" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="structnet__short__tx__buf__tag" kindref="compound">net_short_tx_buf_tag</ref></highlight></codeline>
+<codeline lineno="139"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="140" refid="structnet__short__tx__buf__tag_1a259d229cbd6b5cd5b17f922d3bd4acd8" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="structnet__tx__buf__head" kindref="compound">net_tx_buf_head</ref><sp/><ref refid="structnet__short__tx__buf__tag_1a259d229cbd6b5cd5b17f922d3bd4acd8" kindref="member">head</ref>;</highlight></codeline>
+<codeline lineno="141" refid="structnet__short__tx__buf__tag_1ac0e4c396b501a6b937523f1cdb0dea91" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint8_t<sp/><ref refid="structnet__short__tx__buf__tag_1ac0e4c396b501a6b937523f1cdb0dea91" kindref="member">buf</ref>[<ref refid="group__FHOST__NET__AL_1ga77d3ce1a9015bf450c99a27f86ef5a56" kindref="member">NET_SHORT_TX_BUF_UNIT_SIZE</ref>];</highlight></codeline>
+<codeline lineno="142"><highlight class="normal">};</highlight></codeline>
+<codeline lineno="143"><highlight class="normal"></highlight></codeline>
+<codeline lineno="144" refid="group__FHOST__NET__AL_1ga981266d0d5982e317b4970503b148649" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>NET_SIMSOC_TX_BUF_UNIT_SIZE<sp/>256</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="145" refid="group__FHOST__NET__AL_1ga5b666745d257864507a8087d134c0acc" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>NET_SIMSOC_TX_BUF_CNT<sp/>6</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="146" refid="structnet__simsoc__tx__buf__tag" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="structnet__simsoc__tx__buf__tag" kindref="compound">net_simsoc_tx_buf_tag</ref></highlight></codeline>
+<codeline lineno="147"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="148" refid="structnet__simsoc__tx__buf__tag_1aec86a5c795c0093c0a2d3d629896d977" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="structnet__tx__buf__head" kindref="compound">net_tx_buf_head</ref><sp/><ref refid="structnet__simsoc__tx__buf__tag_1aec86a5c795c0093c0a2d3d629896d977" kindref="member">head</ref>;</highlight></codeline>
+<codeline lineno="149" refid="structnet__simsoc__tx__buf__tag_1ae7433d9d4b2c3ed7bf394f67365d0d31" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint8_t<sp/><ref refid="structnet__simsoc__tx__buf__tag_1ae7433d9d4b2c3ed7bf394f67365d0d31" kindref="member">buf</ref>[<ref refid="group__FHOST__NET__AL_1ga981266d0d5982e317b4970503b148649" kindref="member">NET_SIMSOC_TX_BUF_UNIT_SIZE</ref>];</highlight></codeline>
+<codeline lineno="150"><highlight class="normal">};</highlight></codeline>
+<codeline lineno="151"><highlight class="normal"></highlight></codeline>
+<codeline lineno="152" refid="group__FHOST__NET__AL_1gaa773ef5258e6ff55357aa02fde3e1bc9" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>TX_BUF_COPY_RETRY_TIMES<sp/>3</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="153" refid="group__FHOST__NET__AL_1ga1e74881673a16d0562d9beb29887b03c" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>TX_BUF_COPY_RETRY_DELAY_MS<sp/>2</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="154"><highlight class="normal"></highlight><highlight class="comment">/*</highlight></codeline>
+<codeline lineno="155"><highlight class="comment"><sp/>*<sp/>FUNCTIONS</highlight></codeline>
+<codeline lineno="156"><highlight class="comment"><sp/>****************************************************************************************</highlight></codeline>
+<codeline lineno="157"><highlight class="comment"><sp/>*/</highlight></codeline>
+<codeline lineno="168" refid="group__FHOST__NET__AL_1gaca2433489aa40c652ea4f6ffb3493ffb" refkind="member"><highlight class="normal">uint16_t<sp/><ref refid="group__FHOST__NET__AL_1gaca2433489aa40c652ea4f6ffb3493ffb" kindref="member">net_ip_chksum</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*dataptr,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>len);</highlight></codeline>
+<codeline lineno="169"><highlight class="normal"></highlight></codeline>
+<codeline lineno="187" refid="group__FHOST__NET__AL_1gaeaabafb7da3e099d0125f74ee1df58bf" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="group__FHOST__NET__AL_1gaeaabafb7da3e099d0125f74ee1df58bf" kindref="member">net_if_add</ref>(<ref refid="net__def_8h_1a2fccafddd2d0e288c0d811f67847861e" kindref="member">net_if_t</ref><sp/>*net_if,<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>uint8_t<sp/>*<ref refid="structmac__addr" kindref="compound">mac_addr</ref>,<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>uint32_t<sp/>*ipaddr,</highlight></codeline>
+<codeline lineno="188"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>uint32_t<sp/>*netmask,<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>uint32_t<sp/>*gw,<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*vif_priv);</highlight></codeline>
+<codeline lineno="189"><highlight class="normal"></highlight></codeline>
+<codeline lineno="199" refid="group__FHOST__NET__AL_1gaa70eb912b3f701d4ed6ce876f9902cc3" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>uint8_t<sp/>*<ref refid="group__FHOST__NET__AL_1gaa70eb912b3f701d4ed6ce876f9902cc3" kindref="member">net_if_get_mac_addr</ref>(<ref refid="net__def_8h_1a2fccafddd2d0e288c0d811f67847861e" kindref="member">net_if_t</ref><sp/>*net_if);</highlight></codeline>
+<codeline lineno="200"><highlight class="normal"></highlight></codeline>
+<codeline lineno="210" refid="group__FHOST__NET__AL_1ga40d6ada9be31916345191c9081845050" refkind="member"><highlight class="normal"><ref refid="net__def_8h_1a2fccafddd2d0e288c0d811f67847861e" kindref="member">net_if_t</ref><sp/>*<ref refid="group__FHOST__NET__AL_1ga40d6ada9be31916345191c9081845050" kindref="member">net_if_find_from_name</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal"><sp/>*name);</highlight></codeline>
+<codeline lineno="211"><highlight class="normal"></highlight></codeline>
+<codeline lineno="229" refid="group__FHOST__NET__AL_1gab58d48328547fc59e50526f44dad773e" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="group__FHOST__NET__AL_1gab58d48328547fc59e50526f44dad773e" kindref="member">net_if_get_name</ref>(<ref refid="net__def_8h_1a2fccafddd2d0e288c0d811f67847861e" kindref="member">net_if_t</ref><sp/>*net_if,<sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal"><sp/>*<ref refid="client_2disk__mem_8h_1ace6e76a08169ab4b51b724b55de6847d" kindref="member">buf</ref>,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>len);</highlight></codeline>
+<codeline lineno="230"><highlight class="normal"></highlight></codeline>
+<codeline lineno="238" refid="group__FHOST__NET__AL_1gaf5f7a93c0d13e2e5727bfe58763ecbd7" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="group__FHOST__NET__AL_1gaf5f7a93c0d13e2e5727bfe58763ecbd7" kindref="member">net_if_up</ref>(<ref refid="net__def_8h_1a2fccafddd2d0e288c0d811f67847861e" kindref="member">net_if_t</ref><sp/>*net_if);</highlight></codeline>
+<codeline lineno="239"><highlight class="normal"></highlight></codeline>
+<codeline lineno="247" refid="group__FHOST__NET__AL_1ga5599e8b209719b824b7ceaf9d28df6f1" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="group__FHOST__NET__AL_1ga5599e8b209719b824b7ceaf9d28df6f1" kindref="member">net_if_down</ref>(<ref refid="net__def_8h_1a2fccafddd2d0e288c0d811f67847861e" kindref="member">net_if_t</ref><sp/>*net_if);</highlight></codeline>
+<codeline lineno="248"><highlight class="normal"></highlight></codeline>
+<codeline lineno="265" refid="group__FHOST__NET__AL_1gae158b5a62000097a420e1d991dc86504" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="group__FHOST__NET__AL_1gae158b5a62000097a420e1d991dc86504" kindref="member">net_if_input</ref>(<ref refid="net__def_8h_1a494c8e5bfa0f8cff213f4d085d85815d" kindref="member">net_buf_rx_t</ref><sp/>*<ref refid="client_2disk__mem_8h_1ace6e76a08169ab4b51b724b55de6847d" kindref="member">buf</ref>,<sp/><ref refid="net__def_8h_1a2fccafddd2d0e288c0d811f67847861e" kindref="member">net_if_t</ref><sp/>*net_if,<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*<ref refid="img__stream_8h_1ab439e3a90339e2e8ca8f82d4557a34e5" kindref="member">addr</ref>,<sp/>uint16_t<sp/>len,</highlight></codeline>
+<codeline lineno="266"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="group__FHOST__NET__AL_1ga1174bb05fd2196d24c6b461a4c4f7a73" kindref="member">net_buf_free_fn</ref><sp/>free_fn);</highlight></codeline>
+<codeline lineno="267"><highlight class="normal"></highlight></codeline>
+<codeline lineno="278" refid="group__FHOST__NET__AL_1ga663804c47921cb7c0a6e67e3e9a3b2c4" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*<ref refid="group__FHOST__NET__AL_1ga663804c47921cb7c0a6e67e3e9a3b2c4" kindref="member">net_if_vif_info</ref>(<ref refid="net__def_8h_1a2fccafddd2d0e288c0d811f67847861e" kindref="member">net_if_t</ref><sp/>*net_if);</highlight></codeline>
+<codeline lineno="279"><highlight class="normal"></highlight></codeline>
+<codeline lineno="294" refid="group__FHOST__NET__AL_1ga60540e0c51a57e7479fd6ac446482e3a" refkind="member"><highlight class="normal"><ref refid="net__def_8h_1aa82db040d9768ea6354a09b849301aff" kindref="member">net_buf_tx_t</ref><sp/>*<ref refid="group__FHOST__NET__AL_1ga60540e0c51a57e7479fd6ac446482e3a" kindref="member">net_buf_tx_alloc</ref>(uint32_t<sp/><ref refid="crypto__rsa_8c_1ab2b3adeb2a67e656ff030b56727fd0ac" kindref="member">length</ref>);</highlight></codeline>
+<codeline lineno="307" refid="group__FHOST__NET__AL_1ga8a5171a39edb11f8aa052c592a02b99d" refkind="member"><highlight class="normal"><ref refid="net__def_8h_1aa82db040d9768ea6354a09b849301aff" kindref="member">net_buf_tx_t</ref><sp/>*<ref refid="group__FHOST__NET__AL_1ga8a5171a39edb11f8aa052c592a02b99d" kindref="member">net_buf_tx_alloc_ref</ref>(uint32_t<sp/><ref refid="crypto__rsa_8c_1ab2b3adeb2a67e656ff030b56727fd0ac" kindref="member">length</ref>);</highlight></codeline>
+<codeline lineno="308"><highlight class="normal"></highlight></codeline>
+<codeline lineno="331" refid="group__FHOST__NET__AL_1gaff93b2546fa9c9f623f3ba7c7892f794" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*<ref refid="group__FHOST__NET__AL_1gaff93b2546fa9c9f623f3ba7c7892f794" kindref="member">net_buf_tx_info</ref>(<ref refid="net__def_8h_1aa82db040d9768ea6354a09b849301aff" kindref="member">net_buf_tx_t</ref><sp/>*<ref refid="client_2disk__mem_8h_1ace6e76a08169ab4b51b724b55de6847d" kindref="member">buf</ref>,<sp/>uint16_t<sp/>*tot_len,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>*seg_cnt,</highlight></codeline>
+<codeline lineno="332"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>uint32_t<sp/>seg_addr[],<sp/>uint16_t<sp/>seg_len[]);</highlight></codeline>
+<codeline lineno="333"><highlight class="normal"></highlight></codeline>
+<codeline lineno="341" refid="group__FHOST__NET__AL_1gac4354da30eef95ab74bd27a9360f077b" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="group__FHOST__NET__AL_1gac4354da30eef95ab74bd27a9360f077b" kindref="member">net_buf_tx_free</ref>(<ref refid="net__def_8h_1aa82db040d9768ea6354a09b849301aff" kindref="member">net_buf_tx_t</ref><sp/>*<ref refid="client_2disk__mem_8h_1ace6e76a08169ab4b51b724b55de6847d" kindref="member">buf</ref>);</highlight></codeline>
+<codeline lineno="342"><highlight class="normal"></highlight></codeline>
+<codeline lineno="353" refid="group__FHOST__NET__AL_1gaea9d396872da4d427b1c3359b4e89a9a" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="group__FHOST__NET__AL_1gaea9d396872da4d427b1c3359b4e89a9a" kindref="member">net_init</ref>(<ref refid="structnet__if__call__fun__t" kindref="compound">net_if_call_fun</ref><sp/>*net_cb);</highlight></codeline>
+<codeline lineno="354"><highlight class="normal"></highlight></codeline>
+<codeline lineno="386" refid="group__FHOST__NET__AL_1ga47c68040d679b42468aec735ef837d12" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="group__FHOST__NET__AL_1ga47c68040d679b42468aec735ef837d12" kindref="member">net_l2_send</ref>(<ref refid="net__def_8h_1a2fccafddd2d0e288c0d811f67847861e" kindref="member">net_if_t</ref><sp/>*net_if,<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>uint8_t<sp/>*data,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>data_len,<sp/>uint16_t<sp/>ethertype,</highlight></codeline>
+<codeline lineno="387"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>uint8_t<sp/>*dst_addr,<sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>*ack);</highlight></codeline>
+<codeline lineno="388"><highlight class="normal"></highlight></codeline>
+<codeline lineno="407" refid="group__FHOST__NET__AL_1ga5b062e092424181db266bddf82638bf0" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="group__FHOST__NET__AL_1ga5b062e092424181db266bddf82638bf0" kindref="member">net_l2_socket_create</ref>(<ref refid="net__def_8h_1a2fccafddd2d0e288c0d811f67847861e" kindref="member">net_if_t</ref><sp/>*net_if,<sp/>uint16_t<sp/>ethertype);</highlight></codeline>
+<codeline lineno="408"><highlight class="normal"></highlight></codeline>
+<codeline lineno="418" refid="group__FHOST__NET__AL_1gae821f843d1eb6e4a9701204473b0d235" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="group__FHOST__NET__AL_1gae821f843d1eb6e4a9701204473b0d235" kindref="member">net_l2_socket_delete</ref>(</highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>sock);</highlight></codeline>
+<codeline lineno="419"><highlight class="normal"></highlight></codeline>
+<codeline lineno="433" refid="group__FHOST__NET__AL_1ga7ad2b45d2ab0441b3a5bccec73c271c2" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="group__FHOST__NET__AL_1ga7ad2b45d2ab0441b3a5bccec73c271c2" kindref="member">net_if_set_default</ref>(<ref refid="net__def_8h_1a2fccafddd2d0e288c0d811f67847861e" kindref="member">net_if_t</ref><sp/>*net_if);</highlight></codeline>
+<codeline lineno="434"><highlight class="normal"></highlight></codeline>
+<codeline lineno="450" refid="group__FHOST__NET__AL_1ga968a598e6ee6144f30b5f3a21e150363" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="group__FHOST__NET__AL_1ga968a598e6ee6144f30b5f3a21e150363" kindref="member">net_if_set_ip</ref>(<ref refid="net__def_8h_1a2fccafddd2d0e288c0d811f67847861e" kindref="member">net_if_t</ref><sp/>*net_if,<sp/>uint32_t<sp/>ip,<sp/>uint32_t<sp/>mask,<sp/>uint32_t<sp/>gw);</highlight></codeline>
+<codeline lineno="451"><highlight class="normal"></highlight></codeline>
+<codeline lineno="467" refid="group__FHOST__NET__AL_1ga61fe7bbf8f1c36c8f5d457abc770766b" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="group__FHOST__NET__AL_1ga61fe7bbf8f1c36c8f5d457abc770766b" kindref="member">net_if_get_ip</ref>(<ref refid="net__def_8h_1a2fccafddd2d0e288c0d811f67847861e" kindref="member">net_if_t</ref><sp/>*net_if,<sp/>uint32_t<sp/>*ip,<sp/>uint32_t<sp/>*mask,<sp/>uint32_t<sp/>*gw);</highlight></codeline>
+<codeline lineno="468"><highlight class="normal"></highlight></codeline>
+<codeline lineno="480" refid="group__FHOST__NET__AL_1ga0fba9de76d49a30a636f6a9c42272dcd" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="group__FHOST__NET__AL_1ga0fba9de76d49a30a636f6a9c42272dcd" kindref="member">net_dhcp_start</ref>(<ref refid="net__def_8h_1a2fccafddd2d0e288c0d811f67847861e" kindref="member">net_if_t</ref><sp/>*net_if);</highlight></codeline>
+<codeline lineno="481"><highlight class="normal"></highlight></codeline>
+<codeline lineno="491" refid="group__FHOST__NET__AL_1gafbbbad3d0aad2580862e526b435339de" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="group__FHOST__NET__AL_1gafbbbad3d0aad2580862e526b435339de" kindref="member">net_dhcp_stop</ref>(<ref refid="net__def_8h_1a2fccafddd2d0e288c0d811f67847861e" kindref="member">net_if_t</ref><sp/>*net_if);</highlight></codeline>
+<codeline lineno="492"><highlight class="normal"></highlight></codeline>
+<codeline lineno="503" refid="group__FHOST__NET__AL_1gaada1f10aeb0829b87ba30e7e2e8a7f29" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="group__FHOST__NET__AL_1gaada1f10aeb0829b87ba30e7e2e8a7f29" kindref="member">net_dhcp_release</ref>(<ref refid="net__def_8h_1a2fccafddd2d0e288c0d811f67847861e" kindref="member">net_if_t</ref><sp/>*net_if);</highlight></codeline>
+<codeline lineno="504"><highlight class="normal"></highlight></codeline>
+<codeline lineno="517" refid="group__FHOST__NET__AL_1ga06ebd0ff9dde3f26a6620744df666eff" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="group__FHOST__NET__AL_1ga06ebd0ff9dde3f26a6620744df666eff" kindref="member">net_dhcp_address_obtained</ref>(<ref refid="net__def_8h_1a2fccafddd2d0e288c0d811f67847861e" kindref="member">net_if_t</ref><sp/>*net_if);</highlight></codeline>
+<codeline lineno="518"><highlight class="normal"></highlight></codeline>
+<codeline lineno="529" refid="group__FHOST__NET__AL_1ga842dc742c633e97e3d71a14f374e8e43" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="group__FHOST__NET__AL_1ga842dc742c633e97e3d71a14f374e8e43" kindref="member">net_set_dns</ref>(uint32_t<sp/>dns_server);</highlight></codeline>
+<codeline lineno="530"><highlight class="normal"></highlight></codeline>
+<codeline lineno="541" refid="group__FHOST__NET__AL_1ga54abaa2364bfb6f34440865d80f6ffdc" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="group__FHOST__NET__AL_1ga54abaa2364bfb6f34440865d80f6ffdc" kindref="member">net_get_dns</ref>(uint32_t<sp/>*dns_server);</highlight></codeline>
+<codeline lineno="542"><highlight class="normal"></highlight></codeline>
+<codeline lineno="551" refid="group__FHOST__NET__AL_1ga2c3425c1eea65233958ea2591b4610b8" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="group__FHOST__NET__AL_1ga2c3425c1eea65233958ea2591b4610b8" kindref="member">net_buf_tx_cat</ref>(<ref refid="net__def_8h_1aa82db040d9768ea6354a09b849301aff" kindref="member">net_buf_tx_t</ref><sp/>*buf1,<sp/><ref refid="net__def_8h_1aa82db040d9768ea6354a09b849301aff" kindref="member">net_buf_tx_t</ref><sp/>*buf2);</highlight></codeline>
+<codeline lineno="552" refid="group__FHOST__NET__AL_1gae6fb998b0290434d038a47731e059940" refkind="member"><highlight class="normal">int32_t<sp/><ref refid="group__FHOST__NET__AL_1gae6fb998b0290434d038a47731e059940" kindref="member">net_ipc_rx_cfm</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*ecb,<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*<ref refid="structparam" kindref="compound">param</ref>);</highlight></codeline>
+<codeline lineno="553" refid="group__FHOST__NET__AL_1ga718257032b77325d501b5f2763301851" refkind="member"><highlight class="normal">int32_t<sp/><ref refid="group__FHOST__NET__AL_1ga718257032b77325d501b5f2763301851" kindref="member">net_ipc_send</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*ecb,<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*<ref refid="structparam" kindref="compound">param</ref>);</highlight></codeline>
+<codeline lineno="554" refid="group__FHOST__NET__AL_1ga201c2f23e7992374f43645ee29b6fc9f" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="group__FHOST__NET__AL_1ga201c2f23e7992374f43645ee29b6fc9f" kindref="member">net_ipc_send_cfm</ref>(uint32_t<sp/>frame_id,<sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>acknowledged,<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*arg);</highlight></codeline>
+<codeline lineno="555" refid="group__FHOST__NET__AL_1gabbccf532052d6cca2ad1c3707b141abf" refkind="member"><highlight class="normal"><ref refid="net__def_8h_1a2fccafddd2d0e288c0d811f67847861e" kindref="member">net_if_t</ref><sp/>*<ref refid="group__FHOST__NET__AL_1gabbccf532052d6cca2ad1c3707b141abf" kindref="member">netif_alloc</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="556" refid="group__FHOST__NET__AL_1ga49326292ebdc7f3e50aa38b56ae0ced8" refkind="member"><highlight class="normal"><ref refid="net__def_8h_1a2fccafddd2d0e288c0d811f67847861e" kindref="member">net_if_t</ref><sp/>*<ref refid="group__FHOST__NET__AL_1ga49326292ebdc7f3e50aa38b56ae0ced8" kindref="member">net_if_get</ref>(</highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>wifi_idx);</highlight></codeline>
+<codeline lineno="557" refid="group__FHOST__NET__AL_1ga3877e50ff0dc5c5c8ccb332e5386782d" refkind="member"><highlight class="normal">int16_t<sp/><ref refid="group__FHOST__NET__AL_1ga3877e50ff0dc5c5c8ccb332e5386782d" kindref="member">net_if_to_idx</ref>(<ref refid="net__def_8h_1a2fccafddd2d0e288c0d811f67847861e" kindref="member">net_if_t</ref><sp/>*net_if);</highlight></codeline>
+<codeline lineno="558" refid="group__FHOST__NET__AL_1ga715e015c184f101026423074ca4f8989" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="group__FHOST__NET__AL_1ga715e015c184f101026423074ca4f8989" kindref="member">net_ip_task_avail</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="559" refid="group__FHOST__NET__AL_1gaa8327ce110b5675e8b2bdd2c34e43637" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="group__FHOST__NET__AL_1gaa8327ce110b5675e8b2bdd2c34e43637" kindref="member">net_tx_cfm</ref>(uint32_t<sp/>frame_id,<sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>acknowledged,<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*arg);</highlight></codeline>
+<codeline lineno="560" refid="group__FHOST__NET__AL_1ga7040c9d230310928b2d5302beb731a8d" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="group__FHOST__NET__AL_1ga7040c9d230310928b2d5302beb731a8d" kindref="member">net_dhcps_start</ref>(</highlight><highlight class="keyword">struct</highlight><highlight class="normal"><sp/>netif<sp/>*<sp/>netif);</highlight></codeline>
+<codeline lineno="561" refid="group__FHOST__NET__AL_1gaba5a67ed97c9f2d9c8e894f051248372" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="group__FHOST__NET__AL_1gaba5a67ed97c9f2d9c8e894f051248372" kindref="member">net_dhcps_stop</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="562" refid="group__FHOST__NET__AL_1gafe3964f55389b2a3d20a07e00e6ae08d" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="group__FHOST__NET__AL_1gafe3964f55389b2a3d20a07e00e6ae08d" kindref="member">net_wifi_init_done</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="563" refid="group__FHOST__NET__AL_1ga5112f011159538f42140be0515f40116" refkind="member"><highlight class="normal"><ref refid="ls__err_8h_1aae19b3413a94f08b408300bef1b40d88" kindref="member">ls_err_t</ref><sp/><ref refid="group__FHOST__NET__AL_1ga5112f011159538f42140be0515f40116" kindref="member">lwip_pbuf_alloc</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">struct</highlight><highlight class="normal"><sp/>pbuf<sp/>**<sp/>pbuf,<sp/>pbuf_layer<sp/>layer,<sp/>u16_t<sp/><ref refid="crypto__rsa_8c_1ab2b3adeb2a67e656ff030b56727fd0ac" kindref="member">length</ref>,<sp/>pbuf_type<sp/><ref refid="img__stream_8h_1a1d127017fb298b889f4ba24752d08b8e" kindref="member">type</ref>);</highlight></codeline>
+<codeline lineno="564" refid="group__FHOST__NET__AL_1ga04bec68998aa512dea25c35b84f73238" refkind="member"><highlight class="normal"><ref refid="ls__err_8h_1aae19b3413a94f08b408300bef1b40d88" kindref="member">ls_err_t</ref><sp/><ref refid="group__FHOST__NET__AL_1ga04bec68998aa512dea25c35b84f73238" kindref="member">lwip_pbuf_free</ref>(</highlight><highlight class="keyword">struct</highlight><highlight class="normal"><sp/>pbuf<sp/>*p,<sp/>uint8_t<sp/>*count);</highlight></codeline>
+<codeline lineno="565"><highlight class="normal"></highlight></codeline>
+<codeline lineno="566" refid="group__FHOST__NET__AL_1gad8c6e2bc2a11ca2adab554a8c1c72720" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="group__FHOST__NET__AL_1gad8c6e2bc2a11ca2adab554a8c1c72720" kindref="member">net_tx_release_mac_buf</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*tx_buf,<sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>acknowledged);</highlight></codeline>
+<codeline lineno="567" refid="group__FHOST__NET__AL_1ga74d394a4193f9a1cba4a8f112888dd66" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*<ref refid="group__FHOST__NET__AL_1ga74d394a4193f9a1cba4a8f112888dd66" kindref="member">net_tx_alloc_mac_buf</ref>(<ref refid="net__def_8h_1aa82db040d9768ea6354a09b849301aff" kindref="member">net_buf_tx_t</ref><sp/>*<ref refid="client_2disk__mem_8h_1ace6e76a08169ab4b51b724b55de6847d" kindref="member">buf</ref>,<sp/>uint16_t<sp/>rsv_head_len);</highlight></codeline>
+<codeline lineno="568" refid="group__FHOST__NET__AL_1gaa037e4d7539065355ff1d74f16c25993" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="group__FHOST__NET__AL_1gaa037e4d7539065355ff1d74f16c25993" kindref="member">net_is_tx_buf_copy</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="569"><highlight class="normal"></highlight></codeline>
+<codeline lineno="570" refid="group__FHOST__NET__AL_1gacd4c3920c5e0369182706be19db1025b" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">char</highlight><highlight class="normal">*<sp/><ref refid="group__FHOST__NET__AL_1gacd4c3920c5e0369182706be19db1025b" kindref="member">net_get_monitor_name</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="571"><highlight class="normal"></highlight><highlight class="preprocessor">#endif<sp/></highlight><highlight class="comment">//<sp/>NET_AL_H_</highlight></codeline>
+    </programlisting>
+    <location file="arcs-base/hal/chip/arcs/include/net/net_al.h"/>
+  </compounddef>
+</doxygen>

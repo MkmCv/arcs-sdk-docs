@@ -1,0 +1,6 @@
+var structEFUSE__CTRL__REG__AES__KEY1__OFFSET__BITS =
+[
+    [ "AES_KEY1_OFFSET", "structEFUSE__CTRL__REG__AES__KEY1__OFFSET__BITS.html#a6e14db20c4e8053bb14f457803bd5343", null ],
+    [ "DBG_PORTECT", "structEFUSE__CTRL__REG__AES__KEY1__OFFSET__BITS.html#a6687571cc515e60378ebf65fc4d74149", null ],
+    [ "RESV_8_31", "structEFUSE__CTRL__REG__AES__KEY1__OFFSET__BITS.html#a5f2ee8a3e09c05227f1e235dde2b3860", null ]
+];

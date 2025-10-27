@@ -1,0 +1,21 @@
+var structAON__IOMUX__REG__PAD__AON__GPIOB__01__BITS =
+[
+    [ "PAD_AON_GPIOB_01_ANA_SEL", "structAON__IOMUX__REG__PAD__AON__GPIOB__01__BITS.html#a9b13063548c4823711e6aa74c1980f77", null ],
+    [ "PAD_AON_GPIOB_01_DRV", "structAON__IOMUX__REG__PAD__AON__GPIOB__01__BITS.html#ad53784f522714d2b967f65bc6ff791f2", null ],
+    [ "PAD_AON_GPIOB_01_FSEL", "structAON__IOMUX__REG__PAD__AON__GPIOB__01__BITS.html#a41053c8c88a684e85b0220f6fede1281", null ],
+    [ "PAD_AON_GPIOB_01_IE_FRC", "structAON__IOMUX__REG__PAD__AON__GPIOB__01__BITS.html#a8682d04e7ffd4f646e17a0af5200a6ca", null ],
+    [ "PAD_AON_GPIOB_01_IE_REG", "structAON__IOMUX__REG__PAD__AON__GPIOB__01__BITS.html#ad464ba900c171a91eb72b3fe719e68fa", null ],
+    [ "PAD_AON_GPIOB_01_OD_EN", "structAON__IOMUX__REG__PAD__AON__GPIOB__01__BITS.html#a1c6b9afba3fd9fc79730c81f7abd82d0", null ],
+    [ "PAD_AON_GPIOB_01_OEN_FRC", "structAON__IOMUX__REG__PAD__AON__GPIOB__01__BITS.html#ae59e663e9999cf1a6b704fe9446c84c5", null ],
+    [ "PAD_AON_GPIOB_01_OEN_REG", "structAON__IOMUX__REG__PAD__AON__GPIOB__01__BITS.html#ad4140943cb3a64b53b8e8f49bbf6334f", null ],
+    [ "PAD_AON_GPIOB_01_OUT_FRC", "structAON__IOMUX__REG__PAD__AON__GPIOB__01__BITS.html#ab355257c2ccd93a96bd6a384dfb86714", null ],
+    [ "PAD_AON_GPIOB_01_OUT_REG", "structAON__IOMUX__REG__PAD__AON__GPIOB__01__BITS.html#a4522525e025d634d1319212d517b3212", null ],
+    [ "PAD_AON_GPIOB_01_PULL_DN", "structAON__IOMUX__REG__PAD__AON__GPIOB__01__BITS.html#a362ad0e7d0382c8979cd44946c566ad3", null ],
+    [ "PAD_AON_GPIOB_01_PULL_FRC", "structAON__IOMUX__REG__PAD__AON__GPIOB__01__BITS.html#acc3753922601b53dc6c5abc257a288c1", null ],
+    [ "PAD_AON_GPIOB_01_PULL_UP", "structAON__IOMUX__REG__PAD__AON__GPIOB__01__BITS.html#a3fe0426a15ec48fc9076e1c2774d5e23", null ],
+    [ "PAD_AON_GPIOB_01_SR", "structAON__IOMUX__REG__PAD__AON__GPIOB__01__BITS.html#afdfff072f4424b3a56fc54c207ba9988", null ],
+    [ "PAD_AON_GPIOB_01_ST", "structAON__IOMUX__REG__PAD__AON__GPIOB__01__BITS.html#a8993c1d521edb7c167a605438df313f6", null ],
+    [ "RESV_10_15", "structAON__IOMUX__REG__PAD__AON__GPIOB__01__BITS.html#abdc0711dc52decbc54a67c4e766467f4", null ],
+    [ "RESV_27_27", "structAON__IOMUX__REG__PAD__AON__GPIOB__01__BITS.html#a8942adf515ba27fb243c6a257c9e66d9", null ],
+    [ "RESV_30_31", "structAON__IOMUX__REG__PAD__AON__GPIOB__01__BITS.html#a7158445880d6b248578d9cac41eb9b73", null ]
+];

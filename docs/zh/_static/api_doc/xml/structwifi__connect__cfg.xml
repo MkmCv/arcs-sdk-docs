@@ -1,0 +1,209 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="structwifi__connect__cfg" kind="struct" language="C++" prot="public">
+    <compoundname>wifi_connect_cfg</compoundname>
+    <includes refid="ls__wifi__type_8h" local="no">ls_wifi_type.h</includes>
+    <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structwifi__connect__cfg_1a5eee3c983d248498fa1653cac7a1d8c3" prot="public" static="no" mutable="no">
+        <type>uint8_t</type>
+        <definition>uint8_t wifi_connect_cfg::ssid[32+1]</definition>
+        <argsstring>[32+1]</argsstring>
+        <name>ssid</name>
+        <qualifiedname>wifi_connect_cfg::ssid</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>SSID to connect to (mandatory) </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/wifi/ls_wifi_type.h" line="371" column="13" bodyfile="arcs-base/hal/chip/arcs/include/wifi/ls_wifi_type.h" bodystart="371" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structwifi__connect__cfg_1a928e1048563d980e0ee3bc624d73a233" prot="public" static="no" mutable="no">
+        <type><ref refid="ls__wifi__type_8h_1a2bb070c8671096725a091441934d99d5" kindref="member">wifi_dhcp_mode_e</ref></type>
+        <definition>wifi_dhcp_mode_e wifi_connect_cfg::dhcp_mode</definition>
+        <argsstring></argsstring>
+        <name>dhcp_mode</name>
+        <qualifiedname>wifi_connect_cfg::dhcp_mode</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>dhcp mode (mandatory) </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/wifi/ls_wifi_type.h" line="375" column="22" bodyfile="arcs-base/hal/chip/arcs/include/wifi/ls_wifi_type.h" bodystart="375" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structwifi__connect__cfg_1a4123988b1afa92219cbac8f237c63bee" prot="public" static="no" mutable="no">
+        <type>uint8_t</type>
+        <definition>uint8_t wifi_connect_cfg::key[64+1]</definition>
+        <argsstring>[64+1]</argsstring>
+        <name>key</name>
+        <qualifiedname>wifi_connect_cfg::key</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>AP password/PSK passed as a string (i.e. MUST be terminated by a null byte) </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/wifi/ls_wifi_type.h" line="379" column="13" bodyfile="arcs-base/hal/chip/arcs/include/wifi/ls_wifi_type.h" bodystart="379" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structwifi__connect__cfg_1abb6b0b7929acc24f29670f60e31b6d86" prot="public" static="no" mutable="no">
+        <type>uint8_t</type>
+        <definition>uint8_t wifi_connect_cfg::bssid[6]</definition>
+        <argsstring>[6]</argsstring>
+        <name>bssid</name>
+        <qualifiedname>wifi_connect_cfg::bssid</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>AP BSSID. Optional, clear it to 0 if not set. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/wifi/ls_wifi_type.h" line="383" column="13" bodyfile="arcs-base/hal/chip/arcs/include/wifi/ls_wifi_type.h" bodystart="383" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structwifi__connect__cfg_1a27e1651e36c4c82a3f333d1d2155628c" prot="public" static="no" mutable="no">
+        <type>uint16_t</type>
+        <definition>uint16_t wifi_connect_cfg::freq[2]</definition>
+        <argsstring>[2]</argsstring>
+        <name>freq</name>
+        <qualifiedname>wifi_connect_cfg::freq</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>AP frequency. Optional, you can specify up to two frequencies on which AP will be scanned. This is to speed up connection and should be set 0 if no used. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/wifi/ls_wifi_type.h" line="388" column="14" bodyfile="arcs-base/hal/chip/arcs/include/wifi/ls_wifi_type.h" bodystart="388" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structwifi__connect__cfg_1ab1c0ad1728864e6838b5602026179627" prot="public" static="no" mutable="no">
+        <type><ref refid="ls__wifi__type_8h_1af7e693b5e0935d093c1af7846a0931c1" kindref="member">wifi_security_e</ref></type>
+        <definition>wifi_security_e wifi_connect_cfg::sec</definition>
+        <argsstring></argsstring>
+        <name>sec</name>
+        <qualifiedname>wifi_connect_cfg::sec</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>security mode, suggest to choose auto (WIFI_SEC_AUTO) </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/wifi/ls_wifi_type.h" line="392" column="21" bodyfile="arcs-base/hal/chip/arcs/include/wifi/ls_wifi_type.h" bodystart="392" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structwifi__connect__cfg_1afb6cc7c92d5f08f9fe154bd5578ae504" prot="public" static="no" mutable="no">
+        <type>char</type>
+        <definition>char wifi_connect_cfg::ip4_ip[16]</definition>
+        <argsstring>[16]</argsstring>
+        <name>ip4_ip</name>
+        <qualifiedname>wifi_connect_cfg::ip4_ip</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>config static ip when set dhcp_mode to STATIC_IPV4 not use when set dhcp_mode to DHCP_CLIENT </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/wifi/ls_wifi_type.h" line="397" column="10" bodyfile="arcs-base/hal/chip/arcs/include/wifi/ls_wifi_type.h" bodystart="397" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structwifi__connect__cfg_1a8c7183a0635b2f4a39bba887dbdad1d3" prot="public" static="no" mutable="no">
+        <type>char</type>
+        <definition>char wifi_connect_cfg::ip4_mask[16]</definition>
+        <argsstring>[16]</argsstring>
+        <name>ip4_mask</name>
+        <qualifiedname>wifi_connect_cfg::ip4_mask</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/wifi/ls_wifi_type.h" line="398" column="10" bodyfile="arcs-base/hal/chip/arcs/include/wifi/ls_wifi_type.h" bodystart="398" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structwifi__connect__cfg_1a737e57ba030a5c894e3e5af1c7b7ce73" prot="public" static="no" mutable="no">
+        <type>char</type>
+        <definition>char wifi_connect_cfg::ip4_gw[16]</definition>
+        <argsstring>[16]</argsstring>
+        <name>ip4_gw</name>
+        <qualifiedname>wifi_connect_cfg::ip4_gw</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/wifi/ls_wifi_type.h" line="399" column="10" bodyfile="arcs-base/hal/chip/arcs/include/wifi/ls_wifi_type.h" bodystart="399" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structwifi__connect__cfg_1a7d3214a61b48d7cd49660465c7eb89e3" prot="public" static="no" mutable="no">
+        <type>uint8_t</type>
+        <definition>uint8_t wifi_connect_cfg::failure_retry_cnt</definition>
+        <argsstring></argsstring>
+        <name>failure_retry_cnt</name>
+        <qualifiedname>wifi_connect_cfg::failure_retry_cnt</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>retry count setting of connect failure </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/wifi/ls_wifi_type.h" line="403" column="13" bodyfile="arcs-base/hal/chip/arcs/include/wifi/ls_wifi_type.h" bodystart="403" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structwifi__connect__cfg_1ac57fa1814d0a40a527d6788fd63c7cde" prot="public" static="no" mutable="no">
+        <type><ref refid="ls__wifi__type_8h_1ae206b756d5e39651c350b33593088df8" kindref="member">wifi_scan_method_e</ref></type>
+        <definition>wifi_scan_method_e wifi_connect_cfg::scan_method</definition>
+        <argsstring></argsstring>
+        <name>scan_method</name>
+        <qualifiedname>wifi_connect_cfg::scan_method</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>support 1. normal scan full channel<orderedlist>
+<listitem><para>fast scan: scan would stop if specified ssid was found and rssi &gt; rssi threshold ref wifi_scan_method_e </para>
+</listitem></orderedlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/wifi/ls_wifi_type.h" line="409" column="24" bodyfile="arcs-base/hal/chip/arcs/include/wifi/ls_wifi_type.h" bodystart="409" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structwifi__connect__cfg_1afe91140a2c09297e0ca2bfec4f8ca927" prot="public" static="no" mutable="no">
+        <type>int8_t</type>
+        <definition>int8_t wifi_connect_cfg::rssi_threshold</definition>
+        <argsstring></argsstring>
+        <name>rssi_threshold</name>
+        <qualifiedname>wifi_connect_cfg::rssi_threshold</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>rssi threshold setting for fast scan, optional </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/wifi/ls_wifi_type.h" line="413" column="12" bodyfile="arcs-base/hal/chip/arcs/include/wifi/ls_wifi_type.h" bodystart="413" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="arcs-base/hal/chip/arcs/include/wifi/ls_wifi_type.h" line="366" column="1" bodyfile="arcs-base/hal/chip/arcs/include/wifi/ls_wifi_type.h" bodystart="367" bodyend="414"/>
+    <listofallmembers>
+      <member refid="structwifi__connect__cfg_1abb6b0b7929acc24f29670f60e31b6d86" prot="public" virt="non-virtual"><scope>wifi_connect_cfg</scope><name>bssid</name></member>
+      <member refid="structwifi__connect__cfg_1a928e1048563d980e0ee3bc624d73a233" prot="public" virt="non-virtual"><scope>wifi_connect_cfg</scope><name>dhcp_mode</name></member>
+      <member refid="structwifi__connect__cfg_1a7d3214a61b48d7cd49660465c7eb89e3" prot="public" virt="non-virtual"><scope>wifi_connect_cfg</scope><name>failure_retry_cnt</name></member>
+      <member refid="structwifi__connect__cfg_1a27e1651e36c4c82a3f333d1d2155628c" prot="public" virt="non-virtual"><scope>wifi_connect_cfg</scope><name>freq</name></member>
+      <member refid="structwifi__connect__cfg_1a737e57ba030a5c894e3e5af1c7b7ce73" prot="public" virt="non-virtual"><scope>wifi_connect_cfg</scope><name>ip4_gw</name></member>
+      <member refid="structwifi__connect__cfg_1afb6cc7c92d5f08f9fe154bd5578ae504" prot="public" virt="non-virtual"><scope>wifi_connect_cfg</scope><name>ip4_ip</name></member>
+      <member refid="structwifi__connect__cfg_1a8c7183a0635b2f4a39bba887dbdad1d3" prot="public" virt="non-virtual"><scope>wifi_connect_cfg</scope><name>ip4_mask</name></member>
+      <member refid="structwifi__connect__cfg_1a4123988b1afa92219cbac8f237c63bee" prot="public" virt="non-virtual"><scope>wifi_connect_cfg</scope><name>key</name></member>
+      <member refid="structwifi__connect__cfg_1afe91140a2c09297e0ca2bfec4f8ca927" prot="public" virt="non-virtual"><scope>wifi_connect_cfg</scope><name>rssi_threshold</name></member>
+      <member refid="structwifi__connect__cfg_1ac57fa1814d0a40a527d6788fd63c7cde" prot="public" virt="non-virtual"><scope>wifi_connect_cfg</scope><name>scan_method</name></member>
+      <member refid="structwifi__connect__cfg_1ab1c0ad1728864e6838b5602026179627" prot="public" virt="non-virtual"><scope>wifi_connect_cfg</scope><name>sec</name></member>
+      <member refid="structwifi__connect__cfg_1a5eee3c983d248498fa1653cac7a1d8c3" prot="public" virt="non-virtual"><scope>wifi_connect_cfg</scope><name>ssid</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

@@ -1,0 +1,7 @@
+var structWIFI__MDMCFG__REG__TDFOCTRL1__BITS =
+[
+    [ "AUTOCORRPLATSUMEND", "structWIFI__MDMCFG__REG__TDFOCTRL1__BITS.html#aaa4f3a3fcb84d9eb623b066704857899", null ],
+    [ "AUTOCORRPLATSUMSTART", "structWIFI__MDMCFG__REG__TDFOCTRL1__BITS.html#ad5faa5805a7eaece97287a4f19ba0091", null ],
+    [ "RESV_21_31", "structWIFI__MDMCFG__REG__TDFOCTRL1__BITS.html#aace3b0a0ebfecf69e6e3888797f3d273", null ],
+    [ "RESV_9_11", "structWIFI__MDMCFG__REG__TDFOCTRL1__BITS.html#a861c7f6f8dc231a33db652cb6956e364", null ]
+];

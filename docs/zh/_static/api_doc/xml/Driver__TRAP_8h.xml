@@ -1,0 +1,106 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="Driver__TRAP_8h" kind="file" language="C++">
+    <compoundname>Driver_TRAP.h</compoundname>
+    <includes refid="Driver__Common_8h" local="yes">Driver_Common.h</includes>
+    <incdepgraph>
+      <node id="2">
+        <label>Driver_Common.h</label>
+        <link refid="Driver__Common_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+      </node>
+      <node id="1">
+        <label>arcs-base/hal/chip/arcs/include/Driver_TRAP.h</label>
+        <link refid="Driver__TRAP_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+      <node id="5">
+        <label>stdbool.h</label>
+      </node>
+      <node id="3">
+        <label>stddef.h</label>
+      </node>
+      <node id="4">
+        <label>stdint.h</label>
+      </node>
+    </incdepgraph>
+    <sectiondef kind="define">
+      <member refid="group__TRAP__Exported__Constants_1gae32a71f252a88ee8251f4a8ba032f1e1" kind="define"><name>CSK_TRAP_API_VERSION</name></member>
+      <member refid="group__TRAP__Exported__Constants_1gad8ae83fcdf9c3a3124c75de4fff6e2b3" kind="define"><name>CSK_TRAP_DRV_VERSION</name></member>
+    </sectiondef>
+    <sectiondef kind="typedef">
+      <member refid="group__TRAP__Exported__Types_1ga3d406d11bea6eaa3915fa41561260df3" kind="typedef"><name>CSK_TRAP_SignalEvent_t</name></member>
+    </sectiondef>
+    <sectiondef kind="func">
+      <member refid="group__TRAP__Exported__Functions__Group1_1ga151cb76cd9416e9f13a10452e2e7d073" kind="function"><name>TRAP</name></member>
+      <member refid="group__TRAP__Exported__Functions__Group1_1gac70f1cad8d098ded0c536d36ded86faf" kind="function"><name>HAL_TRAP_Initialize</name></member>
+      <member refid="group__TRAP__Exported__Functions__Group1_1ga59866ab80108b0cc5808a1c5f6df12d2" kind="function"><name>HAL_TRAP_Uninitialize</name></member>
+      <member refid="group__TRAP__Exported__Functions__Group2_1ga0835f86c7cbf56b23736a6acbf8d228b" kind="function"><name>HAL_TRAP_GetVersion</name></member>
+      <member refid="group__TRAP__Exported__Functions__Group2_1gad998486cb41ff5d911e9cf673aa760f7" kind="function"><name>HAL_TRAP_Channel_Enable</name></member>
+      <member refid="group__TRAP__Exported__Functions__Group2_1gada1a72f75ce3f9ecb133fb07f44eecd4" kind="function"><name>HAL_TRAP_Channel_Disable</name></member>
+      <member refid="group__TRAP__Exported__Functions__Group2_1gadb5c793b1f6b9c8e8c43e44413ade685" kind="function"><name>HAL_TRAP_SwapFunction</name></member>
+      <member refid="group__TRAP__Exported__Functions__Group2_1ga835cdd3917c069cc62b60668c66703ca" kind="function"><name>HAL_TRAP_DataInstead</name></member>
+    </sectiondef>
+    <briefdescription>
+<para>Header file of TRAP HAL module. </para>
+    </briefdescription>
+    <detaileddescription>
+<para><simplesect kind="author"><para>ListenAI Application Team </para>
+</simplesect>
+<simplesect kind="attention"><para></para>
+</simplesect>
+<heading level="2"><center><copy/> Copyright (c) 2021 ListenAI. All rights reserved.</center></heading>
+</para>
+<para>This software component is licensed by ListenAI under BSD 3-Clause license, the &quot;License&quot;; You may not use this file except in compliance with the License. You may obtain a copy of the License at: opensource.org/licenses/BSD-3-Clause </para>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="normal"></highlight></codeline>
+<codeline lineno="21"><highlight class="normal"></highlight><highlight class="comment">/*<sp/>Define<sp/>to<sp/>prevent<sp/>recursive<sp/>inclusion<sp/>-------------------------------------*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="22"><highlight class="normal"></highlight><highlight class="preprocessor">#ifndef<sp/>__CSK_DRIVER_TRAP_H</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="23"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>__CSK_DRIVER_TRAP_H</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="24"><highlight class="normal"></highlight></codeline>
+<codeline lineno="25"><highlight class="normal"></highlight></codeline>
+<codeline lineno="26"><highlight class="normal"></highlight><highlight class="preprocessor">#ifdef<sp/>__cplusplus</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="27"><highlight class="normal"><sp/></highlight><highlight class="keyword">extern</highlight><highlight class="normal"><sp/></highlight><highlight class="stringliteral">&quot;C&quot;</highlight><highlight class="normal"><sp/>{</highlight></codeline>
+<codeline lineno="28"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="29"><highlight class="normal"></highlight></codeline>
+<codeline lineno="30"><highlight class="normal"></highlight></codeline>
+<codeline lineno="31"><highlight class="normal"></highlight><highlight class="comment">/*<sp/>Includes<sp/>------------------------------------------------------------------*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="32"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="Driver__Common_8h" kindref="compound">Driver_Common.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="33"><highlight class="normal"></highlight></codeline>
+<codeline lineno="34"><highlight class="normal"></highlight></codeline>
+<codeline lineno="44"><highlight class="normal"></highlight><highlight class="comment">/*<sp/>Exported<sp/>types<sp/>------------------------------------------------------------*/</highlight></codeline>
+<codeline lineno="52" refid="group__TRAP__Exported__Types_1ga3d406d11bea6eaa3915fa41561260df3" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/>void<sp/>(*<ref refid="group__TRAP__Exported__Types_1ga3d406d11bea6eaa3915fa41561260df3" kindref="member">CSK_TRAP_SignalEvent_t</ref>)<sp/>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/>workspace);</highlight></codeline>
+<codeline lineno="53"><highlight class="normal"></highlight></codeline>
+<codeline lineno="58"><highlight class="normal"></highlight><highlight class="comment">/*<sp/>Exported<sp/>constants<sp/>--------------------------------------------------------*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="59"><highlight class="normal"></highlight></codeline>
+<codeline lineno="63" refid="group__TRAP__Exported__Constants_1gae32a71f252a88ee8251f4a8ba032f1e1" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_TRAP_API_VERSION<sp/>CSK_DRIVER_VERSION_MAJOR_MINOR(1,0)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="64" refid="group__TRAP__Exported__Constants_1gad8ae83fcdf9c3a3124c75de4fff6e2b3" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_TRAP_DRV_VERSION<sp/>CSK_DRIVER_VERSION_MAJOR_MINOR(1,1)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="65"><highlight class="normal"></highlight></codeline>
+<codeline lineno="70"><highlight class="normal"></highlight><highlight class="comment">/*<sp/>Exported<sp/>macro<sp/>------------------------------------------------------------*/</highlight></codeline>
+<codeline lineno="80"><highlight class="normal"></highlight><highlight class="comment">/*<sp/>Exported<sp/>functions<sp/>--------------------------------------------------------*/</highlight></codeline>
+<codeline lineno="88" refid="group__TRAP__Exported__Functions__Group1_1ga151cb76cd9416e9f13a10452e2e7d073" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/><ref refid="group__TRAP__Exported__Functions__Group1_1ga151cb76cd9416e9f13a10452e2e7d073" kindref="member">TRAP</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="89" refid="group__TRAP__Exported__Functions__Group1_1gac70f1cad8d098ded0c536d36ded86faf" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="group__TRAP__Exported__Functions__Group1_1gac70f1cad8d098ded0c536d36ded86faf" kindref="member">HAL_TRAP_Initialize</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*res);</highlight></codeline>
+<codeline lineno="90" refid="group__TRAP__Exported__Functions__Group1_1ga59866ab80108b0cc5808a1c5f6df12d2" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="group__TRAP__Exported__Functions__Group1_1ga59866ab80108b0cc5808a1c5f6df12d2" kindref="member">HAL_TRAP_Uninitialize</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*res);</highlight></codeline>
+<codeline lineno="91"><highlight class="normal"></highlight></codeline>
+<codeline lineno="100" refid="group__TRAP__Exported__Functions__Group2_1ga0835f86c7cbf56b23736a6acbf8d228b" refkind="member"><highlight class="normal"><ref refid="Driver__Common_8h_1a5bb0cc88f57371dda97b753ecd447a99" kindref="member">CSK_DRIVER_VERSION</ref><sp/><ref refid="group__TRAP__Exported__Functions__Group2_1ga0835f86c7cbf56b23736a6acbf8d228b" kindref="member">HAL_TRAP_GetVersion</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="101" refid="group__TRAP__Exported__Functions__Group2_1gad998486cb41ff5d911e9cf673aa760f7" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="group__TRAP__Exported__Functions__Group2_1gad998486cb41ff5d911e9cf673aa760f7" kindref="member">HAL_TRAP_Channel_Enable</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/>res,<sp/>uint32_t<sp/>channels);</highlight></codeline>
+<codeline lineno="102" refid="group__TRAP__Exported__Functions__Group2_1gada1a72f75ce3f9ecb133fb07f44eecd4" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="group__TRAP__Exported__Functions__Group2_1gada1a72f75ce3f9ecb133fb07f44eecd4" kindref="member">HAL_TRAP_Channel_Disable</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/>res,<sp/>uint32_t<sp/>channels);</highlight></codeline>
+<codeline lineno="103" refid="group__TRAP__Exported__Functions__Group2_1gadb5c793b1f6b9c8e8c43e44413ade685" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="group__TRAP__Exported__Functions__Group2_1gadb5c793b1f6b9c8e8c43e44413ade685" kindref="member">HAL_TRAP_SwapFunction</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/>res,<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/>orifun,<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/>newfun);</highlight></codeline>
+<codeline lineno="104" refid="group__TRAP__Exported__Functions__Group2_1ga835cdd3917c069cc62b60668c66703ca" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="group__TRAP__Exported__Functions__Group2_1ga835cdd3917c069cc62b60668c66703ca" kindref="member">HAL_TRAP_DataInstead</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/>res,<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/>oriaddr,<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/>newaddr);</highlight></codeline>
+<codeline lineno="105"><highlight class="normal"></highlight></codeline>
+<codeline lineno="123"><highlight class="normal"></highlight><highlight class="preprocessor">#ifdef<sp/>__cplusplus</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="124"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="125"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="126"><highlight class="normal"></highlight></codeline>
+<codeline lineno="127"><highlight class="normal"></highlight><highlight class="preprocessor">#endif<sp/></highlight><highlight class="comment">/*<sp/>__CSK_DRIVER_TRAP_H<sp/>*/</highlight><highlight class="preprocessor"></highlight></codeline>
+    </programlisting>
+    <location file="arcs-base/hal/chip/arcs/include/Driver_TRAP.h"/>
+  </compounddef>
+</doxygen>

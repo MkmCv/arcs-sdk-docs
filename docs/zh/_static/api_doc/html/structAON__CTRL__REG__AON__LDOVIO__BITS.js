@@ -1,0 +1,8 @@
+var structAON__CTRL__REG__AON__LDOVIO__BITS =
+[
+    [ "LDOVIO_AON_LOW_ILOSS_BYPASS", "structAON__CTRL__REG__AON__LDOVIO__BITS.html#ade62632e5b003fefb1e4b61ba2d3da9a", null ],
+    [ "LDOVIO_AON_SEL_VOUT", "structAON__CTRL__REG__AON__LDOVIO__BITS.html#ac2b6f631d812142a6eb8629092eeb0f2", null ],
+    [ "LDOVIO_AON_SEL_VOUT_FRC", "structAON__CTRL__REG__AON__LDOVIO__BITS.html#a03110c584698279249ef3eea6440b19e", null ],
+    [ "LDOVIO_AON_VTUNE", "structAON__CTRL__REG__AON__LDOVIO__BITS.html#a7565f81e813de01b3e9a5a11fb91b068", null ],
+    [ "RESV_9_31", "structAON__CTRL__REG__AON__LDOVIO__BITS.html#a0b39d3d96757e631ef5b7a43539875d7", null ]
+];

@@ -1,0 +1,9 @@
+var structCMN__BUSCFG__REG__SYSPLL__CFG0__BITS =
+[
+    [ "RESV_23_31", "structCMN__BUSCFG__REG__SYSPLL__CFG0__BITS.html#a745159ab80bd43b7540bf2d5f57048ec", null ],
+    [ "SYSPLL_CALIB_EN", "structCMN__BUSCFG__REG__SYSPLL__CFG0__BITS.html#a492d7e932ab2d05e23c9df631782f99f", null ],
+    [ "SYSPLL_ENABLE", "structCMN__BUSCFG__REG__SYSPLL__CFG0__BITS.html#a019a057800682cc4e30285953c410cb3", null ],
+    [ "SYSPLL_FC_EN_CNT", "structCMN__BUSCFG__REG__SYSPLL__CFG0__BITS.html#aabf6844d30028a14a377a5b3b4a99106", null ],
+    [ "SYSPLL_LOCK", "structCMN__BUSCFG__REG__SYSPLL__CFG0__BITS.html#a0123d82483254c86d2a54ace3f9b8c57", null ],
+    [ "SYSPLL_LOCK_CNT", "structCMN__BUSCFG__REG__SYSPLL__CFG0__BITS.html#a474e50d7dbf151c4c25bd70dba181fad", null ]
+];

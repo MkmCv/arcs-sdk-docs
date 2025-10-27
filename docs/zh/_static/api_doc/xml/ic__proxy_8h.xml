@@ -1,0 +1,224 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="ic__proxy_8h" kind="file" language="C++">
+    <compoundname>ic_proxy.h</compoundname>
+    <includes refid="lsf__client_2ic__stream_8h" local="yes">ic_stream.h</includes>
+    <includes refid="lsf__client_2ic__allocator_8h" local="yes">ic_allocator.h</includes>
+    <includedby refid="xtts__app_8c" local="yes">components/lis_algo/algo/xttsservice/xtts_app.c</includedby>
+    <includedby refid="xtts__service_8c" local="yes">components/lis_algo/algo/xttsservice/xtts_service.c</includedby>
+    <incdepgraph>
+      <node id="12">
+        <label>ic_allocator.h</label>
+        <link refid="lsf__client_2ic__allocator_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+        <childnode refid="9" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="10" relation="include">
+        </childnode>
+      </node>
+      <node id="3">
+        <label>ic_common.h</label>
+        <link refid="lsf__client_2ic__common_8h"/>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+      </node>
+      <node id="1">
+        <label>arcs-base/hal/chip/arcs/include/lsf_client/ic_proxy.h</label>
+        <link refid="ic__proxy_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="12" relation="include">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>ic_stream.h</label>
+        <link refid="lsf__client_2ic__stream_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+        <childnode refid="9" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="10" relation="include">
+        </childnode>
+        <childnode refid="11" relation="include">
+        </childnode>
+      </node>
+      <node id="7">
+        <label>FreeRTOS.h</label>
+      </node>
+      <node id="11">
+        <label>fifo.h</label>
+      </node>
+      <node id="9">
+        <label>semphr.h</label>
+      </node>
+      <node id="6">
+        <label>stdbool.h</label>
+      </node>
+      <node id="5">
+        <label>stddef.h</label>
+      </node>
+      <node id="4">
+        <label>stdint.h</label>
+      </node>
+      <node id="10">
+        <label>string.h</label>
+      </node>
+      <node id="8">
+        <label>task.h</label>
+      </node>
+    </incdepgraph>
+    <invincdepgraph>
+      <node id="1">
+        <label>arcs-base/hal/chip/arcs/include/lsf_client/ic_proxy.h</label>
+        <link refid="ic__proxy_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>components/lis_algo/algo/xttsservice/xtts_app.c</label>
+        <link refid="xtts__app_8c"/>
+      </node>
+      <node id="3">
+        <label>components/lis_algo/algo/xttsservice/xtts_service.c</label>
+        <link refid="xtts__service_8c"/>
+      </node>
+    </invincdepgraph>
+    <sectiondef kind="func">
+      <memberdef kind="function" id="ic__proxy_8h_1aa287c5c947ecedcc551d9fdcf314ae54" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void IC_Proxy_init</definition>
+        <argsstring>(void)</argsstring>
+        <name>IC_Proxy_init</name>
+        <param>
+          <type>void</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/lsf_client/ic_proxy.h" line="12" column="6" declfile="arcs-base/hal/chip/arcs/include/lsf_client/ic_proxy.h" declline="12" declcolumn="6"/>
+      </memberdef>
+      <memberdef kind="function" id="ic__proxy_8h_1ab4b1ad07982211a217eb555330c969b4" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="lsf__client_2ic__stream_8h_1ab8b8af48986648b999b863eded3662e7" kindref="member">ICStream</ref> *</type>
+        <definition>ICStream * IC_Proxy_getRemoteICStream</definition>
+        <argsstring>(ICStream *addr, int requestObjID)</argsstring>
+        <name>IC_Proxy_getRemoteICStream</name>
+        <param>
+          <type><ref refid="lsf__client_2ic__stream_8h_1ab8b8af48986648b999b863eded3662e7" kindref="member">ICStream</ref> *</type>
+          <declname>addr</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>requestObjID</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/lsf_client/ic_proxy.h" line="15" column="10" declfile="arcs-base/hal/chip/arcs/include/lsf_client/ic_proxy.h" declline="15" declcolumn="10"/>
+      </memberdef>
+      <memberdef kind="function" id="ic__proxy_8h_1a1db4f06f48ef65e2c6afe93e9c41d6a4" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="lsf__client_2ic__allocator_8h_1aa5d3007a0257c4e50f806a6a3f68ec4a" kindref="member">IC_Allocator</ref> *</type>
+        <definition>IC_Allocator * IC_Proxy_getRemoteICAllocator</definition>
+        <argsstring>(IC_Allocator *addr, int requestObjID)</argsstring>
+        <name>IC_Proxy_getRemoteICAllocator</name>
+        <param>
+          <type><ref refid="lsf__client_2ic__allocator_8h_1aa5d3007a0257c4e50f806a6a3f68ec4a" kindref="member">IC_Allocator</ref> *</type>
+          <declname>addr</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>requestObjID</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/lsf_client/ic_proxy.h" line="18" column="14" declfile="arcs-base/hal/chip/arcs/include/lsf_client/ic_proxy.h" declline="18" declcolumn="14"/>
+      </memberdef>
+      <memberdef kind="function" id="ic__proxy_8h_1a1e486689ceb7ab7b87cc4c8ec9ebf398" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void *</type>
+        <definition>void * IC_Proxy_getRemoteFence</definition>
+        <argsstring>(int requestObjID)</argsstring>
+        <name>IC_Proxy_getRemoteFence</name>
+        <param>
+          <type>int</type>
+          <declname>requestObjID</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/lsf_client/ic_proxy.h" line="20" column="6" declfile="arcs-base/hal/chip/arcs/include/lsf_client/ic_proxy.h" declline="20" declcolumn="6"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="preprocessor">#ifndef<sp/>__IC_SERVICE_H__</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="2"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>__IC_SERVICE_H__</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="3"><highlight class="normal"></highlight></codeline>
+<codeline lineno="4"><highlight class="normal"></highlight><highlight class="preprocessor">#ifdef<sp/>__cplusplus</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="5"><highlight class="normal"></highlight><highlight class="keyword">extern</highlight><highlight class="normal"><sp/></highlight><highlight class="stringliteral">&quot;C&quot;</highlight><highlight class="normal"><sp/>{</highlight></codeline>
+<codeline lineno="6"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="7"><highlight class="normal"></highlight></codeline>
+<codeline lineno="8"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="lsf__server_2ic__stream_8h" kindref="compound">ic_stream.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="9"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="lsf__server_2ic__allocator_8h" kindref="compound">ic_allocator.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="10"><highlight class="normal"></highlight></codeline>
+<codeline lineno="11"><highlight class="normal"></highlight><highlight class="comment">//<sp/>初始化Proxy,<sp/>初始化内置rpc机制,<sp/>注册到rpc</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="12" refid="ic__proxy_8h_1aa287c5c947ecedcc551d9fdcf314ae54" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="ic__proxy_8h_1aa287c5c947ecedcc551d9fdcf314ae54" kindref="member">IC_Proxy_init</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="13"><highlight class="normal"></highlight></codeline>
+<codeline lineno="14"><highlight class="normal"></highlight><highlight class="comment">//<sp/>获取远程对象</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="15" refid="ic__proxy_8h_1ab4b1ad07982211a217eb555330c969b4" refkind="member"><highlight class="normal"><ref refid="lsf__client_2ic__stream_8h_1ab8b8af48986648b999b863eded3662e7" kindref="member">ICStream</ref><sp/>*<ref refid="ic__proxy_8h_1ab4b1ad07982211a217eb555330c969b4" kindref="member">IC_Proxy_getRemoteICStream</ref>(<ref refid="lsf__client_2ic__stream_8h_1ab8b8af48986648b999b863eded3662e7" kindref="member">ICStream</ref><sp/>*<ref refid="img__stream_8h_1ab439e3a90339e2e8ca8f82d4557a34e5" kindref="member">addr</ref>,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>requestObjID);</highlight></codeline>
+<codeline lineno="16"><highlight class="normal"></highlight></codeline>
+<codeline lineno="17"><highlight class="normal"></highlight><highlight class="comment">//<sp/>获取远程对象</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="18" refid="ic__proxy_8h_1a1db4f06f48ef65e2c6afe93e9c41d6a4" refkind="member"><highlight class="normal"><ref refid="lsf__client_2ic__allocator_8h_1aa5d3007a0257c4e50f806a6a3f68ec4a" kindref="member">IC_Allocator</ref><sp/>*<ref refid="ic__proxy_8h_1a1db4f06f48ef65e2c6afe93e9c41d6a4" kindref="member">IC_Proxy_getRemoteICAllocator</ref>(<ref refid="lsf__client_2ic__allocator_8h_1aa5d3007a0257c4e50f806a6a3f68ec4a" kindref="member">IC_Allocator</ref><sp/>*<ref refid="img__stream_8h_1ab439e3a90339e2e8ca8f82d4557a34e5" kindref="member">addr</ref>,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>requestObjID);</highlight></codeline>
+<codeline lineno="19"><highlight class="normal"></highlight></codeline>
+<codeline lineno="20" refid="ic__proxy_8h_1a1e486689ceb7ab7b87cc4c8ec9ebf398" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*<ref refid="ic__proxy_8h_1a1e486689ceb7ab7b87cc4c8ec9ebf398" kindref="member">IC_Proxy_getRemoteFence</ref>(</highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>requestObjID);</highlight></codeline>
+<codeline lineno="21"><highlight class="normal"></highlight></codeline>
+<codeline lineno="22"><highlight class="normal"></highlight><highlight class="preprocessor">#ifdef<sp/>__cplusplus</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="23"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="24"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="25"><highlight class="normal"></highlight></codeline>
+<codeline lineno="26"><highlight class="normal"></highlight><highlight class="preprocessor">#endif<sp/></highlight><highlight class="comment">/*<sp/>__IC_SERVICE_H__<sp/>*/</highlight><highlight class="preprocessor"></highlight></codeline>
+    </programlisting>
+    <location file="arcs-base/hal/chip/arcs/include/lsf_client/ic_proxy.h"/>
+  </compounddef>
+</doxygen>

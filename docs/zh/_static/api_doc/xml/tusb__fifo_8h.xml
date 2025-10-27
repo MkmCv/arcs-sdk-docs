@@ -1,0 +1,263 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="tusb__fifo_8h" kind="file" language="C++">
+    <compoundname>tusb_fifo.h</compoundname>
+    <includes local="no">stdint.h</includes>
+    <includes local="no">stdbool.h</includes>
+    <includedby refid="tusb__fifo_8c" local="yes">arcs-base/hal/chip/arcs/driver/usb_subsys/common/tusb_fifo.c</includedby>
+    <includedby refid="usbd__pvt_8h" local="yes">arcs-base/hal/chip/arcs/driver/usb_subsys/device/usbd_pvt.h</includedby>
+    <includedby refid="tusb_8h" local="yes">arcs-base/hal/chip/arcs/driver/usb_subsys/tusb.h</includedby>
+    <incdepgraph>
+      <node id="1">
+        <label>arcs-base/hal/chip/arcs/driver/usb_subsys/common/tusb_fifo.h</label>
+        <link refid="tusb__fifo_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="3">
+        <label>stdbool.h</label>
+      </node>
+      <node id="2">
+        <label>stdint.h</label>
+      </node>
+    </incdepgraph>
+    <invincdepgraph>
+      <node id="2">
+        <label>arcs-base/hal/chip/arcs/driver/usb_subsys/common/tusb_fifo.c</label>
+        <link refid="tusb__fifo_8c"/>
+      </node>
+      <node id="1">
+        <label>arcs-base/hal/chip/arcs/driver/usb_subsys/common/tusb_fifo.h</label>
+        <link refid="tusb__fifo_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+      </node>
+      <node id="3">
+        <label>arcs-base/hal/chip/arcs/driver/usb_subsys/device/usbd_pvt.h</label>
+        <link refid="usbd__pvt_8h"/>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+      </node>
+      <node id="4">
+        <label>arcs-base/hal/chip/arcs/driver/usb_subsys/tusb.c</label>
+        <link refid="tusb_8c"/>
+      </node>
+      <node id="7">
+        <label>arcs-base/hal/chip/arcs/driver/usb_subsys/tusb.h</label>
+        <link refid="tusb_8h"/>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+        <childnode refid="10" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+      </node>
+      <node id="9">
+        <label>components/tinyusb-appclass/adb/adb.c</label>
+        <link refid="adb_8c"/>
+      </node>
+      <node id="5">
+        <label>components/tinyusb-appclass/adb/adb_device.c</label>
+        <link refid="adb__device_8c"/>
+      </node>
+      <node id="8">
+        <label>components/tinyusb-appclass/adb/adb_device.h</label>
+        <link refid="adb__device_8h"/>
+        <childnode refid="9" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+      </node>
+      <node id="10">
+        <label>components/tinyusb-appclass/adb/adb_sync.c</label>
+        <link refid="adb__sync_8c"/>
+      </node>
+      <node id="6">
+        <label>components/tinyusb-appclass/tusb_appclass.c</label>
+        <link refid="tusb__appclass_8c"/>
+      </node>
+    </invincdepgraph>
+    <innerclass refid="structtu__fifo__t" prot="public">tu_fifo_t</innerclass>
+    <sectiondef kind="define">
+      <member refid="group__group__fifo_1gab610ade742c60cd8b64d5d36d0da29a7" kind="define"><name>CFG_FIFO_MUTEX</name></member>
+      <member refid="group__group__fifo_1gad6e7d6f336dc52aff128ff9c6f78629e" kind="define"><name>TU_FIFO_INIT</name></member>
+      <member refid="group__group__fifo_1gadc108fc75d67a2abb74b6ec757854414" kind="define"><name>TU_FIFO_DEF</name></member>
+    </sectiondef>
+    <sectiondef kind="func">
+      <member refid="group__group__fifo_1ga65fe88400fba4084c52902af52d6ff24" kind="function"><name>tu_fifo_set_overwritable</name></member>
+      <member refid="group__group__fifo_1gaf629a02b7f0b2dc380bfdc1d8ca05723" kind="function"><name>tu_fifo_clear</name></member>
+      <member refid="group__group__fifo_1ga4dfb40d48350bdff5c7f47321703d886" kind="function"><name>tu_fifo_config</name></member>
+      <member refid="group__group__fifo_1ga234020f7be9fd274d264e718f5057a55" kind="function"><name>tu_fifo_write</name></member>
+      <member refid="group__group__fifo_1ga87bb1cdf2a8fa5c16e12dded661c8890" kind="function"><name>tu_fifo_write_n</name></member>
+      <member refid="group__group__fifo_1ga4040200fcdcc9322efd78ea36c8c59c0" kind="function"><name>tu_fifo_read</name></member>
+      <member refid="group__group__fifo_1gac2550100e64724b1c1e29fe59735499d" kind="function"><name>tu_fifo_read_n</name></member>
+      <member refid="group__group__fifo_1ga684d4d6e2b06c6713a70226c5f1089da" kind="function"><name>tu_fifo_peek_at</name></member>
+      <member refid="group__group__fifo_1gaad30aec2484b84a9d3fefedb560c8847" kind="function"><name>tu_fifo_peek_at_n</name></member>
+      <member refid="group__group__fifo_1ga0653c4e3af5b0b2766ff72264f5836b7" kind="function"><name>tu_fifo_count</name></member>
+      <member refid="group__group__fifo_1gaa5cdd73cfc43bdeb9f33d2a91cd8cabd" kind="function"><name>tu_fifo_empty</name></member>
+      <member refid="group__group__fifo_1ga95d78a54edecd53be4edcf12ead73bf0" kind="function"><name>tu_fifo_full</name></member>
+      <member refid="group__group__fifo_1gad2d0f1eebd7dd8681de575cb3e005368" kind="function"><name>tu_fifo_remaining</name></member>
+      <member refid="group__group__fifo_1ga05fa5f34756ab3cc587d6c0e23958e84" kind="function"><name>tu_fifo_overflowed</name></member>
+      <member refid="group__group__fifo_1ga0d6091eaa8ac247eaccd47e9d236a5db" kind="function"><name>tu_fifo_correct_read_pointer</name></member>
+      <member refid="group__group__fifo_1ga87198188f8f33ae6b7feeda5f5bc9d37" kind="function"><name>tu_fifo_advance_write_pointer</name></member>
+      <member refid="group__group__fifo_1gaa05a92001ed3fd2b9f14e2656bc88e23" kind="function"><name>tu_fifo_advance_read_pointer</name></member>
+      <member refid="group__group__fifo_1ga4522a2b07dccd007d8801a6064418fb5" kind="function"><name>tu_fifo_peek</name></member>
+      <member refid="group__group__fifo_1ga29c1704096c7583248716c3b8c202105" kind="function"><name>tu_fifo_depth</name></member>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="comment">/*</highlight></codeline>
+<codeline lineno="2"><highlight class="comment"><sp/>*<sp/>The<sp/>MIT<sp/>License<sp/>(MIT)</highlight></codeline>
+<codeline lineno="3"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="4"><highlight class="comment"><sp/>*<sp/>Copyright<sp/>(c)<sp/>2019<sp/>Ha<sp/>Thach<sp/>(tinyusb.org)</highlight></codeline>
+<codeline lineno="5"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="6"><highlight class="comment"><sp/>*<sp/>Permission<sp/>is<sp/>hereby<sp/>granted,<sp/>free<sp/>of<sp/>charge,<sp/>to<sp/>any<sp/>person<sp/>obtaining<sp/>a<sp/>copy</highlight></codeline>
+<codeline lineno="7"><highlight class="comment"><sp/>*<sp/>of<sp/>this<sp/>software<sp/>and<sp/>associated<sp/>documentation<sp/>files<sp/>(the<sp/>&quot;Software&quot;),<sp/>to<sp/>deal</highlight></codeline>
+<codeline lineno="8"><highlight class="comment"><sp/>*<sp/>in<sp/>the<sp/>Software<sp/>without<sp/>restriction,<sp/>including<sp/>without<sp/>limitation<sp/>the<sp/>rights</highlight></codeline>
+<codeline lineno="9"><highlight class="comment"><sp/>*<sp/>to<sp/>use,<sp/>copy,<sp/>modify,<sp/>merge,<sp/>publish,<sp/>distribute,<sp/>sublicense,<sp/>and/or<sp/>sell</highlight></codeline>
+<codeline lineno="10"><highlight class="comment"><sp/>*<sp/>copies<sp/>of<sp/>the<sp/>Software,<sp/>and<sp/>to<sp/>permit<sp/>persons<sp/>to<sp/>whom<sp/>the<sp/>Software<sp/>is</highlight></codeline>
+<codeline lineno="11"><highlight class="comment"><sp/>*<sp/>furnished<sp/>to<sp/>do<sp/>so,<sp/>subject<sp/>to<sp/>the<sp/>following<sp/>conditions:</highlight></codeline>
+<codeline lineno="12"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="13"><highlight class="comment"><sp/>*<sp/>The<sp/>above<sp/>copyright<sp/>notice<sp/>and<sp/>this<sp/>permission<sp/>notice<sp/>shall<sp/>be<sp/>included<sp/>in</highlight></codeline>
+<codeline lineno="14"><highlight class="comment"><sp/>*<sp/>all<sp/>copies<sp/>or<sp/>substantial<sp/>portions<sp/>of<sp/>the<sp/>Software.</highlight></codeline>
+<codeline lineno="15"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="16"><highlight class="comment"><sp/>*<sp/>THE<sp/>SOFTWARE<sp/>IS<sp/>PROVIDED<sp/>&quot;AS<sp/>IS&quot;,<sp/>WITHOUT<sp/>WARRANTY<sp/>OF<sp/>ANY<sp/>KIND,<sp/>EXPRESS<sp/>OR</highlight></codeline>
+<codeline lineno="17"><highlight class="comment"><sp/>*<sp/>IMPLIED,<sp/>INCLUDING<sp/>BUT<sp/>NOT<sp/>LIMITED<sp/>TO<sp/>THE<sp/>WARRANTIES<sp/>OF<sp/>MERCHANTABILITY,</highlight></codeline>
+<codeline lineno="18"><highlight class="comment"><sp/>*<sp/>FITNESS<sp/>FOR<sp/>A<sp/>PARTICULAR<sp/>PURPOSE<sp/>AND<sp/>NONINFRINGEMENT.<sp/>IN<sp/>NO<sp/>EVENT<sp/>SHALL<sp/>THE</highlight></codeline>
+<codeline lineno="19"><highlight class="comment"><sp/>*<sp/>AUTHORS<sp/>OR<sp/>COPYRIGHT<sp/>HOLDERS<sp/>BE<sp/>LIABLE<sp/>FOR<sp/>ANY<sp/>CLAIM,<sp/>DAMAGES<sp/>OR<sp/>OTHER</highlight></codeline>
+<codeline lineno="20"><highlight class="comment"><sp/>*<sp/>LIABILITY,<sp/>WHETHER<sp/>IN<sp/>AN<sp/>ACTION<sp/>OF<sp/>CONTRACT,<sp/>TORT<sp/>OR<sp/>OTHERWISE,<sp/>ARISING<sp/>FROM,</highlight></codeline>
+<codeline lineno="21"><highlight class="comment"><sp/>*<sp/>OUT<sp/>OF<sp/>OR<sp/>IN<sp/>CONNECTION<sp/>WITH<sp/>THE<sp/>SOFTWARE<sp/>OR<sp/>THE<sp/>USE<sp/>OR<sp/>OTHER<sp/>DEALINGS<sp/>IN</highlight></codeline>
+<codeline lineno="22"><highlight class="comment"><sp/>*<sp/>THE<sp/>SOFTWARE.</highlight></codeline>
+<codeline lineno="23"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="24"><highlight class="comment"><sp/>*<sp/>This<sp/>file<sp/>is<sp/>part<sp/>of<sp/>the<sp/>TinyUSB<sp/>stack.</highlight></codeline>
+<codeline lineno="25"><highlight class="comment"><sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="26"><highlight class="normal"></highlight></codeline>
+<codeline lineno="31"><highlight class="normal"></highlight><highlight class="preprocessor">#ifndef<sp/>_TUSB_FIFO_H_</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="32"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>_TUSB_FIFO_H_</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="33"><highlight class="normal"></highlight></codeline>
+<codeline lineno="34"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Due<sp/>to<sp/>the<sp/>use<sp/>of<sp/>unmasked<sp/>pointers,<sp/>this<sp/>FIFO<sp/>does<sp/>not<sp/>suffer<sp/>from<sp/>loosing</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="35"><highlight class="normal"></highlight><highlight class="comment">//<sp/>one<sp/>item<sp/>slice.<sp/>Furthermore,<sp/>write<sp/>and<sp/>read<sp/>operations<sp/>are<sp/>completely</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="36"><highlight class="normal"></highlight><highlight class="comment">//<sp/>decoupled<sp/>as<sp/>write<sp/>and<sp/>read<sp/>functions<sp/>do<sp/>not<sp/>modify<sp/>a<sp/>common<sp/>state.<sp/>Henceforth,</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="37"><highlight class="normal"></highlight><highlight class="comment">//<sp/>writing<sp/>or<sp/>reading<sp/>from<sp/>the<sp/>FIFO<sp/>within<sp/>an<sp/>ISR<sp/>is<sp/>safe<sp/>as<sp/>long<sp/>as<sp/>no<sp/>other</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="38"><highlight class="normal"></highlight><highlight class="comment">//<sp/>process<sp/>(thread<sp/>or<sp/>ISR)<sp/>interferes.</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="39"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Also,<sp/>this<sp/>FIFO<sp/>is<sp/>ready<sp/>to<sp/>be<sp/>used<sp/>in<sp/>combination<sp/>with<sp/>a<sp/>DMA<sp/>as<sp/>the<sp/>write<sp/>and</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="40"><highlight class="normal"></highlight><highlight class="comment">//<sp/>read<sp/>pointers<sp/>can<sp/>be<sp/>updated<sp/>from<sp/>within<sp/>a<sp/>DMA<sp/>ISR.<sp/>Overflows<sp/>are<sp/>detectable</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="41"><highlight class="normal"></highlight><highlight class="comment">//<sp/>within<sp/>a<sp/>certain<sp/>number<sp/>(see<sp/>tu_fifo_overflow()).</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="42"><highlight class="normal"></highlight></codeline>
+<codeline lineno="43"><highlight class="normal"></highlight><highlight class="comment">//<sp/>mutex<sp/>is<sp/>only<sp/>needed<sp/>for<sp/>RTOS</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="44"><highlight class="normal"></highlight><highlight class="comment">//<sp/>for<sp/>OS<sp/>None,<sp/>we<sp/>don&apos;t<sp/>get<sp/>preempted</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="45" refid="group__group__fifo_1gab610ade742c60cd8b64d5d36d0da29a7" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CFG_FIFO_MUTEX<sp/><sp/><sp/><sp/><sp/><sp/>(CFG_TUSB_OS<sp/>!=<sp/>OPT_OS_NONE)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="46"><highlight class="normal"></highlight></codeline>
+<codeline lineno="47"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;stdint.h&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="48"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;stdbool.h&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="49"><highlight class="normal"></highlight></codeline>
+<codeline lineno="50"><highlight class="normal"></highlight><highlight class="preprocessor">#ifdef<sp/>__cplusplus</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="51"><highlight class="normal"></highlight><highlight class="keyword">extern</highlight><highlight class="normal"><sp/></highlight><highlight class="stringliteral">&quot;C&quot;</highlight><highlight class="normal"><sp/>{</highlight></codeline>
+<codeline lineno="52"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="53"><highlight class="normal"></highlight></codeline>
+<codeline lineno="54"><highlight class="normal"></highlight><highlight class="preprocessor">#if<sp/>CFG_FIFO_MUTEX</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="55"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>tu_fifo_mutex_t<sp/><sp/>osal_mutex_t</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="56"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="57"><highlight class="normal"></highlight></codeline>
+<codeline lineno="58"><highlight class="normal"></highlight></codeline>
+<codeline lineno="62" refid="structtu__fifo__t" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">struct</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="63"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="64" refid="group__group__fifo_1ga570fa564e26d90d5c1631af59cef2127" refkind="member"><highlight class="normal"><sp/><sp/>uint8_t*<sp/><ref refid="group__group__fifo_1ga570fa564e26d90d5c1631af59cef2127" kindref="member">buffer</ref><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>;<sp/></highlight></codeline>
+<codeline lineno="65" refid="group__group__fifo_1ga3dfff98adc95216871ffd2bfb91d36e6" refkind="member"><highlight class="normal"><sp/><sp/>uint16_t<sp/><ref refid="group__group__fifo_1ga3dfff98adc95216871ffd2bfb91d36e6" kindref="member">depth</ref><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>;<sp/></highlight></codeline>
+<codeline lineno="66" refid="group__group__fifo_1ga5172287e3ceda83c23472c7578bcef77" refkind="member"><highlight class="normal"><sp/><sp/>uint16_t<sp/><ref refid="group__group__fifo_1ga5172287e3ceda83c23472c7578bcef77" kindref="member">item_size</ref><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>;<sp/></highlight></codeline>
+<codeline lineno="67" refid="group__group__fifo_1gad05e8eafcf249b93b84cd8e7056d052d" refkind="member"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="group__group__fifo_1gad05e8eafcf249b93b84cd8e7056d052d" kindref="member">overwritable</ref><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>;</highlight></codeline>
+<codeline lineno="68"><highlight class="normal"></highlight></codeline>
+<codeline lineno="69" refid="group__group__fifo_1ga583d3d061ee89b506abfe10b21ed662a" refkind="member"><highlight class="normal"><sp/><sp/>uint16_t<sp/><ref refid="group__group__fifo_1ga583d3d061ee89b506abfe10b21ed662a" kindref="member">max_pointer_idx</ref><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>;<sp/></highlight></codeline>
+<codeline lineno="70" refid="group__group__fifo_1ga604fcc93deb53d672b353ae6813e2c6f" refkind="member"><highlight class="normal"><sp/><sp/>uint16_t<sp/><ref refid="group__group__fifo_1ga604fcc93deb53d672b353ae6813e2c6f" kindref="member">non_used_index_space</ref><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>;<sp/></highlight></codeline>
+<codeline lineno="71"><highlight class="normal"></highlight></codeline>
+<codeline lineno="72" refid="group__group__fifo_1gabece2dadd1a2d7015998565faffe2cf3" refkind="member"><highlight class="normal"><sp/><sp/></highlight><highlight class="keyword">volatile</highlight><highlight class="normal"><sp/>uint16_t<sp/><ref refid="group__group__fifo_1gabece2dadd1a2d7015998565faffe2cf3" kindref="member">wr_idx</ref><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>;<sp/></highlight></codeline>
+<codeline lineno="73" refid="group__group__fifo_1ga17a02116369813e3db1f3241a96f7dc5" refkind="member"><highlight class="normal"><sp/><sp/></highlight><highlight class="keyword">volatile</highlight><highlight class="normal"><sp/>uint16_t<sp/><ref refid="group__group__fifo_1ga17a02116369813e3db1f3241a96f7dc5" kindref="member">rd_idx</ref><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>;<sp/></highlight></codeline>
+<codeline lineno="74"><highlight class="normal"></highlight></codeline>
+<codeline lineno="75"><highlight class="normal"></highlight><highlight class="preprocessor">#if<sp/>CFG_FIFO_MUTEX</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="76"><highlight class="normal"><sp/><sp/>tu_fifo_mutex_t<sp/>mutex;</highlight></codeline>
+<codeline lineno="77"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="78"><highlight class="normal"></highlight></codeline>
+<codeline lineno="79"><highlight class="normal">}<sp/><ref refid="structtu__fifo__t" kindref="compound">tu_fifo_t</ref>;</highlight></codeline>
+<codeline lineno="80"><highlight class="normal"></highlight></codeline>
+<codeline lineno="81" refid="group__group__fifo_1gad6e7d6f336dc52aff128ff9c6f78629e" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>TU_FIFO_INIT(_buffer,<sp/>_depth,<sp/>_type,<sp/>_overwritable)<sp/>\</highlight></codeline>
+<codeline lineno="82"><highlight class="preprocessor">{<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>\</highlight></codeline>
+<codeline lineno="83"><highlight class="preprocessor"><sp/><sp/>.buffer<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>=<sp/>_buffer,<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>\</highlight></codeline>
+<codeline lineno="84"><highlight class="preprocessor"><sp/><sp/>.depth<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>=<sp/>_depth,<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>\</highlight></codeline>
+<codeline lineno="85"><highlight class="preprocessor"><sp/><sp/>.item_size<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>=<sp/>sizeof(_type),<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>\</highlight></codeline>
+<codeline lineno="86"><highlight class="preprocessor"><sp/><sp/>.overwritable<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>=<sp/>_overwritable,<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>\</highlight></codeline>
+<codeline lineno="87"><highlight class="preprocessor"><sp/><sp/>.max_pointer_idx<sp/><sp/><sp/><sp/><sp/><sp/>=<sp/>2*(_depth)-1,<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>\</highlight></codeline>
+<codeline lineno="88"><highlight class="preprocessor"><sp/><sp/>.non_used_index_space<sp/>=<sp/>UINT16_MAX<sp/>-<sp/>(2*(_depth)-1)<sp/><sp/><sp/><sp/><sp/><sp/><sp/>\</highlight></codeline>
+<codeline lineno="89"><highlight class="preprocessor">}</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="90"><highlight class="normal"></highlight></codeline>
+<codeline lineno="91" refid="group__group__fifo_1gadc108fc75d67a2abb74b6ec757854414" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>TU_FIFO_DEF(_name,<sp/>_depth,<sp/>_type,<sp/>_overwritable)<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>\</highlight></codeline>
+<codeline lineno="92"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>uint8_t<sp/>_name##_buf[_depth*sizeof(_type)];<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>\</highlight></codeline>
+<codeline lineno="93"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>tu_fifo_t<sp/>_name<sp/>=<sp/>TU_FIFO_INIT(_name##_buf,<sp/>_depth,<sp/>_type,<sp/>_overwritable)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="94"><highlight class="normal"></highlight></codeline>
+<codeline lineno="95"><highlight class="normal"></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="group__group__fifo_1ga65fe88400fba4084c52902af52d6ff24" kindref="member">tu_fifo_set_overwritable</ref>(<ref refid="structtu__fifo__t" kindref="compound">tu_fifo_t</ref><sp/>*f,<sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>overwritable);</highlight></codeline>
+<codeline lineno="96"><highlight class="normal"></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="group__group__fifo_1gaf629a02b7f0b2dc380bfdc1d8ca05723" kindref="member">tu_fifo_clear</ref>(<ref refid="structtu__fifo__t" kindref="compound">tu_fifo_t</ref><sp/>*f);</highlight></codeline>
+<codeline lineno="97"><highlight class="normal"></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="group__group__fifo_1ga4dfb40d48350bdff5c7f47321703d886" kindref="member">tu_fifo_config</ref>(<ref refid="structtu__fifo__t" kindref="compound">tu_fifo_t</ref><sp/>*f,<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/><ref refid="structbuffer" kindref="compound">buffer</ref>,<sp/>uint16_t<sp/>depth,<sp/>uint16_t<sp/>item_size,<sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>overwritable);</highlight></codeline>
+<codeline lineno="98"><highlight class="normal"></highlight></codeline>
+<codeline lineno="99"><highlight class="normal"></highlight><highlight class="preprocessor">#if<sp/>CFG_FIFO_MUTEX</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="100"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">inline</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>tu_fifo_config_mutex(<ref refid="structtu__fifo__t" kindref="compound">tu_fifo_t</ref><sp/>*f,<sp/>tu_fifo_mutex_t<sp/>mutex_hdl)</highlight></codeline>
+<codeline lineno="101"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="102"><highlight class="normal"><sp/><sp/>f-&gt;mutex<sp/>=<sp/>mutex_hdl;</highlight></codeline>
+<codeline lineno="103"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="104"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="105"><highlight class="normal"></highlight></codeline>
+<codeline lineno="106"><highlight class="normal"></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><ref refid="group__group__fifo_1ga234020f7be9fd274d264e718f5057a55" kindref="member">tu_fifo_write</ref><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(<ref refid="structtu__fifo__t" kindref="compound">tu_fifo_t</ref>*<sp/>f,<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>*<sp/>p_data);</highlight></codeline>
+<codeline lineno="107"><highlight class="normal">uint16_t<sp/><ref refid="group__group__fifo_1ga87bb1cdf2a8fa5c16e12dded661c8890" kindref="member">tu_fifo_write_n</ref><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(<ref refid="structtu__fifo__t" kindref="compound">tu_fifo_t</ref>*<sp/>f,<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>*<sp/>p_data,<sp/>uint16_t<sp/>count);</highlight></codeline>
+<codeline lineno="108"><highlight class="normal"></highlight></codeline>
+<codeline lineno="109"><highlight class="normal"></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><ref refid="group__group__fifo_1ga4040200fcdcc9322efd78ea36c8c59c0" kindref="member">tu_fifo_read</ref><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(<ref refid="structtu__fifo__t" kindref="compound">tu_fifo_t</ref>*<sp/>f,<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*<sp/>p_buffer);</highlight></codeline>
+<codeline lineno="110"><highlight class="normal">uint16_t<sp/><ref refid="group__group__fifo_1gac2550100e64724b1c1e29fe59735499d" kindref="member">tu_fifo_read_n</ref><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(<ref refid="structtu__fifo__t" kindref="compound">tu_fifo_t</ref>*<sp/>f,<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*<sp/>p_buffer,<sp/>uint16_t<sp/>count);</highlight></codeline>
+<codeline lineno="111"><highlight class="normal"></highlight></codeline>
+<codeline lineno="112"><highlight class="normal"></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><ref refid="group__group__fifo_1ga684d4d6e2b06c6713a70226c5f1089da" kindref="member">tu_fifo_peek_at</ref><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(<ref refid="structtu__fifo__t" kindref="compound">tu_fifo_t</ref>*<sp/>f,<sp/>uint16_t<sp/>pos,<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*<sp/>p_buffer);</highlight></codeline>
+<codeline lineno="113"><highlight class="normal">uint16_t<sp/><ref refid="group__group__fifo_1gaad30aec2484b84a9d3fefedb560c8847" kindref="member">tu_fifo_peek_at_n</ref><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(<ref refid="structtu__fifo__t" kindref="compound">tu_fifo_t</ref>*<sp/>f,<sp/>uint16_t<sp/>pos,<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*<sp/>p_buffer,<sp/>uint16_t<sp/>n);</highlight></codeline>
+<codeline lineno="114"><highlight class="normal"></highlight></codeline>
+<codeline lineno="115"><highlight class="normal">uint16_t<sp/><ref refid="group__group__fifo_1ga0653c4e3af5b0b2766ff72264f5836b7" kindref="member">tu_fifo_count</ref><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(<ref refid="structtu__fifo__t" kindref="compound">tu_fifo_t</ref>*<sp/>f);</highlight></codeline>
+<codeline lineno="116"><highlight class="normal"></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><ref refid="group__group__fifo_1gaa5cdd73cfc43bdeb9f33d2a91cd8cabd" kindref="member">tu_fifo_empty</ref><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(<ref refid="structtu__fifo__t" kindref="compound">tu_fifo_t</ref>*<sp/>f);</highlight></codeline>
+<codeline lineno="117"><highlight class="normal"></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><ref refid="group__group__fifo_1ga95d78a54edecd53be4edcf12ead73bf0" kindref="member">tu_fifo_full</ref><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(<ref refid="structtu__fifo__t" kindref="compound">tu_fifo_t</ref>*<sp/>f);</highlight></codeline>
+<codeline lineno="118"><highlight class="normal">uint16_t<sp/><ref refid="group__group__fifo_1gad2d0f1eebd7dd8681de575cb3e005368" kindref="member">tu_fifo_remaining</ref><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(<ref refid="structtu__fifo__t" kindref="compound">tu_fifo_t</ref>*<sp/>f);</highlight></codeline>
+<codeline lineno="119"><highlight class="normal"></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><ref refid="group__group__fifo_1ga05fa5f34756ab3cc587d6c0e23958e84" kindref="member">tu_fifo_overflowed</ref><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(<ref refid="structtu__fifo__t" kindref="compound">tu_fifo_t</ref>*<sp/>f);</highlight></codeline>
+<codeline lineno="120"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><ref refid="group__group__fifo_1ga0d6091eaa8ac247eaccd47e9d236a5db" kindref="member">tu_fifo_correct_read_pointer</ref><sp/><sp/><sp/>(<ref refid="structtu__fifo__t" kindref="compound">tu_fifo_t</ref>*<sp/>f);</highlight></codeline>
+<codeline lineno="121"><highlight class="normal"></highlight></codeline>
+<codeline lineno="122"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Pointer<sp/>modifications<sp/>intended<sp/>to<sp/>be<sp/>used<sp/>in<sp/>combinations<sp/>with<sp/>DMAs.</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="123"><highlight class="normal"></highlight><highlight class="comment">//<sp/>USE<sp/>WITH<sp/>CARE<sp/>-<sp/>NO<sp/>SAFTY<sp/>CHECKS<sp/>CONDUCTED<sp/>HERE!<sp/>NOT<sp/>MUTEX<sp/>PROTECTED!</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="124"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><ref refid="group__group__fifo_1ga87198188f8f33ae6b7feeda5f5bc9d37" kindref="member">tu_fifo_advance_write_pointer</ref><sp/><sp/>(<ref refid="structtu__fifo__t" kindref="compound">tu_fifo_t</ref><sp/>*f,<sp/>uint16_t<sp/>n);</highlight></codeline>
+<codeline lineno="125"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><ref refid="group__group__fifo_1gaa05a92001ed3fd2b9f14e2656bc88e23" kindref="member">tu_fifo_advance_read_pointer</ref><sp/><sp/><sp/>(<ref refid="structtu__fifo__t" kindref="compound">tu_fifo_t</ref><sp/>*f,<sp/>uint16_t<sp/>n);</highlight></codeline>
+<codeline lineno="126"><highlight class="normal"></highlight></codeline>
+<codeline lineno="127" refid="group__group__fifo_1ga4522a2b07dccd007d8801a6064418fb5" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">inline</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="group__group__fifo_1ga4522a2b07dccd007d8801a6064418fb5" kindref="member">tu_fifo_peek</ref>(<ref refid="structtu__fifo__t" kindref="compound">tu_fifo_t</ref>*<sp/>f,<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*<sp/>p_buffer)</highlight></codeline>
+<codeline lineno="128"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="129"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="group__group__fifo_1ga684d4d6e2b06c6713a70226c5f1089da" kindref="member">tu_fifo_peek_at</ref>(f,<sp/>0,<sp/>p_buffer);</highlight></codeline>
+<codeline lineno="130"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="131"><highlight class="normal"></highlight></codeline>
+<codeline lineno="132" refid="group__group__fifo_1ga29c1704096c7583248716c3b8c202105" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">inline</highlight><highlight class="normal"><sp/>uint16_t<sp/><ref refid="group__group__fifo_1ga29c1704096c7583248716c3b8c202105" kindref="member">tu_fifo_depth</ref>(<ref refid="structtu__fifo__t" kindref="compound">tu_fifo_t</ref>*<sp/>f)</highlight></codeline>
+<codeline lineno="133"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="134"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>f-&gt;<ref refid="group__group__fifo_1ga3dfff98adc95216871ffd2bfb91d36e6" kindref="member">depth</ref>;</highlight></codeline>
+<codeline lineno="135"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="136"><highlight class="normal"></highlight></codeline>
+<codeline lineno="137"><highlight class="normal"></highlight><highlight class="preprocessor">#ifdef<sp/>__cplusplus</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="138"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="139"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="140"><highlight class="normal"></highlight></codeline>
+<codeline lineno="141"><highlight class="normal"></highlight><highlight class="preprocessor">#endif<sp/></highlight><highlight class="comment">/*<sp/>_TUSB_FIFO_H_<sp/>*/</highlight><highlight class="preprocessor"></highlight></codeline>
+    </programlisting>
+    <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/common/tusb_fifo.h"/>
+  </compounddef>
+</doxygen>

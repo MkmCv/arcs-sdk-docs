@@ -1,0 +1,13 @@
+var structAUDIO__CODEC__REG__AUD__R18__DAC__CTRL3__BITS =
+[
+    [ "DAC_DITH_BYPASS", "structAUDIO__CODEC__REG__AUD__R18__DAC__CTRL3__BITS.html#ad59e4a85a524610a1dcddebc149ca173", null ],
+    [ "DAC_DITH_NTF_EN", "structAUDIO__CODEC__REG__AUD__R18__DAC__CTRL3__BITS.html#ad2d6d98dcc88de69a717813bb98d8124", null ],
+    [ "DAC_DITH_TYPE", "structAUDIO__CODEC__REG__AUD__R18__DAC__CTRL3__BITS.html#af42335d46931f436972e98f4587ade66", null ],
+    [ "DAC_DWA_TYPE", "structAUDIO__CODEC__REG__AUD__R18__DAC__CTRL3__BITS.html#a85cb06b440f2d613c711e2570a8767ab", null ],
+    [ "DAC_SD_AMUTE_EN", "structAUDIO__CODEC__REG__AUD__R18__DAC__CTRL3__BITS.html#ad0006e9892c9e33114e6b4a7b6d37905", null ],
+    [ "DAC_SD_AMUTE_TYPE", "structAUDIO__CODEC__REG__AUD__R18__DAC__CTRL3__BITS.html#a7eaaff78b2827263e142a57723bab4af", null ],
+    [ "DAC_SD_LEVEL_SEL", "structAUDIO__CODEC__REG__AUD__R18__DAC__CTRL3__BITS.html#aa273f5bb64d87ea594ba78f6be49fc2c", null ],
+    [ "DAC_SD_NZ", "structAUDIO__CODEC__REG__AUD__R18__DAC__CTRL3__BITS.html#aff10e843e1233ef8b03724407c89a005", null ],
+    [ "DAC_SD_RSTN", "structAUDIO__CODEC__REG__AUD__R18__DAC__CTRL3__BITS.html#a9754eaed5e911e4755853f36cb3c649b", null ],
+    [ "RESV_14_31", "structAUDIO__CODEC__REG__AUD__R18__DAC__CTRL3__BITS.html#ad70fe4c797488c6b8d4c753ab571202c", null ]
+];

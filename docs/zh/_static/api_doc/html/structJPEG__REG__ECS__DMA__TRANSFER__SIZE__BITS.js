@@ -1,0 +1,5 @@
+var structJPEG__REG__ECS__DMA__TRANSFER__SIZE__BITS =
+[
+    [ "EDMA_SIZE", "structJPEG__REG__ECS__DMA__TRANSFER__SIZE__BITS.html#ad008dac33290f35176f8435c1ce29669", null ],
+    [ "RESV_20_31", "structJPEG__REG__ECS__DMA__TRANSFER__SIZE__BITS.html#a36feda9ab277539299c0287174517c2b", null ]
+];

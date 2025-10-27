@@ -1,0 +1,7 @@
+var structWIFI__MDMCFG__REG__TXCTRL0__BITS =
+[
+    [ "RESV_10_15", "structWIFI__MDMCFG__REG__TXCTRL0__BITS.html#af3207830cc76c510793221acaebcec91", null ],
+    [ "RESV_26_31", "structWIFI__MDMCFG__REG__TXCTRL0__BITS.html#acc517ee38e9697c5314f1860621291e3", null ],
+    [ "TXSTART_DELTA_DELAY", "structWIFI__MDMCFG__REG__TXCTRL0__BITS.html#a0446f0d4e85b495c08deea4e4c1c1236", null ],
+    [ "TXSTARTDELAY", "structWIFI__MDMCFG__REG__TXCTRL0__BITS.html#a06b97544eb14ae90c8f9f673ae18f4c3", null ]
+];

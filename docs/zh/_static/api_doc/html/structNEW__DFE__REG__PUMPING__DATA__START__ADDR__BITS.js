@@ -1,0 +1,5 @@
+var structNEW__DFE__REG__PUMPING__DATA__START__ADDR__BITS =
+[
+    [ "REG_PUMPING_DATA_START_ADDR", "structNEW__DFE__REG__PUMPING__DATA__START__ADDR__BITS.html#a1ca0655498db1357cb5afcf11ba380ba", null ],
+    [ "RESV_7_31", "structNEW__DFE__REG__PUMPING__DATA__START__ADDR__BITS.html#a8604e50bfe25651b841aeee4dc9563e0", null ]
+];

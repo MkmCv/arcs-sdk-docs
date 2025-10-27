@@ -1,0 +1,351 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="hid__host_8c" kind="file" language="C++">
+    <compoundname>hid_host.c</compoundname>
+    <includes refid="tusb__option_8h" local="yes">tusb_option.h</includes>
+    <incdepgraph>
+      <node id="1">
+        <label>arcs-base/hal/chip/arcs/driver/usb_subsys/class/hid/hid_host.c</label>
+        <link refid="hid__host_8c"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+      <node id="3">
+        <label>tusb_config.h</label>
+        <link refid="tusb__config_8h"/>
+      </node>
+      <node id="2">
+        <label>tusb_option.h</label>
+        <link refid="tusb__option_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+    </incdepgraph>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="comment">/*<sp/></highlight></codeline>
+<codeline lineno="2"><highlight class="comment"><sp/>*<sp/>The<sp/>MIT<sp/>License<sp/>(MIT)</highlight></codeline>
+<codeline lineno="3"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="4"><highlight class="comment"><sp/>*<sp/>Copyright<sp/>(c)<sp/>2019<sp/>Ha<sp/>Thach<sp/>(tinyusb.org)</highlight></codeline>
+<codeline lineno="5"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="6"><highlight class="comment"><sp/>*<sp/>Permission<sp/>is<sp/>hereby<sp/>granted,<sp/>free<sp/>of<sp/>charge,<sp/>to<sp/>any<sp/>person<sp/>obtaining<sp/>a<sp/>copy</highlight></codeline>
+<codeline lineno="7"><highlight class="comment"><sp/>*<sp/>of<sp/>this<sp/>software<sp/>and<sp/>associated<sp/>documentation<sp/>files<sp/>(the<sp/>&quot;Software&quot;),<sp/>to<sp/>deal</highlight></codeline>
+<codeline lineno="8"><highlight class="comment"><sp/>*<sp/>in<sp/>the<sp/>Software<sp/>without<sp/>restriction,<sp/>including<sp/>without<sp/>limitation<sp/>the<sp/>rights</highlight></codeline>
+<codeline lineno="9"><highlight class="comment"><sp/>*<sp/>to<sp/>use,<sp/>copy,<sp/>modify,<sp/>merge,<sp/>publish,<sp/>distribute,<sp/>sublicense,<sp/>and/or<sp/>sell</highlight></codeline>
+<codeline lineno="10"><highlight class="comment"><sp/>*<sp/>copies<sp/>of<sp/>the<sp/>Software,<sp/>and<sp/>to<sp/>permit<sp/>persons<sp/>to<sp/>whom<sp/>the<sp/>Software<sp/>is</highlight></codeline>
+<codeline lineno="11"><highlight class="comment"><sp/>*<sp/>furnished<sp/>to<sp/>do<sp/>so,<sp/>subject<sp/>to<sp/>the<sp/>following<sp/>conditions:</highlight></codeline>
+<codeline lineno="12"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="13"><highlight class="comment"><sp/>*<sp/>The<sp/>above<sp/>copyright<sp/>notice<sp/>and<sp/>this<sp/>permission<sp/>notice<sp/>shall<sp/>be<sp/>included<sp/>in</highlight></codeline>
+<codeline lineno="14"><highlight class="comment"><sp/>*<sp/>all<sp/>copies<sp/>or<sp/>substantial<sp/>portions<sp/>of<sp/>the<sp/>Software.</highlight></codeline>
+<codeline lineno="15"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="16"><highlight class="comment"><sp/>*<sp/>THE<sp/>SOFTWARE<sp/>IS<sp/>PROVIDED<sp/>&quot;AS<sp/>IS&quot;,<sp/>WITHOUT<sp/>WARRANTY<sp/>OF<sp/>ANY<sp/>KIND,<sp/>EXPRESS<sp/>OR</highlight></codeline>
+<codeline lineno="17"><highlight class="comment"><sp/>*<sp/>IMPLIED,<sp/>INCLUDING<sp/>BUT<sp/>NOT<sp/>LIMITED<sp/>TO<sp/>THE<sp/>WARRANTIES<sp/>OF<sp/>MERCHANTABILITY,</highlight></codeline>
+<codeline lineno="18"><highlight class="comment"><sp/>*<sp/>FITNESS<sp/>FOR<sp/>A<sp/>PARTICULAR<sp/>PURPOSE<sp/>AND<sp/>NONINFRINGEMENT.<sp/>IN<sp/>NO<sp/>EVENT<sp/>SHALL<sp/>THE</highlight></codeline>
+<codeline lineno="19"><highlight class="comment"><sp/>*<sp/>AUTHORS<sp/>OR<sp/>COPYRIGHT<sp/>HOLDERS<sp/>BE<sp/>LIABLE<sp/>FOR<sp/>ANY<sp/>CLAIM,<sp/>DAMAGES<sp/>OR<sp/>OTHER</highlight></codeline>
+<codeline lineno="20"><highlight class="comment"><sp/>*<sp/>LIABILITY,<sp/>WHETHER<sp/>IN<sp/>AN<sp/>ACTION<sp/>OF<sp/>CONTRACT,<sp/>TORT<sp/>OR<sp/>OTHERWISE,<sp/>ARISING<sp/>FROM,</highlight></codeline>
+<codeline lineno="21"><highlight class="comment"><sp/>*<sp/>OUT<sp/>OF<sp/>OR<sp/>IN<sp/>CONNECTION<sp/>WITH<sp/>THE<sp/>SOFTWARE<sp/>OR<sp/>THE<sp/>USE<sp/>OR<sp/>OTHER<sp/>DEALINGS<sp/>IN</highlight></codeline>
+<codeline lineno="22"><highlight class="comment"><sp/>*<sp/>THE<sp/>SOFTWARE.</highlight></codeline>
+<codeline lineno="23"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="24"><highlight class="comment"><sp/>*<sp/>This<sp/>file<sp/>is<sp/>part<sp/>of<sp/>the<sp/>TinyUSB<sp/>stack.</highlight></codeline>
+<codeline lineno="25"><highlight class="comment"><sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="26"><highlight class="normal"></highlight></codeline>
+<codeline lineno="27"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="tusb__option_8h" kindref="compound">tusb_option.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="28"><highlight class="normal"></highlight></codeline>
+<codeline lineno="29"><highlight class="normal"></highlight><highlight class="preprocessor">#if<sp/>(TUSB_OPT_HOST_ENABLED<sp/>&amp;&amp;<sp/>HOST_CLASS_HID)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="30"><highlight class="normal"></highlight></codeline>
+<codeline lineno="31"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="tusb__common_8h" kindref="compound">common/tusb_common.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="32"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="hid__host_8h" kindref="compound">hid_host.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="33"><highlight class="normal"></highlight></codeline>
+<codeline lineno="34"><highlight class="normal"></highlight><highlight class="comment">//--------------------------------------------------------------------+</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="35"><highlight class="normal"></highlight><highlight class="comment">//<sp/>MACRO<sp/>CONSTANT<sp/>TYPEDEF</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="36"><highlight class="normal"></highlight><highlight class="comment">//--------------------------------------------------------------------+</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="37"><highlight class="normal"></highlight></codeline>
+<codeline lineno="38"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal">{</highlight></codeline>
+<codeline lineno="39"><highlight class="normal"><sp/><sp/>uint8_t<sp/><sp/>itf_num;</highlight></codeline>
+<codeline lineno="40"><highlight class="normal"><sp/><sp/>uint8_t<sp/><sp/>ep_in;</highlight></codeline>
+<codeline lineno="41"><highlight class="normal"><sp/><sp/>uint8_t<sp/><sp/>ep_out;</highlight></codeline>
+<codeline lineno="42"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><sp/><sp/><sp/><sp/>valid;</highlight></codeline>
+<codeline lineno="43"><highlight class="normal"></highlight></codeline>
+<codeline lineno="44"><highlight class="normal"><sp/><sp/>uint16_t<sp/>report_size;</highlight></codeline>
+<codeline lineno="45"><highlight class="normal">}hidh_interface_t;</highlight></codeline>
+<codeline lineno="46"><highlight class="normal"></highlight></codeline>
+<codeline lineno="47"><highlight class="normal"></highlight><highlight class="comment">//--------------------------------------------------------------------+</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="48"><highlight class="normal"></highlight><highlight class="comment">//<sp/>HID<sp/>Interface<sp/>common<sp/>functions</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="49"><highlight class="normal"></highlight><highlight class="comment">//--------------------------------------------------------------------+</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="50"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">inline</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>hidh_interface_open(uint8_t<sp/>rhport,<sp/>uint8_t<sp/>dev_addr,<sp/>uint8_t<sp/>interface_number,<sp/><ref refid="structTU__ATTR__PACKED" kindref="compound">tusb_desc_endpoint_t</ref><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>*p_endpoint_desc,<sp/>hidh_interface_t<sp/>*p_hid)</highlight></codeline>
+<codeline lineno="51"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="52"><highlight class="normal"><sp/><sp/><ref refid="tusb__verify_8h_1a1ead83e69ebb5cc4507317ea4613ac6a" kindref="member">TU_ASSERT</ref>(<sp/>usbh_edpt_open(rhport,<sp/>dev_addr,<sp/>p_endpoint_desc)<sp/>);</highlight></codeline>
+<codeline lineno="53"><highlight class="normal"></highlight></codeline>
+<codeline lineno="54"><highlight class="normal"><sp/><sp/>p_hid-&gt;ep_in<sp/><sp/><sp/><sp/><sp/><sp/><sp/>=<sp/>p_endpoint_desc-&gt;<ref refid="structTU__ATTR__PACKED_1acb4657509bfbb26aacf7c5f6fd8817b9" kindref="member">bEndpointAddress</ref>;</highlight></codeline>
+<codeline lineno="55"><highlight class="normal"><sp/><sp/>p_hid-&gt;report_size<sp/>=<sp/>p_endpoint_desc-&gt;<ref refid="structTU__ATTR__PACKED_1a6b5e5242adc48416485ba5c180d9dbd5" kindref="member">wMaxPacketSize</ref>.<ref refid="structTU__ATTR__PACKED_1_1TU__ATTR__PACKED_1a1f718a4f3707b79dba3342d9c378e0d7" kindref="member">size</ref>;<sp/></highlight><highlight class="comment">//<sp/>TODO<sp/>get<sp/>size<sp/>from<sp/>report<sp/>descriptor</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="56"><highlight class="normal"><sp/><sp/>p_hid-&gt;itf_num<sp/><sp/><sp/><sp/><sp/>=<sp/>interface_number;</highlight></codeline>
+<codeline lineno="57"><highlight class="normal"><sp/><sp/>p_hid-&gt;valid<sp/><sp/><sp/><sp/><sp/><sp/><sp/>=<sp/></highlight><highlight class="keyword">true</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="58"><highlight class="normal"></highlight></codeline>
+<codeline lineno="59"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">true</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="60"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="61"><highlight class="normal"></highlight></codeline>
+<codeline lineno="62"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">inline</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>hidh_interface_close(hidh_interface_t<sp/>*p_hid)</highlight></codeline>
+<codeline lineno="63"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="64"><highlight class="normal"><sp/><sp/><ref refid="group__Group__CommonH_1ga28df73e545a0328d76424dc7b52d776b" kindref="member">tu_memclr</ref>(p_hid,<sp/></highlight><highlight class="keyword">sizeof</highlight><highlight class="normal">(hidh_interface_t));</highlight></codeline>
+<codeline lineno="65"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="66"><highlight class="normal"></highlight></codeline>
+<codeline lineno="67"><highlight class="normal"></highlight><highlight class="comment">//<sp/>called<sp/>from<sp/>public<sp/>API<sp/>need<sp/>to<sp/>validate<sp/>parameters</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="68"><highlight class="normal"><ref refid="group__Group__Error_1ga225612897c510054ef4026586562f716" kindref="member">tusb_error_t</ref><sp/>hidh_interface_get_report(uint8_t<sp/>dev_addr,<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*<sp/>report,<sp/>hidh_interface_t<sp/>*p_hid)</highlight></codeline>
+<codeline lineno="69"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="70"><highlight class="normal"><sp/><sp/></highlight><highlight class="comment">//-------------<sp/>parameters<sp/>validation<sp/>-------------//</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="71"><highlight class="normal"><sp/><sp/></highlight><highlight class="comment">//<sp/>TODO<sp/>change<sp/>to<sp/>use<sp/>is<sp/>configured<sp/>function</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="72"><highlight class="normal"><sp/><sp/><ref refid="tusb__verify_8h_1a1ead83e69ebb5cc4507317ea4613ac6a" kindref="member">TU_ASSERT</ref>(<ref refid="group__USBDef__Type_1gga338a80b2964f1b2fd8ce2bc6b349579da78a7ee60dd91b618bb5216e5605b5770" kindref="member">TUSB_DEVICE_STATE_CONFIGURED</ref><sp/>==<sp/>tuh_device_get_state(dev_addr),<sp/><ref refid="group__Group__Error_1gga225612897c510054ef4026586562f716a3902a6d0c2fbef7b3d544d11d0a4cdd0" kindref="member">TUSB_ERROR_DEVICE_NOT_READY</ref>);</highlight></codeline>
+<codeline lineno="73"><highlight class="normal"><sp/><sp/><ref refid="tusb__verify_8h_1afb6b8e4dd651848b2c84cc0e5013ca27" kindref="member">TU_VERIFY</ref>(report,<sp/><ref refid="group__Group__Error_1gga225612897c510054ef4026586562f716a9c9045a5fa7d061251cf8db1b279503f" kindref="member">TUSB_ERROR_INVALID_PARA</ref>);</highlight></codeline>
+<codeline lineno="74"><highlight class="normal"><sp/><sp/><ref refid="tusb__verify_8h_1a1ead83e69ebb5cc4507317ea4613ac6a" kindref="member">TU_ASSERT</ref>(!hcd_edpt_busy(dev_addr,<sp/>p_hid-&gt;ep_in),<sp/><ref refid="group__Group__Error_1gga225612897c510054ef4026586562f716a0b0428b4d1e46693325f531fdc299ede" kindref="member">TUSB_ERROR_INTERFACE_IS_BUSY</ref>);</highlight></codeline>
+<codeline lineno="75"><highlight class="normal"></highlight></codeline>
+<codeline lineno="76"><highlight class="normal"><sp/><sp/><ref refid="tusb__verify_8h_1a1ead83e69ebb5cc4507317ea4613ac6a" kindref="member">TU_ASSERT</ref>(<sp/>usbh_edpt_xfer(dev_addr,<sp/>p_hid-&gt;ep_in,<sp/>report,<sp/>p_hid-&gt;report_size)<sp/>)<sp/>;</highlight></codeline>
+<codeline lineno="77"><highlight class="normal"></highlight></codeline>
+<codeline lineno="78"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="group__Group__Error_1gga225612897c510054ef4026586562f716ad8dd2c4af04f01b8d0011cae589ba25f" kindref="member">TUSB_ERROR_NONE</ref>;</highlight></codeline>
+<codeline lineno="79"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="80"><highlight class="normal"></highlight></codeline>
+<codeline lineno="81"><highlight class="normal"></highlight><highlight class="comment">//--------------------------------------------------------------------+</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="82"><highlight class="normal"></highlight><highlight class="comment">//<sp/>KEYBOARD</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="83"><highlight class="normal"></highlight><highlight class="comment">//--------------------------------------------------------------------+</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="84"><highlight class="normal"></highlight><highlight class="preprocessor">#if<sp/>CFG_TUH_HID_KEYBOARD</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="85"><highlight class="normal"></highlight></codeline>
+<codeline lineno="86"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/>hidh_interface_t<sp/>keyboardh_data[CFG_TUSB_HOST_DEVICE_MAX];<sp/></highlight><highlight class="comment">//<sp/>does<sp/>not<sp/>have<sp/>addr0,<sp/>index<sp/>=<sp/>dev_address-1</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="87"><highlight class="normal"></highlight></codeline>
+<codeline lineno="88"><highlight class="normal"></highlight><highlight class="comment">//-------------<sp/>KEYBOARD<sp/>PUBLIC<sp/>API<sp/>(parameter<sp/>validation<sp/>required)<sp/>-------------//</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="89"><highlight class="normal"></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><sp/><ref refid="group__Keyboard__Host_1gaccce581a219b4aa8f66f16fbdd62a9dc" kindref="member">tuh_hid_keyboard_is_mounted</ref>(uint8_t<sp/>dev_addr)</highlight></codeline>
+<codeline lineno="90"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="91"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>tuh_device_is_configured(dev_addr)<sp/>&amp;&amp;<sp/>(keyboardh_data[dev_addr-1].ep_in<sp/>!=<sp/>0);</highlight></codeline>
+<codeline lineno="92"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="93"><highlight class="normal"></highlight></codeline>
+<codeline lineno="94"><highlight class="normal"><ref refid="group__Group__Error_1ga225612897c510054ef4026586562f716" kindref="member">tusb_error_t</ref><sp/><ref refid="group__Keyboard__Host_1ga5b4e99881894c8038618a9f779a3ad52" kindref="member">tuh_hid_keyboard_get_report</ref>(uint8_t<sp/>dev_addr,<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/>p_report)</highlight></codeline>
+<codeline lineno="95"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="96"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>hidh_interface_get_report(dev_addr,<sp/>p_report,<sp/>&amp;keyboardh_data[dev_addr-1]);</highlight></codeline>
+<codeline lineno="97"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="98"><highlight class="normal"></highlight></codeline>
+<codeline lineno="99"><highlight class="normal"></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="group__Keyboard__Host_1ga3d98b1effaa8f898b068644fa857050c" kindref="member">tuh_hid_keyboard_is_busy</ref>(uint8_t<sp/>dev_addr)</highlight></codeline>
+<codeline lineno="100"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="101"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><sp/><ref refid="group__Keyboard__Host_1gaccce581a219b4aa8f66f16fbdd62a9dc" kindref="member">tuh_hid_keyboard_is_mounted</ref>(dev_addr)<sp/>&amp;&amp;<sp/>hcd_edpt_busy(dev_addr,<sp/>keyboardh_data[dev_addr-1].ep_in);</highlight></codeline>
+<codeline lineno="102"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="103"><highlight class="normal"></highlight></codeline>
+<codeline lineno="104"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="105"><highlight class="normal"></highlight></codeline>
+<codeline lineno="106"><highlight class="normal"></highlight><highlight class="comment">//--------------------------------------------------------------------+</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="107"><highlight class="normal"></highlight><highlight class="comment">//<sp/>MOUSE</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="108"><highlight class="normal"></highlight><highlight class="comment">//--------------------------------------------------------------------+</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="109"><highlight class="normal"></highlight><highlight class="preprocessor">#if<sp/>CFG_TUH_HID_MOUSE</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="110"><highlight class="normal"></highlight></codeline>
+<codeline lineno="111"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/>hidh_interface_t<sp/>mouseh_data[CFG_TUSB_HOST_DEVICE_MAX];<sp/></highlight><highlight class="comment">//<sp/>does<sp/>not<sp/>have<sp/>addr0,<sp/>index<sp/>=<sp/>dev_address-1</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="112"><highlight class="normal"></highlight></codeline>
+<codeline lineno="113"><highlight class="normal"></highlight><highlight class="comment">//-------------<sp/>Public<sp/>API<sp/>-------------//</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="114"><highlight class="normal"></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="group__Mouse__Host_1ga2c1726f9a59504608f4f047763727749" kindref="member">tuh_hid_mouse_is_mounted</ref>(uint8_t<sp/>dev_addr)</highlight></codeline>
+<codeline lineno="115"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="116"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>tuh_device_is_configured(dev_addr)<sp/>&amp;&amp;<sp/>(mouseh_data[dev_addr-1].ep_in<sp/>!=<sp/>0);</highlight></codeline>
+<codeline lineno="117"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="118"><highlight class="normal"></highlight></codeline>
+<codeline lineno="119"><highlight class="normal"></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="group__Mouse__Host_1gaf6261cf36ceea298f38a6639ee99475a" kindref="member">tuh_hid_mouse_is_busy</ref>(uint8_t<sp/>dev_addr)</highlight></codeline>
+<codeline lineno="120"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="121"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><sp/><ref refid="group__Mouse__Host_1ga2c1726f9a59504608f4f047763727749" kindref="member">tuh_hid_mouse_is_mounted</ref>(dev_addr)<sp/>&amp;&amp;<sp/>hcd_edpt_busy(dev_addr,<sp/>mouseh_data[dev_addr-1].ep_in);</highlight></codeline>
+<codeline lineno="122"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="123"><highlight class="normal"></highlight></codeline>
+<codeline lineno="124"><highlight class="normal"><ref refid="group__Group__Error_1ga225612897c510054ef4026586562f716" kindref="member">tusb_error_t</ref><sp/><ref refid="group__Mouse__Host_1ga976c91da6652c3dab75d188de3eb3c8a" kindref="member">tuh_hid_mouse_get_report</ref>(uint8_t<sp/>dev_addr,<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*<sp/>report)</highlight></codeline>
+<codeline lineno="125"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="126"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>hidh_interface_get_report(dev_addr,<sp/>report,<sp/>&amp;mouseh_data[dev_addr-1]);</highlight></codeline>
+<codeline lineno="127"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="128"><highlight class="normal"></highlight></codeline>
+<codeline lineno="129"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="130"><highlight class="normal"></highlight></codeline>
+<codeline lineno="131"><highlight class="normal"></highlight><highlight class="comment">//--------------------------------------------------------------------+</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="132"><highlight class="normal"></highlight><highlight class="comment">//<sp/>GENERIC</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="133"><highlight class="normal"></highlight><highlight class="comment">//--------------------------------------------------------------------+</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="134"><highlight class="normal"></highlight><highlight class="preprocessor">#if<sp/>CFG_TUSB_HOST_HID_GENERIC</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="135"><highlight class="normal"></highlight></codeline>
+<codeline lineno="136"><highlight class="normal"></highlight><highlight class="comment">//STATIC_<sp/>struct<sp/>{</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="137"><highlight class="normal"></highlight><highlight class="comment">//<sp/><sp/>hidh_interface_info_t</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="138"><highlight class="normal"></highlight><highlight class="comment">//}<sp/>generic_data[CFG_TUSB_HOST_DEVICE_MAX];</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="139"><highlight class="normal"></highlight></codeline>
+<codeline lineno="140"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="141"><highlight class="normal"></highlight></codeline>
+<codeline lineno="142"><highlight class="normal"></highlight><highlight class="comment">//--------------------------------------------------------------------+</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="143"><highlight class="normal"></highlight><highlight class="comment">//<sp/>CLASS-USBH<sp/>API<sp/>(don&apos;t<sp/>require<sp/>to<sp/>verify<sp/>parameters)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="144"><highlight class="normal"></highlight><highlight class="comment">//--------------------------------------------------------------------+</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="145"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="group__ClassDriver__HID_1ga8613f691fb2432217df3a2bbb246811b" kindref="member">hidh_init</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">)</highlight></codeline>
+<codeline lineno="146"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="147"><highlight class="normal"></highlight><highlight class="preprocessor">#if<sp/>CFG_TUH_HID_KEYBOARD</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="148"><highlight class="normal"><sp/><sp/><ref refid="group__Group__CommonH_1ga28df73e545a0328d76424dc7b52d776b" kindref="member">tu_memclr</ref>(&amp;keyboardh_data,<sp/></highlight><highlight class="keyword">sizeof</highlight><highlight class="normal">(hidh_interface_t)*CFG_TUSB_HOST_DEVICE_MAX);</highlight></codeline>
+<codeline lineno="149"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="150"><highlight class="normal"></highlight></codeline>
+<codeline lineno="151"><highlight class="normal"></highlight><highlight class="preprocessor">#if<sp/>CFG_TUH_HID_MOUSE</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="152"><highlight class="normal"><sp/><sp/><ref refid="group__Group__CommonH_1ga28df73e545a0328d76424dc7b52d776b" kindref="member">tu_memclr</ref>(&amp;mouseh_data,<sp/></highlight><highlight class="keyword">sizeof</highlight><highlight class="normal">(hidh_interface_t)*CFG_TUSB_HOST_DEVICE_MAX);</highlight></codeline>
+<codeline lineno="153"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="154"><highlight class="normal"></highlight></codeline>
+<codeline lineno="155"><highlight class="normal"></highlight><highlight class="preprocessor">#if<sp/>CFG_TUSB_HOST_HID_GENERIC</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="156"><highlight class="normal"><sp/><sp/>hidh_generic_init();</highlight></codeline>
+<codeline lineno="157"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="158"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="159"><highlight class="normal"></highlight></codeline>
+<codeline lineno="160"><highlight class="normal"></highlight><highlight class="preprocessor">#if<sp/>0</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="161"><highlight class="normal"><ref refid="tusb__config_8h_1a360b21fa11ef498d9c4dc49428ab780f" kindref="member">CFG_TUSB_MEM_SECTION</ref><sp/>uint8_t<sp/>report_descriptor[256];</highlight></codeline>
+<codeline lineno="162"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="163"><highlight class="normal"></highlight></codeline>
+<codeline lineno="164"><highlight class="normal"></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="group__ClassDriver__HID_1gae6b360226c8016bf5cf3dc66b25fc613" kindref="member">hidh_open_subtask</ref>(uint8_t<sp/>rhport,<sp/>uint8_t<sp/>dev_addr,<sp/><ref refid="structTU__ATTR__PACKED" kindref="compound">tusb_desc_interface_t</ref><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>*p_interface_desc,<sp/>uint16_t<sp/>*p_length)</highlight></codeline>
+<codeline lineno="165"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="166"><highlight class="normal"><sp/><sp/>uint8_t<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>*p_desc<sp/>=<sp/>(uint8_t<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>*)<sp/>p_interface_desc;</highlight></codeline>
+<codeline lineno="167"><highlight class="normal"></highlight></codeline>
+<codeline lineno="168"><highlight class="normal"><sp/><sp/></highlight><highlight class="comment">//-------------<sp/>HID<sp/>descriptor<sp/>-------------//</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="169"><highlight class="normal"><sp/><sp/>p_desc<sp/>+=<sp/>p_desc[<ref refid="group__USBDef__Type_1ggabc3975f01f66a098a347a8262ff103e5a7b0bfe73ad193a4aab08993e9fabf428" kindref="member">DESC_OFFSET_LEN</ref>];</highlight></codeline>
+<codeline lineno="170"><highlight class="normal"><sp/><sp/><ref refid="structTU__ATTR__PACKED" kindref="compound">tusb_hid_descriptor_hid_t</ref><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>*p_desc_hid<sp/>=<sp/>(<ref refid="structTU__ATTR__PACKED" kindref="compound">tusb_hid_descriptor_hid_t</ref><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>*)<sp/>p_desc;</highlight></codeline>
+<codeline lineno="171"><highlight class="normal"><sp/><sp/><ref refid="tusb__verify_8h_1a1ead83e69ebb5cc4507317ea4613ac6a" kindref="member">TU_ASSERT</ref>(<ref refid="group__ClassDriver__HID__Common_1ggada1109e4f5b655f5244d782d22ff2dd8ad7d289340fe803bd96447a9283d38b20" kindref="member">HID_DESC_TYPE_HID</ref><sp/>==<sp/>p_desc_hid-&gt;<ref refid="structTU__ATTR__PACKED_1a9e26bc4754a94ae795bb9ec14cf5300d" kindref="member">bDescriptorType</ref>,<sp/><ref refid="group__Group__Error_1gga225612897c510054ef4026586562f716a9c9045a5fa7d061251cf8db1b279503f" kindref="member">TUSB_ERROR_INVALID_PARA</ref>);</highlight></codeline>
+<codeline lineno="172"><highlight class="normal"></highlight></codeline>
+<codeline lineno="173"><highlight class="normal"><sp/><sp/></highlight><highlight class="comment">//-------------<sp/>Endpoint<sp/>Descriptor<sp/>-------------//</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="174"><highlight class="normal"><sp/><sp/>p_desc<sp/>+=<sp/>p_desc[<ref refid="group__USBDef__Type_1ggabc3975f01f66a098a347a8262ff103e5a7b0bfe73ad193a4aab08993e9fabf428" kindref="member">DESC_OFFSET_LEN</ref>];</highlight></codeline>
+<codeline lineno="175"><highlight class="normal"><sp/><sp/><ref refid="structTU__ATTR__PACKED" kindref="compound">tusb_desc_endpoint_t</ref><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>*<sp/>p_endpoint_desc<sp/>=<sp/>(<ref refid="structTU__ATTR__PACKED" kindref="compound">tusb_desc_endpoint_t</ref><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>*)<sp/>p_desc;</highlight></codeline>
+<codeline lineno="176"><highlight class="normal"><sp/><sp/><ref refid="tusb__verify_8h_1a1ead83e69ebb5cc4507317ea4613ac6a" kindref="member">TU_ASSERT</ref>(<ref refid="group__USBDef__Type_1ggacb5e6c763fa4283e1be386759d1dfc13abab5f4629d2d2bf0fb2bd3189c1f02f3" kindref="member">TUSB_DESC_ENDPOINT</ref><sp/>==<sp/>p_endpoint_desc-&gt;<ref refid="structTU__ATTR__PACKED_1a9e26bc4754a94ae795bb9ec14cf5300d" kindref="member">bDescriptorType</ref>,<sp/><ref refid="group__Group__Error_1gga225612897c510054ef4026586562f716a9c9045a5fa7d061251cf8db1b279503f" kindref="member">TUSB_ERROR_INVALID_PARA</ref>);</highlight></codeline>
+<codeline lineno="177"><highlight class="normal"></highlight></codeline>
+<codeline lineno="178"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(<sp/><ref refid="group__ClassDriver__HID__Common_1ggae112a336cedb27cfceb990ef7505395ca08ced0936226fb6f5b46f2a842f7d510" kindref="member">HID_SUBCLASS_BOOT</ref><sp/>==<sp/>p_interface_desc-&gt;<ref refid="structTU__ATTR__PACKED_1ace0fdf8430d37ab5190b296d619432f2" kindref="member">bInterfaceSubClass</ref><sp/>)</highlight></codeline>
+<codeline lineno="179"><highlight class="normal"><sp/><sp/>{</highlight></codeline>
+<codeline lineno="180"><highlight class="normal"></highlight><highlight class="preprocessor"><sp/><sp/><sp/><sp/>#if<sp/>CFG_TUH_HID_KEYBOARD</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="181"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(<sp/><ref refid="group__ClassDriver__HID__Common_1gga90d00287412f4ba2286f2fd15173e6c7a230a1287ac2e27222537b12b4a16ebdd" kindref="member">HID_PROTOCOL_KEYBOARD</ref><sp/>==<sp/>p_interface_desc-&gt;<ref refid="structTU__ATTR__PACKED_1ae547f66a4366cf0b4800c5f709b1568a" kindref="member">bInterfaceProtocol</ref>)</highlight></codeline>
+<codeline lineno="182"><highlight class="normal"><sp/><sp/><sp/><sp/>{</highlight></codeline>
+<codeline lineno="183"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="tusb__verify_8h_1a1ead83e69ebb5cc4507317ea4613ac6a" kindref="member">TU_ASSERT</ref>(<sp/>hidh_interface_open(rhport,<sp/>dev_addr,<sp/>p_interface_desc-&gt;<ref refid="structTU__ATTR__PACKED_1aefc5a62ae8d855b9c79bdba0d33374c6" kindref="member">bInterfaceNumber</ref>,<sp/>p_endpoint_desc,<sp/>&amp;keyboardh_data[dev_addr-1])<sp/>);</highlight></codeline>
+<codeline lineno="184"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="group__Group__CommonH_1ga388a581d1aecaf7997543736ce04e003" kindref="member">TU_LOG2_HEX</ref>(keyboardh_data[dev_addr-1].ep_in);</highlight></codeline>
+<codeline lineno="185"><highlight class="normal"><sp/><sp/><sp/><sp/>}<sp/></highlight><highlight class="keywordflow">else</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="186"><highlight class="normal"></highlight><highlight class="preprocessor"><sp/><sp/><sp/><sp/>#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="187"><highlight class="normal"></highlight></codeline>
+<codeline lineno="188"><highlight class="normal"></highlight><highlight class="preprocessor"><sp/><sp/><sp/><sp/>#if<sp/>CFG_TUH_HID_MOUSE</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="189"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(<sp/><ref refid="group__ClassDriver__HID__Common_1gga90d00287412f4ba2286f2fd15173e6c7a67b7be71e51bd28589a418432474c06b" kindref="member">HID_PROTOCOL_MOUSE</ref><sp/>==<sp/>p_interface_desc-&gt;<ref refid="structTU__ATTR__PACKED_1ae547f66a4366cf0b4800c5f709b1568a" kindref="member">bInterfaceProtocol</ref>)</highlight></codeline>
+<codeline lineno="190"><highlight class="normal"><sp/><sp/><sp/><sp/>{</highlight></codeline>
+<codeline lineno="191"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="tusb__verify_8h_1a1ead83e69ebb5cc4507317ea4613ac6a" kindref="member">TU_ASSERT</ref><sp/>(<sp/>hidh_interface_open(rhport,<sp/>dev_addr,<sp/>p_interface_desc-&gt;<ref refid="structTU__ATTR__PACKED_1aefc5a62ae8d855b9c79bdba0d33374c6" kindref="member">bInterfaceNumber</ref>,<sp/>p_endpoint_desc,<sp/>&amp;mouseh_data[dev_addr-1])<sp/>);</highlight></codeline>
+<codeline lineno="192"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="group__Group__CommonH_1ga388a581d1aecaf7997543736ce04e003" kindref="member">TU_LOG2_HEX</ref>(mouseh_data[dev_addr-1].ep_in);</highlight></codeline>
+<codeline lineno="193"><highlight class="normal"><sp/><sp/><sp/><sp/>}<sp/></highlight><highlight class="keywordflow">else</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="194"><highlight class="normal"></highlight><highlight class="preprocessor"><sp/><sp/><sp/><sp/>#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="195"><highlight class="normal"></highlight></codeline>
+<codeline lineno="196"><highlight class="normal"><sp/><sp/><sp/><sp/>{</highlight></codeline>
+<codeline lineno="197"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Not<sp/>supported<sp/>protocol</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="198"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">false</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="199"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="200"><highlight class="normal"><sp/><sp/>}</highlight><highlight class="keywordflow">else</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="201"><highlight class="normal"><sp/><sp/>{</highlight></codeline>
+<codeline lineno="202"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Not<sp/>supported<sp/>subclass</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="203"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">false</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="204"><highlight class="normal"><sp/><sp/>}</highlight></codeline>
+<codeline lineno="205"><highlight class="normal"></highlight></codeline>
+<codeline lineno="206"><highlight class="normal"><sp/><sp/>*p_length<sp/>=<sp/></highlight><highlight class="keyword">sizeof</highlight><highlight class="normal">(<ref refid="group__USBDef__Type_1gac4415f9c56f80b658137e35c14b58096" kindref="member">tusb_desc_interface_t</ref>)<sp/>+<sp/></highlight><highlight class="keyword">sizeof</highlight><highlight class="normal">(<ref refid="structTU__ATTR__PACKED" kindref="compound">tusb_hid_descriptor_hid_t</ref>)<sp/>+<sp/></highlight><highlight class="keyword">sizeof</highlight><highlight class="normal">(<ref refid="group__USBDef__Type_1ga95906f860c391cedba638b1946669694" kindref="member">tusb_desc_endpoint_t</ref>);</highlight></codeline>
+<codeline lineno="207"><highlight class="normal"></highlight></codeline>
+<codeline lineno="208"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">true</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="209"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="210"><highlight class="normal"></highlight></codeline>
+<codeline lineno="211"><highlight class="normal"></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="group__ClassDriver__HID_1ga863f18453b95ee8031189c8439a67198" kindref="member">hidh_set_config</ref>(uint8_t<sp/>dev_addr,<sp/>uint8_t<sp/>itf_num)</highlight></codeline>
+<codeline lineno="212"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="213"><highlight class="normal"></highlight><highlight class="preprocessor">#if<sp/>0</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="214"><highlight class="normal"><sp/><sp/></highlight><highlight class="comment">//-------------<sp/>Get<sp/>Report<sp/>Descriptor<sp/>TODO<sp/>HID<sp/>parser<sp/>-------------//</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="215"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(<sp/>p_desc_hid-&gt;<ref refid="structTU__ATTR__PACKED_1aa4fb86252ad675c40d4da40b366b4456" kindref="member">bNumDescriptors</ref><sp/>)</highlight></codeline>
+<codeline lineno="216"><highlight class="normal"><sp/><sp/>{</highlight></codeline>
+<codeline lineno="217"><highlight class="normal"><sp/><sp/><sp/><sp/>STASK_INVOKE(</highlight></codeline>
+<codeline lineno="218"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>usbh_control_xfer_subtask(<sp/>dev_addr,<sp/><ref refid="group__USBDef__Type_1ga7af729bb868b8672878a098ff9cde15e" kindref="member">bm_request_type</ref>(<ref refid="group__USBDef__Type_1gga0c1b25b161b272f5f39e4ba49478289ca29e402c2558d1a97a08294c5d1837444" kindref="member">TUSB_DIR_IN</ref>,<sp/><ref refid="group__USBDef__Type_1ggabbeae90d995af4a347e21ab82eec9456a1a5d5e44e508347c79fe9785308a8ce7" kindref="member">TUSB_REQ_TYPE_STANDARD</ref>,<sp/><ref refid="group__USBDef__Type_1gga7edb52971e0f0a9fa25fbc3a55469a98ab7cd0143d8423e9520467d425ca88a7e" kindref="member">TUSB_REQ_RCPT_INTERFACE</ref>),</highlight></codeline>
+<codeline lineno="219"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="group__USBDef__Type_1gga0ce8a24b63587d1b3ad6a73d53b9b5d7a6e509dd0884c18fd5cab9e66e53f027a" kindref="member">TUSB_REQ_GET_DESCRIPTOR</ref>,<sp/>(p_desc_hid-&gt;<ref refid="structTU__ATTR__PACKED_1a93a4c415c2124cd2221d1982cdfb2d43" kindref="member">bReportType</ref><sp/>&lt;&lt;<sp/>8),<sp/>0,</highlight></codeline>
+<codeline lineno="220"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>p_desc_hid-&gt;<ref refid="structTU__ATTR__PACKED_1a0bce86d423d1792fd11a705e26ce584d" kindref="member">wReportLength</ref>,<sp/>report_descriptor<sp/>),</highlight></codeline>
+<codeline lineno="221"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="playmp3_8c_1afa6f5ceb26bb019d69ab7b0c873d83dc" kindref="member">error</ref></highlight></codeline>
+<codeline lineno="222"><highlight class="normal"><sp/><sp/><sp/><sp/>);</highlight></codeline>
+<codeline lineno="223"><highlight class="normal"><sp/><sp/><sp/><sp/>(void)<sp/><ref refid="playmp3_8c_1afa6f5ceb26bb019d69ab7b0c873d83dc" kindref="member">error</ref>;<sp/></highlight><highlight class="comment">//<sp/>if<sp/>error<sp/>in<sp/>getting<sp/>report<sp/>descriptor<sp/>--&gt;<sp/>treating<sp/>like<sp/>there<sp/>is<sp/>none</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="224"><highlight class="normal"><sp/><sp/>}</highlight></codeline>
+<codeline lineno="225"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="226"><highlight class="normal"></highlight></codeline>
+<codeline lineno="227"><highlight class="normal"></highlight><highlight class="preprocessor">#if<sp/>0</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="228"><highlight class="normal"><sp/><sp/></highlight><highlight class="comment">//<sp/>SET<sp/>IDLE<sp/>=<sp/>0<sp/>request</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="229"><highlight class="normal"><sp/><sp/></highlight><highlight class="comment">//<sp/>Device<sp/>can<sp/>stall<sp/>if<sp/>not<sp/>support<sp/>this<sp/>request</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="230"><highlight class="normal"><sp/><sp/><ref refid="structTU__ATTR__PACKED" kindref="compound">tusb_control_request_t</ref><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>request<sp/>=</highlight></codeline>
+<codeline lineno="231"><highlight class="normal"><sp/><sp/>{</highlight></codeline>
+<codeline lineno="232"><highlight class="normal"><sp/><sp/><sp/><sp/>.<ref refid="structTU__ATTR__PACKED_1ae0961631af1bdd4bb3ac6fec7b5d15c0" kindref="member">bmRequestType_bit</ref><sp/>=</highlight></codeline>
+<codeline lineno="233"><highlight class="normal"><sp/><sp/><sp/><sp/>{</highlight></codeline>
+<codeline lineno="234"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/>.recipient<sp/>=<sp/><ref refid="group__USBDef__Type_1gga7edb52971e0f0a9fa25fbc3a55469a98ab7cd0143d8423e9520467d425ca88a7e" kindref="member">TUSB_REQ_RCPT_INTERFACE</ref>,</highlight></codeline>
+<codeline lineno="235"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/>.type<sp/><sp/><sp/><sp/><sp/><sp/>=<sp/><ref refid="group__USBDef__Type_1ggabbeae90d995af4a347e21ab82eec9456abe22791174a5bf81fd550e340aae7d12" kindref="member">TUSB_REQ_TYPE_CLASS</ref>,</highlight></codeline>
+<codeline lineno="236"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/>.direction<sp/>=<sp/><ref refid="group__USBDef__Type_1gga0c1b25b161b272f5f39e4ba49478289ca96d25fd7f8e59bc00cdfd0cbeaa285ae" kindref="member">TUSB_DIR_OUT</ref></highlight></codeline>
+<codeline lineno="237"><highlight class="normal"><sp/><sp/><sp/><sp/>},</highlight></codeline>
+<codeline lineno="238"><highlight class="normal"><sp/><sp/><sp/><sp/>.bRequest<sp/>=<sp/><ref refid="group__ClassDriver__HID__Common_1gga40b25478e300d37659ba4fae7685ee8baaf873151da8b864bc4cca47247ed4ba1" kindref="member">HID_REQ_CONTROL_SET_IDLE</ref>,</highlight></codeline>
+<codeline lineno="239"><highlight class="normal"><sp/><sp/><sp/><sp/>.wValue<sp/><sp/><sp/>=<sp/>0,<sp/></highlight><highlight class="comment">//<sp/>idle_rate<sp/>=<sp/>0</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="240"><highlight class="normal"><sp/><sp/><sp/><sp/>.wIndex<sp/><sp/><sp/>=<sp/>p_interface_desc-&gt;<ref refid="structTU__ATTR__PACKED_1aefc5a62ae8d855b9c79bdba0d33374c6" kindref="member">bInterfaceNumber</ref>,</highlight></codeline>
+<codeline lineno="241"><highlight class="normal"><sp/><sp/><sp/><sp/>.wLength<sp/><sp/>=<sp/>0</highlight></codeline>
+<codeline lineno="242"><highlight class="normal"><sp/><sp/>};</highlight></codeline>
+<codeline lineno="243"><highlight class="normal"></highlight></codeline>
+<codeline lineno="244"><highlight class="normal"><sp/><sp/></highlight><highlight class="comment">//<sp/>stall<sp/>is<sp/>a<sp/>valid<sp/>response<sp/>for<sp/>SET_IDLE,<sp/>therefore<sp/>we<sp/>could<sp/>ignore<sp/>result<sp/>of<sp/>this<sp/>request</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="245"><highlight class="normal"><sp/><sp/>tuh_control_xfer(dev_addr,<sp/>&amp;request,<sp/><ref refid="ic__message_8c_1a070d2ce7b6bb7e5c05602aa8c308d0c4" kindref="member">NULL</ref>,<sp/><ref refid="ic__message_8c_1a070d2ce7b6bb7e5c05602aa8c308d0c4" kindref="member">NULL</ref>);</highlight></codeline>
+<codeline lineno="246"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="247"><highlight class="normal"></highlight></codeline>
+<codeline lineno="248"><highlight class="normal"><sp/><sp/>usbh_driver_set_config_complete(dev_addr,<sp/>itf_num);</highlight></codeline>
+<codeline lineno="249"><highlight class="normal"></highlight></codeline>
+<codeline lineno="250"><highlight class="normal"></highlight><highlight class="preprocessor">#if<sp/>CFG_TUH_HID_KEYBOARD</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="251"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>((<sp/>keyboardh_data[dev_addr-1].itf_num<sp/>==<sp/>itf_num)<sp/>&amp;&amp;<sp/>keyboardh_data[dev_addr-1].valid)</highlight></codeline>
+<codeline lineno="252"><highlight class="normal"><sp/><sp/>{</highlight></codeline>
+<codeline lineno="253"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="group__Keyboard__Host_1gab2a18ce6bc9c294753866d3b34fd6b7c" kindref="member">tuh_hid_keyboard_mounted_cb</ref>(dev_addr);</highlight></codeline>
+<codeline lineno="254"><highlight class="normal"><sp/><sp/>}</highlight></codeline>
+<codeline lineno="255"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="256"><highlight class="normal"></highlight></codeline>
+<codeline lineno="257"><highlight class="normal"></highlight><highlight class="preprocessor">#if<sp/>CFG_TUH_HID_MOUSE</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="258"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>((<sp/>mouseh_data[dev_addr-1].ep_in<sp/>==<sp/>itf_num<sp/>)<sp/>&amp;&amp;<sp/><sp/>mouseh_data[dev_addr-1].valid)</highlight></codeline>
+<codeline lineno="259"><highlight class="normal"><sp/><sp/>{</highlight></codeline>
+<codeline lineno="260"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="group__Mouse__Host_1ga4e48f6db3c3f9e25f5b03a79e76d8556" kindref="member">tuh_hid_mouse_mounted_cb</ref>(dev_addr);</highlight></codeline>
+<codeline lineno="261"><highlight class="normal"><sp/><sp/>}</highlight></codeline>
+<codeline lineno="262"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="263"><highlight class="normal"></highlight></codeline>
+<codeline lineno="264"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">true</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="265"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="266"><highlight class="normal"></highlight></codeline>
+<codeline lineno="267"><highlight class="normal"></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="group__ClassDriver__HID_1gaf61e2d4615666dc6fb6b72a31968e093" kindref="member">hidh_xfer_cb</ref>(uint8_t<sp/>dev_addr,<sp/>uint8_t<sp/>ep_addr,<sp/><ref refid="group__USBDef__Type_1ga6a3b3a4d6801fd9b02feb0510c84e5f9" kindref="member">xfer_result_t</ref><sp/>event,<sp/>uint32_t<sp/>xferred_bytes)</highlight></codeline>
+<codeline lineno="268"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="269"><highlight class="normal"><sp/><sp/>(void)<sp/>xferred_bytes;<sp/></highlight><highlight class="comment">//<sp/>TODO<sp/>may<sp/>need<sp/>to<sp/>use<sp/>this<sp/>para<sp/>later</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="270"><highlight class="normal"></highlight></codeline>
+<codeline lineno="271"><highlight class="normal"></highlight><highlight class="preprocessor">#if<sp/>CFG_TUH_HID_KEYBOARD</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="272"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(<sp/>ep_addr<sp/>==<sp/>keyboardh_data[dev_addr-1].ep_in<sp/>)</highlight></codeline>
+<codeline lineno="273"><highlight class="normal"><sp/><sp/>{</highlight></codeline>
+<codeline lineno="274"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="group__Keyboard__Host_1ga70671e5209f7d8086048c57e2ff2a3ac" kindref="member">tuh_hid_keyboard_isr</ref>(dev_addr,<sp/>event);</highlight></codeline>
+<codeline lineno="275"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">true</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="276"><highlight class="normal"><sp/><sp/>}</highlight></codeline>
+<codeline lineno="277"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="278"><highlight class="normal"></highlight></codeline>
+<codeline lineno="279"><highlight class="normal"></highlight><highlight class="preprocessor">#if<sp/>CFG_TUH_HID_MOUSE</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="280"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(<sp/>ep_addr<sp/>==<sp/>mouseh_data[dev_addr-1].ep_in<sp/>)</highlight></codeline>
+<codeline lineno="281"><highlight class="normal"><sp/><sp/>{</highlight></codeline>
+<codeline lineno="282"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="group__Mouse__Host_1ga932cc401dec8170ee58a0ba773f12099" kindref="member">tuh_hid_mouse_isr</ref>(dev_addr,<sp/>event);</highlight></codeline>
+<codeline lineno="283"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">true</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="284"><highlight class="normal"><sp/><sp/>}</highlight></codeline>
+<codeline lineno="285"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="286"><highlight class="normal"></highlight></codeline>
+<codeline lineno="287"><highlight class="normal"></highlight><highlight class="preprocessor">#if<sp/>CFG_TUSB_HOST_HID_GENERIC</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="288"><highlight class="normal"></highlight></codeline>
+<codeline lineno="289"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="290"><highlight class="normal"></highlight></codeline>
+<codeline lineno="291"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">true</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="292"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="293"><highlight class="normal"></highlight></codeline>
+<codeline lineno="294"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="group__ClassDriver__HID_1ga7110dba6dd4e9a49435d0a9fa17d2aeb" kindref="member">hidh_close</ref>(uint8_t<sp/>dev_addr)</highlight></codeline>
+<codeline lineno="295"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="296"><highlight class="normal"></highlight><highlight class="preprocessor">#if<sp/>CFG_TUH_HID_KEYBOARD</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="297"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(<sp/>keyboardh_data[dev_addr-1].ep_in<sp/>!=<sp/>0<sp/>)</highlight></codeline>
+<codeline lineno="298"><highlight class="normal"><sp/><sp/>{</highlight></codeline>
+<codeline lineno="299"><highlight class="normal"><sp/><sp/><sp/><sp/>hidh_interface_close(&amp;keyboardh_data[dev_addr-1]);</highlight></codeline>
+<codeline lineno="300"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="group__Keyboard__Host_1gaf0cd196f262c04a6de324aefc4100d1e" kindref="member">tuh_hid_keyboard_unmounted_cb</ref>(dev_addr);</highlight></codeline>
+<codeline lineno="301"><highlight class="normal"><sp/><sp/>}</highlight></codeline>
+<codeline lineno="302"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="303"><highlight class="normal"></highlight></codeline>
+<codeline lineno="304"><highlight class="normal"></highlight><highlight class="preprocessor">#if<sp/>CFG_TUH_HID_MOUSE</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="305"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal">(<sp/>mouseh_data[dev_addr-1].ep_in<sp/>!=<sp/>0<sp/>)</highlight></codeline>
+<codeline lineno="306"><highlight class="normal"><sp/><sp/>{</highlight></codeline>
+<codeline lineno="307"><highlight class="normal"><sp/><sp/><sp/><sp/>hidh_interface_close(&amp;mouseh_data[dev_addr-1]);</highlight></codeline>
+<codeline lineno="308"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="group__Mouse__Host_1ga23a035532887bb6ce0728c0a98b7c648" kindref="member">tuh_hid_mouse_unmounted_cb</ref>(<sp/>dev_addr<sp/>);</highlight></codeline>
+<codeline lineno="309"><highlight class="normal"><sp/><sp/>}</highlight></codeline>
+<codeline lineno="310"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="311"><highlight class="normal"></highlight></codeline>
+<codeline lineno="312"><highlight class="normal"></highlight><highlight class="preprocessor">#if<sp/>CFG_TUSB_HOST_HID_GENERIC</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="313"><highlight class="normal"><sp/><sp/>hidh_generic_close(dev_addr);</highlight></codeline>
+<codeline lineno="314"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="315"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="316"><highlight class="normal"></highlight></codeline>
+<codeline lineno="317"><highlight class="normal"></highlight></codeline>
+<codeline lineno="318"><highlight class="normal"></highlight></codeline>
+<codeline lineno="319"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight></codeline>
+    </programlisting>
+    <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/class/hid/hid_host.c"/>
+  </compounddef>
+</doxygen>

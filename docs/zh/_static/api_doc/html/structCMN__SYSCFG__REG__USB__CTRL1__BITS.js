@@ -1,0 +1,25 @@
+var structCMN__SYSCFG__REG__USB__CTRL1__BITS =
+[
+    [ "RESV_26_31", "structCMN__SYSCFG__REG__USB__CTRL1__BITS.html#af4e81ff4c9266d92f9aa63567ad385f7", null ],
+    [ "USBC_CFG_AVALID", "structCMN__SYSCFG__REG__USB__CTRL1__BITS.html#a6dd5e36a4cd3d76e0ce3db61daa2baff", null ],
+    [ "USBC_CFG_IDDIG", "structCMN__SYSCFG__REG__USB__CTRL1__BITS.html#a3c7ed6ed4b6e26e825ab227cd0c663af", null ],
+    [ "USBC_CFG_SESSEND", "structCMN__SYSCFG__REG__USB__CTRL1__BITS.html#a0a3d65cc45bfada8d9accf0ea1ed5eef", null ],
+    [ "USBC_CFG_TM1", "structCMN__SYSCFG__REG__USB__CTRL1__BITS.html#aed6c58ac4cae780de0e666fac593743f", null ],
+    [ "USBC_CFG_VBUSVALID", "structCMN__SYSCFG__REG__USB__CTRL1__BITS.html#a03b4ced7b74f10c37c6edd6ee46fb08c", null ],
+    [ "USBC_ST_CHRGVBUS", "structCMN__SYSCFG__REG__USB__CTRL1__BITS.html#aaac18af52a7a4f4e5b5a39f19bceaabe", null ],
+    [ "USBC_ST_DISCHRGVBUS", "structCMN__SYSCFG__REG__USB__CTRL1__BITS.html#a19f762034908469db769e80596b130e8", null ],
+    [ "USBC_ST_DRVVBUS", "structCMN__SYSCFG__REG__USB__CTRL1__BITS.html#a366d9bc582afea691bac6580966589d9", null ],
+    [ "USBC_ST_POWERDWN", "structCMN__SYSCFG__REG__USB__CTRL1__BITS.html#a59d4b6b2b09e576ecd700e69b7a85002", null ],
+    [ "USBPHY_BIST_OK", "structCMN__SYSCFG__REG__USB__CTRL1__BITS.html#aba6c65c72714c7556cc77d3cba314d09", null ],
+    [ "USBPHY_DEBUG_SEL", "structCMN__SYSCFG__REG__USB__CTRL1__BITS.html#a7d5918a9471f5165cc3130259a928899", null ],
+    [ "USBPHY_HS_BIST_MODE", "structCMN__SYSCFG__REG__USB__CTRL1__BITS.html#a670a389bc557a4094bb0faf33392afc4", null ],
+    [ "USBPHY_LPM_ALIVE", "structCMN__SYSCFG__REG__USB__CTRL1__BITS.html#aec58fdc4144178b7024dfbe1f61f893b", null ],
+    [ "USBPHY_LS_EN", "structCMN__SYSCFG__REG__USB__CTRL1__BITS.html#a3c97307f2bbac9fc1da7815ed8b0a182", null ],
+    [ "USBPHY_OSCOUTEN", "structCMN__SYSCFG__REG__USB__CTRL1__BITS.html#ac04f2c46b536b8a458a52beed479a845", null ],
+    [ "USBPHY_OUTCLKSEL", "structCMN__SYSCFG__REG__USB__CTRL1__BITS.html#a30eefdfc7486fcf79df85ed1f89f61cd", null ],
+    [ "USBPHY_PLL_EN", "structCMN__SYSCFG__REG__USB__CTRL1__BITS.html#a5339629935857aa949b67127faaa8588", null ],
+    [ "USBPHY_TXBITSTUFFENABLE", "structCMN__SYSCFG__REG__USB__CTRL1__BITS.html#ab32334ecbee615062ac000608be975c2", null ],
+    [ "USBPHY_TXBITSTUFFENABLEH", "structCMN__SYSCFG__REG__USB__CTRL1__BITS.html#affaf426ac100644955da5a51df7b3271", null ],
+    [ "USBPHY_XTLSEL", "structCMN__SYSCFG__REG__USB__CTRL1__BITS.html#a960a5167f531706fe2219acfebab511b", null ],
+    [ "UTMI_DATABUS16_8", "structCMN__SYSCFG__REG__USB__CTRL1__BITS.html#a5b19fd8c56c333c6c042ccd8528ee087", null ]
+];

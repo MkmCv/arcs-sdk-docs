@@ -1,0 +1,5 @@
+var structAUDIO__CODEC__REG__AUD__R20__DAC__CTRL5__BITS =
+[
+    [ "DAC_DITH_POW", "structAUDIO__CODEC__REG__AUD__R20__DAC__CTRL5__BITS.html#ac88e852dbdeb8ef4cd7937340963f439", null ],
+    [ "RESV_26_31", "structAUDIO__CODEC__REG__AUD__R20__DAC__CTRL5__BITS.html#a02996315991900789fa34f574fcadaf4", null ]
+];

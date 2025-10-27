@@ -1,0 +1,174 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="net__tg_8h" kind="file" language="C++">
+    <compoundname>net_tg.h</compoundname>
+    <includes local="no">stdbool.h</includes>
+    <includes local="yes">rtos_al.h</includes>
+    <includedby refid="net__ping_8h" local="yes">arcs-base/hal/chip/arcs/include/net/net_ping.h</includedby>
+    <incdepgraph>
+      <node id="1">
+        <label>arcs-base/hal/chip/arcs/include/net/net_tg.h</label>
+        <link refid="net__tg_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="3">
+        <label>rtos_al.h</label>
+      </node>
+      <node id="2">
+        <label>stdbool.h</label>
+      </node>
+    </incdepgraph>
+    <invincdepgraph>
+      <node id="2">
+        <label>arcs-base/hal/chip/arcs/include/net/net_ping.h</label>
+        <link refid="net__ping_8h"/>
+      </node>
+      <node id="1">
+        <label>arcs-base/hal/chip/arcs/include/net/net_tg.h</label>
+        <link refid="net__tg_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+    </invincdepgraph>
+    <innerclass refid="structnet__tg__time" prot="public">net_tg_time</innerclass>
+    <innerclass refid="structnet__tg__profile" prot="public">net_tg_profile</innerclass>
+    <innerclass refid="structnet__tg__stats" prot="public">net_tg_stats</innerclass>
+    <innerclass refid="structnet__tg__stream" prot="public">net_tg_stream</innerclass>
+    <sectiondef kind="define">
+      <member refid="group__NET__TG_1ga518513f545f4cdd0f1821b785abc258e" kind="define"><name>NET_TG_MAX_TRAFFIC_STREAMS</name></member>
+      <member refid="group__NET__TG_1gaf838b508016864a92cb66d8447e75ec4" kind="define"><name>NET_TG_SEND_BUF_CNT</name></member>
+      <member refid="group__NET__TG_1ga485fecf97bd2d6b83bdcbebd50a1ca5e" kind="define"><name>NET_TG_DIRECT_SEND</name></member>
+      <member refid="group__NET__TG_1ga893624d675325a785d75156b7488928a" kind="define"><name>NET_TG_DIRECT_RECV</name></member>
+    </sectiondef>
+    <sectiondef kind="enum">
+      <member refid="group__NET__TG_1gae874004f62085e4c41841801250483f1" kind="enum"><name>profile_id</name></member>
+    </sectiondef>
+    <sectiondef kind="var">
+      <member refid="group__NET__TG_1gac82de74593a8c8b2a102eb2488a42967" kind="variable"><name>g_streams</name></member>
+    </sectiondef>
+    <sectiondef kind="func">
+      <member refid="group__NET__TG_1ga33bb735c9fc1c24fce9ea0a79c852b77" kind="function"><name>net_tg_config</name></member>
+      <member refid="group__NET__TG_1ga4f70ce39a6802a19b3f7f261bf96382c" kind="function"><name>net_tg_start</name></member>
+      <member refid="group__NET__TG_1ga07589ae5abbd6aaea28426f12a21a312" kind="function"><name>net_tg_stop</name></member>
+    </sectiondef>
+    <briefdescription>
+<para>Definitions of TG (traffic generator) task. </para>
+    </briefdescription>
+    <detaileddescription>
+<para>Copyright (C) ListenAI 2024-2025 </para>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="normal"></highlight></codeline>
+<codeline lineno="13"><highlight class="normal"></highlight><highlight class="preprocessor">#ifndef<sp/>_NET_TG_H_</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="14"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>_NET_TG_H_</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="15"><highlight class="normal"></highlight></codeline>
+<codeline lineno="25"><highlight class="normal"></highlight><highlight class="comment">/*</highlight></codeline>
+<codeline lineno="26"><highlight class="comment"><sp/>*<sp/>INCLUDE<sp/>FILES</highlight></codeline>
+<codeline lineno="27"><highlight class="comment"><sp/>****************************************************************************************</highlight></codeline>
+<codeline lineno="28"><highlight class="comment"><sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="29"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;stdbool.h&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="30"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;rtos_al.h&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="31"><highlight class="normal"></highlight></codeline>
+<codeline lineno="32"><highlight class="normal"></highlight><highlight class="comment">/*</highlight></codeline>
+<codeline lineno="33"><highlight class="comment"><sp/>*<sp/>DEFINITIONS</highlight></codeline>
+<codeline lineno="34"><highlight class="comment"><sp/>****************************************************************************************</highlight></codeline>
+<codeline lineno="35"><highlight class="comment"><sp/>*/</highlight></codeline>
+<codeline lineno="37" refid="group__NET__TG_1ga518513f545f4cdd0f1821b785abc258e" refkind="member"><highlight class="preprocessor">#define<sp/>NET_TG_MAX_TRAFFIC_STREAMS<sp/>4</highlight></codeline>
+<codeline lineno="39" refid="group__NET__TG_1gaf838b508016864a92cb66d8447e75ec4" refkind="member"><highlight class="preprocessor">#define<sp/>NET_TG_SEND_BUF_CNT<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>MAC_TXQ_DEPTH</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="40"><highlight class="normal"></highlight></codeline>
+<codeline lineno="42" refid="group__NET__TG_1ga485fecf97bd2d6b83bdcbebd50a1ca5e" refkind="member"><highlight class="preprocessor">#define<sp/>NET_TG_DIRECT_SEND<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>1</highlight></codeline>
+<codeline lineno="44" refid="group__NET__TG_1ga893624d675325a785d75156b7488928a" refkind="member"><highlight class="preprocessor">#define<sp/>NET_TG_DIRECT_RECV<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>2</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="45"><highlight class="normal"></highlight></codeline>
+<codeline lineno="47" refid="group__NET__TG_1gae874004f62085e4c41841801250483f1" refkind="member"><highlight class="keyword">enum</highlight><highlight class="normal"><sp/><ref refid="group__NET__TG_1gae874004f62085e4c41841801250483f1" kindref="member">profile_id</ref></highlight></codeline>
+<codeline lineno="48"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="51" refid="group__NET__TG_1ggae874004f62085e4c41841801250483f1a38afc6ee84bf03985a24a0f4c4e87244" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="group__NET__TG_1ggae874004f62085e4c41841801250483f1a38afc6ee84bf03985a24a0f4c4e87244" kindref="member">NET_PROF_FILE_TX</ref><sp/>=<sp/>1,</highlight></codeline>
+<codeline lineno="53" refid="group__NET__TG_1ggae874004f62085e4c41841801250483f1a6c459429749916b96ae4a704fb29c783" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="group__NET__TG_1ggae874004f62085e4c41841801250483f1a6c459429749916b96ae4a704fb29c783" kindref="member">NET_PROF_MCAST</ref>,</highlight></codeline>
+<codeline lineno="55" refid="group__NET__TG_1ggae874004f62085e4c41841801250483f1a2382572718493915feff0afd95f7c721" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="group__NET__TG_1ggae874004f62085e4c41841801250483f1a2382572718493915feff0afd95f7c721" kindref="member">NET_PROF_IPTV</ref>,</highlight></codeline>
+<codeline lineno="57" refid="group__NET__TG_1ggae874004f62085e4c41841801250483f1aa2a1d2c1630d71b47c9690ad15997872" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="group__NET__TG_1ggae874004f62085e4c41841801250483f1aa2a1d2c1630d71b47c9690ad15997872" kindref="member">NET_PROF_TRANSC</ref>,</highlight></codeline>
+<codeline lineno="59" refid="group__NET__TG_1ggae874004f62085e4c41841801250483f1a83a6709847e8b8b9eabdcf81b170f4f1" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="group__NET__TG_1ggae874004f62085e4c41841801250483f1a83a6709847e8b8b9eabdcf81b170f4f1" kindref="member">NET_PROF_START_SYNC</ref>,</highlight></codeline>
+<codeline lineno="61" refid="group__NET__TG_1ggae874004f62085e4c41841801250483f1ac4b52ee0d5113d05ea19afb696e3ad30" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="group__NET__TG_1ggae874004f62085e4c41841801250483f1ac4b52ee0d5113d05ea19afb696e3ad30" kindref="member">NET_PROF_CALI_RTD</ref><sp/>=<sp/><ref refid="group__NET__TG_1ggae874004f62085e4c41841801250483f1a83a6709847e8b8b9eabdcf81b170f4f1" kindref="member">NET_PROF_START_SYNC</ref>,</highlight></codeline>
+<codeline lineno="63" refid="group__NET__TG_1ggae874004f62085e4c41841801250483f1ac6446b1ef7e0e6bd6166802b2ebc2db6" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="group__NET__TG_1ggae874004f62085e4c41841801250483f1ac6446b1ef7e0e6bd6166802b2ebc2db6" kindref="member">NET_PROF_UAPSD</ref>,</highlight></codeline>
+<codeline lineno="65" refid="group__NET__TG_1ggae874004f62085e4c41841801250483f1a37c8382e3d8a8a1cb73558a1bc8d8b63" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="group__NET__TG_1ggae874004f62085e4c41841801250483f1a37c8382e3d8a8a1cb73558a1bc8d8b63" kindref="member">NET_PROF_LAST</ref>,</highlight></codeline>
+<codeline lineno="66"><highlight class="normal">};</highlight></codeline>
+<codeline lineno="67"><highlight class="normal"></highlight></codeline>
+<codeline lineno="68"><highlight class="normal"></highlight><highlight class="comment">/*</highlight></codeline>
+<codeline lineno="69"><highlight class="comment"><sp/>*<sp/>TYPE<sp/>DEFINITIONS</highlight></codeline>
+<codeline lineno="70"><highlight class="comment"><sp/>****************************************************************************************</highlight></codeline>
+<codeline lineno="71"><highlight class="comment"><sp/>*/</highlight></codeline>
+<codeline lineno="73" refid="structnet__tg__time" refkind="compound"><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="structnet__tg__time" kindref="compound">net_tg_time</ref></highlight></codeline>
+<codeline lineno="74"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="76" refid="structnet__tg__time_1a44843f93b58542d6a75feb7241cc89b5" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/><ref refid="structnet__tg__time_1a44843f93b58542d6a75feb7241cc89b5" kindref="member">sec</ref>;</highlight></codeline>
+<codeline lineno="78" refid="structnet__tg__time_1af8b9faf0ec61f754f343a9a56da41120" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/><ref refid="structnet__tg__time_1af8b9faf0ec61f754f343a9a56da41120" kindref="member">usec</ref>;</highlight></codeline>
+<codeline lineno="79"><highlight class="normal">};</highlight></codeline>
+<codeline lineno="80"><highlight class="normal"></highlight></codeline>
+<codeline lineno="82" refid="structnet__tg__profile" refkind="compound"><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="structnet__tg__profile" kindref="compound">net_tg_profile</ref></highlight></codeline>
+<codeline lineno="83"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="85" refid="structnet__tg__profile_1a9f5081f1a5c14af3baf1a5d10b60f471" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">enum</highlight><highlight class="normal"><sp/><ref refid="group__NET__TG_1gae874004f62085e4c41841801250483f1" kindref="member">profile_id</ref><sp/><ref refid="structnet__tg__profile_1a9f5081f1a5c14af3baf1a5d10b60f471" kindref="member">prof_id</ref>;</highlight></codeline>
+<codeline lineno="87" refid="structnet__tg__profile_1a419d022ef2d8ca74dbd637f3078f31fa" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="structnet__tg__profile_1a419d022ef2d8ca74dbd637f3078f31fa" kindref="member">direction</ref>;</highlight></codeline>
+<codeline lineno="89" refid="structnet__tg__profile_1a7983a3d60b7bde5f500e10032af1fd12" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/><ref refid="structnet__tg__profile_1a7983a3d60b7bde5f500e10032af1fd12" kindref="member">remote_ip</ref>;</highlight></codeline>
+<codeline lineno="91" refid="structnet__tg__profile_1a00e7038e8849ce2d60e33a60bb928c5a" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/><ref refid="structnet__tg__profile_1a00e7038e8849ce2d60e33a60bb928c5a" kindref="member">remote_port</ref>;</highlight></codeline>
+<codeline lineno="93" refid="structnet__tg__profile_1af6755d25ecefa729ab82c5a8dc7f5c42" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/><ref refid="structnet__tg__profile_1af6755d25ecefa729ab82c5a8dc7f5c42" kindref="member">local_ip</ref>;</highlight></codeline>
+<codeline lineno="95" refid="structnet__tg__profile_1aeb64ed77b98f35d25c778611c9c7a222" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/><ref refid="structnet__tg__profile_1aeb64ed77b98f35d25c778611c9c7a222" kindref="member">local_port</ref>;</highlight></codeline>
+<codeline lineno="97" refid="structnet__tg__profile_1af8832faa81e01311e67da1000ceb221f" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/><ref refid="structnet__tg__profile_1af8832faa81e01311e67da1000ceb221f" kindref="member">rate</ref>;</highlight></codeline>
+<codeline lineno="99" refid="structnet__tg__profile_1a3ddbfe797be975ad2f5285f2c1d24b4a" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/><ref refid="structnet__tg__profile_1a3ddbfe797be975ad2f5285f2c1d24b4a" kindref="member">pksize</ref>;</highlight></codeline>
+<codeline lineno="101" refid="structnet__tg__profile_1ae20591e9fdff8814c490d748efba7fb5" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/><ref refid="structnet__tg__profile_1ae20591e9fdff8814c490d748efba7fb5" kindref="member">duration</ref>;</highlight></codeline>
+<codeline lineno="103" refid="structnet__tg__profile_1a498c7488f742020f12d11d8d4028c034" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint16_t<sp/><ref refid="structnet__tg__profile_1a498c7488f742020f12d11d8d4028c034" kindref="member">tos</ref>;</highlight></codeline>
+<codeline lineno="104"><highlight class="normal">};</highlight></codeline>
+<codeline lineno="105"><highlight class="normal"></highlight></codeline>
+<codeline lineno="107" refid="structnet__tg__stats" refkind="compound"><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="structnet__tg__stats" kindref="compound">net_tg_stats</ref></highlight></codeline>
+<codeline lineno="108"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="110" refid="structnet__tg__stats_1a63900e34299509ee895d13a43a5badef" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/><ref refid="structnet__tg__stats_1a63900e34299509ee895d13a43a5badef" kindref="member">tx_frames</ref>;</highlight></codeline>
+<codeline lineno="112" refid="structnet__tg__stats_1a44d3c63e6a91886bef8c532fb5676553" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/><ref refid="structnet__tg__stats_1a44d3c63e6a91886bef8c532fb5676553" kindref="member">rx_frames</ref>;</highlight></codeline>
+<codeline lineno="114" refid="structnet__tg__stats_1a37ccbb1ad4d3e31b654675ad7f2d477a" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/><ref refid="structnet__tg__stats_1a37ccbb1ad4d3e31b654675ad7f2d477a" kindref="member">counter_send</ref>;</highlight></codeline>
+<codeline lineno="116" refid="structnet__tg__stats_1a7bb2c65b3d7fa78e154c3deaf6e67b58" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/><ref refid="structnet__tg__stats_1a7bb2c65b3d7fa78e154c3deaf6e67b58" kindref="member">counter_recv</ref>;</highlight></codeline>
+<codeline lineno="118" refid="structnet__tg__stats_1ae72f9c7cb76d64cc84f40e5d8a58ac35" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/><ref refid="structnet__tg__stats_1ae72f9c7cb76d64cc84f40e5d8a58ac35" kindref="member">tx_bytes</ref>;</highlight></codeline>
+<codeline lineno="120" refid="structnet__tg__stats_1a9a39c9dbb2fed9535a0d2ab6493c5695" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/><ref refid="structnet__tg__stats_1a9a39c9dbb2fed9535a0d2ab6493c5695" kindref="member">rx_bytes</ref>;</highlight></codeline>
+<codeline lineno="122" refid="structnet__tg__stats_1a026c19b6139a845b7af4b50c60f0e2af" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/><ref refid="structnet__tg__stats_1a026c19b6139a845b7af4b50c60f0e2af" kindref="member">throughput</ref>;</highlight></codeline>
+<codeline lineno="124" refid="structnet__tg__stats_1a093f0da191f54c6ca9d76b29f405c656" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/><ref refid="structnet__tg__stats_1a093f0da191f54c6ca9d76b29f405c656" kindref="member">expected</ref>;</highlight></codeline>
+<codeline lineno="126" refid="structnet__tg__stats_1aad9e361617d1c81643323dbc0594be9d" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/><ref refid="structnet__tg__stats_1aad9e361617d1c81643323dbc0594be9d" kindref="member">lost</ref>;</highlight></codeline>
+<codeline lineno="128" refid="structnet__tg__stats_1a2076a22ea3eff849ff8ee49b0d511428" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/><ref refid="structnet__tg__stats_1a2076a22ea3eff849ff8ee49b0d511428" kindref="member">unordered</ref>;</highlight></codeline>
+<codeline lineno="130" refid="structnet__tg__stats_1af4624d0f5b583aa2cc4f02f79e65b29e" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/><ref refid="structnet__tg__stats_1af4624d0f5b583aa2cc4f02f79e65b29e" kindref="member">rt_time</ref>;</highlight></codeline>
+<codeline lineno="131"><highlight class="normal">};</highlight></codeline>
+<codeline lineno="132"><highlight class="normal"></highlight></codeline>
+<codeline lineno="134" refid="structnet__tg__stream" refkind="compound"><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="structnet__tg__stream" kindref="compound">net_tg_stream</ref></highlight></codeline>
+<codeline lineno="135"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="137" refid="structnet__tg__stream_1a161ae64336c14dc3df9a158e4c2043e7" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/><ref refid="structnet__tg__stream_1a161ae64336c14dc3df9a158e4c2043e7" kindref="member">id</ref>;</highlight></codeline>
+<codeline lineno="139" refid="structnet__tg__stream_1ae6da1743b072c023887bbfe9a8d23b01" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="structnet__tg__stream_1ae6da1743b072c023887bbfe9a8d23b01" kindref="member">active</ref>;</highlight></codeline>
+<codeline lineno="141" refid="structnet__tg__stream_1af1126df4172661144b64cbaa879f0d1d" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>rtos_semaphore<sp/><ref refid="structnet__tg__stream_1af1126df4172661144b64cbaa879f0d1d" kindref="member">tg_semaphore</ref>;</highlight></codeline>
+<codeline lineno="143" refid="structnet__tg__stream_1a591df4aa5b9177c3edb5a41b1bc8c6fa" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>rtos_semaphore<sp/><ref refid="structnet__tg__stream_1a591df4aa5b9177c3edb5a41b1bc8c6fa" kindref="member">net_tg_semaphore</ref>;</highlight></codeline>
+<codeline lineno="145" refid="structnet__tg__stream_1a73d816bd0de11c4642a13de8d828696d" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>rtos_task_handle<sp/><ref refid="structnet__tg__stream_1a73d816bd0de11c4642a13de8d828696d" kindref="member">tg_handle</ref>;</highlight></codeline>
+<codeline lineno="147" refid="structnet__tg__stream_1a41f8ff03ed04973026af44accaa9db3b" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>rtos_mutex<sp/><ref refid="structnet__tg__stream_1a41f8ff03ed04973026af44accaa9db3b" kindref="member">tg_mutex</ref>;</highlight></codeline>
+<codeline lineno="149" refid="structnet__tg__stream_1a69b249847deaff9fffe3daad990a9da2" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*<ref refid="structnet__tg__stream_1a69b249847deaff9fffe3daad990a9da2" kindref="member">arg</ref>;</highlight></codeline>
+<codeline lineno="151" refid="structnet__tg__stream_1a89f55108287f810180c770e8b0032eb7" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>int8_t<sp/><ref refid="structnet__tg__stream_1a89f55108287f810180c770e8b0032eb7" kindref="member">credits</ref>;</highlight></codeline>
+<codeline lineno="153" refid="structnet__tg__stream_1aedefab7dba51b0b14146cb4e03d6dd27" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="structnet__tg__time" kindref="compound">net_tg_time</ref><sp/><ref refid="structnet__tg__stream_1aedefab7dba51b0b14146cb4e03d6dd27" kindref="member">transc_timestamp</ref>;</highlight></codeline>
+<codeline lineno="155" refid="structnet__tg__stream_1ada3c820d75e6c32e4952def48f73a276" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="structnet__tg__profile" kindref="compound">net_tg_profile</ref><sp/><ref refid="structnet__tg__stream_1ada3c820d75e6c32e4952def48f73a276" kindref="member">prof</ref>;</highlight></codeline>
+<codeline lineno="157" refid="structnet__tg__stream_1a24a098e1868a1a21d5c8e45e1da3bf65" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="structnet__tg__stats" kindref="compound">net_tg_stats</ref><sp/><ref refid="structnet__tg__stream_1a24a098e1868a1a21d5c8e45e1da3bf65" kindref="member">stats</ref>;</highlight></codeline>
+<codeline lineno="158"><highlight class="normal">};</highlight></codeline>
+<codeline lineno="159"><highlight class="normal"></highlight></codeline>
+<codeline lineno="160"><highlight class="normal"></highlight><highlight class="comment">/*</highlight></codeline>
+<codeline lineno="161"><highlight class="comment"><sp/>*<sp/>GLOBAL<sp/>VARIABLES</highlight></codeline>
+<codeline lineno="162"><highlight class="comment"><sp/>****************************************************************************************</highlight></codeline>
+<codeline lineno="163"><highlight class="comment"><sp/>*/</highlight></codeline>
+<codeline lineno="165"><highlight class="keyword">extern</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="structnet__tg__stream" kindref="compound">net_tg_stream</ref><sp/><ref refid="group__NET__TG_1gac82de74593a8c8b2a102eb2488a42967" kindref="member">g_streams</ref>[<ref refid="group__NET__TG_1ga518513f545f4cdd0f1821b785abc258e" kindref="member">NET_TG_MAX_TRAFFIC_STREAMS</ref>];</highlight></codeline>
+<codeline lineno="166"><highlight class="normal"></highlight></codeline>
+<codeline lineno="167"><highlight class="normal"></highlight><highlight class="comment">/*</highlight></codeline>
+<codeline lineno="168"><highlight class="comment"><sp/>*<sp/>FUNCTIONS</highlight></codeline>
+<codeline lineno="169"><highlight class="comment"><sp/>****************************************************************************************</highlight></codeline>
+<codeline lineno="170"><highlight class="comment"><sp/>*/</highlight></codeline>
+<codeline lineno="191" refid="group__NET__TG_1ga33bb735c9fc1c24fce9ea0a79c852b77" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="group__NET__TG_1ga33bb735c9fc1c24fce9ea0a79c852b77" kindref="member">net_tg_config</ref>(uint32_t<sp/>stream_id,<sp/>uint32_t<sp/><ref refid="structnet__tg__stream_1ada3c820d75e6c32e4952def48f73a276" kindref="member">prof</ref>,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>direction,<sp/>uint32_t<sp/>rip,</highlight></codeline>
+<codeline lineno="192"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>uint32_t<sp/>remote_port,<sp/>uint32_t<sp/>lip,<sp/>uint32_t<sp/>local_port,</highlight></codeline>
+<codeline lineno="193"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>uint32_t<sp/><ref refid="lite__dac__proxy_8c_1a82e0b1311e54c51fa587134c4f9bad50" kindref="member">rate</ref>,<sp/>uint32_t<sp/>pksize,<sp/>uint32_t<sp/>duration,<sp/>uint16_t<sp/>tos);</highlight></codeline>
+<codeline lineno="194"><highlight class="normal"></highlight></codeline>
+<codeline lineno="211" refid="group__NET__TG_1ga4f70ce39a6802a19b3f7f261bf96382c" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="group__NET__TG_1ga4f70ce39a6802a19b3f7f261bf96382c" kindref="member">net_tg_start</ref>(uint32_t<sp/>stream_id);</highlight></codeline>
+<codeline lineno="212"><highlight class="normal"></highlight></codeline>
+<codeline lineno="224" refid="group__NET__TG_1ga07589ae5abbd6aaea28426f12a21a312" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="structnet__tg__stats" kindref="compound">net_tg_stats</ref><sp/>*<ref refid="group__NET__TG_1ga07589ae5abbd6aaea28426f12a21a312" kindref="member">net_tg_stop</ref>(uint32_t<sp/>stream_id);</highlight></codeline>
+<codeline lineno="225"><highlight class="normal"></highlight></codeline>
+<codeline lineno="227"><highlight class="normal"></highlight></codeline>
+<codeline lineno="228"><highlight class="normal"></highlight><highlight class="preprocessor">#endif<sp/></highlight><highlight class="comment">//<sp/>_NET_TG_H_</highlight><highlight class="normal"></highlight></codeline>
+    </programlisting>
+    <location file="arcs-base/hal/chip/arcs/include/net/net_tg.h"/>
+  </compounddef>
+</doxygen>

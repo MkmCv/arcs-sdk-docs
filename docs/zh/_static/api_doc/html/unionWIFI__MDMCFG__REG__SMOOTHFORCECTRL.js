@@ -1,0 +1,5 @@
+var unionWIFI__MDMCFG__REG__SMOOTHFORCECTRL =
+[
+    [ "all", "unionWIFI__MDMCFG__REG__SMOOTHFORCECTRL.html#ab18eb16550a75796cfa8e45387b2aebd", null ],
+    [ "bit", "unionWIFI__MDMCFG__REG__SMOOTHFORCECTRL.html#a68377c7096ff563101c3a39807450554", null ]
+];

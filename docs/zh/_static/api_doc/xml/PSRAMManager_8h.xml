@@ -1,0 +1,829 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="PSRAMManager_8h" kind="file" language="C++">
+    <compoundname>PSRAMManager.h</compoundname>
+    <includes local="no">stdio.h</includes>
+    <includes local="no">stdlib.h</includes>
+    <includes refid="arcs__ap_8h" local="yes">arcs_ap.h</includes>
+    <includedby refid="crypto__hsu_8c" local="yes">arcs-base/hal/chip/arcs/driver/crypto/crypto_hsu.c</includedby>
+    <includedby refid="PSRAMManager_8c" local="yes">arcs-base/hal/chip/arcs/driver/system/PSRAMManager.c</includedby>
+    <includedby refid="display__st77926_8c" local="yes">components/display/display_st77926.c</includedby>
+    <incdepgraph>
+      <node id="1">
+        <label>arcs-base/hal/chip/arcs/include/PSRAMManager.h</label>
+        <link refid="PSRAMManager_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+      </node>
+      <node id="4">
+        <label>arcs_ap.h</label>
+        <link refid="arcs__ap_8h"/>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+        <childnode refid="9" relation="include">
+        </childnode>
+        <childnode refid="10" relation="include">
+        </childnode>
+        <childnode refid="11" relation="include">
+        </childnode>
+        <childnode refid="12" relation="include">
+        </childnode>
+        <childnode refid="13" relation="include">
+        </childnode>
+        <childnode refid="14" relation="include">
+        </childnode>
+        <childnode refid="15" relation="include">
+        </childnode>
+        <childnode refid="16" relation="include">
+        </childnode>
+        <childnode refid="17" relation="include">
+        </childnode>
+        <childnode refid="18" relation="include">
+        </childnode>
+        <childnode refid="19" relation="include">
+        </childnode>
+        <childnode refid="20" relation="include">
+        </childnode>
+        <childnode refid="21" relation="include">
+        </childnode>
+        <childnode refid="22" relation="include">
+        </childnode>
+        <childnode refid="23" relation="include">
+        </childnode>
+        <childnode refid="24" relation="include">
+        </childnode>
+        <childnode refid="25" relation="include">
+        </childnode>
+        <childnode refid="26" relation="include">
+        </childnode>
+        <childnode refid="27" relation="include">
+        </childnode>
+        <childnode refid="28" relation="include">
+        </childnode>
+        <childnode refid="29" relation="include">
+        </childnode>
+        <childnode refid="30" relation="include">
+        </childnode>
+        <childnode refid="31" relation="include">
+        </childnode>
+        <childnode refid="32" relation="include">
+        </childnode>
+        <childnode refid="33" relation="include">
+        </childnode>
+        <childnode refid="34" relation="include">
+        </childnode>
+        <childnode refid="35" relation="include">
+        </childnode>
+        <childnode refid="36" relation="include">
+        </childnode>
+        <childnode refid="37" relation="include">
+        </childnode>
+        <childnode refid="38" relation="include">
+        </childnode>
+        <childnode refid="39" relation="include">
+        </childnode>
+        <childnode refid="40" relation="include">
+        </childnode>
+        <childnode refid="41" relation="include">
+        </childnode>
+        <childnode refid="42" relation="include">
+        </childnode>
+        <childnode refid="43" relation="include">
+        </childnode>
+        <childnode refid="44" relation="include">
+        </childnode>
+        <childnode refid="45" relation="include">
+        </childnode>
+        <childnode refid="46" relation="include">
+        </childnode>
+        <childnode refid="47" relation="include">
+        </childnode>
+        <childnode refid="48" relation="include">
+        </childnode>
+        <childnode refid="49" relation="include">
+        </childnode>
+        <childnode refid="50" relation="include">
+        </childnode>
+        <childnode refid="51" relation="include">
+        </childnode>
+        <childnode refid="52" relation="include">
+        </childnode>
+        <childnode refid="53" relation="include">
+        </childnode>
+        <childnode refid="54" relation="include">
+        </childnode>
+        <childnode refid="55" relation="include">
+        </childnode>
+        <childnode refid="56" relation="include">
+        </childnode>
+        <childnode refid="57" relation="include">
+        </childnode>
+      </node>
+      <node id="7">
+        <label>arcs_ap_base.h</label>
+        <link refid="arcs__ap__base_8h"/>
+      </node>
+      <node id="8">
+        <label>aon_ctrl_reg.h</label>
+        <link refid="aon__ctrl__reg_8h"/>
+        <childnode refid="6" relation="include">
+        </childnode>
+      </node>
+      <node id="9">
+        <label>aon_iomux_reg.h</label>
+        <link refid="aon__iomux__reg_8h"/>
+        <childnode refid="6" relation="include">
+        </childnode>
+      </node>
+      <node id="19">
+        <label>aon_timer_reg.h</label>
+        <link refid="aon__timer__reg_8h"/>
+        <childnode refid="6" relation="include">
+        </childnode>
+      </node>
+      <node id="44">
+        <label>aon_wdt_reg.h</label>
+        <link refid="aon__wdt__reg_8h"/>
+        <childnode refid="6" relation="include">
+        </childnode>
+      </node>
+      <node id="18">
+        <label>ap_cfg_reg.h</label>
+        <link refid="ap__cfg__reg_8h"/>
+        <childnode refid="6" relation="include">
+        </childnode>
+      </node>
+      <node id="35">
+        <label>apc_reg.h</label>
+        <link refid="apc__reg_8h"/>
+        <childnode refid="6" relation="include">
+        </childnode>
+      </node>
+      <node id="36">
+        <label>audio_codec_reg.h</label>
+        <link refid="audio__codec__reg_8h"/>
+        <childnode refid="6" relation="include">
+        </childnode>
+      </node>
+      <node id="39">
+        <label>bt_ctrl_top_reg.h</label>
+        <link refid="bt__ctrl__top__reg_8h"/>
+        <childnode refid="6" relation="include">
+        </childnode>
+      </node>
+      <node id="38">
+        <label>bt_modem_reg.h</label>
+        <link refid="bt__modem__reg_8h"/>
+        <childnode refid="6" relation="include">
+        </childnode>
+      </node>
+      <node id="51">
+        <label>calendar_reg.h</label>
+        <link refid="calendar__reg_8h"/>
+        <childnode refid="6" relation="include">
+        </childnode>
+      </node>
+      <node id="12">
+        <label>cmn_buscfg_reg.h</label>
+        <link refid="cmn__buscfg__reg_8h"/>
+        <childnode refid="6" relation="include">
+        </childnode>
+      </node>
+      <node id="47">
+        <label>cmn_mailbox_reg.h</label>
+        <link refid="cmn__mailbox__reg_8h"/>
+        <childnode refid="6" relation="include">
+        </childnode>
+      </node>
+      <node id="11">
+        <label>cmn_syscfg_reg.h</label>
+        <link refid="cmn__syscfg__reg_8h"/>
+        <childnode refid="6" relation="include">
+        </childnode>
+      </node>
+      <node id="10">
+        <label>core_iomux_reg.h</label>
+        <link refid="core__iomux__reg_8h"/>
+        <childnode refid="6" relation="include">
+        </childnode>
+      </node>
+      <node id="40">
+        <label>crypto_aes_reg.h</label>
+        <link refid="crypto__aes__reg_8h"/>
+        <childnode refid="6" relation="include">
+        </childnode>
+      </node>
+      <node id="41">
+        <label>crypto_ecc_reg.h</label>
+        <link refid="crypto__ecc__reg_8h"/>
+        <childnode refid="6" relation="include">
+        </childnode>
+      </node>
+      <node id="42">
+        <label>crypto_hsu_reg.h</label>
+        <link refid="crypto__hsu__reg_8h"/>
+        <childnode refid="6" relation="include">
+        </childnode>
+      </node>
+      <node id="13">
+        <label>dual_timer_reg.h</label>
+        <link refid="dual__timer__reg_8h"/>
+        <childnode refid="6" relation="include">
+        </childnode>
+      </node>
+      <node id="45">
+        <label>efuse_ctrl_reg.h</label>
+        <link refid="efuse__ctrl__reg_8h"/>
+        <childnode refid="6" relation="include">
+        </childnode>
+      </node>
+      <node id="37">
+        <label>flashc_reg.h</label>
+        <link refid="flashc__reg_8h"/>
+        <childnode refid="6" relation="include">
+        </childnode>
+      </node>
+      <node id="46">
+        <label>gp_dmac_reg.h</label>
+        <link refid="gp__dmac__reg_8h"/>
+        <childnode refid="6" relation="include">
+        </childnode>
+      </node>
+      <node id="25">
+        <label>gpadc_reg.h</label>
+        <link refid="gpadc__reg_8h"/>
+        <childnode refid="6" relation="include">
+        </childnode>
+      </node>
+      <node id="14">
+        <label>gpio_reg.h</label>
+        <link refid="gpio__reg_8h"/>
+        <childnode refid="6" relation="include">
+        </childnode>
+      </node>
+      <node id="23">
+        <label>gpt_reg.h</label>
+        <link refid="gpt__reg_8h"/>
+      </node>
+      <node id="26">
+        <label>i2c_reg.h</label>
+        <link refid="i2c__reg_8h"/>
+        <childnode refid="6" relation="include">
+        </childnode>
+      </node>
+      <node id="33">
+        <label>image_d2blender_reg.h</label>
+        <link refid="image__d2blender__reg_8h"/>
+        <childnode refid="6" relation="include">
+        </childnode>
+      </node>
+      <node id="31">
+        <label>image_vic_reg.h</label>
+        <link refid="image__vic__reg_8h"/>
+        <childnode refid="6" relation="include">
+        </childnode>
+      </node>
+      <node id="27">
+        <label>ir_reg.h</label>
+        <link refid="ir__reg_8h"/>
+        <childnode refid="6" relation="include">
+        </childnode>
+      </node>
+      <node id="32">
+        <label>jpeg_reg.h</label>
+        <link refid="jpeg__reg_8h"/>
+        <childnode refid="6" relation="include">
+        </childnode>
+      </node>
+      <node id="43">
+        <label>keysense_reg.h</label>
+        <link refid="keysense__reg_8h"/>
+        <childnode refid="6" relation="include">
+        </childnode>
+      </node>
+      <node id="48">
+        <label>new_dfe_reg.h</label>
+        <link refid="new__dfe__reg_8h"/>
+        <childnode refid="6" relation="include">
+        </childnode>
+      </node>
+      <node id="15">
+        <label>psram_mc_reg.h</label>
+        <link refid="psram__mc__reg_8h"/>
+        <childnode refid="6" relation="include">
+        </childnode>
+      </node>
+      <node id="29">
+        <label>qspi_lcd_reg.h</label>
+        <link refid="qspi__lcd__reg_8h"/>
+        <childnode refid="6" relation="include">
+        </childnode>
+      </node>
+      <node id="30">
+        <label>qspi_sensor_in_reg.h</label>
+        <link refid="qspi__sensor__in__reg_8h"/>
+        <childnode refid="6" relation="include">
+        </childnode>
+      </node>
+      <node id="16">
+        <label>rfif_reg.h</label>
+        <link refid="rfif__reg_8h"/>
+        <childnode refid="6" relation="include">
+        </childnode>
+      </node>
+      <node id="34">
+        <label>rgb_interface_reg.h</label>
+        <link refid="rgb__interface__reg_8h"/>
+        <childnode refid="6" relation="include">
+        </childnode>
+      </node>
+      <node id="22">
+        <label>sdiod_reg.h</label>
+        <link refid="sdiod__reg_8h"/>
+        <childnode refid="6" relation="include">
+        </childnode>
+      </node>
+      <node id="21">
+        <label>sdioh_reg.h</label>
+        <link refid="sdioh__reg_8h"/>
+        <childnode refid="6" relation="include">
+        </childnode>
+      </node>
+      <node id="28">
+        <label>spi_reg.h</label>
+        <link refid="spi__reg_8h"/>
+        <childnode refid="6" relation="include">
+        </childnode>
+      </node>
+      <node id="24">
+        <label>trng_reg.h</label>
+        <link refid="trng__reg_8h"/>
+        <childnode refid="6" relation="include">
+        </childnode>
+      </node>
+      <node id="17">
+        <label>uart_reg.h</label>
+        <link refid="uart__reg_8h"/>
+        <childnode refid="6" relation="include">
+        </childnode>
+      </node>
+      <node id="20">
+        <label>usb_reg.h</label>
+        <link refid="usb__reg_8h"/>
+      </node>
+      <node id="50">
+        <label>wdt_reg.h</label>
+        <link refid="wdt__reg_8h"/>
+        <childnode refid="6" relation="include">
+        </childnode>
+      </node>
+      <node id="52">
+        <label>wifi_crm_reg.h</label>
+        <link refid="wifi__crm__reg_8h"/>
+        <childnode refid="6" relation="include">
+        </childnode>
+      </node>
+      <node id="49">
+        <label>wifi_ctrl_reg.h</label>
+        <link refid="wifi__ctrl__reg_8h"/>
+        <childnode refid="6" relation="include">
+        </childnode>
+      </node>
+      <node id="55">
+        <label>wifi_la_reg.h</label>
+        <link refid="wifi__la__reg_8h"/>
+        <childnode refid="6" relation="include">
+        </childnode>
+      </node>
+      <node id="54">
+        <label>wifi_mac_pl_reg.h</label>
+        <link refid="wifi__mac__pl__reg_8h"/>
+        <childnode refid="6" relation="include">
+        </childnode>
+      </node>
+      <node id="53">
+        <label>wifi_mac_reg.h</label>
+        <link refid="wifi__mac__reg_8h"/>
+        <childnode refid="6" relation="include">
+        </childnode>
+      </node>
+      <node id="56">
+        <label>nmsis_core.h</label>
+      </node>
+      <node id="5">
+        <label>stddef.h</label>
+      </node>
+      <node id="6">
+        <label>stdint.h</label>
+      </node>
+      <node id="2">
+        <label>stdio.h</label>
+      </node>
+      <node id="3">
+        <label>stdlib.h</label>
+      </node>
+      <node id="57">
+        <label>system_RISCVN300.h</label>
+      </node>
+    </incdepgraph>
+    <invincdepgraph>
+      <node id="2">
+        <label>arcs-base/hal/chip/arcs/driver/crypto/crypto_hsu.c</label>
+        <link refid="crypto__hsu_8c"/>
+      </node>
+      <node id="3">
+        <label>arcs-base/hal/chip/arcs/driver/system/PSRAMManager.c</label>
+        <link refid="PSRAMManager_8c"/>
+      </node>
+      <node id="1">
+        <label>arcs-base/hal/chip/arcs/include/PSRAMManager.h</label>
+        <link refid="PSRAMManager_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+      </node>
+      <node id="4">
+        <label>components/display/display_st77926.c</label>
+        <link refid="display__st77926_8c"/>
+      </node>
+    </invincdepgraph>
+    <sectiondef kind="define">
+      <memberdef kind="define" id="PSRAMManager_8h_1ab342677536a8ecf1f0723684ca180727" prot="public" static="no">
+        <name>PSRAM_LOG_CHECK</name>
+        <initializer>1</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/PSRAMManager.h" line="16" column="9" bodyfile="arcs-base/hal/chip/arcs/include/PSRAMManager.h" bodystart="16" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="PSRAMManager_8h_1a18a9ab46a135dec5f22362125ef9d543" prot="public" static="no">
+        <name>PSRAM_BASE_ADDRESS</name>
+        <initializer>0x28000000</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/PSRAMManager.h" line="19" column="9" bodyfile="arcs-base/hal/chip/arcs/include/PSRAMManager.h" bodystart="19" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="PSRAMManager_8h_1a5400b1982eb2dc3203dac362cb9ce035" prot="public" static="no">
+        <name>PSRAM_MEM_512Mb_DIE</name>
+        <initializer>64*1024*1024</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/PSRAMManager.h" line="20" column="9" bodyfile="arcs-base/hal/chip/arcs/include/PSRAMManager.h" bodystart="20" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="PSRAMManager_8h_1a4931828c39773c2bc1c8235ac8d25500" prot="public" static="no">
+        <name>PSRAM_MEM_256Mb_DIE</name>
+        <initializer>32*1024*1024</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/PSRAMManager.h" line="21" column="9" bodyfile="arcs-base/hal/chip/arcs/include/PSRAMManager.h" bodystart="21" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="PSRAMManager_8h_1a1a11dd78c5c8ef564669c28fac2f7cb3" prot="public" static="no">
+        <name>PSRAM_MEM_128Mb_DIE</name>
+        <initializer>16*1024*1024</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/PSRAMManager.h" line="22" column="9" bodyfile="arcs-base/hal/chip/arcs/include/PSRAMManager.h" bodystart="22" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="PSRAMManager_8h_1a14e37fa15ce1a1251f4ddd6e948406b0" prot="public" static="no">
+        <name>PSRAM_MEM_64Mb_DIE</name>
+        <initializer>8*1024*1024</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/PSRAMManager.h" line="23" column="9" bodyfile="arcs-base/hal/chip/arcs/include/PSRAMManager.h" bodystart="23" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="PSRAMManager_8h_1a26852ba96e158db85bf66e75c526e2ea" prot="public" static="no">
+        <name>PSRAM_MEM_32Mb_DIE</name>
+        <initializer>4*1024*1024</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/PSRAMManager.h" line="24" column="9" bodyfile="arcs-base/hal/chip/arcs/include/PSRAMManager.h" bodystart="24" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="PSRAMManager_8h_1a4ea6257b9e12df89936f6e79b3794535" prot="public" static="no">
+        <name>PSRAM_DIE_TYPE_APM</name>
+        <initializer>1202</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/PSRAMManager.h" line="26" column="9" bodyfile="arcs-base/hal/chip/arcs/include/PSRAMManager.h" bodystart="26" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="PSRAMManager_8h_1a38c7666cf985a070e566a499571c2818" prot="public" static="no">
+        <name>PSRAM_DIE_TYPE_XCCELA</name>
+        <initializer>1203</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/PSRAMManager.h" line="27" column="9" bodyfile="arcs-base/hal/chip/arcs/include/PSRAMManager.h" bodystart="27" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="PSRAMManager_8h_1a4973d6699ff2c62ac5bc17a650fbccd2" prot="public" static="no">
+        <name>PSRAM_DIE_TYPE</name>
+        <initializer><ref refid="PSRAMManager_8h_1a38c7666cf985a070e566a499571c2818" kindref="member">PSRAM_DIE_TYPE_XCCELA</ref></initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/PSRAMManager.h" line="30" column="9" bodyfile="arcs-base/hal/chip/arcs/include/PSRAMManager.h" bodystart="30" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="PSRAMManager_8h_1a24f142a19985f7282596e418c8554ce7" prot="public" static="no">
+        <name>PSRAM_INNER_SEARCH_LOOP_NUM</name>
+        <initializer>64</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/PSRAMManager.h" line="33" column="9" bodyfile="arcs-base/hal/chip/arcs/include/PSRAMManager.h" bodystart="33" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="PSRAMManager_8h_1a9357d6bd4c596d18eee04c3cf014d3a4" prot="public" static="no">
+        <name>PSRAM_SEARCH_DQS_NUM</name>
+        <initializer>128</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/PSRAMManager.h" line="34" column="9" bodyfile="arcs-base/hal/chip/arcs/include/PSRAMManager.h" bodystart="34" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="PSRAMManager_8h_1a071893a233f41a04c09830edca2a3c7a" prot="public" static="no">
+        <name>PSRAM_REFERENCE_ADDRESS</name>
+        <initializer>0x20000000UL</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/PSRAMManager.h" line="35" column="9" bodyfile="arcs-base/hal/chip/arcs/include/PSRAMManager.h" bodystart="35" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="PSRAMManager_8h_1a23e2529e2e8c8943202de26d19ed0234" prot="public" static="no">
+        <name>PSRAM_PREFETCH_EN</name>
+        <initializer>1</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/PSRAMManager.h" line="38" column="9" bodyfile="arcs-base/hal/chip/arcs/include/PSRAMManager.h" bodystart="38" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="PSRAMManager_8h_1a1ca30b3fe17539e1f65f42ef8a2d4e0f" prot="public" static="no">
+        <name>PSRAM_PREFETCH_FIFO0_HM</name>
+        <initializer><ref refid="PSRAMManager_8h_1a5253c034baf0fd1f4e8fb646b7559315" kindref="member">ahb_master_dma_cp</ref></initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/PSRAMManager.h" line="55" column="9" bodyfile="arcs-base/hal/chip/arcs/include/PSRAMManager.h" bodystart="55" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="PSRAMManager_8h_1a16799cfb156691661e1c9bf7b56d63fb" prot="public" static="no">
+        <name>PSRAM_PREFETCH_FIFO0_HM_EN</name>
+        <initializer>1</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/PSRAMManager.h" line="56" column="9" bodyfile="arcs-base/hal/chip/arcs/include/PSRAMManager.h" bodystart="56" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="PSRAMManager_8h_1ae9d654a517c29dc700144351f27079b4" prot="public" static="no">
+        <name>PSRAM_PREFETCH_FIFO1_HM</name>
+        <initializer><ref refid="PSRAMManager_8h_1a1598e49523a11acc767eea0e6ee17613" kindref="member">ahb_master_luna_dat</ref></initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/PSRAMManager.h" line="57" column="9" bodyfile="arcs-base/hal/chip/arcs/include/PSRAMManager.h" bodystart="57" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="PSRAMManager_8h_1a89c5a194e274a730df0e16f266025648" prot="public" static="no">
+        <name>PSRAM_PREFETCH_FIFO1_HM_EN</name>
+        <initializer>1</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/PSRAMManager.h" line="58" column="9" bodyfile="arcs-base/hal/chip/arcs/include/PSRAMManager.h" bodystart="58" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="PSRAMManager_8h_1a57b5961965c02b12f4c5ddd396e20499" prot="public" static="no">
+        <name>PSRAM_RX_DIFF_EN</name>
+        <initializer>0</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/PSRAMManager.h" line="60" column="9" bodyfile="arcs-base/hal/chip/arcs/include/PSRAMManager.h" bodystart="60" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="PSRAMManager_8h_1a17afd8ab84d96324aaa4324c0a89ab80" prot="public" static="no">
+        <name>PSRAM_DRV_STR_EN</name>
+        <initializer>1</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/PSRAMManager.h" line="61" column="9" bodyfile="arcs-base/hal/chip/arcs/include/PSRAMManager.h" bodystart="61" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="PSRAMManager_8h_1a6698897d9064019625b8e7bc7125c6c0" prot="public" static="no">
+        <name>PSRAM_REFRESH_PARA</name>
+        <initializer><ref refid="PSRAMManager_8h_1ad117c01b56be5cb0b28011a31ff78966" kindref="member">full_array_refresh</ref></initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/PSRAMManager.h" line="76" column="9" bodyfile="arcs-base/hal/chip/arcs/include/PSRAMManager.h" bodystart="76" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="func">
+      <memberdef kind="function" id="PSRAMManager_8h_1a7698c09f992e8476f92ee7d991a4a356" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t PSRAM_Initialize</definition>
+        <argsstring>(uint32_t *read_delay, uint32_t *write_delay, uint8_t search)</argsstring>
+        <name>PSRAM_Initialize</name>
+        <param>
+          <type>uint32_t *</type>
+          <declname>read_delay</declname>
+        </param>
+        <param>
+          <type>uint32_t *</type>
+          <declname>write_delay</declname>
+        </param>
+        <param>
+          <type>uint8_t</type>
+          <declname>search</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/PSRAMManager.h" line="78" column="9" bodyfile="arcs-base/hal/chip/arcs/driver/system/PSRAMManager.c" bodystart="689" bodyend="1351" declfile="arcs-base/hal/chip/arcs/include/PSRAMManager.h" declline="78" declcolumn="9"/>
+      </memberdef>
+      <memberdef kind="function" id="PSRAMManager_8h_1a9296d357623e88ce3c7ec37976359e71" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>uint32_t</type>
+        <definition>uint32_t PSRAM_GetDensity</definition>
+        <argsstring>(void)</argsstring>
+        <name>PSRAM_GetDensity</name>
+        <param>
+          <type>void</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/PSRAMManager.h" line="80" column="10" bodyfile="arcs-base/hal/chip/arcs/driver/system/PSRAMManager.c" bodystart="1353" bodyend="1371" declfile="arcs-base/hal/chip/arcs/include/PSRAMManager.h" declline="80" declcolumn="10"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="comment">/*</highlight></codeline>
+<codeline lineno="2"><highlight class="comment"><sp/>*<sp/>PSRAMManager.h</highlight></codeline>
+<codeline lineno="3"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="4"><highlight class="comment"><sp/>*<sp/><sp/>Created<sp/>on:<sp/>2020年11月17日</highlight></codeline>
+<codeline lineno="5"><highlight class="comment"><sp/>*<sp/><sp/><sp/><sp/><sp/><sp/>Author:<sp/>USER</highlight></codeline>
+<codeline lineno="6"><highlight class="comment"><sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="7"><highlight class="normal"></highlight></codeline>
+<codeline lineno="8"><highlight class="normal"></highlight><highlight class="preprocessor">#ifndef<sp/>INCLUDE_DRIVER_PSRAMMANAGER_H_</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="9"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>INCLUDE_DRIVER_PSRAMMANAGER_H_</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="10"><highlight class="normal"></highlight></codeline>
+<codeline lineno="11"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;stdio.h&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="12"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;stdlib.h&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="13"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="arcs__ap_8h" kindref="compound">arcs_ap.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="14"><highlight class="normal"></highlight></codeline>
+<codeline lineno="15"><highlight class="normal"></highlight><highlight class="preprocessor">#ifndef<sp/>PSRAM_LOG_CHECK</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="16" refid="PSRAMManager_8h_1ab342677536a8ecf1f0723684ca180727" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>PSRAM_LOG_CHECK<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>1</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="17"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="18"><highlight class="normal"></highlight></codeline>
+<codeline lineno="19" refid="PSRAMManager_8h_1a18a9ab46a135dec5f22362125ef9d543" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>PSRAM_BASE_ADDRESS<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>0x28000000</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="20" refid="PSRAMManager_8h_1a5400b1982eb2dc3203dac362cb9ce035" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>PSRAM_MEM_512Mb_DIE<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>64*1024*1024</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="21" refid="PSRAMManager_8h_1a4931828c39773c2bc1c8235ac8d25500" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>PSRAM_MEM_256Mb_DIE<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>32*1024*1024</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="22" refid="PSRAMManager_8h_1a1a11dd78c5c8ef564669c28fac2f7cb3" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>PSRAM_MEM_128Mb_DIE<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>16*1024*1024</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="23" refid="PSRAMManager_8h_1a14e37fa15ce1a1251f4ddd6e948406b0" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>PSRAM_MEM_64Mb_DIE<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>8*1024*1024</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="24" refid="PSRAMManager_8h_1a26852ba96e158db85bf66e75c526e2ea" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>PSRAM_MEM_32Mb_DIE<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>4*1024*1024</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="25"><highlight class="normal"></highlight></codeline>
+<codeline lineno="26" refid="PSRAMManager_8h_1a4ea6257b9e12df89936f6e79b3794535" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>PSRAM_DIE_TYPE_APM<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>1202</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="27" refid="PSRAMManager_8h_1a38c7666cf985a070e566a499571c2818" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>PSRAM_DIE_TYPE_XCCELA<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>1203</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="28"><highlight class="normal"></highlight></codeline>
+<codeline lineno="29"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Configure<sp/>PSRAM<sp/>DIE<sp/>type</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="30" refid="PSRAMManager_8h_1a4973d6699ff2c62ac5bc17a650fbccd2" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>PSRAM_DIE_TYPE<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>PSRAM_DIE_TYPE_XCCELA</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="31"><highlight class="normal"></highlight></codeline>
+<codeline lineno="32"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Search<sp/>Delay<sp/>Cell</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="33" refid="PSRAMManager_8h_1a24f142a19985f7282596e418c8554ce7" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>PSRAM_INNER_SEARCH_LOOP_NUM<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>64</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="34" refid="PSRAMManager_8h_1a9357d6bd4c596d18eee04c3cf014d3a4" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>PSRAM_SEARCH_DQS_NUM<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>128<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>word</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="35" refid="PSRAMManager_8h_1a071893a233f41a04c09830edca2a3c7a" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>PSRAM_REFERENCE_ADDRESS<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>0x20000000UL</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="36"><highlight class="normal"></highlight></codeline>
+<codeline lineno="37"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Pre-fetch</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="38" refid="PSRAMManager_8h_1a23e2529e2e8c8943202de26d19ed0234" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>PSRAM_PREFETCH_EN<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>1</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="39"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">enum</highlight><highlight class="normal"><sp/>{</highlight></codeline>
+<codeline lineno="40" refid="PSRAMManager_8h_1aa4dbe41d9ea62d5dfca78e4f76dfa820" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="PSRAMManager_8h_1aa4dbe41d9ea62d5dfca78e4f76dfa820" kindref="member">ahb_master_mcu_cp</ref><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>=<sp/>0,<sp/></highlight><highlight class="comment">//<sp/>id-0</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="41" refid="PSRAMManager_8h_1a5253c034baf0fd1f4e8fb646b7559315" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="PSRAMManager_8h_1a5253c034baf0fd1f4e8fb646b7559315" kindref="member">ahb_master_dma_cp</ref><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>=<sp/>1,<sp/></highlight><highlight class="comment">//<sp/>id-1</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="42" refid="PSRAMManager_8h_1a5cfa6ec0a4dd963e1a9ad7152da839c7" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="PSRAMManager_8h_1a5cfa6ec0a4dd963e1a9ad7152da839c7" kindref="member">ahb_master_usbc</ref><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>=<sp/>2,<sp/></highlight><highlight class="comment">//<sp/>id-2</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="43" refid="PSRAMManager_8h_1ac5ded937fcc5581c75dc6631191578a4" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="PSRAMManager_8h_1ac5ded937fcc5581c75dc6631191578a4" kindref="member">ahb_master_usbd</ref><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>=<sp/>3,<sp/></highlight><highlight class="comment">//<sp/>id-3</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="44" refid="PSRAMManager_8h_1aa174140372ed0a8f54e43f36d62c87d5" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="PSRAMManager_8h_1aa174140372ed0a8f54e43f36d62c87d5" kindref="member">ahb_master_smid</ref>,<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>id-4</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="45" refid="PSRAMManager_8h_1ab99377d4def19f163f55fc79eaef9932" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="PSRAMManager_8h_1ab99377d4def19f163f55fc79eaef9932" kindref="member">ahb_master_mcu_ap</ref>,<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>id-5</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="46" refid="PSRAMManager_8h_1aecae4292e16fbaa4ee9b7f85516dd737" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="PSRAMManager_8h_1aecae4292e16fbaa4ee9b7f85516dd737" kindref="member">ahb_master_luna_ins</ref>,<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>id-6</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="47" refid="PSRAMManager_8h_1a1598e49523a11acc767eea0e6ee17613" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="PSRAMManager_8h_1a1598e49523a11acc767eea0e6ee17613" kindref="member">ahb_master_luna_dat</ref>,<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>id-7</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="48" refid="PSRAMManager_8h_1a279bfad58ee8152407ef2ea782b6553e" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="PSRAMManager_8h_1a279bfad58ee8152407ef2ea782b6553e" kindref="member">ahb_master_crypto</ref>,<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>id-8</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="49" refid="PSRAMManager_8h_1acb889e5bd700a61906e0c05a4183c14d" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="PSRAMManager_8h_1acb889e5bd700a61906e0c05a4183c14d" kindref="member">ahb_master_dmac_gp0</ref>,<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>id-9</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="50" refid="PSRAMManager_8h_1afd5bcbecc5d8c8f236147f214f8ff2ce" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="PSRAMManager_8h_1afd5bcbecc5d8c8f236147f214f8ff2ce" kindref="member">ahb_master_dmac_gp1</ref>,<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>id-10</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="51" refid="PSRAMManager_8h_1a978f69465a6545613e6a9fba55b38bc9" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="PSRAMManager_8h_1a978f69465a6545613e6a9fba55b38bc9" kindref="member">ahb_master_sdio_h</ref>,<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>id-11<sp/><sp/><sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="52" refid="PSRAMManager_8h_1a8c189081fd966430848a077778dab6bc" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="PSRAMManager_8h_1a8c189081fd966430848a077778dab6bc" kindref="member">ahb_master_wifi</ref>,<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>id-12</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="53" refid="PSRAMManager_8h_1a2500d928accfb8ac20fe4a251a29035c" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="PSRAMManager_8h_1a2500d928accfb8ac20fe4a251a29035c" kindref="member">ahb_master_chiper</ref>,<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>id-13</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="54"><highlight class="normal">}<sp/>_psram_ahb_master_id_t;</highlight></codeline>
+<codeline lineno="55" refid="PSRAMManager_8h_1a1ca30b3fe17539e1f65f42ef8a2d4e0f" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>PSRAM_PREFETCH_FIFO0_HM<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>ahb_master_dma_cp</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="56" refid="PSRAMManager_8h_1a16799cfb156691661e1c9bf7b56d63fb" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>PSRAM_PREFETCH_FIFO0_HM_EN<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>1</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="57" refid="PSRAMManager_8h_1ae9d654a517c29dc700144351f27079b4" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>PSRAM_PREFETCH_FIFO1_HM<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>ahb_master_luna_dat</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="58" refid="PSRAMManager_8h_1a89c5a194e274a730df0e16f266025648" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>PSRAM_PREFETCH_FIFO1_HM_EN<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>1</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="59"><highlight class="normal"></highlight></codeline>
+<codeline lineno="60" refid="PSRAMManager_8h_1a57b5961965c02b12f4c5ddd396e20499" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>PSRAM_RX_DIFF_EN<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>0</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="61" refid="PSRAMManager_8h_1a17afd8ab84d96324aaa4324c0a89ab80" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>PSRAM_DRV_STR_EN<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>1</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="62"><highlight class="normal"></highlight></codeline>
+<codeline lineno="63"><highlight class="normal"></highlight><highlight class="comment">//<sp/>reduce<sp/>standby<sp/>current<sp/>by<sp/>refreshing<sp/>only<sp/>that</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="64"><highlight class="normal"></highlight><highlight class="comment">//<sp/>part<sp/>of<sp/>the<sp/>memory<sp/>array<sp/>required<sp/>by<sp/>the<sp/>host<sp/>system</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="65"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">enum</highlight><highlight class="normal"><sp/>{</highlight></codeline>
+<codeline lineno="66" refid="PSRAMManager_8h_1ad117c01b56be5cb0b28011a31ff78966" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="PSRAMManager_8h_1ad117c01b56be5cb0b28011a31ff78966" kindref="member">full_array_refresh</ref><sp/>=<sp/>0x0,</highlight></codeline>
+<codeline lineno="67" refid="PSRAMManager_8h_1a668615ca35191c1543c9c88998727857" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="PSRAMManager_8h_1a668615ca35191c1543c9c88998727857" kindref="member">bottom_1_2_array_refresh</ref><sp/>=<sp/>0x1,</highlight></codeline>
+<codeline lineno="68" refid="PSRAMManager_8h_1a44fecc05ffd6cd6217fac824867c901d" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="PSRAMManager_8h_1a44fecc05ffd6cd6217fac824867c901d" kindref="member">bottom_1_4_array_refresh</ref>,</highlight></codeline>
+<codeline lineno="69" refid="PSRAMManager_8h_1a885d47d5be5f37737f54b7e2f5a13b3b" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="PSRAMManager_8h_1a885d47d5be5f37737f54b7e2f5a13b3b" kindref="member">bottom_1_8_array_refresh</ref>,</highlight></codeline>
+<codeline lineno="70" refid="PSRAMManager_8h_1a1b4d7cbc3711faf9303d463593d88f64" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="PSRAMManager_8h_1a1b4d7cbc3711faf9303d463593d88f64" kindref="member">none_refresh</ref>,</highlight></codeline>
+<codeline lineno="71" refid="PSRAMManager_8h_1a99c9af4863db7615bc85104dd9bdd583" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="PSRAMManager_8h_1a99c9af4863db7615bc85104dd9bdd583" kindref="member">top_1_2_array_refresh</ref>,</highlight></codeline>
+<codeline lineno="72" refid="PSRAMManager_8h_1a4c13cc4d841a3a21cc84097591464f81" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="PSRAMManager_8h_1a4c13cc4d841a3a21cc84097591464f81" kindref="member">top_1_4_array_refresh</ref>,</highlight></codeline>
+<codeline lineno="73" refid="PSRAMManager_8h_1a44540d986dd3fff1de09270022faf092" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="PSRAMManager_8h_1a44540d986dd3fff1de09270022faf092" kindref="member">top_1_8_array_refresh</ref>,</highlight></codeline>
+<codeline lineno="74"><highlight class="normal">}<sp/>_psram_stanby_ref_pasr_t;</highlight></codeline>
+<codeline lineno="75"><highlight class="normal"></highlight></codeline>
+<codeline lineno="76" refid="PSRAMManager_8h_1a6698897d9064019625b8e7bc7125c6c0" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>PSRAM_REFRESH_PARA<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>full_array_refresh</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="77"><highlight class="normal"></highlight></codeline>
+<codeline lineno="78"><highlight class="normal">int32_t<sp/><ref refid="PSRAMManager_8h_1a7698c09f992e8476f92ee7d991a4a356" kindref="member">PSRAM_Initialize</ref>(uint32_t*<sp/>read_delay,<sp/>uint32_t*<sp/>write_delay,<sp/>uint8_t<sp/>search);</highlight></codeline>
+<codeline lineno="79"><highlight class="normal"></highlight></codeline>
+<codeline lineno="80"><highlight class="normal">uint32_t<sp/><ref refid="PSRAMManager_8h_1a9296d357623e88ce3c7ec37976359e71" kindref="member">PSRAM_GetDensity</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="81"><highlight class="normal"></highlight></codeline>
+<codeline lineno="82"><highlight class="normal"></highlight><highlight class="preprocessor">#endif<sp/></highlight><highlight class="comment">/*<sp/>INCLUDE_DRIVER_PSRAMMANAGER_H_<sp/>*/</highlight><highlight class="preprocessor"></highlight></codeline>
+    </programlisting>
+    <location file="arcs-base/hal/chip/arcs/include/PSRAMManager.h"/>
+  </compounddef>
+</doxygen>

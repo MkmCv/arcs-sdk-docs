@@ -1,0 +1,4 @@
+var structCMN__MAILBOX__REG__CP__MAILBOX__WORD3__BITS =
+[
+    [ "CP_MAILBOX_WORD3", "structCMN__MAILBOX__REG__CP__MAILBOX__WORD3__BITS.html#a82f7f790a0b00eb430d7d054f5632b68", null ]
+];

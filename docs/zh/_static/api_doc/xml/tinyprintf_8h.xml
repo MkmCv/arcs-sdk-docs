@@ -1,0 +1,487 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="tinyprintf_8h" kind="file" language="C++">
+    <compoundname>tinyprintf.h</compoundname>
+    <includes local="no">stdarg.h</includes>
+    <includes local="no">sys/types.h</includes>
+    <includedby refid="log__print_8c" local="yes">arcs-base/hal/chip/arcs/driver/debug/log_print.c</includedby>
+    <includedby refid="tinyprintf_8c" local="yes">arcs-base/hal/chip/arcs/driver/debug/tinyprintf.c</includedby>
+    <incdepgraph>
+      <node id="1">
+        <label>arcs-base/hal/chip/arcs/driver/debug/tinyprintf.h</label>
+        <link refid="tinyprintf_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>stdarg.h</label>
+      </node>
+      <node id="3">
+        <label>sys/types.h</label>
+      </node>
+    </incdepgraph>
+    <invincdepgraph>
+      <node id="2">
+        <label>arcs-base/hal/chip/arcs/driver/debug/log_print.c</label>
+        <link refid="log__print_8c"/>
+      </node>
+      <node id="3">
+        <label>arcs-base/hal/chip/arcs/driver/debug/tinyprintf.c</label>
+        <link refid="tinyprintf_8c"/>
+      </node>
+      <node id="1">
+        <label>arcs-base/hal/chip/arcs/driver/debug/tinyprintf.h</label>
+        <link refid="tinyprintf_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+    </invincdepgraph>
+    <sectiondef kind="define">
+      <memberdef kind="define" id="tinyprintf_8h_1a8d50469c93c7efee0fde91bbb9a5baa3" prot="public" static="no">
+        <name>TINYPRINTF_DEFINE_TFP_PRINTF</name>
+        <initializer>1</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/debug/tinyprintf.h" line="110" column="10" bodyfile="arcs-base/hal/chip/arcs/driver/debug/tinyprintf.h" bodystart="110" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="tinyprintf_8h_1af07f8972d02d9c81a76e44d305d2b5d5" prot="public" static="no">
+        <name>TINYPRINTF_DEFINE_TFP_SPRINTF</name>
+        <initializer>1</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/debug/tinyprintf.h" line="116" column="10" bodyfile="arcs-base/hal/chip/arcs/driver/debug/tinyprintf.h" bodystart="116" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="tinyprintf_8h_1a2c374b75266b24d00a3d9b270b550d4e" prot="public" static="no">
+        <name>TINYPRINTF_OVERRIDE_LIBC</name>
+        <initializer>0</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/debug/tinyprintf.h" line="123" column="10" bodyfile="arcs-base/hal/chip/arcs/driver/debug/tinyprintf.h" bodystart="123" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="typedef">
+      <memberdef kind="typedef" id="tinyprintf_8h_1aba592532448439e7a961d146a8c03843" prot="public" static="no">
+        <type>void(*</type>
+        <definition>typedef void(* putcf) (void *, char)</definition>
+        <argsstring>)(void *, char)</argsstring>
+        <name>putcf</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/debug/tinyprintf.h" line="145" column="9" bodyfile="arcs-base/hal/chip/arcs/driver/debug/tinyprintf.h" bodystart="145" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="func">
+      <memberdef kind="function" id="tinyprintf_8h_1a2e6857db4b5af96ebbfa61da86245dc5" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void tfp_format</definition>
+        <argsstring>(void *putp, putcf putf, const char *fmt, va_list va)</argsstring>
+        <name>tfp_format</name>
+        <param>
+          <type>void *</type>
+          <declname>putp</declname>
+        </param>
+        <param>
+          <type><ref refid="tinyprintf_8h_1aba592532448439e7a961d146a8c03843" kindref="member">putcf</ref></type>
+          <declname>putf</declname>
+        </param>
+        <param>
+          <type>const char *</type>
+          <declname>fmt</declname>
+        </param>
+        <param>
+          <type>va_list</type>
+          <declname>va</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/debug/tinyprintf.h" line="157" column="6" bodyfile="arcs-base/hal/chip/arcs/driver/debug/tinyprintf.c" bodystart="288" bodyend="470" declfile="arcs-base/hal/chip/arcs/driver/debug/tinyprintf.h" declline="157" declcolumn="6"/>
+      </memberdef>
+      <memberdef kind="function" id="tinyprintf_8h_1a32e1dd42fbe0d82ad2e007f855b17176" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int tfp_vsnprintf</definition>
+        <argsstring>(char *str, size_t size, const char *fmt, va_list ap)</argsstring>
+        <name>tfp_vsnprintf</name>
+        <param>
+          <type>char *</type>
+          <declname>str</declname>
+        </param>
+        <param>
+          <type>size_t</type>
+          <declname>size</declname>
+        </param>
+        <param>
+          <type>const char *</type>
+          <declname>fmt</declname>
+        </param>
+        <param>
+          <type>va_list</type>
+          <declname>ap</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/debug/tinyprintf.h" line="160" column="5" bodyfile="arcs-base/hal/chip/arcs/driver/debug/tinyprintf.c" bodystart="517" bodyend="535" declfile="arcs-base/hal/chip/arcs/driver/debug/tinyprintf.h" declline="160" declcolumn="5"/>
+      </memberdef>
+      <memberdef kind="function" id="tinyprintf_8h_1aae170a18e55645bdb4607e9235a2a7cf" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int tfp_snprintf</definition>
+        <argsstring>(char *str, size_t size, const char *fmt,...)</argsstring>
+        <name>tfp_snprintf</name>
+        <param>
+          <type>char *</type>
+          <declname>str</declname>
+        </param>
+        <param>
+          <type>size_t</type>
+          <declname>size</declname>
+        </param>
+        <param>
+          <type>const char *</type>
+          <declname>fmt</declname>
+        </param>
+        <param>
+          <type>...</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/debug/tinyprintf.h" line="161" column="5" bodyfile="arcs-base/hal/chip/arcs/driver/debug/tinyprintf.c" bodystart="537" bodyend="546" declfile="arcs-base/hal/chip/arcs/driver/debug/tinyprintf.h" declline="161" declcolumn="5"/>
+      </memberdef>
+      <memberdef kind="function" id="tinyprintf_8h_1aff20f8e278966a86e238ae9adcb9dd47" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int tfp_vsprintf</definition>
+        <argsstring>(char *str, const char *fmt, va_list ap)</argsstring>
+        <name>tfp_vsprintf</name>
+        <param>
+          <type>char *</type>
+          <declname>str</declname>
+        </param>
+        <param>
+          <type>const char *</type>
+          <declname>fmt</declname>
+        </param>
+        <param>
+          <type>va_list</type>
+          <declname>ap</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/debug/tinyprintf.h" line="163" column="5" bodyfile="arcs-base/hal/chip/arcs/driver/debug/tinyprintf.c" bodystart="560" bodyend="568" declfile="arcs-base/hal/chip/arcs/driver/debug/tinyprintf.h" declline="163" declcolumn="5"/>
+      </memberdef>
+      <memberdef kind="function" id="tinyprintf_8h_1a8339ae064da9f0267aa89ae08ba7567d" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int tfp_sprintf</definition>
+        <argsstring>(char *str, const char *fmt,...)</argsstring>
+        <name>tfp_sprintf</name>
+        <param>
+          <type>char *</type>
+          <declname>str</declname>
+        </param>
+        <param>
+          <type>const char *</type>
+          <declname>fmt</declname>
+        </param>
+        <param>
+          <type>...</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/debug/tinyprintf.h" line="164" column="5" bodyfile="arcs-base/hal/chip/arcs/driver/debug/tinyprintf.c" bodystart="570" bodyend="579" declfile="arcs-base/hal/chip/arcs/driver/debug/tinyprintf.h" declline="164" declcolumn="5"/>
+      </memberdef>
+      <memberdef kind="function" id="tinyprintf_8h_1ab19aa4cd2aa9057becfe5a3edb451e1d" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void init_printf</definition>
+        <argsstring>(void *putp, putcf putf)</argsstring>
+        <name>init_printf</name>
+        <param>
+          <type>void *</type>
+          <declname>putp</declname>
+        </param>
+        <param>
+          <type><ref refid="tinyprintf_8h_1aba592532448439e7a961d146a8c03843" kindref="member">putcf</ref></type>
+          <declname>putf</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/debug/tinyprintf.h" line="175" column="6" bodyfile="arcs-base/hal/chip/arcs/driver/debug/tinyprintf.c" bodystart="476" bodyend="480" declfile="arcs-base/hal/chip/arcs/driver/debug/tinyprintf.h" declline="175" declcolumn="6"/>
+      </memberdef>
+      <memberdef kind="function" id="tinyprintf_8h_1a3a8a2919eb830321116427c7cccf4ff6" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void tfp_vprintf</definition>
+        <argsstring>(const char *fmt, va_list ap)</argsstring>
+        <name>tfp_vprintf</name>
+        <param>
+          <type>const char *</type>
+          <declname>fmt</declname>
+        </param>
+        <param>
+          <type>va_list</type>
+          <declname>ap</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/debug/tinyprintf.h" line="176" column="6" declfile="arcs-base/hal/chip/arcs/driver/debug/tinyprintf.h" declline="176" declcolumn="6"/>
+      </memberdef>
+      <memberdef kind="function" id="tinyprintf_8h_1a4462dcd6752378e80630ecb1e2e0f3d7" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void tfp_printf</definition>
+        <argsstring>(const char *fmt,...)</argsstring>
+        <name>tfp_printf</name>
+        <param>
+          <type>const char *</type>
+          <declname>fmt</declname>
+        </param>
+        <param>
+          <type>...</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/debug/tinyprintf.h" line="177" column="6" declfile="arcs-base/hal/chip/arcs/driver/debug/tinyprintf.h" declline="177" declcolumn="6"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="comment">/*</highlight></codeline>
+<codeline lineno="2"><highlight class="comment">File:<sp/>tinyprintf.h</highlight></codeline>
+<codeline lineno="3"><highlight class="comment"></highlight></codeline>
+<codeline lineno="4"><highlight class="comment">Copyright<sp/>(C)<sp/>2004<sp/><sp/>Kustaa<sp/>Nyholm</highlight></codeline>
+<codeline lineno="5"><highlight class="comment"></highlight></codeline>
+<codeline lineno="6"><highlight class="comment">This<sp/>library<sp/>is<sp/>free<sp/>software;<sp/>you<sp/>can<sp/>redistribute<sp/>it<sp/>and/or</highlight></codeline>
+<codeline lineno="7"><highlight class="comment">modify<sp/>it<sp/>under<sp/>the<sp/>terms<sp/>of<sp/>the<sp/>GNU<sp/>Lesser<sp/>General<sp/>Public</highlight></codeline>
+<codeline lineno="8"><highlight class="comment">License<sp/>as<sp/>published<sp/>by<sp/>the<sp/>Free<sp/>Software<sp/>Foundation;<sp/>either</highlight></codeline>
+<codeline lineno="9"><highlight class="comment">version<sp/>2.1<sp/>of<sp/>the<sp/>License,<sp/>or<sp/>(at<sp/>your<sp/>option)<sp/>any<sp/>later<sp/>version.</highlight></codeline>
+<codeline lineno="10"><highlight class="comment"></highlight></codeline>
+<codeline lineno="11"><highlight class="comment">This<sp/>library<sp/>is<sp/>distributed<sp/>in<sp/>the<sp/>hope<sp/>that<sp/>it<sp/>will<sp/>be<sp/>useful,</highlight></codeline>
+<codeline lineno="12"><highlight class="comment">but<sp/>WITHOUT<sp/>ANY<sp/>WARRANTY;<sp/>without<sp/>even<sp/>the<sp/>implied<sp/>warranty<sp/>of</highlight></codeline>
+<codeline lineno="13"><highlight class="comment">MERCHANTABILITY<sp/>or<sp/>FITNESS<sp/>FOR<sp/>A<sp/>PARTICULAR<sp/>PURPOSE.<sp/><sp/>See<sp/>the<sp/>GNU</highlight></codeline>
+<codeline lineno="14"><highlight class="comment">Lesser<sp/>General<sp/>Public<sp/>License<sp/>for<sp/>more<sp/>details.</highlight></codeline>
+<codeline lineno="15"><highlight class="comment"></highlight></codeline>
+<codeline lineno="16"><highlight class="comment">You<sp/>should<sp/>have<sp/>received<sp/>a<sp/>copy<sp/>of<sp/>the<sp/>GNU<sp/>Lesser<sp/>General<sp/>Public</highlight></codeline>
+<codeline lineno="17"><highlight class="comment">License<sp/>along<sp/>with<sp/>this<sp/>library;<sp/>if<sp/>not,<sp/>write<sp/>to<sp/>the<sp/>Free<sp/>Software</highlight></codeline>
+<codeline lineno="18"><highlight class="comment">Foundation,<sp/>Inc.,<sp/>59<sp/>Temple<sp/>Place,<sp/>Suite<sp/>330,<sp/>Boston,<sp/>MA<sp/><sp/>02111-1307<sp/><sp/>USA</highlight></codeline>
+<codeline lineno="19"><highlight class="comment"></highlight></codeline>
+<codeline lineno="20"><highlight class="comment">This<sp/>library<sp/>is<sp/>really<sp/>just<sp/>two<sp/>files:<sp/>&apos;tinyprintf.h&apos;<sp/>and<sp/>&apos;tinyprintf.c&apos;.</highlight></codeline>
+<codeline lineno="21"><highlight class="comment"></highlight></codeline>
+<codeline lineno="22"><highlight class="comment">They<sp/>provide<sp/>a<sp/>simple<sp/>and<sp/>small<sp/>(+400<sp/>loc)<sp/>printf<sp/>functionality<sp/>to</highlight></codeline>
+<codeline lineno="23"><highlight class="comment">be<sp/>used<sp/>in<sp/>embedded<sp/>systems.</highlight></codeline>
+<codeline lineno="24"><highlight class="comment"></highlight></codeline>
+<codeline lineno="25"><highlight class="comment">I&apos;ve<sp/>found<sp/>them<sp/>so<sp/>useful<sp/>in<sp/>debugging<sp/>that<sp/>I<sp/>do<sp/>not<sp/>bother<sp/>with<sp/>a</highlight></codeline>
+<codeline lineno="26"><highlight class="comment">debugger<sp/>at<sp/>all.</highlight></codeline>
+<codeline lineno="27"><highlight class="comment"></highlight></codeline>
+<codeline lineno="28"><highlight class="comment">They<sp/>are<sp/>distributed<sp/>in<sp/>source<sp/>form,<sp/>so<sp/>to<sp/>use<sp/>them,<sp/>just<sp/>compile<sp/>them</highlight></codeline>
+<codeline lineno="29"><highlight class="comment">into<sp/>your<sp/>project.</highlight></codeline>
+<codeline lineno="30"><highlight class="comment"></highlight></codeline>
+<codeline lineno="31"><highlight class="comment">Two<sp/>printf<sp/>variants<sp/>are<sp/>provided:<sp/>printf<sp/>and<sp/>the<sp/>&apos;sprintf&apos;<sp/>family<sp/>of</highlight></codeline>
+<codeline lineno="32"><highlight class="comment">functions<sp/>(&apos;snprintf&apos;,<sp/>&apos;sprintf&apos;,<sp/>&apos;vsnprintf&apos;,<sp/>&apos;vsprintf&apos;).</highlight></codeline>
+<codeline lineno="33"><highlight class="comment"></highlight></codeline>
+<codeline lineno="34"><highlight class="comment">The<sp/>formats<sp/>supported<sp/>by<sp/>this<sp/>implementation<sp/>are:</highlight></codeline>
+<codeline lineno="35"><highlight class="comment">&apos;c&apos;<sp/>&apos;d&apos;<sp/>&apos;i&apos;<sp/>&apos;o&apos;<sp/>&apos;p&apos;<sp/>&apos;u&apos;<sp/>&apos;s&apos;<sp/>&apos;x&apos;<sp/>&apos;X&apos;.</highlight></codeline>
+<codeline lineno="36"><highlight class="comment"></highlight></codeline>
+<codeline lineno="37"><highlight class="comment">Zero<sp/>padding<sp/>and<sp/>field<sp/>width<sp/>are<sp/>also<sp/>supported.</highlight></codeline>
+<codeline lineno="38"><highlight class="comment"></highlight></codeline>
+<codeline lineno="39"><highlight class="comment">If<sp/>the<sp/>library<sp/>is<sp/>compiled<sp/>with<sp/>&apos;PRINTF_SUPPORT_LONG&apos;<sp/>defined,<sp/>then</highlight></codeline>
+<codeline lineno="40"><highlight class="comment">the<sp/>long<sp/>specifier<sp/>is<sp/>also<sp/>supported.<sp/>Note<sp/>that<sp/>this<sp/>will<sp/>pull<sp/>in<sp/>some</highlight></codeline>
+<codeline lineno="41"><highlight class="comment">long<sp/>math<sp/>routines<sp/>(pun<sp/>intended!)<sp/>and<sp/>thus<sp/>make<sp/>your<sp/>executable</highlight></codeline>
+<codeline lineno="42"><highlight class="comment">noticeably<sp/>longer.<sp/>Likewise<sp/>with<sp/>&apos;PRINTF_LONG_LONG_SUPPORT&apos;<sp/>for<sp/>the</highlight></codeline>
+<codeline lineno="43"><highlight class="comment">long<sp/>long<sp/>specifier,<sp/>and<sp/>with<sp/>&apos;PRINTF_SIZE_T_SUPPORT&apos;<sp/>for<sp/>the<sp/>size_t</highlight></codeline>
+<codeline lineno="44"><highlight class="comment">specifier.</highlight></codeline>
+<codeline lineno="45"><highlight class="comment"></highlight></codeline>
+<codeline lineno="46"><highlight class="comment">The<sp/>memory<sp/>footprint<sp/>of<sp/>course<sp/>depends<sp/>on<sp/>the<sp/>target<sp/>CPU,<sp/>compiler<sp/>and</highlight></codeline>
+<codeline lineno="47"><highlight class="comment">compiler<sp/>options,<sp/>but<sp/>a<sp/>rough<sp/>guesstimate<sp/>(based<sp/>on<sp/>a<sp/>H8S<sp/>target)<sp/>is<sp/>about</highlight></codeline>
+<codeline lineno="48"><highlight class="comment">1.4<sp/>kB<sp/>for<sp/>code<sp/>and<sp/>some<sp/>twenty<sp/>&apos;int&apos;s<sp/>and<sp/>&apos;char&apos;s,<sp/>say<sp/>60<sp/>bytes<sp/>of<sp/>stack<sp/>space.</highlight></codeline>
+<codeline lineno="49"><highlight class="comment">Not<sp/>too<sp/>bad.<sp/>Your<sp/>mileage<sp/>may<sp/>vary.<sp/>By<sp/>hacking<sp/>the<sp/>source<sp/>code<sp/>you<sp/>can</highlight></codeline>
+<codeline lineno="50"><highlight class="comment">get<sp/>rid<sp/>of<sp/>some<sp/>hundred<sp/>bytes,<sp/>I&apos;m<sp/>sure,<sp/>but<sp/>personally<sp/>I<sp/>feel<sp/>the<sp/>balance<sp/>of</highlight></codeline>
+<codeline lineno="51"><highlight class="comment">functionality<sp/>and<sp/>flexibility<sp/>versus<sp/><sp/>code<sp/>size<sp/>is<sp/>close<sp/>to<sp/>optimal<sp/>for</highlight></codeline>
+<codeline lineno="52"><highlight class="comment">many<sp/>embedded<sp/>systems.</highlight></codeline>
+<codeline lineno="53"><highlight class="comment"></highlight></codeline>
+<codeline lineno="54"><highlight class="comment">To<sp/>use<sp/>the<sp/>printf,<sp/>you<sp/>need<sp/>to<sp/>supply<sp/>your<sp/>own<sp/>character<sp/>output<sp/>function,</highlight></codeline>
+<codeline lineno="55"><highlight class="comment">something<sp/>like<sp/>:</highlight></codeline>
+<codeline lineno="56"><highlight class="comment"></highlight></codeline>
+<codeline lineno="57"><highlight class="comment">void<sp/>putc<sp/>(<sp/>void*<sp/>p,<sp/>char<sp/>c)</highlight></codeline>
+<codeline lineno="58"><highlight class="comment">{</highlight></codeline>
+<codeline lineno="59"><highlight class="comment"><sp/><sp/><sp/><sp/>while<sp/>(!SERIAL_PORT_EMPTY)<sp/>;</highlight></codeline>
+<codeline lineno="60"><highlight class="comment"><sp/><sp/><sp/><sp/>SERIAL_PORT_TX_REGISTER<sp/>=<sp/>c;</highlight></codeline>
+<codeline lineno="61"><highlight class="comment">}</highlight></codeline>
+<codeline lineno="62"><highlight class="comment"></highlight></codeline>
+<codeline lineno="63"><highlight class="comment">Before<sp/>you<sp/>can<sp/>call<sp/>printf,<sp/>you<sp/>need<sp/>to<sp/>initialize<sp/>it<sp/>to<sp/>use<sp/>your</highlight></codeline>
+<codeline lineno="64"><highlight class="comment">character<sp/>output<sp/>function<sp/>with<sp/>something<sp/>like:</highlight></codeline>
+<codeline lineno="65"><highlight class="comment"></highlight></codeline>
+<codeline lineno="66"><highlight class="comment">init_printf(NULL,putc);</highlight></codeline>
+<codeline lineno="67"><highlight class="comment"></highlight></codeline>
+<codeline lineno="68"><highlight class="comment">Notice<sp/>the<sp/>&apos;NULL&apos;<sp/>in<sp/>&apos;init_printf&apos;<sp/>and<sp/>the<sp/>parameter<sp/>&apos;void*<sp/>p&apos;<sp/>in<sp/>&apos;putc&apos;,</highlight></codeline>
+<codeline lineno="69"><highlight class="comment">the<sp/>NULL<sp/>(or<sp/>any<sp/>pointer)<sp/>you<sp/>pass<sp/>into<sp/>the<sp/>&apos;init_printf&apos;<sp/>will<sp/>eventually<sp/>be</highlight></codeline>
+<codeline lineno="70"><highlight class="comment">passed<sp/>to<sp/>your<sp/>&apos;putc&apos;<sp/>routine.<sp/>This<sp/>allows<sp/>you<sp/>to<sp/>pass<sp/>some<sp/>storage<sp/>space<sp/>(or</highlight></codeline>
+<codeline lineno="71"><highlight class="comment">anything<sp/>really)<sp/>to<sp/>the<sp/>character<sp/>output<sp/>function,<sp/>if<sp/>necessary.</highlight></codeline>
+<codeline lineno="72"><highlight class="comment">This<sp/>is<sp/>not<sp/>often<sp/>needed<sp/>but<sp/>it<sp/>was<sp/>implemented<sp/>like<sp/>that<sp/>because<sp/>it<sp/>made</highlight></codeline>
+<codeline lineno="73"><highlight class="comment">implementing<sp/>the<sp/>sprintf<sp/>function<sp/>so<sp/>neat<sp/>(look<sp/>at<sp/>the<sp/>source<sp/>code).</highlight></codeline>
+<codeline lineno="74"><highlight class="comment"></highlight></codeline>
+<codeline lineno="75"><highlight class="comment">The<sp/>code<sp/>is<sp/>re-entrant,<sp/>except<sp/>for<sp/>the<sp/>&apos;init_printf&apos;<sp/>function,<sp/>so<sp/>it<sp/>is<sp/>safe</highlight></codeline>
+<codeline lineno="76"><highlight class="comment">to<sp/>call<sp/>it<sp/>from<sp/>interrupts<sp/>too,<sp/>although<sp/>this<sp/>may<sp/>result<sp/>in<sp/>mixed<sp/>output.</highlight></codeline>
+<codeline lineno="77"><highlight class="comment">If<sp/>you<sp/>rely<sp/>on<sp/>re-entrancy,<sp/>take<sp/>care<sp/>that<sp/>your<sp/>&apos;putc&apos;<sp/>function<sp/>is<sp/>re-entrant!</highlight></codeline>
+<codeline lineno="78"><highlight class="comment"></highlight></codeline>
+<codeline lineno="79"><highlight class="comment">The<sp/>printf<sp/>and<sp/>sprintf<sp/>functions<sp/>are<sp/>actually<sp/>macros<sp/>that<sp/>translate<sp/>to</highlight></codeline>
+<codeline lineno="80"><highlight class="comment">&apos;tfp_printf&apos;<sp/>and<sp/>&apos;tfp_sprintf&apos;<sp/>when<sp/>&apos;TINYPRINTF_OVERRIDE_LIBC&apos;<sp/>is<sp/>set</highlight></codeline>
+<codeline lineno="81"><highlight class="comment">(default).<sp/>Setting<sp/>it<sp/>to<sp/>0<sp/>makes<sp/>it<sp/>possible<sp/>to<sp/>use<sp/>them<sp/>along<sp/>with</highlight></codeline>
+<codeline lineno="82"><highlight class="comment">&apos;stdio.h&apos;<sp/>printf&apos;s<sp/>in<sp/>a<sp/>single<sp/>source<sp/>file.<sp/>When</highlight></codeline>
+<codeline lineno="83"><highlight class="comment">&apos;TINYPRINTF_OVERRIDE_LIBC&apos;<sp/>is<sp/>set,<sp/>please<sp/>note<sp/>that<sp/>printf/sprintf<sp/>are</highlight></codeline>
+<codeline lineno="84"><highlight class="comment">not<sp/>function-like<sp/>macros,<sp/>so<sp/>if<sp/>you<sp/>have<sp/>variables<sp/>or<sp/>struct<sp/>members</highlight></codeline>
+<codeline lineno="85"><highlight class="comment">with<sp/>these<sp/>names,<sp/>things<sp/>will<sp/>explode<sp/>in<sp/>your<sp/>face.<sp/><sp/>Without<sp/>variadic</highlight></codeline>
+<codeline lineno="86"><highlight class="comment">macros<sp/>this<sp/>is<sp/>the<sp/>best<sp/>we<sp/>can<sp/>do<sp/>to<sp/>wrap<sp/>these<sp/>function.<sp/>If<sp/>it<sp/>is<sp/>a</highlight></codeline>
+<codeline lineno="87"><highlight class="comment">problem,<sp/>just<sp/>give<sp/>up<sp/>the<sp/>macros<sp/>and<sp/>use<sp/>the<sp/>functions<sp/>directly,<sp/>or</highlight></codeline>
+<codeline lineno="88"><highlight class="comment">rename<sp/>them.</highlight></codeline>
+<codeline lineno="89"><highlight class="comment"></highlight></codeline>
+<codeline lineno="90"><highlight class="comment">It<sp/>is<sp/>also<sp/>possible<sp/>to<sp/>avoid<sp/>defining<sp/>tfp_printf<sp/>and/or<sp/>tfp_sprintf<sp/>by</highlight></codeline>
+<codeline lineno="91"><highlight class="comment">clearing<sp/>&apos;TINYPRINTF_DEFINE_TFP_PRINTF&apos;<sp/>and/or</highlight></codeline>
+<codeline lineno="92"><highlight class="comment">&apos;TINYPRINTF_DEFINE_TFP_SPRINTF&apos;<sp/>to<sp/>0.<sp/>This<sp/>allows<sp/>for<sp/>example<sp/>to</highlight></codeline>
+<codeline lineno="93"><highlight class="comment">export<sp/>only<sp/>tfp_format,<sp/>which<sp/>is<sp/>at<sp/>the<sp/>core<sp/>of<sp/>all<sp/>the<sp/>other</highlight></codeline>
+<codeline lineno="94"><highlight class="comment">functions.</highlight></codeline>
+<codeline lineno="95"><highlight class="comment"></highlight></codeline>
+<codeline lineno="96"><highlight class="comment">For<sp/>further<sp/>details<sp/>see<sp/>source<sp/>code.</highlight></codeline>
+<codeline lineno="97"><highlight class="comment"></highlight></codeline>
+<codeline lineno="98"><highlight class="comment">regs<sp/>Kusti,<sp/>23.10.2004</highlight></codeline>
+<codeline lineno="99"><highlight class="comment">*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="100"><highlight class="normal"></highlight></codeline>
+<codeline lineno="101"><highlight class="normal"></highlight><highlight class="preprocessor">#ifndef<sp/>__TFP_PRINTF__</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="102"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>__TFP_PRINTF__</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="103"><highlight class="normal"></highlight></codeline>
+<codeline lineno="104"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;stdarg.h&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="105"><highlight class="normal"></highlight></codeline>
+<codeline lineno="106"><highlight class="normal"></highlight><highlight class="comment">/*<sp/>Global<sp/>configuration<sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="107"><highlight class="normal"></highlight></codeline>
+<codeline lineno="108"><highlight class="normal"></highlight><highlight class="comment">/*<sp/>Set<sp/>this<sp/>to<sp/>0<sp/>if<sp/>you<sp/>do<sp/>not<sp/>want<sp/>to<sp/>provide<sp/>tfp_printf<sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="109"><highlight class="normal"></highlight><highlight class="preprocessor">#ifndef<sp/>TINYPRINTF_DEFINE_TFP_PRINTF</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="110" refid="tinyprintf_8h_1a8d50469c93c7efee0fde91bbb9a5baa3" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#<sp/>define<sp/>TINYPRINTF_DEFINE_TFP_PRINTF<sp/>1</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="111"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="112"><highlight class="normal"></highlight></codeline>
+<codeline lineno="113"><highlight class="normal"></highlight><highlight class="comment">/*<sp/>Set<sp/>this<sp/>to<sp/>0<sp/>if<sp/>you<sp/>do<sp/>not<sp/>want<sp/>to<sp/>provide</highlight></codeline>
+<codeline lineno="114"><highlight class="comment"><sp/><sp/><sp/>tfp_sprintf/snprintf/vsprintf/vsnprintf<sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="115"><highlight class="normal"></highlight><highlight class="preprocessor">#ifndef<sp/>TINYPRINTF_DEFINE_TFP_SPRINTF</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="116" refid="tinyprintf_8h_1af07f8972d02d9c81a76e44d305d2b5d5" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#<sp/>define<sp/>TINYPRINTF_DEFINE_TFP_SPRINTF<sp/>1</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="117"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="118"><highlight class="normal"></highlight></codeline>
+<codeline lineno="119"><highlight class="normal"></highlight><highlight class="comment">/*<sp/>Set<sp/>this<sp/>to<sp/>0<sp/>if<sp/>you<sp/>do<sp/>not<sp/>want<sp/>tfp_printf<sp/>and</highlight></codeline>
+<codeline lineno="120"><highlight class="comment"><sp/><sp/><sp/>tfp_{vsn,sn,vs,s}printf<sp/>to<sp/>be<sp/>also<sp/>available<sp/>as</highlight></codeline>
+<codeline lineno="121"><highlight class="comment"><sp/><sp/><sp/>printf/{vsn,sn,vs,s}printf<sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="122"><highlight class="normal"></highlight><highlight class="preprocessor">#ifndef<sp/>TINYPRINTF_OVERRIDE_LIBC</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="123" refid="tinyprintf_8h_1a2c374b75266b24d00a3d9b270b550d4e" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#<sp/>define<sp/>TINYPRINTF_OVERRIDE_LIBC<sp/>0</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="124"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="125"><highlight class="normal"></highlight></codeline>
+<codeline lineno="126"><highlight class="normal"></highlight><highlight class="comment">/*<sp/>Optional<sp/>external<sp/>types<sp/>dependencies<sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="127"><highlight class="normal"></highlight></codeline>
+<codeline lineno="128"><highlight class="normal"></highlight><highlight class="preprocessor">#if<sp/>TINYPRINTF_DEFINE_TFP_SPRINTF</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="129"><highlight class="normal"></highlight><highlight class="preprocessor">#<sp/>include<sp/>&lt;sys/types.h&gt;</highlight><highlight class="normal"><sp/><sp/></highlight><highlight class="comment">/*<sp/>size_t<sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="130"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="131"><highlight class="normal"></highlight></codeline>
+<codeline lineno="132"><highlight class="normal"></highlight><highlight class="comment">/*<sp/>Declarations<sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="133"><highlight class="normal"></highlight></codeline>
+<codeline lineno="134"><highlight class="normal"></highlight><highlight class="preprocessor">#ifdef<sp/>__GNUC__</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="135"><highlight class="normal"></highlight><highlight class="preprocessor">#<sp/>define<sp/>_TFP_SPECIFY_PRINTF_FMT(fmt_idx,arg1_idx)<sp/>\</highlight></codeline>
+<codeline lineno="136"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>__attribute__((format<sp/>(printf,<sp/>fmt_idx,<sp/>arg1_idx)))</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="137"><highlight class="normal"></highlight><highlight class="preprocessor">#else</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="138"><highlight class="normal"></highlight><highlight class="preprocessor">#<sp/>define<sp/>_TFP_SPECIFY_PRINTF_FMT(fmt_idx,arg1_idx)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="139"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="140"><highlight class="normal"></highlight></codeline>
+<codeline lineno="141"><highlight class="normal"></highlight><highlight class="preprocessor">#ifdef<sp/><sp/>__cplusplus</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="142"><highlight class="normal"></highlight><highlight class="keyword">extern</highlight><highlight class="normal"><sp/></highlight><highlight class="stringliteral">&quot;C&quot;</highlight><highlight class="normal"><sp/>{</highlight></codeline>
+<codeline lineno="143"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="144"><highlight class="normal"></highlight></codeline>
+<codeline lineno="145" refid="tinyprintf_8h_1aba592532448439e7a961d146a8c03843" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/>void<sp/>(*<ref refid="tinyprintf_8h_1aba592532448439e7a961d146a8c03843" kindref="member">putcf</ref>)<sp/>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*,<sp/>char);</highlight></codeline>
+<codeline lineno="146"><highlight class="normal"></highlight></codeline>
+<codeline lineno="147"><highlight class="normal"></highlight><highlight class="comment">/*</highlight></codeline>
+<codeline lineno="148"><highlight class="comment"><sp/><sp/><sp/>&apos;tfp_format&apos;<sp/>really<sp/>is<sp/>the<sp/>central<sp/>function<sp/>for<sp/>all<sp/>tinyprintf.<sp/>For</highlight></codeline>
+<codeline lineno="149"><highlight class="comment"><sp/><sp/><sp/>each<sp/>output<sp/>character<sp/>after<sp/>formatting,<sp/>the<sp/>&apos;putf&apos;<sp/>callback<sp/>is</highlight></codeline>
+<codeline lineno="150"><highlight class="comment"><sp/><sp/><sp/>called<sp/>with<sp/>2<sp/>args:</highlight></codeline>
+<codeline lineno="151"><highlight class="comment"><sp/><sp/><sp/><sp/><sp/>-<sp/>an<sp/>arbitrary<sp/>void*<sp/>&apos;putp&apos;<sp/>param<sp/>defined<sp/>by<sp/>the<sp/>user<sp/>and</highlight></codeline>
+<codeline lineno="152"><highlight class="comment"><sp/><sp/><sp/><sp/><sp/><sp/><sp/>passed<sp/>unmodified<sp/>from<sp/>&apos;tfp_format&apos;,</highlight></codeline>
+<codeline lineno="153"><highlight class="comment"><sp/><sp/><sp/><sp/><sp/>-<sp/>the<sp/>character.</highlight></codeline>
+<codeline lineno="154"><highlight class="comment"><sp/><sp/><sp/>The<sp/>&apos;tfp_printf&apos;<sp/>and<sp/>&apos;tfp_sprintf&apos;<sp/>functions<sp/>simply<sp/>define<sp/>their<sp/>own</highlight></codeline>
+<codeline lineno="155"><highlight class="comment"><sp/><sp/><sp/>callback<sp/>and<sp/>pass<sp/>to<sp/>it<sp/>the<sp/>right<sp/>&apos;putp&apos;<sp/>it<sp/>is<sp/>expecting.</highlight></codeline>
+<codeline lineno="156"><highlight class="comment">*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="157"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="tinyprintf_8h_1a2e6857db4b5af96ebbfa61da86245dc5" kindref="member">tfp_format</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*putp,<sp/><ref refid="tinyprintf_8h_1aba592532448439e7a961d146a8c03843" kindref="member">putcf</ref><sp/>putf,<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal"><sp/>*fmt,<sp/>va_list<sp/>va);</highlight></codeline>
+<codeline lineno="158"><highlight class="normal"></highlight></codeline>
+<codeline lineno="159"><highlight class="normal"></highlight><highlight class="preprocessor">#if<sp/>TINYPRINTF_DEFINE_TFP_SPRINTF</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="160"><highlight class="normal"></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="tinyprintf_8h_1a32e1dd42fbe0d82ad2e007f855b17176" kindref="member">tfp_vsnprintf</ref>(</highlight><highlight class="keywordtype">char</highlight><highlight class="normal"><sp/>*str,<sp/></highlight><highlight class="keywordtype">size_t</highlight><highlight class="normal"><sp/><ref refid="client_2disk__mem_8h_1ab2c6b258f02add8fdf4cfc7c371dd772" kindref="member">size</ref>,<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal"><sp/>*fmt,<sp/>va_list<sp/>ap);</highlight></codeline>
+<codeline lineno="161"><highlight class="normal"></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="tinyprintf_8h_1aae170a18e55645bdb4607e9235a2a7cf" kindref="member">tfp_snprintf</ref>(</highlight><highlight class="keywordtype">char</highlight><highlight class="normal"><sp/>*str,<sp/></highlight><highlight class="keywordtype">size_t</highlight><highlight class="normal"><sp/><ref refid="client_2disk__mem_8h_1ab2c6b258f02add8fdf4cfc7c371dd772" kindref="member">size</ref>,<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal"><sp/>*fmt,<sp/>...)<sp/>\</highlight></codeline>
+<codeline lineno="162"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/>_TFP_SPECIFY_PRINTF_FMT(3,<sp/>4);</highlight></codeline>
+<codeline lineno="163"><highlight class="normal"></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="tinyprintf_8h_1aff20f8e278966a86e238ae9adcb9dd47" kindref="member">tfp_vsprintf</ref>(</highlight><highlight class="keywordtype">char</highlight><highlight class="normal"><sp/>*str,<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal"><sp/>*fmt,<sp/>va_list<sp/>ap);</highlight></codeline>
+<codeline lineno="164"><highlight class="normal"></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="tinyprintf_8h_1a8339ae064da9f0267aa89ae08ba7567d" kindref="member">tfp_sprintf</ref>(</highlight><highlight class="keywordtype">char</highlight><highlight class="normal"><sp/>*str,<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal"><sp/>*fmt,<sp/>...)<sp/>\</highlight></codeline>
+<codeline lineno="165"><highlight class="normal"><sp/><sp/><sp/><sp/>_TFP_SPECIFY_PRINTF_FMT(2,<sp/>3);</highlight></codeline>
+<codeline lineno="166"><highlight class="normal"></highlight><highlight class="preprocessor">#<sp/>if<sp/>TINYPRINTF_OVERRIDE_LIBC</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="167"><highlight class="normal"></highlight><highlight class="preprocessor">#<sp/><sp/>define<sp/>vsnprintf<sp/>tfp_vsnprintf</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="168"><highlight class="normal"></highlight><highlight class="preprocessor">#<sp/><sp/>define<sp/>snprintf<sp/>tfp_snprintf</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="169"><highlight class="normal"></highlight><highlight class="preprocessor">#<sp/><sp/>define<sp/>vsprintf<sp/>tfp_vsprintf</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="170"><highlight class="normal"></highlight><highlight class="preprocessor">#<sp/><sp/>define<sp/>sprintf<sp/>tfp_sprintf</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="171"><highlight class="normal"></highlight><highlight class="preprocessor">#<sp/>endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="172"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="173"><highlight class="normal"></highlight></codeline>
+<codeline lineno="174"><highlight class="normal"></highlight><highlight class="preprocessor">#if<sp/>TINYPRINTF_DEFINE_TFP_PRINTF</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="175"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="tinyprintf_8h_1ab19aa4cd2aa9057becfe5a3edb451e1d" kindref="member">init_printf</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*putp,<sp/><ref refid="tinyprintf_8h_1aba592532448439e7a961d146a8c03843" kindref="member">putcf</ref><sp/>putf);</highlight></codeline>
+<codeline lineno="176" refid="tinyprintf_8h_1a3a8a2919eb830321116427c7cccf4ff6" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="tinyprintf_8h_1a3a8a2919eb830321116427c7cccf4ff6" kindref="member">tfp_vprintf</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal"><sp/>*fmt,<sp/>va_list<sp/>ap);</highlight></codeline>
+<codeline lineno="177" refid="tinyprintf_8h_1a4462dcd6752378e80630ecb1e2e0f3d7" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="tinyprintf_8h_1a4462dcd6752378e80630ecb1e2e0f3d7" kindref="member">tfp_printf</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal"><sp/>*fmt,<sp/>...)<sp/>_TFP_SPECIFY_PRINTF_FMT(1,<sp/>2);</highlight></codeline>
+<codeline lineno="178"><highlight class="normal"></highlight><highlight class="preprocessor">#<sp/>if<sp/>TINYPRINTF_OVERRIDE_LIBC</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="179"><highlight class="normal"></highlight><highlight class="preprocessor">#<sp/><sp/>define<sp/>printf<sp/>tfp_printf</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="180"><highlight class="normal"></highlight><highlight class="preprocessor">#<sp/>endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="181"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="182"><highlight class="normal"></highlight></codeline>
+<codeline lineno="183"><highlight class="normal"></highlight><highlight class="preprocessor">#ifdef<sp/><sp/>__cplusplus</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="184"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="185"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="186"><highlight class="normal"></highlight></codeline>
+<codeline lineno="187"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight></codeline>
+    </programlisting>
+    <location file="arcs-base/hal/chip/arcs/driver/debug/tinyprintf.h"/>
+  </compounddef>
+</doxygen>

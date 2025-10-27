@@ -1,0 +1,13 @@
+var structRFIF__REG__ADDA__FORCE__BITS =
+[
+    [ "REG_RFDAC_FIX_CLK_SEL_DIG_WF", "structRFIF__REG__ADDA__FORCE__BITS.html#ae5d76819e71a1ba2f28e34954608080f", null ],
+    [ "RESV_7_10", "structRFIF__REG__ADDA__FORCE__BITS.html#a781bf51df973db312aaf32ef7a4ac08f", null ],
+    [ "RF_RX_ABB_DCOC_DACI_LNA_MAX_FORCE", "structRFIF__REG__ADDA__FORCE__BITS.html#ad2b6824cbb63198742842034882deba6", null ],
+    [ "RF_RX_ABB_DCOC_DACQ_LNA_MAX_FORCE", "structRFIF__REG__ADDA__FORCE__BITS.html#a312edd5051d3ad39455897afbd23dcac", null ],
+    [ "RF_SX_DIG_VCO_BIAS", "structRFIF__REG__ADDA__FORCE__BITS.html#a600d8327a9f679b823976dc0d4a1a6e3", null ],
+    [ "RF_SX_DIG_VCOCAP_COARSE", "structRFIF__REG__ADDA__FORCE__BITS.html#a6b45b0e9ac9969c4f5579628e6f03eb6", null ],
+    [ "RF_SX_DIG_VCOCAP_FINE", "structRFIF__REG__ADDA__FORCE__BITS.html#a4870669b6a3c1266a8144c890b1c2922", null ],
+    [ "RFDAC_CLK_SEL_DIG_FORCE", "structRFIF__REG__ADDA__FORCE__BITS.html#a311e011b6ce676086d1c9404145d697e", null ],
+    [ "RSSIADC_CLK_SEL_DIG_FORCE", "structRFIF__REG__ADDA__FORCE__BITS.html#a3e808a66c7dd679227e5a0d889b6e441", null ],
+    [ "RXADC_CLK_SEL_DIG_FORCE", "structRFIF__REG__ADDA__FORCE__BITS.html#af1170e4cb2b80890b59faa518d56c0ee", null ]
+];

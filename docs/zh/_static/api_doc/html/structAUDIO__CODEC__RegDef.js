@@ -1,0 +1,27 @@
+var structAUDIO__CODEC__RegDef =
+[
+    [ "REG_AUD_R0_RSVD_REG0", "structAUDIO__CODEC__RegDef.html#a5cf16fed6844b86b1574d560be18388a", null ],
+    [ "REG_AUD_R10_ADC_CTRL5", "structAUDIO__CODEC__RegDef.html#aff0e2a7ffdb15b4ced28b181138cb482", null ],
+    [ "REG_AUD_R11_ADC_CTRL6", "structAUDIO__CODEC__RegDef.html#a2ef4beb307c4dcb98326b6681d8f9260", null ],
+    [ "REG_AUD_R12_ADC_CTRL7", "structAUDIO__CODEC__RegDef.html#a391cfc437c61f6344c5f87f56d57449a", null ],
+    [ "REG_AUD_R13_RSVD_REG3", "structAUDIO__CODEC__RegDef.html#a4637144fc739dc804e4f144f7f428cd6", null ],
+    [ "REG_AUD_R14_RSVD_REG4", "structAUDIO__CODEC__RegDef.html#a29b98c97727faf7e4851d60a934f8c79", null ],
+    [ "REG_AUD_R15_DAC_CTRL0", "structAUDIO__CODEC__RegDef.html#a8d934816503196c3b0cd2d3134da0cd4", null ],
+    [ "REG_AUD_R16_DAC_CTRL1", "structAUDIO__CODEC__RegDef.html#a2f32d6a0f5833fd57d45ef4fdebdbe7c", null ],
+    [ "REG_AUD_R17_DAC_CTRL2", "structAUDIO__CODEC__RegDef.html#afd29e2b4faa0b932464278c53f03e432", null ],
+    [ "REG_AUD_R18_DAC_CTRL3", "structAUDIO__CODEC__RegDef.html#a110cd0d6a816ebaa4c9d2f6b2d444cca", null ],
+    [ "REG_AUD_R19_DAC_CTRL4", "structAUDIO__CODEC__RegDef.html#a74f4893773bb9c0e1716dd08c3a92d7d", null ],
+    [ "REG_AUD_R1_GLOBAL0", "structAUDIO__CODEC__RegDef.html#a7bfc7ab9fcf86869aef86c4ba67a3241", null ],
+    [ "REG_AUD_R20_DAC_CTRL5", "structAUDIO__CODEC__RegDef.html#ab4f956240898c36115bf6c9c3c2071a1", null ],
+    [ "REG_AUD_R21_DAC_CTRL6", "structAUDIO__CODEC__RegDef.html#a19f17e4bc5bc6db01b19e3565b53854b", null ],
+    [ "REG_AUD_R22_DAC_CTRL7", "structAUDIO__CODEC__RegDef.html#a23c1fee61e4b1a65d9f6a1aa2703c0e4", null ],
+    [ "REG_AUD_R25_STATUS0", "structAUDIO__CODEC__RegDef.html#a1daf3c4d301c53cc28d94ae66d946604", null ],
+    [ "REG_AUD_R2_GLOBAL1", "structAUDIO__CODEC__RegDef.html#a23ff00731dd0001996bee68f52d15a1c", null ],
+    [ "REG_AUD_R3_RSVD_REG1", "structAUDIO__CODEC__RegDef.html#a02a142b1dad53b32c01317e44dc523bc", null ],
+    [ "REG_AUD_R4_RSVD_REG2", "structAUDIO__CODEC__RegDef.html#aaa8f56a6e5193a328bac532d2eaf1f26", null ],
+    [ "REG_AUD_R5_ADC_CTRL0", "structAUDIO__CODEC__RegDef.html#adaceef3bf475a59a27ad1da1296ab60f", null ],
+    [ "REG_AUD_R6_ADC_CTRL1", "structAUDIO__CODEC__RegDef.html#af6cce937247bf5095f564bf9dd21d2e8", null ],
+    [ "REG_AUD_R7_ADC_CTRL2", "structAUDIO__CODEC__RegDef.html#ac43a32653d413d72835c71047dbd5be0", null ],
+    [ "REG_AUD_R8_ADC_CTRL3", "structAUDIO__CODEC__RegDef.html#aa9363056bcc7495164ef8aa025d9688d", null ],
+    [ "REG_AUD_R9_ADC_CTRL4", "structAUDIO__CODEC__RegDef.html#a27a5eafec4183b073e4606dee2c39837", null ]
+];

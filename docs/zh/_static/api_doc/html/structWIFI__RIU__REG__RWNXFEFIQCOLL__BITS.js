@@ -1,0 +1,8 @@
+var structWIFI__RIU__REG__RWNXFEFIQCOLL__BITS =
+[
+    [ "FIQCOLLPATH", "structWIFI__RIU__REG__RWNXFEFIQCOLL__BITS.html#a6cdb91c902045c59d06dc98eb437b6c7", null ],
+    [ "FIQCOLLRDOFFSET", "structWIFI__RIU__REG__RWNXFEFIQCOLL__BITS.html#aa5df2bdec3b21754c0301c01963cfdbe", null ],
+    [ "FIQCOLLSIZE", "structWIFI__RIU__REG__RWNXFEFIQCOLL__BITS.html#a6e9453d52f137c3165a4faed473ae982", null ],
+    [ "FIQCOLLWROFFSET", "structWIFI__RIU__REG__RWNXFEFIQCOLL__BITS.html#a527af1783e93854a738d9875e2bc7167", null ],
+    [ "RESV_1_7", "structWIFI__RIU__REG__RWNXFEFIQCOLL__BITS.html#a0a696fc2eeeeca2d6659b643ef598efb", null ]
+];

@@ -1,0 +1,7 @@
+var structBLE__REG__BLE__TIMGENCNTL__BITS =
+[
+    [ "BLE_PREFETCH_TIME", "structBLE__REG__BLE__TIMGENCNTL__BITS.html#ac44d5597b967205f60399406fa488f93", null ],
+    [ "BLE_PREFETCHABORT_TIME", "structBLE__REG__BLE__TIMGENCNTL__BITS.html#a98e7323d30c79941cd8224bcbc155d5a", null ],
+    [ "RESV_26_31", "structBLE__REG__BLE__TIMGENCNTL__BITS.html#a0baaef1ae03de49b34854c6c661d4197", null ],
+    [ "RESV_9_15", "structBLE__REG__BLE__TIMGENCNTL__BITS.html#a0510e0c86abf4a9ebbd9c42516e91790", null ]
+];

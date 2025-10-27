@@ -1,0 +1,268 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="Driver__GPT__PWM_8h" kind="file" language="C++">
+    <compoundname>Driver_GPT_PWM.h</compoundname>
+    <includes refid="Driver__Common_8h" local="yes">Driver_Common.h</includes>
+    <includes refid="Driver__GPT__Common_8h" local="yes">Driver_GPT_Common.h</includes>
+    <includedby refid="gpt__pwm_8c" local="yes">arcs-base/hal/chip/arcs/driver/gpt/gpt_pwm.c</includedby>
+    <includedby refid="display__brightness_8c" local="yes">components/display/common/display_brightness.c</includedby>
+    <includedby refid="display__common_8c" local="yes">components/display/common/display_common.c</includedby>
+    <incdepgraph>
+      <node id="2">
+        <label>Driver_Common.h</label>
+        <link refid="Driver__Common_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+      </node>
+      <node id="6">
+        <label>Driver_GPT_Common.h</label>
+        <link refid="Driver__GPT__Common_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+      <node id="1">
+        <label>arcs-base/hal/chip/arcs/include/Driver_GPT_PWM.h</label>
+        <link refid="Driver__GPT__PWM_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+      </node>
+      <node id="5">
+        <label>stdbool.h</label>
+      </node>
+      <node id="3">
+        <label>stddef.h</label>
+      </node>
+      <node id="4">
+        <label>stdint.h</label>
+      </node>
+    </incdepgraph>
+    <invincdepgraph>
+      <node id="2">
+        <label>arcs-base/hal/chip/arcs/driver/gpt/gpt_pwm.c</label>
+        <link refid="gpt__pwm_8c"/>
+      </node>
+      <node id="1">
+        <label>arcs-base/hal/chip/arcs/include/Driver_GPT_PWM.h</label>
+        <link refid="Driver__GPT__PWM_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+      </node>
+      <node id="3">
+        <label>components/display/common/display_brightness.c</label>
+        <link refid="display__brightness_8c"/>
+      </node>
+      <node id="4">
+        <label>components/display/common/display_common.c</label>
+        <link refid="display__common_8c"/>
+      </node>
+    </invincdepgraph>
+    <sectiondef kind="define">
+      <member refid="group__PWM__Exported__Constants_1ga58c917900fd3d3e6254507d2fbf3a7b3" kind="define"><name>CSK_GPT_PWM_CONTROL_Pos</name></member>
+      <member refid="group__PWM__Exported__Constants_1ga76171b8f3a2a5e6b21db6c6276fedb3d" kind="define"><name>CSK_GPT_PWM_CONTROL_Msk</name></member>
+      <member refid="group__PWM__Exported__Constants_1gaaea9fbacbec20bf2dfef4a827c37c5ea" kind="define"><name>CSK_GPT_PWM_MODE</name></member>
+      <member refid="group__PWM__Exported__Constants_1ga7d11a2c88cfa4eea32d67a77c026d212" kind="define"><name>CSK_GPT_PWM_CLKSRC_Pos</name></member>
+      <member refid="group__PWM__Exported__Constants_1ga5f682859367d41e14e8c8f2599a6068f" kind="define"><name>CSK_GPT_PWM_CLKSRC_Msk</name></member>
+      <member refid="group__PWM__Exported__Constants_1ga2410231f913e7b952c562f81226db3af" kind="define"><name>CSK_GPT_PWM_CLKSRC_PCLK</name></member>
+      <member refid="group__PWM__Exported__Constants_1gaf3f2546e364d7617265b6b6237d49af9" kind="define"><name>CSK_GPT_PWM_CLKSRC_EXT</name></member>
+      <member refid="group__PWM__Exported__Constants_1ga8f6c2dc6b0d519a4ce298ea847f3606c" kind="define"><name>CSK_GPT_PWM_CLKSRC_XTAL</name></member>
+      <member refid="group__PWM__Exported__Constants_1gac6dbb6d8a8793999b7af98e5a64c144d" kind="define"><name>CSK_GPT_PWM_OUTMODE_Pos</name></member>
+      <member refid="group__PWM__Exported__Constants_1ga2a58f814593f53443fdc7fe1700d2e0b" kind="define"><name>CSK_GPT_PWM_OUTMODE_Msk</name></member>
+      <member refid="group__PWM__Exported__Constants_1gad8193460b8298a0bbf130699b3ae33d9" kind="define"><name>CSK_GPT_PWM_OUTMODE_EDGE_ALIGNED</name></member>
+      <member refid="group__PWM__Exported__Constants_1ga4dc65b62656942889a3e5527dd62d3ee" kind="define"><name>CSK_GPT_PWM_OUTMODE_CENTRAL_ALIGNED</name></member>
+      <member refid="group__PWM__Exported__Constants_1gaa3b5033a45b3baa57a1057c94c8f552f" kind="define"><name>CSK_GPT_PWM_OUTPOLARITY_Pos</name></member>
+      <member refid="group__PWM__Exported__Constants_1gabedabd8edbc32905bf19dddeb171a7fa" kind="define"><name>CSK_GPT_PWM_OUTPOLARITY_Msk</name></member>
+      <member refid="group__PWM__Exported__Constants_1ga4ca0b292e758d075dcbf9a6179a5ac9e" kind="define"><name>CSK_GPT_PWM_OUTPOLARITY_LOW</name></member>
+      <member refid="group__PWM__Exported__Constants_1gaa2ab7e4ab0b0adf9bcf531ba10b9a3d4" kind="define"><name>CSK_GPT_PWM_OUTPOLARITY_HIGH</name></member>
+      <member refid="group__PWM__Exported__Constants_1gaeee28ee8403cd503999a4cf47d0625d7" kind="define"><name>CSK_GPT_PWM_CLKDIV_Pos</name></member>
+      <member refid="group__PWM__Exported__Constants_1gae6381a99837ca767074f757ca8bf5b33" kind="define"><name>CSK_GPT_PWM_CLKDIV_Msk</name></member>
+      <member refid="group__PWM__Exported__Constants_1ga6b0a651d2d71ec5a740badb2a0aa727e" kind="define"><name>CSK_GPT_PWM_CLKDIV_1</name></member>
+      <member refid="group__PWM__Exported__Constants_1gaee508d90582afc8e65d5d39c08d35ac7" kind="define"><name>CSK_GPT_PWM_CLKDIV_2</name></member>
+      <member refid="group__PWM__Exported__Constants_1gab6ec95ab0d609afcdf7ee261fcbee780" kind="define"><name>CSK_GPT_PWM_CLKDIV_4</name></member>
+      <member refid="group__PWM__Exported__Constants_1ga57fe9c5b1c544736236683e0a86bd23c" kind="define"><name>CSK_GPT_PWM_CLKDIV_8</name></member>
+      <member refid="group__PWM__Exported__Constants_1ga6b4805d32a8913b302e47002d6340f4e" kind="define"><name>CSK_GPT_PWM_CLKDIV_16</name></member>
+      <member refid="group__PWM__Exported__Constants_1ga1bacfe86781e8cfb13f49b1b518610d0" kind="define"><name>CSK_GPT_PWM_CLKDIV_32</name></member>
+      <member refid="group__PWM__Exported__Constants_1gabca6940c089b9584d8e8298ef3112816" kind="define"><name>CSK_GPT_PWM_CLKDIV_64</name></member>
+      <member refid="group__PWM__Exported__Constants_1gaddd50a89e42137b70ab7aa91aa3e410e" kind="define"><name>CSK_GPT_PWM_CLKDIV_128</name></member>
+      <member refid="group__PWM__Exported__Constants_1ga6a3147a80ad17b604e3e9c2f71c37d45" kind="define"><name>CSK_GPT_PWM_OPERATION_MODE_Pos</name></member>
+      <member refid="group__PWM__Exported__Constants_1gab1360738f9608d2a1dc94e897ea27136" kind="define"><name>CSK_GPT_PWM_OPERATION_MODE_Msk</name></member>
+      <member refid="group__PWM__Exported__Constants_1ga056f54cc29c6766d29c13d55257223ab" kind="define"><name>CSK_GPT_PWM_OPERATION_MODE_ONEPULSE</name></member>
+      <member refid="group__PWM__Exported__Constants_1ga74c625643e6870e5af285f88fd5d4dc9" kind="define"><name>CSK_GPT_PWM_OPERATION_MODE_PWM</name></member>
+      <member refid="group__PWM__Exported__Constants_1ga2d0d80c2e379e7ad11daf3d32e8a53c1" kind="define"><name>CSK_GPT_PWM_OPERATION_MODE_LEDC</name></member>
+      <member refid="group__PWM__Exported__Constants_1gadf67c1c8efcca0f17bcfdd74486a2d2f" kind="define"><name>CSK_GPT_PWM_OPERATION_MODE_LEDC_NODMA</name></member>
+      <member refid="group__PWM__Exported__Constants_1ga2fa2d59760befb02c0bb91fb190b6fee" kind="define"><name>CSK_GPT_PWM_OPERATION_MODE_LEDC_DMA</name></member>
+      <member refid="group__PWM__Exported__Constants_1gac4a7290470ac4268fb1d6b756106e5db" kind="define"><name>CSK_GPT_LEDC_TRANSFER_MODE_Pos</name></member>
+      <member refid="group__PWM__Exported__Constants_1gad5aace36d54890e9b57d0ba793c104f8" kind="define"><name>CSK_GPT_LEDC_TRANSFER_MODE_Msk</name></member>
+      <member refid="group__PWM__Exported__Constants_1gaf68f076cf25128747dcf029278ef355f" kind="define"><name>CSK_GPT_LEDC_TRANSFER_MODE_POLLING</name></member>
+      <member refid="group__PWM__Exported__Constants_1ga39fe368f8c5307e217d49f2de095040e" kind="define"><name>CSK_GPT_LEDC_TRANSFER_MODE_INTERRUPT</name></member>
+      <member refid="group__PWM__Exported__Constants_1gad6562061720a67fc8ad9845812a6bba2" kind="define"><name>CSK_GPT_LEDC_TRANSFER_MODE_DMA</name></member>
+    </sectiondef>
+    <sectiondef kind="func">
+      <member refid="group__PWM__Exported__Functions__Group1_1ga5e4acd287c52fe77f81d332c858bbaaf" kind="function"><name>GPT0_PWM</name></member>
+      <member refid="group__PWM__Exported__Functions__Group1_1gad0c5aaeb9427c1b8fd9fad622f8218ae" kind="function"><name>HAL_GPT_PWMInitialize</name></member>
+      <member refid="group__PWM__Exported__Functions__Group1_1ga581f8b0d2b1158e42146f539dc3b3209" kind="function"><name>HAL_GPT_PWMUninitialize</name></member>
+      <member refid="group__PWM__Exported__Functions__Group1_1ga3f648e733c10e4cb753c81d77638b0f0" kind="function"><name>HAL_GPT_PWMPowerControl</name></member>
+      <member refid="group__PWM__Exported__Functions__Group1_1ga2bd04bb9735a5001af2556040dc8251d" kind="function"><name>HAL_GPT_PWMControl</name></member>
+      <member refid="group__PWM__Exported__Functions__Group2_1ga514d2e7945675b7557c17bc4ea5a45cf" kind="function"><name>HAL_GPT_SetPWMFreqDuty</name></member>
+      <member refid="group__PWM__Exported__Functions__Group2_1ga2dbe441c046213fe52d2b976e3d035b0" kind="function"><name>HAL_GPT_SetPWMFreqDuty_NoShadow</name></member>
+      <member refid="group__PWM__Exported__Functions__Group2_1gaee60f6c68e48f6f70f505abff1660e75" kind="function"><name>HAL_GPT_SetPWMFreqDutyByCounter_NoShadow</name></member>
+      <member refid="group__PWM__Exported__Functions__Group2_1ga11a8df848abad2d62bdce56e7dc5eeb3" kind="function"><name>HAL_GPT_ShadowLoad</name></member>
+      <member refid="group__PWM__Exported__Functions__Group2_1ga4af128b2d28fde02a1d76ac5abef2d8c" kind="function"><name>HAL_GPT_EnablePWM</name></member>
+      <member refid="group__PWM__Exported__Functions__Group2_1ga8c0fc1f5030f06fc3f0c6fe51bf92047" kind="function"><name>HAL_GPT_EnablePWM_NoCntStart</name></member>
+      <member refid="group__PWM__Exported__Functions__Group2_1ga5f40a2a4a727f11610f5fe8ad41424b7" kind="function"><name>HAL_GPT_CntStart</name></member>
+      <member refid="group__PWM__Exported__Functions__Group2_1ga245460ea341e3d2c11fb1ec5e989c284" kind="function"><name>HAL_GPT_DisablePWM</name></member>
+      <member refid="group__PWM__Exported__Functions__Group2_1ga75f199fee664fc2f51926d0d5f43bb59" kind="function"><name>HAL_GPT_EnableLEDC</name></member>
+      <member refid="group__PWM__Exported__Functions__Group2_1ga077f87efecf6789812b1f7c66569e0f0" kind="function"><name>HAL_GPT_DisableLEDC</name></member>
+      <member refid="group__PWM__Exported__Functions__Group2_1ga86fccc98df8318ea0baaaaa7557bc518" kind="function"><name>HAL_GPT_LEDCOut</name></member>
+      <member refid="group__PWM__Exported__Functions__Group2_1ga2657a4649d3d3197a6725d8cd15976a2" kind="function"><name>HAL_GPT_LEDCDutyCycle</name></member>
+      <member refid="group__PWM__Exported__Functions__Group2_1ga2c8ff4fb933499bafac8b0a05da95c8b" kind="function"><name>HAL_GPT_RegisterLEDCCallback</name></member>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="normal"></highlight></codeline>
+<codeline lineno="21"><highlight class="normal"></highlight><highlight class="comment">/*<sp/>Define<sp/>to<sp/>prevent<sp/>recursive<sp/>inclusion<sp/>-------------------------------------*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="22"><highlight class="normal"></highlight><highlight class="preprocessor">#ifndef<sp/>__DRIVER_GPT_PWM_H</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="23"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>__DRIVER_GPT_PWM_H</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="24"><highlight class="normal"></highlight></codeline>
+<codeline lineno="25"><highlight class="normal"></highlight></codeline>
+<codeline lineno="26"><highlight class="normal"></highlight><highlight class="preprocessor">#ifdef<sp/>__cplusplus</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="27"><highlight class="normal"><sp/></highlight><highlight class="keyword">extern</highlight><highlight class="normal"><sp/></highlight><highlight class="stringliteral">&quot;C&quot;</highlight><highlight class="normal"><sp/>{</highlight></codeline>
+<codeline lineno="28"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="29"><highlight class="normal"></highlight></codeline>
+<codeline lineno="30"><highlight class="normal"></highlight></codeline>
+<codeline lineno="31"><highlight class="normal"></highlight><highlight class="comment">/*<sp/>Includes<sp/>------------------------------------------------------------------*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="32"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="Driver__Common_8h" kindref="compound">Driver_Common.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="33"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="Driver__GPT__Common_8h" kindref="compound">Driver_GPT_Common.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="34"><highlight class="normal"></highlight></codeline>
+<codeline lineno="35"><highlight class="normal"></highlight></codeline>
+<codeline lineno="44"><highlight class="normal"></highlight><highlight class="comment">/*<sp/>Exported<sp/>types<sp/>------------------------------------------------------------*/</highlight></codeline>
+<codeline lineno="58"><highlight class="normal"></highlight><highlight class="comment">/*<sp/>Exported<sp/>constants<sp/>--------------------------------------------------------*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="59"><highlight class="normal"></highlight></codeline>
+<codeline lineno="64"><highlight class="normal"></highlight><highlight class="comment">/*---------------------Control<sp/>mode<sp/>for<sp/>application---------------------------------*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="65"><highlight class="normal"></highlight><highlight class="comment">/******<sp/>GPT<sp/>PWM<sp/>Control<sp/>Codes<sp/>*****/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="66" refid="group__PWM__Exported__Constants_1ga58c917900fd3d3e6254507d2fbf3a7b3" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_GPT_PWM_CONTROL_Pos<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>0</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="67" refid="group__PWM__Exported__Constants_1ga76171b8f3a2a5e6b21db6c6276fedb3d" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_GPT_PWM_CONTROL_Msk<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0xFFUL<sp/>&lt;&lt;<sp/>CSK_GPT_PWM_CONTROL_Pos)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="68"><highlight class="normal"></highlight><highlight class="comment">/*-----<sp/>GPT<sp/>PWM<sp/>Control<sp/>Codes:<sp/>Mode<sp/>-----*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="69" refid="group__PWM__Exported__Constants_1gaaea9fbacbec20bf2dfef4a827c37c5ea" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_GPT_PWM_MODE<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x04UL<sp/>&lt;&lt;<sp/>CSK_GPT_PWM_CONTROL_Pos)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="70"><highlight class="normal"></highlight></codeline>
+<codeline lineno="71"><highlight class="normal"></highlight><highlight class="comment">/*-----<sp/>GPT<sp/>PWM<sp/>Control<sp/>Codes:<sp/>Configure<sp/>Parameters:<sp/>Clock<sp/>Source<sp/>-----*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="72" refid="group__PWM__Exported__Constants_1ga7d11a2c88cfa4eea32d67a77c026d212" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_GPT_PWM_CLKSRC_Pos<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>9</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="73" refid="group__PWM__Exported__Constants_1ga5f682859367d41e14e8c8f2599a6068f" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_GPT_PWM_CLKSRC_Msk<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(3UL<sp/>&lt;&lt;<sp/>CSK_GPT_PWM_CLKSRC_Pos)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="74" refid="group__PWM__Exported__Constants_1ga2410231f913e7b952c562f81226db3af" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_GPT_PWM_CLKSRC_PCLK<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(2UL<sp/>&lt;&lt;<sp/>CSK_GPT_PWM_CLKSRC_Pos)<sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="75" refid="group__PWM__Exported__Constants_1gaf3f2546e364d7617265b6b6237d49af9" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_GPT_PWM_CLKSRC_EXT<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(1UL<sp/>&lt;&lt;<sp/>CSK_GPT_PWM_CLKSRC_Pos)<sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="76" refid="group__PWM__Exported__Constants_1ga8f6c2dc6b0d519a4ce298ea847f3606c" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_GPT_PWM_CLKSRC_XTAL<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0UL<sp/>&lt;&lt;<sp/>CSK_GPT_PWM_CLKSRC_Pos)<sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="77"><highlight class="normal"></highlight></codeline>
+<codeline lineno="78"><highlight class="normal"></highlight><highlight class="comment">/*-----<sp/>GPT<sp/>PWM<sp/>Output<sp/>Codes:<sp/>Mode<sp/>-----*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="79" refid="group__PWM__Exported__Constants_1gac6dbb6d8a8793999b7af98e5a64c144d" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_GPT_PWM_OUTMODE_Pos<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>11</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="80" refid="group__PWM__Exported__Constants_1ga2a58f814593f53443fdc7fe1700d2e0b" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_GPT_PWM_OUTMODE_Msk<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(1UL<sp/>&lt;&lt;<sp/>CSK_GPT_PWM_OUTMODE_Pos)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="81" refid="group__PWM__Exported__Constants_1gad8193460b8298a0bbf130699b3ae33d9" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_GPT_PWM_OUTMODE_EDGE_ALIGNED<sp/><sp/><sp/><sp/>(0UL<sp/>&lt;&lt;<sp/>CSK_GPT_PWM_OUTMODE_Pos)<sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="82" refid="group__PWM__Exported__Constants_1ga4dc65b62656942889a3e5527dd62d3ee" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_GPT_PWM_OUTMODE_CENTRAL_ALIGNED<sp/>(1UL<sp/>&lt;&lt;<sp/>CSK_GPT_PWM_OUTMODE_Pos)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="83"><highlight class="normal"></highlight></codeline>
+<codeline lineno="84"><highlight class="normal"></highlight><highlight class="comment">/*-----<sp/>GPT<sp/>PWM<sp/>Output<sp/>Codes:<sp/>Polarity<sp/>-----*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="85" refid="group__PWM__Exported__Constants_1gaa3b5033a45b3baa57a1057c94c8f552f" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_GPT_PWM_OUTPOLARITY_Pos<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>12</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="86" refid="group__PWM__Exported__Constants_1gabedabd8edbc32905bf19dddeb171a7fa" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_GPT_PWM_OUTPOLARITY_Msk<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(1UL<sp/>&lt;&lt;<sp/>CSK_GPT_PWM_OUTPOLARITY_Pos)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="87" refid="group__PWM__Exported__Constants_1ga4ca0b292e758d075dcbf9a6179a5ac9e" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_GPT_PWM_OUTPOLARITY_LOW<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0UL<sp/>&lt;&lt;<sp/>CSK_GPT_PWM_OUTPOLARITY_Pos)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="88" refid="group__PWM__Exported__Constants_1gaa2ab7e4ab0b0adf9bcf531ba10b9a3d4" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_GPT_PWM_OUTPOLARITY_HIGH<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(1UL<sp/>&lt;&lt;<sp/>CSK_GPT_PWM_OUTPOLARITY_Pos)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="89"><highlight class="normal"></highlight></codeline>
+<codeline lineno="90"><highlight class="normal"></highlight><highlight class="comment">/*-----<sp/>GPT<sp/>PWM<sp/>Control<sp/>Codes:<sp/>Configure<sp/>Parameters:<sp/>Clock<sp/>divider<sp/>-----*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="91" refid="group__PWM__Exported__Constants_1gaeee28ee8403cd503999a4cf47d0625d7" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_GPT_PWM_CLKDIV_Pos<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>13</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="92" refid="group__PWM__Exported__Constants_1gae6381a99837ca767074f757ca8bf5b33" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_GPT_PWM_CLKDIV_Msk<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(7UL<sp/>&lt;&lt;<sp/>CSK_GPT_PWM_CLKDIV_Pos)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="93" refid="group__PWM__Exported__Constants_1ga6b0a651d2d71ec5a740badb2a0aa727e" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_GPT_PWM_CLKDIV_1<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0UL<sp/>&lt;&lt;<sp/>CSK_GPT_PWM_CLKDIV_Pos)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="94" refid="group__PWM__Exported__Constants_1gaee508d90582afc8e65d5d39c08d35ac7" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_GPT_PWM_CLKDIV_2<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(1UL<sp/>&lt;&lt;<sp/>CSK_GPT_PWM_CLKDIV_Pos)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="95" refid="group__PWM__Exported__Constants_1gab6ec95ab0d609afcdf7ee261fcbee780" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_GPT_PWM_CLKDIV_4<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(2UL<sp/>&lt;&lt;<sp/>CSK_GPT_PWM_CLKDIV_Pos)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="96" refid="group__PWM__Exported__Constants_1ga57fe9c5b1c544736236683e0a86bd23c" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_GPT_PWM_CLKDIV_8<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(3UL<sp/>&lt;&lt;<sp/>CSK_GPT_PWM_CLKDIV_Pos)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="97" refid="group__PWM__Exported__Constants_1ga6b4805d32a8913b302e47002d6340f4e" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_GPT_PWM_CLKDIV_16<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(4UL<sp/>&lt;&lt;<sp/>CSK_GPT_PWM_CLKDIV_Pos)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="98" refid="group__PWM__Exported__Constants_1ga1bacfe86781e8cfb13f49b1b518610d0" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_GPT_PWM_CLKDIV_32<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(5UL<sp/>&lt;&lt;<sp/>CSK_GPT_PWM_CLKDIV_Pos)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="99" refid="group__PWM__Exported__Constants_1gabca6940c089b9584d8e8298ef3112816" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_GPT_PWM_CLKDIV_64<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(6UL<sp/>&lt;&lt;<sp/>CSK_GPT_PWM_CLKDIV_Pos)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="100" refid="group__PWM__Exported__Constants_1gaddd50a89e42137b70ab7aa91aa3e410e" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_GPT_PWM_CLKDIV_128<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(7UL<sp/>&lt;&lt;<sp/>CSK_GPT_PWM_CLKDIV_Pos)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="101"><highlight class="normal"></highlight></codeline>
+<codeline lineno="102"><highlight class="normal"></highlight><highlight class="comment">/*-----<sp/>GPT<sp/>PWM<sp/>opration<sp/>Codes:<sp/>Configure<sp/>Parameters:<sp/>One<sp/>pulse/PWM/LEDC<sp/>-----*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="103" refid="group__PWM__Exported__Constants_1ga6a3147a80ad17b604e3e9c2f71c37d45" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_GPT_PWM_OPERATION_MODE_Pos<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>16</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="104" refid="group__PWM__Exported__Constants_1gab1360738f9608d2a1dc94e897ea27136" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_GPT_PWM_OPERATION_MODE_Msk<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(7UL<sp/>&lt;&lt;<sp/>CSK_GPT_PWM_OPERATION_MODE_Pos)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="105" refid="group__PWM__Exported__Constants_1ga056f54cc29c6766d29c13d55257223ab" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_GPT_PWM_OPERATION_MODE_ONEPULSE<sp/><sp/><sp/><sp/><sp/>(2UL<sp/>&lt;&lt;<sp/>CSK_GPT_PWM_OPERATION_MODE_Pos)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="106" refid="group__PWM__Exported__Constants_1ga74c625643e6870e5af285f88fd5d4dc9" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_GPT_PWM_OPERATION_MODE_PWM<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(3UL<sp/>&lt;&lt;<sp/>CSK_GPT_PWM_OPERATION_MODE_Pos)<sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="107" refid="group__PWM__Exported__Constants_1ga2d0d80c2e379e7ad11daf3d32e8a53c1" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_GPT_PWM_OPERATION_MODE_LEDC<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(4UL<sp/>&lt;&lt;<sp/>CSK_GPT_PWM_OPERATION_MODE_Pos)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="108" refid="group__PWM__Exported__Constants_1gadf67c1c8efcca0f17bcfdd74486a2d2f" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_GPT_PWM_OPERATION_MODE_LEDC_NODMA<sp/><sp/><sp/>(4UL<sp/>&lt;&lt;<sp/>CSK_GPT_PWM_OPERATION_MODE_Pos)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="109" refid="group__PWM__Exported__Constants_1ga2fa2d59760befb02c0bb91fb190b6fee" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_GPT_PWM_OPERATION_MODE_LEDC_DMA<sp/><sp/><sp/><sp/><sp/>(5UL<sp/>&lt;&lt;<sp/>CSK_GPT_PWM_OPERATION_MODE_Pos)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="110"><highlight class="normal"></highlight></codeline>
+<codeline lineno="111"><highlight class="normal"></highlight><highlight class="comment">/*-----<sp/>GPT<sp/>LEDC<sp/>transfer<sp/>mode:<sp/>Configure<sp/>Parameters:<sp/>polling/interrupt/dma<sp/>-----*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="112" refid="group__PWM__Exported__Constants_1gac4a7290470ac4268fb1d6b756106e5db" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_GPT_LEDC_TRANSFER_MODE_Pos<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>19</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="113" refid="group__PWM__Exported__Constants_1gad5aace36d54890e9b57d0ba793c104f8" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_GPT_LEDC_TRANSFER_MODE_Msk<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(3UL<sp/>&lt;&lt;<sp/>CSK_GPT_LEDC_TRANSFER_MODE_Pos)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="114" refid="group__PWM__Exported__Constants_1gaf68f076cf25128747dcf029278ef355f" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_GPT_LEDC_TRANSFER_MODE_POLLING<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0UL<sp/>&lt;&lt;<sp/>CSK_GPT_LEDC_TRANSFER_MODE_Pos)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="115" refid="group__PWM__Exported__Constants_1ga39fe368f8c5307e217d49f2de095040e" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_GPT_LEDC_TRANSFER_MODE_INTERRUPT<sp/><sp/><sp/><sp/>(1UL<sp/>&lt;&lt;<sp/>CSK_GPT_LEDC_TRANSFER_MODE_Pos)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="116" refid="group__PWM__Exported__Constants_1gad6562061720a67fc8ad9845812a6bba2" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_GPT_LEDC_TRANSFER_MODE_DMA<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(2UL<sp/>&lt;&lt;<sp/>CSK_GPT_LEDC_TRANSFER_MODE_Pos)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="117"><highlight class="normal"></highlight></codeline>
+<codeline lineno="123"><highlight class="normal"></highlight><highlight class="comment">/*<sp/>Exported<sp/>macro<sp/>------------------------------------------------------------*/</highlight></codeline>
+<codeline lineno="132"><highlight class="normal"></highlight><highlight class="comment">/*<sp/>Exported<sp/>functions<sp/>--------------------------------------------------------*/</highlight></codeline>
+<codeline lineno="140"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/><ref refid="group__PWM__Exported__Functions__Group1_1ga5e4acd287c52fe77f81d332c858bbaaf" kindref="member">GPT0_PWM</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="141"><highlight class="normal"></highlight></codeline>
+<codeline lineno="142"><highlight class="normal"></highlight></codeline>
+<codeline lineno="148"><highlight class="normal">int32_t<sp/><ref refid="group__PWM__Exported__Functions__Group1_1gad0c5aaeb9427c1b8fd9fad622f8218ae" kindref="member">HAL_GPT_PWMInitialize</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*pGpt,<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*user_param);</highlight></codeline>
+<codeline lineno="149"><highlight class="normal"></highlight></codeline>
+<codeline lineno="150"><highlight class="normal"></highlight></codeline>
+<codeline lineno="156"><highlight class="normal">int32_t<sp/><ref refid="group__PWM__Exported__Functions__Group1_1ga581f8b0d2b1158e42146f539dc3b3209" kindref="member">HAL_GPT_PWMUninitialize</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*pGpt);</highlight></codeline>
+<codeline lineno="157"><highlight class="normal"></highlight></codeline>
+<codeline lineno="158"><highlight class="normal"></highlight></codeline>
+<codeline lineno="165"><highlight class="normal">int32_t<sp/><ref refid="group__PWM__Exported__Functions__Group1_1ga3f648e733c10e4cb753c81d77638b0f0" kindref="member">HAL_GPT_PWMPowerControl</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*pGpt,<sp/><ref refid="Driver__Common_8h_1acbec325fbdaf2e9c14bb4ddcef23d224" kindref="member">CSK_POWER_STATE</ref><sp/>state);</highlight></codeline>
+<codeline lineno="166"><highlight class="normal"></highlight></codeline>
+<codeline lineno="167"><highlight class="normal"></highlight></codeline>
+<codeline lineno="175"><highlight class="normal">int32_t<sp/><ref refid="group__PWM__Exported__Functions__Group1_1ga2bd04bb9735a5001af2556040dc8251d" kindref="member">HAL_GPT_PWMControl</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*pGpt,<sp/>uint32_t<sp/>control,<sp/><ref refid="Driver__GPT__Common_8h_1a22ac357d65c055f7bf4366faf544a929" kindref="member">GPT_CHANNEL_TYPE</ref><sp/><ref refid="lite__dac__proxy_8c_1a0802695ebb6d296b0321e87c5021a37f" kindref="member">channel</ref>);</highlight></codeline>
+<codeline lineno="176"><highlight class="normal"></highlight></codeline>
+<codeline lineno="194"><highlight class="normal">int32_t<sp/><ref refid="group__PWM__Exported__Functions__Group2_1ga514d2e7945675b7557c17bc4ea5a45cf" kindref="member">HAL_GPT_SetPWMFreqDuty</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*pGpt,<sp/><ref refid="Driver__GPT__Common_8h_1a22ac357d65c055f7bf4366faf544a929" kindref="member">GPT_CHANNEL_TYPE</ref><sp/><ref refid="lite__dac__proxy_8c_1a0802695ebb6d296b0321e87c5021a37f" kindref="member">channel</ref>,<sp/>uint32_t<sp/>freq,<sp/>uint8_t<sp/>duty);</highlight></codeline>
+<codeline lineno="195"><highlight class="normal"></highlight></codeline>
+<codeline lineno="196"><highlight class="normal"></highlight></codeline>
+<codeline lineno="206"><highlight class="normal">int32_t<sp/><ref refid="group__PWM__Exported__Functions__Group2_1ga2dbe441c046213fe52d2b976e3d035b0" kindref="member">HAL_GPT_SetPWMFreqDuty_NoShadow</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*pGpt,<sp/><ref refid="Driver__GPT__Common_8h_1a22ac357d65c055f7bf4366faf544a929" kindref="member">GPT_CHANNEL_TYPE</ref><sp/><ref refid="lite__dac__proxy_8c_1a0802695ebb6d296b0321e87c5021a37f" kindref="member">channel</ref>,<sp/>uint32_t<sp/>freq,<sp/>uint8_t<sp/>duty);</highlight></codeline>
+<codeline lineno="207"><highlight class="normal"></highlight></codeline>
+<codeline lineno="208"><highlight class="normal"></highlight></codeline>
+<codeline lineno="219"><highlight class="normal">int32_t<sp/><ref refid="group__PWM__Exported__Functions__Group2_1gaee60f6c68e48f6f70f505abff1660e75" kindref="member">HAL_GPT_SetPWMFreqDutyByCounter_NoShadow</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*pGpt,<sp/><ref refid="Driver__GPT__Common_8h_1a22ac357d65c055f7bf4366faf544a929" kindref="member">GPT_CHANNEL_TYPE</ref><sp/><ref refid="lite__dac__proxy_8c_1a0802695ebb6d296b0321e87c5021a37f" kindref="member">channel</ref>,<sp/>uint16_t<sp/>high16bits,<sp/>uint16_t<sp/>low16bits);</highlight></codeline>
+<codeline lineno="220"><highlight class="normal"></highlight></codeline>
+<codeline lineno="221"><highlight class="normal"></highlight></codeline>
+<codeline lineno="222"><highlight class="normal"></highlight></codeline>
+<codeline lineno="229"><highlight class="normal">int32_t<sp/><ref refid="group__PWM__Exported__Functions__Group2_1ga11a8df848abad2d62bdce56e7dc5eeb3" kindref="member">HAL_GPT_ShadowLoad</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*pGpt,<sp/><ref refid="Driver__GPT__Common_8h_1a2de6081718105700a1f9aab7b81edbba" kindref="member">GPT_CHANNEL_SYNC_TYPE</ref><sp/><ref refid="lite__dac__proxy_8c_1a0802695ebb6d296b0321e87c5021a37f" kindref="member">channel</ref>);</highlight></codeline>
+<codeline lineno="230"><highlight class="normal"></highlight></codeline>
+<codeline lineno="231"><highlight class="normal"></highlight></codeline>
+<codeline lineno="232"><highlight class="normal"></highlight></codeline>
+<codeline lineno="239"><highlight class="normal">int32_t<sp/><ref refid="group__PWM__Exported__Functions__Group2_1ga4af128b2d28fde02a1d76ac5abef2d8c" kindref="member">HAL_GPT_EnablePWM</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*pGpt,<sp/><ref refid="Driver__GPT__Common_8h_1a22ac357d65c055f7bf4366faf544a929" kindref="member">GPT_CHANNEL_TYPE</ref><sp/><ref refid="lite__dac__proxy_8c_1a0802695ebb6d296b0321e87c5021a37f" kindref="member">channel</ref>);</highlight></codeline>
+<codeline lineno="240"><highlight class="normal"></highlight></codeline>
+<codeline lineno="241"><highlight class="normal"></highlight></codeline>
+<codeline lineno="248"><highlight class="normal">int32_t<sp/><ref refid="group__PWM__Exported__Functions__Group2_1ga8c0fc1f5030f06fc3f0c6fe51bf92047" kindref="member">HAL_GPT_EnablePWM_NoCntStart</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*pGpt,<sp/><ref refid="Driver__GPT__Common_8h_1a22ac357d65c055f7bf4366faf544a929" kindref="member">GPT_CHANNEL_TYPE</ref><sp/><ref refid="lite__dac__proxy_8c_1a0802695ebb6d296b0321e87c5021a37f" kindref="member">channel</ref>);</highlight></codeline>
+<codeline lineno="249"><highlight class="normal"></highlight></codeline>
+<codeline lineno="250"><highlight class="normal"></highlight></codeline>
+<codeline lineno="257"><highlight class="normal">int32_t<sp/><ref refid="group__PWM__Exported__Functions__Group2_1ga5f40a2a4a727f11610f5fe8ad41424b7" kindref="member">HAL_GPT_CntStart</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*pGpt,<sp/><ref refid="Driver__GPT__Common_8h_1a2de6081718105700a1f9aab7b81edbba" kindref="member">GPT_CHANNEL_SYNC_TYPE</ref><sp/><ref refid="lite__dac__proxy_8c_1a0802695ebb6d296b0321e87c5021a37f" kindref="member">channel</ref>);</highlight></codeline>
+<codeline lineno="258"><highlight class="normal"></highlight></codeline>
+<codeline lineno="259"><highlight class="normal"></highlight></codeline>
+<codeline lineno="266"><highlight class="normal">int32_t<sp/><ref refid="group__PWM__Exported__Functions__Group2_1ga245460ea341e3d2c11fb1ec5e989c284" kindref="member">HAL_GPT_DisablePWM</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*pGpt,<sp/><ref refid="Driver__GPT__Common_8h_1a22ac357d65c055f7bf4366faf544a929" kindref="member">GPT_CHANNEL_TYPE</ref><sp/><ref refid="lite__dac__proxy_8c_1a0802695ebb6d296b0321e87c5021a37f" kindref="member">channel</ref>);</highlight></codeline>
+<codeline lineno="267"><highlight class="normal"></highlight></codeline>
+<codeline lineno="274"><highlight class="normal">int32_t<sp/><ref refid="group__PWM__Exported__Functions__Group2_1ga75f199fee664fc2f51926d0d5f43bb59" kindref="member">HAL_GPT_EnableLEDC</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*pGpt,<sp/><ref refid="Driver__GPT__Common_8h_1a22ac357d65c055f7bf4366faf544a929" kindref="member">GPT_CHANNEL_TYPE</ref><sp/><ref refid="lite__dac__proxy_8c_1a0802695ebb6d296b0321e87c5021a37f" kindref="member">channel</ref>);</highlight></codeline>
+<codeline lineno="275"><highlight class="normal"></highlight></codeline>
+<codeline lineno="282"><highlight class="normal">int32_t<sp/><ref refid="group__PWM__Exported__Functions__Group2_1ga077f87efecf6789812b1f7c66569e0f0" kindref="member">HAL_GPT_DisableLEDC</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*pGpt,<sp/><ref refid="Driver__GPT__Common_8h_1a22ac357d65c055f7bf4366faf544a929" kindref="member">GPT_CHANNEL_TYPE</ref><sp/><ref refid="lite__dac__proxy_8c_1a0802695ebb6d296b0321e87c5021a37f" kindref="member">channel</ref>);</highlight></codeline>
+<codeline lineno="283"><highlight class="normal"></highlight></codeline>
+<codeline lineno="292"><highlight class="normal">int32_t<sp/><ref refid="group__PWM__Exported__Functions__Group2_1ga86fccc98df8318ea0baaaaa7557bc518" kindref="member">HAL_GPT_LEDCOut</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*pGpt,<sp/><ref refid="Driver__GPT__Common_8h_1a22ac357d65c055f7bf4366faf544a929" kindref="member">GPT_CHANNEL_TYPE</ref><sp/><ref refid="lite__dac__proxy_8c_1a0802695ebb6d296b0321e87c5021a37f" kindref="member">channel</ref>,<sp/>uint32_t<sp/>*senddata,<sp/>uint32_t<sp/><ref refid="crypto__rsa_8c_1ab2b3adeb2a67e656ff030b56727fd0ac" kindref="member">length</ref>);</highlight></codeline>
+<codeline lineno="293"><highlight class="normal"></highlight></codeline>
+<codeline lineno="294"><highlight class="normal"></highlight></codeline>
+<codeline lineno="303"><highlight class="normal">int32_t<sp/><ref refid="group__PWM__Exported__Functions__Group2_1ga2657a4649d3d3197a6725d8cd15976a2" kindref="member">HAL_GPT_LEDCDutyCycle</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*pGpt,<sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>highDutyCycle,<sp/></highlight><highlight class="keywordtype">float</highlight><highlight class="normal"><sp/>lowDutyCycle,<sp/><ref refid="Driver__GPT__Common_8h_1a22ac357d65c055f7bf4366faf544a929" kindref="member">GPT_CHANNEL_TYPE</ref><sp/><ref refid="lite__dac__proxy_8c_1a0802695ebb6d296b0321e87c5021a37f" kindref="member">channel</ref>);</highlight></codeline>
+<codeline lineno="304"><highlight class="normal"></highlight></codeline>
+<codeline lineno="305"><highlight class="normal"></highlight></codeline>
+<codeline lineno="313"><highlight class="normal">int32_t<sp/><ref refid="group__PWM__Exported__Functions__Group2_1ga2c8ff4fb933499bafac8b0a05da95c8b" kindref="member">HAL_GPT_RegisterLEDCCallback</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*pGpt,<sp/><ref refid="Driver__GPT__Common_8h_1a22ac357d65c055f7bf4366faf544a929" kindref="member">GPT_CHANNEL_TYPE</ref><sp/><ref refid="lite__dac__proxy_8c_1a0802695ebb6d296b0321e87c5021a37f" kindref="member">channel</ref>,<sp/><ref refid="Driver__GPT__Common_8h_1af93812a3838006877f19e7159112b294" kindref="member">CSK_GPT_SignalEvent_t</ref><sp/>cb_event);</highlight></codeline>
+<codeline lineno="314"><highlight class="normal"></highlight></codeline>
+<codeline lineno="331"><highlight class="normal"></highlight><highlight class="preprocessor">#ifdef<sp/>__cplusplus</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="332"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="333"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="334"><highlight class="normal"></highlight></codeline>
+<codeline lineno="335"><highlight class="normal"></highlight><highlight class="preprocessor">#endif<sp/></highlight><highlight class="comment">/*<sp/>__DRIVER_GPT_PWM_H<sp/>*/</highlight><highlight class="preprocessor"></highlight></codeline>
+    </programlisting>
+    <location file="arcs-base/hal/chip/arcs/include/Driver_GPT_PWM.h"/>
+  </compounddef>
+</doxygen>

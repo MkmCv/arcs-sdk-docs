@@ -1,0 +1,7 @@
+var structRFIF__REG__RX__LOGIC33__BITS =
+[
+    [ "REG_RF_RX_ABB_DCOC_DACQ_BT_MID_03", "structRFIF__REG__RX__LOGIC33__BITS.html#afb5eb49311b06651b6992e042b11ce03", null ],
+    [ "REG_RF_RX_ABB_DCOC_DACQ_BT_MID_04", "structRFIF__REG__RX__LOGIC33__BITS.html#a811a452b5449099383329aaeda471342", null ],
+    [ "REG_RF_RX_ABB_DCOC_DACQ_BT_MID_05", "structRFIF__REG__RX__LOGIC33__BITS.html#a88937b4f2014f1545cfc8ef17224ba77", null ],
+    [ "REG_RF_RX_ABB_DCOC_DACQ_BT_MID_06", "structRFIF__REG__RX__LOGIC33__BITS.html#a28f10f0fcba9a389ef34e3c0e5e507be", null ]
+];

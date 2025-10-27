@@ -1,0 +1,113 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="structwifi__ap__cfg__params" kind="struct" language="C++" prot="public">
+    <compoundname>wifi_ap_cfg_params</compoundname>
+    <includes refid="ls__wifi__type_8h" local="no">ls_wifi_type.h</includes>
+    <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structwifi__ap__cfg__params_1a16cb10b092b15b057e5c0f2c11621efd" prot="public" static="no" mutable="no">
+        <type>uint8_t</type>
+        <definition>uint8_t wifi_ap_cfg_params::ssid[32+1]</definition>
+        <argsstring>[32+1]</argsstring>
+        <name>ssid</name>
+        <qualifiedname>wifi_ap_cfg_params::ssid</qualifiedname>
+        <briefdescription>
+<para>must be set </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/wifi/ls_wifi_type.h" line="498" column="13" bodyfile="arcs-base/hal/chip/arcs/include/wifi/ls_wifi_type.h" bodystart="498" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structwifi__ap__cfg__params_1a9089153a2b836f1b5cbdbd5096c96800" prot="public" static="no" mutable="no">
+        <type>uint8_t</type>
+        <definition>uint8_t wifi_ap_cfg_params::pwd[64+1]</definition>
+        <argsstring>[64+1]</argsstring>
+        <name>pwd</name>
+        <qualifiedname>wifi_ap_cfg_params::pwd</qualifiedname>
+        <briefdescription>
+<para>AP password/PSK passed as a string (i.e. MUST be terminated by a null byte) </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/wifi/ls_wifi_type.h" line="500" column="13" bodyfile="arcs-base/hal/chip/arcs/include/wifi/ls_wifi_type.h" bodystart="500" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structwifi__ap__cfg__params_1a348944d46afed8b89b3962eeb78f4603" prot="public" static="no" mutable="no">
+        <type><ref refid="ls__wifi__type_8h_1af7e693b5e0935d093c1af7846a0931c1" kindref="member">wifi_security_e</ref></type>
+        <definition>wifi_security_e wifi_ap_cfg_params::sec</definition>
+        <argsstring></argsstring>
+        <name>sec</name>
+        <qualifiedname>wifi_ap_cfg_params::sec</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>OPEN/WPA/WPA2 can be supported if WIFI_SECURITY_AUTO is setted, will be OPEN mode when pwd is NULL or WPA2 mode when pwd exists </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/wifi/ls_wifi_type.h" line="503" column="21" bodyfile="arcs-base/hal/chip/arcs/include/wifi/ls_wifi_type.h" bodystart="503" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structwifi__ap__cfg__params_1acab776e8a6e9b5d69f216f250fc8cd0c" prot="public" static="no" mutable="no">
+        <type>uint8_t</type>
+        <definition>uint8_t wifi_ap_cfg_params::channel</definition>
+        <argsstring></argsstring>
+        <name>channel</name>
+        <qualifiedname>wifi_ap_cfg_params::channel</qualifiedname>
+        <briefdescription>
+<para>if zero, the default value 6 will be setted </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/wifi/ls_wifi_type.h" line="505" column="13" bodyfile="arcs-base/hal/chip/arcs/include/wifi/ls_wifi_type.h" bodystart="505" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structwifi__ap__cfg__params_1ae439f17d8c1a9135db5f7aba63177d09" prot="public" static="no" mutable="no">
+        <type>uint8_t</type>
+        <definition>uint8_t wifi_ap_cfg_params::bw</definition>
+        <argsstring></argsstring>
+        <name>bw</name>
+        <qualifiedname>wifi_ap_cfg_params::bw</qualifiedname>
+        <briefdescription>
+<para>Channel bandwidth (<ref refid="ls__wifi__type_8h_1a30f0cb436a5cefe62aad45b86e4bacae" kindref="member">wifi_bandwidth_e</ref>) </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/wifi/ls_wifi_type.h" line="507" column="13" bodyfile="arcs-base/hal/chip/arcs/include/wifi/ls_wifi_type.h" bodystart="507" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structwifi__ap__cfg__params_1a4b7a43f606cc9fb57dcc588ab7285e66" prot="public" static="no" mutable="no">
+        <type>uint32_t</type>
+        <definition>uint32_t wifi_ap_cfg_params::ap_max_inactivity</definition>
+        <argsstring></argsstring>
+        <name>ap_max_inactivity</name>
+        <qualifiedname>wifi_ap_cfg_params::ap_max_inactivity</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>ap_max_inactivity - Timeout in seconds to detect STA&apos;s inactivity This timeout value is used in AP mode to clean up inactive stations. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/wifi/ls_wifi_type.h" line="510" column="14" bodyfile="arcs-base/hal/chip/arcs/include/wifi/ls_wifi_type.h" bodystart="510" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>ap start params </para>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="arcs-base/hal/chip/arcs/include/wifi/ls_wifi_type.h" line="495" column="1" bodyfile="arcs-base/hal/chip/arcs/include/wifi/ls_wifi_type.h" bodystart="496" bodyend="511"/>
+    <listofallmembers>
+      <member refid="structwifi__ap__cfg__params_1a4b7a43f606cc9fb57dcc588ab7285e66" prot="public" virt="non-virtual"><scope>wifi_ap_cfg_params</scope><name>ap_max_inactivity</name></member>
+      <member refid="structwifi__ap__cfg__params_1ae439f17d8c1a9135db5f7aba63177d09" prot="public" virt="non-virtual"><scope>wifi_ap_cfg_params</scope><name>bw</name></member>
+      <member refid="structwifi__ap__cfg__params_1acab776e8a6e9b5d69f216f250fc8cd0c" prot="public" virt="non-virtual"><scope>wifi_ap_cfg_params</scope><name>channel</name></member>
+      <member refid="structwifi__ap__cfg__params_1a9089153a2b836f1b5cbdbd5096c96800" prot="public" virt="non-virtual"><scope>wifi_ap_cfg_params</scope><name>pwd</name></member>
+      <member refid="structwifi__ap__cfg__params_1a348944d46afed8b89b3962eeb78f4603" prot="public" virt="non-virtual"><scope>wifi_ap_cfg_params</scope><name>sec</name></member>
+      <member refid="structwifi__ap__cfg__params_1a16cb10b092b15b057e5c0f2c11621efd" prot="public" virt="non-virtual"><scope>wifi_ap_cfg_params</scope><name>ssid</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

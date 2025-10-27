@@ -1,0 +1,11 @@
+var structAON__CTRL__REG__RTC__CALIB__CTRL0__BITS =
+[
+    [ "CALIB_OFFSET_PCLK", "structAON__CTRL__REG__RTC__CALIB__CTRL0__BITS.html#ad5d2faf519bcdc6ac42319f8dd80b460", null ],
+    [ "CALIB_SWITCH_MODE_PCLK", "structAON__CTRL__REG__RTC__CALIB__CTRL0__BITS.html#ac483715f2727cdf05ebcee267c858891", null ],
+    [ "CALIB_TIME_SEL_PCLK", "structAON__CTRL__REG__RTC__CALIB__CTRL0__BITS.html#ac82a728b5c7203d9a2c2681cbfba8012", null ],
+    [ "CALIB_TRIG_ENABLE_PCLK", "structAON__CTRL__REG__RTC__CALIB__CTRL0__BITS.html#adf3e9508d5280101d3a11c21f4c8af60", null ],
+    [ "CALIB_TRIG_MODE_PCLK", "structAON__CTRL__REG__RTC__CALIB__CTRL0__BITS.html#a963329545c7584b64cc7872577e2e1ac", null ],
+    [ "DIV_CNT_DISABLE_PCLK", "structAON__CTRL__REG__RTC__CALIB__CTRL0__BITS.html#afcf88c143d3f7f452296f419c2765559", null ],
+    [ "RESV_0_0", "structAON__CTRL__REG__RTC__CALIB__CTRL0__BITS.html#a859fbc32088a0b7ea30c5518d2206e8a", null ],
+    [ "RESV_15_31", "structAON__CTRL__REG__RTC__CALIB__CTRL0__BITS.html#a271c94ea44a6db7e5eec6ba46e798d83", null ]
+];

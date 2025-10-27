@@ -1,0 +1,5 @@
+var structNEW__DFE__REG__DFE__SHAREMEM__START__ADDR__0__BITS =
+[
+    [ "REG_DFE_SHAREMEM_START_ADDR_0", "structNEW__DFE__REG__DFE__SHAREMEM__START__ADDR__0__BITS.html#aa94886fb4b33d1b20c1c50a9ac85e272", null ],
+    [ "RESV_18_31", "structNEW__DFE__REG__DFE__SHAREMEM__START__ADDR__0__BITS.html#a3d6fa49fb85b83517a69543a3b9744f2", null ]
+];

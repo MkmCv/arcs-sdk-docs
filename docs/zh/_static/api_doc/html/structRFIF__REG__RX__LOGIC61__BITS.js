@@ -1,0 +1,11 @@
+var structRFIF__REG__RX__LOGIC61__BITS =
+[
+    [ "REG_RF_RX_LNA_DYNAMIC_RSV_BT_7", "structRFIF__REG__RX__LOGIC61__BITS.html#a2a90ed490ae10053cd1bf2c6ef433aa2", null ],
+    [ "REG_RF_RX_LNA_DYNAMIC_RSV_BT_8", "structRFIF__REG__RX__LOGIC61__BITS.html#a9cd86599ea95453f1bb0591d866a2094", null ],
+    [ "REG_RF_RX_LNA_DYNAMIC_RSV_WF_0", "structRFIF__REG__RX__LOGIC61__BITS.html#aea684726097e169c3edca55f570c7e0f", null ],
+    [ "REG_RF_RX_LNA_DYNAMIC_RSV_WF_1", "structRFIF__REG__RX__LOGIC61__BITS.html#af42862ac76f73237fe062e81a0cbf35e", null ],
+    [ "REG_RF_RX_LNA_DYNAMIC_RSV_WF_2", "structRFIF__REG__RX__LOGIC61__BITS.html#a6f0feac0c484602aa19347867eedced7", null ],
+    [ "REG_RF_RX_LNA_DYNAMIC_RSV_WF_3", "structRFIF__REG__RX__LOGIC61__BITS.html#a20723fb8f33e574e5ba2404d9067451c", null ],
+    [ "REG_RF_RX_LNA_DYNAMIC_RSV_WF_4", "structRFIF__REG__RX__LOGIC61__BITS.html#ace143e181c4e2114378315d58b1b41aa", null ],
+    [ "REG_RF_RX_LNA_DYNAMIC_RSV_WF_5", "structRFIF__REG__RX__LOGIC61__BITS.html#adf4c23d08cf3951921df519286d5f5d8", null ]
+];

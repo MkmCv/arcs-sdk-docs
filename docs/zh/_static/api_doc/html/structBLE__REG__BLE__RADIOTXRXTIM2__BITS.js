@@ -1,0 +1,8 @@
+var structBLE__REG__BLE__RADIOTXRXTIM2__BITS =
+[
+    [ "BLE_RFRXTMDA2", "structBLE__REG__BLE__RADIOTXRXTIM2__BITS.html#a2297659e86b4877ba0d9e1adc5a23b65", null ],
+    [ "BLE_RXFLUSHPATHDLY2", "structBLE__REG__BLE__RADIOTXRXTIM2__BITS.html#a285efe07315f95b00660280d7ebdb6d1", null ],
+    [ "BLE_RXPATHDLY2", "structBLE__REG__BLE__RADIOTXRXTIM2__BITS.html#a419612dee27441e3f42f045829b70e13", null ],
+    [ "BLE_TXPATHDLY2", "structBLE__REG__BLE__RADIOTXRXTIM2__BITS.html#af32deb2edd026f2a8937962fa7352bde", null ],
+    [ "RESV_7_7", "structBLE__REG__BLE__RADIOTXRXTIM2__BITS.html#a791bc02955358dc8c3b4e2ecdf7b8fae", null ]
+];

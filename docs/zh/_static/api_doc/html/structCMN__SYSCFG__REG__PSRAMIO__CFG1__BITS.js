@@ -1,0 +1,10 @@
+var structCMN__SYSCFG__REG__PSRAMIO__CFG1__BITS =
+[
+    [ "PSRAMIO_CEN_DRV_CFG", "structCMN__SYSCFG__REG__PSRAMIO__CFG1__BITS.html#a92090a09f525ed542e252fc5fb9f975f", null ],
+    [ "PSRAMIO_CLK_DRV_CFG", "structCMN__SYSCFG__REG__PSRAMIO__CFG1__BITS.html#aad95259f1d02fee6ac56f55d6f4c34e6", null ],
+    [ "PSRAMIO_DQSDM_DRV_CFG", "structCMN__SYSCFG__REG__PSRAMIO__CFG1__BITS.html#ac3ffa42525942929d2643784d3e83793", null ],
+    [ "PSRAMIO_PD", "structCMN__SYSCFG__REG__PSRAMIO__CFG1__BITS.html#a04f07b961130d4aedf1907f288925e58", null ],
+    [ "RESV_0_2", "structCMN__SYSCFG__REG__PSRAMIO__CFG1__BITS.html#ab637e539e76831d456dece28c9a49c96", null ],
+    [ "RESV_12_14", "structCMN__SYSCFG__REG__PSRAMIO__CFG1__BITS.html#ac2e59e69fa5432dfa5717a2c79829b22", null ],
+    [ "RESV_16_31", "structCMN__SYSCFG__REG__PSRAMIO__CFG1__BITS.html#ab844e12a7dc6888fabd722a5e6752e6e", null ]
+];

@@ -1,0 +1,5 @@
+var structWIFI__MDMCFG__REG__TDOFFSETSTAT0__BITS =
+[
+    [ "COARSEFOANGLE", "structWIFI__MDMCFG__REG__TDOFFSETSTAT0__BITS.html#acfb0353043e13c2bbea673dc8bdfd30a", null ],
+    [ "RESV_21_31", "structWIFI__MDMCFG__REG__TDOFFSETSTAT0__BITS.html#a2dea0009c8485b620517cb689dec78fe", null ]
+];

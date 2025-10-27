@@ -1,0 +1,5 @@
+var structBLE__REG__BLE__STARTEVTCLKNTS__BITS =
+[
+    [ "BLE_STARTEVTCLKNTS", "structBLE__REG__BLE__STARTEVTCLKNTS__BITS.html#aaabb0c298dee3a9d177acfacfd4b226a", null ],
+    [ "RESV_28_31", "structBLE__REG__BLE__STARTEVTCLKNTS__BITS.html#a39d1a18664314217ca8438496e38ec09", null ]
+];

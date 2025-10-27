@@ -1,0 +1,2119 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="Driver__SPI_8h" kind="file" language="C++">
+    <compoundname>Driver_SPI.h</compoundname>
+    <includes refid="Driver__Common_8h" local="yes">Driver_Common.h</includes>
+    <includedby refid="spi_8h" local="yes">arcs-base/hal/chip/arcs/driver/spi/spi.h</includedby>
+    <includedby refid="spi__normal__xfer_8c" local="yes">components/camera/spi_camera/spi_normal_xfer.c</includedby>
+    <includedby refid="spi__4line__trans_8c" local="yes">components/display/trans_ctx/spi_4line_trans.c</includedby>
+    <incdepgraph>
+      <node id="2">
+        <label>Driver_Common.h</label>
+        <link refid="Driver__Common_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+      </node>
+      <node id="1">
+        <label>arcs-base/hal/chip/arcs/include/Driver_SPI.h</label>
+        <link refid="Driver__SPI_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+      <node id="5">
+        <label>stdbool.h</label>
+      </node>
+      <node id="3">
+        <label>stddef.h</label>
+      </node>
+      <node id="4">
+        <label>stdint.h</label>
+      </node>
+    </incdepgraph>
+    <invincdepgraph>
+      <node id="3">
+        <label>arcs-base/hal/chip/arcs/driver/spi/spi.c</label>
+        <link refid="spi_8c"/>
+      </node>
+      <node id="2">
+        <label>arcs-base/hal/chip/arcs/driver/spi/spi.h</label>
+        <link refid="spi_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="1">
+        <label>arcs-base/hal/chip/arcs/include/Driver_SPI.h</label>
+        <link refid="Driver__SPI_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+      </node>
+      <node id="4">
+        <label>components/camera/spi_camera/spi_normal_xfer.c</label>
+        <link refid="spi__normal__xfer_8c"/>
+      </node>
+      <node id="5">
+        <label>components/display/trans_ctx/spi_4line_trans.c</label>
+        <link refid="spi__4line__trans_8c"/>
+      </node>
+    </invincdepgraph>
+    <innerclass refid="unionCSK__SPI__STATUS" prot="public">CSK_SPI_STATUS</innerclass>
+    <innerclass refid="structSPI__ADV__ATTR" prot="public">SPI_ADV_ATTR</innerclass>
+    <sectiondef kind="define">
+      <memberdef kind="define" id="Driver__SPI_8h_1a9f0f3cb08fa08d70bdd99a494b07c74f" prot="public" static="no">
+        <name>CSK_SPI_API_VERSION</name>
+        <initializer><ref refid="Driver__Common_8h_1ad534cba282ac5abf1c7b51aa313cc971" kindref="member">CSK_DRIVER_VERSION_MAJOR_MINOR</ref>(1,0)  /* API version */</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_SPI.h" line="10" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_SPI.h" bodystart="10" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__SPI_8h_1afb911d586ee6f4a3372c15d3694d45f6" prot="public" static="no">
+        <name>SUPPORT_8BIT_DATA_MERGE</name>
+        <initializer>0</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_SPI.h" line="11" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_SPI.h" bodystart="11" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__SPI_8h_1acb528ce1a7816a5c808190785a13e6e1" prot="public" static="no">
+        <name>CSK_SPI_MODE_Pos</name>
+        <initializer>0</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_SPI.h" line="16" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_SPI.h" bodystart="16" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__SPI_8h_1a539a81c5a76805ff048b1dc46c9ae1cc" prot="public" static="no">
+        <name>CSK_SPI_MODE_Msk</name>
+        <initializer>(0xFUL &lt;&lt; <ref refid="Driver__SPI_8h_1acb528ce1a7816a5c808190785a13e6e1" kindref="member">CSK_SPI_MODE_Pos</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_SPI.h" line="17" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_SPI.h" bodystart="17" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__SPI_8h_1ae4b409ba43111bc8512d640fe14ab638" prot="public" static="no">
+        <name>CSK_SPI_MODE_UNSET</name>
+        <initializer>(0x00UL &lt;&lt; <ref refid="Driver__SPI_8h_1acb528ce1a7816a5c808190785a13e6e1" kindref="member">CSK_SPI_MODE_Pos</ref>)</initializer>
+        <briefdescription>
+<para>SPI Mode is kept unchanged. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_SPI.h" line="18" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_SPI.h" bodystart="18" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__SPI_8h_1acc8b80d5d4f985bb86485dab82f4df4f" prot="public" static="no">
+        <name>CSK_SPI_MODE_MASTER</name>
+        <initializer>(0x01UL &lt;&lt; <ref refid="Driver__SPI_8h_1acb528ce1a7816a5c808190785a13e6e1" kindref="member">CSK_SPI_MODE_Pos</ref>)</initializer>
+        <briefdescription>
+<para>SPI Master (Output on MOSI, Input on MISO); arg = Bus Speed in bps. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_SPI.h" line="19" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_SPI.h" bodystart="19" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__SPI_8h_1ad7b822fd9c52c93ce3ed4946891855ce" prot="public" static="no">
+        <name>CSK_SPI_MODE_SLAVE</name>
+        <initializer>(0x02UL &lt;&lt; <ref refid="Driver__SPI_8h_1acb528ce1a7816a5c808190785a13e6e1" kindref="member">CSK_SPI_MODE_Pos</ref>)</initializer>
+        <briefdescription>
+<para>SPI Slave (Output on MISO, Input on MOSI) </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_SPI.h" line="20" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_SPI.h" bodystart="20" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__SPI_8h_1a3762e283773358c052410437101dd43a" prot="public" static="no">
+        <name>CSK_SPI_TXIO_Pos</name>
+        <initializer>4</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_SPI.h" line="23" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_SPI.h" bodystart="23" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__SPI_8h_1a7a8ddfbcb0743ac1368bb32e34738aae" prot="public" static="no">
+        <name>CSK_SPI_TXIO_Msk</name>
+        <initializer>(3UL &lt;&lt; <ref refid="Driver__SPI_8h_1a3762e283773358c052410437101dd43a" kindref="member">CSK_SPI_TXIO_Pos</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_SPI.h" line="24" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_SPI.h" bodystart="24" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__SPI_8h_1a04fe37f33bc9c03370062815fa2a6bf2" prot="public" static="no">
+        <name>CSK_SPI_TXIO_UNSET</name>
+        <initializer>(0x00UL &lt;&lt; <ref refid="Driver__SPI_8h_1a3762e283773358c052410437101dd43a" kindref="member">CSK_SPI_TXIO_Pos</ref>)</initializer>
+        <briefdescription>
+<para>SPI TX IO is kept unchanged or default (AUTO) </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_SPI.h" line="25" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_SPI.h" bodystart="25" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__SPI_8h_1a30458c72e961d203516ffd18794109b8" prot="public" static="no">
+        <name>CSK_SPI_TXIO_DMA</name>
+        <initializer>(0x01UL &lt;&lt; <ref refid="Driver__SPI_8h_1a3762e283773358c052410437101dd43a" kindref="member">CSK_SPI_TXIO_Pos</ref>)</initializer>
+        <briefdescription>
+<para>SPI TX with DMA. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_SPI.h" line="26" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_SPI.h" bodystart="26" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__SPI_8h_1a2d9d761d52b3129bb2e4abef431a063e" prot="public" static="no">
+        <name>CSK_SPI_TXIO_PIO</name>
+        <initializer>(0x02UL &lt;&lt; <ref refid="Driver__SPI_8h_1a3762e283773358c052410437101dd43a" kindref="member">CSK_SPI_TXIO_Pos</ref>)</initializer>
+        <briefdescription>
+<para>SPI TX with PIO. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_SPI.h" line="27" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_SPI.h" bodystart="27" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__SPI_8h_1ad2378dc498646b373c67c8e0dfe0117b" prot="public" static="no">
+        <name>CSK_SPI_TXIO_BOTH</name>
+        <initializer>(<ref refid="Driver__SPI_8h_1a30458c72e961d203516ffd18794109b8" kindref="member">CSK_SPI_TXIO_DMA</ref> | <ref refid="Driver__SPI_8h_1a2d9d761d52b3129bb2e4abef431a063e" kindref="member">CSK_SPI_TXIO_PIO</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_SPI.h" line="28" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_SPI.h" bodystart="28" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__SPI_8h_1aebb5021134e69f881ae88e328ec06023" prot="public" static="no">
+        <name>CSK_SPI_TXIO_AUTO</name>
+        <initializer><ref refid="Driver__SPI_8h_1ad2378dc498646b373c67c8e0dfe0117b" kindref="member">CSK_SPI_TXIO_BOTH</ref></initializer>
+        <briefdescription>
+<para>SPI TX: DMA preferred, PIO if DMA unavailable. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_SPI.h" line="29" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_SPI.h" bodystart="29" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__SPI_8h_1ade1696876b8aeeebe588e41f1b0efb65" prot="public" static="no">
+        <name>CSK_SPI_RXIO_Pos</name>
+        <initializer>6</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_SPI.h" line="33" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_SPI.h" bodystart="33" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__SPI_8h_1ae9241d6b74b840e2159992306b1319f4" prot="public" static="no">
+        <name>CSK_SPI_RXIO_Msk</name>
+        <initializer>(3UL &lt;&lt; <ref refid="Driver__SPI_8h_1ade1696876b8aeeebe588e41f1b0efb65" kindref="member">CSK_SPI_RXIO_Pos</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_SPI.h" line="34" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_SPI.h" bodystart="34" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__SPI_8h_1a4f5fa8bc19b1ffd60aa1e3e502ea8add" prot="public" static="no">
+        <name>CSK_SPI_RXIO_UNSET</name>
+        <initializer>(0x00UL &lt;&lt; <ref refid="Driver__SPI_8h_1ade1696876b8aeeebe588e41f1b0efb65" kindref="member">CSK_SPI_RXIO_Pos</ref>)</initializer>
+        <briefdescription>
+<para>SPI RX IO is kept unchanged or default (AUTO) </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_SPI.h" line="35" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_SPI.h" bodystart="35" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__SPI_8h_1a01ae95e0ad5d9cb52ab07d35fd69bc7f" prot="public" static="no">
+        <name>CSK_SPI_RXIO_DMA</name>
+        <initializer>(0x01UL &lt;&lt; <ref refid="Driver__SPI_8h_1ade1696876b8aeeebe588e41f1b0efb65" kindref="member">CSK_SPI_RXIO_Pos</ref>)</initializer>
+        <briefdescription>
+<para>SPI RX with DMA. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_SPI.h" line="36" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_SPI.h" bodystart="36" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__SPI_8h_1af750d4ccb55b610c4f45c628731ffa07" prot="public" static="no">
+        <name>CSK_SPI_RXIO_PIO</name>
+        <initializer>(0x02UL &lt;&lt; <ref refid="Driver__SPI_8h_1ade1696876b8aeeebe588e41f1b0efb65" kindref="member">CSK_SPI_RXIO_Pos</ref>)</initializer>
+        <briefdescription>
+<para>SPI RX with PIO. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_SPI.h" line="37" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_SPI.h" bodystart="37" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__SPI_8h_1a2260fb9d5c5d2b6fa79f8e91387f0bec" prot="public" static="no">
+        <name>CSK_SPI_RXIO_BOTH</name>
+        <initializer>(<ref refid="Driver__SPI_8h_1a01ae95e0ad5d9cb52ab07d35fd69bc7f" kindref="member">CSK_SPI_RXIO_DMA</ref> | <ref refid="Driver__SPI_8h_1af750d4ccb55b610c4f45c628731ffa07" kindref="member">CSK_SPI_RXIO_PIO</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_SPI.h" line="38" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_SPI.h" bodystart="38" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__SPI_8h_1ade765b6c9be3f525f8bd982f3b959f60" prot="public" static="no">
+        <name>CSK_SPI_RXIO_AUTO</name>
+        <initializer><ref refid="Driver__SPI_8h_1a2260fb9d5c5d2b6fa79f8e91387f0bec" kindref="member">CSK_SPI_RXIO_BOTH</ref></initializer>
+        <briefdescription>
+<para>SPI RX: DMA preferred, PIO if DMA unavailable. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_SPI.h" line="39" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_SPI.h" bodystart="39" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__SPI_8h_1a58f80962c381474585cc384c218350aa" prot="public" static="no">
+        <name>CSK_SPI_FRAME_FORMAT_Pos</name>
+        <initializer>8</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_SPI.h" line="43" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_SPI.h" bodystart="43" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__SPI_8h_1a15964e34e4d2792759bab61e0235eda4" prot="public" static="no">
+        <name>CSK_SPI_FRAME_FORMAT_Msk</name>
+        <initializer>(0xFUL &lt;&lt; <ref refid="Driver__SPI_8h_1a58f80962c381474585cc384c218350aa" kindref="member">CSK_SPI_FRAME_FORMAT_Pos</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_SPI.h" line="44" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_SPI.h" bodystart="44" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__SPI_8h_1a86f20eb36ec6aafe6ca05c68f583d413" prot="public" static="no">
+        <name>CSK_SPI_FRM_FMT_UNSET</name>
+        <initializer>(0UL &lt;&lt; <ref refid="Driver__SPI_8h_1a58f80962c381474585cc384c218350aa" kindref="member">CSK_SPI_FRAME_FORMAT_Pos</ref>)</initializer>
+        <briefdescription>
+<para>SPI Frame Format is kept unchanged or default. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_SPI.h" line="45" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_SPI.h" bodystart="45" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__SPI_8h_1a76a272d1bcfa57f3ac4793047fdee017" prot="public" static="no">
+        <name>CSK_SPI_CPOL0_CPHA0</name>
+        <initializer>(1UL &lt;&lt; <ref refid="Driver__SPI_8h_1a58f80962c381474585cc384c218350aa" kindref="member">CSK_SPI_FRAME_FORMAT_Pos</ref>)</initializer>
+        <briefdescription>
+<para>Clock Polarity 0, Clock Phase 0 (default) </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_SPI.h" line="46" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_SPI.h" bodystart="46" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__SPI_8h_1aaa39229e325c84f0aecab5dd4d420704" prot="public" static="no">
+        <name>CSK_SPI_CPOL0_CPHA1</name>
+        <initializer>(2UL &lt;&lt; <ref refid="Driver__SPI_8h_1a58f80962c381474585cc384c218350aa" kindref="member">CSK_SPI_FRAME_FORMAT_Pos</ref>)</initializer>
+        <briefdescription>
+<para>Clock Polarity 0, Clock Phase 1. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_SPI.h" line="47" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_SPI.h" bodystart="47" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__SPI_8h_1ac397e4d1731c48048e44cb716320df8b" prot="public" static="no">
+        <name>CSK_SPI_CPOL1_CPHA0</name>
+        <initializer>(3UL &lt;&lt; <ref refid="Driver__SPI_8h_1a58f80962c381474585cc384c218350aa" kindref="member">CSK_SPI_FRAME_FORMAT_Pos</ref>)</initializer>
+        <briefdescription>
+<para>Clock Polarity 1, Clock Phase 0. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_SPI.h" line="48" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_SPI.h" bodystart="48" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__SPI_8h_1a356756e3047e18dfa8f714f074c42d96" prot="public" static="no">
+        <name>CSK_SPI_CPOL1_CPHA1</name>
+        <initializer>(4UL &lt;&lt; <ref refid="Driver__SPI_8h_1a58f80962c381474585cc384c218350aa" kindref="member">CSK_SPI_FRAME_FORMAT_Pos</ref>)</initializer>
+        <briefdescription>
+<para>Clock Polarity 1, Clock Phase 1. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_SPI.h" line="49" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_SPI.h" bodystart="49" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__SPI_8h_1a2a003abdea0c336ff584210012452a19" prot="public" static="no">
+        <name>CSK_SPI_DATA_BITS_Pos</name>
+        <initializer>12</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_SPI.h" line="54" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_SPI.h" bodystart="54" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__SPI_8h_1a281108826a244fe0c7d6330e7cc6a4af" prot="public" static="no">
+        <name>CSK_SPI_DATA_BITS_Msk</name>
+        <initializer>(0x3FUL &lt;&lt; <ref refid="Driver__SPI_8h_1a2a003abdea0c336ff584210012452a19" kindref="member">CSK_SPI_DATA_BITS_Pos</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_SPI.h" line="55" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_SPI.h" bodystart="55" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__SPI_8h_1aea28a3480b6bd42adf14cd408e3c3570" prot="public" static="no">
+        <name>CSK_SPI_DATA_BITS_UNSET</name>
+        <initializer>(0UL &lt;&lt; <ref refid="Driver__SPI_8h_1a2a003abdea0c336ff584210012452a19" kindref="member">CSK_SPI_DATA_BITS_Pos</ref>)</initializer>
+        <briefdescription>
+<para>Number of Data bits is kept unchanged. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_SPI.h" line="56" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_SPI.h" bodystart="56" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__SPI_8h_1adffaeca668cc96e135e3d69123e3001c" prot="public" static="no">
+        <name>CSK_SPI_DATA_BITS</name>
+        <param><defname>n</defname></param>
+        <initializer>(((n) &amp; 0x3F) &lt;&lt; <ref refid="Driver__SPI_8h_1a2a003abdea0c336ff584210012452a19" kindref="member">CSK_SPI_DATA_BITS_Pos</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Number of Data bits, generally 1 &lt;= n &lt;= 32, the only exception is 40(8+32), it means 8bit with DATA_MERGE </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_SPI.h" line="57" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_SPI.h" bodystart="57" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__SPI_8h_1ab20556dbaea8273811cf9a412ff9cae2" prot="public" static="no">
+        <name>CSK_SPI_BIT_ORDER_Pos</name>
+        <initializer>18</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_SPI.h" line="61" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_SPI.h" bodystart="61" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__SPI_8h_1a80659c8f17d83bdb387a3bd6d4ab5620" prot="public" static="no">
+        <name>CSK_SPI_BIT_ORDER_Msk</name>
+        <initializer>(3UL &lt;&lt; <ref refid="Driver__SPI_8h_1ab20556dbaea8273811cf9a412ff9cae2" kindref="member">CSK_SPI_BIT_ORDER_Pos</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_SPI.h" line="62" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_SPI.h" bodystart="62" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__SPI_8h_1a22be5cb92ff41be3c3a74c5e56c2de7c" prot="public" static="no">
+        <name>CSK_SPI_BIT_ORDER_UNSET</name>
+        <initializer>(0UL &lt;&lt; <ref refid="Driver__SPI_8h_1ab20556dbaea8273811cf9a412ff9cae2" kindref="member">CSK_SPI_BIT_ORDER_Pos</ref>)</initializer>
+        <briefdescription>
+<para>SPI Bit order is kept unchanged or default. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_SPI.h" line="63" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_SPI.h" bodystart="63" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__SPI_8h_1a02a677ab3457ba8be11f4126e648f309" prot="public" static="no">
+        <name>CSK_SPI_MSB_LSB</name>
+        <initializer>(1UL &lt;&lt; <ref refid="Driver__SPI_8h_1ab20556dbaea8273811cf9a412ff9cae2" kindref="member">CSK_SPI_BIT_ORDER_Pos</ref>)</initializer>
+        <briefdescription>
+<para>SPI Bit order from MSB to LSB (default) </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_SPI.h" line="64" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_SPI.h" bodystart="64" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__SPI_8h_1aa2a80ee11259aaabf433f89ed8d58846" prot="public" static="no">
+        <name>CSK_SPI_LSB_MSB</name>
+        <initializer>(2UL &lt;&lt; <ref refid="Driver__SPI_8h_1ab20556dbaea8273811cf9a412ff9cae2" kindref="member">CSK_SPI_BIT_ORDER_Pos</ref>)</initializer>
+        <briefdescription>
+<para>SPI Bit order from LSB to MSB. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_SPI.h" line="65" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_SPI.h" bodystart="65" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__SPI_8h_1afbd310b739b7f4f4eb48417b38fa2a3b" prot="public" static="no">
+        <name>CSK_SPI_DQ_IO_Pos</name>
+        <initializer>20</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_SPI.h" line="68" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_SPI.h" bodystart="68" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__SPI_8h_1a3e8b028fc16c0b44d42b57a3f923f50c" prot="public" static="no">
+        <name>CSK_SPI_DQ_IO_Msk</name>
+        <initializer>(3UL &lt;&lt; <ref refid="Driver__SPI_8h_1afbd310b739b7f4f4eb48417b38fa2a3b" kindref="member">CSK_SPI_DQ_IO_Pos</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_SPI.h" line="69" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_SPI.h" bodystart="69" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__SPI_8h_1a98937b760cd0889abee7b0cadaddd4a9" prot="public" static="no">
+        <name>CSK_SPI_DQ_IO_UNSET</name>
+        <initializer>(0UL &lt;&lt; <ref refid="Driver__SPI_8h_1afbd310b739b7f4f4eb48417b38fa2a3b" kindref="member">CSK_SPI_DQ_IO_Pos</ref>)</initializer>
+        <briefdescription>
+<para>SPI Dual_Quad I/O mode is kept unchanged or default. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_SPI.h" line="70" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_SPI.h" bodystart="70" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__SPI_8h_1a0c118d51408bde2d9811a250d20910f0" prot="public" static="no">
+        <name>CSK_SPI_DQ_IO_SINGLE</name>
+        <initializer>(1UL &lt;&lt; <ref refid="Driver__SPI_8h_1afbd310b739b7f4f4eb48417b38fa2a3b" kindref="member">CSK_SPI_DQ_IO_Pos</ref>)</initializer>
+        <briefdescription>
+<para>SPI Regular/Single mode (default) </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_SPI.h" line="71" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_SPI.h" bodystart="71" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__SPI_8h_1a175fc3b6cba133fe9e59a09926d39892" prot="public" static="no">
+        <name>CSK_SPI_DQ_IO_DUAL</name>
+        <initializer>(2UL &lt;&lt; <ref refid="Driver__SPI_8h_1afbd310b739b7f4f4eb48417b38fa2a3b" kindref="member">CSK_SPI_DQ_IO_Pos</ref>)</initializer>
+        <briefdescription>
+<para>SPI Dual I/O mode. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_SPI.h" line="72" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_SPI.h" bodystart="72" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__SPI_8h_1ac0cc49376ff875a55ce08937ed73c3e4" prot="public" static="no">
+        <name>CSK_SPI_DQ_IO_QUAD</name>
+        <initializer>(3UL &lt;&lt; <ref refid="Driver__SPI_8h_1afbd310b739b7f4f4eb48417b38fa2a3b" kindref="member">CSK_SPI_DQ_IO_Pos</ref>)</initializer>
+        <briefdescription>
+<para>SPI Quad I/O mode. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_SPI.h" line="73" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_SPI.h" bodystart="73" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__SPI_8h_1a5384b8cc0bc339f86d37a7586aa61795" prot="public" static="no">
+        <name>CSK_SPI_EXCL_OP_Pos</name>
+        <initializer>28</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_SPI.h" line="77" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_SPI.h" bodystart="77" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__SPI_8h_1ae31a471e54f74deb7225079c4a3f0c3b" prot="public" static="no">
+        <name>CSK_SPI_EXCL_OP_Msk</name>
+        <initializer>(0xFUL &lt;&lt; <ref refid="Driver__SPI_8h_1a5384b8cc0bc339f86d37a7586aa61795" kindref="member">CSK_SPI_EXCL_OP_Pos</ref>)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_SPI.h" line="78" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_SPI.h" bodystart="78" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__SPI_8h_1aa61beb18d5d4670f2ae7a7d6977a4402" prot="public" static="no">
+        <name>CSK_SPI_EXCL_OP_UNSET</name>
+        <initializer>(0UL &lt;&lt; <ref refid="Driver__SPI_8h_1a5384b8cc0bc339f86d37a7586aa61795" kindref="member">CSK_SPI_EXCL_OP_Pos</ref>)</initializer>
+        <briefdescription>
+<para>NO exclusive operations. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_SPI.h" line="79" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_SPI.h" bodystart="79" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__SPI_8h_1a79a55f5212c5ce033b6ea32179f3fc0b" prot="public" static="no">
+        <name>CSK_SPI_SET_BUS_SPEED</name>
+        <initializer>(1UL &lt;&lt; <ref refid="Driver__SPI_8h_1a5384b8cc0bc339f86d37a7586aa61795" kindref="member">CSK_SPI_EXCL_OP_Pos</ref>)</initializer>
+        <briefdescription>
+<para>Set Bus Speed in bps; arg = value. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_SPI.h" line="80" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_SPI.h" bodystart="80" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__SPI_8h_1ab9dcce2b1670a53498273271785e93fa" prot="public" static="no">
+        <name>CSK_SPI_GET_BUS_SPEED</name>
+        <initializer>(2UL &lt;&lt; <ref refid="Driver__SPI_8h_1a5384b8cc0bc339f86d37a7586aa61795" kindref="member">CSK_SPI_EXCL_OP_Pos</ref>)</initializer>
+        <briefdescription>
+<para>Get Bus Speed in bps. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_SPI.h" line="81" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_SPI.h" bodystart="81" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__SPI_8h_1aa186c40658205404e4f93f477a7608b9" prot="public" static="no">
+        <name>CSK_SPI_ABORT_TRANSFER</name>
+        <initializer>(3UL &lt;&lt; <ref refid="Driver__SPI_8h_1a5384b8cc0bc339f86d37a7586aa61795" kindref="member">CSK_SPI_EXCL_OP_Pos</ref>)</initializer>
+        <briefdescription>
+<para>Abort current data transfer, arg: </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_SPI.h" line="82" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_SPI.h" bodystart="82" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__SPI_8h_1a846caa1686a5c276c3127a560c684c4b" prot="public" static="no">
+        <name>CSK_SPI_RESET_FIFO</name>
+        <initializer>(4UL &lt;&lt; <ref refid="Driver__SPI_8h_1a5384b8cc0bc339f86d37a7586aa61795" kindref="member">CSK_SPI_EXCL_OP_Pos</ref>)</initializer>
+        <briefdescription>
+<para>Reset RX/TX FIFO, arg=1: RX FIFO,. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_SPI.h" line="84" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_SPI.h" bodystart="84" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__SPI_8h_1ac4d20e95a002d4f276764ed83cf743ab" prot="public" static="no">
+        <name>CSK_SPI_SET_ADV_ATTR</name>
+        <initializer>(5UL &lt;&lt; <ref refid="Driver__SPI_8h_1a5384b8cc0bc339f86d37a7586aa61795" kindref="member">CSK_SPI_EXCL_OP_Pos</ref>)</initializer>
+        <briefdescription>
+<para>Set advanced attributes, arg = pointer to <ref refid="structSPI__ADV__ATTR" kindref="compound">SPI_ADV_ATTR</ref>. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_SPI.h" line="86" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_SPI.h" bodystart="86" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__SPI_8h_1ab4b77163689699781c8feaa0c6deb672" prot="public" static="no">
+        <name>CSK_SPI_ERROR_MODE</name>
+        <initializer>(<ref refid="Driver__Common_8h_1ac896598d5b16628436914bc6fa295259" kindref="member">CSK_DRIVER_ERROR_SPECIFIC</ref> - 1)</initializer>
+        <briefdescription>
+<para>Specified Mode not supported. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_SPI.h" line="92" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_SPI.h" bodystart="92" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__SPI_8h_1afa8cdcfc624621a7954127358533834a" prot="public" static="no">
+        <name>CSK_SPI_ERROR_FRAME_FORMAT</name>
+        <initializer>(<ref refid="Driver__Common_8h_1ac896598d5b16628436914bc6fa295259" kindref="member">CSK_DRIVER_ERROR_SPECIFIC</ref> - 2)</initializer>
+        <briefdescription>
+<para>Specified Frame Format not supported. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_SPI.h" line="93" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_SPI.h" bodystart="93" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__SPI_8h_1aba99ef5af6d7725644de87708441f836" prot="public" static="no">
+        <name>CSK_SPI_ERROR_DATA_BITS</name>
+        <initializer>(<ref refid="Driver__Common_8h_1ac896598d5b16628436914bc6fa295259" kindref="member">CSK_DRIVER_ERROR_SPECIFIC</ref> - 3)</initializer>
+        <briefdescription>
+<para>Specified number of Data bits not supported. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_SPI.h" line="94" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_SPI.h" bodystart="94" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__SPI_8h_1aaf6797059131f9638e60c48bef1d33b7" prot="public" static="no">
+        <name>CSK_SPI_ERROR_BIT_ORDER</name>
+        <initializer>(<ref refid="Driver__Common_8h_1ac896598d5b16628436914bc6fa295259" kindref="member">CSK_DRIVER_ERROR_SPECIFIC</ref> - 4)</initializer>
+        <briefdescription>
+<para>Specified Bit order not supported. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_SPI.h" line="95" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_SPI.h" bodystart="95" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__SPI_8h_1aa9d2f86f916f5fe8446392332710da54" prot="public" static="no">
+        <name>CSK_SPI_ERROR_DQ_IO</name>
+        <initializer>(<ref refid="Driver__Common_8h_1ac896598d5b16628436914bc6fa295259" kindref="member">CSK_DRIVER_ERROR_SPECIFIC</ref> - 5)</initializer>
+        <briefdescription>
+<para>Specified Dual_Quad I/O mode not supported. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_SPI.h" line="96" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_SPI.h" bodystart="96" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__SPI_8h_1a971e2da60dd4ad3cc6e8026b277736bb" prot="public" static="no">
+        <name>SPI_STS_BUSY_MASK</name>
+        <initializer>(0x1 &lt;&lt; 0)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_SPI.h" line="121" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_SPI.h" bodystart="121" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__SPI_8h_1a670254e621e49ad7fe3fb0078878b8e9" prot="public" static="no">
+        <name>SPI_STS_NEND_MASK</name>
+        <initializer>(0x1 &lt;&lt; 1)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_SPI.h" line="122" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_SPI.h" bodystart="122" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__SPI_8h_1af910a868d7011807f9d98604aa2c10f4" prot="public" static="no">
+        <name>SPI_STS_OVF_MASK</name>
+        <initializer>(0x1 &lt;&lt; 2)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_SPI.h" line="123" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_SPI.h" bodystart="123" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__SPI_8h_1af696a5839a76bc30335fe3de653bbf95" prot="public" static="no">
+        <name>SPI_STS_UNF_MASK</name>
+        <initializer>(0x1 &lt;&lt; 3)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_SPI.h" line="124" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_SPI.h" bodystart="124" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__SPI_8h_1a140d4b4337e827a75319d14b566519db" prot="public" static="no">
+        <name>SPI_STS_RXSYNC_MASK</name>
+        <initializer>(0x1 &lt;&lt; 8)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_SPI.h" line="125" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_SPI.h" bodystart="125" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__SPI_8h_1a801ff021a24ff07f5ab159bab4c2601c" prot="public" static="no">
+        <name>SPI_STS_TX_MODE_OFFSET</name>
+        <initializer>(4)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_SPI.h" line="127" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_SPI.h" bodystart="127" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__SPI_8h_1a302f660b6b9bcdbd135ab3d5741a132a" prot="public" static="no">
+        <name>SPI_STS_RX_MODE_OFFSET</name>
+        <initializer>(6)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_SPI.h" line="128" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_SPI.h" bodystart="128" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__SPI_8h_1a8a85a0520c07840cb5cdcf13af7c80c5" prot="public" static="no">
+        <name>SPI_STS_TX_MODE</name>
+        <param><defname>status</defname></param>
+        <initializer>(((status) &gt;&gt; <ref refid="Driver__SPI_8h_1a801ff021a24ff07f5ab159bab4c2601c" kindref="member">SPI_STS_TX_MODE_OFFSET</ref>) &amp; 0x3)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_SPI.h" line="129" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_SPI.h" bodystart="129" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__SPI_8h_1a8be15a0241ea4108162e09d819b81b2a" prot="public" static="no">
+        <name>SPI_STS_RX_MODE</name>
+        <param><defname>status</defname></param>
+        <initializer>(((status) &gt;&gt; <ref refid="Driver__SPI_8h_1a302f660b6b9bcdbd135ab3d5741a132a" kindref="member">SPI_STS_RX_MODE_OFFSET</ref>) &amp; 0x3)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_SPI.h" line="130" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_SPI.h" bodystart="130" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__SPI_8h_1ad534874f5ea6a707fbf6b58861f2c9b5" prot="public" static="no">
+        <name>SPI_ATTR_RX_NSYNCA</name>
+        <initializer>(1 &lt;&lt; 0)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_SPI.h" line="140" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_SPI.h" bodystart="140" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__SPI_8h_1ada6795fd6538f441ebd97d17db886cc2" prot="public" static="no">
+        <name>SPI_ATTR_TX_NSYNCA</name>
+        <initializer>(1 &lt;&lt; 1)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_SPI.h" line="141" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_SPI.h" bodystart="141" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__SPI_8h_1af79868dd9bd662d34e0ae7de8b85e1be" prot="public" static="no">
+        <name>SPI_ATTR_RX_DMACH_PRIO</name>
+        <initializer>(1 &lt;&lt; 2)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_SPI.h" line="142" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_SPI.h" bodystart="142" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__SPI_8h_1a2343e138947c24f9eb94b240be17c358" prot="public" static="no">
+        <name>SPI_ATTR_TX_DMACH_PRIO</name>
+        <initializer>(1 &lt;&lt; 3)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_SPI.h" line="143" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_SPI.h" bodystart="143" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__SPI_8h_1ab95c673715127b2d4eae24808ab6e6f3" prot="public" static="no">
+        <name>SPI_ATTR_RX_DMACH_RSVD</name>
+        <initializer>(1 &lt;&lt; 4)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_SPI.h" line="144" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_SPI.h" bodystart="144" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__SPI_8h_1abc925aaacb79b1f07ec44400304645d5" prot="public" static="no">
+        <name>SPI_ATTR_TX_DMACH_RSVD</name>
+        <initializer>(1 &lt;&lt; 5)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_SPI.h" line="145" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_SPI.h" bodystart="145" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__SPI_8h_1a598bd478af4226ca4bb252c69be5eb50" prot="public" static="no">
+        <name>SPI_ATTR_RX_DMA_BSIZE</name>
+        <initializer>(1 &lt;&lt; 6)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_SPI.h" line="146" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_SPI.h" bodystart="146" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__SPI_8h_1aea92b2c4dc651edee31cfe3cfe45593d" prot="public" static="no">
+        <name>SPI_ATTR_TX_DMA_BSIZE</name>
+        <initializer>(1 &lt;&lt; 7)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_SPI.h" line="147" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_SPI.h" bodystart="147" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__SPI_8h_1a6db6d652a66d5f83aa61876b291cea6d" prot="public" static="no">
+        <name>SPI_ATTR_RXDMA_WAIT_ODDS</name>
+        <initializer>(1 &lt;&lt; 8)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_SPI.h" line="148" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_SPI.h" bodystart="148" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__SPI_8h_1a0bc153e7603be1554b0d6efbcc709a99" prot="public" static="no">
+        <name>CSK_SPI_EVENT_TRANSFER_COMPLETE</name>
+        <initializer>(1UL &lt;&lt; 0)</initializer>
+        <briefdescription>
+<para><zwj/>****** SPI Event *****<zwj/>/ </para>
+        </briefdescription>
+        <detaileddescription>
+<para>Data Transfer completed </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_SPI.h" line="169" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_SPI.h" bodystart="169" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__SPI_8h_1ae06c048101701170095eb4a088ad0459" prot="public" static="no">
+        <name>CSK_SPI_EVENT_DATA_LOST</name>
+        <initializer>(1UL &lt;&lt; 1)</initializer>
+        <briefdescription>
+<para>Data lost: Receive overflow / Transmit underflow. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_SPI.h" line="170" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_SPI.h" bodystart="170" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__SPI_8h_1a43d79fd0bd7a1945eabcdd3c909efc87" prot="public" static="no">
+        <name>CSK_SPI_EVENT_SLV_CMD_R</name>
+        <initializer>(1UL &lt;&lt; 3)</initializer>
+        <briefdescription>
+<para>Slave mode, receive read command. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_SPI.h" line="171" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_SPI.h" bodystart="171" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__SPI_8h_1a111350cd609de35983b0d498af9cbc21" prot="public" static="no">
+        <name>CSK_SPI_EVENT_SLV_CMD_W</name>
+        <initializer>(1UL &lt;&lt; 4)</initializer>
+        <briefdescription>
+<para>Slave mode, receive write command. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_SPI.h" line="172" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_SPI.h" bodystart="172" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__SPI_8h_1affcd192bd993889ec5602bda1ac7d8ec" prot="public" static="no">
+        <name>CSK_SPI_EVENT_SLV_CMD_S</name>
+        <initializer>(1UL &lt;&lt; 5)</initializer>
+        <briefdescription>
+<para>Slave mode, receive read status command. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_SPI.h" line="173" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_SPI.h" bodystart="173" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="typedef">
+      <memberdef kind="typedef" id="Driver__SPI_8h_1ad54d25be1ab57119469d67e48ac432ac" prot="public" static="no">
+        <type>enum _emIOMode</type>
+        <definition>typedef enum _emIOMode emIOMode</definition>
+        <argsstring></argsstring>
+        <name>emIOMode</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_SPI.h" line="103" column="10"/>
+      </memberdef>
+      <memberdef kind="typedef" id="Driver__SPI_8h_1ad58558dde5236a00e8865d35e99a636c" prot="public" static="no">
+        <type>struct _CSK_SPI_STATUS_BIT</type>
+        <definition>typedef struct _CSK_SPI_STATUS_BIT CSK_SPI_STATUS_BIT</definition>
+        <argsstring></argsstring>
+        <name>CSK_SPI_STATUS_BIT</name>
+        <briefdescription>
+<para>SPI Status. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_SPI.h" line="119" column="20"/>
+      </memberdef>
+      <memberdef kind="typedef" id="Driver__SPI_8h_1a6081d20c87a7bbbc2c1b511f89ab8649" prot="public" static="no">
+        <type>void(*</type>
+        <definition>void CSK_SPI_SignalEvent_t</definition>
+        <argsstring>)(uint32_t event, uint32_t usr_param)</argsstring>
+        <name>CSK_SPI_SignalEvent_t</name>
+        <briefdescription>
+<para>Signal SPI Events. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">event</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>SPI event notification mask </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="in">usr_param</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>user parameter </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>none </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_SPI.h" line="183" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_SPI.h" bodystart="184" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="typedef" id="Driver__SPI_8h_1a657b8b77504d1f507f0b9c8b7e323f5d" prot="public" static="no">
+        <type>void(*</type>
+        <definition>typedef void(* SPI_CS_SET_FUNC) (void *spi_dev, uint8_t level)</definition>
+        <argsstring>)(void *spi_dev, uint8_t level)</argsstring>
+        <name>SPI_CS_SET_FUNC</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_SPI.h" line="209" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_SPI.h" bodystart="209" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="func">
+      <memberdef kind="function" id="Driver__SPI_8h_1aa507503a72b7dced25132430a5159568" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="Driver__Common_8h_1a5bb0cc88f57371dda97b753ecd447a99" kindref="member">CSK_DRIVER_VERSION</ref></type>
+        <definition>CSK_DRIVER_VERSION SPI_GetVersion</definition>
+        <argsstring>()</argsstring>
+        <name>SPI_GetVersion</name>
+        <briefdescription>
+<para>Get driver version. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="return"><para><ref refid="Driver__Common_8h_1a5bb0cc88f57371dda97b753ecd447a99" kindref="member">CSK_DRIVER_VERSION</ref> </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_SPI.h" line="193" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/spi/spi.c" bodystart="414" bodyend="417" declfile="arcs-base/hal/chip/arcs/include/Driver_SPI.h" declline="193" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__SPI_8h_1ac4b9d64a190a05757e8fdf1330aca22f" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t SPI_Initialize</definition>
+        <argsstring>(void *spi_dev, CSK_SPI_SignalEvent_t cb_event, uint32_t usr_param)</argsstring>
+        <name>SPI_Initialize</name>
+        <param>
+          <type>void *</type>
+          <declname>spi_dev</declname>
+        </param>
+        <param>
+          <type><ref refid="Driver__SPI_8h_1a6081d20c87a7bbbc2c1b511f89ab8649" kindref="member">CSK_SPI_SignalEvent_t</ref></type>
+          <declname>cb_event</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>usr_param</declname>
+        </param>
+        <briefdescription>
+<para>Initialize SPI Interface. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">spi_dev</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pointer to SPI device instance </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="in">cb_event</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pointer to <ref refid="Driver__SPI_8h_1a6081d20c87a7bbbc2c1b511f89ab8649" kindref="member">CSK_SPI_SignalEvent_t</ref> </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="in">usr_param</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>User-defined value, acts as last parameter of cb_event </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>execution_status </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_SPI.h" line="204" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/spi/spi.c" bodystart="505" bodyend="519" declfile="arcs-base/hal/chip/arcs/include/Driver_SPI.h" declline="204" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__SPI_8h_1aee9790ed91b25f517be54f04d54dce0a" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t SPI_Initialize_NCS</definition>
+        <argsstring>(void *spi_dev, CSK_SPI_SignalEvent_t cb_event, uint32_t usr_param, SPI_CS_SET_FUNC func_set_cs)</argsstring>
+        <name>SPI_Initialize_NCS</name>
+        <param>
+          <type>void *</type>
+          <declname>spi_dev</declname>
+        </param>
+        <param>
+          <type><ref refid="Driver__SPI_8h_1a6081d20c87a7bbbc2c1b511f89ab8649" kindref="member">CSK_SPI_SignalEvent_t</ref></type>
+          <declname>cb_event</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>usr_param</declname>
+        </param>
+        <param>
+          <type><ref refid="Driver__SPI_8h_1a657b8b77504d1f507f0b9c8b7e323f5d" kindref="member">SPI_CS_SET_FUNC</ref></type>
+          <declname>func_set_cs</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_SPI.h" line="211" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/spi/spi.c" bodystart="525" bodyend="542" declfile="arcs-base/hal/chip/arcs/include/Driver_SPI.h" declline="211" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__SPI_8h_1afcc2746f3c980ce1b550f6d2da3d7041" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t SPI_Uninitialize</definition>
+        <argsstring>(void *spi_dev)</argsstring>
+        <name>SPI_Uninitialize</name>
+        <param>
+          <type>void *</type>
+          <declname>spi_dev</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_SPI.h" line="220" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/spi/spi.c" bodystart="546" bodyend="574" declfile="arcs-base/hal/chip/arcs/include/Driver_SPI.h" declline="220" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__SPI_8h_1a5175f7f92621606584174055ee2e9b58" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t SPI_PowerControl</definition>
+        <argsstring>(void *spi_dev, CSK_POWER_STATE state)</argsstring>
+        <name>SPI_PowerControl</name>
+        <param>
+          <type>void *</type>
+          <declname>spi_dev</declname>
+        </param>
+        <param>
+          <type><ref refid="Driver__Common_8h_1acbec325fbdaf2e9c14bb4ddcef23d224" kindref="member">CSK_POWER_STATE</ref></type>
+          <declname>state</declname>
+        </param>
+        <briefdescription>
+<para>Control SPI Interface Power. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">spi_dev</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pointer to SPI device instance </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="in">state</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Power state </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>execution_status </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_SPI.h" line="230" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/spi/spi.c" bodystart="579" bodyend="720" declfile="arcs-base/hal/chip/arcs/include/Driver_SPI.h" declline="230" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__SPI_8h_1a18dd983562a641c2f62c86f97248860e" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t SPI_Send</definition>
+        <argsstring>(void *spi_dev, const void *data, uint32_t num)</argsstring>
+        <name>SPI_Send</name>
+        <param>
+          <type>void *</type>
+          <declname>spi_dev</declname>
+        </param>
+        <param>
+          <type>const void *</type>
+          <declname>data</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>num</declname>
+        </param>
+        <briefdescription>
+<para>Start sending data to SPI transmitter. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">spi_dev</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pointer to SPI device instance </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="in">data</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pointer to buffer with data to send to SPI transmitter </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="in">num</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Number of data items to send </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>execution_status </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_SPI.h" line="241" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/spi/spi.c" bodystart="771" bodyend="941" declfile="arcs-base/hal/chip/arcs/include/Driver_SPI.h" declline="241" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__SPI_8h_1a489467bf53f327d3589380a7f83eb8ff" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t SPI_Send_NEnd</definition>
+        <argsstring>(void *spi_dev, const void *data, uint32_t num)</argsstring>
+        <name>SPI_Send_NEnd</name>
+        <param>
+          <type>void *</type>
+          <declname>spi_dev</declname>
+        </param>
+        <param>
+          <type>const void *</type>
+          <declname>data</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>num</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_SPI.h" line="246" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/spi/spi.c" bodystart="987" bodyend="1176" declfile="arcs-base/hal/chip/arcs/include/Driver_SPI.h" declline="246" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__SPI_8h_1ae111b2288b6b6661e8afaa80a969587d" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t SPI_Send_PIO_Lite</definition>
+        <argsstring>(void *spi_dev, const void *data, uint32_t num, uint32_t no_endint)</argsstring>
+        <name>SPI_Send_PIO_Lite</name>
+        <param>
+          <type>void *</type>
+          <declname>spi_dev</declname>
+        </param>
+        <param>
+          <type>const void *</type>
+          <declname>data</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>num</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>no_endint</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_SPI.h" line="252" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/spi/spi.c" bodystart="1182" bodyend="1264" declfile="arcs-base/hal/chip/arcs/include/Driver_SPI.h" declline="252" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__SPI_8h_1aeb29f34c8aeff2ac47995a679170e1bc" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t SPI_Receive</definition>
+        <argsstring>(void *spi_dev, void *data, uint32_t num)</argsstring>
+        <name>SPI_Receive</name>
+        <param>
+          <type>void *</type>
+          <declname>spi_dev</declname>
+        </param>
+        <param>
+          <type>void *</type>
+          <declname>data</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>num</declname>
+        </param>
+        <briefdescription>
+<para>Start receiving data from SPI receiver. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">spi_dev</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pointer to SPI device instance </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="out">data</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pointer to buffer for data to receive from SPI receiver </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="in">num</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Number of data items to receive </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>execution_status </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_SPI.h" line="263" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/spi/spi.c" bodystart="1271" bodyend="1428" declfile="arcs-base/hal/chip/arcs/include/Driver_SPI.h" declline="263" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__SPI_8h_1ae32ab9270469773b53b6c181cc59121b" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t SPI_Receive_NEnd</definition>
+        <argsstring>(void *spi_dev, void *data, uint32_t num)</argsstring>
+        <name>SPI_Receive_NEnd</name>
+        <param>
+          <type>void *</type>
+          <declname>spi_dev</declname>
+        </param>
+        <param>
+          <type>void *</type>
+          <declname>data</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>num</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_SPI.h" line="268" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/spi/spi.c" bodystart="1436" bodyend="1654" declfile="arcs-base/hal/chip/arcs/include/Driver_SPI.h" declline="268" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__SPI_8h_1a4eb0422a4c80ac3efc7f1f107ca11601" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t SPI_Receive_DMA_Lite</definition>
+        <argsstring>(void *spi_dev, void *data, uint32_t num, uint32_t no_endint)</argsstring>
+        <name>SPI_Receive_DMA_Lite</name>
+        <param>
+          <type>void *</type>
+          <declname>spi_dev</declname>
+        </param>
+        <param>
+          <type>void *</type>
+          <declname>data</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>num</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>no_endint</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_SPI.h" line="274" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/spi/spi.c" bodystart="1660" bodyend="1764" declfile="arcs-base/hal/chip/arcs/include/Driver_SPI.h" declline="274" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__SPI_8h_1ab22bf5084fcb6b8103a47455d339e75e" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t SPI_Transfer</definition>
+        <argsstring>(void *spi_dev, const void *data_out, void *data_in, uint32_t num)</argsstring>
+        <name>SPI_Transfer</name>
+        <param>
+          <type>void *</type>
+          <declname>spi_dev</declname>
+        </param>
+        <param>
+          <type>const void *</type>
+          <declname>data_out</declname>
+        </param>
+        <param>
+          <type>void *</type>
+          <declname>data_in</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>num</declname>
+        </param>
+        <briefdescription>
+<para>Start sending/receiving data to/from SPI transmitter/receiver. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">spi_dev</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pointer to SPI device instance </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="in">data_out</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pointer to buffer with data to send to SPI transmitter </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="out">data_in</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pointer to buffer for data to receive from SPI receiver </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="in">num</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Number of data items to transfer </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>execution_status </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_SPI.h" line="292" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/spi/spi.c" bodystart="1862" bodyend="2127" declfile="arcs-base/hal/chip/arcs/include/Driver_SPI.h" declline="292" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__SPI_8h_1aff0eee6647d93c84cb3bd9740df99210" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t SPI_Transfer_NEnd</definition>
+        <argsstring>(void *spi_dev, const void *data_out, void *data_in, uint32_t num)</argsstring>
+        <name>SPI_Transfer_NEnd</name>
+        <param>
+          <type>void *</type>
+          <declname>spi_dev</declname>
+        </param>
+        <param>
+          <type>const void *</type>
+          <declname>data_out</declname>
+        </param>
+        <param>
+          <type>void *</type>
+          <declname>data_in</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>num</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_SPI.h" line="297" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/spi/spi.c" bodystart="2136" bodyend="2460" declfile="arcs-base/hal/chip/arcs/include/Driver_SPI.h" declline="297" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__SPI_8h_1ab4063aa9955d520bfb6707140d84376b" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t SPI_Transfer_PIO_Lite</definition>
+        <argsstring>(void *spi_dev, const void *data_out, void *data_in, uint32_t num, uint32_t no_endint)</argsstring>
+        <name>SPI_Transfer_PIO_Lite</name>
+        <param>
+          <type>void *</type>
+          <declname>spi_dev</declname>
+        </param>
+        <param>
+          <type>const void *</type>
+          <declname>data_out</declname>
+        </param>
+        <param>
+          <type>void *</type>
+          <declname>data_in</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>num</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>no_endint</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_SPI.h" line="303" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/spi/spi.c" bodystart="2467" bodyend="2554" declfile="arcs-base/hal/chip/arcs/include/Driver_SPI.h" declline="303" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__SPI_8h_1a29099f8fcc5125386299f0f69072ac88" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void SPI_Wait_Done</definition>
+        <argsstring>(void *spi_dev)</argsstring>
+        <name>SPI_Wait_Done</name>
+        <param>
+          <type>void *</type>
+          <declname>spi_dev</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_SPI.h" line="309" column="6" bodyfile="arcs-base/hal/chip/arcs/driver/spi/spi.c" bodystart="968" bodyend="979" declfile="arcs-base/hal/chip/arcs/include/Driver_SPI.h" declline="309" declcolumn="6"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__SPI_8h_1afa22c2867d433f180eb65e48c0dbb28e" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>uint32_t</type>
+        <definition>uint32_t SPI_Drain_RX_FIFO</definition>
+        <argsstring>(void *spi_dev, uint8_t *buf, uint32_t size)</argsstring>
+        <name>SPI_Drain_RX_FIFO</name>
+        <param>
+          <type>void *</type>
+          <declname>spi_dev</declname>
+        </param>
+        <param>
+          <type>uint8_t *</type>
+          <declname>buf</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>size</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_SPI.h" line="316" column="10" bodyfile="arcs-base/hal/chip/arcs/driver/spi/spi.c" bodystart="3508" bodyend="3547" declfile="arcs-base/hal/chip/arcs/include/Driver_SPI.h" declline="316" declcolumn="10"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__SPI_8h_1a42d6e1d26dc7872e025fa44786584f9c" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>uint32_t</type>
+        <definition>uint32_t SPI_GetDataCount</definition>
+        <argsstring>(void *spi_dev)</argsstring>
+        <name>SPI_GetDataCount</name>
+        <param>
+          <type>void *</type>
+          <declname>spi_dev</declname>
+        </param>
+        <briefdescription>
+<para>Get transferred data count. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">spi_dev</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pointer to SPI device instance </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>number of data items transferred </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_SPI.h" line="325" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/spi/spi.c" bodystart="2559" bodyend="2601" declfile="arcs-base/hal/chip/arcs/include/Driver_SPI.h" declline="325" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__SPI_8h_1a0cdd85df8c1f3b97767d049e641cf8d5" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t SPI_Control</definition>
+        <argsstring>(void *spi_dev, uint32_t control, uint32_t arg)</argsstring>
+        <name>SPI_Control</name>
+        <param>
+          <type>void *</type>
+          <declname>spi_dev</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>control</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>arg</declname>
+        </param>
+        <briefdescription>
+<para>Control SPI Interface. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">spi_dev</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pointer to SPI device instance </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="in">control</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Operation </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="in">arg</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Argument of operation (optional) </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>common execution_status and driver specific spi_execution_status </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_SPI.h" line="336" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/spi/spi.c" bodystart="2702" bodyend="3010" declfile="arcs-base/hal/chip/arcs/include/Driver_SPI.h" declline="336" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__SPI_8h_1ad0478fb37ef498bd17d74650e1160059" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t SPI_GetStatus</definition>
+        <argsstring>(void *spi_dev, CSK_SPI_STATUS *status)</argsstring>
+        <name>SPI_GetStatus</name>
+        <param>
+          <type>void *</type>
+          <declname>spi_dev</declname>
+        </param>
+        <param>
+          <type><ref refid="unionCSK__SPI__STATUS" kindref="compound">CSK_SPI_STATUS</ref> *</type>
+          <declname>status</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_SPI.h" line="346" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/spi/spi.c" bodystart="3015" bodyend="3025" declfile="arcs-base/hal/chip/arcs/include/Driver_SPI.h" declline="346" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__SPI_8h_1af5aa0ecbc8c7ea23b04ed312e762118a" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void SPI_Enable_Pull_CS</definition>
+        <argsstring>(void *spi_dev, uint8_t enable)</argsstring>
+        <name>SPI_Enable_Pull_CS</name>
+        <param>
+          <type>void *</type>
+          <declname>spi_dev</declname>
+        </param>
+        <param>
+          <type>uint8_t</type>
+          <declname>enable</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_SPI.h" line="349" column="6" bodyfile="arcs-base/hal/chip/arcs/driver/spi/spi.c" bodystart="3551" bodyend="3559" declfile="arcs-base/hal/chip/arcs/include/Driver_SPI.h" declline="349" declcolumn="6"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__SPI_8h_1a298907bbd156bf109a0c5e5f1f4f9523" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void SPI_Pull_CS</definition>
+        <argsstring>(void *spi_dev, uint8_t level)</argsstring>
+        <name>SPI_Pull_CS</name>
+        <param>
+          <type>void *</type>
+          <declname>spi_dev</declname>
+        </param>
+        <param>
+          <type>uint8_t</type>
+          <declname>level</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_SPI.h" line="352" column="6" bodyfile="arcs-base/hal/chip/arcs/driver/spi/spi.c" bodystart="3562" bodyend="3570" declfile="arcs-base/hal/chip/arcs/include/Driver_SPI.h" declline="352" declcolumn="6"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__SPI_8h_1aa3f210513b0ea616200eaa49c6b2d15e" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void *</type>
+        <definition>void * SPI0</definition>
+        <argsstring>()</argsstring>
+        <name>SPI0</name>
+        <briefdescription>
+<para>Get SPI0 device instance. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="return"><para>SPI0 device instance </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_SPI.h" line="360" column="6" bodyfile="arcs-base/hal/chip/arcs/driver/spi/spi.c" bodystart="138" bodyend="138" declfile="arcs-base/hal/chip/arcs/include/Driver_SPI.h" declline="360" declcolumn="6"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__SPI_8h_1a3f8d18d6b881ea3b81a0287d13a57d1d" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void *</type>
+        <definition>void * SPI1</definition>
+        <argsstring>()</argsstring>
+        <name>SPI1</name>
+        <briefdescription>
+<para>Get SPI1 device instance. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="return"><para>SPI1 device instance </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_SPI.h" line="367" column="6" bodyfile="arcs-base/hal/chip/arcs/driver/spi/spi.c" bodystart="176" bodyend="176" declfile="arcs-base/hal/chip/arcs/include/Driver_SPI.h" declline="367" declcolumn="6"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__SPI_8h_1ac2393b1bb0145cb6135804d8918cd644" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void *</type>
+        <definition>void * SPI2</definition>
+        <argsstring>()</argsstring>
+        <name>SPI2</name>
+        <briefdescription>
+<para>Get SPI2 device instance. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="return"><para>SPI2 device instance </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_SPI.h" line="374" column="6" bodyfile="arcs-base/hal/chip/arcs/driver/spi/spi.c" bodystart="214" bodyend="214" declfile="arcs-base/hal/chip/arcs/include/Driver_SPI.h" declline="374" declcolumn="6"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__SPI_8h_1af6cecc466ea7a7d7a2a31dd6115fdbdc" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>uint8_t</type>
+        <definition>uint16_t SPI_Index</definition>
+        <argsstring>(void *spi_dev)</argsstring>
+        <name>SPI_Index</name>
+        <param>
+          <type>void *</type>
+          <declname>spi_dev</declname>
+        </param>
+        <briefdescription>
+<para>Get SPI device index. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="return"><para>SPI device index, 0, 1,..., and 0xFF if not existing. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_SPI.h" line="381" column="9" bodyfile="arcs-base/hal/chip/arcs/driver/spi/spi.c" bodystart="357" bodyend="363" declfile="arcs-base/hal/chip/arcs/include/Driver_SPI.h" declline="381" declcolumn="9"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="comment">/*</highlight></codeline>
+<codeline lineno="2"><highlight class="comment"><sp/>*<sp/>Project:<sp/><sp/><sp/><sp/><sp/><sp/>SPI<sp/>(Serial<sp/>Peripheral<sp/>Interface)<sp/>Driver<sp/>definitions</highlight></codeline>
+<codeline lineno="3"><highlight class="comment"><sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="4"><highlight class="normal"></highlight></codeline>
+<codeline lineno="5"><highlight class="normal"></highlight><highlight class="preprocessor">#ifndef<sp/>__DRIVER_SPI_H</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="6"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>__DRIVER_SPI_H</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="7"><highlight class="normal"></highlight></codeline>
+<codeline lineno="8"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="Driver__Common_8h" kindref="compound">Driver_Common.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="9"><highlight class="normal"></highlight></codeline>
+<codeline lineno="10" refid="Driver__SPI_8h_1a9f0f3cb08fa08d70bdd99a494b07c74f" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_SPI_API_VERSION<sp/>CSK_DRIVER_VERSION_MAJOR_MINOR(1,0)<sp/><sp/></highlight><highlight class="comment">/*<sp/>API<sp/>version<sp/>*/</highlight><highlight class="preprocessor"></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="11" refid="Driver__SPI_8h_1afb911d586ee6f4a3372c15d3694d45f6" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SUPPORT_8BIT_DATA_MERGE<sp/><sp/><sp/><sp/><sp/>0<sp/></highlight><highlight class="comment">//<sp/>1</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="12"><highlight class="normal"></highlight></codeline>
+<codeline lineno="13"><highlight class="normal"></highlight><highlight class="comment">/******<sp/>SPI<sp/>Control<sp/>Codes<sp/>*****/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="14"><highlight class="normal"></highlight></codeline>
+<codeline lineno="15"><highlight class="normal"></highlight><highlight class="comment">/*-----<sp/>SPI<sp/>Control<sp/>Codes:<sp/>Mode<sp/>-----*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="16" refid="Driver__SPI_8h_1acb528ce1a7816a5c808190785a13e6e1" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_SPI_MODE_Pos<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>0</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="17" refid="Driver__SPI_8h_1a539a81c5a76805ff048b1dc46c9ae1cc" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_SPI_MODE_Msk<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0xFUL<sp/>&lt;&lt;<sp/>CSK_SPI_MODE_Pos)<sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>bit[3:0]</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="18" refid="Driver__SPI_8h_1ae4b409ba43111bc8512d640fe14ab638" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_SPI_MODE_UNSET<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x00UL<sp/>&lt;&lt;<sp/>CSK_SPI_MODE_Pos)<sp/><sp/><sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="19" refid="Driver__SPI_8h_1acc8b80d5d4f985bb86485dab82f4df4f" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_SPI_MODE_MASTER<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x01UL<sp/>&lt;&lt;<sp/>CSK_SPI_MODE_Pos)<sp/><sp/><sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="20" refid="Driver__SPI_8h_1ad7b822fd9c52c93ce3ed4946891855ce" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_SPI_MODE_SLAVE<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x02UL<sp/>&lt;&lt;<sp/>CSK_SPI_MODE_Pos)<sp/><sp/><sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="21"><highlight class="normal"></highlight></codeline>
+<codeline lineno="22"><highlight class="normal"></highlight><highlight class="comment">/*-----<sp/>SPI<sp/>Control<sp/>Codes:<sp/>TX<sp/>I/O<sp/>-----*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="23" refid="Driver__SPI_8h_1a3762e283773358c052410437101dd43a" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_SPI_TXIO_Pos<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>4</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="24" refid="Driver__SPI_8h_1a7a8ddfbcb0743ac1368bb32e34738aae" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_SPI_TXIO_Msk<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(3UL<sp/>&lt;&lt;<sp/>CSK_SPI_TXIO_Pos)<sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>bit[5:4]</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="25" refid="Driver__SPI_8h_1a04fe37f33bc9c03370062815fa2a6bf2" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_SPI_TXIO_UNSET<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x00UL<sp/>&lt;&lt;<sp/>CSK_SPI_TXIO_Pos)<sp/><sp/><sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="26" refid="Driver__SPI_8h_1a30458c72e961d203516ffd18794109b8" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_SPI_TXIO_DMA<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x01UL<sp/>&lt;&lt;<sp/>CSK_SPI_TXIO_Pos)<sp/><sp/><sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="27" refid="Driver__SPI_8h_1a2d9d761d52b3129bb2e4abef431a063e" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_SPI_TXIO_PIO<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x02UL<sp/>&lt;&lt;<sp/>CSK_SPI_TXIO_Pos)<sp/><sp/><sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="28" refid="Driver__SPI_8h_1ad2378dc498646b373c67c8e0dfe0117b" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_SPI_TXIO_BOTH<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(CSK_SPI_TXIO_DMA<sp/>|<sp/>CSK_SPI_TXIO_PIO)<sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>SPI<sp/>TX<sp/>with<sp/>DMA<sp/>&amp;<sp/>PIO</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="29" refid="Driver__SPI_8h_1aebb5021134e69f881ae88e328ec06023" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_SPI_TXIO_AUTO<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>CSK_SPI_TXIO_BOTH<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="30"><highlight class="normal"></highlight><highlight class="comment">//#define<sp/>CSK_SPI_TXIO_AUTO<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x03UL<sp/>&lt;&lt;<sp/>CSK_SPI_TXIO_Pos)<sp/><sp/><sp/><sp/>///&lt;<sp/>SPI<sp/>TX:<sp/>DMA<sp/>preferred,<sp/>PIO<sp/>if<sp/>DMA<sp/>unavailable</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="31"><highlight class="normal"></highlight></codeline>
+<codeline lineno="32"><highlight class="normal"></highlight><highlight class="comment">/*-----<sp/>SPI<sp/>Control<sp/>Codes:<sp/>RX<sp/>I/O<sp/>-----*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="33" refid="Driver__SPI_8h_1ade1696876b8aeeebe588e41f1b0efb65" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_SPI_RXIO_Pos<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>6</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="34" refid="Driver__SPI_8h_1ae9241d6b74b840e2159992306b1319f4" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_SPI_RXIO_Msk<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(3UL<sp/>&lt;&lt;<sp/>CSK_SPI_RXIO_Pos)<sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>bit[7:6]</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="35" refid="Driver__SPI_8h_1a4f5fa8bc19b1ffd60aa1e3e502ea8add" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_SPI_RXIO_UNSET<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x00UL<sp/>&lt;&lt;<sp/>CSK_SPI_RXIO_Pos)<sp/><sp/><sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="36" refid="Driver__SPI_8h_1a01ae95e0ad5d9cb52ab07d35fd69bc7f" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_SPI_RXIO_DMA<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x01UL<sp/>&lt;&lt;<sp/>CSK_SPI_RXIO_Pos)<sp/><sp/><sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="37" refid="Driver__SPI_8h_1af750d4ccb55b610c4f45c628731ffa07" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_SPI_RXIO_PIO<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x02UL<sp/>&lt;&lt;<sp/>CSK_SPI_RXIO_Pos)<sp/><sp/><sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="38" refid="Driver__SPI_8h_1a2260fb9d5c5d2b6fa79f8e91387f0bec" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_SPI_RXIO_BOTH<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(CSK_SPI_RXIO_DMA<sp/>|<sp/>CSK_SPI_RXIO_PIO)<sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>SPI<sp/>RX<sp/>with<sp/>DMA<sp/>&amp;<sp/>PIO</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="39" refid="Driver__SPI_8h_1ade765b6c9be3f525f8bd982f3b959f60" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_SPI_RXIO_AUTO<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>CSK_SPI_RXIO_BOTH<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="40"><highlight class="normal"></highlight><highlight class="comment">//#define<sp/>CSK_SPI_RXIO_AUTO<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x03UL<sp/>&lt;&lt;<sp/>CSK_SPI_RXIO_Pos)<sp/><sp/><sp/><sp/>///&lt;<sp/>SPI<sp/>RX:<sp/>DMA<sp/>preferred,<sp/>PIO<sp/>if<sp/>DMA<sp/>unavailable</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="41"><highlight class="normal"></highlight></codeline>
+<codeline lineno="42"><highlight class="normal"></highlight><highlight class="comment">/*-----<sp/>SPI<sp/>Control<sp/>Codes:<sp/>Frame<sp/>Format<sp/>-----*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="43" refid="Driver__SPI_8h_1a58f80962c381474585cc384c218350aa" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_SPI_FRAME_FORMAT_Pos<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>8</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="44" refid="Driver__SPI_8h_1a15964e34e4d2792759bab61e0235eda4" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_SPI_FRAME_FORMAT_Msk<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0xFUL<sp/>&lt;&lt;<sp/>CSK_SPI_FRAME_FORMAT_Pos)<sp/></highlight><highlight class="comment">//<sp/>bit[11:8]</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="45" refid="Driver__SPI_8h_1a86f20eb36ec6aafe6ca05c68f583d413" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_SPI_FRM_FMT_UNSET<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0UL<sp/>&lt;&lt;<sp/>CSK_SPI_FRAME_FORMAT_Pos)<sp/><sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="46" refid="Driver__SPI_8h_1a76a272d1bcfa57f3ac4793047fdee017" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_SPI_CPOL0_CPHA0<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(1UL<sp/>&lt;&lt;<sp/>CSK_SPI_FRAME_FORMAT_Pos)<sp/><sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="47" refid="Driver__SPI_8h_1aaa39229e325c84f0aecab5dd4d420704" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_SPI_CPOL0_CPHA1<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(2UL<sp/>&lt;&lt;<sp/>CSK_SPI_FRAME_FORMAT_Pos)<sp/><sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="48" refid="Driver__SPI_8h_1ac397e4d1731c48048e44cb716320df8b" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_SPI_CPOL1_CPHA0<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(3UL<sp/>&lt;&lt;<sp/>CSK_SPI_FRAME_FORMAT_Pos)<sp/><sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="49" refid="Driver__SPI_8h_1a356756e3047e18dfa8f714f074c42d96" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_SPI_CPOL1_CPHA1<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(4UL<sp/>&lt;&lt;<sp/>CSK_SPI_FRAME_FORMAT_Pos)<sp/><sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="50"><highlight class="normal"></highlight><highlight class="comment">//#define<sp/>CSK_SPI_TI_SSI<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(5UL<sp/>&lt;&lt;<sp/>CSK_SPI_FRAME_FORMAT_Pos)<sp/><sp/><sp/>///&lt;<sp/>Texas<sp/>Instruments<sp/>Frame<sp/>Format</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="51"><highlight class="normal"></highlight><highlight class="comment">//#define<sp/>CSK_SPI_MICROWIRE<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(6UL<sp/>&lt;&lt;<sp/>CSK_SPI_FRAME_FORMAT_Pos)<sp/><sp/><sp/>///&lt;<sp/>National<sp/>Microwire<sp/>Frame<sp/>Format</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="52"><highlight class="normal"></highlight></codeline>
+<codeline lineno="53"><highlight class="normal"></highlight><highlight class="comment">/*-----<sp/>SPI<sp/>Control<sp/>Codes:<sp/>Data<sp/>Bits<sp/>-----*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="54" refid="Driver__SPI_8h_1a2a003abdea0c336ff584210012452a19" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_SPI_DATA_BITS_Pos<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>12</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="55" refid="Driver__SPI_8h_1a281108826a244fe0c7d6330e7cc6a4af" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_SPI_DATA_BITS_Msk<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x3FUL<sp/>&lt;&lt;<sp/>CSK_SPI_DATA_BITS_Pos)<sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>bit[17:12]</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="56" refid="Driver__SPI_8h_1aea28a3480b6bd42adf14cd408e3c3570" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_SPI_DATA_BITS_UNSET<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0UL<sp/>&lt;&lt;<sp/>CSK_SPI_DATA_BITS_Pos)<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="57"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_SPI_DATA_BITS(n)<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(((n)<sp/>&amp;<sp/>0x3F)<sp/>&lt;&lt;<sp/>CSK_SPI_DATA_BITS_Pos)<sp/></highlight></codeline>
+<codeline lineno="59"><highlight class="normal"></highlight></codeline>
+<codeline lineno="60"><highlight class="normal"></highlight><highlight class="comment">/*-----<sp/>SPI<sp/>Control<sp/>Codes:<sp/>Bit<sp/>Order<sp/>-----*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="61" refid="Driver__SPI_8h_1ab20556dbaea8273811cf9a412ff9cae2" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_SPI_BIT_ORDER_Pos<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>18</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="62" refid="Driver__SPI_8h_1a80659c8f17d83bdb387a3bd6d4ab5620" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_SPI_BIT_ORDER_Msk<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(3UL<sp/>&lt;&lt;<sp/>CSK_SPI_BIT_ORDER_Pos)<sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>bit[19:18]</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="63" refid="Driver__SPI_8h_1a22be5cb92ff41be3c3a74c5e56c2de7c" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_SPI_BIT_ORDER_UNSET<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0UL<sp/>&lt;&lt;<sp/>CSK_SPI_BIT_ORDER_Pos)<sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="64" refid="Driver__SPI_8h_1a02a677ab3457ba8be11f4126e648f309" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_SPI_MSB_LSB<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(1UL<sp/>&lt;&lt;<sp/>CSK_SPI_BIT_ORDER_Pos)<sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="65" refid="Driver__SPI_8h_1aa2a80ee11259aaabf433f89ed8d58846" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_SPI_LSB_MSB<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(2UL<sp/>&lt;&lt;<sp/>CSK_SPI_BIT_ORDER_Pos)<sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="66"><highlight class="normal"></highlight></codeline>
+<codeline lineno="67"><highlight class="normal"></highlight><highlight class="comment">/*-----<sp/>SPI<sp/>Control<sp/>Codes:<sp/>Dual_Quad<sp/>I/O<sp/>Mode<sp/><sp/>-----*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="68" refid="Driver__SPI_8h_1afbd310b739b7f4f4eb48417b38fa2a3b" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_SPI_DQ_IO_Pos<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>20</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="69" refid="Driver__SPI_8h_1a3e8b028fc16c0b44d42b57a3f923f50c" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_SPI_DQ_IO_Msk<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(3UL<sp/>&lt;&lt;<sp/>CSK_SPI_DQ_IO_Pos)<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>bit[21:20]</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="70" refid="Driver__SPI_8h_1a98937b760cd0889abee7b0cadaddd4a9" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_SPI_DQ_IO_UNSET<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0UL<sp/>&lt;&lt;<sp/>CSK_SPI_DQ_IO_Pos)<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="71" refid="Driver__SPI_8h_1a0c118d51408bde2d9811a250d20910f0" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_SPI_DQ_IO_SINGLE<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(1UL<sp/>&lt;&lt;<sp/>CSK_SPI_DQ_IO_Pos)<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="72" refid="Driver__SPI_8h_1a175fc3b6cba133fe9e59a09926d39892" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_SPI_DQ_IO_DUAL<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(2UL<sp/>&lt;&lt;<sp/>CSK_SPI_DQ_IO_Pos)<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="73" refid="Driver__SPI_8h_1ac0cc49376ff875a55ce08937ed73c3e4" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_SPI_DQ_IO_QUAD<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(3UL<sp/>&lt;&lt;<sp/>CSK_SPI_DQ_IO_Pos)<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="74"><highlight class="normal"></highlight></codeline>
+<codeline lineno="75"><highlight class="normal"></highlight><highlight class="comment">/*-----<sp/>SPI<sp/>Control<sp/>Codes:<sp/>Exclusive<sp/>Controls<sp/>-----*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="76"><highlight class="normal"></highlight><highlight class="comment">/*-----<sp/>exclusive<sp/>operations,<sp/>CANNOT<sp/>coexist<sp/>with<sp/>other<sp/>Control<sp/>Codes<sp/>-----*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="77" refid="Driver__SPI_8h_1a5384b8cc0bc339f86d37a7586aa61795" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_SPI_EXCL_OP_Pos<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>28</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="78" refid="Driver__SPI_8h_1ae31a471e54f74deb7225079c4a3f0c3b" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_SPI_EXCL_OP_Msk<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0xFUL<sp/>&lt;&lt;<sp/>CSK_SPI_EXCL_OP_Pos)<sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>bit[31:28]</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="79" refid="Driver__SPI_8h_1aa61beb18d5d4670f2ae7a7d6977a4402" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_SPI_EXCL_OP_UNSET<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0UL<sp/>&lt;&lt;<sp/>CSK_SPI_EXCL_OP_Pos)<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="80" refid="Driver__SPI_8h_1a79a55f5212c5ce033b6ea32179f3fc0b" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_SPI_SET_BUS_SPEED<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(1UL<sp/>&lt;&lt;<sp/>CSK_SPI_EXCL_OP_Pos)<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="81" refid="Driver__SPI_8h_1ab9dcce2b1670a53498273271785e93fa" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_SPI_GET_BUS_SPEED<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(2UL<sp/>&lt;&lt;<sp/>CSK_SPI_EXCL_OP_Pos)<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="82" refid="Driver__SPI_8h_1aa186c40658205404e4f93f477a7608b9" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_SPI_ABORT_TRANSFER<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(3UL<sp/>&lt;&lt;<sp/>CSK_SPI_EXCL_OP_Pos)<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="83"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>1<sp/>=<sp/>remain<sp/>state;<sp/>0<sp/>=<sp/>clean<sp/>state</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="84" refid="Driver__SPI_8h_1a846caa1686a5c276c3127a560c684c4b" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_SPI_RESET_FIFO<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(4UL<sp/>&lt;&lt;<sp/>CSK_SPI_EXCL_OP_Pos)<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="85"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>arg=2:<sp/>TX<sp/>FIFO,<sp/>arg=3:<sp/>RX<sp/>&amp;<sp/>TX<sp/>FIFO</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="86" refid="Driver__SPI_8h_1ac4d20e95a002d4f276764ed83cf743ab" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_SPI_SET_ADV_ATTR<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(5UL<sp/>&lt;&lt;<sp/>CSK_SPI_EXCL_OP_Pos)<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="87"><highlight class="normal"></highlight></codeline>
+<codeline lineno="88"><highlight class="normal"></highlight><highlight class="comment">/*-----<sp/>SPI<sp/>Control<sp/>Codes:<sp/>Miscellaneous<sp/>Controls<sp/>-----*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="89"><highlight class="normal"></highlight></codeline>
+<codeline lineno="90"><highlight class="normal"></highlight></codeline>
+<codeline lineno="91"><highlight class="normal"></highlight><highlight class="comment">/******<sp/>SPI<sp/>specific<sp/>error<sp/>codes<sp/>*****/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="92" refid="Driver__SPI_8h_1ab4b77163689699781c8feaa0c6deb672" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_SPI_ERROR_MODE<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(CSK_DRIVER_ERROR_SPECIFIC<sp/>-<sp/>1)<sp/><sp/><sp/><sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="93" refid="Driver__SPI_8h_1afa8cdcfc624621a7954127358533834a" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_SPI_ERROR_FRAME_FORMAT<sp/><sp/><sp/><sp/><sp/><sp/>(CSK_DRIVER_ERROR_SPECIFIC<sp/>-<sp/>2)<sp/><sp/><sp/><sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="94" refid="Driver__SPI_8h_1aba99ef5af6d7725644de87708441f836" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_SPI_ERROR_DATA_BITS<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(CSK_DRIVER_ERROR_SPECIFIC<sp/>-<sp/>3)<sp/><sp/><sp/><sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="95" refid="Driver__SPI_8h_1aaf6797059131f9638e60c48bef1d33b7" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_SPI_ERROR_BIT_ORDER<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(CSK_DRIVER_ERROR_SPECIFIC<sp/>-<sp/>4)<sp/><sp/><sp/><sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="96" refid="Driver__SPI_8h_1aa9d2f86f916f5fe8446392332710da54" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_SPI_ERROR_DQ_IO<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(CSK_DRIVER_ERROR_SPECIFIC<sp/>-<sp/>5)<sp/><sp/><sp/><sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="97"><highlight class="normal"></highlight></codeline>
+<codeline lineno="98"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">enum</highlight><highlight class="normal"><sp/>_emIOMode<sp/>{</highlight></codeline>
+<codeline lineno="99" refid="Driver__SPI_8h_1ada3363af0d6475b5ed30098791da9fdf" refkind="member"><highlight class="normal"><sp/><sp/><sp/><ref refid="Driver__SPI_8h_1ada3363af0d6475b5ed30098791da9fdf" kindref="member">NO_IO</ref><sp/>=<sp/>0,</highlight></codeline>
+<codeline lineno="100" refid="Driver__SPI_8h_1a982c6d9c6de4cf0afc38b038699ad716" refkind="member"><highlight class="normal"><sp/><sp/><sp/><ref refid="Driver__SPI_8h_1a982c6d9c6de4cf0afc38b038699ad716" kindref="member">DMA_IO</ref><sp/>=<sp/>1,</highlight></codeline>
+<codeline lineno="101" refid="Driver__SPI_8h_1a145ba5476aa936d1551ef97cc63ca4ba" refkind="member"><highlight class="normal"><sp/><sp/><sp/><ref refid="Driver__SPI_8h_1a145ba5476aa936d1551ef97cc63ca4ba" kindref="member">PIO_IO</ref><sp/>=<sp/>2,</highlight></codeline>
+<codeline lineno="102"><highlight class="normal"><sp/><sp/><sp/><ref refid="Driver__SPI_8h_1ab6eb386052127e079c9edb0347849262" kindref="member">NUM_IO</ref><sp/>=<sp/>3<sp/></highlight><highlight class="comment">//<sp/>Total<sp/>Number<sp/>of<sp/>IO<sp/>Mode</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="103" refid="Driver__SPI_8h_1ad54d25be1ab57119469d67e48ac432ac" refkind="member"><highlight class="normal">}<sp/><ref refid="Driver__SPI_8h_1ad54d25be1ab57119469d67e48ac432ac" kindref="member">emIOMode</ref>;</highlight></codeline>
+<codeline lineno="104"><highlight class="normal"></highlight></codeline>
+<codeline lineno="108"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal">_CSK_SPI_STATUS_BIT</highlight></codeline>
+<codeline lineno="109"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="110"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/>busy<sp/>:1;<sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="111"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/>no_endint<sp/>:1;<sp/><sp/></highlight></codeline>
+<codeline lineno="112"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/>data_ovf<sp/>:1;<sp/><sp/></highlight></codeline>
+<codeline lineno="113"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/>data_unf<sp/>:1;<sp/><sp/></highlight></codeline>
+<codeline lineno="114"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/>tx_mode<sp/>:2;<sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="115"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/>rx_mode<sp/>:2;<sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="116"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/>rx_sync<sp/>:1;<sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="117"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//uint32_t<sp/>dma_merge<sp/>:1;<sp/>///&lt;<sp/>use<sp/>WORD<sp/>data_width<sp/>of<sp/>DMA<sp/>when<sp/>8bit<sp/>DATA<sp/>MERGE<sp/>if<sp/>set<sp/>to<sp/>1</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="118"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//TODO:<sp/>add<sp/>other<sp/>status<sp/>flags?</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="119" refid="Driver__SPI_8h_1ad58558dde5236a00e8865d35e99a636c" refkind="member"><highlight class="normal">}<sp/><ref refid="Driver__SPI_8h_1ad58558dde5236a00e8865d35e99a636c" kindref="member">CSK_SPI_STATUS_BIT</ref>;</highlight></codeline>
+<codeline lineno="120"><highlight class="normal"></highlight></codeline>
+<codeline lineno="121" refid="Driver__SPI_8h_1a971e2da60dd4ad3cc6e8026b277736bb" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SPI_STS_BUSY_MASK<sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x1<sp/>&lt;&lt;<sp/>0)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="122" refid="Driver__SPI_8h_1a670254e621e49ad7fe3fb0078878b8e9" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SPI_STS_NEND_MASK<sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x1<sp/>&lt;&lt;<sp/>1)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="123" refid="Driver__SPI_8h_1af910a868d7011807f9d98604aa2c10f4" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SPI_STS_OVF_MASK<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x1<sp/>&lt;&lt;<sp/>2)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="124" refid="Driver__SPI_8h_1af696a5839a76bc30335fe3de653bbf95" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SPI_STS_UNF_MASK<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x1<sp/>&lt;&lt;<sp/>3)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="125" refid="Driver__SPI_8h_1a140d4b4337e827a75319d14b566519db" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SPI_STS_RXSYNC_MASK<sp/><sp/><sp/><sp/><sp/>(0x1<sp/>&lt;&lt;<sp/>8)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="126"><highlight class="normal"></highlight></codeline>
+<codeline lineno="127" refid="Driver__SPI_8h_1a801ff021a24ff07f5ab159bab4c2601c" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SPI_STS_TX_MODE_OFFSET<sp/><sp/><sp/><sp/><sp/><sp/>(4)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="128" refid="Driver__SPI_8h_1a302f660b6b9bcdbd135ab3d5741a132a" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SPI_STS_RX_MODE_OFFSET<sp/><sp/><sp/><sp/><sp/><sp/>(6)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="129" refid="Driver__SPI_8h_1a8a85a0520c07840cb5cdcf13af7c80c5" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SPI_STS_TX_MODE(status)<sp/><sp/><sp/><sp/><sp/>(((status)<sp/>&gt;&gt;<sp/>SPI_STS_TX_MODE_OFFSET)<sp/>&amp;<sp/>0x3)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="130" refid="Driver__SPI_8h_1a8be15a0241ea4108162e09d819b81b2a" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SPI_STS_RX_MODE(status)<sp/><sp/><sp/><sp/><sp/>(((status)<sp/>&gt;&gt;<sp/>SPI_STS_RX_MODE_OFFSET)<sp/>&amp;<sp/>0x3)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="131"><highlight class="normal"></highlight></codeline>
+<codeline lineno="132"><highlight class="normal"></highlight><highlight class="comment">//<sp/>SPI<sp/>status</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="133" refid="unionCSK__SPI__STATUS" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">union<sp/></highlight><highlight class="normal">{</highlight></codeline>
+<codeline lineno="134" refid="unionCSK__SPI__STATUS_1a3da8a98e3be9178cd6d3c6accd96c84f" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/><ref refid="unionCSK__SPI__STATUS_1a3da8a98e3be9178cd6d3c6accd96c84f" kindref="member">all</ref>;</highlight></codeline>
+<codeline lineno="135" refid="unionCSK__SPI__STATUS_1a92115a560c0a45c12bfb8f12f20d872e" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__SPI_8h_1ad58558dde5236a00e8865d35e99a636c" kindref="member">CSK_SPI_STATUS_BIT</ref><sp/><ref refid="unionCSK__SPI__STATUS_1a92115a560c0a45c12bfb8f12f20d872e" kindref="member">bit</ref>;</highlight></codeline>
+<codeline lineno="136"><highlight class="normal">}<sp/><ref refid="unionCSK__SPI__STATUS" kindref="compound">CSK_SPI_STATUS</ref>;</highlight></codeline>
+<codeline lineno="137"><highlight class="normal"></highlight></codeline>
+<codeline lineno="138"><highlight class="normal"></highlight><highlight class="comment">//----------------------------------------</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="139"><highlight class="normal"></highlight><highlight class="comment">//<sp/>SPI<sp/>advanced<sp/>attributes</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="140" refid="Driver__SPI_8h_1ad534874f5ea6a707fbf6b58861f2c9b5" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SPI_ATTR_RX_NSYNCA<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(1<sp/>&lt;&lt;<sp/>0)<sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>don&apos;t<sp/>sync<sp/>cache<sp/>for<sp/>RX<sp/>DMA</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="141" refid="Driver__SPI_8h_1ada6795fd6538f441ebd97d17db886cc2" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SPI_ATTR_TX_NSYNCA<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(1<sp/>&lt;&lt;<sp/>1)<sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>don&apos;t<sp/>sync<sp/>cache<sp/>for<sp/>RX<sp/>DMA</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="142" refid="Driver__SPI_8h_1af79868dd9bd662d34e0ae7de8b85e1be" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SPI_ATTR_RX_DMACH_PRIO<sp/><sp/><sp/><sp/><sp/><sp/>(1<sp/>&lt;&lt;<sp/>2)<sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>RX<sp/>DMA<sp/>channel&apos;s<sp/>priority</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="143" refid="Driver__SPI_8h_1a2343e138947c24f9eb94b240be17c358" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SPI_ATTR_TX_DMACH_PRIO<sp/><sp/><sp/><sp/><sp/><sp/>(1<sp/>&lt;&lt;<sp/>3)<sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>TX<sp/>DMA<sp/>channel&apos;s<sp/>priority</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="144" refid="Driver__SPI_8h_1ab95c673715127b2d4eae24808ab6e6f3" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SPI_ATTR_RX_DMACH_RSVD<sp/><sp/><sp/><sp/><sp/><sp/>(1<sp/>&lt;&lt;<sp/>4)<sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>reserve<sp/>RX<sp/>DMA<sp/>channel</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="145" refid="Driver__SPI_8h_1abc925aaacb79b1f07ec44400304645d5" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SPI_ATTR_TX_DMACH_RSVD<sp/><sp/><sp/><sp/><sp/><sp/>(1<sp/>&lt;&lt;<sp/>5)<sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>reserve<sp/>TX<sp/>DMA<sp/>channel</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="146" refid="Driver__SPI_8h_1a598bd478af4226ca4bb252c69be5eb50" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SPI_ATTR_RX_DMA_BSIZE<sp/><sp/><sp/><sp/><sp/><sp/><sp/>(1<sp/>&lt;&lt;<sp/>6)<sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>RX<sp/>DMA<sp/>burst<sp/>size</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="147" refid="Driver__SPI_8h_1aea92b2c4dc651edee31cfe3cfe45593d" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SPI_ATTR_TX_DMA_BSIZE<sp/><sp/><sp/><sp/><sp/><sp/><sp/>(1<sp/>&lt;&lt;<sp/>7)<sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>TX<sp/>DMA<sp/>burst<sp/>size</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="148" refid="Driver__SPI_8h_1a6db6d652a66d5f83aa61876b291cea6d" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SPI_ATTR_RXDMA_WAIT_ODDS<sp/><sp/><sp/><sp/>(1<sp/>&lt;&lt;<sp/>8)<sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>wait<sp/>for<sp/>odd<sp/>data<sp/>when<sp/>RX<sp/>DMA<sp/>is<sp/>done</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="149"><highlight class="normal"></highlight></codeline>
+<codeline lineno="150" refid="structSPI__ADV__ATTR" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal">{</highlight></codeline>
+<codeline lineno="151" refid="structSPI__ADV__ATTR_1a5a5b29853f1e14a4a981ed99c50e3c88" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/><ref refid="structSPI__ADV__ATTR_1a5a5b29853f1e14a4a981ed99c50e3c88" kindref="member">flags</ref>;<sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>indicate<sp/>which<sp/>following<sp/>fields<sp/>are<sp/>specified</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="152"><highlight class="normal"></highlight></codeline>
+<codeline lineno="153" refid="structSPI__ADV__ATTR_1aa7dcb518f752a1757b80e8d617930819" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/><ref refid="structSPI__ADV__ATTR_1aa7dcb518f752a1757b80e8d617930819" kindref="member">rx_nsynca</ref><sp/><sp/><sp/><sp/><sp/><sp/>:1;<sp/></highlight><highlight class="comment">//<sp/>don&apos;t<sp/>sync<sp/>cache<sp/>for<sp/>RX<sp/>DMA</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="154" refid="structSPI__ADV__ATTR_1ac03015faa7ccd29d1130e094c63cb123" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/><ref refid="structSPI__ADV__ATTR_1ac03015faa7ccd29d1130e094c63cb123" kindref="member">tx_nsynca</ref><sp/><sp/><sp/><sp/><sp/><sp/>:1;<sp/></highlight><highlight class="comment">//<sp/>don&apos;t<sp/>sync<sp/>cache<sp/>for<sp/>TX<sp/>DMA</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="155" refid="structSPI__ADV__ATTR_1ad79423cbce1ccf0274149c1c99d65f55" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/><ref refid="structSPI__ADV__ATTR_1ad79423cbce1ccf0274149c1c99d65f55" kindref="member">rx_dmach_prio</ref><sp/><sp/>:3;<sp/></highlight><highlight class="comment">//<sp/>RX<sp/>DMA<sp/>channel&apos;s<sp/>priority</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="156" refid="structSPI__ADV__ATTR_1a2f2254d022083fcb251aa9f2a799140f" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/><ref refid="structSPI__ADV__ATTR_1a2f2254d022083fcb251aa9f2a799140f" kindref="member">tx_dmach_prio</ref><sp/><sp/>:3;<sp/></highlight><highlight class="comment">//<sp/>TX<sp/>DMA<sp/>channel&apos;s<sp/>priority</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="157" refid="structSPI__ADV__ATTR_1a0c818c11388b703324decafe4543d199" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/><ref refid="structSPI__ADV__ATTR_1a0c818c11388b703324decafe4543d199" kindref="member">rx_dmach_rsvd</ref><sp/><sp/>:4;<sp/></highlight><highlight class="comment">//<sp/>reserved<sp/>RX<sp/>DMA<sp/>channel<sp/>#</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="158" refid="structSPI__ADV__ATTR_1a92bf5aebae930a42db6c1417476739d3" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/><ref refid="structSPI__ADV__ATTR_1a92bf5aebae930a42db6c1417476739d3" kindref="member">tx_dmach_rsvd</ref><sp/><sp/>:4;<sp/></highlight><highlight class="comment">//<sp/>reserved<sp/>TX<sp/>DMA<sp/>channel<sp/>#</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="159" refid="structSPI__ADV__ATTR_1a034c763f6b57e657397598042b522bf4" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/><ref refid="structSPI__ADV__ATTR_1a034c763f6b57e657397598042b522bf4" kindref="member">rx_dma_bsize</ref><sp/><sp/><sp/>:4;<sp/></highlight><highlight class="comment">//<sp/>RX<sp/>DMA<sp/>burst<sp/>size,<sp/>options:<sp/>1,<sp/>4,<sp/>8,<sp/>16</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="160" refid="structSPI__ADV__ATTR_1a2e41073f65f57498d3bb4cbb94e27501" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/><ref refid="structSPI__ADV__ATTR_1a2e41073f65f57498d3bb4cbb94e27501" kindref="member">tx_dma_bsize</ref><sp/><sp/><sp/>:4;<sp/></highlight><highlight class="comment">//<sp/>TX<sp/>DMA<sp/>burst<sp/>size,<sp/>options:<sp/>1,<sp/>4,<sp/>8,<sp/>16</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="161"><highlight class="normal"></highlight></codeline>
+<codeline lineno="162" refid="structSPI__ADV__ATTR_1a706209994c9d9b8f6855783261c4606c" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/><ref refid="structSPI__ADV__ATTR_1a706209994c9d9b8f6855783261c4606c" kindref="member">rxdma_wait_odds</ref><sp/>:1;<sp/></highlight><highlight class="comment">//<sp/>wait<sp/>for<sp/>odd<sp/>data<sp/>when<sp/>RX<sp/>DMA<sp/>is<sp/>done</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="163" refid="structSPI__ADV__ATTR_1ab589c55b386a466267195aad2682ec0d" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/><ref refid="structSPI__ADV__ATTR_1ab589c55b386a466267195aad2682ec0d" kindref="member">reserved</ref><sp/><sp/><sp/><sp/><sp/><sp/><sp/>:7;</highlight></codeline>
+<codeline lineno="164"><highlight class="normal"></highlight></codeline>
+<codeline lineno="165"><highlight class="normal">}<sp/><ref refid="structSPI__ADV__ATTR" kindref="compound">SPI_ADV_ATTR</ref>;</highlight></codeline>
+<codeline lineno="166"><highlight class="normal"></highlight></codeline>
+<codeline lineno="167"><highlight class="normal"></highlight><highlight class="comment">//------------------------------------------------------------------------------------------</highlight></codeline>
+<codeline lineno="169" refid="Driver__SPI_8h_1a0bc153e7603be1554b0d6efbcc709a99" refkind="member"><highlight class="preprocessor">#define<sp/>CSK_SPI_EVENT_TRANSFER_COMPLETE<sp/>(1UL<sp/>&lt;&lt;<sp/>0)<sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="170" refid="Driver__SPI_8h_1ae06c048101701170095eb4a088ad0459" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_SPI_EVENT_DATA_LOST<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(1UL<sp/>&lt;&lt;<sp/>1)<sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="171" refid="Driver__SPI_8h_1a43d79fd0bd7a1945eabcdd3c909efc87" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_SPI_EVENT_SLV_CMD_R<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(1UL<sp/>&lt;&lt;<sp/>3)<sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="172" refid="Driver__SPI_8h_1a111350cd609de35983b0d498af9cbc21" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_SPI_EVENT_SLV_CMD_W<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(1UL<sp/>&lt;&lt;<sp/>4)<sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="173" refid="Driver__SPI_8h_1affcd192bd993889ec5602bda1ac7d8ec" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_SPI_EVENT_SLV_CMD_S<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(1UL<sp/>&lt;&lt;<sp/>5)<sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="174"><highlight class="normal"></highlight></codeline>
+<codeline lineno="175"><highlight class="normal"></highlight></codeline>
+<codeline lineno="183" refid="Driver__SPI_8h_1a6081d20c87a7bbbc2c1b511f89ab8649" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/>void</highlight></codeline>
+<codeline lineno="184"><highlight class="normal">(*<ref refid="Driver__SPI_8h_1a6081d20c87a7bbbc2c1b511f89ab8649" kindref="member">CSK_SPI_SignalEvent_t</ref>)(uint32_t<sp/>event,<sp/>uint32_t<sp/>usr_param);</highlight></codeline>
+<codeline lineno="185"><highlight class="normal"></highlight></codeline>
+<codeline lineno="186"><highlight class="normal"></highlight><highlight class="comment">//------------------------------------------------------------------------------------------</highlight></codeline>
+<codeline lineno="192"><highlight class="normal"><ref refid="Driver__Common_8h_1a5bb0cc88f57371dda97b753ecd447a99" kindref="member">CSK_DRIVER_VERSION</ref></highlight></codeline>
+<codeline lineno="193"><highlight class="normal"><ref refid="Driver__SPI_8h_1aa507503a72b7dced25132430a5159568" kindref="member">SPI_GetVersion</ref>();</highlight></codeline>
+<codeline lineno="194"><highlight class="normal"></highlight></codeline>
+<codeline lineno="203"><highlight class="normal">int32_t</highlight></codeline>
+<codeline lineno="204"><highlight class="normal"><ref refid="Driver__SPI_8h_1ac4b9d64a190a05757e8fdf1330aca22f" kindref="member">SPI_Initialize</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*<ref refid="spi__normal__xfer_8c_1a9c6730cd6a55b6ad0b5a0f6ea350e89e" kindref="member">spi_dev</ref>,<sp/><ref refid="Driver__SPI_8h_1a6081d20c87a7bbbc2c1b511f89ab8649" kindref="member">CSK_SPI_SignalEvent_t</ref><sp/>cb_event,<sp/>uint32_t<sp/>usr_param);</highlight></codeline>
+<codeline lineno="205"><highlight class="normal"></highlight></codeline>
+<codeline lineno="206"><highlight class="normal"></highlight><highlight class="comment">//spi_idx<sp/><sp/><sp/>SPI<sp/>device<sp/>index,<sp/>0,<sp/>1,...</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="207"><highlight class="normal"></highlight><highlight class="comment">//level<sp/><sp/><sp/><sp/><sp/>0<sp/>=<sp/>Low,<sp/>not<sp/>0<sp/>=<sp/>High</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="208"><highlight class="normal"></highlight><highlight class="comment">//typedef<sp/>void<sp/>(*SPI_CS_SET_FUNC)(uint8_t<sp/>spi_idx,<sp/>uint8_t<sp/>level);</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="209" refid="Driver__SPI_8h_1a657b8b77504d1f507f0b9c8b7e323f5d" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/>void<sp/>(*<ref refid="Driver__SPI_8h_1a657b8b77504d1f507f0b9c8b7e323f5d" kindref="member">SPI_CS_SET_FUNC</ref>)(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*<ref refid="spi__normal__xfer_8c_1a9c6730cd6a55b6ad0b5a0f6ea350e89e" kindref="member">spi_dev</ref>,<sp/>uint8_t<sp/>level);</highlight></codeline>
+<codeline lineno="210"><highlight class="normal">int32_t</highlight></codeline>
+<codeline lineno="211"><highlight class="normal"><ref refid="Driver__SPI_8h_1aee9790ed91b25f517be54f04d54dce0a" kindref="member">SPI_Initialize_NCS</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*<ref refid="spi__normal__xfer_8c_1a9c6730cd6a55b6ad0b5a0f6ea350e89e" kindref="member">spi_dev</ref>,<sp/><ref refid="Driver__SPI_8h_1a6081d20c87a7bbbc2c1b511f89ab8649" kindref="member">CSK_SPI_SignalEvent_t</ref><sp/>cb_event,<sp/>uint32_t<sp/>usr_param,<sp/><ref refid="Driver__SPI_8h_1a657b8b77504d1f507f0b9c8b7e323f5d" kindref="member">SPI_CS_SET_FUNC</ref><sp/>func_set_cs);</highlight></codeline>
+<codeline lineno="212"><highlight class="normal"></highlight></codeline>
+<codeline lineno="219"><highlight class="normal">int32_t</highlight></codeline>
+<codeline lineno="220"><highlight class="normal"><ref refid="Driver__SPI_8h_1afcc2746f3c980ce1b550f6d2da3d7041" kindref="member">SPI_Uninitialize</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*<ref refid="spi__normal__xfer_8c_1a9c6730cd6a55b6ad0b5a0f6ea350e89e" kindref="member">spi_dev</ref>);</highlight></codeline>
+<codeline lineno="221"><highlight class="normal"></highlight></codeline>
+<codeline lineno="229"><highlight class="normal">int32_t</highlight></codeline>
+<codeline lineno="230"><highlight class="normal"><ref refid="Driver__SPI_8h_1a5175f7f92621606584174055ee2e9b58" kindref="member">SPI_PowerControl</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*<ref refid="spi__normal__xfer_8c_1a9c6730cd6a55b6ad0b5a0f6ea350e89e" kindref="member">spi_dev</ref>,<sp/><ref refid="Driver__Common_8h_1acbec325fbdaf2e9c14bb4ddcef23d224" kindref="member">CSK_POWER_STATE</ref><sp/>state);</highlight></codeline>
+<codeline lineno="231"><highlight class="normal"></highlight></codeline>
+<codeline lineno="240"><highlight class="normal">int32_t</highlight></codeline>
+<codeline lineno="241"><highlight class="normal"><ref refid="Driver__SPI_8h_1a18dd983562a641c2f62c86f97248860e" kindref="member">SPI_Send</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*<ref refid="spi__normal__xfer_8c_1a9c6730cd6a55b6ad0b5a0f6ea350e89e" kindref="member">spi_dev</ref>,<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*data,<sp/>uint32_t<sp/>num);</highlight></codeline>
+<codeline lineno="242"><highlight class="normal"></highlight></codeline>
+<codeline lineno="243"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Experimental<sp/>API:<sp/>SPI_Send_NEnd</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="244"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Sending<sp/>data<sp/>continuously<sp/>without<sp/>triggering<sp/>ENDINT<sp/>interrupt<sp/>(when<sp/>CS<sp/>signal<sp/>is<sp/>raised<sp/>up)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="245"><highlight class="normal">int32_t</highlight></codeline>
+<codeline lineno="246"><highlight class="normal"><ref refid="Driver__SPI_8h_1a489467bf53f327d3589380a7f83eb8ff" kindref="member">SPI_Send_NEnd</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*<ref refid="spi__normal__xfer_8c_1a9c6730cd6a55b6ad0b5a0f6ea350e89e" kindref="member">spi_dev</ref>,<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*data,<sp/>uint32_t<sp/>num);</highlight></codeline>
+<codeline lineno="247"><highlight class="normal"></highlight></codeline>
+<codeline lineno="248"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Experimental<sp/>API:<sp/>SPI_Send_PIO_Lite</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="249"><highlight class="normal"></highlight><highlight class="comment">//<sp/>simplified,<sp/>stand-alone<sp/>PIO<sp/>Send<sp/>operation<sp/>(with<sp/>the<sp/>least<sp/>configuration)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="250"><highlight class="normal"></highlight><highlight class="comment">//NOTE:<sp/>8BIT_DATA_MERGE<sp/>is<sp/>NOT<sp/>supported.</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="251"><highlight class="normal">int32_t</highlight></codeline>
+<codeline lineno="252"><highlight class="normal"><ref refid="Driver__SPI_8h_1ae111b2288b6b6661e8afaa80a969587d" kindref="member">SPI_Send_PIO_Lite</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*<ref refid="spi__normal__xfer_8c_1a9c6730cd6a55b6ad0b5a0f6ea350e89e" kindref="member">spi_dev</ref>,<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*data,<sp/>uint32_t<sp/>num,<sp/>uint32_t<sp/>no_endint);</highlight></codeline>
+<codeline lineno="253"><highlight class="normal"></highlight></codeline>
+<codeline lineno="262"><highlight class="normal">int32_t</highlight></codeline>
+<codeline lineno="263"><highlight class="normal"><ref refid="Driver__SPI_8h_1aeb29f34c8aeff2ac47995a679170e1bc" kindref="member">SPI_Receive</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*<ref refid="spi__normal__xfer_8c_1a9c6730cd6a55b6ad0b5a0f6ea350e89e" kindref="member">spi_dev</ref>,<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*data,<sp/>uint32_t<sp/>num);</highlight></codeline>
+<codeline lineno="264"><highlight class="normal"></highlight></codeline>
+<codeline lineno="265"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Experimental<sp/>API:<sp/>SPI_Receive_NEnd</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="266"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Receiving<sp/>data<sp/>continuously<sp/>without<sp/>triggering<sp/>ENDINT<sp/>interrupt<sp/>(when<sp/>CS<sp/>signal<sp/>is<sp/>raised<sp/>up)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="267"><highlight class="normal">int32_t</highlight></codeline>
+<codeline lineno="268"><highlight class="normal"><ref refid="Driver__SPI_8h_1ae32ab9270469773b53b6c181cc59121b" kindref="member">SPI_Receive_NEnd</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*<ref refid="spi__normal__xfer_8c_1a9c6730cd6a55b6ad0b5a0f6ea350e89e" kindref="member">spi_dev</ref>,<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*data,<sp/>uint32_t<sp/>num);</highlight></codeline>
+<codeline lineno="269"><highlight class="normal"></highlight></codeline>
+<codeline lineno="270"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Experimental<sp/>API:<sp/>SPI_Receive_DMA_Lite</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="271"><highlight class="normal"></highlight><highlight class="comment">//<sp/>simplified,<sp/>stand-alone<sp/>DMA<sp/>Receive<sp/>operation<sp/>(with<sp/>the<sp/>least<sp/>configuration)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="272"><highlight class="normal"></highlight><highlight class="comment">//NOTE:<sp/>8BIT_DATA_MERGE<sp/>is<sp/>NOT<sp/>supported<sp/>and<sp/>DMA<sp/>channel<sp/>should<sp/>be<sp/>reserved<sp/>in<sp/>advance!</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="273"><highlight class="normal">int32_t</highlight></codeline>
+<codeline lineno="274"><highlight class="normal"><ref refid="Driver__SPI_8h_1a4eb0422a4c80ac3efc7f1f107ca11601" kindref="member">SPI_Receive_DMA_Lite</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*<ref refid="spi__normal__xfer_8c_1a9c6730cd6a55b6ad0b5a0f6ea350e89e" kindref="member">spi_dev</ref>,<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*data,<sp/>uint32_t<sp/>num,<sp/>uint32_t<sp/>no_endint);</highlight></codeline>
+<codeline lineno="275"><highlight class="normal"></highlight></codeline>
+<codeline lineno="276"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Experimental<sp/>API:<sp/>SPI_Receive_PIO_Lite</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="277"><highlight class="normal"></highlight><highlight class="comment">//<sp/>simplified,<sp/>stand-alone<sp/>PIO<sp/>Receive<sp/>operation<sp/>(with<sp/>the<sp/>least<sp/>configuration)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="278"><highlight class="normal"></highlight><highlight class="comment">//NOTE:<sp/>8BIT_DATA_MERGE<sp/>is<sp/>NOT<sp/>supported.<sp/>Actually<sp/>the<sp/>API<sp/>is<sp/>impractical,<sp/>only<sp/>for<sp/>integrity.</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="279"><highlight class="normal"></highlight><highlight class="comment">//int32_t</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="280"><highlight class="normal"></highlight><highlight class="comment">//SPI_Receive_PIO_Lite(void<sp/>*spi_dev,<sp/>void<sp/>*data,<sp/>uint32_t<sp/>num,<sp/>uint32_t<sp/>no_endint);</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="281"><highlight class="normal"></highlight></codeline>
+<codeline lineno="291"><highlight class="normal">int32_t</highlight></codeline>
+<codeline lineno="292"><highlight class="normal"><ref refid="Driver__SPI_8h_1ab22bf5084fcb6b8103a47455d339e75e" kindref="member">SPI_Transfer</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*<ref refid="spi__normal__xfer_8c_1a9c6730cd6a55b6ad0b5a0f6ea350e89e" kindref="member">spi_dev</ref>,<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*data_out,<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*data_in,<sp/>uint32_t<sp/>num);</highlight></codeline>
+<codeline lineno="293"><highlight class="normal"></highlight></codeline>
+<codeline lineno="294"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Experimental<sp/>API:<sp/>SPI_Transfer_NEnd</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="295"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Duplex-Transfering<sp/>data<sp/>continuously<sp/>without<sp/>triggering<sp/>ENDINT<sp/>interrupt<sp/>(when<sp/>CS<sp/>signal<sp/>is<sp/>raised<sp/>up)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="296"><highlight class="normal">int32_t</highlight></codeline>
+<codeline lineno="297"><highlight class="normal"><ref refid="Driver__SPI_8h_1aff0eee6647d93c84cb3bd9740df99210" kindref="member">SPI_Transfer_NEnd</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*<ref refid="spi__normal__xfer_8c_1a9c6730cd6a55b6ad0b5a0f6ea350e89e" kindref="member">spi_dev</ref>,<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*data_out,<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*data_in,<sp/>uint32_t<sp/>num);</highlight></codeline>
+<codeline lineno="298"><highlight class="normal"></highlight></codeline>
+<codeline lineno="299"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Experimental<sp/>API:<sp/>SPI_Transfer_PIO_Lite</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="300"><highlight class="normal"></highlight><highlight class="comment">//<sp/>simplified,<sp/>stand-alone<sp/>PIO<sp/>Duplex-Transfer<sp/>operation<sp/>(with<sp/>the<sp/>least<sp/>configuration)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="301"><highlight class="normal"></highlight><highlight class="comment">//NOTE:<sp/>8BIT_DATA_MERGE<sp/>is<sp/>NOT<sp/>supported.</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="302"><highlight class="normal">int32_t</highlight></codeline>
+<codeline lineno="303"><highlight class="normal"><ref refid="Driver__SPI_8h_1ab4063aa9955d520bfb6707140d84376b" kindref="member">SPI_Transfer_PIO_Lite</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*<ref refid="spi__normal__xfer_8c_1a9c6730cd6a55b6ad0b5a0f6ea350e89e" kindref="member">spi_dev</ref>,<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*data_out,<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*data_in,<sp/>uint32_t<sp/>num,<sp/>uint32_t<sp/>no_endint);</highlight></codeline>
+<codeline lineno="304"><highlight class="normal"></highlight></codeline>
+<codeline lineno="305"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Experimental<sp/>API:<sp/>SPI_Wait_Done</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="306"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Wait<sp/>for<sp/>SPI<sp/>operation<sp/>(Send/Receive/Transfer)<sp/>done...</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="307"><highlight class="normal"></highlight><highlight class="comment">//<sp/>NOTE:<sp/>This<sp/>API<sp/>function<sp/>can<sp/>be<sp/>called<sp/>in<sp/>TASK<sp/>context<sp/>ONLY!!</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="308"><highlight class="normal"></highlight><highlight class="comment">//<sp/><sp/><sp/><sp/><sp/><sp/>And<sp/>it<sp/>may<sp/>cause<sp/>dead<sp/>lock<sp/>when<sp/>called<sp/>in<sp/>ISR<sp/>context...</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="309"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="Driver__SPI_8h_1a29099f8fcc5125386299f0f69072ac88" kindref="member">SPI_Wait_Done</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*<ref refid="spi__normal__xfer_8c_1a9c6730cd6a55b6ad0b5a0f6ea350e89e" kindref="member">spi_dev</ref>);</highlight></codeline>
+<codeline lineno="310"><highlight class="normal"></highlight></codeline>
+<codeline lineno="311"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Experimental<sp/>API:<sp/>SPI_Drain_RX_FIFO</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="312"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Drain<sp/>out<sp/>all<sp/>the<sp/>data<sp/>in<sp/>the<sp/>RX<sp/>FIFO</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="313"><highlight class="normal"></highlight><highlight class="comment">//<sp/>buf<sp/><sp/>The<sp/>buffer<sp/>to<sp/>hold<sp/>data<sp/>read<sp/>out<sp/>from<sp/>RX<sp/>FIFO</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="314"><highlight class="normal"></highlight><highlight class="comment">//<sp/>len<sp/><sp/>The<sp/>size<sp/>of<sp/>buffer<sp/>in<sp/>byte</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="315"><highlight class="normal"></highlight><highlight class="comment">//<sp/>return<sp/>the<sp/>length<sp/>(in<sp/>bytes)<sp/>of<sp/>actually<sp/>read<sp/>data.</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="316"><highlight class="normal">uint32_t<sp/><ref refid="Driver__SPI_8h_1afa22c2867d433f180eb65e48c0dbb28e" kindref="member">SPI_Drain_RX_FIFO</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*<ref refid="spi__normal__xfer_8c_1a9c6730cd6a55b6ad0b5a0f6ea350e89e" kindref="member">spi_dev</ref>,<sp/>uint8_t<sp/>*<ref refid="client_2disk__mem_8h_1ace6e76a08169ab4b51b724b55de6847d" kindref="member">buf</ref>,<sp/>uint32_t<sp/><ref refid="client_2disk__mem_8h_1ab2c6b258f02add8fdf4cfc7c371dd772" kindref="member">size</ref>);</highlight></codeline>
+<codeline lineno="317"><highlight class="normal"></highlight></codeline>
+<codeline lineno="324"><highlight class="normal">uint32_t</highlight></codeline>
+<codeline lineno="325"><highlight class="normal"><ref refid="Driver__SPI_8h_1a42d6e1d26dc7872e025fa44786584f9c" kindref="member">SPI_GetDataCount</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*<ref refid="spi__normal__xfer_8c_1a9c6730cd6a55b6ad0b5a0f6ea350e89e" kindref="member">spi_dev</ref>);</highlight></codeline>
+<codeline lineno="326"><highlight class="normal"></highlight></codeline>
+<codeline lineno="335"><highlight class="normal">int32_t</highlight></codeline>
+<codeline lineno="336"><highlight class="normal"><ref refid="Driver__SPI_8h_1a0cdd85df8c1f3b97767d049e641cf8d5" kindref="member">SPI_Control</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*<ref refid="spi__normal__xfer_8c_1a9c6730cd6a55b6ad0b5a0f6ea350e89e" kindref="member">spi_dev</ref>,<sp/>uint32_t<sp/>control,<sp/>uint32_t<sp/>arg);</highlight></codeline>
+<codeline lineno="337"><highlight class="normal"></highlight></codeline>
+<codeline lineno="345"><highlight class="normal">int32_t</highlight></codeline>
+<codeline lineno="346"><highlight class="normal"><ref refid="Driver__SPI_8h_1ad0478fb37ef498bd17d74650e1160059" kindref="member">SPI_GetStatus</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*<ref refid="spi__normal__xfer_8c_1a9c6730cd6a55b6ad0b5a0f6ea350e89e" kindref="member">spi_dev</ref>,<sp/><ref refid="unionCSK__SPI__STATUS" kindref="compound">CSK_SPI_STATUS</ref><sp/>*status);</highlight></codeline>
+<codeline lineno="347"><highlight class="normal"></highlight></codeline>
+<codeline lineno="348"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Enable<sp/>(enable<sp/>=<sp/>1)<sp/>or<sp/>disable<sp/>(enable<sp/>=<sp/>0)<sp/>pulling<sp/>up/down<sp/>CS<sp/>signal<sp/>from<sp/>SPI<sp/>internal</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="349"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="Driver__SPI_8h_1af5aa0ecbc8c7ea23b04ed312e762118a" kindref="member">SPI_Enable_Pull_CS</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*<ref refid="spi__normal__xfer_8c_1a9c6730cd6a55b6ad0b5a0f6ea350e89e" kindref="member">spi_dev</ref>,<sp/>uint8_t<sp/>enable);</highlight></codeline>
+<codeline lineno="350"><highlight class="normal"></highlight></codeline>
+<codeline lineno="351"><highlight class="normal"></highlight><highlight class="comment">//<sp/>pull<sp/>up<sp/>(level<sp/>=<sp/>1)<sp/>or<sp/>down<sp/>(level<sp/>=<sp/>0)<sp/>CS<sp/>signal<sp/>from<sp/>SPI<sp/>internal</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="352"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="Driver__SPI_8h_1a298907bbd156bf109a0c5e5f1f4f9523" kindref="member">SPI_Pull_CS</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*<ref refid="spi__normal__xfer_8c_1a9c6730cd6a55b6ad0b5a0f6ea350e89e" kindref="member">spi_dev</ref>,<sp/>uint8_t<sp/>level);</highlight></codeline>
+<codeline lineno="353"><highlight class="normal"></highlight></codeline>
+<codeline lineno="354"><highlight class="normal"></highlight><highlight class="comment">//------------------------------------------------------------------------------------------</highlight></codeline>
+<codeline lineno="360"><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/><ref refid="Driver__SPI_8h_1aa3f210513b0ea616200eaa49c6b2d15e" kindref="member">SPI0</ref>();</highlight></codeline>
+<codeline lineno="361"><highlight class="normal"></highlight></codeline>
+<codeline lineno="367"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/><ref refid="Driver__SPI_8h_1a3f8d18d6b881ea3b81a0287d13a57d1d" kindref="member">SPI1</ref>();</highlight></codeline>
+<codeline lineno="368"><highlight class="normal"></highlight></codeline>
+<codeline lineno="374"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/><ref refid="Driver__SPI_8h_1ac2393b1bb0145cb6135804d8918cd644" kindref="member">SPI2</ref>();</highlight></codeline>
+<codeline lineno="375"><highlight class="normal"></highlight></codeline>
+<codeline lineno="381"><highlight class="normal">uint8_t<sp/><ref refid="Driver__SPI_8h_1af6cecc466ea7a7d7a2a31dd6115fdbdc" kindref="member">SPI_Index</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*<ref refid="spi__normal__xfer_8c_1a9c6730cd6a55b6ad0b5a0f6ea350e89e" kindref="member">spi_dev</ref>);</highlight></codeline>
+<codeline lineno="382"><highlight class="normal"></highlight></codeline>
+<codeline lineno="383"><highlight class="normal"></highlight><highlight class="comment">//</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="384"><highlight class="normal"></highlight><highlight class="comment">//NOTES:</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="385"><highlight class="normal"></highlight><highlight class="comment">//<sp/>for<sp/>SPI<sp/>TX/RX<sp/>IO<sp/>on<sp/>platform<sp/>CP,</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="386"><highlight class="normal"></highlight><highlight class="comment">//<sp/>only<sp/>PIO<sp/>is<sp/>supported<sp/>on<sp/>SPI0,<sp/>and<sp/>both<sp/>DMA<sp/>and<sp/>PIO<sp/>are<sp/>supported<sp/>on<sp/>SPI1!</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="387"><highlight class="normal"></highlight><highlight class="comment">//</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="388"><highlight class="normal"></highlight></codeline>
+<codeline lineno="389"><highlight class="normal"></highlight><highlight class="preprocessor">#endif<sp/></highlight><highlight class="comment">/*<sp/>__DRIVER_SPI_H<sp/>*/</highlight><highlight class="preprocessor"></highlight></codeline>
+    </programlisting>
+    <location file="arcs-base/hal/chip/arcs/include/Driver_SPI.h"/>
+  </compounddef>
+</doxygen>

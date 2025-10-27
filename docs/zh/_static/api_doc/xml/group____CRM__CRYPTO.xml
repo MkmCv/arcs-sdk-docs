@@ -1,0 +1,66 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="group____CRM__CRYPTO" kind="group">
+    <compoundname>_CRM_CRYPTO</compoundname>
+    <title>CRYPTO_CLK_FUNC</title>
+    <sectiondef kind="func">
+      <memberdef kind="function" id="group____CRM__CRYPTO_1gaecb227763855ba1aeb47c35b6bbdeeca" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>uint32_t</type>
+        <definition>static uint32_t HAL_CRM_CryptoClkIsEnabled</definition>
+        <argsstring>()</argsstring>
+        <name>HAL_CRM_CryptoClkIsEnabled</name>
+        <briefdescription>
+<para>Checks if the CRYPTO clock is enabled. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>This inline static function determines whether the clock for the CRYPTO module is currently enabled. It typically checks a specific bit in a control register and returns the status. This function can be used to verify the clock state of CRYPTO before performing operations that require the clock to be active.</para>
+<para><simplesect kind="return"><para>uint32_t Returns 1 if the CRYPTO clock is enabled, and 0 if it is disabled.</para>
+</simplesect>
+<simplesect kind="note"><para>Since this is an inline function, it is expanded at the point of each call, which can lead to increased code size if used frequently. However, inlining often results in faster execution, as the overhead of a function call is eliminated.</para>
+</simplesect>
+<simplesect kind="warning"><para>This function should be used with the understanding that the state of the clock could change immediately after the function call, especially in multi-threaded or interrupt-driven environments. Additional synchronization mechanisms may be needed in such cases. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/ClockManager.h" line="3528" column="24" bodyfile="arcs-base/hal/chip/arcs/include/ClockManager.h" bodystart="3528" bodyend="3530"/>
+      </memberdef>
+      <memberdef kind="function" id="group____CRM__CRYPTO_1ga129e5f2d7e836a7468c4a08d56171202" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>uint32_t</type>
+        <definition>uint32_t CRM_GetCryptoFreq</definition>
+        <argsstring>()</argsstring>
+        <name>CRM_GetCryptoFreq</name>
+        <briefdescription>
+<para>Retrieves the current operating frequency of CRYPTO. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>This function returns the frequency (in Hz) at which the CRYPTO is currently operating. The frequency is calculated based on the current configuration of the system&apos;s clock sources and the CRYPTO clock divider settings.</para>
+<para><simplesect kind="return"><para>uint32_t The operating frequency of CRYPTO in Hertz. If the frequency cannot be determined, or if CRYPTO is not properly configured, the function may return 0.</para>
+</simplesect>
+<simplesect kind="note"><para>The returned frequency value is dependent on the current state of the system&apos;s clock configuration and the CRYPTO divider settings. Changes in these parameters can affect the CRYPTO frequency.</para>
+</simplesect>
+<simplesect kind="warning"><para>Ensure that CRYPTO and its clock sources are properly configured before calling this function. Calling this function without proper initialization may lead to undefined behavior or incorrect frequency values.</para>
+</simplesect>
+Retrieves the current operating frequency of CRYPTO.</para>
+<para>This function returns the frequency (in Hz) at which Crypto is currently operating. The frequency is determined by the current configuration of the system&apos;s clock sources and the Crypto clock divider settings. This value is important for setting up Crypto communication parameters.</para>
+<para><simplesect kind="return"><para>uint32_t The operating frequency of Crypto in Hertz. If the frequency cannot be determined or if Crypto is not properly configured, the function may return 0.</para>
+</simplesect>
+<simplesect kind="note"><para>The returned frequency value is dependent on the current state of the system&apos;s clock configuration. Changes to the clock setup may affect the Crypto frequency.</para>
+</simplesect>
+<simplesect kind="warning"><para>This function can call anywhere which get the Crypto clock frequency. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/ClockManager.h" line="3549" column="10" bodyfile="arcs-base/hal/chip/arcs/driver/cmu/ClockManager.c" bodystart="1896" bodyend="1905" declfile="arcs-base/hal/chip/arcs/include/ClockManager.h" declline="3549" declcolumn="10"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>CRYPTO clock control function which can enable, disable or get status from corresponding device, set ip clock source, set ip clock divider, or get ip clock configuration, help you calculate the ip divider parameter when having ip reference clock and desire clock. </para>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+  </compounddef>
+</doxygen>

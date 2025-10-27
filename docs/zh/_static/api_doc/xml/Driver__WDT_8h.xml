@@ -1,0 +1,675 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="Driver__WDT_8h" kind="file" language="C++">
+    <compoundname>Driver_WDT.h</compoundname>
+    <includes refid="Driver__Common_8h" local="yes">Driver_Common.h</includes>
+    <includedby refid="wdt_8c" local="yes">arcs-base/hal/chip/arcs/driver/wdt/wdt.c</includedby>
+    <incdepgraph>
+      <node id="2">
+        <label>Driver_Common.h</label>
+        <link refid="Driver__Common_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+      </node>
+      <node id="1">
+        <label>arcs-base/hal/chip/arcs/include/Driver_WDT.h</label>
+        <link refid="Driver__WDT_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+      <node id="5">
+        <label>stdbool.h</label>
+      </node>
+      <node id="3">
+        <label>stddef.h</label>
+      </node>
+      <node id="4">
+        <label>stdint.h</label>
+      </node>
+    </incdepgraph>
+    <invincdepgraph>
+      <node id="2">
+        <label>arcs-base/hal/chip/arcs/driver/wdt/wdt.c</label>
+        <link refid="wdt_8c"/>
+      </node>
+      <node id="1">
+        <label>arcs-base/hal/chip/arcs/include/Driver_WDT.h</label>
+        <link refid="Driver__WDT_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+    </invincdepgraph>
+    <sectiondef kind="typedef">
+      <memberdef kind="typedef" id="Driver__WDT_8h_1aa0c4a2d8881f57be8ce8b2654f12d1bd" prot="public" static="no">
+        <type>enum _hal_driver_wdt_clk_src</type>
+        <definition>typedef enum _hal_driver_wdt_clk_src hal_driver_wdt_clk_src</definition>
+        <argsstring></argsstring>
+        <name>hal_driver_wdt_clk_src</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_WDT.h" line="44" column="24"/>
+      </memberdef>
+      <memberdef kind="typedef" id="Driver__WDT_8h_1a3ef7a7df94e0568bdeed403c3fc53d19" prot="public" static="no">
+        <type>enum _hal_driver_wdt_rst_time</type>
+        <definition>typedef enum _hal_driver_wdt_rst_time hal_driver_wdt_rst_time</definition>
+        <argsstring></argsstring>
+        <name>hal_driver_wdt_rst_time</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_WDT.h" line="56" column="25"/>
+      </memberdef>
+      <memberdef kind="typedef" id="Driver__WDT_8h_1a5b67912eb1662e2a105b4b9aebb4bc82" prot="public" static="no">
+        <type>enum _hal_driver_wdt_int_time</type>
+        <definition>typedef enum _hal_driver_wdt_int_time hal_driver_wdt_int_time</definition>
+        <argsstring></argsstring>
+        <name>hal_driver_wdt_int_time</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_WDT.h" line="76" column="25"/>
+      </memberdef>
+      <memberdef kind="typedef" id="Driver__WDT_8h_1a6bbc74cbc7da2ea7add1ca373ce08724" prot="public" static="no">
+        <type>struct _hal_driver_wdt_cfg_t</type>
+        <definition>typedef struct _hal_driver_wdt_cfg_t hal_driver_wdt_cfg_t</definition>
+        <argsstring></argsstring>
+        <name>hal_driver_wdt_cfg_t</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_WDT.h" line="83" column="22"/>
+      </memberdef>
+      <memberdef kind="typedef" id="Driver__WDT_8h_1a260a5821caeec28d1967692773e12aa2" prot="public" static="no">
+        <type>void(*</type>
+        <definition>typedef void(* HAL_WDT_SignalEvent_t) (void *workspace)</definition>
+        <argsstring>)(void *workspace)</argsstring>
+        <name>HAL_WDT_SignalEvent_t</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_WDT.h" line="85" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_WDT.h" bodystart="85" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="func">
+      <memberdef kind="function" id="Driver__WDT_8h_1a04421e9df2527d6db934493352a7cdc4" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t WDT_Initialize</definition>
+        <argsstring>(void *res, HAL_WDT_SignalEvent_t callback, void *workspace)</argsstring>
+        <name>WDT_Initialize</name>
+        <param>
+          <type>void *</type>
+          <declname>res</declname>
+        </param>
+        <param>
+          <type><ref refid="Driver__WDT_8h_1a260a5821caeec28d1967692773e12aa2" kindref="member">HAL_WDT_SignalEvent_t</ref></type>
+          <declname>callback</declname>
+        </param>
+        <param>
+          <type>void *</type>
+          <declname>workspace</declname>
+        </param>
+        <briefdescription>
+<para>Initializes the Watchdog Timer (WDT). </para>
+        </briefdescription>
+        <detaileddescription>
+<para>This function prepares the Watchdog Timer (WDT) for operation by setting it to a known state and optionally registering a callback function that will be called upon specific WDT events. It typically involves setting the WDT to its default configuration and ensuring that all related resources are properly allocated and configured.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>res</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>A pointer to the resources needed by the WDT, such as base addresses or hardware descriptors. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>callback</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>A function pointer to the callback function that will handle WDT events. This parameter can be NULL if no callback is to be used. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>workspace</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>A pointer to a memory region that will be used for WDT operations. This could be used to store runtime data, state information, or any other data required by the WDT or the callback function.</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>int32_t Returns 0 on success, or a non-zero error code on failure. The error code indicates the nature of the failure in the initialization process.</para>
+</simplesect>
+This function prepares the Watchdog Timer (WDT) for operation, setting it to a known state. It typically involves setting the WDT to its default configuration.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>res</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>A pointer to the resources needed by the WDT, such as base addresses or hardware descriptors.</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>int32_t Returns 0 on success, or a non-zero error code on failure. The error code indicates the nature of the failure in the initialization process. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_WDT.h" line="105" column="9" bodyfile="arcs-base/hal/chip/arcs/driver/wdt/wdt.c" bodystart="68" bodyend="86" declfile="arcs-base/hal/chip/arcs/include/Driver_WDT.h" declline="105" declcolumn="9"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__WDT_8h_1aabaee2d5e547d61aca77e5137e02f726" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t WDT_Uninitialize</definition>
+        <argsstring>(void *res)</argsstring>
+        <name>WDT_Uninitialize</name>
+        <param>
+          <type>void *</type>
+          <declname>res</declname>
+        </param>
+        <briefdescription>
+<para>Uninitializes the Watchdog Timer (WDT). </para>
+        </briefdescription>
+        <detaileddescription>
+<para>This function disables the WDT and releases the associated resources. It should be called when the WDT is no longer needed, to ensure proper cleanup of resources.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>res</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>A pointer to the resources used by the WDT.</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>int32_t Returns 0 on success, or a non-zero error code on failure. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_WDT.h" line="118" column="9" bodyfile="arcs-base/hal/chip/arcs/driver/wdt/wdt.c" bodystart="99" bodyend="113" declfile="arcs-base/hal/chip/arcs/include/Driver_WDT.h" declline="118" declcolumn="9"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__WDT_8h_1a42976bb2314e9d5df301bee10101e91c" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t WDT_PowerControl</definition>
+        <argsstring>(void *res, CSK_POWER_STATE state)</argsstring>
+        <name>WDT_PowerControl</name>
+        <param>
+          <type>void *</type>
+          <declname>res</declname>
+        </param>
+        <param>
+          <type><ref refid="Driver__Common_8h_1acbec325fbdaf2e9c14bb4ddcef23d224" kindref="member">CSK_POWER_STATE</ref></type>
+          <declname>state</declname>
+        </param>
+        <briefdescription>
+<para>Controls power state of the Watchdog Timer (WDT). </para>
+        </briefdescription>
+        <detaileddescription>
+<para>This function manages the power modes of the WDT, enabling or disabling it based on the specified power state.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>res</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>A pointer to the WDT resources. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>state</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The desired power state to be set for the WDT, as defined by CSK_POWER_STATE.</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>int32_t Returns 0 on success, or a non-zero error code on failure. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_WDT.h" line="130" column="9" bodyfile="arcs-base/hal/chip/arcs/driver/wdt/wdt.c" bodystart="126" bodyend="172" declfile="arcs-base/hal/chip/arcs/include/Driver_WDT.h" declline="130" declcolumn="9"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__WDT_8h_1a094e69217db02c7c8fb0662420bf44cf" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t WDT_Control</definition>
+        <argsstring>(void *res, hal_driver_wdt_cfg_t *cfg)</argsstring>
+        <name>WDT_Control</name>
+        <param>
+          <type>void *</type>
+          <declname>res</declname>
+        </param>
+        <param>
+          <type><ref refid="Driver__WDT_8h_1a6bbc74cbc7da2ea7add1ca373ce08724" kindref="member">hal_driver_wdt_cfg_t</ref> *</type>
+          <declname>cfg</declname>
+        </param>
+        <briefdescription>
+<para>Configures the Watchdog Timer (WDT) with specified settings. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>This function sets the operational parameters of the WDT, including the clock source, reset time, and interrupt time based on the provided configuration struct.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>res</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>A pointer to the WDT resources. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>cfg</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Configuration struct containing the new settings for the WDT.</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>int32_t Returns 0 on success, or a non-zero error code on failure. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_WDT.h" line="143" column="9" bodyfile="arcs-base/hal/chip/arcs/driver/wdt/wdt.c" bodystart="186" bodyend="221" declfile="arcs-base/hal/chip/arcs/include/Driver_WDT.h" declline="143" declcolumn="9"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__WDT_8h_1a54ee91872d7d6a044208b7afcf0618ec" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t WDT_ClkSrc_Update</definition>
+        <argsstring>(void *rst, hal_driver_wdt_clk_src clk_src)</argsstring>
+        <name>WDT_ClkSrc_Update</name>
+        <param>
+          <type>void *</type>
+          <declname>rst</declname>
+          <defname>res</defname>
+        </param>
+        <param>
+          <type><ref refid="Driver__WDT_8h_1aa0c4a2d8881f57be8ce8b2654f12d1bd" kindref="member">hal_driver_wdt_clk_src</ref></type>
+          <declname>clk_src</declname>
+        </param>
+        <briefdescription>
+<para>Updates the clock source for the Watchdog Timer (WDT). </para>
+        </briefdescription>
+        <detaileddescription>
+<para>This function changes the clock source of the WDT to either an external source or an APB clock as specified.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>rst</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>A pointer to the WDT resources. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>clk_src</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The new clock source as defined by hal_driver_wdt_clk_src.</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>int32_t Returns 0 on success, or a non-zero error code on failure.</para>
+</simplesect>
+This function changes the clock source of the WDT to either an external source or an APB clock as specified.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>res</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>A pointer to the WDT resources. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>clk_src</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The new clock source as defined by hal_driver_wdt_clk_src.</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>int32_t Returns 0 on success, or a non-zero error code on failure. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_WDT.h" line="155" column="9" bodyfile="arcs-base/hal/chip/arcs/driver/wdt/wdt.c" bodystart="233" bodyend="255" declfile="arcs-base/hal/chip/arcs/include/Driver_WDT.h" declline="155" declcolumn="9"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__WDT_8h_1aff438035d982fe689f301bf22fcc0e84" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t WDT_IntTime_Update</definition>
+        <argsstring>(void *res, hal_driver_wdt_int_time int_time)</argsstring>
+        <name>WDT_IntTime_Update</name>
+        <param>
+          <type>void *</type>
+          <declname>res</declname>
+        </param>
+        <param>
+          <type><ref refid="Driver__WDT_8h_1a5b67912eb1662e2a105b4b9aebb4bc82" kindref="member">hal_driver_wdt_int_time</ref></type>
+          <declname>int_time</declname>
+        </param>
+        <briefdescription>
+<para>Updates the interrupt time for the Watchdog Timer (WDT). </para>
+        </briefdescription>
+        <detaileddescription>
+<para>This function sets the interrupt generation time of the WDT, adjusting how long the WDT waits before generating an interrupt, based on the specified setting.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>res</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>A pointer to the WDT resources. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>int_time</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The new interrupt time as defined by hal_driver_wdt_int_time.</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>int32_t Returns 0 on success, or a non-zero error code on failure. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_WDT.h" line="168" column="9" bodyfile="arcs-base/hal/chip/arcs/driver/wdt/wdt.c" bodystart="268" bodyend="292" declfile="arcs-base/hal/chip/arcs/include/Driver_WDT.h" declline="168" declcolumn="9"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__WDT_8h_1a2b8b85f8ce3295579256e81ef3b4405e" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t WDT_RstTime_Update</definition>
+        <argsstring>(void *res, hal_driver_wdt_rst_time rst_time)</argsstring>
+        <name>WDT_RstTime_Update</name>
+        <param>
+          <type>void *</type>
+          <declname>res</declname>
+        </param>
+        <param>
+          <type><ref refid="Driver__WDT_8h_1a3ef7a7df94e0568bdeed403c3fc53d19" kindref="member">hal_driver_wdt_rst_time</ref></type>
+          <declname>rst_time</declname>
+        </param>
+        <briefdescription>
+<para>Updates the reset time for the Watchdog Timer (WDT). </para>
+        </briefdescription>
+        <detaileddescription>
+<para>This function adjusts the reset time of the WDT, determining the delay before the system is reset after a timeout.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>res</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>A pointer to the WDT resources. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>rst_time</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The new reset time as defined by hal_driver_wdt_rst_time.</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>int32_t Returns 0 on success, or a non-zero error code on failure. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_WDT.h" line="181" column="9" bodyfile="arcs-base/hal/chip/arcs/driver/wdt/wdt.c" bodystart="305" bodyend="329" declfile="arcs-base/hal/chip/arcs/include/Driver_WDT.h" declline="181" declcolumn="9"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__WDT_8h_1a6d9831d8fca6d2db15fda9edfe4f890b" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t WDT_Enable</definition>
+        <argsstring>(void *res)</argsstring>
+        <name>WDT_Enable</name>
+        <param>
+          <type>void *</type>
+          <declname>res</declname>
+        </param>
+        <briefdescription>
+<para>Enables the Watchdog Timer (WDT). </para>
+        </briefdescription>
+        <detaileddescription>
+<para>This function activates the WDT to start monitoring the system. The WDT begins counting down based on its configured parameters and will reset the system unless periodically refreshed.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>res</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>A pointer to the WDT resources.</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>int32_t Returns 0 on success, or a non-zero error code on failure. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_WDT.h" line="193" column="9" bodyfile="arcs-base/hal/chip/arcs/driver/wdt/wdt.c" bodystart="342" bodyend="373" declfile="arcs-base/hal/chip/arcs/include/Driver_WDT.h" declline="193" declcolumn="9"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__WDT_8h_1a6475d64af787dd53cc789d37d9c9c5c6" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t WDT_Refresh</definition>
+        <argsstring>(void *res)</argsstring>
+        <name>WDT_Refresh</name>
+        <param>
+          <type>void *</type>
+          <declname>res</declname>
+        </param>
+        <briefdescription>
+<para>Refreshes the Watchdog Timer (WDT). </para>
+        </briefdescription>
+        <detaileddescription>
+<para>This function resets the countdown of the WDT to prevent the system from resetting. It must be called periodically before the countdown expires to keep the system running.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>res</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>A pointer to the WDT resources.</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>int32_t Returns 0 on success, or a non-zero error code on failure. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_WDT.h" line="205" column="9" bodyfile="arcs-base/hal/chip/arcs/driver/wdt/wdt.c" bodystart="386" bodyend="397" declfile="arcs-base/hal/chip/arcs/include/Driver_WDT.h" declline="205" declcolumn="9"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__WDT_8h_1a6a499936487027be24f169c94a36f32d" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t WDT_Disable</definition>
+        <argsstring>(void *res)</argsstring>
+        <name>WDT_Disable</name>
+        <param>
+          <type>void *</type>
+          <declname>res</declname>
+        </param>
+        <briefdescription>
+<para>Disables the Watchdog Timer (WDT). </para>
+        </briefdescription>
+        <detaileddescription>
+<para>This function stops the WDT from counting down, effectively preventing it from resetting the system. It is typically used during system shutdown or when the WDT is no longer required.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>res</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>A pointer to the WDT resources.</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>int32_t Returns 0 on success, or a non-zero error code on failure. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_WDT.h" line="217" column="9" bodyfile="arcs-base/hal/chip/arcs/driver/wdt/wdt.c" bodystart="410" bodyend="428" declfile="arcs-base/hal/chip/arcs/include/Driver_WDT.h" declline="217" declcolumn="9"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__WDT_8h_1a3cd884e347b7d629b50ef48822835141" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void *</type>
+        <definition>void * WDT</definition>
+        <argsstring>(void)</argsstring>
+        <name>WDT</name>
+        <param>
+          <type>void</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_WDT.h" line="219" column="6" bodyfile="arcs-base/hal/chip/arcs/driver/wdt/wdt.c" bodystart="52" bodyend="54" declfile="arcs-base/hal/chip/arcs/include/Driver_WDT.h" declline="219" declcolumn="6"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="comment">/*</highlight></codeline>
+<codeline lineno="2"><highlight class="comment"><sp/>*<sp/>Project:<sp/><sp/><sp/><sp/><sp/><sp/>WDT<sp/>(watch<sp/>dog<sp/>timer)</highlight></codeline>
+<codeline lineno="3"><highlight class="comment"><sp/>*<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>Driver<sp/>definitions</highlight></codeline>
+<codeline lineno="4"><highlight class="comment"><sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="5"><highlight class="normal"></highlight></codeline>
+<codeline lineno="6"><highlight class="normal"></highlight><highlight class="preprocessor">#ifndef<sp/>__DRIVER_WDT_H</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="7"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>__DRIVER_WDT_H</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="8"><highlight class="normal"></highlight></codeline>
+<codeline lineno="9"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="Driver__Common_8h" kindref="compound">Driver_Common.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="10"><highlight class="normal"></highlight></codeline>
+<codeline lineno="11"><highlight class="normal"></highlight><highlight class="comment">/*</highlight></codeline>
+<codeline lineno="12"><highlight class="comment"><sp/><sp/><sp/><sp/>Timing<sp/>Diagram<sp/>for<sp/>Watchdog<sp/>Timer<sp/>(WDT)<sp/>Events</highlight></codeline>
+<codeline lineno="13"><highlight class="comment"></highlight></codeline>
+<codeline lineno="14"><highlight class="comment"><sp/><sp/><sp/><sp/>+----------------------------------------------------+</highlight></codeline>
+<codeline lineno="15"><highlight class="comment"><sp/><sp/><sp/><sp/>|<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>Time<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>|</highlight></codeline>
+<codeline lineno="16"><highlight class="comment"><sp/><sp/><sp/><sp/>+----------------------------------------------------+</highlight></codeline>
+<codeline lineno="17"><highlight class="comment"><sp/><sp/><sp/><sp/>|<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>|</highlight></codeline>
+<codeline lineno="18"><highlight class="comment"><sp/><sp/><sp/><sp/>|<sp/>[-------------------------------]<sp/>[---------------]|</highlight></codeline>
+<codeline lineno="19"><highlight class="comment"><sp/><sp/><sp/><sp/>|<sp/>[<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>Interrupt<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>]<sp/>[<sp/>Reset<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>]|</highlight></codeline>
+<codeline lineno="20"><highlight class="comment"><sp/><sp/><sp/><sp/>|<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>|</highlight></codeline>
+<codeline lineno="21"><highlight class="comment"><sp/><sp/><sp/><sp/>|<sp/><sp/><sp/><sp/>wdt_int<sp/><sp/><sp/><sp/>_____________________________________|</highlight></codeline>
+<codeline lineno="22"><highlight class="comment"><sp/><sp/><sp/><sp/>|_______________|<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>|</highlight></codeline>
+<codeline lineno="23"><highlight class="comment"><sp/><sp/><sp/><sp/>|<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>|</highlight></codeline>
+<codeline lineno="24"><highlight class="comment"><sp/><sp/><sp/><sp/>|<sp/><sp/><sp/><sp/>wdt_rst<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>______________|</highlight></codeline>
+<codeline lineno="25"><highlight class="comment"><sp/><sp/><sp/><sp/>|<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>|<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>|</highlight></codeline>
+<codeline lineno="26"><highlight class="comment"><sp/><sp/><sp/><sp/>|<sp/>_____________________________________|<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>|</highlight></codeline>
+<codeline lineno="27"><highlight class="comment"><sp/><sp/><sp/><sp/>|<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>|</highlight></codeline>
+<codeline lineno="28"><highlight class="comment"><sp/><sp/><sp/><sp/>|<sp/>&lt;-Interrupt<sp/>Interval-&gt;&lt;--<sp/>Reset<sp/>Interval<sp/>--&gt;<sp/><sp/><sp/><sp/><sp/><sp/><sp/>|</highlight></codeline>
+<codeline lineno="29"><highlight class="comment"><sp/><sp/><sp/><sp/>+----------------------------------------------------+</highlight></codeline>
+<codeline lineno="30"><highlight class="comment"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="31"><highlight class="comment"><sp/><sp/><sp/><sp/>Description:</highlight></codeline>
+<codeline lineno="32"><highlight class="comment"><sp/><sp/><sp/><sp/>-<sp/>The<sp/>Interrupt<sp/>Stage<sp/>is<sp/>followed<sp/>by<sp/>a<sp/>Reset<sp/>Stage.</highlight></codeline>
+<codeline lineno="33"><highlight class="comment"><sp/><sp/><sp/><sp/>-<sp/>Signals<sp/>`wdt_int`<sp/>and<sp/>`wdt_rst`<sp/>represent<sp/>the<sp/>watchdog<sp/>timer<sp/>interrupt<sp/>and<sp/>reset<sp/>signals<sp/>respectively.</highlight></codeline>
+<codeline lineno="34"><highlight class="comment"><sp/><sp/><sp/><sp/>-<sp/>`wdt_int`<sp/>is<sp/>high<sp/>during<sp/>the<sp/>interrupt<sp/>stage<sp/>and<sp/>low<sp/>otherwise.</highlight></codeline>
+<codeline lineno="35"><highlight class="comment"><sp/><sp/><sp/><sp/>-<sp/>`wdt_rst`<sp/>becomes<sp/>high<sp/>at<sp/>the<sp/>end<sp/>of<sp/>the<sp/>reset<sp/>interval.</highlight></codeline>
+<codeline lineno="36"><highlight class="comment">*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="37"><highlight class="normal"></highlight></codeline>
+<codeline lineno="38"><highlight class="normal"></highlight></codeline>
+<codeline lineno="39"><highlight class="normal"></highlight><highlight class="comment">/******<sp/>WDT<sp/>Control<sp/>Codes:<sp/>clock<sp/>source:<sp/>2<sp/>bits<sp/>*****/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="40"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">enum</highlight><highlight class="normal"><sp/>_hal_driver_wdt_clk_src</highlight></codeline>
+<codeline lineno="41"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="42" refid="Driver__WDT_8h_1a33fdd8962a2a989f4775f3ae39dd4ce4" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__WDT_8h_1a33fdd8962a2a989f4775f3ae39dd4ce4" kindref="member">hal_driver_wdt_clk_src_32k</ref><sp/>=<sp/>0x0,</highlight></codeline>
+<codeline lineno="43" refid="Driver__WDT_8h_1a1a02aec577e74fd4f480871e8467c42a" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__WDT_8h_1a1a02aec577e74fd4f480871e8467c42a" kindref="member">hal_driver_wdt_clk_src_apb</ref><sp/>=<sp/>0x1,</highlight></codeline>
+<codeline lineno="44" refid="Driver__WDT_8h_1aa0c4a2d8881f57be8ce8b2654f12d1bd" refkind="member"><highlight class="normal">}<sp/><ref refid="Driver__WDT_8h_1aa0c4a2d8881f57be8ce8b2654f12d1bd" kindref="member">hal_driver_wdt_clk_src</ref>;</highlight></codeline>
+<codeline lineno="45"><highlight class="normal"></highlight></codeline>
+<codeline lineno="46"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">enum</highlight><highlight class="normal"><sp/>_hal_driver_wdt_rst_time</highlight></codeline>
+<codeline lineno="47"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="48" refid="Driver__WDT_8h_1a0e6ebf12d2fc78b98891089b539fdb10" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__WDT_8h_1a0e6ebf12d2fc78b98891089b539fdb10" kindref="member">hal_driver_wdt_rst_time_7</ref><sp/>=<sp/>0x0,<sp/></highlight><highlight class="comment">//<sp/>clock_period<sp/>*<sp/>2^7</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="49" refid="Driver__WDT_8h_1ac5f5c7d6287217095fb155adb3c04e80" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__WDT_8h_1ac5f5c7d6287217095fb155adb3c04e80" kindref="member">hal_driver_wdt_rst_time_8</ref>,</highlight></codeline>
+<codeline lineno="50" refid="Driver__WDT_8h_1a0d7401150e3601f7c3899dc1c222fdb9" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__WDT_8h_1a0d7401150e3601f7c3899dc1c222fdb9" kindref="member">hal_driver_wdt_rst_time_9</ref>,</highlight></codeline>
+<codeline lineno="51" refid="Driver__WDT_8h_1a0fe7fbe8311c34bd7299aafabd68d1ab" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__WDT_8h_1a0fe7fbe8311c34bd7299aafabd68d1ab" kindref="member">hal_driver_wdt_rst_time_10</ref>,</highlight></codeline>
+<codeline lineno="52" refid="Driver__WDT_8h_1a764389f2e82308061b6cfedc15ef71fd" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__WDT_8h_1a764389f2e82308061b6cfedc15ef71fd" kindref="member">hal_driver_wdt_rst_time_11</ref>,</highlight></codeline>
+<codeline lineno="53" refid="Driver__WDT_8h_1a447e3f0a4b73dd336669f78b1315734f" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__WDT_8h_1a447e3f0a4b73dd336669f78b1315734f" kindref="member">hal_driver_wdt_rst_time_12</ref>,</highlight></codeline>
+<codeline lineno="54" refid="Driver__WDT_8h_1a54dd658fb397871776e3d503d7bb4763" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__WDT_8h_1a54dd658fb397871776e3d503d7bb4763" kindref="member">hal_driver_wdt_rst_time_13</ref>,</highlight></codeline>
+<codeline lineno="55" refid="Driver__WDT_8h_1a8d4e9801d70a9a29d03183ae42eb8b80" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__WDT_8h_1a8d4e9801d70a9a29d03183ae42eb8b80" kindref="member">hal_driver_wdt_rst_time_14</ref>,</highlight></codeline>
+<codeline lineno="56" refid="Driver__WDT_8h_1a3ef7a7df94e0568bdeed403c3fc53d19" refkind="member"><highlight class="normal">}<sp/><ref refid="Driver__WDT_8h_1a3ef7a7df94e0568bdeed403c3fc53d19" kindref="member">hal_driver_wdt_rst_time</ref>;</highlight></codeline>
+<codeline lineno="57"><highlight class="normal"></highlight></codeline>
+<codeline lineno="58"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">enum</highlight><highlight class="normal"><sp/>_hal_driver_wdt_int_time</highlight></codeline>
+<codeline lineno="59"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="60" refid="Driver__WDT_8h_1aefd6af481964dac914dd99803ad0d0ee" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__WDT_8h_1aefd6af481964dac914dd99803ad0d0ee" kindref="member">hal_driver_wdt_int_time_6</ref><sp/>=<sp/>0x0,<sp/></highlight><highlight class="comment">//<sp/>clock_period<sp/>*<sp/>2^6</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="61" refid="Driver__WDT_8h_1a8b0d55e7915a7d4c341eef89b754c64b" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__WDT_8h_1a8b0d55e7915a7d4c341eef89b754c64b" kindref="member">hal_driver_wdt_int_time_8</ref><sp/>=<sp/>0x1,</highlight></codeline>
+<codeline lineno="62" refid="Driver__WDT_8h_1af4102a86610ce49ea899315fb3957f75" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__WDT_8h_1af4102a86610ce49ea899315fb3957f75" kindref="member">hal_driver_wdt_int_time_10</ref><sp/>=<sp/>0x2,</highlight></codeline>
+<codeline lineno="63" refid="Driver__WDT_8h_1a263d102c6b75bd6f1bd8be34b62ea712" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__WDT_8h_1a263d102c6b75bd6f1bd8be34b62ea712" kindref="member">hal_driver_wdt_int_time_11</ref>,</highlight></codeline>
+<codeline lineno="64" refid="Driver__WDT_8h_1a0250a5ff0766cc257353f341874075cc" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__WDT_8h_1a0250a5ff0766cc257353f341874075cc" kindref="member">hal_driver_wdt_int_time_12</ref>,</highlight></codeline>
+<codeline lineno="65" refid="Driver__WDT_8h_1a193160a5447f0044829c35daca39d996" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__WDT_8h_1a193160a5447f0044829c35daca39d996" kindref="member">hal_driver_wdt_int_time_13</ref>,</highlight></codeline>
+<codeline lineno="66" refid="Driver__WDT_8h_1a389ad09ceb6a7c1e3fc587e4c4b411d0" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__WDT_8h_1a389ad09ceb6a7c1e3fc587e4c4b411d0" kindref="member">hal_driver_wdt_int_time_14</ref>,</highlight></codeline>
+<codeline lineno="67" refid="Driver__WDT_8h_1a2ff677ff3284ba53000e778538b6580d" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__WDT_8h_1a2ff677ff3284ba53000e778538b6580d" kindref="member">hal_driver_wdt_int_time_15</ref>,</highlight></codeline>
+<codeline lineno="68" refid="Driver__WDT_8h_1aded9c7dfc7278544a649efd9c519b510" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__WDT_8h_1aded9c7dfc7278544a649efd9c519b510" kindref="member">hal_driver_wdt_int_time_17</ref>,</highlight></codeline>
+<codeline lineno="69" refid="Driver__WDT_8h_1a0699189626b1efcb99bf1f950fea1c24" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__WDT_8h_1a0699189626b1efcb99bf1f950fea1c24" kindref="member">hal_driver_wdt_int_time_19</ref>,</highlight></codeline>
+<codeline lineno="70" refid="Driver__WDT_8h_1a6f778d01558b1a0cb6e3f853d2de4f47" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__WDT_8h_1a6f778d01558b1a0cb6e3f853d2de4f47" kindref="member">hal_driver_wdt_int_time_21</ref>,</highlight></codeline>
+<codeline lineno="71" refid="Driver__WDT_8h_1a70e6718a38bea00827af826cc3efecc1" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__WDT_8h_1a70e6718a38bea00827af826cc3efecc1" kindref="member">hal_driver_wdt_int_time_23</ref>,</highlight></codeline>
+<codeline lineno="72" refid="Driver__WDT_8h_1a6a759b96d1b56a09c04cd70f95c38f1a" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__WDT_8h_1a6a759b96d1b56a09c04cd70f95c38f1a" kindref="member">hal_driver_wdt_int_time_25</ref>,</highlight></codeline>
+<codeline lineno="73" refid="Driver__WDT_8h_1a843624902154b7cb433e7c0ca5cbff26" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__WDT_8h_1a843624902154b7cb433e7c0ca5cbff26" kindref="member">hal_driver_wdt_int_time_27</ref>,</highlight></codeline>
+<codeline lineno="74" refid="Driver__WDT_8h_1a9744a7d3fefda6aec6556ac797a6e1dc" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__WDT_8h_1a9744a7d3fefda6aec6556ac797a6e1dc" kindref="member">hal_driver_wdt_int_time_29</ref>,</highlight></codeline>
+<codeline lineno="75" refid="Driver__WDT_8h_1ab7cb6155b99b68f45d141389192b2b47" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__WDT_8h_1ab7cb6155b99b68f45d141389192b2b47" kindref="member">hal_driver_wdt_int_time_31</ref>,<sp/></highlight><highlight class="comment">//<sp/>clock_period<sp/>*<sp/>2^31</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="76" refid="Driver__WDT_8h_1a5b67912eb1662e2a105b4b9aebb4bc82" refkind="member"><highlight class="normal">}<sp/><ref refid="Driver__WDT_8h_1a5b67912eb1662e2a105b4b9aebb4bc82" kindref="member">hal_driver_wdt_int_time</ref>;</highlight></codeline>
+<codeline lineno="77"><highlight class="normal"></highlight></codeline>
+<codeline lineno="78"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal">_hal_driver_wdt_cfg_t</highlight></codeline>
+<codeline lineno="79"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="80"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__WDT_8h_1aa0c4a2d8881f57be8ce8b2654f12d1bd" kindref="member">hal_driver_wdt_clk_src</ref><sp/>clk_src;</highlight></codeline>
+<codeline lineno="81"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__WDT_8h_1a3ef7a7df94e0568bdeed403c3fc53d19" kindref="member">hal_driver_wdt_rst_time</ref><sp/>rst_time;</highlight></codeline>
+<codeline lineno="82"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__WDT_8h_1a5b67912eb1662e2a105b4b9aebb4bc82" kindref="member">hal_driver_wdt_int_time</ref><sp/>int_time;</highlight></codeline>
+<codeline lineno="83" refid="Driver__WDT_8h_1a6bbc74cbc7da2ea7add1ca373ce08724" refkind="member"><highlight class="normal">}<sp/><ref refid="Driver__WDT_8h_1a6bbc74cbc7da2ea7add1ca373ce08724" kindref="member">hal_driver_wdt_cfg_t</ref>;</highlight></codeline>
+<codeline lineno="84"><highlight class="normal"></highlight></codeline>
+<codeline lineno="85" refid="Driver__WDT_8h_1a260a5821caeec28d1967692773e12aa2" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/>void<sp/>(*<ref refid="Driver__WDT_8h_1a260a5821caeec28d1967692773e12aa2" kindref="member">HAL_WDT_SignalEvent_t</ref>)(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/>workspace);</highlight></codeline>
+<codeline lineno="86"><highlight class="normal"></highlight></codeline>
+<codeline lineno="105"><highlight class="normal">int32_t<sp/><ref refid="Driver__WDT_8h_1a04421e9df2527d6db934493352a7cdc4" kindref="member">WDT_Initialize</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/>res,<sp/><ref refid="Driver__WDT_8h_1a260a5821caeec28d1967692773e12aa2" kindref="member">HAL_WDT_SignalEvent_t</ref><sp/><ref refid="touch__axs15231b_8c_1abda0f37dcac959823ce934ab3326e329" kindref="member">callback</ref>,<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/>workspace);</highlight></codeline>
+<codeline lineno="106"><highlight class="normal"></highlight></codeline>
+<codeline lineno="107"><highlight class="normal"></highlight></codeline>
+<codeline lineno="118"><highlight class="normal">int32_t<sp/><ref refid="Driver__WDT_8h_1aabaee2d5e547d61aca77e5137e02f726" kindref="member">WDT_Uninitialize</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/>res);</highlight></codeline>
+<codeline lineno="119"><highlight class="normal"></highlight></codeline>
+<codeline lineno="130"><highlight class="normal">int32_t<sp/><ref refid="Driver__WDT_8h_1a42976bb2314e9d5df301bee10101e91c" kindref="member">WDT_PowerControl</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/>res,<sp/><ref refid="Driver__Common_8h_1acbec325fbdaf2e9c14bb4ddcef23d224" kindref="member">CSK_POWER_STATE</ref><sp/>state);</highlight></codeline>
+<codeline lineno="131"><highlight class="normal"></highlight></codeline>
+<codeline lineno="143"><highlight class="normal">int32_t<sp/><ref refid="Driver__WDT_8h_1a094e69217db02c7c8fb0662420bf44cf" kindref="member">WDT_Control</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/>res,<sp/><ref refid="Driver__WDT_8h_1a6bbc74cbc7da2ea7add1ca373ce08724" kindref="member">hal_driver_wdt_cfg_t</ref>*<sp/>cfg);</highlight></codeline>
+<codeline lineno="144"><highlight class="normal"></highlight></codeline>
+<codeline lineno="155"><highlight class="normal">int32_t<sp/><ref refid="Driver__WDT_8h_1a54ee91872d7d6a044208b7afcf0618ec" kindref="member">WDT_ClkSrc_Update</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/>rst,<sp/><ref refid="Driver__WDT_8h_1aa0c4a2d8881f57be8ce8b2654f12d1bd" kindref="member">hal_driver_wdt_clk_src</ref><sp/>clk_src);</highlight></codeline>
+<codeline lineno="156"><highlight class="normal"></highlight></codeline>
+<codeline lineno="168"><highlight class="normal">int32_t<sp/><ref refid="Driver__WDT_8h_1aff438035d982fe689f301bf22fcc0e84" kindref="member">WDT_IntTime_Update</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/>res,<sp/><ref refid="Driver__WDT_8h_1a5b67912eb1662e2a105b4b9aebb4bc82" kindref="member">hal_driver_wdt_int_time</ref><sp/>int_time);</highlight></codeline>
+<codeline lineno="169"><highlight class="normal"></highlight></codeline>
+<codeline lineno="181"><highlight class="normal">int32_t<sp/><ref refid="Driver__WDT_8h_1a2b8b85f8ce3295579256e81ef3b4405e" kindref="member">WDT_RstTime_Update</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/>res,<sp/><ref refid="Driver__WDT_8h_1a3ef7a7df94e0568bdeed403c3fc53d19" kindref="member">hal_driver_wdt_rst_time</ref><sp/>rst_time);</highlight></codeline>
+<codeline lineno="182"><highlight class="normal"></highlight></codeline>
+<codeline lineno="193"><highlight class="normal">int32_t<sp/><ref refid="Driver__WDT_8h_1a6d9831d8fca6d2db15fda9edfe4f890b" kindref="member">WDT_Enable</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/>res);</highlight></codeline>
+<codeline lineno="194"><highlight class="normal"></highlight></codeline>
+<codeline lineno="205"><highlight class="normal">int32_t<sp/><ref refid="Driver__WDT_8h_1a6475d64af787dd53cc789d37d9c9c5c6" kindref="member">WDT_Refresh</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/>res);</highlight></codeline>
+<codeline lineno="206"><highlight class="normal"></highlight></codeline>
+<codeline lineno="217"><highlight class="normal">int32_t<sp/><ref refid="Driver__WDT_8h_1a6a499936487027be24f169c94a36f32d" kindref="member">WDT_Disable</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/>res);</highlight></codeline>
+<codeline lineno="218"><highlight class="normal"></highlight></codeline>
+<codeline lineno="219"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/><ref refid="Driver__WDT_8h_1a3cd884e347b7d629b50ef48822835141" kindref="member">WDT</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="220"><highlight class="normal"></highlight><highlight class="preprocessor">#endif<sp/></highlight><highlight class="comment">/*<sp/>__DRIVER_WDT_H<sp/>*/</highlight><highlight class="preprocessor"></highlight></codeline>
+    </programlisting>
+    <location file="arcs-base/hal/chip/arcs/include/Driver_WDT.h"/>
+  </compounddef>
+</doxygen>

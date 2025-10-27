@@ -1,0 +1,235 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="net__tg__al_8h" kind="file" language="C++">
+    <compoundname>net_tg_al.h</compoundname>
+    <sectiondef kind="func">
+      <memberdef kind="function" id="net__tg__al_8h_1ab3458b9215507a6a2372c5ee6c52c24e" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int net_tg_send</definition>
+        <argsstring>(struct net_tg_stream *stream)</argsstring>
+        <name>net_tg_send</name>
+        <param>
+          <type>struct <ref refid="structnet__tg__stream" kindref="compound">net_tg_stream</ref> *</type>
+          <declname>stream</declname>
+        </param>
+        <briefdescription>
+<para>Send UDP packet to a destination IP address without allocating memory for buffer, used for FHOST_PROF_FILE_TX. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>This function will send datagram to specific IP address and port. The packet to send is divided into two parts :<itemizedlist>
+<listitem><para>TG header : it includes header message, counter, and time stamp</para>
+</listitem><listitem><para>TG buffer : it contains a pointer which is pointed to a static memory zone These two parts are chained together as a whole packet. The interval time of sending is limited to 20 ms referring to net_tg_sleep_time()</para>
+</listitem></itemizedlist>
+</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">stream</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pointer to TG Stream</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>0 on success and != 0 if error occurred. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_tg_al.h" line="48" column="5" declfile="arcs-base/hal/chip/arcs/include/net/net_tg_al.h" declline="48" declcolumn="5"/>
+      </memberdef>
+      <memberdef kind="function" id="net__tg__al_8h_1a2f82d12936206b68df09948391d35851" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int net_tg_recv_start</definition>
+        <argsstring>(struct net_tg_stream *stream)</argsstring>
+        <name>net_tg_recv_start</name>
+        <param>
+          <type>struct <ref refid="structnet__tg__stream" kindref="compound">net_tg_stream</ref> *</type>
+          <declname>stream</declname>
+        </param>
+        <briefdescription>
+<para>Start receiving UDP packet from specific sender configured in PCB, used for FHOST_PROF_FILE_TX. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>This function will bind the local address, connect to the remote address and configure the callback function which will be called every time there&apos;s datagram from the configured PCB</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">stream</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pointer to TG Stream</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>0 on success and != 0 if error occurred. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_tg_al.h" line="64" column="5" declfile="arcs-base/hal/chip/arcs/include/net/net_tg_al.h" declline="64" declcolumn="5"/>
+      </memberdef>
+      <memberdef kind="function" id="net__tg__al_8h_1ac5738c123c3096ec15ebe056c83790b8" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void net_tg_recv_stop</definition>
+        <argsstring>(struct net_tg_stream *stream)</argsstring>
+        <name>net_tg_recv_stop</name>
+        <param>
+          <type>struct <ref refid="structnet__tg__stream" kindref="compound">net_tg_stream</ref> *</type>
+          <declname>stream</declname>
+        </param>
+        <briefdescription>
+<para>Stop receiving UDP packet from specific PCB, used for FHOST_PROF_FILE_TX. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>This function will free the UDP PCB of the receiving callback function so that it will not be called.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">stream</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pointer to TG Stream </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_tg_al.h" line="76" column="6" declfile="arcs-base/hal/chip/arcs/include/net/net_tg_al.h" declline="76" declcolumn="6"/>
+      </memberdef>
+      <memberdef kind="function" id="net__tg__al_8h_1a121b215dec55dedd3eec2996b7250901" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int net_tg_send_transc</definition>
+        <argsstring>(struct net_tg_stream *stream)</argsstring>
+        <name>net_tg_send_transc</name>
+        <param>
+          <type>struct <ref refid="structnet__tg__stream" kindref="compound">net_tg_stream</ref> *</type>
+          <declname>stream</declname>
+        </param>
+        <briefdescription>
+<para>Start transaction traffic between two DUT, used for FHOST_PROF_TRANSC. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">stream</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pointer to TG Stream</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>0 on success and != 0 if error occurred. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_tg_al.h" line="87" column="5" declfile="arcs-base/hal/chip/arcs/include/net/net_tg_al.h" declline="87" declcolumn="5"/>
+      </memberdef>
+      <memberdef kind="function" id="net__tg__al_8h_1a64a22f5a86d6451a6c82fbe4e18787c5" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int net_tg_recv_transc_start</definition>
+        <argsstring>(struct net_tg_stream *stream)</argsstring>
+        <name>net_tg_recv_transc_start</name>
+        <param>
+          <type>struct <ref refid="structnet__tg__stream" kindref="compound">net_tg_stream</ref> *</type>
+          <declname>stream</declname>
+        </param>
+        <briefdescription>
+<para>Start receiving UDP packet from specific sender configured in PCB, used for FHOST_PROF_TRANSC. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>This function will bind the local address, connect to the remote address and configure the callback function which will be called every time there&apos;s datagram from the configured PCB.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">stream</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pointer to TG Stream</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>0 on success and != 0 if error occurred. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_tg_al.h" line="103" column="5" declfile="arcs-base/hal/chip/arcs/include/net/net_tg_al.h" declline="103" declcolumn="5"/>
+      </memberdef>
+      <memberdef kind="function" id="net__tg__al_8h_1a8167afb46794f1d45d632e23d32c8c03" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int net_ping_send</definition>
+        <argsstring>(struct net_ping_stream *stream)</argsstring>
+        <name>net_ping_send</name>
+        <param>
+          <type>struct <ref refid="structnet__ping__stream" kindref="compound">net_ping_stream</ref> *</type>
+          <declname>stream</declname>
+        </param>
+        <briefdescription>
+<para>Ping a remote IP address. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>This function will send a ICMP ECHO packet to the remote IP address wait for the response.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">stream</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pointer to ping Stream</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>0 on success, &lt; 0 if fatal error occurred and the number of transmittion that have been skipped otherwise (e.g. because of lack of memory). </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_tg_al.h" line="118" column="5" declfile="arcs-base/hal/chip/arcs/include/net/net_tg_al.h" declline="118" declcolumn="5"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>Declaration of the networking stack abstraction layer used for traffic generator. </para>
+    </briefdescription>
+    <detaileddescription>
+<para>The functions declared here shall be implemented in the networking stack using its internal API.</para>
+<para>Copyright (C) ListenAI 2024-2025 </para>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="normal"></highlight></codeline>
+<codeline lineno="16"><highlight class="normal"></highlight><highlight class="preprocessor">#ifndef<sp/>NET_TG_AL_H_</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="17"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>NET_TG_AL_H_</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="18"><highlight class="normal"></highlight></codeline>
+<codeline lineno="19"><highlight class="normal"></highlight><highlight class="comment">/*</highlight></codeline>
+<codeline lineno="20"><highlight class="comment"><sp/>*<sp/>DEFINITIONS</highlight></codeline>
+<codeline lineno="21"><highlight class="comment"><sp/>****************************************************************************************</highlight></codeline>
+<codeline lineno="22"><highlight class="comment"><sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="23"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Forward<sp/>declarations</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="24"><highlight class="normal"></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="structnet__tg__stream" kindref="compound">net_tg_stream</ref>;</highlight></codeline>
+<codeline lineno="25"><highlight class="normal"></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="structnet__ping__stream" kindref="compound">net_ping_stream</ref>;</highlight></codeline>
+<codeline lineno="26"><highlight class="normal"></highlight></codeline>
+<codeline lineno="27"><highlight class="normal"></highlight><highlight class="comment">/*</highlight></codeline>
+<codeline lineno="28"><highlight class="comment"><sp/>*<sp/>FUNCTIONS</highlight></codeline>
+<codeline lineno="29"><highlight class="comment"><sp/>****************************************************************************************</highlight></codeline>
+<codeline lineno="30"><highlight class="comment"><sp/>*/</highlight></codeline>
+<codeline lineno="48" refid="net__tg__al_8h_1ab3458b9215507a6a2372c5ee6c52c24e" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="net__tg__al_8h_1ab3458b9215507a6a2372c5ee6c52c24e" kindref="member">net_tg_send</ref>(</highlight><highlight class="keyword">struct</highlight><highlight class="normal"><sp/><ref refid="structnet__tg__stream" kindref="compound">net_tg_stream</ref><sp/>*stream);</highlight></codeline>
+<codeline lineno="49"><highlight class="normal"></highlight></codeline>
+<codeline lineno="64" refid="net__tg__al_8h_1a2f82d12936206b68df09948391d35851" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="net__tg__al_8h_1a2f82d12936206b68df09948391d35851" kindref="member">net_tg_recv_start</ref>(</highlight><highlight class="keyword">struct</highlight><highlight class="normal"><sp/><ref refid="structnet__tg__stream" kindref="compound">net_tg_stream</ref><sp/>*stream);</highlight></codeline>
+<codeline lineno="65"><highlight class="normal"></highlight></codeline>
+<codeline lineno="76" refid="net__tg__al_8h_1ac5738c123c3096ec15ebe056c83790b8" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="net__tg__al_8h_1ac5738c123c3096ec15ebe056c83790b8" kindref="member">net_tg_recv_stop</ref>(</highlight><highlight class="keyword">struct</highlight><highlight class="normal"><sp/><ref refid="structnet__tg__stream" kindref="compound">net_tg_stream</ref><sp/>*stream);</highlight></codeline>
+<codeline lineno="77"><highlight class="normal"></highlight></codeline>
+<codeline lineno="87" refid="net__tg__al_8h_1a121b215dec55dedd3eec2996b7250901" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="net__tg__al_8h_1a121b215dec55dedd3eec2996b7250901" kindref="member">net_tg_send_transc</ref>(</highlight><highlight class="keyword">struct</highlight><highlight class="normal"><sp/><ref refid="structnet__tg__stream" kindref="compound">net_tg_stream</ref><sp/>*stream);</highlight></codeline>
+<codeline lineno="88"><highlight class="normal"></highlight></codeline>
+<codeline lineno="103" refid="net__tg__al_8h_1a64a22f5a86d6451a6c82fbe4e18787c5" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="net__tg__al_8h_1a64a22f5a86d6451a6c82fbe4e18787c5" kindref="member">net_tg_recv_transc_start</ref>(</highlight><highlight class="keyword">struct</highlight><highlight class="normal"><sp/><ref refid="structnet__tg__stream" kindref="compound">net_tg_stream</ref><sp/>*stream);</highlight></codeline>
+<codeline lineno="104"><highlight class="normal"></highlight></codeline>
+<codeline lineno="118" refid="net__tg__al_8h_1a8167afb46794f1d45d632e23d32c8c03" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="net__tg__al_8h_1a8167afb46794f1d45d632e23d32c8c03" kindref="member">net_ping_send</ref>(</highlight><highlight class="keyword">struct</highlight><highlight class="normal"><sp/><ref refid="structnet__ping__stream" kindref="compound">net_ping_stream</ref><sp/>*stream);</highlight></codeline>
+<codeline lineno="119"><highlight class="normal"></highlight></codeline>
+<codeline lineno="120"><highlight class="normal"></highlight><highlight class="preprocessor">#endif<sp/></highlight><highlight class="comment">//<sp/>NET_TG_AL_H_</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="121"><highlight class="normal"></highlight></codeline>
+    </programlisting>
+    <location file="arcs-base/hal/chip/arcs/include/net/net_tg_al.h"/>
+  </compounddef>
+</doxygen>

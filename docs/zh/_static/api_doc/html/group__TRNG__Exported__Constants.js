@@ -1,0 +1,28 @@
+var group__TRNG__Exported__Constants =
+[
+    [ "CSK_TRNG_API_VERSION", "group__TRNG__Exported__Constants.html#ga3effca31035d4d6b1953a574cb92b3cf", null ],
+    [ "CSK_TRNG_COLDTIME_2_22", "group__TRNG__Exported__Constants.html#ga955b7e0a839a479d2f87bf7ac1ec9fb0", null ],
+    [ "CSK_TRNG_COLDTIME_2_23", "group__TRNG__Exported__Constants.html#ga658484851ed8b8ae1d827d5b6cb93625", null ],
+    [ "CSK_TRNG_COLDTIME_2_24", "group__TRNG__Exported__Constants.html#ga99db18b0bc78dcc7b351632901a40902", null ],
+    [ "CSK_TRNG_COLDTIME_2_25", "group__TRNG__Exported__Constants.html#ga952fb91a1ef1e7ff55d062b1125e1e23", null ],
+    [ "CSK_TRNG_COLDTIME_CONTROL_Msk", "group__TRNG__Exported__Constants.html#ga9b85c5555dd9a4fbe1fabb2e604efe4d", null ],
+    [ "CSK_TRNG_COLDTIME_CONTROL_Pos", "group__TRNG__Exported__Constants.html#gaacaee01e20557baabba28bdb4397dc99", null ],
+    [ "CSK_TRNG_DELAYTIME_2_09", "group__TRNG__Exported__Constants.html#gaec733460b6be29932c3a82777b14be75", null ],
+    [ "CSK_TRNG_DELAYTIME_2_10", "group__TRNG__Exported__Constants.html#ga87d86b16cf943e83c64deb1f5f0eedb0", null ],
+    [ "CSK_TRNG_DELAYTIME_2_11", "group__TRNG__Exported__Constants.html#gab5b740e1848b1b5d0c4484313074ffe6", null ],
+    [ "CSK_TRNG_DELAYTIME_2_12", "group__TRNG__Exported__Constants.html#gaa0b638569b66a6c4b1201bd85b2cdc72", null ],
+    [ "CSK_TRNG_DELAYTIME_2_13", "group__TRNG__Exported__Constants.html#gac55938ee824f1d0a688ddf25009bc675", null ],
+    [ "CSK_TRNG_DELAYTIME_2_14", "group__TRNG__Exported__Constants.html#ga6782dd4818ff6e6b86f8e67de65d98c2", null ],
+    [ "CSK_TRNG_DELAYTIME_2_15", "group__TRNG__Exported__Constants.html#ga27130e3dc4cf0d436db7f44a95204570", null ],
+    [ "CSK_TRNG_DELAYTIME_2_16", "group__TRNG__Exported__Constants.html#ga9bef2b1b27301b3eafbee68997942759", null ],
+    [ "CSK_TRNG_DELAYTIME_CONTROL_Msk", "group__TRNG__Exported__Constants.html#ga126f65e1ca83e3683a0f36fbbaadbcf1", null ],
+    [ "CSK_TRNG_DELAYTIME_CONTROL_Pos", "group__TRNG__Exported__Constants.html#gae35c075636c6e1f0e780f9cd2c68872b", null ],
+    [ "CSK_TRNG_DRV_VERSION", "group__TRNG__Exported__Constants.html#ga2c468ab89047ad05b85e5479555d9dd2", null ],
+    [ "CSK_TRNG_HOTTIME_2_16", "group__TRNG__Exported__Constants.html#ga9d7b7a9160c306ea92616c45f488307e", null ],
+    [ "CSK_TRNG_HOTTIME_2_17", "group__TRNG__Exported__Constants.html#gad1bce8675de88a87f1257325f8dbb4a3", null ],
+    [ "CSK_TRNG_HOTTIME_2_18", "group__TRNG__Exported__Constants.html#gad2a33b97b8b5be29eef390705e67ecf4", null ],
+    [ "CSK_TRNG_HOTTIME_2_19", "group__TRNG__Exported__Constants.html#gafa4b3b5e7aa792c9067ad3353eaae702", null ],
+    [ "CSK_TRNG_HOTTIME_CONTROL_Msk", "group__TRNG__Exported__Constants.html#ga5fd5e34dc707c1fbc335c949942571ef", null ],
+    [ "CSK_TRNG_HOTTIME_CONTROL_Pos", "group__TRNG__Exported__Constants.html#ga2841783d8cd1ebe2ecdb4c88b9887603", null ],
+    [ "NULL", "group__TRNG__Exported__Constants.html#ga070d2ce7b6bb7e5c05602aa8c308d0c4", null ]
+];

@@ -1,0 +1,5 @@
+var structCMN__SYSCFG__REG__CIPHER__CTRL1__BITS =
+[
+    [ "CIPHER_DEV_OFFSET_REGION_D", "structCMN__SYSCFG__REG__CIPHER__CTRL1__BITS.html#a89415f3d9e70453cb50a622378980fb2", null ],
+    [ "RESV_15_31", "structCMN__SYSCFG__REG__CIPHER__CTRL1__BITS.html#abdafb5a2767c47ca8b4318ae55f4cf27", null ]
+];

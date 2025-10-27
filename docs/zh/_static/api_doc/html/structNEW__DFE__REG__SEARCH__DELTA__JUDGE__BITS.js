@@ -1,0 +1,5 @@
+var structNEW__DFE__REG__SEARCH__DELTA__JUDGE__BITS =
+[
+    [ "REG_SEARCH_DELTA_JUDGE", "structNEW__DFE__REG__SEARCH__DELTA__JUDGE__BITS.html#af6c00a8435416f607e3c1b47c974486f", null ],
+    [ "RESV_6_31", "structNEW__DFE__REG__SEARCH__DELTA__JUDGE__BITS.html#a9c6f6bf3ddaad75c47b37a4471f87c63", null ]
+];

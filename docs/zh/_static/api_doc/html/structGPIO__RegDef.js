@@ -1,0 +1,25 @@
+var structGPIO__RegDef =
+[
+    [ "REG_CFG", "structGPIO__RegDef.html#aa7d3ce638592bfd5bbb606dfb926852b", null ],
+    [ "REG_CHANNELDIR", "structGPIO__RegDef.html#a9b25bfc83348b4590efc9c9ea26d162f", null ],
+    [ "REG_DATAIN", "structGPIO__RegDef.html#afcd8600596f17344ecc80e7dc7be3306", null ],
+    [ "REG_DATAOUT", "structGPIO__RegDef.html#a1ff1cb29e149e46ae91da61f75bf2d70", null ],
+    [ "REG_DEBOUNCECTRL", "structGPIO__RegDef.html#a0d955cc05ae628e4f377993206723882", null ],
+    [ "REG_DEBOUNCEEN", "structGPIO__RegDef.html#ac55b3270d81656e046d999c1aa1de365", null ],
+    [ "REG_DOUTCLEAR", "structGPIO__RegDef.html#ad10b1167f8df00f531da5b7f1283d831", null ],
+    [ "REG_DOUTSET", "structGPIO__RegDef.html#a0e9ebf3e7a8ef2339d1ac6074a22593c", null ],
+    [ "REG_IDREV", "structGPIO__RegDef.html#af3d561807884bac4dafb7b4e877e236e", null ],
+    [ "REG_INTREN", "structGPIO__RegDef.html#a2991215ccab9df46aae2188979421f20", null ],
+    [ "REG_INTRMODE0", "structGPIO__RegDef.html#aeeefebd0918bc83ba34edea59caa389d", null ],
+    [ "REG_INTRMODE1", "structGPIO__RegDef.html#a09ba1aa8f9c706bc41c136655aac6d99", null ],
+    [ "REG_INTRMODE2", "structGPIO__RegDef.html#a1a2a860eac17a02b86a24843e635e943", null ],
+    [ "REG_INTRMODE3", "structGPIO__RegDef.html#ab844ec571e2dbb446ef881f75ac6acaa", null ],
+    [ "REG_INTRSTATUS", "structGPIO__RegDef.html#ae3bd39843ef4cb486b972ca28b8562d0", null ],
+    [ "REG_PULLEN", "structGPIO__RegDef.html#a571956cdbecd8107dd7c824bf9d8f061", null ],
+    [ "REG_PULLTYPE", "structGPIO__RegDef.html#aa9b890876d1b5f8b90426f78f4173f48", null ],
+    [ "REG_RESV_0X14_0X1C", "structGPIO__RegDef.html#a099312661646530a54fa998d1b96361c", null ],
+    [ "REG_RESV_0X34_0X3C", "structGPIO__RegDef.html#a3a8c7425dc60b71afc4eba5a9cb319df", null ],
+    [ "REG_RESV_0X48_0X4C", "structGPIO__RegDef.html#a9e26d745bf058fc47221464bfae1485c", null ],
+    [ "REG_RESV_0X4_0XC", "structGPIO__RegDef.html#acd433cdbdc3f08520ab5360ae7bded4e", null ],
+    [ "REG_RESV_0X68_0X6C", "structGPIO__RegDef.html#aae92b7380b3a9279c42802cc1f6b0de5", null ]
+];

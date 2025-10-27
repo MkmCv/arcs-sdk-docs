@@ -1,0 +1,20 @@
+var structCORE__IOMUX__REG__PAD__FLASHIO__05__BITS =
+[
+    [ "PAD_FLASHIO_05_ANA_SEL", "structCORE__IOMUX__REG__PAD__FLASHIO__05__BITS.html#a4445f13d456bb65be9ec8dbdd17ed4d8", null ],
+    [ "PAD_FLASHIO_05_DRV", "structCORE__IOMUX__REG__PAD__FLASHIO__05__BITS.html#a2da71c4548c9035b841b624087d89c55", null ],
+    [ "PAD_FLASHIO_05_FSEL", "structCORE__IOMUX__REG__PAD__FLASHIO__05__BITS.html#abf4cd6d4349f9bfbbab0aa3f95ff76ac", null ],
+    [ "PAD_FLASHIO_05_IE_FRC", "structCORE__IOMUX__REG__PAD__FLASHIO__05__BITS.html#ad428222f319c3b8318521f6e18855240", null ],
+    [ "PAD_FLASHIO_05_IE_REG", "structCORE__IOMUX__REG__PAD__FLASHIO__05__BITS.html#ada705c7cd9f3e54198888d02c19de9f4", null ],
+    [ "PAD_FLASHIO_05_OD_EN", "structCORE__IOMUX__REG__PAD__FLASHIO__05__BITS.html#a4d0e4a1dc0af9b00afd898bf7f0335a9", null ],
+    [ "PAD_FLASHIO_05_OEN_FRC", "structCORE__IOMUX__REG__PAD__FLASHIO__05__BITS.html#ab1baa3c79ec8295f4c0018bc38575c7b", null ],
+    [ "PAD_FLASHIO_05_OEN_REG", "structCORE__IOMUX__REG__PAD__FLASHIO__05__BITS.html#ae1d687971aedb64aa11ab33ba384f2ee", null ],
+    [ "PAD_FLASHIO_05_OUT_FRC", "structCORE__IOMUX__REG__PAD__FLASHIO__05__BITS.html#a3f5c5b343cf7fd4df57c427ef402dc23", null ],
+    [ "PAD_FLASHIO_05_OUT_REG", "structCORE__IOMUX__REG__PAD__FLASHIO__05__BITS.html#a5289f31ffdae5f242167c3c65e19885b", null ],
+    [ "PAD_FLASHIO_05_PULL_DN", "structCORE__IOMUX__REG__PAD__FLASHIO__05__BITS.html#ad005daff296fe171bcc3a9c49e87373b", null ],
+    [ "PAD_FLASHIO_05_PULL_FRC", "structCORE__IOMUX__REG__PAD__FLASHIO__05__BITS.html#ad7889c2487ec7c1b68b04d9288dc9b5c", null ],
+    [ "PAD_FLASHIO_05_PULL_UP", "structCORE__IOMUX__REG__PAD__FLASHIO__05__BITS.html#a757e2f2735b08090f199a0bd195fa8d9", null ],
+    [ "PAD_FLASHIO_05_SR", "structCORE__IOMUX__REG__PAD__FLASHIO__05__BITS.html#a76bae90ccebe4d5c3c6714287e9783d2", null ],
+    [ "PAD_FLASHIO_05_ST", "structCORE__IOMUX__REG__PAD__FLASHIO__05__BITS.html#a6a59737361cfd94a0fba29ac3a773768", null ],
+    [ "RESV_10_15", "structCORE__IOMUX__REG__PAD__FLASHIO__05__BITS.html#a9f7daa0cc13942451ebe87b055dc99a4", null ],
+    [ "RESV_30_31", "structCORE__IOMUX__REG__PAD__FLASHIO__05__BITS.html#ab0b1343d4407d5e825a6f89313add367", null ]
+];

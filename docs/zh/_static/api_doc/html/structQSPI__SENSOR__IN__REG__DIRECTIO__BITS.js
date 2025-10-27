@@ -1,0 +1,26 @@
+var structQSPI__SENSOR__IN__REG__DIRECTIO__BITS =
+[
+    [ "CS_I", "structQSPI__SENSOR__IN__REG__DIRECTIO__BITS.html#a65a49e22a32f26161bdf187b05896d21", null ],
+    [ "CS_O", "structQSPI__SENSOR__IN__REG__DIRECTIO__BITS.html#af0f4a3c9213169644d2fe99bfc6f45e2", null ],
+    [ "CS_OE", "structQSPI__SENSOR__IN__REG__DIRECTIO__BITS.html#ab7fba0eb5ff0f355ac15fe70de073306", null ],
+    [ "DIRECTIOEN", "structQSPI__SENSOR__IN__REG__DIRECTIO__BITS.html#a48bae6aea3ccbcb79b043d8a3064695a", null ],
+    [ "HOLD_I", "structQSPI__SENSOR__IN__REG__DIRECTIO__BITS.html#a5fc780f72870279e377b6c96fcec4d58", null ],
+    [ "HOLD_O", "structQSPI__SENSOR__IN__REG__DIRECTIO__BITS.html#ac24787fa31c27b80b1fd2a4e8a8ee9e8", null ],
+    [ "HOLD_OE", "structQSPI__SENSOR__IN__REG__DIRECTIO__BITS.html#a6be86182158fd45b9fa05b8bd6c43f38", null ],
+    [ "MISO_I", "structQSPI__SENSOR__IN__REG__DIRECTIO__BITS.html#a3bb0bd7f92da39fb2ed03a45c856523a", null ],
+    [ "MISO_O", "structQSPI__SENSOR__IN__REG__DIRECTIO__BITS.html#ac800e7e7299bda1c1d2782dab5287cd0", null ],
+    [ "MISO_OE", "structQSPI__SENSOR__IN__REG__DIRECTIO__BITS.html#a3c1dc116e1c9afd4bff4a520dc8c70e2", null ],
+    [ "MOSI_I", "structQSPI__SENSOR__IN__REG__DIRECTIO__BITS.html#a3ba0bbae146c33399391271db0c09834", null ],
+    [ "MOSI_O", "structQSPI__SENSOR__IN__REG__DIRECTIO__BITS.html#a3d5df7d70abb5bb1275184e6f223864b", null ],
+    [ "MOSI_OE", "structQSPI__SENSOR__IN__REG__DIRECTIO__BITS.html#a28524c7fcaa6c704dc4b1c092b09b4ce", null ],
+    [ "RESV_14_15", "structQSPI__SENSOR__IN__REG__DIRECTIO__BITS.html#a2a950f42036b9b2f537b990e911921b6", null ],
+    [ "RESV_22_23", "structQSPI__SENSOR__IN__REG__DIRECTIO__BITS.html#a908463680e2a94f794ae4c95381fe875", null ],
+    [ "RESV_25_31", "structQSPI__SENSOR__IN__REG__DIRECTIO__BITS.html#a229c45f39de4b3aebcd1167691f7aeb5", null ],
+    [ "RESV_6_7", "structQSPI__SENSOR__IN__REG__DIRECTIO__BITS.html#a356e80d0e414cb297ddafbb40934d32b", null ],
+    [ "SCLK_I", "structQSPI__SENSOR__IN__REG__DIRECTIO__BITS.html#a0f295ed297b90a42f327794bebe1faf7", null ],
+    [ "SCLK_O", "structQSPI__SENSOR__IN__REG__DIRECTIO__BITS.html#adb3d0ee3258f36d08369ca12cc7bccd8", null ],
+    [ "SCLK_OE", "structQSPI__SENSOR__IN__REG__DIRECTIO__BITS.html#ae6071032f41537453b5b57018d94d693", null ],
+    [ "WP_I", "structQSPI__SENSOR__IN__REG__DIRECTIO__BITS.html#adf785610206c361fb0603af0356410ab", null ],
+    [ "WP_O", "structQSPI__SENSOR__IN__REG__DIRECTIO__BITS.html#a207dc40a65efe4b8740ffa898ef17467", null ],
+    [ "WP_OE", "structQSPI__SENSOR__IN__REG__DIRECTIO__BITS.html#a5ee89311c8a2bd15f3da0c3aaf1c5b95", null ]
+];

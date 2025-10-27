@@ -1,0 +1,5 @@
+var structPSRAM__MC__REG__DYNTCHDEN__BITS =
+[
+    [ "DEV_APM_DYN_TCHD_EN", "structPSRAM__MC__REG__DYNTCHDEN__BITS.html#a2796b1b397262598675eb258064730f9", null ],
+    [ "RESV_1_31", "structPSRAM__MC__REG__DYNTCHDEN__BITS.html#aae4813378f048e98254ae306ff3d78ae", null ]
+];

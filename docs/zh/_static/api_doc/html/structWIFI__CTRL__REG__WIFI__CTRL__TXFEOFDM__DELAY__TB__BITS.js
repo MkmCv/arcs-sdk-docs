@@ -1,0 +1,5 @@
+var structWIFI__CTRL__REG__WIFI__CTRL__TXFEOFDM__DELAY__TB__BITS =
+[
+    [ "CFG_TXFEOFDM_DELAY_TB", "structWIFI__CTRL__REG__WIFI__CTRL__TXFEOFDM__DELAY__TB__BITS.html#a7dc9316e3b57eb8a8a59899d4609c573", null ],
+    [ "RESV_10_31", "structWIFI__CTRL__REG__WIFI__CTRL__TXFEOFDM__DELAY__TB__BITS.html#a306068bfe4c8dddbce9b5d6fbd536aa9", null ]
+];

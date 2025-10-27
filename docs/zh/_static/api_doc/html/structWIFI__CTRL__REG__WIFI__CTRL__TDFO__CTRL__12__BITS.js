@@ -1,0 +1,5 @@
+var structWIFI__CTRL__REG__WIFI__CTRL__TDFO__CTRL__12__BITS =
+[
+    [ "CFGREGFOSATZERO", "structWIFI__CTRL__REG__WIFI__CTRL__TDFO__CTRL__12__BITS.html#aed7ccaf05548c22e47d3c05c7535d506", null ],
+    [ "RESV_22_31", "structWIFI__CTRL__REG__WIFI__CTRL__TDFO__CTRL__12__BITS.html#a44dc4707570eb23dfc2ff14a804218e6", null ]
+];

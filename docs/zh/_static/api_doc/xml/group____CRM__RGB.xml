@@ -1,0 +1,189 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="group____CRM__RGB" kind="group">
+    <compoundname>_CRM_RGB</compoundname>
+    <title>RGB_CLK_FUNC</title>
+    <sectiondef kind="func">
+      <memberdef kind="function" id="group____CRM__RGB_1gade9ec13ab1ce15ca5a2186c43ecf624e" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>uint32_t</type>
+        <definition>static uint32_t HAL_CRM_RgbClkIsEnabled</definition>
+        <argsstring>()</argsstring>
+        <name>HAL_CRM_RgbClkIsEnabled</name>
+        <briefdescription>
+<para>Checks if the RGB clock is enabled. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>This inline static function determines whether the clock for the RGB module is currently enabled. It typically checks a specific bit in a control register and returns the status. This function can be used to verify the clock state of RGB before performing operations that require the clock to be active.</para>
+<para><simplesect kind="return"><para>uint32_t Returns 1 if the RGB clock is enabled, and 0 if it is disabled.</para>
+</simplesect>
+<simplesect kind="note"><para>Since this is an inline function, it is expanded at the point of each call, which can lead to increased code size if used frequently. However, inlining often results in faster execution, as the overhead of a function call is eliminated.</para>
+</simplesect>
+<simplesect kind="warning"><para>This function should be used with the understanding that the state of the clock could change immediately after the function call, especially in multi-threaded or interrupt-driven environments. Additional synchronization mechanisms may be needed in such cases. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/ClockManager.h" line="3822" column="24" bodyfile="arcs-base/hal/chip/arcs/include/ClockManager.h" bodystart="3822" bodyend="3824"/>
+      </memberdef>
+      <memberdef kind="function" id="group____CRM__RGB_1ga7e39896d233b1010b55aa34c3f554abc" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>uint32_t</type>
+        <definition>uint32_t HAL_CRM_SetRgbClkSrc</definition>
+        <argsstring>(clock_src_name_t src)</argsstring>
+        <name>HAL_CRM_SetRgbClkSrc</name>
+        <param>
+          <type><ref refid="ClockManager_8h_1a2f21205c9d591004d16d621fbd37ff02" kindref="member">clock_src_name_t</ref></type>
+          <declname>src</declname>
+        </param>
+        <briefdescription>
+<para>Sets the clock source for Rgb. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>This function configures Rgb to use a specific clock source as defined by the &apos;src&apos; parameter. The &apos;src&apos; parameter should be one of the values defined in the &apos;clock_src_name_t&apos; enumeration, representing the various clock sources available in the system. This allows for flexible configuration of the Rgb clocking, depending on the system&apos;s requirements and the available clock sources.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>src</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The desired clock source for Rgb. This should be a value from the &apos;clock_src_name_t&apos; enumeration that specifies which clock source to use that Can choose this source -&gt; CRM_IpSrcXtalClk, CRM_IpSrcPeriClk.</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>uint32_t Returns 0 on success, or a non-zero error code on failure. The error code can indicate issues such as an invalid clock source or a failure in applying the new clock source setting.</para>
+</simplesect>
+<simplesect kind="note"><para>The function&apos;s ability to change the clock source may depend on the current state of Rgb and the system&apos;s clock configuration. It is advisable to ensure that Rgb is not actively transmitting data when changing its clock source.</para>
+</simplesect>
+<simplesect kind="warning"><para>Using an incorrect or unsupported clock source for Rgb can lead to communication failures or system instability. Ensure that the selected clock source is compatible with Rgb&apos;s operational requirements. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/ClockManager.h" line="3848" column="10" bodyfile="arcs-base/hal/chip/arcs/driver/cmu/ClockManager.c" bodystart="2009" bodyend="2017" declfile="arcs-base/hal/chip/arcs/include/ClockManager.h" declline="3848" declcolumn="10"/>
+      </memberdef>
+      <memberdef kind="function" id="group____CRM__RGB_1ga4007ccf1562d6a8653b338a016a12aa9" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t HAL_CRM_SetRgbClkDiv</definition>
+        <argsstring>(uint32_t div_m)</argsstring>
+        <name>HAL_CRM_SetRgbClkDiv</name>
+        <param>
+          <type>uint32_t</type>
+          <declname>div_m</declname>
+        </param>
+        <briefdescription>
+<para>Sets the clock divider for Rgb. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>This function configures the clock division for Rgb by setting the divider ratios to the specified values. The division is defined by and &apos;div_m&apos;. These parameters determine how the input clock frequency is divided to derive the desired Rgb clock frequency.<itemizedlist>
+<listitem><para>*<parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>div_m</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The denominator part of the clock division ratio. Specifies the lower part of the division ratio, The div_m select range from [1 - 7].</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+</listitem><listitem><para><simplesect kind="return"><para>int32_t Returns 0 on success, or a non-zero error code on failure. The error code typically indicates what went wrong during the configuration process.</para>
+</simplesect>
+<simplesect kind="note"><para>The exact behavior and limitations of the division ratio depend on the specific hardware capabilities and clock configuration. Ensure that the values of and &apos;div_m&apos; * are within the valid range for your hardware.</para>
+</simplesect>
+<simplesect kind="warning"><para>Improper configuration of the clock divider might disrupt UART0 communication. It&apos;s important to ensure that and &apos;div_m&apos; are set to values that are compatible with the Rgb specifications and the overall system clock settings. </para>
+</simplesect>
+</para>
+</listitem></itemizedlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/ClockManager.h" line="3868" column="9" bodyfile="arcs-base/hal/chip/arcs/driver/cmu/ClockManager.c" bodystart="1975" bodyend="1985" declfile="arcs-base/hal/chip/arcs/include/ClockManager.h" declline="3868" declcolumn="9"/>
+      </memberdef>
+      <memberdef kind="function" id="group____CRM__RGB_1ga0859349ed9c25691b9d64d6e6cbb2c17" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>static void HAL_CRM_GetRgbClkConfig</definition>
+        <argsstring>(clock_src_name_t *src, uint32_t *div_m)</argsstring>
+        <name>HAL_CRM_GetRgbClkConfig</name>
+        <param>
+          <type><ref refid="ClockManager_8h_1a2f21205c9d591004d16d621fbd37ff02" kindref="member">clock_src_name_t</ref> *</type>
+          <declname>src</declname>
+        </param>
+        <param>
+          <type>uint32_t *</type>
+          <declname>div_m</declname>
+        </param>
+        <briefdescription>
+<para>Retrieves the clock configuration for RGB. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>This inline static function obtains the current clock source and division factors for the RGB module. The clock source and divider values are returned through the pointer parameters &apos;src&apos;, &apos;div_m&apos;.<itemizedlist>
+<listitem><para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="out">src</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pointer to a &apos;clock_src_name_t&apos; variable where the clock source will be stored. The clock source is indicated as an enumeration value of type &apos;clock_src_name_t&apos;.</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+</listitem><listitem><para>* *<parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="out">div_m</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pointer to a &apos;uint32_t&apos; variable where the denominator of the clock division ratio will be stored.</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+</listitem><listitem><para><simplesect kind="note"><para>Being an inline function, &apos;<ref refid="group____CRM__RGB_1ga0859349ed9c25691b9d64d6e6cbb2c17" kindref="member">HAL_CRM_GetRgbClkConfig()</ref>&apos; is expanded at each point of call, which can increase code size but typically reduces execution time by avoiding a function call overhead. Use this function judiciously where performance is critical.</para>
+</simplesect>
+<simplesect kind="warning"><para>Ensure that the pointers passed to this function are valid and point to appropriate memory locations. Passing invalid pointers may lead to undefined behavior, including crashes. Also, consider the potential for race conditions if the clock configuration can be changed by other parts of the program while this function is being executed. </para>
+</simplesect>
+</para>
+</listitem></itemizedlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/ClockManager.h" line="3887" column="20" bodyfile="arcs-base/hal/chip/arcs/include/ClockManager.h" bodystart="3887" bodyend="3897"/>
+      </memberdef>
+      <memberdef kind="function" id="group____CRM__RGB_1gac937e50f7c0cf8aaeb01f549576cdeb7" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>uint32_t</type>
+        <definition>uint32_t CRM_GetRgbFreq</definition>
+        <argsstring>()</argsstring>
+        <name>CRM_GetRgbFreq</name>
+        <briefdescription>
+<para>Retrieves the current operating frequency of RGB. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>This function returns the frequency (in Hz) at which the RGB is currently operating. The frequency is calculated based on the current configuration of the system&apos;s clock sources and the RGB clock divider settings.</para>
+<para><simplesect kind="return"><para>uint32_t The operating frequency of RGB in Hertz. If the frequency cannot be determined, or if RGB is not properly configured, the function may return 0.</para>
+</simplesect>
+<simplesect kind="note"><para>The returned frequency value is dependent on the current state of the system&apos;s clock configuration and the RGB divider settings. Changes in these parameters can affect the RGB frequency.</para>
+</simplesect>
+<simplesect kind="warning"><para>Ensure that RGB and its clock sources are properly configured before calling this function. Calling this function without proper initialization may lead to undefined behavior or incorrect frequency values.</para>
+</simplesect>
+Retrieves the current operating frequency of RGB.</para>
+<para>This function returns the frequency (in Hz) at which Rgb is currently operating. The frequency is determined by the current configuration of the system&apos;s clock sources and the Rgb clock divider settings. This value is important for setting up Rgb communication parameters.</para>
+<para><simplesect kind="return"><para>uint32_t The operating frequency of Rgb in Hertz. If the frequency cannot be determined or if Rgb is not properly configured, the function may return 0.</para>
+</simplesect>
+<simplesect kind="note"><para>The returned frequency value is dependent on the current state of the system&apos;s clock configuration. Changes to the clock setup may affect the Rgb frequency.</para>
+</simplesect>
+<simplesect kind="warning"><para>This function can call anywhere which get the Rgb clock frequency. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/ClockManager.h" line="3917" column="10" bodyfile="arcs-base/hal/chip/arcs/driver/cmu/ClockManager.c" bodystart="2033" bodyend="2045" declfile="arcs-base/hal/chip/arcs/include/ClockManager.h" declline="3917" declcolumn="10"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>RGB clock control function which can enable, disable or get status from corresponding device, set ip clock source, set ip clock divider, or get ip clock configuration, help you calculate the ip divider parameter when having ip reference clock and desire clock. </para>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+  </compounddef>
+</doxygen>

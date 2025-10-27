@@ -1,0 +1,5 @@
+var structCMN__SYSCFG__REG__RTC__FORCE__WAKEUP__BITS =
+[
+    [ "FORCE_WAKEUP", "structCMN__SYSCFG__REG__RTC__FORCE__WAKEUP__BITS.html#a894590a7713d54afbae9499d92abe975", null ],
+    [ "RESV_1_31", "structCMN__SYSCFG__REG__RTC__FORCE__WAKEUP__BITS.html#a018a9bde92ce5006957a06a15ac25e99", null ]
+];

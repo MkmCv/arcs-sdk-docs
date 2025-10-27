@@ -1,0 +1,17 @@
+var structWIFI__MAC__PL__REG__DMASTATUS1REG__BITS =
+[
+    [ "RESV_10_11", "structWIFI__MAC__PL__REG__DMASTATUS1REG__BITS.html#a90d8d07f1fef5b16eb5f4ab6b5581d62", null ],
+    [ "RESV_14_15", "structWIFI__MAC__PL__REG__DMASTATUS1REG__BITS.html#a32c58c240192203c7ca5434868930b84", null ],
+    [ "RESV_18_19", "structWIFI__MAC__PL__REG__DMASTATUS1REG__BITS.html#ad002d5c482bca3e234c07fc23e9514f9", null ],
+    [ "RESV_22_23", "structWIFI__MAC__PL__REG__DMASTATUS1REG__BITS.html#af7f0b1e9cceda25a0964532ad7c08176", null ],
+    [ "RESV_26_31", "structWIFI__MAC__PL__REG__DMASTATUS1REG__BITS.html#a757cbd00f2f2dda00101ac16c0d59f13", null ],
+    [ "RESV_2_3", "structWIFI__MAC__PL__REG__DMASTATUS1REG__BITS.html#a7608db3276d83522e52997d2b9bd9924", null ],
+    [ "RESV_6_7", "structWIFI__MAC__PL__REG__DMASTATUS1REG__BITS.html#a5456b3ca180a72886d663ba6ea80145c", null ],
+    [ "TXAC0STATE", "structWIFI__MAC__PL__REG__DMASTATUS1REG__BITS.html#a01d523aff29a709a6d1e4153752dfdc1", null ],
+    [ "TXAC1STATE", "structWIFI__MAC__PL__REG__DMASTATUS1REG__BITS.html#a8233a983c3466893b003c65333cfe8b4", null ],
+    [ "TXAC2STATE", "structWIFI__MAC__PL__REG__DMASTATUS1REG__BITS.html#a7298ce9819ddc2bcb4e4182afa97a8e3", null ],
+    [ "TXAC3STATE", "structWIFI__MAC__PL__REG__DMASTATUS1REG__BITS.html#ab9530314325edeb80e979aa8347a0d2c", null ],
+    [ "TXAC4STATE", "structWIFI__MAC__PL__REG__DMASTATUS1REG__BITS.html#aa87dfb814e9ab0b03fe2877a6f01b0e9", null ],
+    [ "TXBCNSTATE", "structWIFI__MAC__PL__REG__DMASTATUS1REG__BITS.html#a16bd80dbf3eb7dff4c3a48d5713df248", null ],
+    [ "TXTBSTATE", "structWIFI__MAC__PL__REG__DMASTATUS1REG__BITS.html#ad0988d533a25e8ea5e68fe50e73c29ba", null ]
+];

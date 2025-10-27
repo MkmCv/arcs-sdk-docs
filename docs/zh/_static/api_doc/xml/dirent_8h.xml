@@ -1,0 +1,175 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="dirent_8h" kind="file" language="C++">
+    <compoundname>dirent.h</compoundname>
+    <includes local="no">sys/types.h</includes>
+    <includedby refid="dirent_8c" local="yes">components/dirent/dirent.c</includedby>
+    <includedby refid="dirent__empty_8c" local="yes">components/dirent/dirent_empty.c</includedby>
+    <includedby refid="cd_8c" local="no">components/simple_box/cd.c</includedby>
+    <includedby refid="cp_8c" local="no">components/simple_box/cp.c</includedby>
+    <includedby refid="ls_8c" local="no">components/simple_box/ls.c</includedby>
+    <includedby refid="rm_8c" local="no">components/simple_box/rm.c</includedby>
+    <incdepgraph>
+      <node id="1">
+        <label>components/dirent/dirent.h</label>
+        <link refid="dirent_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>sys/types.h</label>
+      </node>
+    </incdepgraph>
+    <invincdepgraph>
+      <node id="2">
+        <label>components/dirent/dirent.c</label>
+        <link refid="dirent_8c"/>
+      </node>
+      <node id="1">
+        <label>components/dirent/dirent.h</label>
+        <link refid="dirent_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+      </node>
+      <node id="3">
+        <label>components/dirent/dirent_empty.c</label>
+        <link refid="dirent__empty_8c"/>
+      </node>
+      <node id="4">
+        <label>components/simple_box/cd.c</label>
+        <link refid="cd_8c"/>
+      </node>
+      <node id="5">
+        <label>components/simple_box/cp.c</label>
+        <link refid="cp_8c"/>
+      </node>
+      <node id="6">
+        <label>components/simple_box/ls.c</label>
+        <link refid="ls_8c"/>
+      </node>
+      <node id="7">
+        <label>components/simple_box/rm.c</label>
+        <link refid="rm_8c"/>
+      </node>
+    </invincdepgraph>
+    <innerclass refid="structdirent" prot="public">dirent</innerclass>
+    <sectiondef kind="typedef">
+      <memberdef kind="typedef" id="dirent_8h_1a805632179a707f8794b35f089c940cb3" prot="public" static="no">
+        <type>struct <ref refid="structDIR" kindref="compound">DIR</ref></type>
+        <definition>typedef struct DIR DIR</definition>
+        <argsstring></argsstring>
+        <name>DIR</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="components/dirent/dirent.h" line="16" column="18" bodyfile="components/dirent/dirent.h" bodystart="16" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="func">
+      <memberdef kind="function" id="dirent_8h_1a4fcc7ee570eeaee1fe6264604b91257f" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="structDIR" kindref="compound">DIR</ref> *</type>
+        <definition>DIR * opendir</definition>
+        <argsstring>(const char *name)</argsstring>
+        <name>opendir</name>
+        <param>
+          <type>const char *</type>
+          <declname>name</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="components/dirent/dirent.h" line="25" column="5" bodyfile="components/dirent/dirent.c" bodystart="21" bodyend="32" declfile="components/dirent/dirent.h" declline="25" declcolumn="5"/>
+      </memberdef>
+      <memberdef kind="function" id="dirent_8h_1a824e3b8c5995631b373ddb65cb674318" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>struct <ref refid="structdirent" kindref="compound">dirent</ref> *</type>
+        <definition>struct dirent * readdir</definition>
+        <argsstring>(DIR *dirp)</argsstring>
+        <name>readdir</name>
+        <param>
+          <type><ref refid="structDIR" kindref="compound">DIR</ref> *</type>
+          <declname>dirp</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="components/dirent/dirent.h" line="26" column="13" bodyfile="components/dirent/dirent.c" bodystart="34" bodyend="52" declfile="components/dirent/dirent.h" declline="26" declcolumn="13"/>
+      </memberdef>
+      <memberdef kind="function" id="dirent_8h_1aaeac2b41e8c2c3a5f91c9bd511a8c0a6" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int closedir</definition>
+        <argsstring>(DIR *dirp)</argsstring>
+        <name>closedir</name>
+        <param>
+          <type><ref refid="structDIR" kindref="compound">DIR</ref> *</type>
+          <declname>dirp</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="components/dirent/dirent.h" line="27" column="5" bodyfile="components/dirent/dirent.c" bodystart="54" bodyend="59" declfile="components/dirent/dirent.h" declline="27" declcolumn="5"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="comment">/*</highlight></codeline>
+<codeline lineno="2"><highlight class="comment"><sp/>*<sp/>Copyright<sp/>(c)<sp/>2025,<sp/>LISTENAI</highlight></codeline>
+<codeline lineno="3"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="4"><highlight class="comment"><sp/>*<sp/>SPDX-License-Identifier:<sp/>Apache-2.0</highlight></codeline>
+<codeline lineno="5"><highlight class="comment"><sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="6"><highlight class="normal"></highlight></codeline>
+<codeline lineno="7"><highlight class="normal"></highlight><highlight class="preprocessor">#ifndef<sp/>_DIRENT_H_</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="8"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>_DIRENT_H_</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="9"><highlight class="normal"></highlight></codeline>
+<codeline lineno="10"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;sys/types.h&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="11"><highlight class="normal"></highlight></codeline>
+<codeline lineno="12"><highlight class="normal"></highlight><highlight class="preprocessor">#ifdef<sp/>__cplusplus</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="13"><highlight class="normal"></highlight><highlight class="keyword">extern</highlight><highlight class="normal"><sp/></highlight><highlight class="stringliteral">&quot;C&quot;</highlight><highlight class="normal"><sp/>{</highlight></codeline>
+<codeline lineno="14"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="15"><highlight class="normal"></highlight></codeline>
+<codeline lineno="16" refid="dirent_8h_1a805632179a707f8794b35f089c940cb3" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="structDIR" kindref="compound">DIR</ref><sp/><ref refid="structDIR" kindref="compound">DIR</ref>;</highlight></codeline>
+<codeline lineno="17" refid="structdirent" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="structdirent" kindref="compound">dirent</ref><sp/>{</highlight></codeline>
+<codeline lineno="18" refid="structdirent_1aaea0878aa0629630d94e180f5dbc22c5" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>ino_t<sp/><ref refid="structdirent_1aaea0878aa0629630d94e180f5dbc22c5" kindref="member">d_ino</ref>;<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>inode<sp/>number</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="19" refid="structdirent_1af812e4ed54eeb48e843efa6fb9a5465f" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>off_t<sp/><ref refid="structdirent_1af812e4ed54eeb48e843efa6fb9a5465f" kindref="member">d_off</ref>;<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>offset<sp/>to<sp/>the<sp/>next<sp/>dirent</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="20" refid="structdirent_1a90dc47836e8ef510437317876368859e" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">unsigned</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">short</highlight><highlight class="normal"><sp/><ref refid="structdirent_1a90dc47836e8ef510437317876368859e" kindref="member">d_reclen</ref>;<sp/></highlight><highlight class="comment">//<sp/>length<sp/>of<sp/>this<sp/>record</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="21" refid="structdirent_1adca3b20d5a245f0d8b9f2aa84844b1ff" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">unsigned</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal"><sp/><ref refid="structdirent_1adca3b20d5a245f0d8b9f2aa84844b1ff" kindref="member">d_type</ref>;<sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>type<sp/>of<sp/>file</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="22" refid="structdirent_1ae52d525c8057131d7f1155fe7039910d" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal"><sp/><ref refid="structdirent_1ae52d525c8057131d7f1155fe7039910d" kindref="member">d_name</ref>[256];<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>filename<sp/>(null-terminated)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="23"><highlight class="normal">};</highlight></codeline>
+<codeline lineno="24"><highlight class="normal"></highlight></codeline>
+<codeline lineno="25"><highlight class="normal"><ref refid="structDIR" kindref="compound">DIR</ref><sp/>*<ref refid="dirent_8h_1a4fcc7ee570eeaee1fe6264604b91257f" kindref="member">opendir</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal"><sp/>*name);</highlight></codeline>
+<codeline lineno="26"><highlight class="normal"></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="structdirent" kindref="compound">dirent</ref><sp/>*<ref refid="dirent_8h_1a824e3b8c5995631b373ddb65cb674318" kindref="member">readdir</ref>(<ref refid="structDIR" kindref="compound">DIR</ref><sp/>*dirp);</highlight></codeline>
+<codeline lineno="27"><highlight class="normal"></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="dirent_8h_1aaeac2b41e8c2c3a5f91c9bd511a8c0a6" kindref="member">closedir</ref>(<ref refid="structDIR" kindref="compound">DIR</ref><sp/>*dirp);</highlight></codeline>
+<codeline lineno="28"><highlight class="normal"></highlight></codeline>
+<codeline lineno="29"><highlight class="normal"></highlight><highlight class="preprocessor">#ifdef<sp/>__cplusplus</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="30"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="31"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="32"><highlight class="normal"></highlight></codeline>
+<codeline lineno="33"><highlight class="normal"></highlight><highlight class="preprocessor">#endif<sp/></highlight><highlight class="comment">/*_DIRENT_H_*/</highlight><highlight class="preprocessor"></highlight></codeline>
+    </programlisting>
+    <location file="components/dirent/dirent.h"/>
+  </compounddef>
+</doxygen>

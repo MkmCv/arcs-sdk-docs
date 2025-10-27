@@ -1,0 +1,5 @@
+var structGP__DMAC__REG__DMA__IMAGE__OUT__BLOCK__LEN__CH8__BITS =
+[
+    [ "CFG_IMAGE_OUT_BLOCK_LEN_CH8", "structGP__DMAC__REG__DMA__IMAGE__OUT__BLOCK__LEN__CH8__BITS.html#abdf25816535f4c91069f6dd051cb9904", null ],
+    [ "RESV_20_31", "structGP__DMAC__REG__DMA__IMAGE__OUT__BLOCK__LEN__CH8__BITS.html#a415c1fd1d5fdac2ba32ac07d70986701", null ]
+];

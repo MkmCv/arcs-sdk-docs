@@ -1,0 +1,9 @@
+var structSDIOD__REG__SMID__FBR1__CONTROL__REG__BITS =
+[
+    [ "FUNC1_EXT_SDIO_IF_CODE", "structSDIOD__REG__SMID__FBR1__CONTROL__REG__BITS.html#af43712aa5cf9429fce1eacf395839bdc", null ],
+    [ "FUNC1_IF_CODE", "structSDIOD__REG__SMID__FBR1__CONTROL__REG__BITS.html#abc26ae676493ae6e3f50b59141e2a04e", null ],
+    [ "FUNCTION1_SUPPORTS_CSA", "structSDIOD__REG__SMID__FBR1__CONTROL__REG__BITS.html#a8b9d50657048b64f38a200f32ff26441", null ],
+    [ "RESV_12_14", "structSDIOD__REG__SMID__FBR1__CONTROL__REG__BITS.html#a590dfdc182f70096203ad4a32e61c39a", null ],
+    [ "RESV_17_31", "structSDIOD__REG__SMID__FBR1__CONTROL__REG__BITS.html#abffa66ba194be1ccc5e98582c4921d48", null ],
+    [ "SPS", "structSDIOD__REG__SMID__FBR1__CONTROL__REG__BITS.html#a212a31fda00756831eb8785aa987d1e2", null ]
+];

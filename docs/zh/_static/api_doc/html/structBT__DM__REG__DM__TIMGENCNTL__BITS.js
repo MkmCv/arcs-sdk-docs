@@ -1,0 +1,7 @@
+var structBT__DM__REG__DM__TIMGENCNTL__BITS =
+[
+    [ "DM_PREFETCH_TIME", "structBT__DM__REG__DM__TIMGENCNTL__BITS.html#aa581e6af55634d2c5287d4adca3c5216", null ],
+    [ "DM_PREFETCHABORT_TIME", "structBT__DM__REG__DM__TIMGENCNTL__BITS.html#a233a878a2bf5948d444c8827862b8550", null ],
+    [ "RESV_26_31", "structBT__DM__REG__DM__TIMGENCNTL__BITS.html#ad0f6f2ce459d197b091f546f1494e50c", null ],
+    [ "RESV_9_15", "structBT__DM__REG__DM__TIMGENCNTL__BITS.html#a1b6e2843bb82371257c671d17a06b481", null ]
+];

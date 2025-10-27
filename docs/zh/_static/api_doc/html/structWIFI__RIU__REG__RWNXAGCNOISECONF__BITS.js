@@ -1,0 +1,7 @@
+var structWIFI__RIU__REG__RWNXAGCNOISECONF__BITS =
+[
+    [ "NOISEPOWESTACIEN", "structWIFI__RIU__REG__RWNXAGCNOISECONF__BITS.html#ac28eb9492e379c9591f743488bd9ffa6", null ],
+    [ "RESV_17_31", "structWIFI__RIU__REG__RWNXAGCNOISECONF__BITS.html#ac6d3f5677af6cb1f8b2b5bc5ac31bbba", null ],
+    [ "RESV_1_15", "structWIFI__RIU__REG__RWNXAGCNOISECONF__BITS.html#a0ff9168dd7f5e65f71e0ea665c236dbd", null ],
+    [ "SNRMEASSEL", "structWIFI__RIU__REG__RWNXAGCNOISECONF__BITS.html#acf0065c323b8bed37745b850efed9ca0", null ]
+];

@@ -1,0 +1,5 @@
+var structWIFI__MDMCFG__REG__FDOCTRL1__BITS =
+[
+    [ "RESV_22_31", "structWIFI__MDMCFG__REG__FDOCTRL1__BITS.html#a41d16d78eac391ee3584325d16bc4b3d", null ],
+    [ "STOSLOPEFORCED", "structWIFI__MDMCFG__REG__FDOCTRL1__BITS.html#af0b5f16282a080dfaea87e1865702a1e", null ]
+];

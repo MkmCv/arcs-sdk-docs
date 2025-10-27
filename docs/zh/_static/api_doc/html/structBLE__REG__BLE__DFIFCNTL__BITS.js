@@ -1,0 +1,10 @@
+var structBLE__REG__BLE__DFIFCNTL__BITS =
+[
+    [ "BLE_ANTSWITCH_BEH", "structBLE__REG__BLE__DFIFCNTL__BITS.html#a81729614db0688adac5e7ef74a4d75be", null ],
+    [ "BLE_IF_WIDTH", "structBLE__REG__BLE__DFIFCNTL__BITS.html#a102bdf7f0951013f0b4552280b20c299", null ],
+    [ "BLE_MSB_LSB_ORDER", "structBLE__REG__BLE__DFIFCNTL__BITS.html#a9245d575a758780441fd0634104b967e", null ],
+    [ "BLE_SAMPREQ_BEH", "structBLE__REG__BLE__DFIFCNTL__BITS.html#a7a00a00919996484ef0de188d911b70a", null ],
+    [ "BLE_SAMPVALID_BEH", "structBLE__REG__BLE__DFIFCNTL__BITS.html#ad568213093dce2a0c0e0204d494a8407", null ],
+    [ "BLE_SYMBOL_ORDER", "structBLE__REG__BLE__DFIFCNTL__BITS.html#a3d6273bbd168c98538e0b11fc99f4dc8", null ],
+    [ "RESV_8_31", "structBLE__REG__BLE__DFIFCNTL__BITS.html#a4c4041271356d1fdc09dbc944c580fc3", null ]
+];

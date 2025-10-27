@@ -1,0 +1,13 @@
+var structNEW__DFE__REG__AGC__INTERRUPT__CLR__BITS =
+[
+    [ "INTR_DFE_SHAREMEM_FINISH_0", "structNEW__DFE__REG__AGC__INTERRUPT__CLR__BITS.html#a5552f9884ca01a93f76f96334c2ec571", null ],
+    [ "INTR_DFE_SHAREMEM_FINISH_1", "structNEW__DFE__REG__AGC__INTERRUPT__CLR__BITS.html#a78a2db9d6eb533705ab25c117a79ba53", null ],
+    [ "INTR_DSSS_SUCC", "structNEW__DFE__REG__AGC__INTERRUPT__CLR__BITS.html#a97862b86bd66a006aef82981aac05814", null ],
+    [ "INTR_DSSS_SYNC_FAIL", "structNEW__DFE__REG__AGC__INTERRUPT__CLR__BITS.html#a726188f25d47bd80fe636bc5579a6977", null ],
+    [ "INTR_OFDM_SYNC_FAIL", "structNEW__DFE__REG__AGC__INTERRUPT__CLR__BITS.html#aff6b9b56f55e71648a7da5f8266ff22a", null ],
+    [ "INTR_RX_ABORT", "structNEW__DFE__REG__AGC__INTERRUPT__CLR__BITS.html#a97a079d2441332cf24168cd82971fe8c", null ],
+    [ "INTR_RX_END", "structNEW__DFE__REG__AGC__INTERRUPT__CLR__BITS.html#a4abfac369628f20881c41c431eb4f76c", null ],
+    [ "INTR_SAT_IND", "structNEW__DFE__REG__AGC__INTERRUPT__CLR__BITS.html#a631fb2358abfcbab255d3edbbe7eb233", null ],
+    [ "INTR_TX_ON", "structNEW__DFE__REG__AGC__INTERRUPT__CLR__BITS.html#ad01ba71d1a7845e578ee49fdd703224e", null ],
+    [ "RESV_9_31", "structNEW__DFE__REG__AGC__INTERRUPT__CLR__BITS.html#a690abda03025b750f3dd87b98ff23387", null ]
+];

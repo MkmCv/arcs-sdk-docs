@@ -1,0 +1,10 @@
+var structWIFI__MACBYPASS__REG__INT__CTRL__BITS =
+[
+    [ "INTERRUPT0_EN", "structWIFI__MACBYPASS__REG__INT__CTRL__BITS.html#aa254f8cb4dd1d1b768d2deab118ebb03", null ],
+    [ "INTERRUPT1_EN", "structWIFI__MACBYPASS__REG__INT__CTRL__BITS.html#a956a39df62ad4f3d7905126661e71b12", null ],
+    [ "INTERRUPT2_EN", "structWIFI__MACBYPASS__REG__INT__CTRL__BITS.html#a1511629cfc7edd02712019a077a2ff32", null ],
+    [ "INTERRUPT3_EN", "structWIFI__MACBYPASS__REG__INT__CTRL__BITS.html#ab82442d54fb00c2e106351fd937ccff1", null ],
+    [ "RESV_17_31", "structWIFI__MACBYPASS__REG__INT__CTRL__BITS.html#a8133987d766431a99fd687fd6f78b679", null ],
+    [ "RESV_4_15", "structWIFI__MACBYPASS__REG__INT__CTRL__BITS.html#a73bc75b797cf6776f3e15d9912fdfe49", null ],
+    [ "RXV_LOCK_EN", "structWIFI__MACBYPASS__REG__INT__CTRL__BITS.html#aa776f2c2b59d3f5b8a4908a108ed3de3", null ]
+];

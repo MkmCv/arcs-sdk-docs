@@ -1,0 +1,25 @@
+var structUART__REG__IRQ__CAUSE__BITS =
+[
+    [ "DTR_FALL", "structUART__REG__IRQ__CAUSE__BITS.html#ae6fd7488b66fef9ca2e226ed666ca68d", null ],
+    [ "DTR_FALL_U", "structUART__REG__IRQ__CAUSE__BITS.html#a430baa9103df7ef007f547ade6ee054f", null ],
+    [ "DTR_RISE", "structUART__REG__IRQ__CAUSE__BITS.html#a180c126854d18cb360ddf4c61d7a28b0", null ],
+    [ "DTR_RISE_U", "structUART__REG__IRQ__CAUSE__BITS.html#a141a75afbf2497df72e58aeb56f3240b", null ],
+    [ "RESV_10_15", "structUART__REG__IRQ__CAUSE__BITS.html#a811a137fb08a9dd9ccd42604e3c92e4f", null ],
+    [ "RESV_26_31", "structUART__REG__IRQ__CAUSE__BITS.html#a3f313b60621895ec8578f1056bc4a936", null ],
+    [ "RX_DATA_AVAILABLE", "structUART__REG__IRQ__CAUSE__BITS.html#a6323dbeb15955cd30056801297a500a6", null ],
+    [ "RX_DATA_AVAILABLE_U", "structUART__REG__IRQ__CAUSE__BITS.html#ac68191c5c73e770a1a159863adc9e9b0", null ],
+    [ "RX_DMA_DONE", "structUART__REG__IRQ__CAUSE__BITS.html#aa4ff5f52f9fa03b4aa4c957f9bbfe0c4", null ],
+    [ "RX_DMA_DONE_U", "structUART__REG__IRQ__CAUSE__BITS.html#a895379f1bf559200546a6cf911280fc1", null ],
+    [ "RX_DMA_TIMEOUT", "structUART__REG__IRQ__CAUSE__BITS.html#aba32508c6e5c2f6ec2b76567b50f1d08", null ],
+    [ "RX_DMA_TIMEOUT_U", "structUART__REG__IRQ__CAUSE__BITS.html#a4d9f6fdc6f4112b6aad0aec5773f25fe", null ],
+    [ "RX_LINE_ERR", "structUART__REG__IRQ__CAUSE__BITS.html#a939fe685d00ae213e7a9f17c6bf11b93", null ],
+    [ "RX_LINE_ERR_U", "structUART__REG__IRQ__CAUSE__BITS.html#a4e26b2d1e3b59c32704d35a49e47cfb6", null ],
+    [ "RX_TIMEOUT", "structUART__REG__IRQ__CAUSE__BITS.html#a45fa7fc68b2039377b9ef2d47edcf81c", null ],
+    [ "RX_TIMEOUT_U", "structUART__REG__IRQ__CAUSE__BITS.html#af6d43813357dc9bb773ac8c6032bc005", null ],
+    [ "TX_DATA_NEEDED", "structUART__REG__IRQ__CAUSE__BITS.html#a66a2d45b621f6decd4264684cad20dee", null ],
+    [ "TX_DATA_NEEDED_U", "structUART__REG__IRQ__CAUSE__BITS.html#aa9545f8b025d8cad6e907eecfc22ca52", null ],
+    [ "TX_DMA_DONE", "structUART__REG__IRQ__CAUSE__BITS.html#a94f4ccdcec4557da63e7fab97edb0bce", null ],
+    [ "TX_DMA_DONE_U", "structUART__REG__IRQ__CAUSE__BITS.html#a7121585e25cce7d734497fff3d67eb26", null ],
+    [ "TX_MODEM_STATUS", "structUART__REG__IRQ__CAUSE__BITS.html#affdaf5b4f663736695bd9efe46af4d66", null ],
+    [ "TX_MODEM_STATUS_U", "structUART__REG__IRQ__CAUSE__BITS.html#a84a052e1232a8dac6abedbfe45f66865", null ]
+];

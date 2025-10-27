@@ -1,0 +1,11 @@
+var structCMN__SYSCFG__REG__PSRAMIO__CFG2__BITS =
+[
+    [ "PSRAMIO_DQ0_RX_CFG", "structCMN__SYSCFG__REG__PSRAMIO__CFG2__BITS.html#af7d65923186f8992b45e272bd4efe2c8", null ],
+    [ "PSRAMIO_DQ1_RX_CFG", "structCMN__SYSCFG__REG__PSRAMIO__CFG2__BITS.html#a1e9a2f33540829bb25c97ce07f0c4839", null ],
+    [ "PSRAMIO_DQ2_RX_CFG", "structCMN__SYSCFG__REG__PSRAMIO__CFG2__BITS.html#ab96c073e4d353a8c9ff11d0dedcb03b1", null ],
+    [ "PSRAMIO_DQ3_RX_CFG", "structCMN__SYSCFG__REG__PSRAMIO__CFG2__BITS.html#a81449b123eaa827fb15a3c0f0ab52220", null ],
+    [ "PSRAMIO_DQ4_RX_CFG", "structCMN__SYSCFG__REG__PSRAMIO__CFG2__BITS.html#a5270aaf615e85c23a531780d8cde365b", null ],
+    [ "PSRAMIO_DQ5_RX_CFG", "structCMN__SYSCFG__REG__PSRAMIO__CFG2__BITS.html#aefcf6c2de4a83436d5bb94f145af300f", null ],
+    [ "PSRAMIO_DQ6_RX_CFG", "structCMN__SYSCFG__REG__PSRAMIO__CFG2__BITS.html#a0bee017f5a39bf9e3b41838a7059c815", null ],
+    [ "PSRAMIO_DQ7_RX_CFG", "structCMN__SYSCFG__REG__PSRAMIO__CFG2__BITS.html#a09f5709ff34da565649ddd5c584a9c37", null ]
+];

@@ -1,0 +1,5 @@
+var structNEW__DFE__REG__NEW__DFE__DEBUG__DIGITAL__GAIN__VALUE__1__BITS =
+[
+    [ "DGAIN_OUT2SOFT_11B", "structNEW__DFE__REG__NEW__DFE__DEBUG__DIGITAL__GAIN__VALUE__1__BITS.html#ab11f2908c799fd9555c30c70a6978cf8", null ],
+    [ "RESV_0_19", "structNEW__DFE__REG__NEW__DFE__DEBUG__DIGITAL__GAIN__VALUE__1__BITS.html#abe0d42fe88198396c08f79dbcb97d28f", null ]
+];

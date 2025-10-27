@@ -1,0 +1,5 @@
+var structGP__DMAC__REG__DMA__DEC__OUT2D__BYPASS__BITS =
+[
+    [ "CFG_DEC_OUT2D_BYPASS", "structGP__DMAC__REG__DMA__DEC__OUT2D__BYPASS__BITS.html#ac9b5283972df771315dd5643be0ad267", null ],
+    [ "RESV_4_31", "structGP__DMAC__REG__DMA__DEC__OUT2D__BYPASS__BITS.html#a9303d2e6dc3686022a65ec4c5d1191a9", null ]
+];

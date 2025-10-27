@@ -1,0 +1,7 @@
+var structNEW__DFE__REG__TX__CFR__TPC2__3__PARA0__BITS =
+[
+    [ "REG_CFR_TPC2_THRPOWERLOG2", "structNEW__DFE__REG__TX__CFR__TPC2__3__PARA0__BITS.html#a71830701a5266661e969f8b8f691e2f0", null ],
+    [ "REG_CFR_TPC3_THRPOWERLOG2", "structNEW__DFE__REG__TX__CFR__TPC2__3__PARA0__BITS.html#a3c3dff8fbd733baee35bfd1c0d388e72", null ],
+    [ "RESV_15_15", "structNEW__DFE__REG__TX__CFR__TPC2__3__PARA0__BITS.html#a45eb167461048a566d99db3b34ac5e87", null ],
+    [ "RESV_31_31", "structNEW__DFE__REG__TX__CFR__TPC2__3__PARA0__BITS.html#a993234a20b461f88e7173098c832613c", null ]
+];

@@ -1,0 +1,5 @@
+var structWIFI__MDMCFG__REG__LDPCDECSTAT0__BITS =
+[
+    [ "LDPCCOUNT", "structWIFI__MDMCFG__REG__LDPCDECSTAT0__BITS.html#a4b4fc8acfc6eafb0db3caab4fde6f716", null ],
+    [ "LDPCFFTOVCOUNT", "structWIFI__MDMCFG__REG__LDPCDECSTAT0__BITS.html#a9f582fb141925de4b99d818b504c1736", null ]
+];

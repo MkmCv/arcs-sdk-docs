@@ -1,0 +1,7 @@
+var structNEW__DFE__REG__THRESHOLD__JUDGE__BITS =
+[
+    [ "REG_TH_DOWN_JUDGE", "structNEW__DFE__REG__THRESHOLD__JUDGE__BITS.html#a26c749dc7f42b35b435340dcb7971bec", null ],
+    [ "REG_TH_UP_JUDGE", "structNEW__DFE__REG__THRESHOLD__JUDGE__BITS.html#a14ab58605a3f7e2044226fc266f877b8", null ],
+    [ "RESV_10_15", "structNEW__DFE__REG__THRESHOLD__JUDGE__BITS.html#abf133cc3963ee3792c99ab2af01a40ac", null ],
+    [ "RESV_24_31", "structNEW__DFE__REG__THRESHOLD__JUDGE__BITS.html#a97399eb2456a3135bd67744c0803287f", null ]
+];

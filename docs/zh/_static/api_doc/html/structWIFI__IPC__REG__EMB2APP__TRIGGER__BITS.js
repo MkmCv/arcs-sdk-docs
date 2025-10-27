@@ -1,0 +1,4 @@
+var structWIFI__IPC__REG__EMB2APP__TRIGGER__BITS =
+[
+    [ "EMB2APP_TRIGGER", "structWIFI__IPC__REG__EMB2APP__TRIGGER__BITS.html#aa1f10137d8657b88bff23d07ebe5ba5c", null ]
+];

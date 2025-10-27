@@ -1,0 +1,9 @@
+var structWIFI__RIU__REG__RWNXAGCRAMP__BITS =
+[
+    [ "RAMPDNGAPQDB", "structWIFI__RIU__REG__RWNXAGCRAMP__BITS.html#a6182366553519dfeade058804eedf87c", null ],
+    [ "RAMPDNNDLINDEX", "structWIFI__RIU__REG__RWNXAGCRAMP__BITS.html#aef0d2179061dd35d3fc9e94954478bee", null ],
+    [ "RAMPUPGAPQDB", "structWIFI__RIU__REG__RWNXAGCRAMP__BITS.html#a68f75607a3f13b516eaae9b130f017b8", null ],
+    [ "RAMPUPNDLINDEX", "structWIFI__RIU__REG__RWNXAGCRAMP__BITS.html#afc0f84bacf0c767cac32cd4c531016af", null ],
+    [ "RESV_11_15", "structWIFI__RIU__REG__RWNXAGCRAMP__BITS.html#ae30f60fcc359974a30a93be1a329caa9", null ],
+    [ "RESV_27_31", "structWIFI__RIU__REG__RWNXAGCRAMP__BITS.html#ac0b536b1421e8bb904908362742cd7f4", null ]
+];

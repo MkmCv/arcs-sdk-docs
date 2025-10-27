@@ -1,0 +1,1219 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="cfg__cmd_8h" kind="file" language="C++">
+    <compoundname>cfg_cmd.h</compoundname>
+    <innerclass refid="structcfgrwnx__msg__hdr" prot="public">cfgrwnx_msg_hdr</innerclass>
+    <innerclass refid="structcfgrwnx__msg" prot="public">cfgrwnx_msg</innerclass>
+    <innerclass refid="structcfgrwnx__resp" prot="public">cfgrwnx_resp</innerclass>
+    <sectiondef kind="enum">
+      <memberdef kind="enum" id="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04" prot="public" static="no" strong="no">
+        <type></type>
+        <name>cfgrwnx_msg_index</name>
+        <enumvalue id="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a800cbbaa0f45e5020d623fd4d982d8ec" prot="public">
+          <name>CFGRWNX_HW_FEATURE_CMD</name>
+          <initializer>= 1</initializer>
+          <briefdescription>
+<para>Sent by supplicant to retrieve HW capability (param: none) </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a5d1086aebe0e80ccabe572f7d6a9bbfa" prot="public">
+          <name>CFGRWNX_HW_FEATURE_RESP</name>
+          <briefdescription>
+<para>Response to CFGRWNX_HW_FEATURE_CMD (param: cfgrwnx_hw_feature) </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a1c9bb9779fa1a8cd7f2345c0d208896d" prot="public">
+          <name>CFGRWNX_GET_CAPA_CMD</name>
+          <briefdescription>
+<para>Sent by supplicant to retrieve FW capability (param: none) </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a92e06bc38985de4df6cea3b35fd9c344" prot="public">
+          <name>CFGRWNX_GET_CAPA_RESP</name>
+          <briefdescription>
+<para>Response to CFGRWNX_GET_CAPA_CMD (param: none) </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04ac2c55949ec96859bbfbe45cd40cda0c5" prot="public">
+          <name>CFGRWNX_SET_KEY_CMD</name>
+          <briefdescription>
+<para>Sent by Supplicant to install/remove Encryption key (param: cfgrwnx_set_key) </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a74c32e6aacf05f6ace4db1d97390a3ba" prot="public">
+          <name>CFGRWNX_SET_KEY_RESP</name>
+          <briefdescription>
+<para>Response to CFGRWNX_SET_KEY_CMD (param: <ref refid="structcfgrwnx__resp" kindref="compound">cfgrwnx_resp</ref>) </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a4fc34add1d7fdbaffb60fb98b11a529c" prot="public">
+          <name>CFGRWNX_SCAN_CMD</name>
+          <briefdescription>
+<para>Sent by Supplicant to start a SCAN (param: cfgrwnx_scan) </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04aeec6e5c7c6e36d03bfd37b2e76a320fc" prot="public">
+          <name>CFGRWNX_SCAN_RESP</name>
+          <briefdescription>
+<para>Response to CFGRWNX_SCAN_CMD (param: <ref refid="structcfgrwnx__resp" kindref="compound">cfgrwnx_resp</ref>) </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04ab7216cc8d112d15b62483054c558465d" prot="public">
+          <name>CFGRWNX_API_SCANU_STAT</name>
+          <briefdescription>
+<para>Event sent when query scanu stat (param: cfgrwnx_scanu_stat) </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04ac79c8d5a86157e2fc2011acbf3d11965" prot="public">
+          <name>CFGRWNX_API_SCANU_STAT_RESP</name>
+          <briefdescription>
+<para>Event sent when query scanu stat (param: cfgrwnx_scanu_stat_resp) </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a535677415fb7ad70dd6c2aaf6fcd83f6" prot="public">
+          <name>CFGRWNX_SCAN_DONE_EVENT</name>
+          <briefdescription>
+<para>Event sent when scan is done (param: cfgrwnx_scan_completed) </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a2654e3acf2469d40cb725bf2cf70e5b6" prot="public">
+          <name>CFGRWNX_SCAN_RESULT_EVENT</name>
+          <briefdescription>
+<para>Event sent when a new AP is found (param: cfgrwnx_scan_result) </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a0f32963ac1515b33a641b1505209e437" prot="public">
+          <name>CFGRWNX_CONNECT_CMD</name>
+          <briefdescription>
+<para>Sent by supplicant to initiate a connection (param: cfgrwnx_connect) </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a95e08db7198149e3eb870f29a319dc15" prot="public">
+          <name>CFGRWNX_CONNECT_RESP</name>
+          <briefdescription>
+<para>Response to CFGRWNX_CONNECT_CMD (param: <ref refid="structcfgrwnx__resp" kindref="compound">cfgrwnx_resp</ref>) </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04abe07400fc69e3da5b835992cfba90883" prot="public">
+          <name>CFGRWNX_CONNECT_EVENT</name>
+          <briefdescription>
+<para>Event sent when the connection is finished (param: cfgrwnx_connect_event) </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a71efc1f56d482a2df1d04532ebe82253" prot="public">
+          <name>CFGRWNX_DISCONNECT_CMD</name>
+          <briefdescription>
+<para>Sent by supplicant to end a connection (param: cfgrwnx_disconnect) </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a38e54f29c29f6483dfb5081599e24cc0" prot="public">
+          <name>CFGRWNX_DISCONNECT_RESP</name>
+          <briefdescription>
+<para>Response to CFGRWNX_DISCONNECT_CMD (param: <ref refid="structcfgrwnx__resp" kindref="compound">cfgrwnx_resp</ref>) </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a10fe913ad80f44afac130918d0b034a2" prot="public">
+          <name>CFGRWNX_DISCONNECT_EVENT</name>
+          <briefdescription>
+<para>Event sent if the connection is lost (param: cfgrwnx_disconnect_event) </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a5c3e7b8928f91e46dc38dca42a1ccded" prot="public">
+          <name>CFGRWNX_CTRL_PORT_CMD</name>
+          <briefdescription>
+<para>Sent by supplicant to open/close a control port (param: cfgrwnx_ctrl_port) </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a394ec093a277344f8370c1f78ac7e880" prot="public">
+          <name>CFGRWNX_CTRL_PORT_RESP</name>
+          <briefdescription>
+<para>Response to CFGRWNX_CTRL_PORT_CMD (param: <ref refid="structcfgrwnx__resp" kindref="compound">cfgrwnx_resp</ref>) </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a5d56d55e72b7f9552de319a222e736c6" prot="public">
+          <name>CFGRWNX_MIC_FAILURE_EVENT</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+<para>Event sent if a Michael MIC failure is detected (param: cfgrwnx_mic_failure_event) </para>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a783c2af7285ee70f9af27de945c82337" prot="public">
+          <name>CFGRWNX_SYS_STATS_CMD</name>
+          <briefdescription>
+<para>Sent by Application to retrieve system statistics (param: none) </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a82e62c79b6d8f653e25573cb3cf544df" prot="public">
+          <name>CFGRWNX_SYS_STATS_RESP</name>
+          <briefdescription>
+<para>Response to CFGRWNX_SYS_STATS_CMD (param: cfgrwnx_sys_stats_resp) </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a173b1190399495028de69a52ccdb2630" prot="public">
+          <name>CFGRWNX_SCAN_RESULTS_CMD</name>
+          <briefdescription>
+<para>Sent by smartconfig to obtain scan results (param: none) </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a0b776bf209c694a520182b9ea9cd9a93" prot="public">
+          <name>CFGRWNX_SCAN_RESULTS_RESP</name>
+          <briefdescription>
+<para>Response to CFGRWNX_SCAN_RESULTS_CMD (param: cfgrwnx_scan_results_resp) </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04af8a2cc53aa9ec135c3b65351cbaa4f53" prot="public">
+          <name>CFGRWNX_LIST_FEATURES_CMD</name>
+          <briefdescription>
+<para>Sent by Application to retrieve FW/PHY supported features (param: none) </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04aa63e72b7a8b1e8dcdd77616b5488e9ca" prot="public">
+          <name>CFGRWNX_LIST_FEATURES_RESP</name>
+          <briefdescription>
+<para>Response to CFGRWNX_LIST_FEATURES_CMD (param: cfgrwnx_list_features_resp) </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a9da96c719ec241761c10edcde01b925f" prot="public">
+          <name>CFGRWNX_SET_VIF_TYPE_CMD</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+<para>Sent to change the type of an vif at MAC level. MAC VIF is deleted (if it exists) and re-created with the new type (unless type is VIF_UNKNOWN) (param: cfgrwnx_set_vif_type) </para>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a1ecb7cc7e191617a1a4e6357af55389d" prot="public">
+          <name>CFGRWNX_SET_VIF_TYPE_RESP</name>
+          <briefdescription>
+<para>Response to CFGRWNX_SET_VIF_TYPE_CMD (param: <ref refid="structcfgrwnx__resp" kindref="compound">cfgrwnx_resp</ref>) </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a0690086b72aba9377927f5de34cae50a" prot="public">
+          <name>CFGRWNX_MONITOR_CFG_CMD</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+<para>Sent by Application to configure a monitor interface (param: cfgrwnx_monitor_cfg) </para>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a227daca3be906c63fcc378c9e0a2a038" prot="public">
+          <name>CFGRWNX_MONITOR_CFG_RESP</name>
+          <briefdescription>
+<para>Response to CFGRWNX_MONITOR_CFG_CMD (param: <ref refid="structcfgrwnx__resp" kindref="compound">cfgrwnx_resp</ref>) </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a7d12a456c459c39d6527b2fbed5c62ea" prot="public">
+          <name>CFGRWNX_RX_MGMT_EVENT</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+<para>Event sent by the RX task when management frame is forwarded by the wifi task (param: cfgrwnx_rx_mgmt_event) </para>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a839f0a994b2fe158b27324acb8e823b5" prot="public">
+          <name>CFGRWNX_RX_SPURIOUS_EVENT</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+<para>Event sent by the RX task when spurious frame (i.e. clas 2/3 frame sent by unknown sta) is received. (param: cfgrwnx_rx_spurious_event) </para>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04ab48b3fae4035847a9dd0bdd3ef1bd49a" prot="public">
+          <name>CFGRWNX_TX_STATUS_EVENT</name>
+          <briefdescription>
+<para>Event to defer TX status processing (param: cfgrwnx_tx_status_event) </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a77c97b6df761eb65704eb44dabe7c998" prot="public">
+          <name>CFGRWNX_EXTERNAL_AUTH_EVENT</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+<para>Event sent by wifi task to request external authentication (i.e. Supplicant will do the authentication procedure for the wifi task, used for SAE) (param: cfgrwnx_external_auth_event) </para>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04aa800eebb0a2df4f06dd5298f8053f3e3" prot="public">
+          <name>CFGRWNX_EXTERNAL_AUTH_STATUS_RESP</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+<para>Sent by Supplicant to pass external authentication status (param: cfgrwnx_external_auth_status) </para>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a93d35f5680d7d2b217837f94c289a8aa" prot="public">
+          <name>CFGRWNX_START_AP_CMD</name>
+          <briefdescription>
+<para>Sent by Supplicant to start an AP (param: cfgrwnx_start_ap) </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04ab4476d21fd87821b75d36f12b3ca8781" prot="public">
+          <name>CFGRWNX_START_AP_RESP</name>
+          <briefdescription>
+<para>Response to CFGRWNX_START_AP_CMD (param: <ref refid="structcfgrwnx__resp" kindref="compound">cfgrwnx_resp</ref>) </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a3dee60b8275dbe9d3c48fad2db430eba" prot="public">
+          <name>CFGRWNX_STOP_AP_CMD</name>
+          <briefdescription>
+<para>Sent by Supplicant to stop an AP (param: cfgrwnx_stop_ap) </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04aa4b9f93360d192597f1af88a10987749" prot="public">
+          <name>CFGRWNX_STOP_AP_RESP</name>
+          <briefdescription>
+<para>Response to CFGRWNX_STOP_AP_CMD (param: <ref refid="structcfgrwnx__resp" kindref="compound">cfgrwnx_resp</ref>) </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a77b7f0f04fb27918bbc317ccc4f3f9c1" prot="public">
+          <name>CFGRWNX_SET_EDCA_CMD</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+<para>Sent by Supplicant to configure EDCA parameter for one AC (param: cfgrwnx_set_edca) </para>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a2637a0eb9aab6ae0a49795614a93f494" prot="public">
+          <name>CFGRWNX_SET_EDCA_RESP</name>
+          <briefdescription>
+<para>Response to CFGRWNX_SET_EDCA_CMD (param: <ref refid="structcfgrwnx__resp" kindref="compound">cfgrwnx_resp</ref>) </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a964757fd9de5d1a9d74b7bb4d9d79f40" prot="public">
+          <name>CFGRWNX_BCN_UPDATE_CMD</name>
+          <briefdescription>
+<para>Sent by Supplicant to update the beacon (param: cfgrwnx_bcn_update) </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a4672b7e0e89f2fd0752a8edd4540deb9" prot="public">
+          <name>CFGRWNX_BCN_UPDATE_RESP</name>
+          <briefdescription>
+<para>Response to CFGRWNX_BCN_UPDATE (param: <ref refid="structcfgrwnx__resp" kindref="compound">cfgrwnx_resp</ref>) </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04aeb657e73d9854f095b565881040aac17" prot="public">
+          <name>CFGRWNX_STA_ADD_CMD</name>
+          <briefdescription>
+<para>Send by supplicant to register a new Station (param: cfgrwnx_sta_add) </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04ad47ec49f5fcd3825bc556e8c1df9d130" prot="public">
+          <name>CFGRWNX_STA_ADD_RESP</name>
+          <briefdescription>
+<para>Response to CFGRWNX_STA_ADD_CMD (param: <ref refid="structcfgrwnx__resp" kindref="compound">cfgrwnx_resp</ref>) </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04aa4e7bfca3daf4edbce718c77bbd9191f" prot="public">
+          <name>CFGRWNX_STA_REMOVE_CMD</name>
+          <briefdescription>
+<para>Send by supplicant to un-register a Station (param: cfgrwnx_sta_remove) </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a15ab17fd9286fcd1afd0614d26828bcc" prot="public">
+          <name>CFGRWNX_STA_REMOVE_RESP</name>
+          <briefdescription>
+<para>Response to CFGRWNX_STA_REMOVE_CMD (param: <ref refid="structcfgrwnx__resp" kindref="compound">cfgrwnx_resp</ref>) </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a198a2e1749f18bacdd7f9085252efc8d" prot="public">
+          <name>CFGRWNX_KEY_SEQNUM_CMD</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+<para>Send by supplicant to retrieve Key current sequence number (param: cfgrwnx_key_seqnum) </para>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04ad36362e9cf6dbe8c2e74e7edf4de1b10" prot="public">
+          <name>CFGRWNX_KEY_SEQNUM_RESP</name>
+          <briefdescription>
+<para>Response to CFGRWNX_KEY_SEQNUM_CMD (param: cfgrwnx_key_seqnum_resp) </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04af33ebafac53a5d2f1dd7fc7841a78aa8" prot="public">
+          <name>CFGRWNX_SET_PS_MODE_CMD</name>
+          <briefdescription>
+<para>Enable Power Save (param: cfgrwnx_set_ps_mode) </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a0c0d0bf47b5e999d906fbd155c25d49a" prot="public">
+          <name>CFGRWNX_SET_PS_MODE_RESP</name>
+          <briefdescription>
+<para>Response to CFGRWNX_SET_PS_MODE_CMD (param: <ref refid="structcfgrwnx__resp" kindref="compound">cfgrwnx_resp</ref>) </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a6a67d29cd26d6194b47573f52469657b" prot="public">
+          <name>CFGRWNX_GET_STA_INFO_CMD</name>
+          <briefdescription>
+<para>Request statistics information for a station (param: cfgrwnx_get_sta_info) </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a8d82007d0392e395958e60a683971903" prot="public">
+          <name>CFGRWNX_GET_STA_INFO_RESP</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+<para>Response to CFGRWNX_GET_STA_INFO_CMD with statistics of the station (param: cfgrwnx_get_sta_info_resp) </para>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04ade50f41f2f36bfcded4f4b40dac32c7a" prot="public">
+          <name>CFGRWNX_PROBE_CLIENT_CMD</name>
+          <briefdescription>
+<para>Request to probe if a client is still present (param: cfgrwnx_probe_client) </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a821417319ae1a6eb1c23dbcc2df10f63" prot="public">
+          <name>CFGRWNX_PROBE_CLIENT_RESP</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+<para>Response to CFGRWNX_PROBE_CLIENT_CMD. Only indicates if request was valid or not. The actual status will be in CFGRWNX_PROBE_CLIENT_EVENT (param: <ref refid="structcfgrwnx__resp" kindref="compound">cfgrwnx_resp</ref>) </para>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a7dbf4b12a00b0a33c1a922b57041ed26" prot="public">
+          <name>CFGRWNX_PROBE_CLIENT_EVENT</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+<para>Event sent after receiving CFGRWNX_PROBE_CLIENT_CMD, to indicate the actual client status (param: cfgrwnx_probe_client_event) </para>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a7a05bcae96a129398bde3be591b50175" prot="public">
+          <name>CFGRWNX_REMAIN_ON_CHANNEL_CMD</name>
+          <briefdescription>
+<para>Request to remain on specific channel (param: cfgrwnx_remain_on_channel) </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04ab12815619f9f9ad4c3c347c54a657a9a" prot="public">
+          <name>CFGRWNX_REMAIN_ON_CHANNEL_RESP</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+<para>Response to CFGRWNX_REMAIN_ON_CHANNEL_CMD. Only indicates if request was valid or not. The actual status will be in CFGRWNX_REMAIN_ON_CHANNEL_EVENT (param: <ref refid="structcfgrwnx__resp" kindref="compound">cfgrwnx_resp</ref>) </para>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a8198649d3a4200662d5496d6f985202d" prot="public">
+          <name>CFGRWNX_REMAIN_ON_CHANNEL_EVENT</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+<para>Event sent after receiving CFGRWNX_REMAIN_ON_CHANNEL_CMD, to indicate that the procedure is completed (param: cfgrwnx_remain_on_channel_event) </para>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04ac784a27ee7eb59e379cd6b6dd3c5f4df" prot="public">
+          <name>CFGRWNX_CANCEL_REMAIN_ON_CHANNEL_CMD</name>
+          <briefdescription>
+<para>Request to cancel remain on channel (param: cfgrwnx_cancel_remain_on_channel) </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04aa2a786a3ea3fad5c96f65feaf2009e17" prot="public">
+          <name>CFGRWNX_CANCEL_REMAIN_ON_CHANNEL_RESP</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+<para>Response to CFGRWNX_CANCEL_REMAIN_ON_CHANNEL_CMD. Only indicates if request was valid or not. The actual status will be in CFGRWNX_CANCEL_REMAIN_ON_CHANNEL_EVENT (param: <ref refid="structcfgrwnx__resp" kindref="compound">cfgrwnx_resp</ref>) </para>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a2d22465687e8e6e337b61628eb8ce29e" prot="public">
+          <name>CFGRWNX_REMAIN_ON_CHANNEL_EXP_EVENT</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+<para>Event sent after receiving CFGRWNX_CANCEL_REMAIN_ON_CHANNEL_CMD, to indicate that the procedure is completed (param: cfgrwnx_remain_on_channel_event) </para>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04ad76515ff25044f62439d5599ac29d496" prot="public">
+          <name>CFGRWNX_RC_CMD</name>
+          <briefdescription>
+<para>Request RC statistics for a station (param: cfgrwnx_rc) </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04aeba57763bcdf8ccabd22a93339630f40" prot="public">
+          <name>CFGRWNX_RC_RESP</name>
+          <briefdescription>
+<para>Response to CFGRWNX_RC_CMD with the RC statisticts (param: cfgrwnx_rc_result) </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a13510df6aec49d28ad8be309fe60c0b2" prot="public">
+          <name>CFGRWNX_P2P_NOA_CMD</name>
+          <briefdescription>
+<para>Request by Application to setup NOA protocol (param: cfgrwnx_p2p_noa_cmd) </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04ad3a30efcbfd6fd2f75f9d1b8ebf088aa" prot="public">
+          <name>CFGRWNX_P2P_NOA_RESP</name>
+          <briefdescription>
+<para>Response to CFGRWNX_P2P_NOA_CMD (param: <ref refid="structcfgrwnx__resp" kindref="compound">cfgrwnx_resp</ref>) </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a1457fe8fdc1b093d91598964af08ef88" prot="public">
+          <name>CFGRWNX_RC_SET_RATE_CMD</name>
+          <briefdescription>
+<para>Request to set RC rate (param: cfgrwnx_rc_set_rate) </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a88df4f0359cbca5f67af279bc09b1e9d" prot="public">
+          <name>CFGRWNX_RC_SET_RATE_RESP</name>
+          <briefdescription>
+<para>Response to CFGRWNX_RC_SET_RATE_CMD (param: <ref refid="structcfgrwnx__resp" kindref="compound">cfgrwnx_resp</ref>) </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04ac9a1ab4e31216aa615d752c1a93df6b0" prot="public">
+          <name>CFGRWNX_JOIN_MESH_CMD</name>
+          <briefdescription>
+<para>Request to join a mesh network (param: cfgrwnx_join_mesh_cmd) </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a6c26d80746693da4b65c95f6ac99f045" prot="public">
+          <name>CFGRWNX_JOIN_MESH_RESP</name>
+          <briefdescription>
+<para>Response to CFGRWNX_JOIN_MESH_CMD (param: <ref refid="structcfgrwnx__resp" kindref="compound">cfgrwnx_resp</ref>) </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04ad60d19cb3298e166e1ef4c7431b442ce" prot="public">
+          <name>CFGRWNX_LEAVE_MESH_CMD</name>
+          <briefdescription>
+<para>Request to leave a mesh network (param: cfgrwnx_leave_mesh_cmd) </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a8f975900faf072b672b4933c29f89843" prot="public">
+          <name>CFGRWNX_LEAVE_MESH_RESP</name>
+          <briefdescription>
+<para>Response to CFGRWNX_LEAVE_MESH_CMD (param: <ref refid="structcfgrwnx__resp" kindref="compound">cfgrwnx_resp</ref>) </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a1e2972f3e83b7ec2bd07bbc938de07e3" prot="public">
+          <name>CFGRWNX_MESH_PEER_UPDATE_NTF_CMD</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+<para>Notification that a connection has been established or lost (param: cfgrwnx_mesh_peer_update_ntf) </para>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a16321c5bbca1942e93479e1ee396a0c6" prot="public">
+          <name>CFGRWNX_MESH_PEER_UPDATE_NTF_RESP</name>
+          <briefdescription>
+<para>Response to CFGRWNX_MESH_PEER_UPDATE_NTF_CMD (param: <ref refid="structcfgrwnx__resp" kindref="compound">cfgrwnx_resp</ref>) </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04ab2baa107189a9ad1d02987114c91a11f" prot="public">
+          <name>CFGRWNX_NEW_PEER_CANDIDATE_EVENT</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+<para>Notification of a new peer candidate MESH (param: cfgrwnx_new_peer_candidate_event) </para>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04ae30258cb5245795472f79411548c2933" prot="public">
+          <name>CFGRWNX_FTM_START_CMD</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+<para>Request by Application to setup a FTM measurement (param: cfgrwnx_ftm_start_cmd) </para>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04ac43c412826519bbafece7c20126bed22" prot="public">
+          <name>CFGRWNX_FTM_START_RESP</name>
+          <briefdescription>
+<para>Response to CFGRWNX_FTM_START_CMD (param: <ref refid="structcfgrwnx__resp" kindref="compound">cfgrwnx_resp</ref>) </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a8c4882c9eec45a82cdb6958e67df6542" prot="public">
+          <name>CFGRWNX_FTM_DONE_EVENT</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+<para>Event sent after receiving CFGRWNX_FTM_START_CMD, to indicate that the procedure is completed (param: cfgrwnx_ftm_done_event) </para>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a3e8581b9f3299e7f40adfee7ee24e51c" prot="public">
+          <name>CFGRWNX_RX_FILTER_SET_CMD</name>
+          <briefdescription>
+<para>Request update of RX filter set in MACHW (param: cfgrwnx_rx_filter) </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a2cf4be00826c64628c89c16df2516488" prot="public">
+          <name>CFGRWNX_RX_FILTER_SET_RESP</name>
+          <briefdescription>
+<para>Response to CFGRWNX_RX_FILTER_SET_CMD (param: none) </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a72e5f029724046ac338334aeb9340d29" prot="public">
+          <name>CFGRWNX_TWT_SETUP_CMD</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+<para>Request to start/update an individual TWT agreement (param: cfgrwnx_twt_setup_cmd) </para>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a96f10ac060735903fb883c1cdfc58779" prot="public">
+          <name>CFGRWNX_TWT_SETUP_RESP</name>
+          <briefdescription>
+<para>Response to CFGRWNX_TWT_SETUP_CMD (param: <ref refid="structcfgrwnx__resp" kindref="compound">cfgrwnx_resp</ref>) </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a9491491844c3450e81306c92dcbaf542" prot="public">
+          <name>CFGRWNX_TWT_TEARDOWN_CMD</name>
+          <briefdescription>
+<para>Request to end an individual TWT agreement (param: cfgrwnx_twt_teardown_cmd) </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a4081ef26f340dadde2d112ec6ba6a8a9" prot="public">
+          <name>CFGRWNX_TWT_TEARDOWN_RESP</name>
+          <briefdescription>
+<para>Response to CFGRWNX_TWT_TEARDOWN_CMD (param: <ref refid="structcfgrwnx__resp" kindref="compound">cfgrwnx_resp</ref>) </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a0b7e5a27907ec5fc99048abc30629436" prot="public">
+          <name>CFGRWNX_TWT_EVENT</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+<para>Event sent after receiving response to a TWT S1G action frame (setup or teardown) (param: cfgrwnx_twt_event) </para>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04ab30980062d5a7a61a902ba7c20a08bca" prot="public">
+          <name>CFGRWNX_RX_UNPROT_MGMT_EVENT</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+<para>Event sent when unprotected management frame is received in a SA with PMF enabled. (param: cfgrwnx_rx_unprot_mgmt_event) </para>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a13c4f5d1650f325999516cd07d92dac7" prot="public">
+          <name>CFGRWNX_IF_ADD_CMD</name>
+          <briefdescription>
+<para>Add a new interface (param: cfgrwnx_if_add) </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a827cf38faf791a55e00d1b944f0dbbda" prot="public">
+          <name>CFGRWNX_IF_ADD_RESP</name>
+          <briefdescription>
+<para>Response to CFGRWNX_IF_ADD_CMD (param: cfgrwnx_if_add_resp) </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a5034aecbadd79389b015251e6b5bc24e" prot="public">
+          <name>CFGRWNX_IF_REMOVE_CMD</name>
+          <briefdescription>
+<para>Remove a new interface (param: cfgrwnx_if_remove) </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a8a719c20b122e5a1df2212c8030ba82f" prot="public">
+          <name>CFGRWNX_IF_REMOVE_RESP</name>
+          <briefdescription>
+<para>Response to CFGRWNX_IF_REMOVE_CMD (param: cfgrwnx_if_remove_resp) </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a49b3f1f050592d844a171379241c7573" prot="public">
+          <name>CFGRWNX_SET_IP_CMD</name>
+          <briefdescription>
+<para>Set IP address. </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a879a4d0ad297582674cb7e086c9a0cd7" prot="public">
+          <name>CFGRWNX_CLI_CMD</name>
+          <briefdescription>
+<para>CLI command (param: cfgrwnx_cli_cmd) </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04ac388b618bd08e192a1a291b6d1dd21da" prot="public">
+          <name>CFGRWNX_CONNECT_IPC_EVENT</name>
+          <briefdescription>
+<para>IPC event for connection (param: cfgrwnx_connect_ipc_event) </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04ac552a126a9bd94b92d718e6b56d2b59f" prot="public">
+          <name>CFGRWNX_SET_CONTROL_PORT_EVENT</name>
+          <briefdescription>
+<para>Control port setting. </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a3c15522ac59765cba6456554a82ab83e" prot="public">
+          <name>CFGRWNX_TX_DATA_CMD</name>
+          <briefdescription>
+<para>Send data frame. </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04ae5f505cf2d22faf0dd4709b9ffa7f0e3" prot="public">
+          <name>CFGRWNX_RX_DATA_EVENT</name>
+          <briefdescription>
+<para>Reveive data frame. </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a4c606a4d8a1a5d32766aa8e84b1306e5" prot="public">
+          <name>CFGRWNX_RSSI_STATUS_EVENT</name>
+          <briefdescription>
+<para>RSSI indication. </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04ab816a73b4d2b8a7aa0b59b0d639635bb" prot="public">
+          <name>CFGRWNX_TX_CREDITS_UPDATE_EVENT</name>
+          <briefdescription>
+<para>TX frame credits updating indication. </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a0097affd4d9ccf97ee4ab7ce6d3c1c94" prot="public">
+          <name>CFGRWNX_CMD_TX_CREDITS_UPDATE_EVENT</name>
+          <briefdescription>
+<para>Command credits updating indication from FW to host. </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04aea725d33d77eb15b0e909a28ab20d533" prot="public">
+          <name>CFGRWNX_RESET_FW_CMD</name>
+          <briefdescription>
+<para>Scan result indication. </para>
+          </briefdescription>
+          <detaileddescription>
+<para>Reset FW </para>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a887a44dd031c8565a879fccf5aec463a" prot="public">
+          <name>CFGRWNX_SET_PASSPHRASE_CMD</name>
+          <briefdescription>
+<para>Set passphrase. </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04ae0512c800bd3d7e6efbf669a9b9e4b11" prot="public">
+          <name>CFGRWNX_SET_MAC_CMD</name>
+          <briefdescription>
+<para>Set MAC address for the interfaces. </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a55cc1b400a96c17b300527ab6013a8a7" prot="public">
+          <name>CFGRWNX_CONFIG_CMD</name>
+          <briefdescription>
+<para>Set config. </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a18284b3ba47da97d56c939f0794b2c06" prot="public">
+          <name>CFGRWNX_CONFIG_RESP</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a2ea66b93d981e0fbdff99b469944a205" prot="public">
+          <name>CFGRWNX_POWER_ON_CMD</name>
+          <briefdescription>
+<para>Power on/off WiFi. </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a58d27b8f947669537cc3a8a34c0d6bd7" prot="public">
+          <name>CFGRWNX_GOT_IP_CMD</name>
+          <briefdescription>
+<para>GOT IP CMD. </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a0de4e092df0cc48f0e819655dc0d2051" prot="public">
+          <name>CFGRWNX_GOT_IP_RESP</name>
+          <briefdescription>
+<para>GOT IP RESP. </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04ac250b14efa77def51ce28cbba32510a5" prot="public">
+          <name>CFGRWNX_SET_SEV_FILTER_CMD</name>
+          <briefdescription>
+<para>Set dbg log level (param: cfgrwnx_set_sev_filter) </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a11a9bcda63459b398091144fffefae33" prot="public">
+          <name>CFGRWNX_SET_SEV_FILTER_RESP</name>
+          <briefdescription>
+<para>Response to CFGRWNX_SET_SEV_FILTER_CMD (param: cfgrwnx_if_add_resp) </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a28f20b5006bdb7fcaafddcca6b5e1599" prot="public">
+          <name>CFGRWNX_IPC_ECHO_REQ_CMD</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04adcdb5dedb1398923d16dcc35edc1890a" prot="public">
+          <name>CFGRWNX_IPC_ECHO_REPLY_CMD</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a57309731b47537017694f65f3ee04997" prot="public">
+          <name>CFGRWNX_SET_MAC_IDLE_CMD</name>
+          <briefdescription>
+<para>Set MAC idle (param: cfgrwnx_set_mac_idle) </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04aed7099688eee000212589d7c5b9c3497" prot="public">
+          <name>CFGRWNX_SET_MAC_IDLE_RESP</name>
+          <briefdescription>
+<para>Response to CFGRWNX_SET_MAC_IDLE_CMD (param: <ref refid="structcfgrwnx__resp" kindref="compound">cfgrwnx_resp</ref>) </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <briefdescription>
+<para>CFGRWNX index message. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/wifi/cfg_cmd.h" line="18" column="1" bodyfile="arcs-base/hal/chip/arcs/include/wifi/cfg_cmd.h" bodystart="19" bodyend="274"/>
+      </memberdef>
+      <memberdef kind="enum" id="cfg__cmd_8h_1a01735350e1f4cda71d7401333838602b" prot="public" static="no" strong="no">
+        <type></type>
+        <name>cfgrwnx_status</name>
+        <enumvalue id="cfg__cmd_8h_1a01735350e1f4cda71d7401333838602ba3b72b3fc9b3b44fa166d02cb0ff0228e" prot="public">
+          <name>CFGRWNX_SUCCESS</name>
+          <initializer>= 0</initializer>
+          <briefdescription>
+<para>Success status. </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="cfg__cmd_8h_1a01735350e1f4cda71d7401333838602bacfc1b93472e39f4063cd57aa25d84f8e" prot="public">
+          <name>CFGRWNX_ERROR</name>
+          <briefdescription>
+<para>Generic error status. </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="cfg__cmd_8h_1a01735350e1f4cda71d7401333838602baca30fb8f67c495b130136aa28a3dd132" prot="public">
+          <name>CFGRWNX_INVALID_VIF</name>
+          <briefdescription>
+<para>Error invalid VIF index parameter. </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="cfg__cmd_8h_1a01735350e1f4cda71d7401333838602ba8f099c4d426b3cb9e441f857aa9f3ae8" prot="public">
+          <name>CFGRWNX_INVALID_STA</name>
+          <briefdescription>
+<para>Error invalid STA index parameter. </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="cfg__cmd_8h_1a01735350e1f4cda71d7401333838602ba7288b70df8713877bbff93acb9143a3a" prot="public">
+          <name>CFGRWNX_INVALID_PARAM</name>
+          <briefdescription>
+<para>Error invalid parameter. </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <briefdescription>
+<para>CFGRWNX status. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/wifi/cfg_cmd.h" line="277" column="1" bodyfile="arcs-base/hal/chip/arcs/include/wifi/cfg_cmd.h" bodystart="278" bodyend="289"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>Copyright (C) ListenAI 2023 </para>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="normal"></highlight></codeline>
+<codeline lineno="11"><highlight class="normal"></highlight><highlight class="preprocessor">#ifndef<sp/>_CFG_CMD_H_</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="12"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>_CFG_CMD_H_</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="13"><highlight class="normal"></highlight><highlight class="preprocessor">#if<sp/>defined(NX_SUPPORT_AMP_IPC)<sp/>||<sp/>defined(CFG_AMP_IPC)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="14"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="ipc__shared_8h" kindref="compound">ipc_shared.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="15"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="ls__event_8h" kindref="compound">ls_event.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="16"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight></codeline>
+<codeline lineno="18" refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04" refkind="member"><highlight class="keyword">enum</highlight><highlight class="normal"><sp/><ref refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04" kindref="member">cfgrwnx_msg_index</ref></highlight></codeline>
+<codeline lineno="19"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="21" refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a800cbbaa0f45e5020d623fd4d982d8ec" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a800cbbaa0f45e5020d623fd4d982d8ec" kindref="member">CFGRWNX_HW_FEATURE_CMD</ref><sp/>=<sp/>1,</highlight></codeline>
+<codeline lineno="23" refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a5d1086aebe0e80ccabe572f7d6a9bbfa" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a5d1086aebe0e80ccabe572f7d6a9bbfa" kindref="member">CFGRWNX_HW_FEATURE_RESP</ref>,</highlight></codeline>
+<codeline lineno="25" refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a1c9bb9779fa1a8cd7f2345c0d208896d" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a1c9bb9779fa1a8cd7f2345c0d208896d" kindref="member">CFGRWNX_GET_CAPA_CMD</ref>,</highlight></codeline>
+<codeline lineno="27" refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a92e06bc38985de4df6cea3b35fd9c344" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a92e06bc38985de4df6cea3b35fd9c344" kindref="member">CFGRWNX_GET_CAPA_RESP</ref>,</highlight></codeline>
+<codeline lineno="29" refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04ac2c55949ec96859bbfbe45cd40cda0c5" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04ac2c55949ec96859bbfbe45cd40cda0c5" kindref="member">CFGRWNX_SET_KEY_CMD</ref>,</highlight></codeline>
+<codeline lineno="31" refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a74c32e6aacf05f6ace4db1d97390a3ba" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a74c32e6aacf05f6ace4db1d97390a3ba" kindref="member">CFGRWNX_SET_KEY_RESP</ref>,</highlight></codeline>
+<codeline lineno="33" refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a4fc34add1d7fdbaffb60fb98b11a529c" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a4fc34add1d7fdbaffb60fb98b11a529c" kindref="member">CFGRWNX_SCAN_CMD</ref>,</highlight></codeline>
+<codeline lineno="35" refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04aeec6e5c7c6e36d03bfd37b2e76a320fc" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04aeec6e5c7c6e36d03bfd37b2e76a320fc" kindref="member">CFGRWNX_SCAN_RESP</ref>,</highlight></codeline>
+<codeline lineno="37" refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04ab7216cc8d112d15b62483054c558465d" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04ab7216cc8d112d15b62483054c558465d" kindref="member">CFGRWNX_API_SCANU_STAT</ref>,</highlight></codeline>
+<codeline lineno="39" refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04ac79c8d5a86157e2fc2011acbf3d11965" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04ac79c8d5a86157e2fc2011acbf3d11965" kindref="member">CFGRWNX_API_SCANU_STAT_RESP</ref>,</highlight></codeline>
+<codeline lineno="41" refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a535677415fb7ad70dd6c2aaf6fcd83f6" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a535677415fb7ad70dd6c2aaf6fcd83f6" kindref="member">CFGRWNX_SCAN_DONE_EVENT</ref>,</highlight></codeline>
+<codeline lineno="43" refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a2654e3acf2469d40cb725bf2cf70e5b6" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a2654e3acf2469d40cb725bf2cf70e5b6" kindref="member">CFGRWNX_SCAN_RESULT_EVENT</ref>,</highlight></codeline>
+<codeline lineno="45" refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a0f32963ac1515b33a641b1505209e437" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a0f32963ac1515b33a641b1505209e437" kindref="member">CFGRWNX_CONNECT_CMD</ref>,</highlight></codeline>
+<codeline lineno="47" refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a95e08db7198149e3eb870f29a319dc15" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a95e08db7198149e3eb870f29a319dc15" kindref="member">CFGRWNX_CONNECT_RESP</ref>,</highlight></codeline>
+<codeline lineno="49" refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04abe07400fc69e3da5b835992cfba90883" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04abe07400fc69e3da5b835992cfba90883" kindref="member">CFGRWNX_CONNECT_EVENT</ref>,</highlight></codeline>
+<codeline lineno="51" refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a71efc1f56d482a2df1d04532ebe82253" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a71efc1f56d482a2df1d04532ebe82253" kindref="member">CFGRWNX_DISCONNECT_CMD</ref>,</highlight></codeline>
+<codeline lineno="53" refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a38e54f29c29f6483dfb5081599e24cc0" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a38e54f29c29f6483dfb5081599e24cc0" kindref="member">CFGRWNX_DISCONNECT_RESP</ref>,</highlight></codeline>
+<codeline lineno="55" refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a10fe913ad80f44afac130918d0b034a2" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a10fe913ad80f44afac130918d0b034a2" kindref="member">CFGRWNX_DISCONNECT_EVENT</ref>,</highlight></codeline>
+<codeline lineno="57" refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a5c3e7b8928f91e46dc38dca42a1ccded" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a5c3e7b8928f91e46dc38dca42a1ccded" kindref="member">CFGRWNX_CTRL_PORT_CMD</ref>,</highlight></codeline>
+<codeline lineno="59" refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a394ec093a277344f8370c1f78ac7e880" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a394ec093a277344f8370c1f78ac7e880" kindref="member">CFGRWNX_CTRL_PORT_RESP</ref>,</highlight></codeline>
+<codeline lineno="62" refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a5d56d55e72b7f9552de319a222e736c6" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a5d56d55e72b7f9552de319a222e736c6" kindref="member">CFGRWNX_MIC_FAILURE_EVENT</ref>,</highlight></codeline>
+<codeline lineno="64" refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a783c2af7285ee70f9af27de945c82337" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a783c2af7285ee70f9af27de945c82337" kindref="member">CFGRWNX_SYS_STATS_CMD</ref>,</highlight></codeline>
+<codeline lineno="66" refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a82e62c79b6d8f653e25573cb3cf544df" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a82e62c79b6d8f653e25573cb3cf544df" kindref="member">CFGRWNX_SYS_STATS_RESP</ref>,</highlight></codeline>
+<codeline lineno="68" refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a173b1190399495028de69a52ccdb2630" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a173b1190399495028de69a52ccdb2630" kindref="member">CFGRWNX_SCAN_RESULTS_CMD</ref>,</highlight></codeline>
+<codeline lineno="70" refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a0b776bf209c694a520182b9ea9cd9a93" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a0b776bf209c694a520182b9ea9cd9a93" kindref="member">CFGRWNX_SCAN_RESULTS_RESP</ref>,</highlight></codeline>
+<codeline lineno="72" refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04af8a2cc53aa9ec135c3b65351cbaa4f53" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04af8a2cc53aa9ec135c3b65351cbaa4f53" kindref="member">CFGRWNX_LIST_FEATURES_CMD</ref>,</highlight></codeline>
+<codeline lineno="74" refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04aa63e72b7a8b1e8dcdd77616b5488e9ca" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04aa63e72b7a8b1e8dcdd77616b5488e9ca" kindref="member">CFGRWNX_LIST_FEATURES_RESP</ref>,</highlight></codeline>
+<codeline lineno="78" refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a9da96c719ec241761c10edcde01b925f" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a9da96c719ec241761c10edcde01b925f" kindref="member">CFGRWNX_SET_VIF_TYPE_CMD</ref>,</highlight></codeline>
+<codeline lineno="80" refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a1ecb7cc7e191617a1a4e6357af55389d" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a1ecb7cc7e191617a1a4e6357af55389d" kindref="member">CFGRWNX_SET_VIF_TYPE_RESP</ref>,</highlight></codeline>
+<codeline lineno="83" refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a0690086b72aba9377927f5de34cae50a" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a0690086b72aba9377927f5de34cae50a" kindref="member">CFGRWNX_MONITOR_CFG_CMD</ref>,</highlight></codeline>
+<codeline lineno="85" refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a227daca3be906c63fcc378c9e0a2a038" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a227daca3be906c63fcc378c9e0a2a038" kindref="member">CFGRWNX_MONITOR_CFG_RESP</ref>,</highlight></codeline>
+<codeline lineno="88" refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a7d12a456c459c39d6527b2fbed5c62ea" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a7d12a456c459c39d6527b2fbed5c62ea" kindref="member">CFGRWNX_RX_MGMT_EVENT</ref>,</highlight></codeline>
+<codeline lineno="91" refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a839f0a994b2fe158b27324acb8e823b5" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a839f0a994b2fe158b27324acb8e823b5" kindref="member">CFGRWNX_RX_SPURIOUS_EVENT</ref>,</highlight></codeline>
+<codeline lineno="93" refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04ab48b3fae4035847a9dd0bdd3ef1bd49a" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04ab48b3fae4035847a9dd0bdd3ef1bd49a" kindref="member">CFGRWNX_TX_STATUS_EVENT</ref>,</highlight></codeline>
+<codeline lineno="97" refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a77c97b6df761eb65704eb44dabe7c998" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a77c97b6df761eb65704eb44dabe7c998" kindref="member">CFGRWNX_EXTERNAL_AUTH_EVENT</ref>,</highlight></codeline>
+<codeline lineno="100" refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04aa800eebb0a2df4f06dd5298f8053f3e3" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04aa800eebb0a2df4f06dd5298f8053f3e3" kindref="member">CFGRWNX_EXTERNAL_AUTH_STATUS_RESP</ref>,</highlight></codeline>
+<codeline lineno="102" refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a93d35f5680d7d2b217837f94c289a8aa" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a93d35f5680d7d2b217837f94c289a8aa" kindref="member">CFGRWNX_START_AP_CMD</ref>,</highlight></codeline>
+<codeline lineno="104" refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04ab4476d21fd87821b75d36f12b3ca8781" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04ab4476d21fd87821b75d36f12b3ca8781" kindref="member">CFGRWNX_START_AP_RESP</ref>,</highlight></codeline>
+<codeline lineno="106" refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a3dee60b8275dbe9d3c48fad2db430eba" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a3dee60b8275dbe9d3c48fad2db430eba" kindref="member">CFGRWNX_STOP_AP_CMD</ref>,</highlight></codeline>
+<codeline lineno="108" refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04aa4b9f93360d192597f1af88a10987749" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04aa4b9f93360d192597f1af88a10987749" kindref="member">CFGRWNX_STOP_AP_RESP</ref>,</highlight></codeline>
+<codeline lineno="111" refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a77b7f0f04fb27918bbc317ccc4f3f9c1" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a77b7f0f04fb27918bbc317ccc4f3f9c1" kindref="member">CFGRWNX_SET_EDCA_CMD</ref>,</highlight></codeline>
+<codeline lineno="113" refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a2637a0eb9aab6ae0a49795614a93f494" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a2637a0eb9aab6ae0a49795614a93f494" kindref="member">CFGRWNX_SET_EDCA_RESP</ref>,</highlight></codeline>
+<codeline lineno="115" refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a964757fd9de5d1a9d74b7bb4d9d79f40" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a964757fd9de5d1a9d74b7bb4d9d79f40" kindref="member">CFGRWNX_BCN_UPDATE_CMD</ref>,</highlight></codeline>
+<codeline lineno="117" refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a4672b7e0e89f2fd0752a8edd4540deb9" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a4672b7e0e89f2fd0752a8edd4540deb9" kindref="member">CFGRWNX_BCN_UPDATE_RESP</ref>,</highlight></codeline>
+<codeline lineno="119" refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04aeb657e73d9854f095b565881040aac17" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04aeb657e73d9854f095b565881040aac17" kindref="member">CFGRWNX_STA_ADD_CMD</ref>,</highlight></codeline>
+<codeline lineno="121" refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04ad47ec49f5fcd3825bc556e8c1df9d130" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04ad47ec49f5fcd3825bc556e8c1df9d130" kindref="member">CFGRWNX_STA_ADD_RESP</ref>,</highlight></codeline>
+<codeline lineno="123" refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04aa4e7bfca3daf4edbce718c77bbd9191f" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04aa4e7bfca3daf4edbce718c77bbd9191f" kindref="member">CFGRWNX_STA_REMOVE_CMD</ref>,</highlight></codeline>
+<codeline lineno="125" refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a15ab17fd9286fcd1afd0614d26828bcc" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a15ab17fd9286fcd1afd0614d26828bcc" kindref="member">CFGRWNX_STA_REMOVE_RESP</ref>,</highlight></codeline>
+<codeline lineno="128" refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a198a2e1749f18bacdd7f9085252efc8d" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a198a2e1749f18bacdd7f9085252efc8d" kindref="member">CFGRWNX_KEY_SEQNUM_CMD</ref>,</highlight></codeline>
+<codeline lineno="130" refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04ad36362e9cf6dbe8c2e74e7edf4de1b10" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04ad36362e9cf6dbe8c2e74e7edf4de1b10" kindref="member">CFGRWNX_KEY_SEQNUM_RESP</ref>,</highlight></codeline>
+<codeline lineno="132" refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04af33ebafac53a5d2f1dd7fc7841a78aa8" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04af33ebafac53a5d2f1dd7fc7841a78aa8" kindref="member">CFGRWNX_SET_PS_MODE_CMD</ref>,</highlight></codeline>
+<codeline lineno="134" refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a0c0d0bf47b5e999d906fbd155c25d49a" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a0c0d0bf47b5e999d906fbd155c25d49a" kindref="member">CFGRWNX_SET_PS_MODE_RESP</ref>,</highlight></codeline>
+<codeline lineno="136" refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a6a67d29cd26d6194b47573f52469657b" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a6a67d29cd26d6194b47573f52469657b" kindref="member">CFGRWNX_GET_STA_INFO_CMD</ref>,</highlight></codeline>
+<codeline lineno="139" refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a8d82007d0392e395958e60a683971903" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a8d82007d0392e395958e60a683971903" kindref="member">CFGRWNX_GET_STA_INFO_RESP</ref>,</highlight></codeline>
+<codeline lineno="141" refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04ade50f41f2f36bfcded4f4b40dac32c7a" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04ade50f41f2f36bfcded4f4b40dac32c7a" kindref="member">CFGRWNX_PROBE_CLIENT_CMD</ref>,</highlight></codeline>
+<codeline lineno="144" refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a821417319ae1a6eb1c23dbcc2df10f63" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a821417319ae1a6eb1c23dbcc2df10f63" kindref="member">CFGRWNX_PROBE_CLIENT_RESP</ref>,</highlight></codeline>
+<codeline lineno="147" refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a7dbf4b12a00b0a33c1a922b57041ed26" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a7dbf4b12a00b0a33c1a922b57041ed26" kindref="member">CFGRWNX_PROBE_CLIENT_EVENT</ref>,</highlight></codeline>
+<codeline lineno="149" refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a7a05bcae96a129398bde3be591b50175" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a7a05bcae96a129398bde3be591b50175" kindref="member">CFGRWNX_REMAIN_ON_CHANNEL_CMD</ref>,</highlight></codeline>
+<codeline lineno="153" refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04ab12815619f9f9ad4c3c347c54a657a9a" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04ab12815619f9f9ad4c3c347c54a657a9a" kindref="member">CFGRWNX_REMAIN_ON_CHANNEL_RESP</ref>,</highlight></codeline>
+<codeline lineno="156" refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a8198649d3a4200662d5496d6f985202d" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a8198649d3a4200662d5496d6f985202d" kindref="member">CFGRWNX_REMAIN_ON_CHANNEL_EVENT</ref>,</highlight></codeline>
+<codeline lineno="158" refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04ac784a27ee7eb59e379cd6b6dd3c5f4df" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04ac784a27ee7eb59e379cd6b6dd3c5f4df" kindref="member">CFGRWNX_CANCEL_REMAIN_ON_CHANNEL_CMD</ref>,</highlight></codeline>
+<codeline lineno="162" refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04aa2a786a3ea3fad5c96f65feaf2009e17" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04aa2a786a3ea3fad5c96f65feaf2009e17" kindref="member">CFGRWNX_CANCEL_REMAIN_ON_CHANNEL_RESP</ref>,</highlight></codeline>
+<codeline lineno="165" refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a2d22465687e8e6e337b61628eb8ce29e" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a2d22465687e8e6e337b61628eb8ce29e" kindref="member">CFGRWNX_REMAIN_ON_CHANNEL_EXP_EVENT</ref>,</highlight></codeline>
+<codeline lineno="167" refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04ad76515ff25044f62439d5599ac29d496" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04ad76515ff25044f62439d5599ac29d496" kindref="member">CFGRWNX_RC_CMD</ref>,</highlight></codeline>
+<codeline lineno="169" refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04aeba57763bcdf8ccabd22a93339630f40" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04aeba57763bcdf8ccabd22a93339630f40" kindref="member">CFGRWNX_RC_RESP</ref>,</highlight></codeline>
+<codeline lineno="171" refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a13510df6aec49d28ad8be309fe60c0b2" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a13510df6aec49d28ad8be309fe60c0b2" kindref="member">CFGRWNX_P2P_NOA_CMD</ref>,</highlight></codeline>
+<codeline lineno="173" refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04ad3a30efcbfd6fd2f75f9d1b8ebf088aa" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04ad3a30efcbfd6fd2f75f9d1b8ebf088aa" kindref="member">CFGRWNX_P2P_NOA_RESP</ref>,</highlight></codeline>
+<codeline lineno="175" refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a1457fe8fdc1b093d91598964af08ef88" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a1457fe8fdc1b093d91598964af08ef88" kindref="member">CFGRWNX_RC_SET_RATE_CMD</ref>,</highlight></codeline>
+<codeline lineno="177" refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a88df4f0359cbca5f67af279bc09b1e9d" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a88df4f0359cbca5f67af279bc09b1e9d" kindref="member">CFGRWNX_RC_SET_RATE_RESP</ref>,</highlight></codeline>
+<codeline lineno="179" refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04ac9a1ab4e31216aa615d752c1a93df6b0" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04ac9a1ab4e31216aa615d752c1a93df6b0" kindref="member">CFGRWNX_JOIN_MESH_CMD</ref>,</highlight></codeline>
+<codeline lineno="181" refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a6c26d80746693da4b65c95f6ac99f045" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a6c26d80746693da4b65c95f6ac99f045" kindref="member">CFGRWNX_JOIN_MESH_RESP</ref>,</highlight></codeline>
+<codeline lineno="183" refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04ad60d19cb3298e166e1ef4c7431b442ce" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04ad60d19cb3298e166e1ef4c7431b442ce" kindref="member">CFGRWNX_LEAVE_MESH_CMD</ref>,</highlight></codeline>
+<codeline lineno="185" refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a8f975900faf072b672b4933c29f89843" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a8f975900faf072b672b4933c29f89843" kindref="member">CFGRWNX_LEAVE_MESH_RESP</ref>,</highlight></codeline>
+<codeline lineno="188" refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a1e2972f3e83b7ec2bd07bbc938de07e3" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a1e2972f3e83b7ec2bd07bbc938de07e3" kindref="member">CFGRWNX_MESH_PEER_UPDATE_NTF_CMD</ref>,</highlight></codeline>
+<codeline lineno="190" refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a16321c5bbca1942e93479e1ee396a0c6" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a16321c5bbca1942e93479e1ee396a0c6" kindref="member">CFGRWNX_MESH_PEER_UPDATE_NTF_RESP</ref>,</highlight></codeline>
+<codeline lineno="193" refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04ab2baa107189a9ad1d02987114c91a11f" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04ab2baa107189a9ad1d02987114c91a11f" kindref="member">CFGRWNX_NEW_PEER_CANDIDATE_EVENT</ref>,</highlight></codeline>
+<codeline lineno="196" refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04ae30258cb5245795472f79411548c2933" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04ae30258cb5245795472f79411548c2933" kindref="member">CFGRWNX_FTM_START_CMD</ref>,</highlight></codeline>
+<codeline lineno="198" refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04ac43c412826519bbafece7c20126bed22" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04ac43c412826519bbafece7c20126bed22" kindref="member">CFGRWNX_FTM_START_RESP</ref>,</highlight></codeline>
+<codeline lineno="201" refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a8c4882c9eec45a82cdb6958e67df6542" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a8c4882c9eec45a82cdb6958e67df6542" kindref="member">CFGRWNX_FTM_DONE_EVENT</ref>,</highlight></codeline>
+<codeline lineno="203" refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a3e8581b9f3299e7f40adfee7ee24e51c" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a3e8581b9f3299e7f40adfee7ee24e51c" kindref="member">CFGRWNX_RX_FILTER_SET_CMD</ref>,</highlight></codeline>
+<codeline lineno="205" refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a2cf4be00826c64628c89c16df2516488" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a2cf4be00826c64628c89c16df2516488" kindref="member">CFGRWNX_RX_FILTER_SET_RESP</ref>,</highlight></codeline>
+<codeline lineno="208" refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a72e5f029724046ac338334aeb9340d29" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a72e5f029724046ac338334aeb9340d29" kindref="member">CFGRWNX_TWT_SETUP_CMD</ref>,</highlight></codeline>
+<codeline lineno="210" refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a96f10ac060735903fb883c1cdfc58779" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a96f10ac060735903fb883c1cdfc58779" kindref="member">CFGRWNX_TWT_SETUP_RESP</ref>,</highlight></codeline>
+<codeline lineno="212" refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a9491491844c3450e81306c92dcbaf542" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a9491491844c3450e81306c92dcbaf542" kindref="member">CFGRWNX_TWT_TEARDOWN_CMD</ref>,</highlight></codeline>
+<codeline lineno="214" refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a4081ef26f340dadde2d112ec6ba6a8a9" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a4081ef26f340dadde2d112ec6ba6a8a9" kindref="member">CFGRWNX_TWT_TEARDOWN_RESP</ref>,</highlight></codeline>
+<codeline lineno="217" refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a0b7e5a27907ec5fc99048abc30629436" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a0b7e5a27907ec5fc99048abc30629436" kindref="member">CFGRWNX_TWT_EVENT</ref>,</highlight></codeline>
+<codeline lineno="220" refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04ab30980062d5a7a61a902ba7c20a08bca" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04ab30980062d5a7a61a902ba7c20a08bca" kindref="member">CFGRWNX_RX_UNPROT_MGMT_EVENT</ref>,</highlight></codeline>
+<codeline lineno="222" refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a13c4f5d1650f325999516cd07d92dac7" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a13c4f5d1650f325999516cd07d92dac7" kindref="member">CFGRWNX_IF_ADD_CMD</ref>,</highlight></codeline>
+<codeline lineno="224" refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a827cf38faf791a55e00d1b944f0dbbda" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a827cf38faf791a55e00d1b944f0dbbda" kindref="member">CFGRWNX_IF_ADD_RESP</ref>,</highlight></codeline>
+<codeline lineno="226" refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a5034aecbadd79389b015251e6b5bc24e" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a5034aecbadd79389b015251e6b5bc24e" kindref="member">CFGRWNX_IF_REMOVE_CMD</ref>,</highlight></codeline>
+<codeline lineno="228" refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a8a719c20b122e5a1df2212c8030ba82f" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a8a719c20b122e5a1df2212c8030ba82f" kindref="member">CFGRWNX_IF_REMOVE_RESP</ref>,</highlight></codeline>
+<codeline lineno="230" refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a49b3f1f050592d844a171379241c7573" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a49b3f1f050592d844a171379241c7573" kindref="member">CFGRWNX_SET_IP_CMD</ref>,</highlight></codeline>
+<codeline lineno="232" refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a879a4d0ad297582674cb7e086c9a0cd7" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a879a4d0ad297582674cb7e086c9a0cd7" kindref="member">CFGRWNX_CLI_CMD</ref>,</highlight></codeline>
+<codeline lineno="234" refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04ac388b618bd08e192a1a291b6d1dd21da" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04ac388b618bd08e192a1a291b6d1dd21da" kindref="member">CFGRWNX_CONNECT_IPC_EVENT</ref>,</highlight></codeline>
+<codeline lineno="236" refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04ac552a126a9bd94b92d718e6b56d2b59f" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04ac552a126a9bd94b92d718e6b56d2b59f" kindref="member">CFGRWNX_SET_CONTROL_PORT_EVENT</ref>,</highlight></codeline>
+<codeline lineno="238" refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a3c15522ac59765cba6456554a82ab83e" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a3c15522ac59765cba6456554a82ab83e" kindref="member">CFGRWNX_TX_DATA_CMD</ref>,</highlight></codeline>
+<codeline lineno="240" refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04ae5f505cf2d22faf0dd4709b9ffa7f0e3" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04ae5f505cf2d22faf0dd4709b9ffa7f0e3" kindref="member">CFGRWNX_RX_DATA_EVENT</ref>,</highlight></codeline>
+<codeline lineno="242" refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a4c606a4d8a1a5d32766aa8e84b1306e5" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a4c606a4d8a1a5d32766aa8e84b1306e5" kindref="member">CFGRWNX_RSSI_STATUS_EVENT</ref>,</highlight></codeline>
+<codeline lineno="244" refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04ab816a73b4d2b8a7aa0b59b0d639635bb" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04ab816a73b4d2b8a7aa0b59b0d639635bb" kindref="member">CFGRWNX_TX_CREDITS_UPDATE_EVENT</ref>,</highlight></codeline>
+<codeline lineno="246" refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a0097affd4d9ccf97ee4ab7ce6d3c1c94" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a0097affd4d9ccf97ee4ab7ce6d3c1c94" kindref="member">CFGRWNX_CMD_TX_CREDITS_UPDATE_EVENT</ref>,</highlight></codeline>
+<codeline lineno="248"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//CFGRWNX_SCAN_RESULT_IND,</highlight></codeline>
+<codeline lineno="250" refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04aea725d33d77eb15b0e909a28ab20d533" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04aea725d33d77eb15b0e909a28ab20d533" kindref="member">CFGRWNX_RESET_FW_CMD</ref>,</highlight></codeline>
+<codeline lineno="252" refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a887a44dd031c8565a879fccf5aec463a" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a887a44dd031c8565a879fccf5aec463a" kindref="member">CFGRWNX_SET_PASSPHRASE_CMD</ref>,</highlight></codeline>
+<codeline lineno="254" refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04ae0512c800bd3d7e6efbf669a9b9e4b11" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04ae0512c800bd3d7e6efbf669a9b9e4b11" kindref="member">CFGRWNX_SET_MAC_CMD</ref>,</highlight></codeline>
+<codeline lineno="256" refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a55cc1b400a96c17b300527ab6013a8a7" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a55cc1b400a96c17b300527ab6013a8a7" kindref="member">CFGRWNX_CONFIG_CMD</ref>,</highlight></codeline>
+<codeline lineno="257" refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a18284b3ba47da97d56c939f0794b2c06" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a18284b3ba47da97d56c939f0794b2c06" kindref="member">CFGRWNX_CONFIG_RESP</ref>,</highlight></codeline>
+<codeline lineno="259" refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a2ea66b93d981e0fbdff99b469944a205" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a2ea66b93d981e0fbdff99b469944a205" kindref="member">CFGRWNX_POWER_ON_CMD</ref>,</highlight></codeline>
+<codeline lineno="261" refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a58d27b8f947669537cc3a8a34c0d6bd7" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a58d27b8f947669537cc3a8a34c0d6bd7" kindref="member">CFGRWNX_GOT_IP_CMD</ref>,</highlight></codeline>
+<codeline lineno="263" refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a0de4e092df0cc48f0e819655dc0d2051" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a0de4e092df0cc48f0e819655dc0d2051" kindref="member">CFGRWNX_GOT_IP_RESP</ref>,</highlight></codeline>
+<codeline lineno="265" refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04ac250b14efa77def51ce28cbba32510a5" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04ac250b14efa77def51ce28cbba32510a5" kindref="member">CFGRWNX_SET_SEV_FILTER_CMD</ref>,</highlight></codeline>
+<codeline lineno="267" refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a11a9bcda63459b398091144fffefae33" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a11a9bcda63459b398091144fffefae33" kindref="member">CFGRWNX_SET_SEV_FILTER_RESP</ref>,</highlight></codeline>
+<codeline lineno="268" refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a28f20b5006bdb7fcaafddcca6b5e1599" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a28f20b5006bdb7fcaafddcca6b5e1599" kindref="member">CFGRWNX_IPC_ECHO_REQ_CMD</ref>,</highlight></codeline>
+<codeline lineno="269" refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04adcdb5dedb1398923d16dcc35edc1890a" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04adcdb5dedb1398923d16dcc35edc1890a" kindref="member">CFGRWNX_IPC_ECHO_REPLY_CMD</ref>,</highlight></codeline>
+<codeline lineno="271" refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a57309731b47537017694f65f3ee04997" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04a57309731b47537017694f65f3ee04997" kindref="member">CFGRWNX_SET_MAC_IDLE_CMD</ref>,</highlight></codeline>
+<codeline lineno="273" refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04aed7099688eee000212589d7c5b9c3497" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="cfg__cmd_8h_1a3ad60a7271496211c445ae46b889bf04aed7099688eee000212589d7c5b9c3497" kindref="member">CFGRWNX_SET_MAC_IDLE_RESP</ref>,</highlight></codeline>
+<codeline lineno="274"><highlight class="normal">};</highlight></codeline>
+<codeline lineno="275"><highlight class="normal"></highlight></codeline>
+<codeline lineno="277" refid="cfg__cmd_8h_1a01735350e1f4cda71d7401333838602b" refkind="member"><highlight class="keyword">enum</highlight><highlight class="normal"><sp/><ref refid="cfg__cmd_8h_1a01735350e1f4cda71d7401333838602b" kindref="member">cfgrwnx_status</ref></highlight></codeline>
+<codeline lineno="278"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="280" refid="cfg__cmd_8h_1a01735350e1f4cda71d7401333838602ba3b72b3fc9b3b44fa166d02cb0ff0228e" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="cfg__cmd_8h_1a01735350e1f4cda71d7401333838602ba3b72b3fc9b3b44fa166d02cb0ff0228e" kindref="member">CFGRWNX_SUCCESS</ref><sp/>=<sp/>0,</highlight></codeline>
+<codeline lineno="282" refid="cfg__cmd_8h_1a01735350e1f4cda71d7401333838602bacfc1b93472e39f4063cd57aa25d84f8e" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="cfg__cmd_8h_1a01735350e1f4cda71d7401333838602bacfc1b93472e39f4063cd57aa25d84f8e" kindref="member">CFGRWNX_ERROR</ref>,</highlight></codeline>
+<codeline lineno="284" refid="cfg__cmd_8h_1a01735350e1f4cda71d7401333838602baca30fb8f67c495b130136aa28a3dd132" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="cfg__cmd_8h_1a01735350e1f4cda71d7401333838602baca30fb8f67c495b130136aa28a3dd132" kindref="member">CFGRWNX_INVALID_VIF</ref>,</highlight></codeline>
+<codeline lineno="286" refid="cfg__cmd_8h_1a01735350e1f4cda71d7401333838602ba8f099c4d426b3cb9e441f857aa9f3ae8" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="cfg__cmd_8h_1a01735350e1f4cda71d7401333838602ba8f099c4d426b3cb9e441f857aa9f3ae8" kindref="member">CFGRWNX_INVALID_STA</ref>,</highlight></codeline>
+<codeline lineno="288" refid="cfg__cmd_8h_1a01735350e1f4cda71d7401333838602ba7288b70df8713877bbff93acb9143a3a" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="cfg__cmd_8h_1a01735350e1f4cda71d7401333838602ba7288b70df8713877bbff93acb9143a3a" kindref="member">CFGRWNX_INVALID_PARAM</ref>,</highlight></codeline>
+<codeline lineno="289"><highlight class="normal">};</highlight></codeline>
+<codeline lineno="290"><highlight class="normal"></highlight></codeline>
+<codeline lineno="292" refid="structcfgrwnx__msg__hdr" refkind="compound"><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="structcfgrwnx__msg__hdr" kindref="compound">cfgrwnx_msg_hdr</ref></highlight></codeline>
+<codeline lineno="293"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="294"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">union<sp/></highlight><highlight class="normal">{</highlight></codeline>
+<codeline lineno="296" refid="structcfgrwnx__msg__hdr_1a3dc10cdee5bf12d7a479b65d3413217b" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>rtos_queue<sp/><ref refid="structcfgrwnx__msg__hdr_1a3dc10cdee5bf12d7a479b65d3413217b" kindref="member">resp_queue</ref>;</highlight></codeline>
+<codeline lineno="298" refid="structcfgrwnx__msg__hdr_1af50c06bd545bcfe68e0f7fba096eebd0" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*<ref refid="structcfgrwnx__msg__hdr_1af50c06bd545bcfe68e0f7fba096eebd0" kindref="member">context</ref>;</highlight></codeline>
+<codeline lineno="299"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>};</highlight></codeline>
+<codeline lineno="301" refid="structcfgrwnx__msg__hdr_1a91e83d21a694b67bf18e95f520ff131d" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint16_t<sp/><ref refid="structcfgrwnx__msg__hdr_1a91e83d21a694b67bf18e95f520ff131d" kindref="member">id</ref>;</highlight></codeline>
+<codeline lineno="303" refid="structcfgrwnx__msg__hdr_1a3f1fa08ebf42756eb02ff2c5b49d35a6" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint16_t<sp/><ref refid="structcfgrwnx__msg__hdr_1a3f1fa08ebf42756eb02ff2c5b49d35a6" kindref="member">len</ref>;</highlight></codeline>
+<codeline lineno="304"><highlight class="normal"></highlight><highlight class="preprocessor"><sp/><sp/><sp/><sp/>#if<sp/>defined(NX_SUPPORT_RTOS_HOST)<sp/>||<sp/>defined(NX_SUPPORT_AMP_IPC)<sp/>||<sp/>defined(CFG_AMP_IPC)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="305"><highlight class="normal"><sp/><sp/><sp/><sp/>uint16_t<sp/>dest_task_id;</highlight></codeline>
+<codeline lineno="306"><highlight class="normal"><sp/><sp/><sp/><sp/>uint16_t<sp/>src_task_id;</highlight></codeline>
+<codeline lineno="307"><highlight class="normal"></highlight><highlight class="preprocessor"><sp/><sp/><sp/><sp/>#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="308"><highlight class="normal">};</highlight></codeline>
+<codeline lineno="309"><highlight class="normal"></highlight></codeline>
+<codeline lineno="311" refid="structcfgrwnx__msg" refkind="compound"><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="structcfgrwnx__msg" kindref="compound">cfgrwnx_msg</ref></highlight></codeline>
+<codeline lineno="312"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="314" refid="structcfgrwnx__msg_1a0dc53a8ef7062692862b3dc74d44a381" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="structcfgrwnx__msg__hdr" kindref="compound">cfgrwnx_msg_hdr</ref><sp/><ref refid="structcfgrwnx__msg_1a0dc53a8ef7062692862b3dc74d44a381" kindref="member">hdr</ref>;</highlight></codeline>
+<codeline lineno="315"><highlight class="normal">};</highlight></codeline>
+<codeline lineno="316"><highlight class="normal"></highlight></codeline>
+<codeline lineno="318" refid="structcfgrwnx__resp" refkind="compound"><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="structcfgrwnx__resp" kindref="compound">cfgrwnx_resp</ref></highlight></codeline>
+<codeline lineno="319"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="321" refid="structcfgrwnx__resp_1ac1ea8e46c8a7780ba3f397de4d8e776a" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="structcfgrwnx__msg__hdr" kindref="compound">cfgrwnx_msg_hdr</ref><sp/><ref refid="structcfgrwnx__resp_1ac1ea8e46c8a7780ba3f397de4d8e776a" kindref="member">hdr</ref>;</highlight></codeline>
+<codeline lineno="323" refid="structcfgrwnx__resp_1abf2f1398283fef37b3ad7082b3c7582e" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/><ref refid="structcfgrwnx__resp_1abf2f1398283fef37b3ad7082b3c7582e" kindref="member">status</ref>;</highlight></codeline>
+<codeline lineno="324"><highlight class="normal">};</highlight></codeline>
+<codeline lineno="325"><highlight class="normal"></highlight><highlight class="preprocessor">#if<sp/>defined(NX_SUPPORT_AMP_IPC)<sp/>||<sp/>defined(CFG_AMP_IPC)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="326"><highlight class="normal"></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal">ipc_msg_hdr</highlight></codeline>
+<codeline lineno="327"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="328"><highlight class="normal"><sp/><sp/><sp/><sp/>uint16_t<sp/><ref refid="ic__message_8c_1a1e6927fa1486224044e568f9c370519b" kindref="member">id</ref>;</highlight></codeline>
+<codeline lineno="329"><highlight class="normal"><sp/><sp/><sp/><sp/>uint16_t<sp/>len;</highlight></codeline>
+<codeline lineno="330"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/>data[];</highlight></codeline>
+<codeline lineno="331"><highlight class="normal">};</highlight></codeline>
+<codeline lineno="332"><highlight class="normal"></highlight></codeline>
+<codeline lineno="333"><highlight class="normal"></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal">ipc_c2a_msg</highlight></codeline>
+<codeline lineno="334"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="335"><highlight class="normal"><sp/><sp/><sp/><sp/>uint16_t<sp/><ref refid="ic__message_8c_1a1e6927fa1486224044e568f9c370519b" kindref="member">id</ref>;</highlight></codeline>
+<codeline lineno="336"><highlight class="normal"><sp/><sp/><sp/><sp/>uint16_t<sp/>len;</highlight></codeline>
+<codeline lineno="337"><highlight class="normal"><sp/><sp/><sp/><sp/>uint8_t<sp/>data[<ref refid="ipc__shared_8h_1a09244f5e072846a65e70a260f72c201d" kindref="member">IPC_C2A_MSG_BUF_SIZE</ref><sp/>-<sp/></highlight><highlight class="keyword">sizeof</highlight><highlight class="normal">(</highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal">ipc_msg_hdr)];<sp/></highlight></codeline>
+<codeline lineno="338"><highlight class="normal">};</highlight></codeline>
+<codeline lineno="339"><highlight class="normal"></highlight></codeline>
+<codeline lineno="340"><highlight class="normal"></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal">ipc_a2c_msg</highlight></codeline>
+<codeline lineno="341"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="342"><highlight class="normal"><sp/><sp/><sp/><sp/>uint16_t<sp/><ref refid="ic__message_8c_1a1e6927fa1486224044e568f9c370519b" kindref="member">id</ref>;</highlight></codeline>
+<codeline lineno="343"><highlight class="normal"><sp/><sp/><sp/><sp/>uint16_t<sp/>len;</highlight></codeline>
+<codeline lineno="344"><highlight class="normal"><sp/><sp/><sp/><sp/>uint8_t<sp/>data[<ref refid="ipc__shared_8h_1afd8bb0f802b61ff213fdc094bab12f76" kindref="member">IPC_A2C_MSG_BUF_SIZE</ref><sp/>-<sp/></highlight><highlight class="keyword">sizeof</highlight><highlight class="normal">(</highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal">ipc_msg_hdr)];<sp/></highlight></codeline>
+<codeline lineno="345"><highlight class="normal">};</highlight></codeline>
+<codeline lineno="346"><highlight class="normal"></highlight></codeline>
+<codeline lineno="347"><highlight class="normal"></highlight><highlight class="keyword">enum</highlight><highlight class="normal"><sp/>{</highlight></codeline>
+<codeline lineno="348"><highlight class="normal"><sp/><sp/><sp/><sp/>NET_EVENT_UP,<sp/><sp/><sp/></highlight><highlight class="comment">/*net<sp/>up*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="349"><highlight class="normal"><sp/><sp/><sp/><sp/>NET_EVENT_DOWN,<sp/></highlight><highlight class="comment">/*net<sp/>down*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="350"><highlight class="normal"><sp/><sp/><sp/><sp/>NET_EVENT_DHCP_START,</highlight></codeline>
+<codeline lineno="351"><highlight class="normal"><sp/><sp/><sp/><sp/>NET_EVENT_DHCP_STOP,</highlight></codeline>
+<codeline lineno="352"><highlight class="normal"><sp/><sp/><sp/><sp/>NET_EVENT_DHCP_RELEASE</highlight></codeline>
+<codeline lineno="353"><highlight class="normal">};</highlight></codeline>
+<codeline lineno="354"><highlight class="normal"></highlight></codeline>
+<codeline lineno="355"><highlight class="normal"></highlight><highlight class="keyword">enum</highlight><highlight class="normal"><sp/>{</highlight></codeline>
+<codeline lineno="356"><highlight class="normal"><sp/><sp/><sp/><sp/>IPC_IND_NETIF,<sp/></highlight><highlight class="comment">/*netif*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="357"><highlight class="normal"><sp/><sp/><sp/><sp/>IPC_IND_PRINT,<sp/><sp/><sp/><sp/></highlight><highlight class="comment">/*print<sp/>msg,<sp/>err<sp/>ind*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="358"><highlight class="normal"><sp/><sp/><sp/><sp/>IPC_IND_EVENT,<sp/></highlight><highlight class="comment">/*system<sp/>event*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="359"><highlight class="normal">};</highlight></codeline>
+<codeline lineno="360"><highlight class="normal"></highlight></codeline>
+<codeline lineno="361"><highlight class="normal"></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal">cfg_ind_netif</highlight></codeline>
+<codeline lineno="362"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="363"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal">ipc_msg_hdr<sp/>hdr;</highlight></codeline>
+<codeline lineno="365"><highlight class="normal"><sp/><sp/><sp/><sp/>uint16_t<sp/>fvif_idx;</highlight></codeline>
+<codeline lineno="367"><highlight class="normal"><sp/><sp/><sp/><sp/>uint16_t<sp/>evt;</highlight></codeline>
+<codeline lineno="368"><highlight class="normal">};</highlight></codeline>
+<codeline lineno="369"><highlight class="normal"></highlight></codeline>
+<codeline lineno="370"><highlight class="normal"></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal">cfg_ind_event</highlight></codeline>
+<codeline lineno="371"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="372"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal">ipc_msg_hdr<sp/>hdr;</highlight></codeline>
+<codeline lineno="373"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="group__ls__api__event_1ga8e1aa07a2a4e5fb9275943d957c3480d" kindref="member">event_module_t</ref><sp/>module_id;</highlight></codeline>
+<codeline lineno="374"><highlight class="normal"><sp/><sp/><sp/><sp/>int32_t<sp/>event_id;</highlight></codeline>
+<codeline lineno="375"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*event_data;</highlight></codeline>
+<codeline lineno="376"><highlight class="normal"><sp/><sp/><sp/><sp/>int32_t<sp/>event_data_size;</highlight></codeline>
+<codeline lineno="377"><highlight class="normal">};</highlight></codeline>
+<codeline lineno="378"><highlight class="normal"></highlight></codeline>
+<codeline lineno="379"><highlight class="normal"></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal">cfg_conf</highlight></codeline>
+<codeline lineno="380"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="381"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="structcfgrwnx__msg__hdr" kindref="compound">cfgrwnx_msg_hdr</ref><sp/>hdr;</highlight></codeline>
+<codeline lineno="382"><highlight class="normal"><sp/><sp/><sp/><sp/>uint8_t<sp/>macaddr[6];</highlight></codeline>
+<codeline lineno="383"><highlight class="normal">};</highlight></codeline>
+<codeline lineno="384"><highlight class="normal"></highlight></codeline>
+<codeline lineno="385"><highlight class="normal"></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal">cfg_conf_resp</highlight></codeline>
+<codeline lineno="386"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="387"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="structcfgrwnx__msg__hdr" kindref="compound">cfgrwnx_msg_hdr</ref><sp/>hdr;</highlight></codeline>
+<codeline lineno="388"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/>status;</highlight></codeline>
+<codeline lineno="389"><highlight class="normal">};</highlight></codeline>
+<codeline lineno="390"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="391"><highlight class="normal"></highlight><highlight class="preprocessor">#endif<sp/></highlight><highlight class="comment">//<sp/>_CFG_CMD_</highlight><highlight class="normal"></highlight></codeline>
+    </programlisting>
+    <location file="arcs-base/hal/chip/arcs/include/wifi/cfg_cmd.h"/>
+  </compounddef>
+</doxygen>

@@ -1,0 +1,4 @@
+var structWIFI__PTA__REG__WIFI__PTA__REVISION__BITS =
+[
+    [ "PTA_REVISION", "structWIFI__PTA__REG__WIFI__PTA__REVISION__BITS.html#a3ee96398ebff0948250a2d1cbe81e721", null ]
+];

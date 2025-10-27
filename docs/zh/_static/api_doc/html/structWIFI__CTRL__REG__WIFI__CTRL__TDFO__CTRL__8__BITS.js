@@ -1,0 +1,16 @@
+var structWIFI__CTRL__REG__WIFI__CTRL__TDFO__CTRL__8__BITS =
+[
+    [ "CFGREGACST", "structWIFI__CTRL__REG__WIFI__CTRL__TDFO__CTRL__8__BITS.html#a03b2470b31e5d09517d5c717540759cd", null ],
+    [ "CFGREGCDT1EN", "structWIFI__CTRL__REG__WIFI__CTRL__TDFO__CTRL__8__BITS.html#a4bb0a708845344d90ef2331b9fd9d862", null ],
+    [ "CFGREGCDT2EN", "structWIFI__CTRL__REG__WIFI__CTRL__TDFO__CTRL__8__BITS.html#a140a05ec1a433117c55a6d169a0cde4e", null ],
+    [ "CFGREGCDT2ENMISSPEAK", "structWIFI__CTRL__REG__WIFI__CTRL__TDFO__CTRL__8__BITS.html#acda4b748af4e44ba7c71c1560db6f444", null ],
+    [ "CFGREGCDT3EN", "structWIFI__CTRL__REG__WIFI__CTRL__TDFO__CTRL__8__BITS.html#afc101e394adff29d424b8c942fedfdab", null ],
+    [ "CFGREGCDT4EN", "structWIFI__CTRL__REG__WIFI__CTRL__TDFO__CTRL__8__BITS.html#ac475b04ab5ded83326bbc768fe563ef7", null ],
+    [ "CFGREGCDT5EN", "structWIFI__CTRL__REG__WIFI__CTRL__TDFO__CTRL__8__BITS.html#a330ba3fa8c3ca70de84147e76d1a3399", null ],
+    [ "CFGREGCDT6EN", "structWIFI__CTRL__REG__WIFI__CTRL__TDFO__CTRL__8__BITS.html#a1fbe2bc63c72a598598f7d9447be8181", null ],
+    [ "CFGREGCOARSEFOLEN", "structWIFI__CTRL__REG__WIFI__CTRL__TDFO__CTRL__8__BITS.html#aab76e48041f8ca521e6218c190d017e7", null ],
+    [ "CFGREGSPURCOMPFOEN", "structWIFI__CTRL__REG__WIFI__CTRL__TDFO__CTRL__8__BITS.html#a9282f2b9ea855c9e41668685df6ff7de", null ],
+    [ "CFGREGSPURFREQ", "structWIFI__CTRL__REG__WIFI__CTRL__TDFO__CTRL__8__BITS.html#a9e1f0f7d957fc93bc62a410320b397ab", null ],
+    [ "CFGREGSPURINITPHASE", "structWIFI__CTRL__REG__WIFI__CTRL__TDFO__CTRL__8__BITS.html#aa33c5f75124a31e517d2a55edda9e55d", null ],
+    [ "RESV_23_31", "structWIFI__CTRL__REG__WIFI__CTRL__TDFO__CTRL__8__BITS.html#aac3ac976233aeefbe2c7a80db90e08cb", null ]
+];

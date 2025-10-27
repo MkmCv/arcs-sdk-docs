@@ -1,0 +1,7 @@
+var structWIFI__MAC__REG__STBCCNTRLREG__BITS =
+[
+    [ "BASICSTBCMCS", "structWIFI__MAC__REG__STBCCNTRLREG__BITS.html#a75703f8f75e568b565f7bc1e1c45fa32", null ],
+    [ "CFENDSTBCDUR", "structWIFI__MAC__REG__STBCCNTRLREG__BITS.html#af05b5408f61fb7ccd5903724af4a7d67", null ],
+    [ "CTSSTBCDUR", "structWIFI__MAC__REG__STBCCNTRLREG__BITS.html#aae01e961d11c8d7ac9e3b3dd18e9ea4c", null ],
+    [ "DUALCTSPROT", "structWIFI__MAC__REG__STBCCNTRLREG__BITS.html#af9153a445392ff5d2186c81abd41365e", null ]
+];

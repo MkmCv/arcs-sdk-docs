@@ -1,0 +1,1377 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="hid__device_8h" kind="file" language="C++">
+    <compoundname>hid_device.h</compoundname>
+    <includes refid="tusb__common_8h" local="yes">common/tusb_common.h</includes>
+    <includes refid="usbd_8h" local="yes">device/usbd.h</includes>
+    <includes refid="hid_8h" local="yes">hid.h</includes>
+    <incdepgraph>
+      <node id="17">
+        <label>hid.h</label>
+        <link refid="hid_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+      <node id="1">
+        <label>arcs-base/hal/chip/arcs/driver/usb_subsys/class/hid/hid_device.h</label>
+        <link refid="hid__device_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="16" relation="include">
+        </childnode>
+        <childnode refid="17" relation="include">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>common/tusb_common.h</label>
+        <link refid="tusb__common_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+        <childnode refid="10" relation="include">
+        </childnode>
+        <childnode refid="11" relation="include">
+        </childnode>
+        <childnode refid="12" relation="include">
+        </childnode>
+        <childnode refid="13" relation="include">
+        </childnode>
+        <childnode refid="14" relation="include">
+        </childnode>
+      </node>
+      <node id="10">
+        <label>tusb_compiler.h</label>
+        <link refid="tusb__compiler_8h"/>
+      </node>
+      <node id="12">
+        <label>tusb_error.h</label>
+        <link refid="tusb__error_8h"/>
+        <childnode refid="8" relation="include">
+        </childnode>
+      </node>
+      <node id="13">
+        <label>tusb_types.h</label>
+        <link refid="tusb__types_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="10" relation="include">
+        </childnode>
+      </node>
+      <node id="11">
+        <label>tusb_verify.h</label>
+        <link refid="tusb__verify_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+        <childnode refid="10" relation="include">
+        </childnode>
+      </node>
+      <node id="16">
+        <label>device/usbd.h</label>
+        <link refid="usbd_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+      <node id="9">
+        <label>tusb_config.h</label>
+        <link refid="tusb__config_8h"/>
+      </node>
+      <node id="8">
+        <label>tusb_option.h</label>
+        <link refid="tusb__option_8h"/>
+        <childnode refid="9" relation="include">
+        </childnode>
+      </node>
+      <node id="14">
+        <label>log_print.h</label>
+        <link refid="log__print_8h"/>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="15" relation="include">
+        </childnode>
+      </node>
+      <node id="15">
+        <label>stdarg.h</label>
+      </node>
+      <node id="3">
+        <label>stdbool.h</label>
+      </node>
+      <node id="5">
+        <label>stddef.h</label>
+      </node>
+      <node id="4">
+        <label>stdint.h</label>
+      </node>
+      <node id="7">
+        <label>stdio.h</label>
+      </node>
+      <node id="6">
+        <label>string.h</label>
+      </node>
+    </incdepgraph>
+    <sectiondef kind="define">
+      <memberdef kind="define" id="hid__device_8h_1aab8779c474ff17f06b3259a972d5b166" prot="public" static="no">
+        <name>CFG_TUD_HID_EP_BUFSIZE</name>
+        <initializer>64</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/class/hid/hid_device.h" line="49" column="11" bodyfile="arcs-base/hal/chip/arcs/driver/usb_subsys/class/hid/hid_device.h" bodystart="49" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="hid__device_8h_1aa5ff9b6055bb5c09a8e9b83eaf53ebf0" prot="public" static="no">
+        <name>TUD_HID_REPORT_DESC_KEYBOARD</name>
+        <param><defname>...</defname></param>
+        <initializer>  <ref refid="group__ClassDriver__HID_1gaa8aec5db8addc37fe8ef63562c79e382" kindref="member">HID_USAGE_PAGE</ref> ( <ref refid="group__ClassDriver__HID_1ggaf38129fd1797a5cfd7d746065784a44fa6051d3993aaef665f36b43f59c3f6a32" kindref="member">HID_USAGE_PAGE_DESKTOP</ref>     )                    ,\
+  <ref refid="group__ClassDriver__HID_1ga63ad81ce37716dec192d71d1b7756cce" kindref="member">HID_USAGE</ref>      ( <ref refid="group__ClassDriver__HID_1gga1812ab31015cef0a41c6d4f3ae07f13da0dca6a532a805ff4a6335f54d457ddd4" kindref="member">HID_USAGE_DESKTOP_KEYBOARD</ref> )                    ,\
+  <ref refid="group__ClassDriver__HID_1ga5e33d31bb6ba6bff81d81b536da29c11" kindref="member">HID_COLLECTION</ref> ( <ref refid="group__ClassDriver__HID_1gga1e06e534e565b0e44afdf96c77951725aa96c834966b597a3253c31230653c707" kindref="member">HID_COLLECTION_APPLICATION</ref> )                    ,\
+    /* Report ID if any */\
+    __VA_ARGS__ \
+    /* 8 bits Modifier Keys (Shfit, Control, Alt) */ \
+    <ref refid="group__ClassDriver__HID_1gaa8aec5db8addc37fe8ef63562c79e382" kindref="member">HID_USAGE_PAGE</ref> ( <ref refid="group__ClassDriver__HID_1ggaf38129fd1797a5cfd7d746065784a44fa8653047a7b58ba4f4cdd66ab16689943" kindref="member">HID_USAGE_PAGE_KEYBOARD</ref> )                     ,\
+      <ref refid="group__ClassDriver__HID_1gae887017c6917c3ae0428ab255768ca0e" kindref="member">HID_USAGE_MIN</ref>    ( 224                                    )  ,\
+      <ref refid="group__ClassDriver__HID_1gadf8858e6dd94ad13de70716e2dc42fa4" kindref="member">HID_USAGE_MAX</ref>    ( 231                                    )  ,\
+      <ref refid="group__ClassDriver__HID_1ga1a1ddf90652be58c44fc63e37bacaedf" kindref="member">HID_LOGICAL_MIN</ref>  ( 0                                      )  ,\
+      <ref refid="group__ClassDriver__HID_1ga5f3a6d031b7fb837e08bf229a31dba21" kindref="member">HID_LOGICAL_MAX</ref>  ( 1                                      )  ,\
+      <ref refid="group__ClassDriver__HID_1ga8e93f66fe114a403c719745963a02891" kindref="member">HID_REPORT_COUNT</ref> ( 8                                      )  ,\
+      <ref refid="group__ClassDriver__HID_1gad6f07a826dd43d2fac762c9b5cc885ac" kindref="member">HID_REPORT_SIZE</ref>  ( 1                                      )  ,\
+      <ref refid="group__ClassDriver__HID_1gaeeb470287bb01867d9014d269748d114" kindref="member">HID_INPUT</ref>        ( <ref refid="group__ClassDriver__HID_1gaa079d176e58155cfa4d6f11208214426" kindref="member">HID_DATA</ref> | <ref refid="group__ClassDriver__HID_1gab58415b7583292a58b0ee29cba438c6a" kindref="member">HID_VARIABLE</ref> | <ref refid="group__ClassDriver__HID_1gab93327a672de72456786c63a9ebe9ca4" kindref="member">HID_ABSOLUTE</ref> )  ,\
+      /* 8 <ref refid="lite__dac__proxy_8c_1a90634fb2745f9a300c54f6c1553d01a9" kindref="member">bit</ref> <ref refid="client_2disk__mem_8h_1aa43c4c21b173ada1b6b7568956f0d650" kindref="member">reserved</ref> */ \
+      <ref refid="group__ClassDriver__HID_1ga8e93f66fe114a403c719745963a02891" kindref="member">HID_REPORT_COUNT</ref> ( 1                                      )  ,\
+      <ref refid="group__ClassDriver__HID_1gad6f07a826dd43d2fac762c9b5cc885ac" kindref="member">HID_REPORT_SIZE</ref>  ( 8                                      )  ,\
+      <ref refid="group__ClassDriver__HID_1gaeeb470287bb01867d9014d269748d114" kindref="member">HID_INPUT</ref>        ( <ref refid="group__ClassDriver__HID_1ga55c498d70e00c5614edaadf37e750af5" kindref="member">HID_CONSTANT</ref>                           )  ,\
+    /* 6-byte Keycodes */ \
+    <ref refid="group__ClassDriver__HID_1gaa8aec5db8addc37fe8ef63562c79e382" kindref="member">HID_USAGE_PAGE</ref> ( <ref refid="group__ClassDriver__HID_1ggaf38129fd1797a5cfd7d746065784a44fa8653047a7b58ba4f4cdd66ab16689943" kindref="member">HID_USAGE_PAGE_KEYBOARD</ref> )                     ,\
+      <ref refid="group__ClassDriver__HID_1gae887017c6917c3ae0428ab255768ca0e" kindref="member">HID_USAGE_MIN</ref>    ( 0                                   )     ,\
+      <ref refid="group__ClassDriver__HID_1gadf8858e6dd94ad13de70716e2dc42fa4" kindref="member">HID_USAGE_MAX</ref>    ( 255                                 )     ,\
+      <ref refid="group__ClassDriver__HID_1ga1a1ddf90652be58c44fc63e37bacaedf" kindref="member">HID_LOGICAL_MIN</ref>  ( 0                                   )     ,\
+      <ref refid="group__ClassDriver__HID_1ga5f3a6d031b7fb837e08bf229a31dba21" kindref="member">HID_LOGICAL_MAX</ref>  ( 255                                 )     ,\
+      <ref refid="group__ClassDriver__HID_1ga8e93f66fe114a403c719745963a02891" kindref="member">HID_REPORT_COUNT</ref> ( 6                                   )     ,\
+      <ref refid="group__ClassDriver__HID_1gad6f07a826dd43d2fac762c9b5cc885ac" kindref="member">HID_REPORT_SIZE</ref>  ( 8                                   )     ,\
+      <ref refid="group__ClassDriver__HID_1gaeeb470287bb01867d9014d269748d114" kindref="member">HID_INPUT</ref>        ( <ref refid="group__ClassDriver__HID_1gaa079d176e58155cfa4d6f11208214426" kindref="member">HID_DATA</ref> | <ref refid="group__ClassDriver__HID_1gae48fb368fe0484c9196212461cd83e0e" kindref="member">HID_ARRAY</ref> | <ref refid="group__ClassDriver__HID_1gab93327a672de72456786c63a9ebe9ca4" kindref="member">HID_ABSOLUTE</ref> )     ,\
+    /* 5-<ref refid="lite__dac__proxy_8c_1a90634fb2745f9a300c54f6c1553d01a9" kindref="member">bit</ref> LED Indicator Kana | Compose | ScrollLock | CapsLock | NumLock */ \
+    <ref refid="group__ClassDriver__HID_1gaa8aec5db8addc37fe8ef63562c79e382" kindref="member">HID_USAGE_PAGE</ref>  ( <ref refid="group__ClassDriver__HID_1ggaf38129fd1797a5cfd7d746065784a44faa7503ecd1bebb74950eccb7e71c7ec78" kindref="member">HID_USAGE_PAGE_LED</ref>                   )       ,\
+      <ref refid="group__ClassDriver__HID_1gae887017c6917c3ae0428ab255768ca0e" kindref="member">HID_USAGE_MIN</ref>    ( 1                                       ) ,\
+      <ref refid="group__ClassDriver__HID_1gadf8858e6dd94ad13de70716e2dc42fa4" kindref="member">HID_USAGE_MAX</ref>    ( 5                                       ) ,\
+      <ref refid="group__ClassDriver__HID_1ga8e93f66fe114a403c719745963a02891" kindref="member">HID_REPORT_COUNT</ref> ( 5                                       ) ,\
+      <ref refid="group__ClassDriver__HID_1gad6f07a826dd43d2fac762c9b5cc885ac" kindref="member">HID_REPORT_SIZE</ref>  ( 1                                       ) ,\
+      <ref refid="group__ClassDriver__HID_1gaafc1f255042ec78051345f286b13079e" kindref="member">HID_OUTPUT</ref>       ( <ref refid="group__ClassDriver__HID_1gaa079d176e58155cfa4d6f11208214426" kindref="member">HID_DATA</ref> | <ref refid="group__ClassDriver__HID_1gab58415b7583292a58b0ee29cba438c6a" kindref="member">HID_VARIABLE</ref> | <ref refid="group__ClassDriver__HID_1gab93327a672de72456786c63a9ebe9ca4" kindref="member">HID_ABSOLUTE</ref>  ) ,\
+      /* led padding */ \
+      <ref refid="group__ClassDriver__HID_1ga8e93f66fe114a403c719745963a02891" kindref="member">HID_REPORT_COUNT</ref> ( 1                                       ) ,\
+      <ref refid="group__ClassDriver__HID_1gad6f07a826dd43d2fac762c9b5cc885ac" kindref="member">HID_REPORT_SIZE</ref>  ( 3                                       ) ,\
+      <ref refid="group__ClassDriver__HID_1gaafc1f255042ec78051345f286b13079e" kindref="member">HID_OUTPUT</ref>       ( <ref refid="group__ClassDriver__HID_1ga55c498d70e00c5614edaadf37e750af5" kindref="member">HID_CONSTANT</ref>                            ) ,\
+  <ref refid="group__ClassDriver__HID_1ga66cc005c59976c8a582a836487e14a74" kindref="member">HID_COLLECTION_END</ref> \</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/class/hid/hid_device.h" line="170" column="9" bodyfile="arcs-base/hal/chip/arcs/driver/usb_subsys/class/hid/hid_device.h" bodystart="170" bodyend="210"/>
+      </memberdef>
+      <memberdef kind="define" id="hid__device_8h_1ab9bf2dcb6d828cab7e51f3da797e7287" prot="public" static="no">
+        <name>TUD_HID_REPORT_DESC_MOUSE</name>
+        <param><defname>...</defname></param>
+        <initializer>  <ref refid="group__ClassDriver__HID_1gaa8aec5db8addc37fe8ef63562c79e382" kindref="member">HID_USAGE_PAGE</ref> ( <ref refid="group__ClassDriver__HID_1ggaf38129fd1797a5cfd7d746065784a44fa6051d3993aaef665f36b43f59c3f6a32" kindref="member">HID_USAGE_PAGE_DESKTOP</ref>      )                   ,\
+  <ref refid="group__ClassDriver__HID_1ga63ad81ce37716dec192d71d1b7756cce" kindref="member">HID_USAGE</ref>      ( <ref refid="group__ClassDriver__HID_1gga1812ab31015cef0a41c6d4f3ae07f13da9db81fb59f42ed5e6e3bd30c5f6a9db1" kindref="member">HID_USAGE_DESKTOP_MOUSE</ref>     )                   ,\
+  <ref refid="group__ClassDriver__HID_1ga5e33d31bb6ba6bff81d81b536da29c11" kindref="member">HID_COLLECTION</ref> ( <ref refid="group__ClassDriver__HID_1gga1e06e534e565b0e44afdf96c77951725aa96c834966b597a3253c31230653c707" kindref="member">HID_COLLECTION_APPLICATION</ref>  )                   ,\
+    /* Report ID if any */\
+    __VA_ARGS__ \
+    <ref refid="group__ClassDriver__HID_1ga63ad81ce37716dec192d71d1b7756cce" kindref="member">HID_USAGE</ref>      ( <ref refid="group__ClassDriver__HID_1gga1812ab31015cef0a41c6d4f3ae07f13dac0bcef01987fcae0318bc9ef69def9f6" kindref="member">HID_USAGE_DESKTOP_POINTER</ref> )                   ,\
+    <ref refid="group__ClassDriver__HID_1ga5e33d31bb6ba6bff81d81b536da29c11" kindref="member">HID_COLLECTION</ref> ( <ref refid="group__ClassDriver__HID_1gga1e06e534e565b0e44afdf96c77951725a45a7b85e3be82f958b5adabf5949178b" kindref="member">HID_COLLECTION_PHYSICAL</ref>   )                   ,\
+      <ref refid="group__ClassDriver__HID_1gaa8aec5db8addc37fe8ef63562c79e382" kindref="member">HID_USAGE_PAGE</ref>  ( <ref refid="group__ClassDriver__HID_1ggaf38129fd1797a5cfd7d746065784a44fae50e05bb3285483c97536878ded017c1" kindref="member">HID_USAGE_PAGE_BUTTON</ref>  )                   ,\
+        <ref refid="group__ClassDriver__HID_1gae887017c6917c3ae0428ab255768ca0e" kindref="member">HID_USAGE_MIN</ref>   ( 1                                      ) ,\
+        <ref refid="group__ClassDriver__HID_1gadf8858e6dd94ad13de70716e2dc42fa4" kindref="member">HID_USAGE_MAX</ref>   ( 5                                      ) ,\
+        <ref refid="group__ClassDriver__HID_1ga1a1ddf90652be58c44fc63e37bacaedf" kindref="member">HID_LOGICAL_MIN</ref> ( 0                                      ) ,\
+        <ref refid="group__ClassDriver__HID_1ga5f3a6d031b7fb837e08bf229a31dba21" kindref="member">HID_LOGICAL_MAX</ref> ( 1                                      ) ,\
+        /* Left, Right, Middle, Backward, Forward buttons */ \
+        <ref refid="group__ClassDriver__HID_1ga8e93f66fe114a403c719745963a02891" kindref="member">HID_REPORT_COUNT</ref>( 5                                      ) ,\
+        <ref refid="group__ClassDriver__HID_1gad6f07a826dd43d2fac762c9b5cc885ac" kindref="member">HID_REPORT_SIZE</ref> ( 1                                      ) ,\
+        <ref refid="group__ClassDriver__HID_1gaeeb470287bb01867d9014d269748d114" kindref="member">HID_INPUT</ref>       ( <ref refid="group__ClassDriver__HID_1gaa079d176e58155cfa4d6f11208214426" kindref="member">HID_DATA</ref> | <ref refid="group__ClassDriver__HID_1gab58415b7583292a58b0ee29cba438c6a" kindref="member">HID_VARIABLE</ref> | <ref refid="group__ClassDriver__HID_1gab93327a672de72456786c63a9ebe9ca4" kindref="member">HID_ABSOLUTE</ref> ) ,\
+        /* 3 <ref refid="lite__dac__proxy_8c_1a90634fb2745f9a300c54f6c1553d01a9" kindref="member">bit</ref> padding */ \
+        <ref refid="group__ClassDriver__HID_1ga8e93f66fe114a403c719745963a02891" kindref="member">HID_REPORT_COUNT</ref>( 1                                      ) ,\
+        <ref refid="group__ClassDriver__HID_1gad6f07a826dd43d2fac762c9b5cc885ac" kindref="member">HID_REPORT_SIZE</ref> ( 3                                      ) ,\
+        <ref refid="group__ClassDriver__HID_1gaeeb470287bb01867d9014d269748d114" kindref="member">HID_INPUT</ref>       ( <ref refid="group__ClassDriver__HID_1ga55c498d70e00c5614edaadf37e750af5" kindref="member">HID_CONSTANT</ref>                           ) ,\
+      <ref refid="group__ClassDriver__HID_1gaa8aec5db8addc37fe8ef63562c79e382" kindref="member">HID_USAGE_PAGE</ref>  ( <ref refid="group__ClassDriver__HID_1ggaf38129fd1797a5cfd7d746065784a44fa6051d3993aaef665f36b43f59c3f6a32" kindref="member">HID_USAGE_PAGE_DESKTOP</ref> )                   ,\
+        /* X, Y position [-127, 127] */ \
+        <ref refid="group__ClassDriver__HID_1ga63ad81ce37716dec192d71d1b7756cce" kindref="member">HID_USAGE</ref>       ( <ref refid="group__ClassDriver__HID_1gga1812ab31015cef0a41c6d4f3ae07f13dab059da174881dfa337951218ee0de276" kindref="member">HID_USAGE_DESKTOP_X</ref>                    ) ,\
+        <ref refid="group__ClassDriver__HID_1ga63ad81ce37716dec192d71d1b7756cce" kindref="member">HID_USAGE</ref>       ( <ref refid="group__ClassDriver__HID_1gga1812ab31015cef0a41c6d4f3ae07f13dadfade0f53508b6fa1194c2b7744a3c17" kindref="member">HID_USAGE_DESKTOP_Y</ref>                    ) ,\
+        <ref refid="group__ClassDriver__HID_1ga1a1ddf90652be58c44fc63e37bacaedf" kindref="member">HID_LOGICAL_MIN</ref> ( 0x81                                   ) ,\
+        <ref refid="group__ClassDriver__HID_1ga5f3a6d031b7fb837e08bf229a31dba21" kindref="member">HID_LOGICAL_MAX</ref> ( 0x7f                                   ) ,\
+        <ref refid="group__ClassDriver__HID_1ga8e93f66fe114a403c719745963a02891" kindref="member">HID_REPORT_COUNT</ref>( 2                                      ) ,\
+        <ref refid="group__ClassDriver__HID_1gad6f07a826dd43d2fac762c9b5cc885ac" kindref="member">HID_REPORT_SIZE</ref> ( 8                                      ) ,\
+        <ref refid="group__ClassDriver__HID_1gaeeb470287bb01867d9014d269748d114" kindref="member">HID_INPUT</ref>       ( <ref refid="group__ClassDriver__HID_1gaa079d176e58155cfa4d6f11208214426" kindref="member">HID_DATA</ref> | <ref refid="group__ClassDriver__HID_1gab58415b7583292a58b0ee29cba438c6a" kindref="member">HID_VARIABLE</ref> | <ref refid="group__ClassDriver__HID_1gad208ed08c437b9b6ac7e34f0bb28a796" kindref="member">HID_RELATIVE</ref> ) ,\
+        /* Verital wheel scroll [-127, 127] */ \
+        <ref refid="group__ClassDriver__HID_1ga63ad81ce37716dec192d71d1b7756cce" kindref="member">HID_USAGE</ref>       ( <ref refid="group__ClassDriver__HID_1gga1812ab31015cef0a41c6d4f3ae07f13da862c391ca14da9f2ec78c93368efb556" kindref="member">HID_USAGE_DESKTOP_WHEEL</ref>                )  ,\
+        <ref refid="group__ClassDriver__HID_1ga1a1ddf90652be58c44fc63e37bacaedf" kindref="member">HID_LOGICAL_MIN</ref> ( 0x81                                   )  ,\
+        <ref refid="group__ClassDriver__HID_1ga5f3a6d031b7fb837e08bf229a31dba21" kindref="member">HID_LOGICAL_MAX</ref> ( 0x7f                                   )  ,\
+        <ref refid="group__ClassDriver__HID_1ga8e93f66fe114a403c719745963a02891" kindref="member">HID_REPORT_COUNT</ref>( 1                                      )  ,\
+        <ref refid="group__ClassDriver__HID_1gad6f07a826dd43d2fac762c9b5cc885ac" kindref="member">HID_REPORT_SIZE</ref> ( 8                                      )  ,\
+        <ref refid="group__ClassDriver__HID_1gaeeb470287bb01867d9014d269748d114" kindref="member">HID_INPUT</ref>       ( <ref refid="group__ClassDriver__HID_1gaa079d176e58155cfa4d6f11208214426" kindref="member">HID_DATA</ref> | <ref refid="group__ClassDriver__HID_1gab58415b7583292a58b0ee29cba438c6a" kindref="member">HID_VARIABLE</ref> | <ref refid="group__ClassDriver__HID_1gad208ed08c437b9b6ac7e34f0bb28a796" kindref="member">HID_RELATIVE</ref> )  ,\
+      <ref refid="group__ClassDriver__HID_1gaa8aec5db8addc37fe8ef63562c79e382" kindref="member">HID_USAGE_PAGE</ref>  ( <ref refid="group__ClassDriver__HID_1ggaf38129fd1797a5cfd7d746065784a44fa24847a2bdb940cd1164d3e103513b71c" kindref="member">HID_USAGE_PAGE_CONSUMER</ref> ), \
+       /* Horizontal wheel scroll [-127, 127] */ \
+        <ref refid="group__ClassDriver__HID_1gad5626d6de9ee2cfc17a930ddc1b9f78c" kindref="member">HID_USAGE_N</ref>     ( <ref refid="group__ClassDriver__HID_1gga0a28cf10bf72f80c90de5e5e1e698bfba6dad4c474658d3909943dbd30b73dbe4" kindref="member">HID_USAGE_CONSUMER_AC_PAN</ref>, 2           ), \
+        <ref refid="group__ClassDriver__HID_1ga1a1ddf90652be58c44fc63e37bacaedf" kindref="member">HID_LOGICAL_MIN</ref> ( 0x81                                   ), \
+        <ref refid="group__ClassDriver__HID_1ga5f3a6d031b7fb837e08bf229a31dba21" kindref="member">HID_LOGICAL_MAX</ref> ( 0x7f                                   ), \
+        <ref refid="group__ClassDriver__HID_1ga8e93f66fe114a403c719745963a02891" kindref="member">HID_REPORT_COUNT</ref>( 1                                      ), \
+        <ref refid="group__ClassDriver__HID_1gad6f07a826dd43d2fac762c9b5cc885ac" kindref="member">HID_REPORT_SIZE</ref> ( 8                                      ), \
+        <ref refid="group__ClassDriver__HID_1gaeeb470287bb01867d9014d269748d114" kindref="member">HID_INPUT</ref>       ( <ref refid="group__ClassDriver__HID_1gaa079d176e58155cfa4d6f11208214426" kindref="member">HID_DATA</ref> | <ref refid="group__ClassDriver__HID_1gab58415b7583292a58b0ee29cba438c6a" kindref="member">HID_VARIABLE</ref> | <ref refid="group__ClassDriver__HID_1gad208ed08c437b9b6ac7e34f0bb28a796" kindref="member">HID_RELATIVE</ref> ), \
+    <ref refid="group__ClassDriver__HID_1ga66cc005c59976c8a582a836487e14a74" kindref="member">HID_COLLECTION_END</ref>                                            , \
+  <ref refid="group__ClassDriver__HID_1ga66cc005c59976c8a582a836487e14a74" kindref="member">HID_COLLECTION_END</ref> \</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/class/hid/hid_device.h" line="212" column="9" bodyfile="arcs-base/hal/chip/arcs/driver/usb_subsys/class/hid/hid_device.h" bodystart="212" bodyend="259"/>
+      </memberdef>
+      <memberdef kind="define" id="hid__device_8h_1ae49653428054d0bf73122cc7a7bae063" prot="public" static="no">
+        <name>TUD_HID_REPORT_DESC_CONSUMER</name>
+        <param><defname>...</defname></param>
+        <initializer>  <ref refid="group__ClassDriver__HID_1gaa8aec5db8addc37fe8ef63562c79e382" kindref="member">HID_USAGE_PAGE</ref> ( <ref refid="group__ClassDriver__HID_1ggaf38129fd1797a5cfd7d746065784a44fa24847a2bdb940cd1164d3e103513b71c" kindref="member">HID_USAGE_PAGE_CONSUMER</ref>    )              ,\
+  <ref refid="group__ClassDriver__HID_1ga63ad81ce37716dec192d71d1b7756cce" kindref="member">HID_USAGE</ref>      ( <ref refid="group__ClassDriver__HID_1gga0a28cf10bf72f80c90de5e5e1e698bfba27231fd618b109e55da2701826b3935b" kindref="member">HID_USAGE_CONSUMER_CONTROL</ref> )              ,\
+  <ref refid="group__ClassDriver__HID_1ga5e33d31bb6ba6bff81d81b536da29c11" kindref="member">HID_COLLECTION</ref> ( <ref refid="group__ClassDriver__HID_1gga1e06e534e565b0e44afdf96c77951725aa96c834966b597a3253c31230653c707" kindref="member">HID_COLLECTION_APPLICATION</ref> )              ,\
+    /* Report ID if any */\
+    __VA_ARGS__ \
+    <ref refid="group__ClassDriver__HID_1ga1a1ddf90652be58c44fc63e37bacaedf" kindref="member">HID_LOGICAL_MIN</ref>  ( 0x00                                ) ,\
+    <ref refid="group__ClassDriver__HID_1gac746654766d36df2422128af349e600b" kindref="member">HID_LOGICAL_MAX_N</ref>( 0x03FF, 2                           ) ,\
+    <ref refid="group__ClassDriver__HID_1gae887017c6917c3ae0428ab255768ca0e" kindref="member">HID_USAGE_MIN</ref>    ( 0x00                                ) ,\
+    <ref refid="group__ClassDriver__HID_1gad0bad4e700929047e15f52318a709bc3" kindref="member">HID_USAGE_MAX_N</ref>  ( 0x03FF, 2                           ) ,\
+    <ref refid="group__ClassDriver__HID_1ga8e93f66fe114a403c719745963a02891" kindref="member">HID_REPORT_COUNT</ref> ( 1                                   ) ,\
+    <ref refid="group__ClassDriver__HID_1gad6f07a826dd43d2fac762c9b5cc885ac" kindref="member">HID_REPORT_SIZE</ref>  ( 16                                  ) ,\
+    <ref refid="group__ClassDriver__HID_1gaeeb470287bb01867d9014d269748d114" kindref="member">HID_INPUT</ref>        ( <ref refid="group__ClassDriver__HID_1gaa079d176e58155cfa4d6f11208214426" kindref="member">HID_DATA</ref> | <ref refid="group__ClassDriver__HID_1gae48fb368fe0484c9196212461cd83e0e" kindref="member">HID_ARRAY</ref> | <ref refid="group__ClassDriver__HID_1gab93327a672de72456786c63a9ebe9ca4" kindref="member">HID_ABSOLUTE</ref> ) ,\
+  <ref refid="group__ClassDriver__HID_1ga66cc005c59976c8a582a836487e14a74" kindref="member">HID_COLLECTION_END</ref> \</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/class/hid/hid_device.h" line="261" column="9" bodyfile="arcs-base/hal/chip/arcs/driver/usb_subsys/class/hid/hid_device.h" bodystart="261" bodyend="275"/>
+      </memberdef>
+      <memberdef kind="define" id="hid__device_8h_1aabe0b7fa0cdd28638d37a2be87c6bcb1" prot="public" static="no">
+        <name>TUD_HID_REPORT_DESC_SYSTEM_CONTROL</name>
+        <param><defname>...</defname></param>
+        <initializer>  <ref refid="group__ClassDriver__HID_1gaa8aec5db8addc37fe8ef63562c79e382" kindref="member">HID_USAGE_PAGE</ref> ( <ref refid="group__ClassDriver__HID_1ggaf38129fd1797a5cfd7d746065784a44fa6051d3993aaef665f36b43f59c3f6a32" kindref="member">HID_USAGE_PAGE_DESKTOP</ref>           )        ,\
+  <ref refid="group__ClassDriver__HID_1ga63ad81ce37716dec192d71d1b7756cce" kindref="member">HID_USAGE</ref>      ( <ref refid="group__ClassDriver__HID_1gga1812ab31015cef0a41c6d4f3ae07f13da50d1e89605ea1f301d5fdc75c0da4321" kindref="member">HID_USAGE_DESKTOP_SYSTEM_CONTROL</ref> )        ,\
+  <ref refid="group__ClassDriver__HID_1ga5e33d31bb6ba6bff81d81b536da29c11" kindref="member">HID_COLLECTION</ref> ( <ref refid="group__ClassDriver__HID_1gga1e06e534e565b0e44afdf96c77951725aa96c834966b597a3253c31230653c707" kindref="member">HID_COLLECTION_APPLICATION</ref>       )        ,\
+    /* Report ID if any */\
+    __VA_ARGS__ \
+    /* 2 <ref refid="lite__dac__proxy_8c_1a90634fb2745f9a300c54f6c1553d01a9" kindref="member">bit</ref> system power control */ \
+    <ref refid="group__ClassDriver__HID_1ga1a1ddf90652be58c44fc63e37bacaedf" kindref="member">HID_LOGICAL_MIN</ref>  ( 1                                   ) ,\
+    <ref refid="group__ClassDriver__HID_1ga5f3a6d031b7fb837e08bf229a31dba21" kindref="member">HID_LOGICAL_MAX</ref>  ( 3                                   ) ,\
+    <ref refid="group__ClassDriver__HID_1ga8e93f66fe114a403c719745963a02891" kindref="member">HID_REPORT_COUNT</ref> ( 1                                   ) ,\
+    <ref refid="group__ClassDriver__HID_1gad6f07a826dd43d2fac762c9b5cc885ac" kindref="member">HID_REPORT_SIZE</ref>  ( 2                                   ) ,\
+    <ref refid="group__ClassDriver__HID_1ga63ad81ce37716dec192d71d1b7756cce" kindref="member">HID_USAGE</ref>        ( <ref refid="group__ClassDriver__HID_1gga1812ab31015cef0a41c6d4f3ae07f13da95212336c3d98cf76cbeeb8de0f91480" kindref="member">HID_USAGE_DESKTOP_SYSTEM_SLEEP</ref>      ) ,\
+    <ref refid="group__ClassDriver__HID_1ga63ad81ce37716dec192d71d1b7756cce" kindref="member">HID_USAGE</ref>        ( <ref refid="group__ClassDriver__HID_1gga1812ab31015cef0a41c6d4f3ae07f13dad32e3e5802f7daff7af653112fdd32f4" kindref="member">HID_USAGE_DESKTOP_SYSTEM_POWER_DOWN</ref> ) ,\
+    <ref refid="group__ClassDriver__HID_1ga63ad81ce37716dec192d71d1b7756cce" kindref="member">HID_USAGE</ref>        ( <ref refid="group__ClassDriver__HID_1gga1812ab31015cef0a41c6d4f3ae07f13dac81cb3ac2910e89a585c256e7ccaf59f" kindref="member">HID_USAGE_DESKTOP_SYSTEM_WAKE_UP</ref>    ) ,\
+    <ref refid="group__ClassDriver__HID_1gaeeb470287bb01867d9014d269748d114" kindref="member">HID_INPUT</ref>        ( <ref refid="group__ClassDriver__HID_1gaa079d176e58155cfa4d6f11208214426" kindref="member">HID_DATA</ref> | <ref refid="group__ClassDriver__HID_1gae48fb368fe0484c9196212461cd83e0e" kindref="member">HID_ARRAY</ref> | <ref refid="group__ClassDriver__HID_1gab93327a672de72456786c63a9ebe9ca4" kindref="member">HID_ABSOLUTE</ref> ) ,\
+    /* 6 <ref refid="lite__dac__proxy_8c_1a90634fb2745f9a300c54f6c1553d01a9" kindref="member">bit</ref> padding */ \
+    <ref refid="group__ClassDriver__HID_1ga8e93f66fe114a403c719745963a02891" kindref="member">HID_REPORT_COUNT</ref> ( 1                                   ) ,\
+    <ref refid="group__ClassDriver__HID_1gad6f07a826dd43d2fac762c9b5cc885ac" kindref="member">HID_REPORT_SIZE</ref>  ( 6                                   ) ,\
+    <ref refid="group__ClassDriver__HID_1gaeeb470287bb01867d9014d269748d114" kindref="member">HID_INPUT</ref>        ( <ref refid="group__ClassDriver__HID_1ga55c498d70e00c5614edaadf37e750af5" kindref="member">HID_CONSTANT</ref>                        ) ,\
+  <ref refid="group__ClassDriver__HID_1ga66cc005c59976c8a582a836487e14a74" kindref="member">HID_COLLECTION_END</ref> \</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/class/hid/hid_device.h" line="282" column="9" bodyfile="arcs-base/hal/chip/arcs/driver/usb_subsys/class/hid/hid_device.h" bodystart="282" bodyend="302"/>
+      </memberdef>
+      <memberdef kind="define" id="hid__device_8h_1afc89de358a7854c049c41f1f523d8be2" prot="public" static="no">
+        <name>TUD_HID_REPORT_DESC_GAMEPAD</name>
+        <param><defname>...</defname></param>
+        <initializer>  <ref refid="group__ClassDriver__HID_1gaa8aec5db8addc37fe8ef63562c79e382" kindref="member">HID_USAGE_PAGE</ref> ( <ref refid="group__ClassDriver__HID_1ggaf38129fd1797a5cfd7d746065784a44fa6051d3993aaef665f36b43f59c3f6a32" kindref="member">HID_USAGE_PAGE_DESKTOP</ref>     )                 ,\
+  <ref refid="group__ClassDriver__HID_1ga63ad81ce37716dec192d71d1b7756cce" kindref="member">HID_USAGE</ref>      ( <ref refid="group__ClassDriver__HID_1gga1812ab31015cef0a41c6d4f3ae07f13da431df286550e798e4fd8c3d4c634557d" kindref="member">HID_USAGE_DESKTOP_GAMEPAD</ref>  )                 ,\
+  <ref refid="group__ClassDriver__HID_1ga5e33d31bb6ba6bff81d81b536da29c11" kindref="member">HID_COLLECTION</ref> ( <ref refid="group__ClassDriver__HID_1gga1e06e534e565b0e44afdf96c77951725aa96c834966b597a3253c31230653c707" kindref="member">HID_COLLECTION_APPLICATION</ref> )                 ,\
+    /* Report ID if any */\
+    __VA_ARGS__ \
+    /* 8 <ref refid="lite__dac__proxy_8c_1a90634fb2745f9a300c54f6c1553d01a9" kindref="member">bit</ref> X, Y, Z, Rz, Rx, Ry (<ref refid="play__ring__buffer_8h_1ac6afabdc09a49a433ee19d8a9486056d" kindref="member">min</ref> -127, <ref refid="rf__fxp_8h_1affe776513b24d84b39af8ab0930fef7f" kindref="member">max</ref> 127 ) */ \
+    <ref refid="group__ClassDriver__HID_1gaa8aec5db8addc37fe8ef63562c79e382" kindref="member">HID_USAGE_PAGE</ref>   ( <ref refid="group__ClassDriver__HID_1ggaf38129fd1797a5cfd7d746065784a44fa6051d3993aaef665f36b43f59c3f6a32" kindref="member">HID_USAGE_PAGE_DESKTOP</ref>                 ) ,\
+    <ref refid="group__ClassDriver__HID_1ga63ad81ce37716dec192d71d1b7756cce" kindref="member">HID_USAGE</ref>        ( <ref refid="group__ClassDriver__HID_1gga1812ab31015cef0a41c6d4f3ae07f13dab059da174881dfa337951218ee0de276" kindref="member">HID_USAGE_DESKTOP_X</ref>                    ) ,\
+    <ref refid="group__ClassDriver__HID_1ga63ad81ce37716dec192d71d1b7756cce" kindref="member">HID_USAGE</ref>        ( <ref refid="group__ClassDriver__HID_1gga1812ab31015cef0a41c6d4f3ae07f13dadfade0f53508b6fa1194c2b7744a3c17" kindref="member">HID_USAGE_DESKTOP_Y</ref>                    ) ,\
+    <ref refid="group__ClassDriver__HID_1ga63ad81ce37716dec192d71d1b7756cce" kindref="member">HID_USAGE</ref>        ( <ref refid="group__ClassDriver__HID_1gga1812ab31015cef0a41c6d4f3ae07f13dac7121746a5b5cd7d4542c8eb826f55b5" kindref="member">HID_USAGE_DESKTOP_Z</ref>                    ) ,\
+    <ref refid="group__ClassDriver__HID_1ga63ad81ce37716dec192d71d1b7756cce" kindref="member">HID_USAGE</ref>        ( <ref refid="group__ClassDriver__HID_1gga1812ab31015cef0a41c6d4f3ae07f13da64f67a924d63bcde2b7623291596a2ed" kindref="member">HID_USAGE_DESKTOP_RZ</ref>                   ) ,\
+    <ref refid="group__ClassDriver__HID_1ga63ad81ce37716dec192d71d1b7756cce" kindref="member">HID_USAGE</ref>        ( <ref refid="group__ClassDriver__HID_1gga1812ab31015cef0a41c6d4f3ae07f13da69851305870f161f2d0804518a62eabd" kindref="member">HID_USAGE_DESKTOP_RX</ref>                   ) ,\
+    <ref refid="group__ClassDriver__HID_1ga63ad81ce37716dec192d71d1b7756cce" kindref="member">HID_USAGE</ref>        ( <ref refid="group__ClassDriver__HID_1gga1812ab31015cef0a41c6d4f3ae07f13dace98b5d9d16a83039d45a123825e8f44" kindref="member">HID_USAGE_DESKTOP_RY</ref>                   ) ,\
+    <ref refid="group__ClassDriver__HID_1ga1a1ddf90652be58c44fc63e37bacaedf" kindref="member">HID_LOGICAL_MIN</ref>  ( 0x81                                   ) ,\
+    <ref refid="group__ClassDriver__HID_1ga5f3a6d031b7fb837e08bf229a31dba21" kindref="member">HID_LOGICAL_MAX</ref>  ( 0x7f                                   ) ,\
+    <ref refid="group__ClassDriver__HID_1ga8e93f66fe114a403c719745963a02891" kindref="member">HID_REPORT_COUNT</ref> ( 6                                      ) ,\
+    <ref refid="group__ClassDriver__HID_1gad6f07a826dd43d2fac762c9b5cc885ac" kindref="member">HID_REPORT_SIZE</ref>  ( 8                                      ) ,\
+    <ref refid="group__ClassDriver__HID_1gaeeb470287bb01867d9014d269748d114" kindref="member">HID_INPUT</ref>        ( <ref refid="group__ClassDriver__HID_1gaa079d176e58155cfa4d6f11208214426" kindref="member">HID_DATA</ref> | <ref refid="group__ClassDriver__HID_1gab58415b7583292a58b0ee29cba438c6a" kindref="member">HID_VARIABLE</ref> | <ref refid="group__ClassDriver__HID_1gab93327a672de72456786c63a9ebe9ca4" kindref="member">HID_ABSOLUTE</ref> ) ,\
+    /* 8 <ref refid="lite__dac__proxy_8c_1a90634fb2745f9a300c54f6c1553d01a9" kindref="member">bit</ref> DPad/Hat Button Map  */ \
+    <ref refid="group__ClassDriver__HID_1gaa8aec5db8addc37fe8ef63562c79e382" kindref="member">HID_USAGE_PAGE</ref>   ( <ref refid="group__ClassDriver__HID_1ggaf38129fd1797a5cfd7d746065784a44fa6051d3993aaef665f36b43f59c3f6a32" kindref="member">HID_USAGE_PAGE_DESKTOP</ref>                 ) ,\
+    <ref refid="group__ClassDriver__HID_1ga63ad81ce37716dec192d71d1b7756cce" kindref="member">HID_USAGE</ref>        ( <ref refid="group__ClassDriver__HID_1gga1812ab31015cef0a41c6d4f3ae07f13daee433602258505ce95a0fb4b2c16284d" kindref="member">HID_USAGE_DESKTOP_HAT_SWITCH</ref>           ) ,\
+    <ref refid="group__ClassDriver__HID_1ga1a1ddf90652be58c44fc63e37bacaedf" kindref="member">HID_LOGICAL_MIN</ref>  ( 1                                      ) ,\
+    <ref refid="group__ClassDriver__HID_1ga5f3a6d031b7fb837e08bf229a31dba21" kindref="member">HID_LOGICAL_MAX</ref>  ( 8                                      ) ,\
+    <ref refid="group__ClassDriver__HID_1gafa4039d693161b99bd5e096943a83cd8" kindref="member">HID_PHYSICAL_MIN</ref> ( 0                                      ) ,\
+    <ref refid="group__ClassDriver__HID_1gab3bdeba18fe5cb097f108070d65f446c" kindref="member">HID_PHYSICAL_MAX_N</ref> ( 315, 2                               ) ,\
+    <ref refid="group__ClassDriver__HID_1ga8e93f66fe114a403c719745963a02891" kindref="member">HID_REPORT_COUNT</ref> ( 1                                      ) ,\
+    <ref refid="group__ClassDriver__HID_1gad6f07a826dd43d2fac762c9b5cc885ac" kindref="member">HID_REPORT_SIZE</ref>  ( 8                                      ) ,\
+    <ref refid="group__ClassDriver__HID_1gaeeb470287bb01867d9014d269748d114" kindref="member">HID_INPUT</ref>        ( <ref refid="group__ClassDriver__HID_1gaa079d176e58155cfa4d6f11208214426" kindref="member">HID_DATA</ref> | <ref refid="group__ClassDriver__HID_1gab58415b7583292a58b0ee29cba438c6a" kindref="member">HID_VARIABLE</ref> | <ref refid="group__ClassDriver__HID_1gab93327a672de72456786c63a9ebe9ca4" kindref="member">HID_ABSOLUTE</ref> ) ,\
+    /* 16 <ref refid="lite__dac__proxy_8c_1a90634fb2745f9a300c54f6c1553d01a9" kindref="member">bit</ref> Button Map */ \
+    <ref refid="group__ClassDriver__HID_1gaa8aec5db8addc37fe8ef63562c79e382" kindref="member">HID_USAGE_PAGE</ref>   ( <ref refid="group__ClassDriver__HID_1ggaf38129fd1797a5cfd7d746065784a44fae50e05bb3285483c97536878ded017c1" kindref="member">HID_USAGE_PAGE_BUTTON</ref>                  ) ,\
+    <ref refid="group__ClassDriver__HID_1gae887017c6917c3ae0428ab255768ca0e" kindref="member">HID_USAGE_MIN</ref>    ( 1                                      ) ,\
+    <ref refid="group__ClassDriver__HID_1gadf8858e6dd94ad13de70716e2dc42fa4" kindref="member">HID_USAGE_MAX</ref>    ( 16                                     ) ,\
+    <ref refid="group__ClassDriver__HID_1ga1a1ddf90652be58c44fc63e37bacaedf" kindref="member">HID_LOGICAL_MIN</ref>  ( 0                                      ) ,\
+    <ref refid="group__ClassDriver__HID_1ga5f3a6d031b7fb837e08bf229a31dba21" kindref="member">HID_LOGICAL_MAX</ref>  ( 1                                      ) ,\
+    <ref refid="group__ClassDriver__HID_1ga8e93f66fe114a403c719745963a02891" kindref="member">HID_REPORT_COUNT</ref> ( 16                                     ) ,\
+    <ref refid="group__ClassDriver__HID_1gad6f07a826dd43d2fac762c9b5cc885ac" kindref="member">HID_REPORT_SIZE</ref>  ( 1                                      ) ,\
+    <ref refid="group__ClassDriver__HID_1gaeeb470287bb01867d9014d269748d114" kindref="member">HID_INPUT</ref>        ( <ref refid="group__ClassDriver__HID_1gaa079d176e58155cfa4d6f11208214426" kindref="member">HID_DATA</ref> | <ref refid="group__ClassDriver__HID_1gab58415b7583292a58b0ee29cba438c6a" kindref="member">HID_VARIABLE</ref> | <ref refid="group__ClassDriver__HID_1gab93327a672de72456786c63a9ebe9ca4" kindref="member">HID_ABSOLUTE</ref> ) ,\
+  <ref refid="group__ClassDriver__HID_1ga66cc005c59976c8a582a836487e14a74" kindref="member">HID_COLLECTION_END</ref> \</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/class/hid/hid_device.h" line="306" column="9" bodyfile="arcs-base/hal/chip/arcs/driver/usb_subsys/class/hid/hid_device.h" bodystart="306" bodyend="345"/>
+      </memberdef>
+      <memberdef kind="define" id="hid__device_8h_1aba045c0891b4ee7a03bda3f4485c8a98" prot="public" static="no">
+        <name>TUD_HID_REPORT_DESC_GENERIC_INOUT</name>
+        <param><defname>report_size</defname></param>
+        <param><defname>...</defname></param>
+        <initializer>    <ref refid="group__ClassDriver__HID_1ga37fa3517d436559475d65eb9878f115d" kindref="member">HID_USAGE_PAGE_N</ref> ( <ref refid="group__ClassDriver__HID_1ggaf38129fd1797a5cfd7d746065784a44faebf24359e9c0a83d45089f5f45cfec58" kindref="member">HID_USAGE_PAGE_VENDOR</ref>, 2   ),\
+    <ref refid="group__ClassDriver__HID_1ga63ad81ce37716dec192d71d1b7756cce" kindref="member">HID_USAGE</ref>        ( 0x01                       ),\
+    <ref refid="group__ClassDriver__HID_1ga5e33d31bb6ba6bff81d81b536da29c11" kindref="member">HID_COLLECTION</ref>   ( <ref refid="group__ClassDriver__HID_1gga1e06e534e565b0e44afdf96c77951725aa96c834966b597a3253c31230653c707" kindref="member">HID_COLLECTION_APPLICATION</ref> ),\
+      /* Report ID if any */\
+      __VA_ARGS__ \
+      /* Input */ \
+      <ref refid="group__ClassDriver__HID_1ga63ad81ce37716dec192d71d1b7756cce" kindref="member">HID_USAGE</ref>       ( 0x02                                   ),\
+      <ref refid="group__ClassDriver__HID_1ga1a1ddf90652be58c44fc63e37bacaedf" kindref="member">HID_LOGICAL_MIN</ref> ( 0x00                                   ),\
+      <ref refid="group__ClassDriver__HID_1ga5f3a6d031b7fb837e08bf229a31dba21" kindref="member">HID_LOGICAL_MAX</ref> ( 0xff                                   ),\
+      <ref refid="group__ClassDriver__HID_1gad6f07a826dd43d2fac762c9b5cc885ac" kindref="member">HID_REPORT_SIZE</ref> ( 8                                      ),\
+      <ref refid="group__ClassDriver__HID_1ga8e93f66fe114a403c719745963a02891" kindref="member">HID_REPORT_COUNT</ref>( report_size                            ),\
+      <ref refid="group__ClassDriver__HID_1gaeeb470287bb01867d9014d269748d114" kindref="member">HID_INPUT</ref>       ( <ref refid="group__ClassDriver__HID_1gaa079d176e58155cfa4d6f11208214426" kindref="member">HID_DATA</ref> | <ref refid="group__ClassDriver__HID_1gab58415b7583292a58b0ee29cba438c6a" kindref="member">HID_VARIABLE</ref> | <ref refid="group__ClassDriver__HID_1gab93327a672de72456786c63a9ebe9ca4" kindref="member">HID_ABSOLUTE</ref> ),\
+      /* Output */ \
+      <ref refid="group__ClassDriver__HID_1ga63ad81ce37716dec192d71d1b7756cce" kindref="member">HID_USAGE</ref>       ( 0x03                                    ),\
+      <ref refid="group__ClassDriver__HID_1ga1a1ddf90652be58c44fc63e37bacaedf" kindref="member">HID_LOGICAL_MIN</ref> ( 0x00                                    ),\
+      <ref refid="group__ClassDriver__HID_1ga5f3a6d031b7fb837e08bf229a31dba21" kindref="member">HID_LOGICAL_MAX</ref> ( 0xff                                    ),\
+      <ref refid="group__ClassDriver__HID_1gad6f07a826dd43d2fac762c9b5cc885ac" kindref="member">HID_REPORT_SIZE</ref> ( 8                                       ),\
+      <ref refid="group__ClassDriver__HID_1ga8e93f66fe114a403c719745963a02891" kindref="member">HID_REPORT_COUNT</ref>( report_size                             ),\
+      <ref refid="group__ClassDriver__HID_1gaafc1f255042ec78051345f286b13079e" kindref="member">HID_OUTPUT</ref>      ( <ref refid="group__ClassDriver__HID_1gaa079d176e58155cfa4d6f11208214426" kindref="member">HID_DATA</ref> | <ref refid="group__ClassDriver__HID_1gab58415b7583292a58b0ee29cba438c6a" kindref="member">HID_VARIABLE</ref> | <ref refid="group__ClassDriver__HID_1gab93327a672de72456786c63a9ebe9ca4" kindref="member">HID_ABSOLUTE</ref>  ),\
+    <ref refid="group__ClassDriver__HID_1ga66cc005c59976c8a582a836487e14a74" kindref="member">HID_COLLECTION_END</ref> \</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/class/hid/hid_device.h" line="349" column="9" bodyfile="arcs-base/hal/chip/arcs/driver/usb_subsys/class/hid/hid_device.h" bodystart="349" bodyend="370"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="func">
+      <memberdef kind="function" id="hid__device_8h_1ac93502df9af1fa84528cc2e34b213695" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool tud_hid_n_ready</definition>
+        <argsstring>(uint8_t itf)</argsstring>
+        <name>tud_hid_n_ready</name>
+        <param>
+          <type>uint8_t</type>
+          <declname>itf</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/class/hid/hid_device.h" line="58" column="6" declfile="arcs-base/hal/chip/arcs/driver/usb_subsys/class/hid/hid_device.h" declline="58" declcolumn="6"/>
+      </memberdef>
+      <memberdef kind="function" id="hid__device_8h_1a15c1b73d29134f687381f6aab6d48ffd" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool tud_hid_n_boot_mode</definition>
+        <argsstring>(uint8_t itf)</argsstring>
+        <name>tud_hid_n_boot_mode</name>
+        <param>
+          <type>uint8_t</type>
+          <declname>itf</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/class/hid/hid_device.h" line="61" column="6" declfile="arcs-base/hal/chip/arcs/driver/usb_subsys/class/hid/hid_device.h" declline="61" declcolumn="6"/>
+      </memberdef>
+      <memberdef kind="function" id="hid__device_8h_1a8b5ba162968a0990139a0bd8a062ddfa" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool tud_hid_n_report</definition>
+        <argsstring>(uint8_t itf, uint8_t report_id, void const *report, uint8_t len)</argsstring>
+        <name>tud_hid_n_report</name>
+        <param>
+          <type>uint8_t</type>
+          <declname>itf</declname>
+        </param>
+        <param>
+          <type>uint8_t</type>
+          <declname>report_id</declname>
+        </param>
+        <param>
+          <type>void const *</type>
+          <declname>report</declname>
+        </param>
+        <param>
+          <type>uint8_t</type>
+          <declname>len</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/class/hid/hid_device.h" line="64" column="6" declfile="arcs-base/hal/chip/arcs/driver/usb_subsys/class/hid/hid_device.h" declline="64" declcolumn="6"/>
+      </memberdef>
+      <memberdef kind="function" id="hid__device_8h_1a004f8ca72964b609a330ea2f5ff6d95a" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool tud_hid_n_keyboard_report</definition>
+        <argsstring>(uint8_t itf, uint8_t report_id, uint8_t modifier, uint8_t keycode[6])</argsstring>
+        <name>tud_hid_n_keyboard_report</name>
+        <param>
+          <type>uint8_t</type>
+          <declname>itf</declname>
+        </param>
+        <param>
+          <type>uint8_t</type>
+          <declname>report_id</declname>
+        </param>
+        <param>
+          <type>uint8_t</type>
+          <declname>modifier</declname>
+        </param>
+        <param>
+          <type>uint8_t</type>
+          <declname>keycode</declname>
+          <array>[6]</array>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/class/hid/hid_device.h" line="68" column="6" declfile="arcs-base/hal/chip/arcs/driver/usb_subsys/class/hid/hid_device.h" declline="68" declcolumn="6"/>
+      </memberdef>
+      <memberdef kind="function" id="hid__device_8h_1a531830a9acce4497eecd726a621c8b29" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool tud_hid_n_mouse_report</definition>
+        <argsstring>(uint8_t itf, uint8_t report_id, uint8_t buttons, int8_t x, int8_t y, int8_t vertical, int8_t horizontal)</argsstring>
+        <name>tud_hid_n_mouse_report</name>
+        <param>
+          <type>uint8_t</type>
+          <declname>itf</declname>
+        </param>
+        <param>
+          <type>uint8_t</type>
+          <declname>report_id</declname>
+        </param>
+        <param>
+          <type>uint8_t</type>
+          <declname>buttons</declname>
+        </param>
+        <param>
+          <type>int8_t</type>
+          <declname>x</declname>
+        </param>
+        <param>
+          <type>int8_t</type>
+          <declname>y</declname>
+        </param>
+        <param>
+          <type>int8_t</type>
+          <declname>vertical</declname>
+        </param>
+        <param>
+          <type>int8_t</type>
+          <declname>horizontal</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/class/hid/hid_device.h" line="72" column="6" declfile="arcs-base/hal/chip/arcs/driver/usb_subsys/class/hid/hid_device.h" declline="72" declcolumn="6"/>
+      </memberdef>
+      <memberdef kind="function" id="hid__device_8h_1ada2c055608154a5a0ffee1a54b8f5e9f" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool tud_hid_n_gamepad_report</definition>
+        <argsstring>(uint8_t itf, uint8_t report_id, int8_t x, int8_t y, int8_t z, int8_t rz, int8_t rx, int8_t ry, uint8_t hat, uint16_t buttons)</argsstring>
+        <name>tud_hid_n_gamepad_report</name>
+        <param>
+          <type>uint8_t</type>
+          <declname>itf</declname>
+        </param>
+        <param>
+          <type>uint8_t</type>
+          <declname>report_id</declname>
+        </param>
+        <param>
+          <type>int8_t</type>
+          <declname>x</declname>
+        </param>
+        <param>
+          <type>int8_t</type>
+          <declname>y</declname>
+        </param>
+        <param>
+          <type>int8_t</type>
+          <declname>z</declname>
+        </param>
+        <param>
+          <type>int8_t</type>
+          <declname>rz</declname>
+        </param>
+        <param>
+          <type>int8_t</type>
+          <declname>rx</declname>
+        </param>
+        <param>
+          <type>int8_t</type>
+          <declname>ry</declname>
+        </param>
+        <param>
+          <type>uint8_t</type>
+          <declname>hat</declname>
+        </param>
+        <param>
+          <type>uint16_t</type>
+          <declname>buttons</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/class/hid/hid_device.h" line="76" column="6" declfile="arcs-base/hal/chip/arcs/driver/usb_subsys/class/hid/hid_device.h" declline="76" declcolumn="6"/>
+      </memberdef>
+      <memberdef kind="function" id="hid__device_8h_1aa3aec99cce1e59557ba9d63908e5ca1f" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>bool</type>
+        <definition>static bool tud_hid_ready</definition>
+        <argsstring>(void)</argsstring>
+        <name>tud_hid_ready</name>
+        <param>
+          <type>void</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/class/hid/hid_device.h" line="126" column="20" bodyfile="arcs-base/hal/chip/arcs/driver/usb_subsys/class/hid/hid_device.h" bodystart="126" bodyend="129" declfile="arcs-base/hal/chip/arcs/driver/usb_subsys/class/hid/hid_device.h" declline="81" declcolumn="20"/>
+      </memberdef>
+      <memberdef kind="function" id="hid__device_8h_1adfd08a11aed393f7bad5772c54bbc706" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>bool</type>
+        <definition>static bool tud_hid_boot_mode</definition>
+        <argsstring>(void)</argsstring>
+        <name>tud_hid_boot_mode</name>
+        <param>
+          <type>void</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/class/hid/hid_device.h" line="131" column="20" bodyfile="arcs-base/hal/chip/arcs/driver/usb_subsys/class/hid/hid_device.h" bodystart="131" bodyend="134" declfile="arcs-base/hal/chip/arcs/driver/usb_subsys/class/hid/hid_device.h" declline="82" declcolumn="20"/>
+      </memberdef>
+      <memberdef kind="function" id="hid__device_8h_1a990dbf3ed9b8000833c6eac746302a47" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>bool</type>
+        <definition>static bool tud_hid_report</definition>
+        <argsstring>(uint8_t report_id, void const *report, uint8_t len)</argsstring>
+        <name>tud_hid_report</name>
+        <param>
+          <type>uint8_t</type>
+          <declname>report_id</declname>
+        </param>
+        <param>
+          <type>void const *</type>
+          <declname>report</declname>
+        </param>
+        <param>
+          <type>uint8_t</type>
+          <declname>len</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/class/hid/hid_device.h" line="136" column="20" bodyfile="arcs-base/hal/chip/arcs/driver/usb_subsys/class/hid/hid_device.h" bodystart="136" bodyend="139" declfile="arcs-base/hal/chip/arcs/driver/usb_subsys/class/hid/hid_device.h" declline="83" declcolumn="20"/>
+      </memberdef>
+      <memberdef kind="function" id="hid__device_8h_1a77bb3f2e5f9fb437d197bb6840deb118" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>bool</type>
+        <definition>static bool tud_hid_keyboard_report</definition>
+        <argsstring>(uint8_t report_id, uint8_t modifier, uint8_t keycode[6])</argsstring>
+        <name>tud_hid_keyboard_report</name>
+        <param>
+          <type>uint8_t</type>
+          <declname>report_id</declname>
+        </param>
+        <param>
+          <type>uint8_t</type>
+          <declname>modifier</declname>
+        </param>
+        <param>
+          <type>uint8_t</type>
+          <declname>keycode</declname>
+          <array>[6]</array>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/class/hid/hid_device.h" line="141" column="20" bodyfile="arcs-base/hal/chip/arcs/driver/usb_subsys/class/hid/hid_device.h" bodystart="141" bodyend="144" declfile="arcs-base/hal/chip/arcs/driver/usb_subsys/class/hid/hid_device.h" declline="84" declcolumn="20"/>
+      </memberdef>
+      <memberdef kind="function" id="hid__device_8h_1ac8abd3fb352db69ee42068ffda5c1458" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>bool</type>
+        <definition>static bool tud_hid_mouse_report</definition>
+        <argsstring>(uint8_t report_id, uint8_t buttons, int8_t x, int8_t y, int8_t vertical, int8_t horizontal)</argsstring>
+        <name>tud_hid_mouse_report</name>
+        <param>
+          <type>uint8_t</type>
+          <declname>report_id</declname>
+        </param>
+        <param>
+          <type>uint8_t</type>
+          <declname>buttons</declname>
+        </param>
+        <param>
+          <type>int8_t</type>
+          <declname>x</declname>
+        </param>
+        <param>
+          <type>int8_t</type>
+          <declname>y</declname>
+        </param>
+        <param>
+          <type>int8_t</type>
+          <declname>vertical</declname>
+        </param>
+        <param>
+          <type>int8_t</type>
+          <declname>horizontal</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/class/hid/hid_device.h" line="146" column="20" bodyfile="arcs-base/hal/chip/arcs/driver/usb_subsys/class/hid/hid_device.h" bodystart="146" bodyend="149" declfile="arcs-base/hal/chip/arcs/driver/usb_subsys/class/hid/hid_device.h" declline="85" declcolumn="20"/>
+      </memberdef>
+      <memberdef kind="function" id="hid__device_8h_1a0f25d223bc644f8170b58b30bd624aec" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool tud_hid_ep_buffer_cb</definition>
+        <argsstring>(uint8_t itf, uint8_t **epin_buf_pp, uint8_t **epout_buf_pp, uint16_t *epin_buf_len_p, uint16_t *epout_buf_len_p)</argsstring>
+        <name>tud_hid_ep_buffer_cb</name>
+        <param>
+          <type>uint8_t</type>
+          <declname>itf</declname>
+        </param>
+        <param>
+          <type>uint8_t **</type>
+          <declname>epin_buf_pp</declname>
+        </param>
+        <param>
+          <type>uint8_t **</type>
+          <declname>epout_buf_pp</declname>
+        </param>
+        <param>
+          <type>uint16_t *</type>
+          <declname>epin_buf_len_p</declname>
+        </param>
+        <param>
+          <type>uint16_t *</type>
+          <declname>epout_buf_len_p</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/class/hid/hid_device.h" line="93" column="6" declfile="arcs-base/hal/chip/arcs/driver/usb_subsys/class/hid/hid_device.h" declline="93" declcolumn="6"/>
+      </memberdef>
+      <memberdef kind="function" id="hid__device_8h_1a51e80d77e1f19f3ccdf541079860d3eb" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>uint8_t const *</type>
+        <definition>uint8_t const  * tud_hid_descriptor_report_cb</definition>
+        <argsstring>(uint8_t itf)</argsstring>
+        <name>tud_hid_descriptor_report_cb</name>
+        <param>
+          <type>uint8_t</type>
+          <declname>itf</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/class/hid/hid_device.h" line="98" column="16" declfile="arcs-base/hal/chip/arcs/driver/usb_subsys/class/hid/hid_device.h" declline="98" declcolumn="16"/>
+      </memberdef>
+      <memberdef kind="function" id="hid__device_8h_1a6e2cbfa4f30aab0b986853b9d0e94085" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>uint16_t</type>
+        <definition>uint16_t tud_hid_get_report_cb</definition>
+        <argsstring>(uint8_t itf, uint8_t report_id, hid_report_type_t report_type, uint8_t *buffer, uint16_t reqlen)</argsstring>
+        <name>tud_hid_get_report_cb</name>
+        <param>
+          <type>uint8_t</type>
+          <declname>itf</declname>
+        </param>
+        <param>
+          <type>uint8_t</type>
+          <declname>report_id</declname>
+        </param>
+        <param>
+          <type><ref refid="group__ClassDriver__HID__Common_1gaeef3673bfd124f9f431f7f6913d78088" kindref="member">hid_report_type_t</ref></type>
+          <declname>report_type</declname>
+        </param>
+        <param>
+          <type>uint8_t *</type>
+          <declname>buffer</declname>
+        </param>
+        <param>
+          <type>uint16_t</type>
+          <declname>reqlen</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/class/hid/hid_device.h" line="103" column="10" declfile="arcs-base/hal/chip/arcs/driver/usb_subsys/class/hid/hid_device.h" declline="103" declcolumn="10"/>
+      </memberdef>
+      <memberdef kind="function" id="hid__device_8h_1a3b7d9ad4015f5cb88a7653ea0e51d2e3" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void tud_hid_set_report_cb</definition>
+        <argsstring>(uint8_t itf, uint8_t report_id, hid_report_type_t report_type, uint8_t const *buffer, uint16_t bufsize)</argsstring>
+        <name>tud_hid_set_report_cb</name>
+        <param>
+          <type>uint8_t</type>
+          <declname>itf</declname>
+        </param>
+        <param>
+          <type>uint8_t</type>
+          <declname>report_id</declname>
+        </param>
+        <param>
+          <type><ref refid="group__ClassDriver__HID__Common_1gaeef3673bfd124f9f431f7f6913d78088" kindref="member">hid_report_type_t</ref></type>
+          <declname>report_type</declname>
+        </param>
+        <param>
+          <type>uint8_t const *</type>
+          <declname>buffer</declname>
+        </param>
+        <param>
+          <type>uint16_t</type>
+          <declname>bufsize</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/class/hid/hid_device.h" line="107" column="6" declfile="arcs-base/hal/chip/arcs/driver/usb_subsys/class/hid/hid_device.h" declline="107" declcolumn="6"/>
+      </memberdef>
+      <memberdef kind="function" id="hid__device_8h_1a85ade47415c0ad7e92dc6dbe3e1c97a3" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>TU_ATTR_WEAK void</type>
+        <definition>TU_ATTR_WEAK void tud_hid_boot_mode_cb</definition>
+        <argsstring>(uint8_t itf, uint8_t boot_mode)</argsstring>
+        <name>tud_hid_boot_mode_cb</name>
+        <param>
+          <type>uint8_t</type>
+          <declname>itf</declname>
+        </param>
+        <param>
+          <type>uint8_t</type>
+          <declname>boot_mode</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/class/hid/hid_device.h" line="110" column="19" declfile="arcs-base/hal/chip/arcs/driver/usb_subsys/class/hid/hid_device.h" declline="110" declcolumn="19"/>
+      </memberdef>
+      <memberdef kind="function" id="hid__device_8h_1a1e1a017d9ee9d2cc0b2e46091cc94a45" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>TU_ATTR_WEAK bool</type>
+        <definition>TU_ATTR_WEAK bool tud_hid_set_idle_cb</definition>
+        <argsstring>(uint8_t itf, uint8_t idle_rate)</argsstring>
+        <name>tud_hid_set_idle_cb</name>
+        <param>
+          <type>uint8_t</type>
+          <declname>itf</declname>
+        </param>
+        <param>
+          <type>uint8_t</type>
+          <declname>idle_rate</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/class/hid/hid_device.h" line="115" column="19" declfile="arcs-base/hal/chip/arcs/driver/usb_subsys/class/hid/hid_device.h" declline="115" declcolumn="19"/>
+      </memberdef>
+      <memberdef kind="function" id="hid__device_8h_1a9a22182a650adc88ee71b49212851859" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>TU_ATTR_WEAK void</type>
+        <definition>TU_ATTR_WEAK void tud_hid_report_complete_cb</definition>
+        <argsstring>(uint8_t itf, uint8_t const *report, uint8_t len)</argsstring>
+        <name>tud_hid_report_complete_cb</name>
+        <param>
+          <type>uint8_t</type>
+          <declname>itf</declname>
+        </param>
+        <param>
+          <type>uint8_t const *</type>
+          <declname>report</declname>
+        </param>
+        <param>
+          <type>uint8_t</type>
+          <declname>len</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/class/hid/hid_device.h" line="120" column="19" declfile="arcs-base/hal/chip/arcs/driver/usb_subsys/class/hid/hid_device.h" declline="120" declcolumn="19"/>
+      </memberdef>
+      <memberdef kind="function" id="hid__device_8h_1a0cc371cbd260f776472218a97830e9e1" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void hidd_init</definition>
+        <argsstring>(void)</argsstring>
+        <name>hidd_init</name>
+        <param>
+          <type>void</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/class/hid/hid_device.h" line="374" column="10" declfile="arcs-base/hal/chip/arcs/driver/usb_subsys/class/hid/hid_device.h" declline="374" declcolumn="10"/>
+      </memberdef>
+      <memberdef kind="function" id="hid__device_8h_1a02a57dcfc0a6dd2398d9d902e3433132" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void hidd_reset</definition>
+        <argsstring>(uint8_t rhport)</argsstring>
+        <name>hidd_reset</name>
+        <param>
+          <type>uint8_t</type>
+          <declname>rhport</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/class/hid/hid_device.h" line="375" column="10" declfile="arcs-base/hal/chip/arcs/driver/usb_subsys/class/hid/hid_device.h" declline="375" declcolumn="10"/>
+      </memberdef>
+      <memberdef kind="function" id="hid__device_8h_1af4e8e1c72cb674f2798a813a2fc94143" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>uint16_t</type>
+        <definition>uint16_t hidd_open</definition>
+        <argsstring>(uint8_t rhport, tusb_desc_interface_t const *itf_desc, uint16_t max_len)</argsstring>
+        <name>hidd_open</name>
+        <param>
+          <type>uint8_t</type>
+          <declname>rhport</declname>
+        </param>
+        <param>
+          <type><ref refid="group__USBDef__Type_1gac4415f9c56f80b658137e35c14b58096" kindref="member">tusb_desc_interface_t</ref> const *</type>
+          <declname>itf_desc</declname>
+        </param>
+        <param>
+          <type>uint16_t</type>
+          <declname>max_len</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/class/hid/hid_device.h" line="376" column="10" declfile="arcs-base/hal/chip/arcs/driver/usb_subsys/class/hid/hid_device.h" declline="376" declcolumn="10"/>
+      </memberdef>
+      <memberdef kind="function" id="hid__device_8h_1abf0f9726033648a9c5b7ae2a3809f83f" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool hidd_control_xfer_cb</definition>
+        <argsstring>(uint8_t rhport, uint8_t stage, tusb_control_request_t const *request)</argsstring>
+        <name>hidd_control_xfer_cb</name>
+        <param>
+          <type>uint8_t</type>
+          <declname>rhport</declname>
+        </param>
+        <param>
+          <type>uint8_t</type>
+          <declname>stage</declname>
+        </param>
+        <param>
+          <type><ref refid="group__USBDef__Type_1ga2b3bee81c54dd32ba52362b2634f72f4" kindref="member">tusb_control_request_t</ref> const *</type>
+          <declname>request</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/class/hid/hid_device.h" line="377" column="10" declfile="arcs-base/hal/chip/arcs/driver/usb_subsys/class/hid/hid_device.h" declline="377" declcolumn="10"/>
+      </memberdef>
+      <memberdef kind="function" id="hid__device_8h_1a50cb9b8bd19b92fb5ee16c6cbb830680" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool hidd_xfer_cb</definition>
+        <argsstring>(uint8_t rhport, uint8_t ep_addr, xfer_result_t event, uint32_t xferred_bytes)</argsstring>
+        <name>hidd_xfer_cb</name>
+        <param>
+          <type>uint8_t</type>
+          <declname>rhport</declname>
+        </param>
+        <param>
+          <type>uint8_t</type>
+          <declname>ep_addr</declname>
+        </param>
+        <param>
+          <type><ref refid="group__USBDef__Type_1ga6a3b3a4d6801fd9b02feb0510c84e5f9" kindref="member">xfer_result_t</ref></type>
+          <declname>event</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>xferred_bytes</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/class/hid/hid_device.h" line="378" column="10" declfile="arcs-base/hal/chip/arcs/driver/usb_subsys/class/hid/hid_device.h" declline="378" declcolumn="10"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="comment">/*</highlight></codeline>
+<codeline lineno="2"><highlight class="comment"><sp/>*<sp/>The<sp/>MIT<sp/>License<sp/>(MIT)</highlight></codeline>
+<codeline lineno="3"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="4"><highlight class="comment"><sp/>*<sp/>Copyright<sp/>(c)<sp/>2019<sp/>Ha<sp/>Thach<sp/>(tinyusb.org)</highlight></codeline>
+<codeline lineno="5"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="6"><highlight class="comment"><sp/>*<sp/>Permission<sp/>is<sp/>hereby<sp/>granted,<sp/>free<sp/>of<sp/>charge,<sp/>to<sp/>any<sp/>person<sp/>obtaining<sp/>a<sp/>copy</highlight></codeline>
+<codeline lineno="7"><highlight class="comment"><sp/>*<sp/>of<sp/>this<sp/>software<sp/>and<sp/>associated<sp/>documentation<sp/>files<sp/>(the<sp/>&quot;Software&quot;),<sp/>to<sp/>deal</highlight></codeline>
+<codeline lineno="8"><highlight class="comment"><sp/>*<sp/>in<sp/>the<sp/>Software<sp/>without<sp/>restriction,<sp/>including<sp/>without<sp/>limitation<sp/>the<sp/>rights</highlight></codeline>
+<codeline lineno="9"><highlight class="comment"><sp/>*<sp/>to<sp/>use,<sp/>copy,<sp/>modify,<sp/>merge,<sp/>publish,<sp/>distribute,<sp/>sublicense,<sp/>and/or<sp/>sell</highlight></codeline>
+<codeline lineno="10"><highlight class="comment"><sp/>*<sp/>copies<sp/>of<sp/>the<sp/>Software,<sp/>and<sp/>to<sp/>permit<sp/>persons<sp/>to<sp/>whom<sp/>the<sp/>Software<sp/>is</highlight></codeline>
+<codeline lineno="11"><highlight class="comment"><sp/>*<sp/>furnished<sp/>to<sp/>do<sp/>so,<sp/>subject<sp/>to<sp/>the<sp/>following<sp/>conditions:</highlight></codeline>
+<codeline lineno="12"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="13"><highlight class="comment"><sp/>*<sp/>The<sp/>above<sp/>copyright<sp/>notice<sp/>and<sp/>this<sp/>permission<sp/>notice<sp/>shall<sp/>be<sp/>included<sp/>in</highlight></codeline>
+<codeline lineno="14"><highlight class="comment"><sp/>*<sp/>all<sp/>copies<sp/>or<sp/>substantial<sp/>portions<sp/>of<sp/>the<sp/>Software.</highlight></codeline>
+<codeline lineno="15"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="16"><highlight class="comment"><sp/>*<sp/>THE<sp/>SOFTWARE<sp/>IS<sp/>PROVIDED<sp/>&quot;AS<sp/>IS&quot;,<sp/>WITHOUT<sp/>WARRANTY<sp/>OF<sp/>ANY<sp/>KIND,<sp/>EXPRESS<sp/>OR</highlight></codeline>
+<codeline lineno="17"><highlight class="comment"><sp/>*<sp/>IMPLIED,<sp/>INCLUDING<sp/>BUT<sp/>NOT<sp/>LIMITED<sp/>TO<sp/>THE<sp/>WARRANTIES<sp/>OF<sp/>MERCHANTABILITY,</highlight></codeline>
+<codeline lineno="18"><highlight class="comment"><sp/>*<sp/>FITNESS<sp/>FOR<sp/>A<sp/>PARTICULAR<sp/>PURPOSE<sp/>AND<sp/>NONINFRINGEMENT.<sp/>IN<sp/>NO<sp/>EVENT<sp/>SHALL<sp/>THE</highlight></codeline>
+<codeline lineno="19"><highlight class="comment"><sp/>*<sp/>AUTHORS<sp/>OR<sp/>COPYRIGHT<sp/>HOLDERS<sp/>BE<sp/>LIABLE<sp/>FOR<sp/>ANY<sp/>CLAIM,<sp/>DAMAGES<sp/>OR<sp/>OTHER</highlight></codeline>
+<codeline lineno="20"><highlight class="comment"><sp/>*<sp/>LIABILITY,<sp/>WHETHER<sp/>IN<sp/>AN<sp/>ACTION<sp/>OF<sp/>CONTRACT,<sp/>TORT<sp/>OR<sp/>OTHERWISE,<sp/>ARISING<sp/>FROM,</highlight></codeline>
+<codeline lineno="21"><highlight class="comment"><sp/>*<sp/>OUT<sp/>OF<sp/>OR<sp/>IN<sp/>CONNECTION<sp/>WITH<sp/>THE<sp/>SOFTWARE<sp/>OR<sp/>THE<sp/>USE<sp/>OR<sp/>OTHER<sp/>DEALINGS<sp/>IN</highlight></codeline>
+<codeline lineno="22"><highlight class="comment"><sp/>*<sp/>THE<sp/>SOFTWARE.</highlight></codeline>
+<codeline lineno="23"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="24"><highlight class="comment"><sp/>*<sp/>This<sp/>file<sp/>is<sp/>part<sp/>of<sp/>the<sp/>TinyUSB<sp/>stack.</highlight></codeline>
+<codeline lineno="25"><highlight class="comment"><sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="26"><highlight class="normal"></highlight></codeline>
+<codeline lineno="27"><highlight class="normal"></highlight><highlight class="preprocessor">#ifndef<sp/>_TUSB_HID_DEVICE_H_</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="28"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>_TUSB_HID_DEVICE_H_</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="29"><highlight class="normal"></highlight></codeline>
+<codeline lineno="30"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="tusb__common_8h" kindref="compound">common/tusb_common.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="31"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="usbd_8h" kindref="compound">device/usbd.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="32"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="hid_8h" kindref="compound">hid.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="33"><highlight class="normal"></highlight></codeline>
+<codeline lineno="34"><highlight class="normal"></highlight><highlight class="preprocessor">#ifdef<sp/>__cplusplus</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="35"><highlight class="normal"><sp/></highlight><highlight class="keyword">extern</highlight><highlight class="normal"><sp/></highlight><highlight class="stringliteral">&quot;C&quot;</highlight><highlight class="normal"><sp/>{</highlight></codeline>
+<codeline lineno="36"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="37"><highlight class="normal"></highlight></codeline>
+<codeline lineno="38"><highlight class="normal"></highlight><highlight class="comment">//--------------------------------------------------------------------+</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="39"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Class<sp/>Driver<sp/>Default<sp/>Configure<sp/>&amp;<sp/>Validation</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="40"><highlight class="normal"></highlight><highlight class="comment">//--------------------------------------------------------------------+</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="41"><highlight class="normal"></highlight></codeline>
+<codeline lineno="42"><highlight class="normal"></highlight><highlight class="preprocessor">#if<sp/>!defined(CFG_TUD_HID_EP_BUFSIZE)<sp/>&amp;<sp/>defined(CFG_TUD_HID_BUFSIZE)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="43"><highlight class="normal"><sp/><sp/></highlight><highlight class="comment">//<sp/>TODO<sp/>warn<sp/>user<sp/>to<sp/>use<sp/>new<sp/>name<sp/>later<sp/>on</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="44"><highlight class="normal"><sp/><sp/></highlight><highlight class="comment">//<sp/>#warning<sp/>CFG_TUD_HID_BUFSIZE<sp/>is<sp/>renamed<sp/>to<sp/>CFG_TUD_HID_EP_BUFSIZE,<sp/>please<sp/>update<sp/>to<sp/>use<sp/>the<sp/>new<sp/>name</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="45"><highlight class="normal"></highlight><highlight class="preprocessor"><sp/><sp/>#define<sp/>CFG_TUD_HID_EP_BUFSIZE<sp/><sp/>CFG_TUD_HID_BUFSIZE</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="46"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="47"><highlight class="normal"></highlight></codeline>
+<codeline lineno="48"><highlight class="normal"></highlight><highlight class="preprocessor">#ifndef<sp/>CFG_TUD_HID_EP_BUFSIZE</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="49" refid="hid__device_8h_1aab8779c474ff17f06b3259a972d5b166" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor"><sp/><sp/>#define<sp/>CFG_TUD_HID_EP_BUFSIZE<sp/><sp/><sp/><sp/><sp/>64</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="50"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="51"><highlight class="normal"></highlight></codeline>
+<codeline lineno="52"><highlight class="normal"></highlight><highlight class="comment">//--------------------------------------------------------------------+</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="53"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Application<sp/>API<sp/>(Multiple<sp/>Ports)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="54"><highlight class="normal"></highlight><highlight class="comment">//<sp/>CFG_TUD_HID<sp/>&gt;<sp/>1</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="55"><highlight class="normal"></highlight><highlight class="comment">//--------------------------------------------------------------------+</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="56"><highlight class="normal"></highlight></codeline>
+<codeline lineno="57"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Check<sp/>if<sp/>the<sp/>interface<sp/>is<sp/>ready<sp/>to<sp/>use</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="58" refid="hid__device_8h_1ac93502df9af1fa84528cc2e34b213695" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="hid__device_8h_1ac93502df9af1fa84528cc2e34b213695" kindref="member">tud_hid_n_ready</ref>(uint8_t<sp/>itf);</highlight></codeline>
+<codeline lineno="59"><highlight class="normal"></highlight></codeline>
+<codeline lineno="60"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Check<sp/>if<sp/>current<sp/>mode<sp/>is<sp/>Boot<sp/>(true)<sp/>or<sp/>Report<sp/>(false)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="61" refid="hid__device_8h_1a15c1b73d29134f687381f6aab6d48ffd" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="hid__device_8h_1a15c1b73d29134f687381f6aab6d48ffd" kindref="member">tud_hid_n_boot_mode</ref>(uint8_t<sp/>itf);</highlight></codeline>
+<codeline lineno="62"><highlight class="normal"></highlight></codeline>
+<codeline lineno="63"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Send<sp/>report<sp/>to<sp/>host</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="64" refid="hid__device_8h_1a8b5ba162968a0990139a0bd8a062ddfa" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="hid__device_8h_1a8b5ba162968a0990139a0bd8a062ddfa" kindref="member">tud_hid_n_report</ref>(uint8_t<sp/>itf,<sp/>uint8_t<sp/>report_id,<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal">*<sp/>report,<sp/>uint8_t<sp/>len);</highlight></codeline>
+<codeline lineno="65"><highlight class="normal"></highlight></codeline>
+<codeline lineno="66"><highlight class="normal"></highlight><highlight class="comment">//<sp/>KEYBOARD:<sp/>convenient<sp/>helper<sp/>to<sp/>send<sp/>keyboard<sp/>report<sp/>if<sp/>application</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="67"><highlight class="normal"></highlight><highlight class="comment">//<sp/>use<sp/>template<sp/>layout<sp/>report<sp/>as<sp/>defined<sp/>by<sp/>hid_keyboard_report_t</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="68" refid="hid__device_8h_1a004f8ca72964b609a330ea2f5ff6d95a" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="hid__device_8h_1a004f8ca72964b609a330ea2f5ff6d95a" kindref="member">tud_hid_n_keyboard_report</ref>(uint8_t<sp/>itf,<sp/>uint8_t<sp/>report_id,<sp/>uint8_t<sp/>modifier,<sp/>uint8_t<sp/>keycode[6]);</highlight></codeline>
+<codeline lineno="69"><highlight class="normal"></highlight></codeline>
+<codeline lineno="70"><highlight class="normal"></highlight><highlight class="comment">//<sp/>MOUSE:<sp/>convenient<sp/>helper<sp/>to<sp/>send<sp/>mouse<sp/>report<sp/>if<sp/>application</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="71"><highlight class="normal"></highlight><highlight class="comment">//<sp/>use<sp/>template<sp/>layout<sp/>report<sp/>as<sp/>defined<sp/>by<sp/>hid_mouse_report_t</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="72" refid="hid__device_8h_1a531830a9acce4497eecd726a621c8b29" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="hid__device_8h_1a531830a9acce4497eecd726a621c8b29" kindref="member">tud_hid_n_mouse_report</ref>(uint8_t<sp/>itf,<sp/>uint8_t<sp/>report_id,<sp/>uint8_t<sp/>buttons,<sp/>int8_t<sp/>x,<sp/>int8_t<sp/>y,<sp/>int8_t<sp/>vertical,<sp/>int8_t<sp/>horizontal);</highlight></codeline>
+<codeline lineno="73"><highlight class="normal"></highlight></codeline>
+<codeline lineno="74"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Gamepad:<sp/>convenient<sp/>helper<sp/>to<sp/>send<sp/>mouse<sp/>report<sp/>if<sp/>application</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="75"><highlight class="normal"></highlight><highlight class="comment">//<sp/>use<sp/>template<sp/>layout<sp/>report<sp/>TUD_HID_REPORT_DESC_GAMEPAD</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="76" refid="hid__device_8h_1ada2c055608154a5a0ffee1a54b8f5e9f" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="hid__device_8h_1ada2c055608154a5a0ffee1a54b8f5e9f" kindref="member">tud_hid_n_gamepad_report</ref>(uint8_t<sp/>itf,<sp/>uint8_t<sp/>report_id,<sp/>int8_t<sp/>x,<sp/>int8_t<sp/>y,<sp/>int8_t<sp/>z,<sp/>int8_t<sp/>rz,<sp/>int8_t<sp/>rx,<sp/>int8_t<sp/>ry,<sp/>uint8_t<sp/>hat,<sp/>uint16_t<sp/>buttons);</highlight></codeline>
+<codeline lineno="77"><highlight class="normal"></highlight></codeline>
+<codeline lineno="78"><highlight class="normal"></highlight><highlight class="comment">//--------------------------------------------------------------------+</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="79"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Application<sp/>API<sp/>(Single<sp/>Port)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="80"><highlight class="normal"></highlight><highlight class="comment">//--------------------------------------------------------------------+</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="81"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">inline</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="hid__device_8h_1aa3aec99cce1e59557ba9d63908e5ca1f" kindref="member">tud_hid_ready</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="82"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">inline</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="hid__device_8h_1adfd08a11aed393f7bad5772c54bbc706" kindref="member">tud_hid_boot_mode</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="83"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">inline</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="hid__device_8h_1a990dbf3ed9b8000833c6eac746302a47" kindref="member">tud_hid_report</ref>(uint8_t<sp/>report_id,<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal">*<sp/>report,<sp/>uint8_t<sp/>len);</highlight></codeline>
+<codeline lineno="84"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">inline</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="hid__device_8h_1a77bb3f2e5f9fb437d197bb6840deb118" kindref="member">tud_hid_keyboard_report</ref>(uint8_t<sp/>report_id,<sp/>uint8_t<sp/>modifier,<sp/>uint8_t<sp/>keycode[6]);</highlight></codeline>
+<codeline lineno="85"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">inline</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="hid__device_8h_1ac8abd3fb352db69ee42068ffda5c1458" kindref="member">tud_hid_mouse_report</ref>(uint8_t<sp/>report_id,<sp/>uint8_t<sp/>buttons,<sp/>int8_t<sp/>x,<sp/>int8_t<sp/>y,<sp/>int8_t<sp/>vertical,<sp/>int8_t<sp/>horizontal);</highlight></codeline>
+<codeline lineno="86"><highlight class="normal"></highlight></codeline>
+<codeline lineno="87"><highlight class="normal"></highlight><highlight class="comment">//--------------------------------------------------------------------+</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="88"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Callbacks<sp/>(Weak<sp/>is<sp/>optional)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="89"><highlight class="normal"></highlight><highlight class="comment">//--------------------------------------------------------------------+</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="90"><highlight class="normal"></highlight></codeline>
+<codeline lineno="91"><highlight class="normal"></highlight><highlight class="comment">//BSD:<sp/>Invoked<sp/>when<sp/>hidd_open<sp/>is<sp/>called,<sp/>to<sp/>set<sp/>EP<sp/>IN/OUT<sp/>buffer<sp/>and<sp/>its<sp/>length</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="92"><highlight class="normal"></highlight><highlight class="comment">//<sp/><sp/>if<sp/>EP<sp/>IN/OUT<sp/>is<sp/>used<sp/>for<sp/>HID<sp/>input/output.<sp/>And<sp/>the<sp/>buffer<sp/>can<sp/>be<sp/>set<sp/>to<sp/>NULL<sp/>if<sp/>not<sp/>used.</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="93" refid="hid__device_8h_1a0f25d223bc644f8170b58b30bd624aec" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="hid__device_8h_1a0f25d223bc644f8170b58b30bd624aec" kindref="member">tud_hid_ep_buffer_cb</ref>(uint8_t<sp/>itf,<sp/>uint8_t<sp/>**epin_buf_pp,<sp/>uint8_t<sp/>**epout_buf_pp,</highlight></codeline>
+<codeline lineno="94"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>uint16_t<sp/>*epin_buf_len_p,<sp/>uint16_t<sp/>*epout_buf_len_p);</highlight></codeline>
+<codeline lineno="95"><highlight class="normal"></highlight></codeline>
+<codeline lineno="96"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Invoked<sp/>when<sp/>received<sp/>GET<sp/>HID<sp/>REPORT<sp/>DESCRIPTOR<sp/>request</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="97"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Application<sp/>return<sp/>pointer<sp/>to<sp/>descriptor,<sp/>whose<sp/>contents<sp/>must<sp/>exist<sp/>long<sp/>enough<sp/>for<sp/>transfer<sp/>to<sp/>complete</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="98" refid="hid__device_8h_1a51e80d77e1f19f3ccdf541079860d3eb" refkind="member"><highlight class="normal">uint8_t<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>*<sp/><ref refid="hid__device_8h_1a51e80d77e1f19f3ccdf541079860d3eb" kindref="member">tud_hid_descriptor_report_cb</ref>(uint8_t<sp/>itf);</highlight></codeline>
+<codeline lineno="99"><highlight class="normal"></highlight></codeline>
+<codeline lineno="100"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Invoked<sp/>when<sp/>received<sp/>GET_REPORT<sp/>control<sp/>request</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="101"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Application<sp/>must<sp/>fill<sp/>buffer<sp/>report&apos;s<sp/>content<sp/>and<sp/>return<sp/>its<sp/>length.</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="102"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Return<sp/>zero<sp/>will<sp/>cause<sp/>the<sp/>stack<sp/>to<sp/>STALL<sp/>request</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="103" refid="hid__device_8h_1a6e2cbfa4f30aab0b986853b9d0e94085" refkind="member"><highlight class="normal">uint16_t<sp/><ref refid="hid__device_8h_1a6e2cbfa4f30aab0b986853b9d0e94085" kindref="member">tud_hid_get_report_cb</ref>(uint8_t<sp/>itf,<sp/>uint8_t<sp/>report_id,<sp/><ref refid="group__ClassDriver__HID__Common_1gaeef3673bfd124f9f431f7f6913d78088" kindref="member">hid_report_type_t</ref><sp/>report_type,<sp/>uint8_t*<sp/><ref refid="structbuffer" kindref="compound">buffer</ref>,<sp/>uint16_t<sp/>reqlen);</highlight></codeline>
+<codeline lineno="104"><highlight class="normal"></highlight></codeline>
+<codeline lineno="105"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Invoked<sp/>when<sp/>received<sp/>SET_REPORT<sp/>control<sp/>request<sp/>or</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="106"><highlight class="normal"></highlight><highlight class="comment">//<sp/>received<sp/>data<sp/>on<sp/>OUT<sp/>endpoint<sp/>(<sp/>Report<sp/>ID<sp/>=<sp/>0,<sp/>Type<sp/>=<sp/>0<sp/>)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="107" refid="hid__device_8h_1a3b7d9ad4015f5cb88a7653ea0e51d2e3" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="hid__device_8h_1a3b7d9ad4015f5cb88a7653ea0e51d2e3" kindref="member">tud_hid_set_report_cb</ref>(uint8_t<sp/>itf,<sp/>uint8_t<sp/>report_id,<sp/><ref refid="group__ClassDriver__HID__Common_1gaeef3673bfd124f9f431f7f6913d78088" kindref="member">hid_report_type_t</ref><sp/>report_type,<sp/>uint8_t<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal">*<sp/><ref refid="structbuffer" kindref="compound">buffer</ref>,<sp/>uint16_t<sp/>bufsize);</highlight></codeline>
+<codeline lineno="108"><highlight class="normal"></highlight></codeline>
+<codeline lineno="109"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Invoked<sp/>when<sp/>received<sp/>SET_PROTOCOL<sp/>request<sp/>(<sp/>mode<sp/>switch<sp/>Boot<sp/>&lt;-&gt;<sp/>Report<sp/>)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="110" refid="hid__device_8h_1a85ade47415c0ad7e92dc6dbe3e1c97a3" refkind="member"><highlight class="normal">TU_ATTR_WEAK<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="hid__device_8h_1a85ade47415c0ad7e92dc6dbe3e1c97a3" kindref="member">tud_hid_boot_mode_cb</ref>(uint8_t<sp/>itf,<sp/>uint8_t<sp/>boot_mode);</highlight></codeline>
+<codeline lineno="111"><highlight class="normal"></highlight></codeline>
+<codeline lineno="112"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Invoked<sp/>when<sp/>received<sp/>SET_IDLE<sp/>request.<sp/>return<sp/>false<sp/>will<sp/>stall<sp/>the<sp/>request</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="113"><highlight class="normal"></highlight><highlight class="comment">//<sp/>-<sp/>Idle<sp/>Rate<sp/>=<sp/>0<sp/>:<sp/>only<sp/>send<sp/>report<sp/>if<sp/>there<sp/>is<sp/>changes,<sp/>i.e<sp/>skip<sp/>duplication</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="114"><highlight class="normal"></highlight><highlight class="comment">//<sp/>-<sp/>Idle<sp/>Rate<sp/>&gt;<sp/>0<sp/>:<sp/>skip<sp/>duplication,<sp/>but<sp/>send<sp/>at<sp/>least<sp/>1<sp/>report<sp/>every<sp/>idle<sp/>rate<sp/>(in<sp/>unit<sp/>of<sp/>4<sp/>ms).</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="115" refid="hid__device_8h_1a1e1a017d9ee9d2cc0b2e46091cc94a45" refkind="member"><highlight class="normal">TU_ATTR_WEAK<sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="hid__device_8h_1a1e1a017d9ee9d2cc0b2e46091cc94a45" kindref="member">tud_hid_set_idle_cb</ref>(uint8_t<sp/>itf,<sp/>uint8_t<sp/>idle_rate);</highlight></codeline>
+<codeline lineno="116"><highlight class="normal"></highlight></codeline>
+<codeline lineno="117"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Invoked<sp/>when<sp/>sent<sp/>REPORT<sp/>successfully<sp/>to<sp/>host</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="118"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Application<sp/>can<sp/>use<sp/>this<sp/>to<sp/>send<sp/>the<sp/>next<sp/>report</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="119"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Note:<sp/>For<sp/>composite<sp/>reports,<sp/>report[0]<sp/>is<sp/>report<sp/>ID</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="120" refid="hid__device_8h_1a9a22182a650adc88ee71b49212851859" refkind="member"><highlight class="normal">TU_ATTR_WEAK<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="hid__device_8h_1a9a22182a650adc88ee71b49212851859" kindref="member">tud_hid_report_complete_cb</ref>(uint8_t<sp/>itf,<sp/>uint8_t<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal">*<sp/>report,<sp/>uint8_t<sp/>len);</highlight></codeline>
+<codeline lineno="121"><highlight class="normal"></highlight></codeline>
+<codeline lineno="122"><highlight class="normal"></highlight></codeline>
+<codeline lineno="123"><highlight class="normal"></highlight><highlight class="comment">//--------------------------------------------------------------------+</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="124"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Inline<sp/>Functions</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="125"><highlight class="normal"></highlight><highlight class="comment">//--------------------------------------------------------------------+</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="126" refid="hid__device_8h_1aa3aec99cce1e59557ba9d63908e5ca1f" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">inline</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="hid__device_8h_1aa3aec99cce1e59557ba9d63908e5ca1f" kindref="member">tud_hid_ready</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">)</highlight></codeline>
+<codeline lineno="127"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="128"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="hid__device_8h_1ac93502df9af1fa84528cc2e34b213695" kindref="member">tud_hid_n_ready</ref>(0);</highlight></codeline>
+<codeline lineno="129"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="130"><highlight class="normal"></highlight></codeline>
+<codeline lineno="131" refid="hid__device_8h_1adfd08a11aed393f7bad5772c54bbc706" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">inline</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="hid__device_8h_1adfd08a11aed393f7bad5772c54bbc706" kindref="member">tud_hid_boot_mode</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">)</highlight></codeline>
+<codeline lineno="132"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="133"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="hid__device_8h_1a15c1b73d29134f687381f6aab6d48ffd" kindref="member">tud_hid_n_boot_mode</ref>(0);</highlight></codeline>
+<codeline lineno="134"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="135"><highlight class="normal"></highlight></codeline>
+<codeline lineno="136" refid="hid__device_8h_1a990dbf3ed9b8000833c6eac746302a47" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">inline</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="hid__device_8h_1a990dbf3ed9b8000833c6eac746302a47" kindref="member">tud_hid_report</ref>(uint8_t<sp/>report_id,<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal">*<sp/>report,<sp/>uint8_t<sp/>len)</highlight></codeline>
+<codeline lineno="137"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="138"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="hid__device_8h_1a8b5ba162968a0990139a0bd8a062ddfa" kindref="member">tud_hid_n_report</ref>(0,<sp/>report_id,<sp/>report,<sp/>len);</highlight></codeline>
+<codeline lineno="139"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="140"><highlight class="normal"></highlight></codeline>
+<codeline lineno="141" refid="hid__device_8h_1a77bb3f2e5f9fb437d197bb6840deb118" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">inline</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="hid__device_8h_1a77bb3f2e5f9fb437d197bb6840deb118" kindref="member">tud_hid_keyboard_report</ref>(uint8_t<sp/>report_id,<sp/>uint8_t<sp/>modifier,<sp/>uint8_t<sp/>keycode[6])</highlight></codeline>
+<codeline lineno="142"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="143"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="hid__device_8h_1a004f8ca72964b609a330ea2f5ff6d95a" kindref="member">tud_hid_n_keyboard_report</ref>(0,<sp/>report_id,<sp/>modifier,<sp/>keycode);</highlight></codeline>
+<codeline lineno="144"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="145"><highlight class="normal"></highlight></codeline>
+<codeline lineno="146" refid="hid__device_8h_1ac8abd3fb352db69ee42068ffda5c1458" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">inline</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="hid__device_8h_1ac8abd3fb352db69ee42068ffda5c1458" kindref="member">tud_hid_mouse_report</ref>(uint8_t<sp/>report_id,<sp/>uint8_t<sp/>buttons,<sp/>int8_t<sp/>x,<sp/>int8_t<sp/>y,<sp/>int8_t<sp/>vertical,<sp/>int8_t<sp/>horizontal)</highlight></codeline>
+<codeline lineno="147"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="148"><highlight class="normal"><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="hid__device_8h_1a531830a9acce4497eecd726a621c8b29" kindref="member">tud_hid_n_mouse_report</ref>(0,<sp/>report_id,<sp/>buttons,<sp/>x,<sp/>y,<sp/>vertical,<sp/>horizontal);</highlight></codeline>
+<codeline lineno="149"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="150"><highlight class="normal"></highlight></codeline>
+<codeline lineno="151"><highlight class="normal"></highlight><highlight class="comment">/*<sp/>--------------------------------------------------------------------+</highlight></codeline>
+<codeline lineno="152"><highlight class="comment"><sp/>*<sp/>HID<sp/>Report<sp/>Descriptor<sp/>Template</highlight></codeline>
+<codeline lineno="153"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="154"><highlight class="comment"><sp/>*<sp/>Convenient<sp/>for<sp/>declaring<sp/>popular<sp/>HID<sp/>device<sp/>(keyboard,<sp/>mouse,<sp/>consumer,</highlight></codeline>
+<codeline lineno="155"><highlight class="comment"><sp/>*<sp/>gamepad<sp/>etc...).<sp/>Templates<sp/>take<sp/>&quot;HID_REPORT_ID(n)&quot;<sp/>as<sp/>input,<sp/>leave</highlight></codeline>
+<codeline lineno="156"><highlight class="comment"><sp/>*<sp/>empty<sp/>if<sp/>multiple<sp/>reports<sp/>is<sp/>not<sp/>used</highlight></codeline>
+<codeline lineno="157"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="158"><highlight class="comment"><sp/>*<sp/>-<sp/>Only<sp/>1<sp/>report:<sp/>no<sp/>parameter</highlight></codeline>
+<codeline lineno="159"><highlight class="comment"><sp/>*<sp/><sp/><sp/><sp/><sp/><sp/>uint8_t<sp/>const<sp/>report_desc[]<sp/>=<sp/>{<sp/>TUD_HID_REPORT_DESC_KEYBOARD()<sp/>};</highlight></codeline>
+<codeline lineno="160"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="161"><highlight class="comment"><sp/>*<sp/>-<sp/>Multiple<sp/>Reports:<sp/>&quot;HID_REPORT_ID(ID)&quot;<sp/>must<sp/>be<sp/>passed<sp/>to<sp/>template</highlight></codeline>
+<codeline lineno="162"><highlight class="comment"><sp/>*<sp/><sp/><sp/><sp/><sp/><sp/>uint8_t<sp/>const<sp/>report_desc[]<sp/>=</highlight></codeline>
+<codeline lineno="163"><highlight class="comment"><sp/>*<sp/><sp/><sp/><sp/><sp/><sp/>{</highlight></codeline>
+<codeline lineno="164"><highlight class="comment"><sp/>*<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>TUD_HID_REPORT_DESC_KEYBOARD(<sp/>HID_REPORT_ID(1)<sp/>)<sp/>,</highlight></codeline>
+<codeline lineno="165"><highlight class="comment"><sp/>*<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>TUD_HID_REPORT_DESC_MOUSE<sp/><sp/><sp/>(<sp/>HID_REPORT_ID(2)<sp/>)</highlight></codeline>
+<codeline lineno="166"><highlight class="comment"><sp/>*<sp/><sp/><sp/><sp/><sp/><sp/>};</highlight></codeline>
+<codeline lineno="167"><highlight class="comment"><sp/>*--------------------------------------------------------------------*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="168"><highlight class="normal"></highlight></codeline>
+<codeline lineno="169"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Keyboard<sp/>Report<sp/>Descriptor<sp/>Template</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="170" refid="hid__device_8h_1aa5ff9b6055bb5c09a8e9b83eaf53ebf0" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>TUD_HID_REPORT_DESC_KEYBOARD(...)<sp/>\</highlight></codeline>
+<codeline lineno="171"><highlight class="preprocessor"><sp/><sp/>HID_USAGE_PAGE<sp/>(<sp/>HID_USAGE_PAGE_DESKTOP<sp/><sp/><sp/><sp/><sp/>)<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>,\</highlight></codeline>
+<codeline lineno="172"><highlight class="preprocessor"><sp/><sp/>HID_USAGE<sp/><sp/><sp/><sp/><sp/><sp/>(<sp/>HID_USAGE_DESKTOP_KEYBOARD<sp/>)<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>,\</highlight></codeline>
+<codeline lineno="173"><highlight class="preprocessor"><sp/><sp/>HID_COLLECTION<sp/>(<sp/>HID_COLLECTION_APPLICATION<sp/>)<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>,\</highlight></codeline>
+<codeline lineno="174"><highlight class="preprocessor"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">/*<sp/>Report<sp/>ID<sp/>if<sp/>any<sp/>*/</highlight><highlight class="preprocessor">\</highlight></codeline>
+<codeline lineno="175"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>__VA_ARGS__<sp/>\</highlight></codeline>
+<codeline lineno="176"><highlight class="preprocessor"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">/*<sp/>8<sp/>bits<sp/>Modifier<sp/>Keys<sp/>(Shfit,<sp/>Control,<sp/>Alt)<sp/>*/</highlight><highlight class="preprocessor"><sp/>\</highlight></codeline>
+<codeline lineno="177"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>HID_USAGE_PAGE<sp/>(<sp/>HID_USAGE_PAGE_KEYBOARD<sp/>)<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>,\</highlight></codeline>
+<codeline lineno="178"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/>HID_USAGE_MIN<sp/><sp/><sp/><sp/>(<sp/>224<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>)<sp/><sp/>,\</highlight></codeline>
+<codeline lineno="179"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/>HID_USAGE_MAX<sp/><sp/><sp/><sp/>(<sp/>231<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>)<sp/><sp/>,\</highlight></codeline>
+<codeline lineno="180"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/>HID_LOGICAL_MIN<sp/><sp/>(<sp/>0<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>)<sp/><sp/>,\</highlight></codeline>
+<codeline lineno="181"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/>HID_LOGICAL_MAX<sp/><sp/>(<sp/>1<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>)<sp/><sp/>,\</highlight></codeline>
+<codeline lineno="182"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/>HID_REPORT_COUNT<sp/>(<sp/>8<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>)<sp/><sp/>,\</highlight></codeline>
+<codeline lineno="183"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/>HID_REPORT_SIZE<sp/><sp/>(<sp/>1<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>)<sp/><sp/>,\</highlight></codeline>
+<codeline lineno="184"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/>HID_INPUT<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(<sp/>HID_DATA<sp/>|<sp/>HID_VARIABLE<sp/>|<sp/>HID_ABSOLUTE<sp/>)<sp/><sp/>,\</highlight></codeline>
+<codeline lineno="185"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">/*<sp/>8<sp/>bit<sp/>reserved<sp/>*/</highlight><highlight class="preprocessor"><sp/>\</highlight></codeline>
+<codeline lineno="186"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/>HID_REPORT_COUNT<sp/>(<sp/>1<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>)<sp/><sp/>,\</highlight></codeline>
+<codeline lineno="187"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/>HID_REPORT_SIZE<sp/><sp/>(<sp/>8<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>)<sp/><sp/>,\</highlight></codeline>
+<codeline lineno="188"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/>HID_INPUT<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(<sp/>HID_CONSTANT<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>)<sp/><sp/>,\</highlight></codeline>
+<codeline lineno="189"><highlight class="preprocessor"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">/*<sp/>6-byte<sp/>Keycodes<sp/>*/</highlight><highlight class="preprocessor"><sp/>\</highlight></codeline>
+<codeline lineno="190"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>HID_USAGE_PAGE<sp/>(<sp/>HID_USAGE_PAGE_KEYBOARD<sp/>)<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>,\</highlight></codeline>
+<codeline lineno="191"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/>HID_USAGE_MIN<sp/><sp/><sp/><sp/>(<sp/>0<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>)<sp/><sp/><sp/><sp/><sp/>,\</highlight></codeline>
+<codeline lineno="192"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/>HID_USAGE_MAX<sp/><sp/><sp/><sp/>(<sp/>255<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>)<sp/><sp/><sp/><sp/><sp/>,\</highlight></codeline>
+<codeline lineno="193"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/>HID_LOGICAL_MIN<sp/><sp/>(<sp/>0<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>)<sp/><sp/><sp/><sp/><sp/>,\</highlight></codeline>
+<codeline lineno="194"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/>HID_LOGICAL_MAX<sp/><sp/>(<sp/>255<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>)<sp/><sp/><sp/><sp/><sp/>,\</highlight></codeline>
+<codeline lineno="195"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/>HID_REPORT_COUNT<sp/>(<sp/>6<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>)<sp/><sp/><sp/><sp/><sp/>,\</highlight></codeline>
+<codeline lineno="196"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/>HID_REPORT_SIZE<sp/><sp/>(<sp/>8<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>)<sp/><sp/><sp/><sp/><sp/>,\</highlight></codeline>
+<codeline lineno="197"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/>HID_INPUT<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(<sp/>HID_DATA<sp/>|<sp/>HID_ARRAY<sp/>|<sp/>HID_ABSOLUTE<sp/>)<sp/><sp/><sp/><sp/><sp/>,\</highlight></codeline>
+<codeline lineno="198"><highlight class="preprocessor"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">/*<sp/>5-bit<sp/>LED<sp/>Indicator<sp/>Kana<sp/>|<sp/>Compose<sp/>|<sp/>ScrollLock<sp/>|<sp/>CapsLock<sp/>|<sp/>NumLock<sp/>*/</highlight><highlight class="preprocessor"><sp/>\</highlight></codeline>
+<codeline lineno="199"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>HID_USAGE_PAGE<sp/><sp/>(<sp/>HID_USAGE_PAGE_LED<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>)<sp/><sp/><sp/><sp/><sp/><sp/><sp/>,\</highlight></codeline>
+<codeline lineno="200"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/>HID_USAGE_MIN<sp/><sp/><sp/><sp/>(<sp/>1<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>)<sp/>,\</highlight></codeline>
+<codeline lineno="201"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/>HID_USAGE_MAX<sp/><sp/><sp/><sp/>(<sp/>5<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>)<sp/>,\</highlight></codeline>
+<codeline lineno="202"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/>HID_REPORT_COUNT<sp/>(<sp/>5<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>)<sp/>,\</highlight></codeline>
+<codeline lineno="203"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/>HID_REPORT_SIZE<sp/><sp/>(<sp/>1<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>)<sp/>,\</highlight></codeline>
+<codeline lineno="204"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/>HID_OUTPUT<sp/><sp/><sp/><sp/><sp/><sp/><sp/>(<sp/>HID_DATA<sp/>|<sp/>HID_VARIABLE<sp/>|<sp/>HID_ABSOLUTE<sp/><sp/>)<sp/>,\</highlight></codeline>
+<codeline lineno="205"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">/*<sp/>led<sp/>padding<sp/>*/</highlight><highlight class="preprocessor"><sp/>\</highlight></codeline>
+<codeline lineno="206"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/>HID_REPORT_COUNT<sp/>(<sp/>1<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>)<sp/>,\</highlight></codeline>
+<codeline lineno="207"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/>HID_REPORT_SIZE<sp/><sp/>(<sp/>3<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>)<sp/>,\</highlight></codeline>
+<codeline lineno="208"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/>HID_OUTPUT<sp/><sp/><sp/><sp/><sp/><sp/><sp/>(<sp/>HID_CONSTANT<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>)<sp/>,\</highlight></codeline>
+<codeline lineno="209"><highlight class="preprocessor"><sp/><sp/>HID_COLLECTION_END<sp/>\</highlight></codeline>
+<codeline lineno="210"><highlight class="preprocessor"></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="211"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Mouse<sp/>Report<sp/>Descriptor<sp/>Template</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="212" refid="hid__device_8h_1ab9bf2dcb6d828cab7e51f3da797e7287" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>TUD_HID_REPORT_DESC_MOUSE(...)<sp/>\</highlight></codeline>
+<codeline lineno="213"><highlight class="preprocessor"><sp/><sp/>HID_USAGE_PAGE<sp/>(<sp/>HID_USAGE_PAGE_DESKTOP<sp/><sp/><sp/><sp/><sp/><sp/>)<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>,\</highlight></codeline>
+<codeline lineno="214"><highlight class="preprocessor"><sp/><sp/>HID_USAGE<sp/><sp/><sp/><sp/><sp/><sp/>(<sp/>HID_USAGE_DESKTOP_MOUSE<sp/><sp/><sp/><sp/><sp/>)<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>,\</highlight></codeline>
+<codeline lineno="215"><highlight class="preprocessor"><sp/><sp/>HID_COLLECTION<sp/>(<sp/>HID_COLLECTION_APPLICATION<sp/><sp/>)<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>,\</highlight></codeline>
+<codeline lineno="216"><highlight class="preprocessor"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">/*<sp/>Report<sp/>ID<sp/>if<sp/>any<sp/>*/</highlight><highlight class="preprocessor">\</highlight></codeline>
+<codeline lineno="217"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>__VA_ARGS__<sp/>\</highlight></codeline>
+<codeline lineno="218"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>HID_USAGE<sp/><sp/><sp/><sp/><sp/><sp/>(<sp/>HID_USAGE_DESKTOP_POINTER<sp/>)<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>,\</highlight></codeline>
+<codeline lineno="219"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>HID_COLLECTION<sp/>(<sp/>HID_COLLECTION_PHYSICAL<sp/><sp/><sp/>)<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>,\</highlight></codeline>
+<codeline lineno="220"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/>HID_USAGE_PAGE<sp/><sp/>(<sp/>HID_USAGE_PAGE_BUTTON<sp/><sp/>)<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>,\</highlight></codeline>
+<codeline lineno="221"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>HID_USAGE_MIN<sp/><sp/><sp/>(<sp/>1<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>)<sp/>,\</highlight></codeline>
+<codeline lineno="222"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>HID_USAGE_MAX<sp/><sp/><sp/>(<sp/>5<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>)<sp/>,\</highlight></codeline>
+<codeline lineno="223"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>HID_LOGICAL_MIN<sp/>(<sp/>0<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>)<sp/>,\</highlight></codeline>
+<codeline lineno="224"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>HID_LOGICAL_MAX<sp/>(<sp/>1<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>)<sp/>,\</highlight></codeline>
+<codeline lineno="225"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">/*<sp/>Left,<sp/>Right,<sp/>Middle,<sp/>Backward,<sp/>Forward<sp/>buttons<sp/>*/</highlight><highlight class="preprocessor"><sp/>\</highlight></codeline>
+<codeline lineno="226"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>HID_REPORT_COUNT(<sp/>5<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>)<sp/>,\</highlight></codeline>
+<codeline lineno="227"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>HID_REPORT_SIZE<sp/>(<sp/>1<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>)<sp/>,\</highlight></codeline>
+<codeline lineno="228"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>HID_INPUT<sp/><sp/><sp/><sp/><sp/><sp/><sp/>(<sp/>HID_DATA<sp/>|<sp/>HID_VARIABLE<sp/>|<sp/>HID_ABSOLUTE<sp/>)<sp/>,\</highlight></codeline>
+<codeline lineno="229"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">/*<sp/>3<sp/>bit<sp/>padding<sp/>*/</highlight><highlight class="preprocessor"><sp/>\</highlight></codeline>
+<codeline lineno="230"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>HID_REPORT_COUNT(<sp/>1<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>)<sp/>,\</highlight></codeline>
+<codeline lineno="231"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>HID_REPORT_SIZE<sp/>(<sp/>3<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>)<sp/>,\</highlight></codeline>
+<codeline lineno="232"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>HID_INPUT<sp/><sp/><sp/><sp/><sp/><sp/><sp/>(<sp/>HID_CONSTANT<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>)<sp/>,\</highlight></codeline>
+<codeline lineno="233"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/>HID_USAGE_PAGE<sp/><sp/>(<sp/>HID_USAGE_PAGE_DESKTOP<sp/>)<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>,\</highlight></codeline>
+<codeline lineno="234"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">/*<sp/>X,<sp/>Y<sp/>position<sp/>[-127,<sp/>127]<sp/>*/</highlight><highlight class="preprocessor"><sp/>\</highlight></codeline>
+<codeline lineno="235"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>HID_USAGE<sp/><sp/><sp/><sp/><sp/><sp/><sp/>(<sp/>HID_USAGE_DESKTOP_X<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>)<sp/>,\</highlight></codeline>
+<codeline lineno="236"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>HID_USAGE<sp/><sp/><sp/><sp/><sp/><sp/><sp/>(<sp/>HID_USAGE_DESKTOP_Y<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>)<sp/>,\</highlight></codeline>
+<codeline lineno="237"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>HID_LOGICAL_MIN<sp/>(<sp/>0x81<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>)<sp/>,\</highlight></codeline>
+<codeline lineno="238"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>HID_LOGICAL_MAX<sp/>(<sp/>0x7f<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>)<sp/>,\</highlight></codeline>
+<codeline lineno="239"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>HID_REPORT_COUNT(<sp/>2<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>)<sp/>,\</highlight></codeline>
+<codeline lineno="240"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>HID_REPORT_SIZE<sp/>(<sp/>8<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>)<sp/>,\</highlight></codeline>
+<codeline lineno="241"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>HID_INPUT<sp/><sp/><sp/><sp/><sp/><sp/><sp/>(<sp/>HID_DATA<sp/>|<sp/>HID_VARIABLE<sp/>|<sp/>HID_RELATIVE<sp/>)<sp/>,\</highlight></codeline>
+<codeline lineno="242"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">/*<sp/>Verital<sp/>wheel<sp/>scroll<sp/>[-127,<sp/>127]<sp/>*/</highlight><highlight class="preprocessor"><sp/>\</highlight></codeline>
+<codeline lineno="243"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>HID_USAGE<sp/><sp/><sp/><sp/><sp/><sp/><sp/>(<sp/>HID_USAGE_DESKTOP_WHEEL<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>)<sp/><sp/>,\</highlight></codeline>
+<codeline lineno="244"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>HID_LOGICAL_MIN<sp/>(<sp/>0x81<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>)<sp/><sp/>,\</highlight></codeline>
+<codeline lineno="245"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>HID_LOGICAL_MAX<sp/>(<sp/>0x7f<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>)<sp/><sp/>,\</highlight></codeline>
+<codeline lineno="246"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>HID_REPORT_COUNT(<sp/>1<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>)<sp/><sp/>,\</highlight></codeline>
+<codeline lineno="247"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>HID_REPORT_SIZE<sp/>(<sp/>8<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>)<sp/><sp/>,\</highlight></codeline>
+<codeline lineno="248"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>HID_INPUT<sp/><sp/><sp/><sp/><sp/><sp/><sp/>(<sp/>HID_DATA<sp/>|<sp/>HID_VARIABLE<sp/>|<sp/>HID_RELATIVE<sp/>)<sp/><sp/>,\</highlight></codeline>
+<codeline lineno="249"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/>HID_USAGE_PAGE<sp/><sp/>(<sp/>HID_USAGE_PAGE_CONSUMER<sp/>),<sp/>\</highlight></codeline>
+<codeline lineno="250"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">/*<sp/>Horizontal<sp/>wheel<sp/>scroll<sp/>[-127,<sp/>127]<sp/>*/</highlight><highlight class="preprocessor"><sp/>\</highlight></codeline>
+<codeline lineno="251"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>HID_USAGE_N<sp/><sp/><sp/><sp/><sp/>(<sp/>HID_USAGE_CONSUMER_AC_PAN,<sp/>2<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>),<sp/>\</highlight></codeline>
+<codeline lineno="252"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>HID_LOGICAL_MIN<sp/>(<sp/>0x81<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>),<sp/>\</highlight></codeline>
+<codeline lineno="253"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>HID_LOGICAL_MAX<sp/>(<sp/>0x7f<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>),<sp/>\</highlight></codeline>
+<codeline lineno="254"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>HID_REPORT_COUNT(<sp/>1<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>),<sp/>\</highlight></codeline>
+<codeline lineno="255"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>HID_REPORT_SIZE<sp/>(<sp/>8<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>),<sp/>\</highlight></codeline>
+<codeline lineno="256"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>HID_INPUT<sp/><sp/><sp/><sp/><sp/><sp/><sp/>(<sp/>HID_DATA<sp/>|<sp/>HID_VARIABLE<sp/>|<sp/>HID_RELATIVE<sp/>),<sp/>\</highlight></codeline>
+<codeline lineno="257"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>HID_COLLECTION_END<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>,<sp/>\</highlight></codeline>
+<codeline lineno="258"><highlight class="preprocessor"><sp/><sp/>HID_COLLECTION_END<sp/>\</highlight></codeline>
+<codeline lineno="259"><highlight class="preprocessor"></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="260"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Consumer<sp/>Control<sp/>Report<sp/>Descriptor<sp/>Template</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="261" refid="hid__device_8h_1ae49653428054d0bf73122cc7a7bae063" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>TUD_HID_REPORT_DESC_CONSUMER(...)<sp/>\</highlight></codeline>
+<codeline lineno="262"><highlight class="preprocessor"><sp/><sp/>HID_USAGE_PAGE<sp/>(<sp/>HID_USAGE_PAGE_CONSUMER<sp/><sp/><sp/><sp/>)<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>,\</highlight></codeline>
+<codeline lineno="263"><highlight class="preprocessor"><sp/><sp/>HID_USAGE<sp/><sp/><sp/><sp/><sp/><sp/>(<sp/>HID_USAGE_CONSUMER_CONTROL<sp/>)<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>,\</highlight></codeline>
+<codeline lineno="264"><highlight class="preprocessor"><sp/><sp/>HID_COLLECTION<sp/>(<sp/>HID_COLLECTION_APPLICATION<sp/>)<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>,\</highlight></codeline>
+<codeline lineno="265"><highlight class="preprocessor"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">/*<sp/>Report<sp/>ID<sp/>if<sp/>any<sp/>*/</highlight><highlight class="preprocessor">\</highlight></codeline>
+<codeline lineno="266"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>__VA_ARGS__<sp/>\</highlight></codeline>
+<codeline lineno="267"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>HID_LOGICAL_MIN<sp/><sp/>(<sp/>0x00<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>)<sp/>,\</highlight></codeline>
+<codeline lineno="268"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>HID_LOGICAL_MAX_N(<sp/>0x03FF,<sp/>2<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>)<sp/>,\</highlight></codeline>
+<codeline lineno="269"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>HID_USAGE_MIN<sp/><sp/><sp/><sp/>(<sp/>0x00<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>)<sp/>,\</highlight></codeline>
+<codeline lineno="270"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>HID_USAGE_MAX_N<sp/><sp/>(<sp/>0x03FF,<sp/>2<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>)<sp/>,\</highlight></codeline>
+<codeline lineno="271"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>HID_REPORT_COUNT<sp/>(<sp/>1<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>)<sp/>,\</highlight></codeline>
+<codeline lineno="272"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>HID_REPORT_SIZE<sp/><sp/>(<sp/>16<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>)<sp/>,\</highlight></codeline>
+<codeline lineno="273"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>HID_INPUT<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(<sp/>HID_DATA<sp/>|<sp/>HID_ARRAY<sp/>|<sp/>HID_ABSOLUTE<sp/>)<sp/>,\</highlight></codeline>
+<codeline lineno="274"><highlight class="preprocessor"><sp/><sp/>HID_COLLECTION_END<sp/>\</highlight></codeline>
+<codeline lineno="275"><highlight class="preprocessor"></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="276"><highlight class="normal"></highlight><highlight class="comment">/*<sp/>System<sp/>Control<sp/>Report<sp/>Descriptor<sp/>Template</highlight></codeline>
+<codeline lineno="277"><highlight class="comment"><sp/>*<sp/>0x00<sp/>-<sp/>do<sp/>nothing</highlight></codeline>
+<codeline lineno="278"><highlight class="comment"><sp/>*<sp/>0x01<sp/>-<sp/>Power<sp/>Off</highlight></codeline>
+<codeline lineno="279"><highlight class="comment"><sp/>*<sp/>0x02<sp/>-<sp/>Standby</highlight></codeline>
+<codeline lineno="280"><highlight class="comment"><sp/>*<sp/>0x04<sp/>-<sp/>Wake<sp/>Host</highlight></codeline>
+<codeline lineno="281"><highlight class="comment"><sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="282" refid="hid__device_8h_1aabe0b7fa0cdd28638d37a2be87c6bcb1" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>TUD_HID_REPORT_DESC_SYSTEM_CONTROL(...)<sp/>\</highlight></codeline>
+<codeline lineno="283"><highlight class="preprocessor"><sp/><sp/>HID_USAGE_PAGE<sp/>(<sp/>HID_USAGE_PAGE_DESKTOP<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>)<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>,\</highlight></codeline>
+<codeline lineno="284"><highlight class="preprocessor"><sp/><sp/>HID_USAGE<sp/><sp/><sp/><sp/><sp/><sp/>(<sp/>HID_USAGE_DESKTOP_SYSTEM_CONTROL<sp/>)<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>,\</highlight></codeline>
+<codeline lineno="285"><highlight class="preprocessor"><sp/><sp/>HID_COLLECTION<sp/>(<sp/>HID_COLLECTION_APPLICATION<sp/><sp/><sp/><sp/><sp/><sp/><sp/>)<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>,\</highlight></codeline>
+<codeline lineno="286"><highlight class="preprocessor"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">/*<sp/>Report<sp/>ID<sp/>if<sp/>any<sp/>*/</highlight><highlight class="preprocessor">\</highlight></codeline>
+<codeline lineno="287"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>__VA_ARGS__<sp/>\</highlight></codeline>
+<codeline lineno="288"><highlight class="preprocessor"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">/*<sp/>2<sp/>bit<sp/>system<sp/>power<sp/>control<sp/>*/</highlight><highlight class="preprocessor"><sp/>\</highlight></codeline>
+<codeline lineno="289"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>HID_LOGICAL_MIN<sp/><sp/>(<sp/>1<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>)<sp/>,\</highlight></codeline>
+<codeline lineno="290"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>HID_LOGICAL_MAX<sp/><sp/>(<sp/>3<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>)<sp/>,\</highlight></codeline>
+<codeline lineno="291"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>HID_REPORT_COUNT<sp/>(<sp/>1<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>)<sp/>,\</highlight></codeline>
+<codeline lineno="292"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>HID_REPORT_SIZE<sp/><sp/>(<sp/>2<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>)<sp/>,\</highlight></codeline>
+<codeline lineno="293"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>HID_USAGE<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(<sp/>HID_USAGE_DESKTOP_SYSTEM_SLEEP<sp/><sp/><sp/><sp/><sp/><sp/>)<sp/>,\</highlight></codeline>
+<codeline lineno="294"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>HID_USAGE<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(<sp/>HID_USAGE_DESKTOP_SYSTEM_POWER_DOWN<sp/>)<sp/>,\</highlight></codeline>
+<codeline lineno="295"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>HID_USAGE<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(<sp/>HID_USAGE_DESKTOP_SYSTEM_WAKE_UP<sp/><sp/><sp/><sp/>)<sp/>,\</highlight></codeline>
+<codeline lineno="296"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>HID_INPUT<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(<sp/>HID_DATA<sp/>|<sp/>HID_ARRAY<sp/>|<sp/>HID_ABSOLUTE<sp/>)<sp/>,\</highlight></codeline>
+<codeline lineno="297"><highlight class="preprocessor"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">/*<sp/>6<sp/>bit<sp/>padding<sp/>*/</highlight><highlight class="preprocessor"><sp/>\</highlight></codeline>
+<codeline lineno="298"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>HID_REPORT_COUNT<sp/>(<sp/>1<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>)<sp/>,\</highlight></codeline>
+<codeline lineno="299"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>HID_REPORT_SIZE<sp/><sp/>(<sp/>6<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>)<sp/>,\</highlight></codeline>
+<codeline lineno="300"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>HID_INPUT<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(<sp/>HID_CONSTANT<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>)<sp/>,\</highlight></codeline>
+<codeline lineno="301"><highlight class="preprocessor"><sp/><sp/>HID_COLLECTION_END<sp/>\</highlight></codeline>
+<codeline lineno="302"><highlight class="preprocessor"></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="303"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Gamepad<sp/>Report<sp/>Descriptor<sp/>Template</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="304"><highlight class="normal"></highlight><highlight class="comment">//<sp/>with<sp/>16<sp/>buttons,<sp/>2<sp/>joysticks<sp/>and<sp/>1<sp/>hat/dpad<sp/>with<sp/>following<sp/>layout</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="305"><highlight class="normal"></highlight><highlight class="comment">//<sp/>|<sp/>X<sp/>|<sp/>Y<sp/>|<sp/>Z<sp/>|<sp/>Rz<sp/>|<sp/>Rx<sp/>|<sp/>Ry<sp/>(1<sp/>byte<sp/>each)<sp/>|<sp/>hat/DPAD<sp/>(1<sp/>byte)<sp/>|<sp/>Button<sp/>Map<sp/>(2<sp/>bytes)<sp/>|</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="306" refid="hid__device_8h_1afc89de358a7854c049c41f1f523d8be2" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>TUD_HID_REPORT_DESC_GAMEPAD(...)<sp/>\</highlight></codeline>
+<codeline lineno="307"><highlight class="preprocessor"><sp/><sp/>HID_USAGE_PAGE<sp/>(<sp/>HID_USAGE_PAGE_DESKTOP<sp/><sp/><sp/><sp/><sp/>)<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>,\</highlight></codeline>
+<codeline lineno="308"><highlight class="preprocessor"><sp/><sp/>HID_USAGE<sp/><sp/><sp/><sp/><sp/><sp/>(<sp/>HID_USAGE_DESKTOP_GAMEPAD<sp/><sp/>)<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>,\</highlight></codeline>
+<codeline lineno="309"><highlight class="preprocessor"><sp/><sp/>HID_COLLECTION<sp/>(<sp/>HID_COLLECTION_APPLICATION<sp/>)<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>,\</highlight></codeline>
+<codeline lineno="310"><highlight class="preprocessor"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">/*<sp/>Report<sp/>ID<sp/>if<sp/>any<sp/>*/</highlight><highlight class="preprocessor">\</highlight></codeline>
+<codeline lineno="311"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>__VA_ARGS__<sp/>\</highlight></codeline>
+<codeline lineno="312"><highlight class="preprocessor"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">/*<sp/>8<sp/>bit<sp/>X,<sp/>Y,<sp/>Z,<sp/>Rz,<sp/>Rx,<sp/>Ry<sp/>(min<sp/>-127,<sp/>max<sp/>127<sp/>)<sp/>*/</highlight><highlight class="preprocessor"><sp/>\</highlight></codeline>
+<codeline lineno="313"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>HID_USAGE_PAGE<sp/><sp/><sp/>(<sp/>HID_USAGE_PAGE_DESKTOP<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>)<sp/>,\</highlight></codeline>
+<codeline lineno="314"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>HID_USAGE<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(<sp/>HID_USAGE_DESKTOP_X<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>)<sp/>,\</highlight></codeline>
+<codeline lineno="315"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>HID_USAGE<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(<sp/>HID_USAGE_DESKTOP_Y<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>)<sp/>,\</highlight></codeline>
+<codeline lineno="316"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>HID_USAGE<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(<sp/>HID_USAGE_DESKTOP_Z<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>)<sp/>,\</highlight></codeline>
+<codeline lineno="317"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>HID_USAGE<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(<sp/>HID_USAGE_DESKTOP_RZ<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>)<sp/>,\</highlight></codeline>
+<codeline lineno="318"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>HID_USAGE<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(<sp/>HID_USAGE_DESKTOP_RX<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>)<sp/>,\</highlight></codeline>
+<codeline lineno="319"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>HID_USAGE<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(<sp/>HID_USAGE_DESKTOP_RY<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>)<sp/>,\</highlight></codeline>
+<codeline lineno="320"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>HID_LOGICAL_MIN<sp/><sp/>(<sp/>0x81<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>)<sp/>,\</highlight></codeline>
+<codeline lineno="321"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>HID_LOGICAL_MAX<sp/><sp/>(<sp/>0x7f<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>)<sp/>,\</highlight></codeline>
+<codeline lineno="322"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>HID_REPORT_COUNT<sp/>(<sp/>6<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>)<sp/>,\</highlight></codeline>
+<codeline lineno="323"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>HID_REPORT_SIZE<sp/><sp/>(<sp/>8<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>)<sp/>,\</highlight></codeline>
+<codeline lineno="324"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>HID_INPUT<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(<sp/>HID_DATA<sp/>|<sp/>HID_VARIABLE<sp/>|<sp/>HID_ABSOLUTE<sp/>)<sp/>,\</highlight></codeline>
+<codeline lineno="325"><highlight class="preprocessor"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">/*<sp/>8<sp/>bit<sp/>DPad/Hat<sp/>Button<sp/>Map<sp/><sp/>*/</highlight><highlight class="preprocessor"><sp/>\</highlight></codeline>
+<codeline lineno="326"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>HID_USAGE_PAGE<sp/><sp/><sp/>(<sp/>HID_USAGE_PAGE_DESKTOP<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>)<sp/>,\</highlight></codeline>
+<codeline lineno="327"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>HID_USAGE<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(<sp/>HID_USAGE_DESKTOP_HAT_SWITCH<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>)<sp/>,\</highlight></codeline>
+<codeline lineno="328"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>HID_LOGICAL_MIN<sp/><sp/>(<sp/>1<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>)<sp/>,\</highlight></codeline>
+<codeline lineno="329"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>HID_LOGICAL_MAX<sp/><sp/>(<sp/>8<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>)<sp/>,\</highlight></codeline>
+<codeline lineno="330"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>HID_PHYSICAL_MIN<sp/>(<sp/>0<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>)<sp/>,\</highlight></codeline>
+<codeline lineno="331"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>HID_PHYSICAL_MAX_N<sp/>(<sp/>315,<sp/>2<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>)<sp/>,\</highlight></codeline>
+<codeline lineno="332"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>HID_REPORT_COUNT<sp/>(<sp/>1<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>)<sp/>,\</highlight></codeline>
+<codeline lineno="333"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>HID_REPORT_SIZE<sp/><sp/>(<sp/>8<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>)<sp/>,\</highlight></codeline>
+<codeline lineno="334"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>HID_INPUT<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(<sp/>HID_DATA<sp/>|<sp/>HID_VARIABLE<sp/>|<sp/>HID_ABSOLUTE<sp/>)<sp/>,\</highlight></codeline>
+<codeline lineno="335"><highlight class="preprocessor"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">/*<sp/>16<sp/>bit<sp/>Button<sp/>Map<sp/>*/</highlight><highlight class="preprocessor"><sp/>\</highlight></codeline>
+<codeline lineno="336"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>HID_USAGE_PAGE<sp/><sp/><sp/>(<sp/>HID_USAGE_PAGE_BUTTON<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>)<sp/>,\</highlight></codeline>
+<codeline lineno="337"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>HID_USAGE_MIN<sp/><sp/><sp/><sp/>(<sp/>1<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>)<sp/>,\</highlight></codeline>
+<codeline lineno="338"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>HID_USAGE_MAX<sp/><sp/><sp/><sp/>(<sp/>16<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>)<sp/>,\</highlight></codeline>
+<codeline lineno="339"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>HID_LOGICAL_MIN<sp/><sp/>(<sp/>0<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>)<sp/>,\</highlight></codeline>
+<codeline lineno="340"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>HID_LOGICAL_MAX<sp/><sp/>(<sp/>1<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>)<sp/>,\</highlight></codeline>
+<codeline lineno="341"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>HID_REPORT_COUNT<sp/>(<sp/>16<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>)<sp/>,\</highlight></codeline>
+<codeline lineno="342"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>HID_REPORT_SIZE<sp/><sp/>(<sp/>1<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>)<sp/>,\</highlight></codeline>
+<codeline lineno="343"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>HID_INPUT<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(<sp/>HID_DATA<sp/>|<sp/>HID_VARIABLE<sp/>|<sp/>HID_ABSOLUTE<sp/>)<sp/>,\</highlight></codeline>
+<codeline lineno="344"><highlight class="preprocessor"><sp/><sp/>HID_COLLECTION_END<sp/>\</highlight></codeline>
+<codeline lineno="345"><highlight class="preprocessor"></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="346"><highlight class="normal"></highlight><highlight class="comment">//<sp/>HID<sp/>Generic<sp/>Input<sp/>&amp;<sp/>Output</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="347"><highlight class="normal"></highlight><highlight class="comment">//<sp/>-<sp/>1st<sp/>parameter<sp/>is<sp/>report<sp/>size<sp/>(mandatory)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="348"><highlight class="normal"></highlight><highlight class="comment">//<sp/>-<sp/>2nd<sp/>parameter<sp/>is<sp/>report<sp/>id<sp/>HID_REPORT_ID(n)<sp/>(optional)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="349" refid="hid__device_8h_1aba045c0891b4ee7a03bda3f4485c8a98" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>TUD_HID_REPORT_DESC_GENERIC_INOUT(report_size,<sp/>...)<sp/>\</highlight></codeline>
+<codeline lineno="350"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>HID_USAGE_PAGE_N<sp/>(<sp/>HID_USAGE_PAGE_VENDOR,<sp/>2<sp/><sp/><sp/>),\</highlight></codeline>
+<codeline lineno="351"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>HID_USAGE<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(<sp/>0x01<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>),\</highlight></codeline>
+<codeline lineno="352"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>HID_COLLECTION<sp/><sp/><sp/>(<sp/>HID_COLLECTION_APPLICATION<sp/>),\</highlight></codeline>
+<codeline lineno="353"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">/*<sp/>Report<sp/>ID<sp/>if<sp/>any<sp/>*/</highlight><highlight class="preprocessor">\</highlight></codeline>
+<codeline lineno="354"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/>__VA_ARGS__<sp/>\</highlight></codeline>
+<codeline lineno="355"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">/*<sp/>Input<sp/>*/</highlight><highlight class="preprocessor"><sp/>\</highlight></codeline>
+<codeline lineno="356"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/>HID_USAGE<sp/><sp/><sp/><sp/><sp/><sp/><sp/>(<sp/>0x02<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>),\</highlight></codeline>
+<codeline lineno="357"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/>HID_LOGICAL_MIN<sp/>(<sp/>0x00<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>),\</highlight></codeline>
+<codeline lineno="358"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/>HID_LOGICAL_MAX<sp/>(<sp/>0xff<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>),\</highlight></codeline>
+<codeline lineno="359"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/>HID_REPORT_SIZE<sp/>(<sp/>8<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>),\</highlight></codeline>
+<codeline lineno="360"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/>HID_REPORT_COUNT(<sp/>report_size<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>),\</highlight></codeline>
+<codeline lineno="361"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/>HID_INPUT<sp/><sp/><sp/><sp/><sp/><sp/><sp/>(<sp/>HID_DATA<sp/>|<sp/>HID_VARIABLE<sp/>|<sp/>HID_ABSOLUTE<sp/>),\</highlight></codeline>
+<codeline lineno="362"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">/*<sp/>Output<sp/>*/</highlight><highlight class="preprocessor"><sp/>\</highlight></codeline>
+<codeline lineno="363"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/>HID_USAGE<sp/><sp/><sp/><sp/><sp/><sp/><sp/>(<sp/>0x03<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>),\</highlight></codeline>
+<codeline lineno="364"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/>HID_LOGICAL_MIN<sp/>(<sp/>0x00<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>),\</highlight></codeline>
+<codeline lineno="365"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/>HID_LOGICAL_MAX<sp/>(<sp/>0xff<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>),\</highlight></codeline>
+<codeline lineno="366"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/>HID_REPORT_SIZE<sp/>(<sp/>8<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>),\</highlight></codeline>
+<codeline lineno="367"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/>HID_REPORT_COUNT(<sp/>report_size<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>),\</highlight></codeline>
+<codeline lineno="368"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/>HID_OUTPUT<sp/><sp/><sp/><sp/><sp/><sp/>(<sp/>HID_DATA<sp/>|<sp/>HID_VARIABLE<sp/>|<sp/>HID_ABSOLUTE<sp/><sp/>),\</highlight></codeline>
+<codeline lineno="369"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>HID_COLLECTION_END<sp/>\</highlight></codeline>
+<codeline lineno="370"><highlight class="preprocessor"></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="371"><highlight class="normal"></highlight><highlight class="comment">//--------------------------------------------------------------------+</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="372"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Internal<sp/>Class<sp/>Driver<sp/>API</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="373"><highlight class="normal"></highlight><highlight class="comment">//--------------------------------------------------------------------+</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="374" refid="hid__device_8h_1a0cc371cbd260f776472218a97830e9e1" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><ref refid="hid__device_8h_1a0cc371cbd260f776472218a97830e9e1" kindref="member">hidd_init</ref><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="375" refid="hid__device_8h_1a02a57dcfc0a6dd2398d9d902e3433132" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><ref refid="hid__device_8h_1a02a57dcfc0a6dd2398d9d902e3433132" kindref="member">hidd_reset</ref><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(uint8_t<sp/>rhport);</highlight></codeline>
+<codeline lineno="376" refid="hid__device_8h_1af4e8e1c72cb674f2798a813a2fc94143" refkind="member"><highlight class="normal">uint16_t<sp/><ref refid="hid__device_8h_1af4e8e1c72cb674f2798a813a2fc94143" kindref="member">hidd_open</ref><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(uint8_t<sp/>rhport,<sp/><ref refid="structTU__ATTR__PACKED" kindref="compound">tusb_desc_interface_t</ref><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>*<sp/>itf_desc,<sp/>uint16_t<sp/>max_len);</highlight></codeline>
+<codeline lineno="377" refid="hid__device_8h_1abf0f9726033648a9c5b7ae2a3809f83f" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><ref refid="hid__device_8h_1abf0f9726033648a9c5b7ae2a3809f83f" kindref="member">hidd_control_xfer_cb</ref><sp/>(uint8_t<sp/>rhport,<sp/>uint8_t<sp/>stage,<sp/><ref refid="structTU__ATTR__PACKED" kindref="compound">tusb_control_request_t</ref><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>*<sp/>request);</highlight></codeline>
+<codeline lineno="378" refid="hid__device_8h_1a50cb9b8bd19b92fb5ee16c6cbb830680" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><ref refid="hid__device_8h_1a50cb9b8bd19b92fb5ee16c6cbb830680" kindref="member">hidd_xfer_cb</ref><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(uint8_t<sp/>rhport,<sp/>uint8_t<sp/>ep_addr,<sp/><ref refid="group__USBDef__Type_1ga6a3b3a4d6801fd9b02feb0510c84e5f9" kindref="member">xfer_result_t</ref><sp/>event,<sp/>uint32_t<sp/>xferred_bytes);</highlight></codeline>
+<codeline lineno="379"><highlight class="normal"></highlight></codeline>
+<codeline lineno="380"><highlight class="normal"></highlight><highlight class="preprocessor">#ifdef<sp/>__cplusplus</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="381"><highlight class="normal"><sp/>}</highlight></codeline>
+<codeline lineno="382"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="383"><highlight class="normal"></highlight></codeline>
+<codeline lineno="384"><highlight class="normal"></highlight><highlight class="preprocessor">#endif<sp/></highlight><highlight class="comment">/*<sp/>_TUSB_HID_DEVICE_H_<sp/>*/</highlight><highlight class="preprocessor"></highlight></codeline>
+    </programlisting>
+    <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/class/hid/hid_device.h"/>
+  </compounddef>
+</doxygen>

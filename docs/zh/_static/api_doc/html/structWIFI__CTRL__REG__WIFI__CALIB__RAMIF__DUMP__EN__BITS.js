@@ -1,0 +1,5 @@
+var structWIFI__CTRL__REG__WIFI__CALIB__RAMIF__DUMP__EN__BITS =
+[
+    [ "CFG_CALIB_RAMIF_DUMP_EN", "structWIFI__CTRL__REG__WIFI__CALIB__RAMIF__DUMP__EN__BITS.html#ac74e9bcd62b0a47f5ef121c500276846", null ],
+    [ "RESV_1_31", "structWIFI__CTRL__REG__WIFI__CALIB__RAMIF__DUMP__EN__BITS.html#ab44663b5b01de4c97da699810a83a604", null ]
+];

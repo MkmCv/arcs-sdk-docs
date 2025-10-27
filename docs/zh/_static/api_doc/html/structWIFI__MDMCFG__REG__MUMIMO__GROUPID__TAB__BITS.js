@@ -1,0 +1,4 @@
+var structWIFI__MDMCFG__REG__MUMIMO__GROUPID__TAB__BITS =
+[
+    [ "VHTMEMBERSHIPSTAT", "structWIFI__MDMCFG__REG__MUMIMO__GROUPID__TAB__BITS.html#ad97a5e6a1d81cdf583e2cf2d22731dcc", null ]
+];

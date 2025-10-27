@@ -1,0 +1,7 @@
+var structAUDIO__CODEC__REG__AUD__R10__ADC__CTRL5__BITS =
+[
+    [ "FILGAIN_REG", "structAUDIO__CODEC__REG__AUD__R10__ADC__CTRL5__BITS.html#ae04a841d935573bae32b99436d50ad52", null ],
+    [ "FILGAIN_REGEN", "structAUDIO__CODEC__REG__AUD__R10__ADC__CTRL5__BITS.html#a24c7d680d09c5dda598f8cd29c3ac84f", null ],
+    [ "OFFSET_REG", "structAUDIO__CODEC__REG__AUD__R10__ADC__CTRL5__BITS.html#ad494222b17a375be111350105bc8402d", null ],
+    [ "OFFSET_REGEN", "structAUDIO__CODEC__REG__AUD__R10__ADC__CTRL5__BITS.html#a4590fa8d011fb405e3c90524e5af5b27", null ]
+];

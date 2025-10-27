@@ -1,0 +1,162 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="co__list_8h" kind="file" language="C++">
+    <compoundname>co_list.h</compoundname>
+    <includes local="no">nmsis_gcc.h</includes>
+    <includedby refid="wlif_8h" local="yes">arcs-base/hal/chip/arcs/include/net/wlif.h</includedby>
+    <incdepgraph>
+      <node id="1">
+        <label>arcs-base/hal/chip/arcs/include/utils/co_list.h</label>
+        <link refid="co__list_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>nmsis_gcc.h</label>
+      </node>
+    </incdepgraph>
+    <invincdepgraph>
+      <node id="2">
+        <label>arcs-base/hal/chip/arcs/include/net/wlif.h</label>
+        <link refid="wlif_8h"/>
+      </node>
+      <node id="1">
+        <label>arcs-base/hal/chip/arcs/include/utils/co_list.h</label>
+        <link refid="co__list_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+    </invincdepgraph>
+    <innerclass refid="structls__list__hdr" prot="public">ls_list_hdr</innerclass>
+    <innerclass refid="structls__list" prot="public">ls_list</innerclass>
+    <sectiondef kind="func">
+      <member refid="group__CO__LIST_1ga6fd5a6315b69ee3227a91fcf2e8131be" kind="function"><name>ls_list_init</name></member>
+      <member refid="group__CO__LIST_1gaff6068b45d99fa1b91d636dff0c56eac" kind="function"><name>ls_list_pool_init</name></member>
+      <member refid="group__CO__LIST_1gab4c66d9f50c82ebfe4f85ae30cb9628e" kind="function"><name>ls_list_push_back</name></member>
+      <member refid="group__CO__LIST_1ga16eb025dc33fd325f17752e1bda452f6" kind="function"><name>ls_list_push_front</name></member>
+      <member refid="group__CO__LIST_1gabe3613e6e69563ef0b74638543e183cd" kind="function"><name>ls_list_pop_front</name></member>
+      <member refid="group__CO__LIST_1ga10c160d4b9c3b8666ef17b10f9b870af" kind="function"><name>ls_list_extract</name></member>
+      <member refid="group__CO__LIST_1ga7481b6974caa1271fb18a80d5efa3313" kind="function"><name>ls_list_find</name></member>
+      <member refid="group__CO__LIST_1gad232ac73565a0cf1a2e88efa591c4733" kind="function"><name>ls_list_insert</name></member>
+      <member refid="group__CO__LIST_1ga9cc2befb7e0af2d699b36306a81f1fd1" kind="function"><name>ls_list_insert_after</name></member>
+      <member refid="group__CO__LIST_1ga7eb3c8b600226e9a9e3d20fe0cb0fdae" kind="function"><name>ls_list_insert_after_fast</name></member>
+      <member refid="group__CO__LIST_1ga3f573d3c10babb3a36022a4737805f50" kind="function"><name>ls_list_insert_before</name></member>
+      <member refid="group__CO__LIST_1gaa61b5e64b8d07b51064f6a675480d3fa" kind="function"><name>ls_list_concat</name></member>
+      <member refid="group__CO__LIST_1ga9368e421e9c70b50d76170619e1b07ad" kind="function"><name>ls_list_remove</name></member>
+      <member refid="group__CO__LIST_1ga1173a6db33440a305816bc8dd2957eee" kind="function"><name>ls_list_is_empty</name></member>
+      <member refid="group__CO__LIST_1ga575b46037ca878e58b8feb83a2143193" kind="function"><name>ls_list_cnt</name></member>
+      <member refid="group__CO__LIST_1ga11a0b2a648326ff4ef84a52125a1e886" kind="function"><name>ls_list_pick</name></member>
+      <member refid="group__CO__LIST_1gae4cfcce868e1a91a45939c4d406f45e5" kind="function"><name>ls_list_pick_last</name></member>
+      <member refid="group__CO__LIST_1ga20d83572d0689d8ab23c75cb4786b319" kind="function"><name>ls_list_next</name></member>
+    </sectiondef>
+    <briefdescription>
+<para>Common list structures definitions. </para>
+    </briefdescription>
+    <detaileddescription>
+<para>Copyright (C) ListenAI 2024-2025</para>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="normal"></highlight></codeline>
+<codeline lineno="13"><highlight class="normal"></highlight><highlight class="preprocessor">#ifndef<sp/>_CO_LIST_H_</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="14"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>_CO_LIST_H_</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="15"><highlight class="normal"></highlight></codeline>
+<codeline lineno="27"><highlight class="normal"></highlight><highlight class="comment">/*</highlight></codeline>
+<codeline lineno="28"><highlight class="comment"><sp/>*<sp/>INCLUDE<sp/>FILES</highlight></codeline>
+<codeline lineno="29"><highlight class="comment"><sp/>****************************************************************************************</highlight></codeline>
+<codeline lineno="30"><highlight class="comment"><sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="31"><highlight class="normal"></highlight><highlight class="comment">//<sp/>for<sp/>__INLINE</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="32"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;nmsis_gcc.h&gt;</highlight><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>for<sp/>__INLINE</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="33"><highlight class="normal"></highlight></codeline>
+<codeline lineno="34"><highlight class="normal"></highlight></codeline>
+<codeline lineno="35"><highlight class="normal"></highlight><highlight class="comment">/*</highlight></codeline>
+<codeline lineno="36"><highlight class="comment"><sp/>*<sp/>STRUCTURE<sp/>DECLARATIONS</highlight></codeline>
+<codeline lineno="37"><highlight class="comment"><sp/>****************************************************************************************</highlight></codeline>
+<codeline lineno="38"><highlight class="comment"><sp/>*/</highlight></codeline>
+<codeline lineno="40" refid="structls__list__hdr" refkind="compound"><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="structls__list__hdr" kindref="compound">ls_list_hdr</ref></highlight></codeline>
+<codeline lineno="41"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="43" refid="structls__list__hdr_1ae0c3ae003900bf49c94032f5d79609de" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="structls__list__hdr" kindref="compound">ls_list_hdr</ref><sp/>*<ref refid="structls__list__hdr_1ae0c3ae003900bf49c94032f5d79609de" kindref="member">next</ref>;</highlight></codeline>
+<codeline lineno="44"><highlight class="normal">};</highlight></codeline>
+<codeline lineno="45"><highlight class="normal"></highlight></codeline>
+<codeline lineno="47" refid="structls__list" refkind="compound"><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="structls__list" kindref="compound">ls_list</ref></highlight></codeline>
+<codeline lineno="48"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="50" refid="structls__list_1a1cf8a50860b94bb852c0076b2cae48d7" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="structls__list__hdr" kindref="compound">ls_list_hdr</ref><sp/>*<ref refid="structls__list_1a1cf8a50860b94bb852c0076b2cae48d7" kindref="member">first</ref>;</highlight></codeline>
+<codeline lineno="52" refid="structls__list_1a454d1ac36fea77dc7429534e9e0cca67" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="structls__list__hdr" kindref="compound">ls_list_hdr</ref><sp/>*<ref refid="structls__list_1a454d1ac36fea77dc7429534e9e0cca67" kindref="member">last</ref>;</highlight></codeline>
+<codeline lineno="53"><highlight class="normal">};</highlight></codeline>
+<codeline lineno="54"><highlight class="normal"></highlight></codeline>
+<codeline lineno="55"><highlight class="normal"></highlight></codeline>
+<codeline lineno="56"><highlight class="normal"></highlight><highlight class="comment">/*</highlight></codeline>
+<codeline lineno="57"><highlight class="comment"><sp/>*<sp/>FUNCTION<sp/>DECLARATIONS</highlight></codeline>
+<codeline lineno="58"><highlight class="comment"><sp/>****************************************************************************************</highlight></codeline>
+<codeline lineno="59"><highlight class="comment"><sp/>*/</highlight></codeline>
+<codeline lineno="66" refid="group__CO__LIST_1ga6fd5a6315b69ee3227a91fcf2e8131be" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="group__CO__LIST_1ga6fd5a6315b69ee3227a91fcf2e8131be" kindref="member">ls_list_init</ref>(</highlight><highlight class="keyword">struct</highlight><highlight class="normal"><sp/><ref refid="structls__list" kindref="compound">ls_list</ref><sp/>*list);</highlight></codeline>
+<codeline lineno="67"><highlight class="normal"></highlight></codeline>
+<codeline lineno="79" refid="group__CO__LIST_1gaff6068b45d99fa1b91d636dff0c56eac" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="group__CO__LIST_1gaff6068b45d99fa1b91d636dff0c56eac" kindref="member">ls_list_pool_init</ref>(</highlight><highlight class="keyword">struct</highlight><highlight class="normal"><sp/><ref refid="structls__list" kindref="compound">ls_list</ref><sp/>*list,</highlight></codeline>
+<codeline lineno="80"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*pool,</highlight></codeline>
+<codeline lineno="81"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">size_t</highlight><highlight class="normal"><sp/>elmt_size,</highlight></codeline>
+<codeline lineno="82"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>uint32_t<sp/>elmt_cnt,</highlight></codeline>
+<codeline lineno="83"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*default_value);</highlight></codeline>
+<codeline lineno="84"><highlight class="normal"></highlight></codeline>
+<codeline lineno="93" refid="group__CO__LIST_1gab4c66d9f50c82ebfe4f85ae30cb9628e" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="group__CO__LIST_1gab4c66d9f50c82ebfe4f85ae30cb9628e" kindref="member">ls_list_push_back</ref>(</highlight><highlight class="keyword">struct</highlight><highlight class="normal"><sp/><ref refid="structls__list" kindref="compound">ls_list</ref><sp/>*list,</highlight></codeline>
+<codeline lineno="94"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">struct</highlight><highlight class="normal"><sp/><ref refid="structls__list__hdr" kindref="compound">ls_list_hdr</ref><sp/>*list_hdr);</highlight></codeline>
+<codeline lineno="95"><highlight class="normal"></highlight></codeline>
+<codeline lineno="104" refid="group__CO__LIST_1ga16eb025dc33fd325f17752e1bda452f6" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="group__CO__LIST_1ga16eb025dc33fd325f17752e1bda452f6" kindref="member">ls_list_push_front</ref>(</highlight><highlight class="keyword">struct</highlight><highlight class="normal"><sp/><ref refid="structls__list" kindref="compound">ls_list</ref><sp/>*list,</highlight></codeline>
+<codeline lineno="105"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">struct</highlight><highlight class="normal"><sp/><ref refid="structls__list__hdr" kindref="compound">ls_list_hdr</ref><sp/>*list_hdr);</highlight></codeline>
+<codeline lineno="115" refid="group__CO__LIST_1gabe3613e6e69563ef0b74638543e183cd" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="structls__list__hdr" kindref="compound">ls_list_hdr</ref><sp/>*<ref refid="group__CO__LIST_1gabe3613e6e69563ef0b74638543e183cd" kindref="member">ls_list_pop_front</ref>(</highlight><highlight class="keyword">struct</highlight><highlight class="normal"><sp/><ref refid="structls__list" kindref="compound">ls_list</ref><sp/>*list);</highlight></codeline>
+<codeline lineno="116"><highlight class="normal"></highlight></codeline>
+<codeline lineno="125" refid="group__CO__LIST_1ga10c160d4b9c3b8666ef17b10f9b870af" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="group__CO__LIST_1ga10c160d4b9c3b8666ef17b10f9b870af" kindref="member">ls_list_extract</ref>(</highlight><highlight class="keyword">struct</highlight><highlight class="normal"><sp/><ref refid="structls__list" kindref="compound">ls_list</ref><sp/>*list,</highlight></codeline>
+<codeline lineno="126"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">struct</highlight><highlight class="normal"><sp/><ref refid="structls__list__hdr" kindref="compound">ls_list_hdr</ref><sp/>*list_hdr);</highlight></codeline>
+<codeline lineno="127"><highlight class="normal"></highlight></codeline>
+<codeline lineno="138" refid="group__CO__LIST_1ga7481b6974caa1271fb18a80d5efa3313" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="group__CO__LIST_1ga7481b6974caa1271fb18a80d5efa3313" kindref="member">ls_list_find</ref>(</highlight><highlight class="keyword">struct</highlight><highlight class="normal"><sp/><ref refid="structls__list" kindref="compound">ls_list</ref><sp/>*list,</highlight></codeline>
+<codeline lineno="139"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">struct</highlight><highlight class="normal"><sp/><ref refid="structls__list__hdr" kindref="compound">ls_list_hdr</ref><sp/>*list_hdr);</highlight></codeline>
+<codeline lineno="140"><highlight class="normal"></highlight></codeline>
+<codeline lineno="154" refid="group__CO__LIST_1gad232ac73565a0cf1a2e88efa591c4733" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="group__CO__LIST_1gad232ac73565a0cf1a2e88efa591c4733" kindref="member">ls_list_insert</ref>(</highlight><highlight class="keyword">struct</highlight><highlight class="normal"><sp/><ref refid="structls__list" kindref="compound">ls_list</ref><sp/>*<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>list,</highlight></codeline>
+<codeline lineno="155"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">struct</highlight><highlight class="normal"><sp/><ref refid="structls__list__hdr" kindref="compound">ls_list_hdr</ref><sp/>*<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>element,</highlight></codeline>
+<codeline lineno="156"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>(*cmp)(</highlight><highlight class="keyword">struct</highlight><highlight class="normal"><sp/><ref refid="structls__list__hdr" kindref="compound">ls_list_hdr</ref><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>*elementA,</highlight></codeline>
+<codeline lineno="157"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">struct</highlight><highlight class="normal"><sp/><ref refid="structls__list__hdr" kindref="compound">ls_list_hdr</ref><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>*elementB));</highlight></codeline>
+<codeline lineno="158"><highlight class="normal"></highlight></codeline>
+<codeline lineno="173" refid="group__CO__LIST_1ga9cc2befb7e0af2d699b36306a81f1fd1" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="group__CO__LIST_1ga9cc2befb7e0af2d699b36306a81f1fd1" kindref="member">ls_list_insert_after</ref>(</highlight><highlight class="keyword">struct</highlight><highlight class="normal"><sp/><ref refid="structls__list" kindref="compound">ls_list</ref><sp/>*<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>list,</highlight></codeline>
+<codeline lineno="174"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">struct</highlight><highlight class="normal"><sp/><ref refid="structls__list__hdr" kindref="compound">ls_list_hdr</ref><sp/>*<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>prev_element,</highlight></codeline>
+<codeline lineno="175"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">struct</highlight><highlight class="normal"><sp/><ref refid="structls__list__hdr" kindref="compound">ls_list_hdr</ref><sp/>*<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>element);</highlight></codeline>
+<codeline lineno="176"><highlight class="normal"></highlight></codeline>
+<codeline lineno="191" refid="group__CO__LIST_1ga7eb3c8b600226e9a9e3d20fe0cb0fdae" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="group__CO__LIST_1ga7eb3c8b600226e9a9e3d20fe0cb0fdae" kindref="member">ls_list_insert_after_fast</ref>(</highlight><highlight class="keyword">struct</highlight><highlight class="normal"><sp/><ref refid="structls__list" kindref="compound">ls_list</ref><sp/>*<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>list,</highlight></codeline>
+<codeline lineno="192"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">struct</highlight><highlight class="normal"><sp/><ref refid="structls__list__hdr" kindref="compound">ls_list_hdr</ref><sp/>*<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>prev_element,</highlight></codeline>
+<codeline lineno="193"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">struct</highlight><highlight class="normal"><sp/><ref refid="structls__list__hdr" kindref="compound">ls_list_hdr</ref><sp/>*<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>element);</highlight></codeline>
+<codeline lineno="194"><highlight class="normal"></highlight></codeline>
+<codeline lineno="209" refid="group__CO__LIST_1ga3f573d3c10babb3a36022a4737805f50" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="group__CO__LIST_1ga3f573d3c10babb3a36022a4737805f50" kindref="member">ls_list_insert_before</ref>(</highlight><highlight class="keyword">struct</highlight><highlight class="normal"><sp/><ref refid="structls__list" kindref="compound">ls_list</ref><sp/>*<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>list,</highlight></codeline>
+<codeline lineno="210"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">struct</highlight><highlight class="normal"><sp/><ref refid="structls__list__hdr" kindref="compound">ls_list_hdr</ref><sp/>*<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>next_element,</highlight></codeline>
+<codeline lineno="211"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">struct</highlight><highlight class="normal"><sp/><ref refid="structls__list__hdr" kindref="compound">ls_list_hdr</ref><sp/>*<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>element);</highlight></codeline>
+<codeline lineno="212"><highlight class="normal"></highlight></codeline>
+<codeline lineno="223" refid="group__CO__LIST_1gaa61b5e64b8d07b51064f6a675480d3fa" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="group__CO__LIST_1gaa61b5e64b8d07b51064f6a675480d3fa" kindref="member">ls_list_concat</ref>(</highlight><highlight class="keyword">struct</highlight><highlight class="normal"><sp/><ref refid="structls__list" kindref="compound">ls_list</ref><sp/>*list1,<sp/></highlight><highlight class="keyword">struct</highlight><highlight class="normal"><sp/><ref refid="structls__list" kindref="compound">ls_list</ref><sp/>*list2);</highlight></codeline>
+<codeline lineno="224"><highlight class="normal"></highlight></codeline>
+<codeline lineno="239" refid="group__CO__LIST_1ga9368e421e9c70b50d76170619e1b07ad" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="group__CO__LIST_1ga9368e421e9c70b50d76170619e1b07ad" kindref="member">ls_list_remove</ref>(</highlight><highlight class="keyword">struct</highlight><highlight class="normal"><sp/><ref refid="structls__list" kindref="compound">ls_list</ref><sp/>*list,</highlight></codeline>
+<codeline lineno="240"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">struct</highlight><highlight class="normal"><sp/><ref refid="structls__list__hdr" kindref="compound">ls_list_hdr</ref><sp/>*prev_element,</highlight></codeline>
+<codeline lineno="241"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">struct</highlight><highlight class="normal"><sp/><ref refid="structls__list__hdr" kindref="compound">ls_list_hdr</ref><sp/>*element);</highlight></codeline>
+<codeline lineno="251" refid="group__CO__LIST_1ga1173a6db33440a305816bc8dd2957eee" refkind="member"><highlight class="normal">__INLINE<sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="group__CO__LIST_1ga1173a6db33440a305816bc8dd2957eee" kindref="member">ls_list_is_empty</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">struct</highlight><highlight class="normal"><sp/><ref refid="structls__list" kindref="compound">ls_list</ref><sp/>*list)</highlight></codeline>
+<codeline lineno="252"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="253"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>(list-&gt;<ref refid="structls__list_1a1cf8a50860b94bb852c0076b2cae48d7" kindref="member">first</ref><sp/>==<sp/><ref refid="ic__message_8c_1a070d2ce7b6bb7e5c05602aa8c308d0c4" kindref="member">NULL</ref>);</highlight></codeline>
+<codeline lineno="254"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="255"><highlight class="normal"></highlight></codeline>
+<codeline lineno="265" refid="group__CO__LIST_1ga575b46037ca878e58b8feb83a2143193" refkind="member"><highlight class="normal">uint32_t<sp/><ref refid="group__CO__LIST_1ga575b46037ca878e58b8feb83a2143193" kindref="member">ls_list_cnt</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">struct</highlight><highlight class="normal"><sp/><ref refid="structls__list" kindref="compound">ls_list</ref><sp/>*list);</highlight></codeline>
+<codeline lineno="266"><highlight class="normal"></highlight></codeline>
+<codeline lineno="276" refid="group__CO__LIST_1ga11a0b2a648326ff4ef84a52125a1e886" refkind="member"><highlight class="normal">__INLINE<sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="structls__list__hdr" kindref="compound">ls_list_hdr</ref><sp/>*<ref refid="group__CO__LIST_1ga11a0b2a648326ff4ef84a52125a1e886" kindref="member">ls_list_pick</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">struct</highlight><highlight class="normal"><sp/><ref refid="structls__list" kindref="compound">ls_list</ref><sp/>*<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>list)</highlight></codeline>
+<codeline lineno="277"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="278"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>list-&gt;<ref refid="structls__list_1a1cf8a50860b94bb852c0076b2cae48d7" kindref="member">first</ref>;</highlight></codeline>
+<codeline lineno="279"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="280"><highlight class="normal"></highlight></codeline>
+<codeline lineno="290" refid="group__CO__LIST_1gae4cfcce868e1a91a45939c4d406f45e5" refkind="member"><highlight class="normal">__INLINE<sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="structls__list__hdr" kindref="compound">ls_list_hdr</ref><sp/>*<ref refid="group__CO__LIST_1gae4cfcce868e1a91a45939c4d406f45e5" kindref="member">ls_list_pick_last</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">struct</highlight><highlight class="normal"><sp/><ref refid="structls__list" kindref="compound">ls_list</ref><sp/>*<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>list)</highlight></codeline>
+<codeline lineno="291"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="292"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>list-&gt;<ref refid="structls__list_1a454d1ac36fea77dc7429534e9e0cca67" kindref="member">last</ref>;</highlight></codeline>
+<codeline lineno="293"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="294"><highlight class="normal"></highlight></codeline>
+<codeline lineno="304" refid="group__CO__LIST_1ga20d83572d0689d8ab23c75cb4786b319" refkind="member"><highlight class="normal">__INLINE<sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="structls__list__hdr" kindref="compound">ls_list_hdr</ref><sp/>*<ref refid="group__CO__LIST_1ga20d83572d0689d8ab23c75cb4786b319" kindref="member">ls_list_next</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">struct</highlight><highlight class="normal"><sp/><ref refid="structls__list__hdr" kindref="compound">ls_list_hdr</ref><sp/>*<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>list_hdr)</highlight></codeline>
+<codeline lineno="305"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="306"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>list_hdr-&gt;<ref refid="structls__list__hdr_1ae0c3ae003900bf49c94032f5d79609de" kindref="member">next</ref>;</highlight></codeline>
+<codeline lineno="307"><highlight class="normal">}</highlight></codeline>
+<codeline lineno="308"><highlight class="normal"></highlight></codeline>
+<codeline lineno="309"><highlight class="normal"></highlight></codeline>
+<codeline lineno="311"><highlight class="normal"></highlight></codeline>
+<codeline lineno="312"><highlight class="normal"></highlight><highlight class="preprocessor">#endif<sp/></highlight><highlight class="comment">//<sp/>_CO_LIST_H_</highlight><highlight class="normal"></highlight></codeline>
+    </programlisting>
+    <location file="arcs-base/hal/chip/arcs/include/utils/co_list.h"/>
+  </compounddef>
+</doxygen>

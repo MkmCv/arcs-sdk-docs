@@ -1,0 +1,10 @@
+var structRGB__INTERFACE__REG__RGB__INTR__STATUS__BITS =
+[
+    [ "EOF_FLAG_ISR", "structRGB__INTERFACE__REG__RGB__INTR__STATUS__BITS.html#a29e17bafe2732453f43d6e4132b9f53e", null ],
+    [ "FIFO_RD_EMPTY_ISR", "structRGB__INTERFACE__REG__RGB__INTR__STATUS__BITS.html#ae10b903f7ac17af595a1c41c8fefb4ba", null ],
+    [ "FIFO_RD_FULL_ISR", "structRGB__INTERFACE__REG__RGB__INTR__STATUS__BITS.html#aad69e3f48bf40c27d0dfa0d298f860ba", null ],
+    [ "FIFO_WR_EMPTY_ISR", "structRGB__INTERFACE__REG__RGB__INTR__STATUS__BITS.html#a267489f6a4fa59a864c9215712c682dd", null ],
+    [ "FIFO_WR_FULL_ISR", "structRGB__INTERFACE__REG__RGB__INTR__STATUS__BITS.html#a647c85e98509a8be211b5c5e009d50f8", null ],
+    [ "RESV_6_31", "structRGB__INTERFACE__REG__RGB__INTR__STATUS__BITS.html#ad08fbdb22e588782a3a5198fb9172c4d", null ],
+    [ "SOF_FLAG_ISR", "structRGB__INTERFACE__REG__RGB__INTR__STATUS__BITS.html#a50c833d878b7d92b0d026f9834ad4f5b", null ]
+];

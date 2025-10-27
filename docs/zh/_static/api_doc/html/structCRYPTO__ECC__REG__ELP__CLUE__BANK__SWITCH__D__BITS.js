@@ -1,0 +1,5 @@
+var structCRYPTO__ECC__REG__ELP__CLUE__BANK__SWITCH__D__BITS =
+[
+    [ "BANK_SW_D", "structCRYPTO__ECC__REG__ELP__CLUE__BANK__SWITCH__D__BITS.html#aedd863fc433c92147768c8915c1892e6", null ],
+    [ "RESV_2_31", "structCRYPTO__ECC__REG__ELP__CLUE__BANK__SWITCH__D__BITS.html#a3e1ae1911402a6d6017712ea723dc624", null ]
+];

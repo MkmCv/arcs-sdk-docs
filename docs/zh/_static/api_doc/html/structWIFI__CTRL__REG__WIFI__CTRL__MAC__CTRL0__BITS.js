@@ -1,0 +1,7 @@
+var structWIFI__CTRL__REG__WIFI__CTRL__MAC__CTRL0__BITS =
+[
+    [ "BEAMFORM_FILTER_DISABLE", "structWIFI__CTRL__REG__WIFI__CTRL__MAC__CTRL0__BITS.html#abf7f5b5547790f4bfd39f65d6a2dccad", null ],
+    [ "RESV_2_15", "structWIFI__CTRL__REG__WIFI__CTRL__MAC__CTRL0__BITS.html#aca96fcbef31849f5388d505232cfc79a", null ],
+    [ "WIFI_ACTIVE_DLY_VALUE", "structWIFI__CTRL__REG__WIFI__CTRL__MAC__CTRL0__BITS.html#a9a2d0b083e922042dd33b26309f52f69", null ],
+    [ "WIFI_INACTIVE_CCA_EN", "structWIFI__CTRL__REG__WIFI__CTRL__MAC__CTRL0__BITS.html#a5c1ea185e233dd277de9cd56b1a5fb10", null ]
+];

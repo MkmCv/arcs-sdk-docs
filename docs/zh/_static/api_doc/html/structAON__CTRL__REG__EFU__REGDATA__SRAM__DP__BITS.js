@@ -1,0 +1,5 @@
+var structAON__CTRL__REG__EFU__REGDATA__SRAM__DP__BITS =
+[
+    [ "EFU_REGDATA_SRAM_DP_CONFIG", "structAON__CTRL__REG__EFU__REGDATA__SRAM__DP__BITS.html#af52a292774312ea615a27b4c473462d8", null ],
+    [ "RESV_16_31", "structAON__CTRL__REG__EFU__REGDATA__SRAM__DP__BITS.html#a12545c2ff3a78c21bb8ac6ac7046393a", null ]
+];

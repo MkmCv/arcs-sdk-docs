@@ -1,0 +1,193 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="structrndis__msg__packet__t" kind="struct" language="C++" prot="public">
+    <compoundname>rndis_msg_packet_t</compoundname>
+    <includes refid="cdc__rndis_8h" local="no">cdc_rndis.h</includes>
+    <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structrndis__msg__packet__t_1a4d0cdcd2b974b84ef8f55eecdb28126f" prot="public" static="no" mutable="no">
+        <type>uint32_t</type>
+        <definition>uint32_t rndis_msg_packet_t::type</definition>
+        <argsstring></argsstring>
+        <name>type</name>
+        <qualifiedname>rndis_msg_packet_t::type</qualifiedname>
+        <briefdescription>
+<para>Message Type, must be <ref refid="group__CDC__RNDIS__Common_1ggaa16227b27f1dd78363fe6d7b7a4d521aa1c214c3138308ceecd73caa80034ea90" kindref="member">RNDIS_MSG_PACKET</ref>. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/class/cdc/cdc_rndis.h" line="198" column="12" bodyfile="arcs-base/hal/chip/arcs/driver/usb_subsys/class/cdc/cdc_rndis.h" bodystart="198" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structrndis__msg__packet__t_1ac0f2f5c4affc6ab052689df44e438c98" prot="public" static="no" mutable="no">
+        <type>uint32_t</type>
+        <definition>uint32_t rndis_msg_packet_t::length</definition>
+        <argsstring></argsstring>
+        <name>length</name>
+        <qualifiedname>rndis_msg_packet_t::length</qualifiedname>
+        <briefdescription>
+<para>Message length in bytes, The total length of this RNDIS message including the header, payload, and padding. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/class/cdc/cdc_rndis.h" line="199" column="12" bodyfile="arcs-base/hal/chip/arcs/driver/usb_subsys/class/cdc/cdc_rndis.h" bodystart="199" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structrndis__msg__packet__t_1ab15badcb13b9f0fe138983417f142192" prot="public" static="no" mutable="no">
+        <type>uint32_t</type>
+        <definition>uint32_t rndis_msg_packet_t::data_offset</definition>
+        <argsstring></argsstring>
+        <name>data_offset</name>
+        <qualifiedname>rndis_msg_packet_t::data_offset</qualifiedname>
+        <briefdescription>
+<para>Specifies the offset, in bytes, from the start of this <emphasis>data_offset</emphasis> field of this message to the start of the data. This MUST be an integer multiple of 4. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/class/cdc/cdc_rndis.h" line="200" column="12" bodyfile="arcs-base/hal/chip/arcs/driver/usb_subsys/class/cdc/cdc_rndis.h" bodystart="200" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structrndis__msg__packet__t_1aaa15961dd9bb1329b73ab51b63c3ce45" prot="public" static="no" mutable="no">
+        <type>uint32_t</type>
+        <definition>uint32_t rndis_msg_packet_t::data_length</definition>
+        <argsstring></argsstring>
+        <name>data_length</name>
+        <qualifiedname>rndis_msg_packet_t::data_length</qualifiedname>
+        <briefdescription>
+<para>Specifies the number of bytes in the payload of this message. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/class/cdc/cdc_rndis.h" line="201" column="12" bodyfile="arcs-base/hal/chip/arcs/driver/usb_subsys/class/cdc/cdc_rndis.h" bodystart="201" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structrndis__msg__packet__t_1afdd7639b9abadaf0530024d50c5c6af9" prot="public" static="no" mutable="no">
+        <type>uint32_t</type>
+        <definition>uint32_t rndis_msg_packet_t::out_of_band_data_offet</definition>
+        <argsstring></argsstring>
+        <name>out_of_band_data_offet</name>
+        <qualifiedname>rndis_msg_packet_t::out_of_band_data_offet</qualifiedname>
+        <briefdescription>
+<para>Specifies the offset, in bytes, of the first out-of-band data record from the start of the DataOffset field in this message. MUST be an integer multiple of 4 when out-of-band data is present or set to 0 otherwise. When there are multiple out-ofband data records, each subsequent record MUST immediately follow the previous out-of-band data record. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/class/cdc/cdc_rndis.h" line="202" column="12" bodyfile="arcs-base/hal/chip/arcs/driver/usb_subsys/class/cdc/cdc_rndis.h" bodystart="202" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structrndis__msg__packet__t_1a4d11f01799e88aa5ef8b9e880dc3cc0a" prot="public" static="no" mutable="no">
+        <type>uint32_t</type>
+        <definition>uint32_t rndis_msg_packet_t::out_of_band_data_length</definition>
+        <argsstring></argsstring>
+        <name>out_of_band_data_length</name>
+        <qualifiedname>rndis_msg_packet_t::out_of_band_data_length</qualifiedname>
+        <briefdescription>
+<para>Specifies, in bytes, the total length of the out-of-band data. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/class/cdc/cdc_rndis.h" line="203" column="12" bodyfile="arcs-base/hal/chip/arcs/driver/usb_subsys/class/cdc/cdc_rndis.h" bodystart="203" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structrndis__msg__packet__t_1a8eb262141fdb7ee7f75a4596de2f148f" prot="public" static="no" mutable="no">
+        <type>uint32_t</type>
+        <definition>uint32_t rndis_msg_packet_t::num_out_of_band_data_elements</definition>
+        <argsstring></argsstring>
+        <name>num_out_of_band_data_elements</name>
+        <qualifiedname>rndis_msg_packet_t::num_out_of_band_data_elements</qualifiedname>
+        <briefdescription>
+<para>Specifies the number of out-of-band records in this message. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/class/cdc/cdc_rndis.h" line="204" column="12" bodyfile="arcs-base/hal/chip/arcs/driver/usb_subsys/class/cdc/cdc_rndis.h" bodystart="204" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structrndis__msg__packet__t_1a8543874aac115a797428449f69490fdc" prot="public" static="no" mutable="no">
+        <type>uint32_t</type>
+        <definition>uint32_t rndis_msg_packet_t::per_packet_info_offset</definition>
+        <argsstring></argsstring>
+        <name>per_packet_info_offset</name>
+        <qualifiedname>rndis_msg_packet_t::per_packet_info_offset</qualifiedname>
+        <briefdescription>
+<para>Specifies the offset, in bytes, of the start of per-packet-info data record from the start of the <emphasis>data_offset</emphasis> field in this message. MUST be an integer multiple of 4 when per-packet-info data record is present or MUST be set to 0 otherwise. When there are multiple per-packet-info data records, each subsequent record MUST immediately follow the previous record. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/class/cdc/cdc_rndis.h" line="205" column="12" bodyfile="arcs-base/hal/chip/arcs/driver/usb_subsys/class/cdc/cdc_rndis.h" bodystart="205" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structrndis__msg__packet__t_1a4c05a27f926d491679ec8df91181e89a" prot="public" static="no" mutable="no">
+        <type>uint32_t</type>
+        <definition>uint32_t rndis_msg_packet_t::per_packet_info_length</definition>
+        <argsstring></argsstring>
+        <name>per_packet_info_length</name>
+        <qualifiedname>rndis_msg_packet_t::per_packet_info_length</qualifiedname>
+        <briefdescription>
+<para>Specifies, in bytes, the total length of per-packetinformation contained in this message. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/class/cdc/cdc_rndis.h" line="206" column="12" bodyfile="arcs-base/hal/chip/arcs/driver/usb_subsys/class/cdc/cdc_rndis.h" bodystart="206" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structrndis__msg__packet__t_1aa8384346b3318eec73b6940edae9671d" prot="public" static="no" mutable="no">
+        <type>uint32_t</type>
+        <definition>uint32_t rndis_msg_packet_t::reserved[2]</definition>
+        <argsstring>[2]</argsstring>
+        <name>reserved</name>
+        <qualifiedname>rndis_msg_packet_t::reserved</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/class/cdc/cdc_rndis.h" line="207" column="12" bodyfile="arcs-base/hal/chip/arcs/driver/usb_subsys/class/cdc/cdc_rndis.h" bodystart="207" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structrndis__msg__packet__t_1a2c994e823f97fa7af689cff84d379946" prot="public" static="no" mutable="no">
+        <type>uint32_t</type>
+        <definition>uint32_t rndis_msg_packet_t::payload[0]</definition>
+        <argsstring>[0]</argsstring>
+        <name>payload</name>
+        <qualifiedname>rndis_msg_packet_t::payload</qualifiedname>
+        <briefdescription>
+<para>Network data contained in this message. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/class/cdc/cdc_rndis.h" line="208" column="12" bodyfile="arcs-base/hal/chip/arcs/driver/usb_subsys/class/cdc/cdc_rndis.h" bodystart="208" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>Packet Data Message. </para>
+    </briefdescription>
+    <detaileddescription>
+<para>This message MUST be used by the host and the device to send network data to one another. </para>
+    </detaileddescription>
+    <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/class/cdc/cdc_rndis.h" line="197" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/usb_subsys/class/cdc/cdc_rndis.h" bodystart="197" bodyend="221"/>
+    <listofallmembers>
+      <member refid="structrndis__msg__packet__t_1aaa15961dd9bb1329b73ab51b63c3ce45" prot="public" virt="non-virtual"><scope>rndis_msg_packet_t</scope><name>data_length</name></member>
+      <member refid="structrndis__msg__packet__t_1ab15badcb13b9f0fe138983417f142192" prot="public" virt="non-virtual"><scope>rndis_msg_packet_t</scope><name>data_offset</name></member>
+      <member refid="structrndis__msg__packet__t_1ac0f2f5c4affc6ab052689df44e438c98" prot="public" virt="non-virtual"><scope>rndis_msg_packet_t</scope><name>length</name></member>
+      <member refid="structrndis__msg__packet__t_1a8eb262141fdb7ee7f75a4596de2f148f" prot="public" virt="non-virtual"><scope>rndis_msg_packet_t</scope><name>num_out_of_band_data_elements</name></member>
+      <member refid="structrndis__msg__packet__t_1a4d11f01799e88aa5ef8b9e880dc3cc0a" prot="public" virt="non-virtual"><scope>rndis_msg_packet_t</scope><name>out_of_band_data_length</name></member>
+      <member refid="structrndis__msg__packet__t_1afdd7639b9abadaf0530024d50c5c6af9" prot="public" virt="non-virtual"><scope>rndis_msg_packet_t</scope><name>out_of_band_data_offet</name></member>
+      <member refid="structrndis__msg__packet__t_1a2c994e823f97fa7af689cff84d379946" prot="public" virt="non-virtual"><scope>rndis_msg_packet_t</scope><name>payload</name></member>
+      <member refid="structrndis__msg__packet__t_1a4c05a27f926d491679ec8df91181e89a" prot="public" virt="non-virtual"><scope>rndis_msg_packet_t</scope><name>per_packet_info_length</name></member>
+      <member refid="structrndis__msg__packet__t_1a8543874aac115a797428449f69490fdc" prot="public" virt="non-virtual"><scope>rndis_msg_packet_t</scope><name>per_packet_info_offset</name></member>
+      <member refid="structrndis__msg__packet__t_1aa8384346b3318eec73b6940edae9671d" prot="public" virt="non-virtual"><scope>rndis_msg_packet_t</scope><name>reserved</name></member>
+      <member refid="structrndis__msg__packet__t_1a4d0cdcd2b974b84ef8f55eecdb28126f" prot="public" virt="non-virtual"><scope>rndis_msg_packet_t</scope><name>type</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

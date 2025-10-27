@@ -1,0 +1,5 @@
+var structWIFI__CTRL__REG__WIFI__CTRL__DEBUG__BUS1__BITS =
+[
+    [ "RESV_16_31", "structWIFI__CTRL__REG__WIFI__CTRL__DEBUG__BUS1__BITS.html#a0c2e8f1400d51bb219c7c7eaa6883700", null ],
+    [ "WIFI_DEBUG_BUS_1", "structWIFI__CTRL__REG__WIFI__CTRL__DEBUG__BUS1__BITS.html#a9107a323e49fc0c6a0c895b4fc160621", null ]
+];

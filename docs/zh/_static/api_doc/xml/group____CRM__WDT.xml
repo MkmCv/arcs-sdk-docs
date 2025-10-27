@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="group____CRM__WDT" kind="group">
+    <compoundname>_CRM_WDT</compoundname>
+    <title>WDT_CLK_FUNC</title>
+    <sectiondef kind="func">
+      <memberdef kind="function" id="group____CRM__WDT_1gac8ded4ae919217c40a4adb89b42f58b2" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>uint32_t</type>
+        <definition>uint32_t CRM_GetWdtFreq</definition>
+        <argsstring>()</argsstring>
+        <name>CRM_GetWdtFreq</name>
+        <briefdescription>
+<para>Retrieves the current operating frequency of WDT. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>This function returns the frequency (in Hz) at which the WDT is currently operating. The frequency is calculated based on the current configuration of the system&apos;s clock sources and the WDT clock divider settings.</para>
+<para><simplesect kind="return"><para>uint32_t The operating frequency of WDT in Hertz. If the frequency cannot be determined, or if WDT is not properly configured, the function may return 0.</para>
+</simplesect>
+<simplesect kind="note"><para>The returned frequency value is dependent on the current state of the system&apos;s clock configuration and the WDT divider settings. Changes in these parameters can affect the WDT frequency.</para>
+</simplesect>
+<simplesect kind="warning"><para>Ensure that WDT and its clock sources are properly configured before calling this function. Calling this function without proper initialization may lead to undefined behavior or incorrect frequency values.</para>
+</simplesect>
+Retrieves the current operating frequency of WDT.</para>
+<para>This function returns the frequency (in Hz) at which Wdt is currently operating. The frequency is determined by the current configuration of the system&apos;s clock sources and the Wdt clock divider settings. This value is important for setting up Wdt communication parameters.</para>
+<para><simplesect kind="return"><para>uint32_t The operating frequency of Wdt in Hertz. If the frequency cannot be determined or if Wdt is not properly configured, the function may return 0.</para>
+</simplesect>
+<simplesect kind="note"><para>The returned frequency value is dependent on the current state of the system&apos;s clock configuration. Changes to the clock setup may affect the Wdt frequency.</para>
+</simplesect>
+<simplesect kind="warning"><para>This function can call anywhere which get the Wdt clock frequency. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/ClockManager.h" line="4181" column="10" bodyfile="arcs-base/hal/chip/arcs/driver/cmu/ClockManager.c" bodystart="2202" bodyend="2208" declfile="arcs-base/hal/chip/arcs/include/ClockManager.h" declline="4181" declcolumn="10"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>WDT clock control function which can enable, disable or get status from corresponding device, set ip clock source, set ip clock divider, or get ip clock configuration, help you calculate the ip divider parameter when having ip reference clock and desire clock. </para>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+  </compounddef>
+</doxygen>

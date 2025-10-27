@@ -1,0 +1,6 @@
+var structWIFI__MDMCFG__REG__HDMCONFIG2__BITS =
+[
+    [ "QAM1024", "structWIFI__MDMCFG__REG__HDMCONFIG2__BITS.html#a3a660d56932f725e025b5aa9085b8226", null ],
+    [ "QAM256", "structWIFI__MDMCFG__REG__HDMCONFIG2__BITS.html#a3b07640b5c6cf5f8d135fab53b531225", null ],
+    [ "RESV_2_31", "structWIFI__MDMCFG__REG__HDMCONFIG2__BITS.html#ac69ad825af5bc6c13746483246ea37dc", null ]
+];

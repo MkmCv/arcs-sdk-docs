@@ -1,0 +1,5 @@
+var unionWIFI__MAC__REG__SRGPARTIALBSSIDBITMAPLOWREG =
+[
+    [ "all", "unionWIFI__MAC__REG__SRGPARTIALBSSIDBITMAPLOWREG.html#abba0c358ab406d3457c1bed986b9d51a", null ],
+    [ "bit", "unionWIFI__MAC__REG__SRGPARTIALBSSIDBITMAPLOWREG.html#ab5a16dbf1788efeb6243ca9de48ec383", null ]
+];

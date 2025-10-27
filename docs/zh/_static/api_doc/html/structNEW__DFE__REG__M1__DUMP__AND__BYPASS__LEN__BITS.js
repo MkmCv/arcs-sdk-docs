@@ -1,0 +1,6 @@
+var structNEW__DFE__REG__M1__DUMP__AND__BYPASS__LEN__BITS =
+[
+    [ "REG_DFE_M1_BYPASS_LEN", "structNEW__DFE__REG__M1__DUMP__AND__BYPASS__LEN__BITS.html#a1a563cb08a1a5998f8918ab886d138d5", null ],
+    [ "REG_DFE_M1_DUMP_TAIL_LEN_POWER", "structNEW__DFE__REG__M1__DUMP__AND__BYPASS__LEN__BITS.html#a428cf1db96d60094195ec48504e1d657", null ],
+    [ "RESV_21_31", "structNEW__DFE__REG__M1__DUMP__AND__BYPASS__LEN__BITS.html#ae0af200838802f44a43da20eac607015", null ]
+];

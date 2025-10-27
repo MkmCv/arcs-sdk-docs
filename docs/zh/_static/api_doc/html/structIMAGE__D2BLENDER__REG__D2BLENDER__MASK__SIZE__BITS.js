@@ -1,0 +1,5 @@
+var structIMAGE__D2BLENDER__REG__D2BLENDER__MASK__SIZE__BITS =
+[
+    [ "D2BLENDER_MASK_SIZE", "structIMAGE__D2BLENDER__REG__D2BLENDER__MASK__SIZE__BITS.html#af83225bf7e8ed8a8f3c11d46bbfceabf", null ],
+    [ "RESV_20_31", "structIMAGE__D2BLENDER__REG__D2BLENDER__MASK__SIZE__BITS.html#aeacd71b09bf17696eb10ec6b71531d8f", null ]
+];

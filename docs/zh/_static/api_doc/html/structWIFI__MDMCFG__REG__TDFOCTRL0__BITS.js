@@ -1,0 +1,7 @@
+var structWIFI__MDMCFG__REG__TDFOCTRL0__BITS =
+[
+    [ "AUTOCORRCOMPARERATIOHIGH", "structWIFI__MDMCFG__REG__TDFOCTRL0__BITS.html#aa5dc94ff9fa5c9c9cffef9c0f4bc179c", null ],
+    [ "AUTOCORRCOMPARERATIOLOW", "structWIFI__MDMCFG__REG__TDFOCTRL0__BITS.html#adb5ca46fe632be7c367fac76fa5bd6d3", null ],
+    [ "RESV_10_11", "structWIFI__MDMCFG__REG__TDFOCTRL0__BITS.html#a703c3ec08c833f3de1cc7b7f0af59504", null ],
+    [ "RESV_22_31", "structWIFI__MDMCFG__REG__TDFOCTRL0__BITS.html#a675c849deb497999f36d236fd102eec6", null ]
+];

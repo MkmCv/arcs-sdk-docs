@@ -1,0 +1,11 @@
+var structAON__CTRL__REG__GPIO__WAKEUP__CTRL__BITS =
+[
+    [ "ENA_GPIO_WAKEUP_CTRL", "structAON__CTRL__REG__GPIO__WAKEUP__CTRL__BITS.html#ae5a94ceb81e8bc92a50f67ae610e602b", null ],
+    [ "ENA_PRESS_IRQ_IN_PR_MODE", "structAON__CTRL__REG__GPIO__WAKEUP__CTRL__BITS.html#a723afe42b9a9167d8fc9529ddc69db6c", null ],
+    [ "GPIO_DB_CNT", "structAON__CTRL__REG__GPIO__WAKEUP__CTRL__BITS.html#a0dd5b76d7ee00415158b315aa74ad191", null ],
+    [ "GPIO_WAKEUP_DB_STATUS", "structAON__CTRL__REG__GPIO__WAKEUP__CTRL__BITS.html#a511ddf58822863908868aab80a6377f1", null ],
+    [ "MSK_RELEASE_WAKEUP_IN_PR_MODE", "structAON__CTRL__REG__GPIO__WAKEUP__CTRL__BITS.html#ab6c6f12f10eb1289eddfc52b5f6e9ace", null ],
+    [ "PRESSN_RELEASE_MODE", "structAON__CTRL__REG__GPIO__WAKEUP__CTRL__BITS.html#ab31a80594d6945f81bf56d2aba09921b", null ],
+    [ "RESV_16_23", "structAON__CTRL__REG__GPIO__WAKEUP__CTRL__BITS.html#a33f5614351ea02bcdcc4a9207bb05f32", null ],
+    [ "RESV_28_31", "structAON__CTRL__REG__GPIO__WAKEUP__CTRL__BITS.html#ae8f12f8082f9118755a2cd67a9c1af6d", null ]
+];

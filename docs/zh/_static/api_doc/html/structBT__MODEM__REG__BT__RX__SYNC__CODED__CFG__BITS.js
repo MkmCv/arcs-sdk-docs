@@ -1,0 +1,9 @@
+var structBT__MODEM__REG__BT__RX__SYNC__CODED__CFG__BITS =
+[
+    [ "RESV_28_31", "structBT__MODEM__REG__BT__RX__SYNC__CODED__CFG__BITS.html#aef03f5db05a70e2df5ab56f3003dc89c", null ],
+    [ "RX_COEF_CR_HIGH_FO", "structBT__MODEM__REG__BT__RX__SYNC__CODED__CFG__BITS.html#a5cd19b721ea6331af46665339ed740d6", null ],
+    [ "RX_COEF_CR_LOW_FO", "structBT__MODEM__REG__BT__RX__SYNC__CODED__CFG__BITS.html#a25f11962d58f045302d9a53dabc37600", null ],
+    [ "RX_CORR_SUM_ALPHA", "structBT__MODEM__REG__BT__RX__SYNC__CODED__CFG__BITS.html#ab1a17242552e2d0a53d8fe9a2114673f", null ],
+    [ "RX_LOCAL_START_POS", "structBT__MODEM__REG__BT__RX__SYNC__CODED__CFG__BITS.html#a752a1655c356562407398766d8e4f18c", null ],
+    [ "RX_SYNC_SAMP_OFFSET", "structBT__MODEM__REG__BT__RX__SYNC__CODED__CFG__BITS.html#a340dcf5c6d910e0380eeb3184060dd99", null ]
+];

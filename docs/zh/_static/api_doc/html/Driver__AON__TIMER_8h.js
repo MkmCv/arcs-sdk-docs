@@ -1,0 +1,27 @@
+var Driver__AON__TIMER_8h =
+[
+    [ "HAL_AON_TIMER_CLK_SEL_Msk", "Driver__AON__TIMER_8h.html#a00b0ac1af99747d7b6f41fd0d745d70d", null ],
+    [ "HAL_AON_TIMER_CLK_SEL_Pos", "Driver__AON__TIMER_8h.html#a3833eea9002bc60f1fd88dafffffc634", null ],
+    [ "HAL_AON_TIMER_CLK_SEL_Rc32k", "Driver__AON__TIMER_8h.html#a5c7e0ebef6e89361dda2b79179ab508a", null ],
+    [ "HAL_AON_TIMER_CLK_SEL_Xo32k", "Driver__AON__TIMER_8h.html#abacd1b63ab714987184e5dd857b05675", null ],
+    [ "HAL_AON_TIMER_EVENT_COMPLETE", "Driver__AON__TIMER_8h.html#a8c93ef9b91f5410a60ac1d0938583304", null ],
+    [ "HAL_AON_TIMER_INTERRUPT_Disabled", "Driver__AON__TIMER_8h.html#a9b13b9af49436592c6562b04f25e2f1b", null ],
+    [ "HAL_AON_TIMER_INTERRUPT_Enabled", "Driver__AON__TIMER_8h.html#a22fc6eb2100f14d31d2acdb318605883", null ],
+    [ "HAL_AON_TIMER_INTERRUPT_Msk", "Driver__AON__TIMER_8h.html#ac61171a922d6c4ccc7a48b8c822c2dd1", null ],
+    [ "HAL_AON_TIMER_INTERRUPT_Pos", "Driver__AON__TIMER_8h.html#af99f3bb0d3ac67e51be89b61a09e4fcf", null ],
+    [ "HAL_AON_TIMER_MODE_Msk", "Driver__AON__TIMER_8h.html#a64bfb3d33ea26ce0adce47e321445c83", null ],
+    [ "HAL_AON_TIMER_MODE_Normal", "Driver__AON__TIMER_8h.html#ac2c97884a9f0f085e9a8c5646049d2d5", null ],
+    [ "HAL_AON_TIMER_MODE_Pos", "Driver__AON__TIMER_8h.html#af3f3c1f491da9bd54dce8ec428c6f8c3", null ],
+    [ "HAL_AON_TIMER_MODE_Repeat", "Driver__AON__TIMER_8h.html#acb82fe23cf3c58e282b80a35c8ef6936", null ],
+    [ "HAL_AON_TIMER_MODE_Wrapping", "Driver__AON__TIMER_8h.html#acf558d8b36c8faa37259e64937838078", null ],
+    [ "HAL_AON_TIMER_SignalEvent_t", "Driver__AON__TIMER_8h.html#a0c0415d4e0e9a9d2c0ced7927d0a39ff", null ],
+    [ "AON_TIMER", "Driver__AON__TIMER_8h.html#a5ea8bb5d7021f8e0c20e817b62f62764", null ],
+    [ "AON_TIMER_Control", "Driver__AON__TIMER_8h.html#a610410637c590f9c02689813aad90f4f", null ],
+    [ "AON_TIMER_Initialize", "Driver__AON__TIMER_8h.html#ae055b2c280496147d98cf5037e96418b", null ],
+    [ "AON_TIMER_PowerControl", "Driver__AON__TIMER_8h.html#a88ad8ecbf81bc7bae93702039b05bd14", null ],
+    [ "AON_TIMER_ReadTimerCount", "Driver__AON__TIMER_8h.html#a50115b3ea32ef16bfb65ce90f8d16d5f", null ],
+    [ "AON_TIMER_SetTimerPeriodByCount", "Driver__AON__TIMER_8h.html#a84d4ae34cc6c8d8045e29fa77621157f", null ],
+    [ "AON_TIMER_StartTimer", "Driver__AON__TIMER_8h.html#a6d90799a0ce413ce7c5b70390c1e074f", null ],
+    [ "AON_TIMER_StopTimer", "Driver__AON__TIMER_8h.html#a502ea8fce0040658c110b45b5cd5d8d9", null ],
+    [ "AON_TIMER_Uninitialize", "Driver__AON__TIMER_8h.html#a1115d5eda8ca09703f86aa0631297583", null ]
+];

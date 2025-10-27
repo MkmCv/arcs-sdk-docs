@@ -1,0 +1,19 @@
+var structWIFI__MDMDSSS__REG__MDMBCNTL__BITS =
+[
+    [ "COMPDISB", "structWIFI__MDMDSSS__REG__MDMBCNTL__BITS.html#a3c4b49dc748b87a950bf2ac68472fbec", null ],
+    [ "DCOFFDISB", "structWIFI__MDMDSSS__REG__MDMBCNTL__BITS.html#ae8c731eff7809020e1d8b91f1784e044", null ],
+    [ "EQDISB", "structWIFI__MDMDSSS__REG__MDMBCNTL__BITS.html#ae3592613a0704352472b26be2ba10051", null ],
+    [ "IQMMDISB", "structWIFI__MDMDSSS__REG__MDMBCNTL__BITS.html#aa3f9d2a19679ea04fe25e5049b888ed0", null ],
+    [ "PRECOMPDISB", "structWIFI__MDMDSSS__REG__MDMBCNTL__BITS.html#ad8f225156ce54eed4e4fb118c1afe31b", null ],
+    [ "PREPRE", "structWIFI__MDMDSSS__REG__MDMBCNTL__BITS.html#a0d8727d860d793d2be4d7952a1ea49c8", null ],
+    [ "RESV_11_11", "structWIFI__MDMDSSS__REG__MDMBCNTL__BITS.html#ac881f337cbd89595b55013a3f3368c7b", null ],
+    [ "RESV_15_19", "structWIFI__MDMDSSS__REG__MDMBCNTL__BITS.html#aeff99fb9edec2c5930e567182e40f690", null ],
+    [ "RESV_22_22", "structWIFI__MDMDSSS__REG__MDMBCNTL__BITS.html#ae0966a82347641974c226910c7ab4060", null ],
+    [ "RESV_27_27", "structWIFI__MDMDSSS__REG__MDMBCNTL__BITS.html#a34bdf66ed9fc843fc8b7221b03332eb3", null ],
+    [ "RESV_29_31", "structWIFI__MDMDSSS__REG__MDMBCNTL__BITS.html#aca1133a84bd5a048764f715b4132ae72", null ],
+    [ "RESV_6_7", "structWIFI__MDMDSSS__REG__MDMBCNTL__BITS.html#ae8386f1a31bc0f158114ca3f3019910c", null ],
+    [ "SCRAMBDISB", "structWIFI__MDMDSSS__REG__MDMBCNTL__BITS.html#a4d3b7a1d0d0a9da59a5d8e7055ded153", null ],
+    [ "SFDERR", "structWIFI__MDMDSSS__REG__MDMBCNTL__BITS.html#a5202c47391882f25807a152f1df56b73", null ],
+    [ "SFDLEN", "structWIFI__MDMDSSS__REG__MDMBCNTL__BITS.html#a7d881dec050b640f77c0e36a2fb0622c", null ],
+    [ "SPREADDISB", "structWIFI__MDMDSSS__REG__MDMBCNTL__BITS.html#acd4720a8a0388f806d5adc9a71ed9f76", null ]
+];

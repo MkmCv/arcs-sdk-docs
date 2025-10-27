@@ -1,0 +1,175 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="structrx__info" kind="struct" language="C++" prot="public">
+    <compoundname>rx_info</compoundname>
+    <includes refid="wlif_8h" local="no">wlif.h</includes>
+    <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structrx__info_1a3aa058b5d1d4589c383a4c06aa8f0213" prot="public" static="no" mutable="no">
+        <type>struct <ref refid="structrx__vector" kindref="compound">rx_vector</ref></type>
+        <definition>struct rx_vector rx_info::vect</definition>
+        <argsstring></argsstring>
+        <name>vect</name>
+        <qualifiedname>rx_info::vect</qualifiedname>
+        <briefdescription>
+<para>Rx header descriptor (this element MUST be the first of the structure) </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/wlif.h" line="322" column="20" bodyfile="arcs-base/hal/chip/arcs/include/net/wlif.h" bodystart="322" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structrx__info_1a3394c8a5f675bdd514d13e754447dd70" prot="public" static="no" mutable="no">
+        <type>struct <ref refid="structphy__channel__info" kindref="compound">phy_channel_info</ref></type>
+        <definition>struct phy_channel_info rx_info::phy_info</definition>
+        <argsstring></argsstring>
+        <name>phy_info</name>
+        <qualifiedname>rx_info::phy_info</qualifiedname>
+        <briefdescription>
+<para>Structure containing information about the PHY channel that was used for this RX. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/wlif.h" line="324" column="27" bodyfile="arcs-base/hal/chip/arcs/include/net/wlif.h" bodystart="324" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structrx__info_1a133ffc8d4facaa94e05c85fe3b1199cd" prot="public" static="no" mutable="no">
+        <type>uint32_t</type>
+        <definition>uint32_t rx_info::flags</definition>
+        <argsstring></argsstring>
+        <name>flags</name>
+        <qualifiedname>rx_info::flags</qualifiedname>
+        <briefdescription>
+<para>UMAC SW flags about the RX packet (rx_flags_bf) </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/wlif.h" line="326" column="14" bodyfile="arcs-base/hal/chip/arcs/include/net/wlif.h" bodystart="326" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structrx__info_1a8f73b15bb1a9800bcd93f9ff44dadaf9" prot="public" static="no" mutable="no">
+        <type>uint32_t</type>
+        <definition>uint32_t rx_info::amsdu_hostids[8 - 1]</definition>
+        <argsstring>[8 - 1]</argsstring>
+        <name>amsdu_hostids</name>
+        <qualifiedname>rx_info::amsdu_hostids</qualifiedname>
+        <briefdescription>
+<para>Array of host buffer identifiers for the other A-MSDU subframes. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/wlif.h" line="328" column="14" bodyfile="arcs-base/hal/chip/arcs/include/net/wlif.h" bodystart="328" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structrx__info_1abff74f5517013ef1f181556f7b7e0839" prot="public" static="no" mutable="no">
+        <type>uint16_t</type>
+        <definition>uint16_t rx_info::amsdu_len[8]</definition>
+        <argsstring>[8]</argsstring>
+        <name>amsdu_len</name>
+        <qualifiedname>rx_info::amsdu_len</qualifiedname>
+        <briefdescription>
+<para>Array of A-MSDU subframe length (including the first one) </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/wlif.h" line="330" column="14" bodyfile="arcs-base/hal/chip/arcs/include/net/wlif.h" bodystart="330" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structrx__info_1a36c6aed79d1a4bb71335dd2bd2740559" prot="public" static="no" mutable="no">
+        <type>uint32_t</type>
+        <definition>uint32_t rx_info::pattern</definition>
+        <argsstring></argsstring>
+        <name>pattern</name>
+        <qualifiedname>rx_info::pattern</qualifiedname>
+        <briefdescription>
+<para>Spare room for LMAC FW to write a pattern when last DMA is sent. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/wlif.h" line="332" column="14" bodyfile="arcs-base/hal/chip/arcs/include/net/wlif.h" bodystart="332" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>Structure containing the information about the received payload. </para>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <collaborationgraph>
+      <node id="9">
+        <label>phy_channel_info</label>
+        <link refid="structphy__channel__info"/>
+      </node>
+      <node id="1">
+        <label>rx_info</label>
+        <link refid="structrx__info"/>
+        <childnode refid="2" relation="usage">
+          <edgelabel>vect</edgelabel>
+        </childnode>
+        <childnode refid="9" relation="usage">
+          <edgelabel>phy_info</edgelabel>
+        </childnode>
+      </node>
+      <node id="7">
+        <label>rx_vect_1_he</label>
+        <link refid="structrx__vect__1__he"/>
+      </node>
+      <node id="5">
+        <label>rx_vect_1_ht</label>
+        <link refid="structrx__vect__1__ht"/>
+      </node>
+      <node id="4">
+        <label>rx_vect_1_leg</label>
+        <link refid="structrx__vect__1__leg"/>
+      </node>
+      <node id="6">
+        <label>rx_vect_1_vht</label>
+        <link refid="structrx__vect__1__vht"/>
+      </node>
+      <node id="2">
+        <label>rx_vector</label>
+        <link refid="structrx__vector"/>
+        <childnode refid="3" relation="usage">
+          <edgelabel>rx_vec_1</edgelabel>
+        </childnode>
+        <childnode refid="8" relation="usage">
+          <edgelabel>rx_vec_2</edgelabel>
+        </childnode>
+      </node>
+      <node id="3">
+        <label>rx_vector_1</label>
+        <link refid="structrx__vector__1"/>
+        <childnode refid="4" relation="usage">
+          <edgelabel>leg</edgelabel>
+        </childnode>
+        <childnode refid="5" relation="usage">
+          <edgelabel>ht</edgelabel>
+        </childnode>
+        <childnode refid="6" relation="usage">
+          <edgelabel>vht</edgelabel>
+        </childnode>
+        <childnode refid="7" relation="usage">
+          <edgelabel>he</edgelabel>
+        </childnode>
+      </node>
+      <node id="8">
+        <label>rx_vector_2</label>
+        <link refid="structrx__vector__2"/>
+      </node>
+    </collaborationgraph>
+    <location file="arcs-base/hal/chip/arcs/include/net/wlif.h" line="319" column="1" bodyfile="arcs-base/hal/chip/arcs/include/net/wlif.h" bodystart="320" bodyend="333"/>
+    <listofallmembers>
+      <member refid="structrx__info_1a8f73b15bb1a9800bcd93f9ff44dadaf9" prot="public" virt="non-virtual"><scope>rx_info</scope><name>amsdu_hostids</name></member>
+      <member refid="structrx__info_1abff74f5517013ef1f181556f7b7e0839" prot="public" virt="non-virtual"><scope>rx_info</scope><name>amsdu_len</name></member>
+      <member refid="structrx__info_1a133ffc8d4facaa94e05c85fe3b1199cd" prot="public" virt="non-virtual"><scope>rx_info</scope><name>flags</name></member>
+      <member refid="structrx__info_1a36c6aed79d1a4bb71335dd2bd2740559" prot="public" virt="non-virtual"><scope>rx_info</scope><name>pattern</name></member>
+      <member refid="structrx__info_1a3394c8a5f675bdd514d13e754447dd70" prot="public" virt="non-virtual"><scope>rx_info</scope><name>phy_info</name></member>
+      <member refid="structrx__info_1a3aa058b5d1d4589c383a4c06aa8f0213" prot="public" virt="non-virtual"><scope>rx_info</scope><name>vect</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

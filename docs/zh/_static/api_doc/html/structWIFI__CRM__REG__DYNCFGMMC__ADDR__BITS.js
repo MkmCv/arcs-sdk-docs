@@ -1,0 +1,7 @@
+var structWIFI__CRM__REG__DYNCFGMMC__ADDR__BITS =
+[
+    [ "DYNCFGMMC_ADDR", "structWIFI__CRM__REG__DYNCFGMMC__ADDR__BITS.html#a0a75f19fa4923221665c3be6ae007a44", null ],
+    [ "DYNCFGMMC_SEL", "structWIFI__CRM__REG__DYNCFGMMC__ADDR__BITS.html#a443072ce1b9728e929884dd2a5ba9db8", null ],
+    [ "DYNCFGMMC_WE", "structWIFI__CRM__REG__DYNCFGMMC__ADDR__BITS.html#aff07f63e415b4c0f331008c7241bf558", null ],
+    [ "RESV_20_30", "structWIFI__CRM__REG__DYNCFGMMC__ADDR__BITS.html#aaacb0a886917afd67f8475684dbb2961", null ]
+];

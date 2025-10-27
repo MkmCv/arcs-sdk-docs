@@ -1,0 +1,5 @@
+var structNEW__DFE__REG__DFE__SHAREMEM__LEN__0__BITS =
+[
+    [ "REG_DFE_SHAREMEM_LENGTH_0", "structNEW__DFE__REG__DFE__SHAREMEM__LEN__0__BITS.html#a2165821636a71ca379491afda24241a1", null ],
+    [ "RESV_16_31", "structNEW__DFE__REG__DFE__SHAREMEM__LEN__0__BITS.html#ad6cc7600e579c931a6ca41d1e35f42b7", null ]
+];

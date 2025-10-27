@@ -1,0 +1,7 @@
+var structBLE__REG__BLE__DIAGSTAT__BITS =
+[
+    [ "BLE_DIAG0STAT", "structBLE__REG__BLE__DIAGSTAT__BITS.html#a172436623231432203692909dc7ffb8c", null ],
+    [ "BLE_DIAG1STAT", "structBLE__REG__BLE__DIAGSTAT__BITS.html#ab8e7f63b6768791d569ffee4daeebd9e", null ],
+    [ "BLE_DIAG2STAT", "structBLE__REG__BLE__DIAGSTAT__BITS.html#adc3c092407d50279a110a692b51666c6", null ],
+    [ "BLE_DIAG3STAT", "structBLE__REG__BLE__DIAGSTAT__BITS.html#a4559ef60b1363be565e357b1674ea47c", null ]
+];

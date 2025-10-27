@@ -1,0 +1,5 @@
+var structNEW__DFE__REG__SINGLE__TONE__EN__JUDGE__BITS =
+[
+    [ "REG_SIGTONE_EN_JUDGE", "structNEW__DFE__REG__SINGLE__TONE__EN__JUDGE__BITS.html#abc4493f52a309c5785c02c48370f6471", null ],
+    [ "RESV_1_31", "structNEW__DFE__REG__SINGLE__TONE__EN__JUDGE__BITS.html#a02a482c8a56c053ab8e03e03fc2bc21b", null ]
+];

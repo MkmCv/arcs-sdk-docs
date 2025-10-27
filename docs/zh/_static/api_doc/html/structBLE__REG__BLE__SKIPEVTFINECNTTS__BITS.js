@@ -1,0 +1,5 @@
+var structBLE__REG__BLE__SKIPEVTFINECNTTS__BITS =
+[
+    [ "BLE_SKIPEVTFINECNTTS", "structBLE__REG__BLE__SKIPEVTFINECNTTS__BITS.html#a7f504ce7fd0611fc0f555847f8a9d75e", null ],
+    [ "RESV_10_31", "structBLE__REG__BLE__SKIPEVTFINECNTTS__BITS.html#a9c17a45bfa04d83ac1a9a5f6f214fd1a", null ]
+];

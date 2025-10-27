@@ -1,0 +1,1065 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="Driver__GPDMA_8h" kind="file" language="C++">
+    <compoundname>Driver_GPDMA.h</compoundname>
+    <includes refid="Driver__Common_8h" local="yes">Driver_Common.h</includes>
+    <includedby refid="crypto_8c" local="yes">arcs-base/hal/chip/arcs/driver/crypto/crypto.c</includedby>
+    <includedby refid="gpdma_8c" local="yes">arcs-base/hal/chip/arcs/driver/gpdma/gpdma.c</includedby>
+    <includedby refid="Driver__DMA2D_8h" local="yes">arcs-base/hal/chip/arcs/include/Driver_DMA2D.h</includedby>
+    <includedby refid="apc_8h" local="yes">arcs-base/hal/chip/arcs/include/register/apc.h</includedby>
+    <includedby refid="dvp__camera_8c" local="yes">components/camera/dvp_camera/dvp_camera.c</includedby>
+    <includedby refid="spi__vic__xfer_8c" local="yes">components/camera/spi_camera/spi_vic_xfer.c</includedby>
+    <includedby refid="display__st77926_8c" local="yes">components/display/display_st77926.c</includedby>
+    <includedby refid="qspi__trans_8c" local="yes">components/display/trans_ctx/qspi_trans.c</includedby>
+    <includedby refid="lite__dac_8c" local="yes">components/lite_dac/lite_dac.c</includedby>
+    <incdepgraph>
+      <node id="2">
+        <label>Driver_Common.h</label>
+        <link refid="Driver__Common_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+      </node>
+      <node id="1">
+        <label>arcs-base/hal/chip/arcs/include/Driver_GPDMA.h</label>
+        <link refid="Driver__GPDMA_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+      <node id="5">
+        <label>stdbool.h</label>
+      </node>
+      <node id="3">
+        <label>stddef.h</label>
+      </node>
+      <node id="4">
+        <label>stdint.h</label>
+      </node>
+    </incdepgraph>
+    <invincdepgraph>
+      <node id="8">
+        <label>arcs-base/hal/chip/arcs/driver/adc_pdm/adc_pdm.c</label>
+        <link refid="adc__pdm_8c"/>
+      </node>
+      <node id="7">
+        <label>arcs-base/hal/chip/arcs/driver/adc_pdm/adc_pdm.h</label>
+        <link refid="adc__pdm_8h"/>
+        <childnode refid="8" relation="include">
+        </childnode>
+      </node>
+      <node id="10">
+        <label>arcs-base/hal/chip/arcs/driver/apc/apc.c</label>
+        <link refid="apc_8c"/>
+      </node>
+      <node id="9">
+        <label>arcs-base/hal/chip/arcs/driver/apc/apc_inner.h</label>
+        <link refid="apc__inner_8h"/>
+        <childnode refid="10" relation="include">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>arcs-base/hal/chip/arcs/driver/crypto/crypto.c</label>
+        <link refid="crypto_8c"/>
+      </node>
+      <node id="12">
+        <label>arcs-base/hal/chip/arcs/driver/dac/dac.c</label>
+        <link refid="dac_8c"/>
+      </node>
+      <node id="11">
+        <label>arcs-base/hal/chip/arcs/driver/dac/dac.h</label>
+        <link refid="dac_8h"/>
+        <childnode refid="12" relation="include">
+        </childnode>
+      </node>
+      <node id="5">
+        <label>arcs-base/hal/chip/arcs/driver/dma2d/dma2d.c</label>
+        <link refid="dma2d_8c"/>
+      </node>
+      <node id="3">
+        <label>arcs-base/hal/chip/arcs/driver/gpdma/gpdma.c</label>
+        <link refid="gpdma_8c"/>
+      </node>
+      <node id="14">
+        <label>arcs-base/hal/chip/arcs/driver/i2s/i2s.c</label>
+        <link refid="i2s_8c"/>
+      </node>
+      <node id="13">
+        <label>arcs-base/hal/chip/arcs/driver/i2s/i2s.h</label>
+        <link refid="i2s_8h"/>
+        <childnode refid="14" relation="include">
+        </childnode>
+      </node>
+      <node id="4">
+        <label>arcs-base/hal/chip/arcs/include/Driver_DMA2D.h</label>
+        <link refid="Driver__DMA2D_8h"/>
+        <childnode refid="5" relation="include">
+        </childnode>
+      </node>
+      <node id="1">
+        <label>arcs-base/hal/chip/arcs/include/Driver_GPDMA.h</label>
+        <link refid="Driver__GPDMA_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="15" relation="include">
+        </childnode>
+        <childnode refid="16" relation="include">
+        </childnode>
+        <childnode refid="17" relation="include">
+        </childnode>
+        <childnode refid="18" relation="include">
+        </childnode>
+        <childnode refid="19" relation="include">
+        </childnode>
+      </node>
+      <node id="6">
+        <label>arcs-base/hal/chip/arcs/include/register/apc.h</label>
+        <link refid="apc_8h"/>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="9" relation="include">
+        </childnode>
+        <childnode refid="11" relation="include">
+        </childnode>
+        <childnode refid="13" relation="include">
+        </childnode>
+      </node>
+      <node id="15">
+        <label>components/camera/dvp_camera/dvp_camera.c</label>
+        <link refid="dvp__camera_8c"/>
+      </node>
+      <node id="16">
+        <label>components/camera/spi_camera/spi_vic_xfer.c</label>
+        <link refid="spi__vic__xfer_8c"/>
+      </node>
+      <node id="17">
+        <label>components/display/display_st77926.c</label>
+        <link refid="display__st77926_8c"/>
+      </node>
+      <node id="18">
+        <label>components/display/trans_ctx/qspi_trans.c</label>
+        <link refid="qspi__trans_8c"/>
+      </node>
+      <node id="19">
+        <label>components/lite_dac/lite_dac.c</label>
+        <link refid="lite__dac_8c"/>
+      </node>
+    </invincdepgraph>
+    <sectiondef kind="define">
+      <memberdef kind="define" id="Driver__GPDMA_8h_1a767977d179d262f414e44979a4718a62" prot="public" static="no">
+        <name>GPDMAC_ARCS_D0</name>
+        <initializer>1</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_GPDMA.h" line="13" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_GPDMA.h" bodystart="13" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__GPDMA_8h_1a1fd91dce43cd8d584b8d31d2087aaded" prot="public" static="no">
+        <name>CSK_GPDMA_MAX_CHANNEL_NUM</name>
+        <initializer>6</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_GPDMA.h" line="17" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_GPDMA.h" bodystart="17" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__GPDMA_8h_1a97b66a69e724dd65512e6f5c4d4c9fff" prot="public" static="no">
+        <name>GPDMA_SCATTER_GATHER_COUNTER_MIN</name>
+        <initializer>0x1</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_GPDMA.h" line="19" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_GPDMA.h" bodystart="19" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__GPDMA_8h_1a892daac61297ce346fb50b1e67575fac" prot="public" static="no">
+        <name>GPDMA_SCATTER_GATHER_COUNTER_MAX</name>
+        <initializer>0x40</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_GPDMA.h" line="20" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_GPDMA.h" bodystart="20" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__GPDMA_8h_1a78ef2610a6fae6349a944670abc89852" prot="public" static="no">
+        <name>GPDMA_SCATTER_GATHER_INTERVAL_MIN</name>
+        <initializer>0x0</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_GPDMA.h" line="22" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_GPDMA.h" bodystart="22" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__GPDMA_8h_1a168e394350d550b32d9920cbcf32ed37" prot="public" static="no">
+        <name>GPDMA_SCATTER_GATHER_INTERVAL_MAX</name>
+        <initializer>0x3FF</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_GPDMA.h" line="23" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_GPDMA.h" bodystart="23" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__GPDMA_8h_1a06230a9129db0ac4426d54b6b6588f71" prot="public" static="no">
+        <name>CSK_GPDMA_EVENT_TRANSFER_DONE</name>
+        <initializer>(1UL &lt;&lt; 0)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_GPDMA.h" line="110" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_GPDMA.h" bodystart="110" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__GPDMA_8h_1a726338a7dd420a16d0872a44e2d4a569" prot="public" static="no">
+        <name>CSK_GPDMA_EVENT_PIPO0_DONE</name>
+        <initializer>(1UL &lt;&lt; 1)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_GPDMA.h" line="111" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_GPDMA.h" bodystart="111" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__GPDMA_8h_1ab71210b3e003dd4b007145f52a63d35c" prot="public" static="no">
+        <name>CSK_GPDMA_EVENT_PIPO1_DONE</name>
+        <initializer>(1UL &lt;&lt; 2)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_GPDMA.h" line="112" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_GPDMA.h" bodystart="112" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__GPDMA_8h_1a86fa293aad81a661ec6efd5dd575abde" prot="public" static="no">
+        <name>CSK_GPDMA_STATUS_ERROR</name>
+        <initializer>(<ref refid="Driver__Common_8h_1ac896598d5b16628436914bc6fa295259" kindref="member">CSK_DRIVER_ERROR_SPECIFIC</ref> - 1)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_GPDMA.h" line="117" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_GPDMA.h" bodystart="117" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__GPDMA_8h_1a226df23cf9cebc3b7e08433044b2b2ff" prot="public" static="no">
+        <name>CSK_GPDMA_MODE_ERROR</name>
+        <initializer>(<ref refid="Driver__Common_8h_1ac896598d5b16628436914bc6fa295259" kindref="member">CSK_DRIVER_ERROR_SPECIFIC</ref> - 2)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_GPDMA.h" line="118" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_GPDMA.h" bodystart="118" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__GPDMA_8h_1a91b557337f37606f16384aeb2eee0e01" prot="public" static="no">
+        <name>CSK_GPDMA_UNKNOWN_ERROR</name>
+        <initializer>(<ref refid="Driver__Common_8h_1ac896598d5b16628436914bc6fa295259" kindref="member">CSK_DRIVER_ERROR_SPECIFIC</ref> - 3)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_GPDMA.h" line="119" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_GPDMA.h" bodystart="119" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__GPDMA_8h_1a215ffe0906a51158e0d8db4354b9417f" prot="public" static="no">
+        <name>GPDMA_Start_PiPo</name>
+        <param><defname>ch</defname></param>
+        <param><defname>src0</defname></param>
+        <param><defname>src1</defname></param>
+        <param><defname>dst0</defname></param>
+        <param><defname>dst1</defname></param>
+        <param><defname>sample_len</defname></param>
+        <initializer>    <ref refid="Driver__GPDMA_8h_1a9abb734ca8c229b95c0d436b89a73b75" kindref="member">GPDMA_Start_PiPoEx</ref>(ch, src0, src1, dst0, dst1, sample_len, sample_len)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_GPDMA.h" line="196" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_GPDMA.h" bodystart="196" bodyend="197"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__GPDMA_8h_1a76dbabbf88fb18a10c5b5c3d2698c9ef" prot="public" static="no">
+        <name>GPDMA_PiPo_Reload</name>
+        <param><defname>...</defname></param>
+        <initializer>    <ref refid="Driver__GPDMA_8h_1ae1de669fc6db590101919bbdf3f3be33" kindref="member">GPDMA_PiPo_ReloadEx</ref>(__VA_ARGS__, 0, 0)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_GPDMA.h" line="200" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_GPDMA.h" bodystart="200" bodyend="201"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="typedef">
+      <memberdef kind="typedef" id="Driver__GPDMA_8h_1a22c655be2fde22aad35e81a518680ec9" prot="public" static="no">
+        <type>enum _csk_gpdma_status</type>
+        <definition>typedef enum _csk_gpdma_status csk_gpdma_status_t</definition>
+        <argsstring></argsstring>
+        <name>csk_gpdma_status_t</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_GPDMA.h" line="31" column="20"/>
+      </memberdef>
+      <memberdef kind="typedef" id="Driver__GPDMA_8h_1aeb35096a4bab85870904779f0bd5fe2e" prot="public" static="no">
+        <type>enum _csk_gpdma_ch</type>
+        <definition>typedef enum _csk_gpdma_ch csk_gpdma_ch_t</definition>
+        <argsstring></argsstring>
+        <name>csk_gpdma_ch_t</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_GPDMA.h" line="40" column="16"/>
+      </memberdef>
+      <memberdef kind="typedef" id="Driver__GPDMA_8h_1a676e913266b1471167944264d9ab681d" prot="public" static="no">
+        <type>enum _csk_gpdma_burst_len</type>
+        <definition>typedef enum _csk_gpdma_burst_len csk_gpdma_burst_len_t</definition>
+        <argsstring></argsstring>
+        <name>csk_gpdma_burst_len_t</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_GPDMA.h" line="47" column="23"/>
+      </memberdef>
+      <memberdef kind="typedef" id="Driver__GPDMA_8h_1a5cbdb3d4ceb99e02486c4ae7c3c9f748" prot="public" static="no">
+        <type>enum _csk_gpdma_sample_unit</type>
+        <definition>typedef enum _csk_gpdma_sample_unit csk_gpdma_sample_unit_t</definition>
+        <argsstring></argsstring>
+        <name>csk_gpdma_sample_unit_t</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_GPDMA.h" line="53" column="25"/>
+      </memberdef>
+      <memberdef kind="typedef" id="Driver__GPDMA_8h_1a2f6f9e93b08918b917af0ab7d03c17c6" prot="public" static="no">
+        <type>enum _csk_tfr_mode</type>
+        <definition>typedef enum _csk_tfr_mode csk_tfr_mode_t</definition>
+        <argsstring></argsstring>
+        <name>csk_tfr_mode_t</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_GPDMA.h" line="59" column="16"/>
+      </memberdef>
+      <memberdef kind="typedef" id="Driver__GPDMA_8h_1a8e32e8c2016aeed0a68381745e5cee9d" prot="public" static="no">
+        <type>enum _csk_inc_mode</type>
+        <definition>typedef enum _csk_inc_mode csk_inc_mode_t</definition>
+        <argsstring></argsstring>
+        <name>csk_inc_mode_t</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_GPDMA.h" line="64" column="16"/>
+      </memberdef>
+      <memberdef kind="typedef" id="Driver__GPDMA_8h_1a0a0cd2463a495d333e9b49ed0513b630" prot="public" static="no">
+        <type>enum _csk_address_mode</type>
+        <definition>typedef enum _csk_address_mode csk_address_mode_t</definition>
+        <argsstring></argsstring>
+        <name>csk_address_mode_t</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_GPDMA.h" line="69" column="20"/>
+      </memberdef>
+      <memberdef kind="typedef" id="Driver__GPDMA_8h_1a141ab0b775a32ed4e1a0748d2323cd3a" prot="public" static="no">
+        <type>enum _csk_prio_mode</type>
+        <definition>typedef enum _csk_prio_mode csk_prio_mode_t</definition>
+        <argsstring></argsstring>
+        <name>csk_prio_mode_t</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_GPDMA.h" line="76" column="17"/>
+      </memberdef>
+      <memberdef kind="typedef" id="Driver__GPDMA_8h_1a7ca95e28310bf54ecc63bab306ca0df0" prot="public" static="no">
+        <type>enum _csk_handshake_num</type>
+        <definition>typedef enum _csk_handshake_num csk_handshake_num_t</definition>
+        <argsstring></argsstring>
+        <name>csk_handshake_num_t</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_GPDMA.h" line="108" column="21"/>
+      </memberdef>
+      <memberdef kind="typedef" id="Driver__GPDMA_8h_1a434c92016b92f891b2ff911c10e9cb0a" prot="public" static="no">
+        <type>void(*</type>
+        <definition>typedef void(* CSK_GPDMA_SignalEvent_t) (uint32_t event, void *workspace)</definition>
+        <argsstring>)(uint32_t event, void *workspace)</argsstring>
+        <name>CSK_GPDMA_SignalEvent_t</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_GPDMA.h" line="114" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_GPDMA.h" bodystart="115" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="typedef" id="Driver__GPDMA_8h_1a7d16e4579f63b360c67b4a8fa1c34f72" prot="public" static="no">
+        <type>struct _csk_gpdma_init</type>
+        <definition>typedef struct _csk_gpdma_init csk_gpdma_init_t</definition>
+        <argsstring></argsstring>
+        <name>csk_gpdma_init_t</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_GPDMA.h" line="145" column="18"/>
+      </memberdef>
+      <memberdef kind="typedef" id="Driver__GPDMA_8h_1ae690f6eb6e24a28d99381a1097bf2cda" prot="public" static="no">
+        <type>struct _csk_gpdma_scatt_gath</type>
+        <definition>typedef struct _csk_gpdma_scatt_gath csk_gpdma_scatt_gath_t</definition>
+        <argsstring></argsstring>
+        <name>csk_gpdma_scatt_gath_t</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_GPDMA.h" line="158" column="24"/>
+      </memberdef>
+      <memberdef kind="typedef" id="Driver__GPDMA_8h_1a60be794367d6b8831ff7dd610b27dfaa" prot="public" static="no">
+        <type>struct _csk_gpdma_info</type>
+        <definition>typedef struct _csk_gpdma_info csk_gpdma_info_t</definition>
+        <argsstring></argsstring>
+        <name>csk_gpdma_info_t</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_GPDMA.h" line="164" column="18"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="func">
+      <memberdef kind="function" id="Driver__GPDMA_8h_1ae131c6995cf34b579bee4d9d697f1d55" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t GPDMA_Initialize</definition>
+        <argsstring>(void)</argsstring>
+        <name>GPDMA_Initialize</name>
+        <param>
+          <type>void</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_GPDMA.h" line="167" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/gpdma/gpdma.c" bodystart="113" bodyend="172" declfile="arcs-base/hal/chip/arcs/include/Driver_GPDMA.h" declline="167" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__GPDMA_8h_1aef926c1ab43f9fa6df2b0c24956adc0e" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t GPDMA_Uninitialize</definition>
+        <argsstring>(void)</argsstring>
+        <name>GPDMA_Uninitialize</name>
+        <param>
+          <type>void</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_GPDMA.h" line="170" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/gpdma/gpdma.c" bodystart="175" bodyend="210" declfile="arcs-base/hal/chip/arcs/include/Driver_GPDMA.h" declline="170" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__GPDMA_8h_1a49134dff6a4c9dfa79f3d2b8c78d118d" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t GPDMA_Config</definition>
+        <argsstring>(csk_gpdma_init_t *res, CSK_GPDMA_SignalEvent_t cb_event, void *workspace)</argsstring>
+        <name>GPDMA_Config</name>
+        <param>
+          <type><ref refid="Driver__GPDMA_8h_1a7d16e4579f63b360c67b4a8fa1c34f72" kindref="member">csk_gpdma_init_t</ref> *</type>
+          <declname>res</declname>
+        </param>
+        <param>
+          <type><ref refid="Driver__GPDMA_8h_1a434c92016b92f891b2ff911c10e9cb0a" kindref="member">CSK_GPDMA_SignalEvent_t</ref></type>
+          <declname>cb_event</declname>
+        </param>
+        <param>
+          <type>void *</type>
+          <declname>workspace</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_GPDMA.h" line="173" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/gpdma/gpdma.c" bodystart="213" bodyend="354" declfile="arcs-base/hal/chip/arcs/include/Driver_GPDMA.h" declline="173" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__GPDMA_8h_1a8b272936f1e48120de45f8556618c4f3" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t GPDMA_Config_Scatt_Gath</definition>
+        <argsstring>(csk_gpdma_ch_t ch, csk_gpdma_scatt_gath_t *sg)</argsstring>
+        <name>GPDMA_Config_Scatt_Gath</name>
+        <param>
+          <type><ref refid="Driver__GPDMA_8h_1aeb35096a4bab85870904779f0bd5fe2e" kindref="member">csk_gpdma_ch_t</ref></type>
+          <declname>ch</declname>
+        </param>
+        <param>
+          <type><ref refid="Driver__GPDMA_8h_1ae690f6eb6e24a28d99381a1097bf2cda" kindref="member">csk_gpdma_scatt_gath_t</ref> *</type>
+          <declname>sg</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_GPDMA.h" line="176" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/gpdma/gpdma.c" bodystart="360" bodyend="431" declfile="arcs-base/hal/chip/arcs/include/Driver_GPDMA.h" declline="176" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__GPDMA_8h_1a0cc0b207bcb6f31fed17cbdd79919126" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t GPDMA_Config_Addr_Mode</definition>
+        <argsstring>(csk_gpdma_ch_t ch, csk_address_mode_t src_mode, csk_address_mode_t dst_mode)</argsstring>
+        <name>GPDMA_Config_Addr_Mode</name>
+        <param>
+          <type><ref refid="Driver__GPDMA_8h_1aeb35096a4bab85870904779f0bd5fe2e" kindref="member">csk_gpdma_ch_t</ref></type>
+          <declname>ch</declname>
+        </param>
+        <param>
+          <type><ref refid="Driver__GPDMA_8h_1a0a0cd2463a495d333e9b49ed0513b630" kindref="member">csk_address_mode_t</ref></type>
+          <declname>src_mode</declname>
+        </param>
+        <param>
+          <type><ref refid="Driver__GPDMA_8h_1a0a0cd2463a495d333e9b49ed0513b630" kindref="member">csk_address_mode_t</ref></type>
+          <declname>dst_mode</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_GPDMA.h" line="179" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/gpdma/gpdma.c" bodystart="434" bodyend="474" declfile="arcs-base/hal/chip/arcs/include/Driver_GPDMA.h" declline="179" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__GPDMA_8h_1a2208828171fcb1befc2ac49da50ea460" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t GPDMA_Get_Addr_Mode</definition>
+        <argsstring>(csk_gpdma_ch_t ch, csk_address_mode_t *src_mode_p, csk_address_mode_t *dst_mode_p)</argsstring>
+        <name>GPDMA_Get_Addr_Mode</name>
+        <param>
+          <type><ref refid="Driver__GPDMA_8h_1aeb35096a4bab85870904779f0bd5fe2e" kindref="member">csk_gpdma_ch_t</ref></type>
+          <declname>ch</declname>
+        </param>
+        <param>
+          <type><ref refid="Driver__GPDMA_8h_1a0a0cd2463a495d333e9b49ed0513b630" kindref="member">csk_address_mode_t</ref> *</type>
+          <declname>src_mode_p</declname>
+        </param>
+        <param>
+          <type><ref refid="Driver__GPDMA_8h_1a0a0cd2463a495d333e9b49ed0513b630" kindref="member">csk_address_mode_t</ref> *</type>
+          <declname>dst_mode_p</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_GPDMA.h" line="182" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/gpdma/gpdma.c" bodystart="477" bodyend="494" declfile="arcs-base/hal/chip/arcs/include/Driver_GPDMA.h" declline="182" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__GPDMA_8h_1a2600619a51c2915ad59c535ead1da3fd" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t GPDMA_Start_Normal</definition>
+        <argsstring>(csk_gpdma_ch_t ch, void *src, void *dst, uint32_t sample_len)</argsstring>
+        <name>GPDMA_Start_Normal</name>
+        <param>
+          <type><ref refid="Driver__GPDMA_8h_1aeb35096a4bab85870904779f0bd5fe2e" kindref="member">csk_gpdma_ch_t</ref></type>
+          <declname>ch</declname>
+        </param>
+        <param>
+          <type>void *</type>
+          <declname>src</declname>
+        </param>
+        <param>
+          <type>void *</type>
+          <declname>dst</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>sample_len</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_GPDMA.h" line="185" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/gpdma/gpdma.c" bodystart="567" bodyend="655" declfile="arcs-base/hal/chip/arcs/include/Driver_GPDMA.h" declline="185" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__GPDMA_8h_1a9abb734ca8c229b95c0d436b89a73b75" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t GPDMA_Start_PiPoEx</definition>
+        <argsstring>(csk_gpdma_ch_t ch, void *src0, void *src1, void *dst0, void *dst1, uint32_t sample_len, uint32_t sample_len1)</argsstring>
+        <name>GPDMA_Start_PiPoEx</name>
+        <param>
+          <type><ref refid="Driver__GPDMA_8h_1aeb35096a4bab85870904779f0bd5fe2e" kindref="member">csk_gpdma_ch_t</ref></type>
+          <declname>ch</declname>
+        </param>
+        <param>
+          <type>void *</type>
+          <declname>src0</declname>
+        </param>
+        <param>
+          <type>void *</type>
+          <declname>src1</declname>
+        </param>
+        <param>
+          <type>void *</type>
+          <declname>dst0</declname>
+        </param>
+        <param>
+          <type>void *</type>
+          <declname>dst1</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>sample_len</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>sample_len1</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_GPDMA.h" line="190" column="1" declfile="arcs-base/hal/chip/arcs/include/Driver_GPDMA.h" declline="190" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__GPDMA_8h_1ae1de669fc6db590101919bbdf3f3be33" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t GPDMA_PiPo_ReloadEx</definition>
+        <argsstring>(csk_gpdma_ch_t ch, void *src, void *dst, uint32_t sample_len, uint32_t flags)</argsstring>
+        <name>GPDMA_PiPo_ReloadEx</name>
+        <param>
+          <type><ref refid="Driver__GPDMA_8h_1aeb35096a4bab85870904779f0bd5fe2e" kindref="member">csk_gpdma_ch_t</ref></type>
+          <declname>ch</declname>
+        </param>
+        <param>
+          <type>void *</type>
+          <declname>src</declname>
+        </param>
+        <param>
+          <type>void *</type>
+          <declname>dst</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>sample_len</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>flags</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_GPDMA.h" line="193" column="1" declfile="arcs-base/hal/chip/arcs/include/Driver_GPDMA.h" declline="193" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__GPDMA_8h_1a6755ec42a6bff9b405d8e2c35261aa4f" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t GPDMA_Stop</definition>
+        <argsstring>(csk_gpdma_ch_t ch)</argsstring>
+        <name>GPDMA_Stop</name>
+        <param>
+          <type><ref refid="Driver__GPDMA_8h_1aeb35096a4bab85870904779f0bd5fe2e" kindref="member">csk_gpdma_ch_t</ref></type>
+          <declname>ch</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_GPDMA.h" line="213" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/gpdma/gpdma.c" bodystart="936" bodyend="976" declfile="arcs-base/hal/chip/arcs/include/Driver_GPDMA.h" declline="213" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__GPDMA_8h_1a5b2a9b511f2adb98d64b75239c55565e" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t GPDMA_Resume</definition>
+        <argsstring>(csk_gpdma_ch_t ch)</argsstring>
+        <name>GPDMA_Resume</name>
+        <param>
+          <type><ref refid="Driver__GPDMA_8h_1aeb35096a4bab85870904779f0bd5fe2e" kindref="member">csk_gpdma_ch_t</ref></type>
+          <declname>ch</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_GPDMA.h" line="216" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/gpdma/gpdma.c" bodystart="979" bodyend="1012" declfile="arcs-base/hal/chip/arcs/include/Driver_GPDMA.h" declline="216" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__GPDMA_8h_1a3d75ba443640f9ad00a3d6ce52f65a1c" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>uint32_t</type>
+        <definition>uint32_t GPDMA_GetCnt</definition>
+        <argsstring>(csk_gpdma_ch_t ch, uint32_t *sample_len)</argsstring>
+        <name>GPDMA_GetCnt</name>
+        <param>
+          <type><ref refid="Driver__GPDMA_8h_1aeb35096a4bab85870904779f0bd5fe2e" kindref="member">csk_gpdma_ch_t</ref></type>
+          <declname>ch</declname>
+        </param>
+        <param>
+          <type>uint32_t *</type>
+          <declname>sample_len</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_GPDMA.h" line="219" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/gpdma/gpdma.c" bodystart="1102" bodyend="1127" declfile="arcs-base/hal/chip/arcs/include/Driver_GPDMA.h" declline="219" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__GPDMA_8h_1af3d3360ec17d7c32605665d9594c9787" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>uint32_t</type>
+        <definition>uint32_t GPDMA_GetCnt_PiPoBlk</definition>
+        <argsstring>(csk_gpdma_ch_t ch, int8_t pipo_sel, uint32_t *src, uint32_t *dst)</argsstring>
+        <name>GPDMA_GetCnt_PiPoBlk</name>
+        <param>
+          <type><ref refid="Driver__GPDMA_8h_1aeb35096a4bab85870904779f0bd5fe2e" kindref="member">csk_gpdma_ch_t</ref></type>
+          <declname>ch</declname>
+        </param>
+        <param>
+          <type>int8_t</type>
+          <declname>pipo_sel</declname>
+        </param>
+        <param>
+          <type>uint32_t *</type>
+          <declname>src</declname>
+        </param>
+        <param>
+          <type>uint32_t *</type>
+          <declname>dst</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_GPDMA.h" line="224" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/gpdma/gpdma.c" bodystart="1132" bodyend="1172" declfile="arcs-base/hal/chip/arcs/include/Driver_GPDMA.h" declline="224" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__GPDMA_8h_1ab203d21e9e33fe59d320ed4eacc1dfa7" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t GPDMA_GetStatus</definition>
+        <argsstring>(csk_gpdma_ch_t ch, csk_gpdma_info_t *info)</argsstring>
+        <name>GPDMA_GetStatus</name>
+        <param>
+          <type><ref refid="Driver__GPDMA_8h_1aeb35096a4bab85870904779f0bd5fe2e" kindref="member">csk_gpdma_ch_t</ref></type>
+          <declname>ch</declname>
+        </param>
+        <param>
+          <type><ref refid="Driver__GPDMA_8h_1a60be794367d6b8831ff7dd610b27dfaa" kindref="member">csk_gpdma_info_t</ref> *</type>
+          <declname>info</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_GPDMA.h" line="227" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/gpdma/gpdma.c" bodystart="1176" bodyend="1195" declfile="arcs-base/hal/chip/arcs/include/Driver_GPDMA.h" declline="227" declcolumn="1"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="comment">/*</highlight></codeline>
+<codeline lineno="2"><highlight class="comment"><sp/>*<sp/>Driver_GPDMA.h</highlight></codeline>
+<codeline lineno="3"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="4"><highlight class="comment"><sp/>*<sp/><sp/>Created<sp/>on:<sp/>Sep<sp/>22,<sp/>2023</highlight></codeline>
+<codeline lineno="5"><highlight class="comment"><sp/>*<sp/><sp/><sp/><sp/><sp/><sp/>Author:<sp/>USER</highlight></codeline>
+<codeline lineno="6"><highlight class="comment"><sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="7"><highlight class="normal"></highlight></codeline>
+<codeline lineno="8"><highlight class="normal"></highlight><highlight class="preprocessor">#ifndef<sp/>ListenAI_INCLUDE_DRIVER_GPDMA_H_</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="9"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>ListenAI_INCLUDE_DRIVER_GPDMA_H_</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="10"><highlight class="normal"></highlight></codeline>
+<codeline lineno="11"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="Driver__Common_8h" kindref="compound">Driver_Common.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="12"><highlight class="normal"></highlight></codeline>
+<codeline lineno="13" refid="Driver__GPDMA_8h_1a767977d179d262f414e44979a4718a62" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>GPDMAC_ARCS_D0<sp/><sp/><sp/><sp/><sp/>1<sp/></highlight><highlight class="comment">//<sp/>0</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="14"><highlight class="normal"></highlight></codeline>
+<codeline lineno="15"><highlight class="normal"></highlight><highlight class="comment">//<sp/>None<sp/>image<sp/>mode,<sp/>burst<sp/>must<sp/>be<sp/>consistency</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="16"><highlight class="normal"></highlight></codeline>
+<codeline lineno="17" refid="Driver__GPDMA_8h_1a1fd91dce43cd8d584b8d31d2087aaded" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_GPDMA_MAX_CHANNEL_NUM<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>6</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="18"><highlight class="normal"></highlight></codeline>
+<codeline lineno="19" refid="Driver__GPDMA_8h_1a97b66a69e724dd65512e6f5c4d4c9fff" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>GPDMA_SCATTER_GATHER_COUNTER_MIN<sp/><sp/><sp/><sp/><sp/><sp/><sp/>0x1</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="20" refid="Driver__GPDMA_8h_1a892daac61297ce346fb50b1e67575fac" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>GPDMA_SCATTER_GATHER_COUNTER_MAX<sp/><sp/><sp/><sp/><sp/><sp/><sp/>0x40</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="21"><highlight class="normal"></highlight></codeline>
+<codeline lineno="22" refid="Driver__GPDMA_8h_1a78ef2610a6fae6349a944670abc89852" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>GPDMA_SCATTER_GATHER_INTERVAL_MIN<sp/><sp/><sp/><sp/><sp/><sp/>0x0</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="23" refid="Driver__GPDMA_8h_1a168e394350d550b32d9920cbcf32ed37" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>GPDMA_SCATTER_GATHER_INTERVAL_MAX<sp/><sp/><sp/><sp/><sp/><sp/>0x3FF</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="24"><highlight class="normal"></highlight></codeline>
+<codeline lineno="25"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">enum</highlight><highlight class="normal"><sp/>_csk_gpdma_status<sp/>{</highlight></codeline>
+<codeline lineno="26" refid="Driver__GPDMA_8h_1a12fd2e03f0a654499f1fa41f2195c566" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__GPDMA_8h_1a12fd2e03f0a654499f1fa41f2195c566" kindref="member">gpdma_status_none</ref><sp/>=<sp/>0UL,</highlight></codeline>
+<codeline lineno="27" refid="Driver__GPDMA_8h_1a58457b447f41e4b05b396a48e973d8f9" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__GPDMA_8h_1a58457b447f41e4b05b396a48e973d8f9" kindref="member">gpdma_status_init</ref><sp/>=<sp/>1UL,</highlight></codeline>
+<codeline lineno="28" refid="Driver__GPDMA_8h_1ab0d7f42a9360e042ee81f0e9f9d5669f" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__GPDMA_8h_1ab0d7f42a9360e042ee81f0e9f9d5669f" kindref="member">gpdma_status_config</ref>,</highlight></codeline>
+<codeline lineno="29" refid="Driver__GPDMA_8h_1a44b639e81e97dda5924647bfc3b9002a" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__GPDMA_8h_1a44b639e81e97dda5924647bfc3b9002a" kindref="member">gpdma_status_busy</ref>,</highlight></codeline>
+<codeline lineno="30" refid="Driver__GPDMA_8h_1ab0ae3648a84912bd9ed81c791dcbf3dc" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__GPDMA_8h_1ab0ae3648a84912bd9ed81c791dcbf3dc" kindref="member">gpdma_status_stopped</ref>,</highlight></codeline>
+<codeline lineno="31" refid="Driver__GPDMA_8h_1a22c655be2fde22aad35e81a518680ec9" refkind="member"><highlight class="normal">}<sp/><ref refid="Driver__GPDMA_8h_1a22c655be2fde22aad35e81a518680ec9" kindref="member">csk_gpdma_status_t</ref>;</highlight></codeline>
+<codeline lineno="32"><highlight class="normal"></highlight></codeline>
+<codeline lineno="33"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">enum</highlight><highlight class="normal"><sp/>_csk_gpdma_ch<sp/>{</highlight></codeline>
+<codeline lineno="34" refid="Driver__GPDMA_8h_1a3cdf33e5c5780d6c35be169ae4fd9121" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__GPDMA_8h_1a3cdf33e5c5780d6c35be169ae4fd9121" kindref="member">gp_dma_ch0</ref><sp/>=<sp/>0UL,</highlight></codeline>
+<codeline lineno="35" refid="Driver__GPDMA_8h_1a7b5fda130f96b54201dbd0daae522bf0" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__GPDMA_8h_1a7b5fda130f96b54201dbd0daae522bf0" kindref="member">gp_dma_ch1</ref>,</highlight></codeline>
+<codeline lineno="36" refid="Driver__GPDMA_8h_1ade094fa7c0a41eee329b1b3f33379e7a" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__GPDMA_8h_1ade094fa7c0a41eee329b1b3f33379e7a" kindref="member">gp_dma_ch2</ref>,</highlight></codeline>
+<codeline lineno="37" refid="Driver__GPDMA_8h_1a0a18e87e4516aed921819c1cfa033f2d" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__GPDMA_8h_1a0a18e87e4516aed921819c1cfa033f2d" kindref="member">gp_dma_ch3</ref>,</highlight></codeline>
+<codeline lineno="38" refid="Driver__GPDMA_8h_1a8b9ce2cf464ece7b9dd5c247f019f5b1" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__GPDMA_8h_1a8b9ce2cf464ece7b9dd5c247f019f5b1" kindref="member">gp_dma_ch4</ref>,</highlight></codeline>
+<codeline lineno="39" refid="Driver__GPDMA_8h_1a9a35dc77e31c0039fe0ae9161651132a" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__GPDMA_8h_1a9a35dc77e31c0039fe0ae9161651132a" kindref="member">gp_dma_ch5</ref>,</highlight></codeline>
+<codeline lineno="40" refid="Driver__GPDMA_8h_1aeb35096a4bab85870904779f0bd5fe2e" refkind="member"><highlight class="normal">}<sp/><ref refid="Driver__GPDMA_8h_1aeb35096a4bab85870904779f0bd5fe2e" kindref="member">csk_gpdma_ch_t</ref>;</highlight></codeline>
+<codeline lineno="41"><highlight class="normal"></highlight></codeline>
+<codeline lineno="42"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">enum</highlight><highlight class="normal"><sp/>_csk_gpdma_burst_len<sp/>{</highlight></codeline>
+<codeline lineno="43" refid="Driver__GPDMA_8h_1a8a6c2aa159dbd63cbcefaa5711a2b86a" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__GPDMA_8h_1a8a6c2aa159dbd63cbcefaa5711a2b86a" kindref="member">gpdma_burst_len_1spl</ref><sp/>=<sp/>0UL,</highlight></codeline>
+<codeline lineno="44" refid="Driver__GPDMA_8h_1aab00da35033a74b3f589ff16301062e6" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__GPDMA_8h_1aab00da35033a74b3f589ff16301062e6" kindref="member">gpdma_burst_len_2spl</ref>,</highlight></codeline>
+<codeline lineno="45" refid="Driver__GPDMA_8h_1a00c32fabd85ca527e3ce921f8d8084d3" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__GPDMA_8h_1a00c32fabd85ca527e3ce921f8d8084d3" kindref="member">gpdma_burst_len_4spl</ref>,</highlight></codeline>
+<codeline lineno="46" refid="Driver__GPDMA_8h_1a86f019c34b2707f96a8dc6d7e1ed79f9" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__GPDMA_8h_1a86f019c34b2707f96a8dc6d7e1ed79f9" kindref="member">gpdma_burst_len_8spl</ref>,</highlight></codeline>
+<codeline lineno="47" refid="Driver__GPDMA_8h_1a676e913266b1471167944264d9ab681d" refkind="member"><highlight class="normal">}<sp/><ref refid="Driver__GPDMA_8h_1a676e913266b1471167944264d9ab681d" kindref="member">csk_gpdma_burst_len_t</ref>;</highlight></codeline>
+<codeline lineno="48"><highlight class="normal"></highlight></codeline>
+<codeline lineno="49"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">enum</highlight><highlight class="normal"><sp/>_csk_gpdma_sample_unit<sp/>{</highlight></codeline>
+<codeline lineno="50" refid="Driver__GPDMA_8h_1a4e8e25e912a973c20c3501f00090cde6" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__GPDMA_8h_1a4e8e25e912a973c20c3501f00090cde6" kindref="member">gpdma_sample_unit_word</ref><sp/>=<sp/>2UL,</highlight></codeline>
+<codeline lineno="51" refid="Driver__GPDMA_8h_1a29afb8756ccc533a96307119d868404e" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__GPDMA_8h_1a29afb8756ccc533a96307119d868404e" kindref="member">gpdma_sample_unit_byte</ref><sp/>=<sp/>0UL,</highlight></codeline>
+<codeline lineno="52" refid="Driver__GPDMA_8h_1a2330d13ef749444a2012b2aa1b242451" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__GPDMA_8h_1a2330d13ef749444a2012b2aa1b242451" kindref="member">gpdma_sample_unit_halfword</ref><sp/>=<sp/>1UL,</highlight></codeline>
+<codeline lineno="53" refid="Driver__GPDMA_8h_1a5cbdb3d4ceb99e02486c4ae7c3c9f748" refkind="member"><highlight class="normal">}<sp/><ref refid="Driver__GPDMA_8h_1a5cbdb3d4ceb99e02486c4ae7c3c9f748" kindref="member">csk_gpdma_sample_unit_t</ref>;</highlight></codeline>
+<codeline lineno="54"><highlight class="normal"></highlight></codeline>
+<codeline lineno="55"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">enum</highlight><highlight class="normal"><sp/>_csk_tfr_mode<sp/>{</highlight></codeline>
+<codeline lineno="56" refid="Driver__GPDMA_8h_1a0a2139227f2bf788988a88f0e93d9aaa" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__GPDMA_8h_1a0a2139227f2bf788988a88f0e93d9aaa" kindref="member">tfr_mode_p2m</ref><sp/>=<sp/>0UL,</highlight></codeline>
+<codeline lineno="57" refid="Driver__GPDMA_8h_1a3f9fea985ee118b13b8fd696e0e6827e" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__GPDMA_8h_1a3f9fea985ee118b13b8fd696e0e6827e" kindref="member">tfr_mode_m2p</ref>,</highlight></codeline>
+<codeline lineno="58" refid="Driver__GPDMA_8h_1aa865705614492c521150fd28363cadfb" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__GPDMA_8h_1aa865705614492c521150fd28363cadfb" kindref="member">tfr_mode_m2m</ref>,</highlight></codeline>
+<codeline lineno="59" refid="Driver__GPDMA_8h_1a2f6f9e93b08918b917af0ab7d03c17c6" refkind="member"><highlight class="normal">}<sp/><ref refid="Driver__GPDMA_8h_1a2f6f9e93b08918b917af0ab7d03c17c6" kindref="member">csk_tfr_mode_t</ref>;</highlight></codeline>
+<codeline lineno="60"><highlight class="normal"></highlight></codeline>
+<codeline lineno="61"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">enum</highlight><highlight class="normal"><sp/>_csk_inc_mode<sp/>{</highlight></codeline>
+<codeline lineno="62" refid="Driver__GPDMA_8h_1a2e36e019058f3800929a75d9c279aab8" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__GPDMA_8h_1a2e36e019058f3800929a75d9c279aab8" kindref="member">inc_mode_increase</ref><sp/>=<sp/>0UL,</highlight></codeline>
+<codeline lineno="63" refid="Driver__GPDMA_8h_1a8722af17646fbaaf94b2666912ba5ee3" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__GPDMA_8h_1a8722af17646fbaaf94b2666912ba5ee3" kindref="member">inc_mode_fix</ref>,</highlight></codeline>
+<codeline lineno="64" refid="Driver__GPDMA_8h_1a8e32e8c2016aeed0a68381745e5cee9d" refkind="member"><highlight class="normal">}<sp/><ref refid="Driver__GPDMA_8h_1a8e32e8c2016aeed0a68381745e5cee9d" kindref="member">csk_inc_mode_t</ref>;</highlight></codeline>
+<codeline lineno="65"><highlight class="normal"></highlight></codeline>
+<codeline lineno="66"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">enum</highlight><highlight class="normal"><sp/>_csk_address_mode<sp/>{</highlight></codeline>
+<codeline lineno="67" refid="Driver__GPDMA_8h_1a9a03af6ff486977debe4b177ad918e46" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__GPDMA_8h_1a9a03af6ff486977debe4b177ad918e46" kindref="member">address_mode_normal</ref><sp/>=<sp/>0UL,</highlight></codeline>
+<codeline lineno="68" refid="Driver__GPDMA_8h_1a8828436227cfaa256ad4d6546fcbd7fc" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__GPDMA_8h_1a8828436227cfaa256ad4d6546fcbd7fc" kindref="member">address_mode_pipo</ref>,</highlight></codeline>
+<codeline lineno="69" refid="Driver__GPDMA_8h_1a0a0cd2463a495d333e9b49ed0513b630" refkind="member"><highlight class="normal">}<sp/><ref refid="Driver__GPDMA_8h_1a0a0cd2463a495d333e9b49ed0513b630" kindref="member">csk_address_mode_t</ref>;</highlight></codeline>
+<codeline lineno="70"><highlight class="normal"></highlight></codeline>
+<codeline lineno="71"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">enum</highlight><highlight class="normal"><sp/>_csk_prio_mode<sp/>{</highlight></codeline>
+<codeline lineno="72" refid="Driver__GPDMA_8h_1ae3bc25c4befbe481aafe79990f570380" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__GPDMA_8h_1ae3bc25c4befbe481aafe79990f570380" kindref="member">prio_mode_vhigh</ref><sp/>=<sp/>0UL,</highlight></codeline>
+<codeline lineno="73" refid="Driver__GPDMA_8h_1a83b5cfb5dee30b817aabad7a92749515" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__GPDMA_8h_1a83b5cfb5dee30b817aabad7a92749515" kindref="member">prio_mode_high</ref>,</highlight></codeline>
+<codeline lineno="74" refid="Driver__GPDMA_8h_1a55eec33a7599450e521df149d89a75ec" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__GPDMA_8h_1a55eec33a7599450e521df149d89a75ec" kindref="member">prio_mode_normal</ref>,</highlight></codeline>
+<codeline lineno="75" refid="Driver__GPDMA_8h_1add8f4d0eddb0f1bdcf70a6145fc736ce" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__GPDMA_8h_1add8f4d0eddb0f1bdcf70a6145fc736ce" kindref="member">prio_mode_low</ref>,</highlight></codeline>
+<codeline lineno="76" refid="Driver__GPDMA_8h_1a141ab0b775a32ed4e1a0748d2323cd3a" refkind="member"><highlight class="normal">}<sp/><ref refid="Driver__GPDMA_8h_1a141ab0b775a32ed4e1a0748d2323cd3a" kindref="member">csk_prio_mode_t</ref>;</highlight></codeline>
+<codeline lineno="77"><highlight class="normal"></highlight></codeline>
+<codeline lineno="78"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">enum</highlight><highlight class="normal"><sp/>_csk_handshake_num<sp/>{</highlight></codeline>
+<codeline lineno="79" refid="Driver__GPDMA_8h_1aef30d3488e8e4aa79e9e337674d32f34" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__GPDMA_8h_1aef30d3488e8e4aa79e9e337674d32f34" kindref="member">hs_none</ref><sp/>=<sp/>0xff,</highlight></codeline>
+<codeline lineno="80"><highlight class="normal"></highlight></codeline>
+<codeline lineno="81"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>dma<sp/>select<sp/>0</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="82" refid="Driver__GPDMA_8h_1ae1eab8b41a9d2d9f8533e049c4c5f62f" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__GPDMA_8h_1ae1eab8b41a9d2d9f8533e049c4c5f62f" kindref="member">qspi_hs_num0</ref><sp/>=<sp/>0x0,</highlight></codeline>
+<codeline lineno="83" refid="Driver__GPDMA_8h_1a9be4137028c172a0b8104ccf6c4210ed" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__GPDMA_8h_1a9be4137028c172a0b8104ccf6c4210ed" kindref="member">d2out_hs_num1</ref>,</highlight></codeline>
+<codeline lineno="84" refid="Driver__GPDMA_8h_1aa1a4b4301ede901517bf9264bce1302d" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__GPDMA_8h_1aa1a4b4301ede901517bf9264bce1302d" kindref="member">d2mask_hs_num2</ref>,</highlight></codeline>
+<codeline lineno="85" refid="Driver__GPDMA_8h_1a01a0aefd81b5ad253978bcddd3d99d41" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__GPDMA_8h_1a01a0aefd81b5ad253978bcddd3d99d41" kindref="member">d2back_hs_num3</ref>,</highlight></codeline>
+<codeline lineno="86" refid="Driver__GPDMA_8h_1aaebb7d46db879c310e4b5f8ffbd9be86" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__GPDMA_8h_1aaebb7d46db879c310e4b5f8ffbd9be86" kindref="member">d2fore_hs_num4</ref>,</highlight></codeline>
+<codeline lineno="87" refid="Driver__GPDMA_8h_1a7fdc7ac54110bc6462e0ff59345298f3" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__GPDMA_8h_1a7fdc7ac54110bc6462e0ff59345298f3" kindref="member">dvp_hs_num5</ref>,</highlight></codeline>
+<codeline lineno="88" refid="Driver__GPDMA_8h_1a0d6435d4292a14b4f4fe22b9d7914f04" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__GPDMA_8h_1a0d6435d4292a14b4f4fe22b9d7914f04" kindref="member">jpg_e_hs_num6</ref>,</highlight></codeline>
+<codeline lineno="89" refid="Driver__GPDMA_8h_1a2c163392e2336915e783fe39dcdc7215" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__GPDMA_8h_1a2c163392e2336915e783fe39dcdc7215" kindref="member">jpg_p_hs_num7</ref>,</highlight></codeline>
+<codeline lineno="90" refid="Driver__GPDMA_8h_1a4fd19eb98c8628e84bd3132e20f8e94d" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__GPDMA_8h_1a4fd19eb98c8628e84bd3132e20f8e94d" kindref="member">apc_tx0_hs_num8</ref>,</highlight></codeline>
+<codeline lineno="91" refid="Driver__GPDMA_8h_1acad5617e45dcf426a87835114f5c370e" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__GPDMA_8h_1acad5617e45dcf426a87835114f5c370e" kindref="member">apc_tx1_hs_num9</ref>,</highlight></codeline>
+<codeline lineno="92" refid="Driver__GPDMA_8h_1a8142c95a49ef59ee45f13f786ca64721" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__GPDMA_8h_1a8142c95a49ef59ee45f13f786ca64721" kindref="member">apc_tx2_hs_num10</ref>,</highlight></codeline>
+<codeline lineno="93" refid="Driver__GPDMA_8h_1af5d58631d436f15877480adc6bb06dd3" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__GPDMA_8h_1af5d58631d436f15877480adc6bb06dd3" kindref="member">apc_rx0_hs_num11</ref>,</highlight></codeline>
+<codeline lineno="94" refid="Driver__GPDMA_8h_1a17a0317bbbe6401d623940466d5a5eb1" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__GPDMA_8h_1a17a0317bbbe6401d623940466d5a5eb1" kindref="member">apc_rx1_hs_num12</ref>,</highlight></codeline>
+<codeline lineno="95" refid="Driver__GPDMA_8h_1a2bb5ceb6b4490a3e47e144acb612f770" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__GPDMA_8h_1a2bb5ceb6b4490a3e47e144acb612f770" kindref="member">apc_rx2_hs_num13</ref>,</highlight></codeline>
+<codeline lineno="96" refid="Driver__GPDMA_8h_1ac5c6af6ba4fdad1668e97036d0bcb1a5" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__GPDMA_8h_1ac5c6af6ba4fdad1668e97036d0bcb1a5" kindref="member">apc_rx3_hs_num14</ref>,</highlight></codeline>
+<codeline lineno="97" refid="Driver__GPDMA_8h_1a9d592dde3c614381e96fb5ca90ede114" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__GPDMA_8h_1a9d592dde3c614381e96fb5ca90ede114" kindref="member">apc_tx3_hs_num15</ref>,</highlight></codeline>
+<codeline lineno="98"><highlight class="normal"></highlight></codeline>
+<codeline lineno="99"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>dma<sp/>select<sp/>1</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="100" refid="Driver__GPDMA_8h_1ab0f4f3e7c6e545fa1ffedd74cd17d308" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__GPDMA_8h_1ab0f4f3e7c6e545fa1ffedd74cd17d308" kindref="member">aes_ingress_hs_num6</ref><sp/>=<sp/>0x16,</highlight></codeline>
+<codeline lineno="101" refid="Driver__GPDMA_8h_1a97c415b68a9647ca983631e5666f08de" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__GPDMA_8h_1a97c415b68a9647ca983631e5666f08de" kindref="member">aes_engress_hs_num7</ref><sp/>=<sp/>0x17,</highlight></codeline>
+<codeline lineno="102"><highlight class="normal"></highlight></codeline>
+<codeline lineno="103"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>dma<sp/>select<sp/>2</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="104" refid="Driver__GPDMA_8h_1a2c419398ebdcc55b78c03d11a9e2f56e" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__GPDMA_8h_1a2c419398ebdcc55b78c03d11a9e2f56e" kindref="member">aes_ingress_hs_num14</ref><sp/>=<sp/>0x2E,</highlight></codeline>
+<codeline lineno="105" refid="Driver__GPDMA_8h_1a300d1bc490909da95e92a1391c37e409" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__GPDMA_8h_1a300d1bc490909da95e92a1391c37e409" kindref="member">aes_engress_hs_num15</ref><sp/>=<sp/>0x2F,</highlight></codeline>
+<codeline lineno="106"><highlight class="normal"></highlight></codeline>
+<codeline lineno="107" refid="Driver__GPDMA_8h_1a113093522580da7f84c3c788848b0cfa" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__GPDMA_8h_1a113093522580da7f84c3c788848b0cfa" kindref="member">hs_max</ref><sp/>=<sp/>0x30,</highlight></codeline>
+<codeline lineno="108" refid="Driver__GPDMA_8h_1a7ca95e28310bf54ecc63bab306ca0df0" refkind="member"><highlight class="normal">}<sp/><ref refid="Driver__GPDMA_8h_1a7ca95e28310bf54ecc63bab306ca0df0" kindref="member">csk_handshake_num_t</ref>;</highlight></codeline>
+<codeline lineno="109"><highlight class="normal"></highlight></codeline>
+<codeline lineno="110" refid="Driver__GPDMA_8h_1a06230a9129db0ac4426d54b6b6588f71" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_GPDMA_EVENT_TRANSFER_DONE<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(1UL<sp/>&lt;&lt;<sp/>0)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="111" refid="Driver__GPDMA_8h_1a726338a7dd420a16d0872a44e2d4a569" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_GPDMA_EVENT_PIPO0_DONE<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(1UL<sp/>&lt;&lt;<sp/>1)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="112" refid="Driver__GPDMA_8h_1ab71210b3e003dd4b007145f52a63d35c" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_GPDMA_EVENT_PIPO1_DONE<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(1UL<sp/>&lt;&lt;<sp/>2)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="113"><highlight class="normal"></highlight></codeline>
+<codeline lineno="114" refid="Driver__GPDMA_8h_1a434c92016b92f891b2ff911c10e9cb0a" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/>void</highlight></codeline>
+<codeline lineno="115"><highlight class="normal">(*<ref refid="Driver__GPDMA_8h_1a434c92016b92f891b2ff911c10e9cb0a" kindref="member">CSK_GPDMA_SignalEvent_t</ref>)(uint32_t<sp/>event,<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/>workspace);</highlight></codeline>
+<codeline lineno="116"><highlight class="normal"></highlight></codeline>
+<codeline lineno="117" refid="Driver__GPDMA_8h_1a86fa293aad81a661ec6efd5dd575abde" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_GPDMA_STATUS_ERROR<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(CSK_DRIVER_ERROR_SPECIFIC<sp/>-<sp/>1)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="118" refid="Driver__GPDMA_8h_1a226df23cf9cebc3b7e08433044b2b2ff" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_GPDMA_MODE_ERROR<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(CSK_DRIVER_ERROR_SPECIFIC<sp/>-<sp/>2)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="119" refid="Driver__GPDMA_8h_1a91b557337f37606f16384aeb2eee0e01" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_GPDMA_UNKNOWN_ERROR<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(CSK_DRIVER_ERROR_SPECIFIC<sp/>-<sp/>3)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="120"><highlight class="normal"></highlight></codeline>
+<codeline lineno="121"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal">_csk_gpdma_init<sp/>{</highlight></codeline>
+<codeline lineno="122"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__GPDMA_8h_1aeb35096a4bab85870904779f0bd5fe2e" kindref="member">csk_gpdma_ch_t</ref><sp/>dma_ch;</highlight></codeline>
+<codeline lineno="123"><highlight class="normal"></highlight></codeline>
+<codeline lineno="124"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__GPDMA_8h_1a676e913266b1471167944264d9ab681d" kindref="member">csk_gpdma_burst_len_t</ref><sp/>burst_len;</highlight></codeline>
+<codeline lineno="125"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__GPDMA_8h_1a5cbdb3d4ceb99e02486c4ae7c3c9f748" kindref="member">csk_gpdma_sample_unit_t</ref><sp/>sample_unit;</highlight></codeline>
+<codeline lineno="126"><highlight class="normal"></highlight></codeline>
+<codeline lineno="127"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__GPDMA_8h_1a0a0cd2463a495d333e9b49ed0513b630" kindref="member">csk_address_mode_t</ref><sp/>src_mode;</highlight></codeline>
+<codeline lineno="128"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__GPDMA_8h_1a0a0cd2463a495d333e9b49ed0513b630" kindref="member">csk_address_mode_t</ref><sp/>dst_mode;</highlight></codeline>
+<codeline lineno="129"><highlight class="normal"></highlight></codeline>
+<codeline lineno="130"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__GPDMA_8h_1a2f6f9e93b08918b917af0ab7d03c17c6" kindref="member">csk_tfr_mode_t</ref><sp/>tfr_mode;</highlight></codeline>
+<codeline lineno="131"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__GPDMA_8h_1a8e32e8c2016aeed0a68381745e5cee9d" kindref="member">csk_inc_mode_t</ref><sp/>src_inc_mode;</highlight></codeline>
+<codeline lineno="132"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__GPDMA_8h_1a8e32e8c2016aeed0a68381745e5cee9d" kindref="member">csk_inc_mode_t</ref><sp/>dst_inc_mode;</highlight></codeline>
+<codeline lineno="133"><highlight class="normal"></highlight></codeline>
+<codeline lineno="134"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>sample<sp/>unit</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="135"><highlight class="normal"><sp/><sp/><sp/><sp/>uint8_t<sp/>gather_en;</highlight></codeline>
+<codeline lineno="136"><highlight class="normal"><sp/><sp/><sp/><sp/>uint8_t<sp/>gather_counter;</highlight></codeline>
+<codeline lineno="137"><highlight class="normal"><sp/><sp/><sp/><sp/>uint16_t<sp/>gather_interval;</highlight></codeline>
+<codeline lineno="138"><highlight class="normal"><sp/><sp/><sp/><sp/>uint8_t<sp/>scatter_en;</highlight></codeline>
+<codeline lineno="139"><highlight class="normal"><sp/><sp/><sp/><sp/>uint8_t<sp/>scatter_counter;</highlight></codeline>
+<codeline lineno="140"><highlight class="normal"><sp/><sp/><sp/><sp/>uint16_t<sp/>scatter_interval;</highlight></codeline>
+<codeline lineno="141"><highlight class="normal"></highlight></codeline>
+<codeline lineno="142"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__GPDMA_8h_1a141ab0b775a32ed4e1a0748d2323cd3a" kindref="member">csk_prio_mode_t</ref><sp/>prio_lvl;</highlight></codeline>
+<codeline lineno="143"><highlight class="normal"></highlight></codeline>
+<codeline lineno="144"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__GPDMA_8h_1a7ca95e28310bf54ecc63bab306ca0df0" kindref="member">csk_handshake_num_t</ref><sp/>handshake;</highlight></codeline>
+<codeline lineno="145" refid="Driver__GPDMA_8h_1a7d16e4579f63b360c67b4a8fa1c34f72" refkind="member"><highlight class="normal">}<sp/><ref refid="Driver__GPDMA_8h_1a7d16e4579f63b360c67b4a8fa1c34f72" kindref="member">csk_gpdma_init_t</ref>;</highlight></codeline>
+<codeline lineno="146"><highlight class="normal"></highlight></codeline>
+<codeline lineno="147"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal">_csk_gpdma_scatt_gath<sp/>{</highlight></codeline>
+<codeline lineno="148"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>scatter<sp/>gather</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="149"><highlight class="normal"><sp/><sp/><sp/><sp/>uint8_t<sp/>gather_en;</highlight></codeline>
+<codeline lineno="150"><highlight class="normal"><sp/><sp/><sp/><sp/>uint8_t<sp/>gather_counter;</highlight></codeline>
+<codeline lineno="151"><highlight class="normal"><sp/><sp/><sp/><sp/>uint16_t<sp/>gather_interval;</highlight></codeline>
+<codeline lineno="152"><highlight class="normal"><sp/><sp/><sp/><sp/>uint8_t<sp/>scatter_en;</highlight></codeline>
+<codeline lineno="153"><highlight class="normal"><sp/><sp/><sp/><sp/>uint8_t<sp/>scatter_counter;</highlight></codeline>
+<codeline lineno="154"><highlight class="normal"><sp/><sp/><sp/><sp/>uint16_t<sp/>scatter_interval;</highlight></codeline>
+<codeline lineno="155"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>address<sp/>mode<sp/>(ignore<sp/>if<sp/>0xff)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="156"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__GPDMA_8h_1a0a0cd2463a495d333e9b49ed0513b630" kindref="member">csk_address_mode_t</ref><sp/>src_mode;</highlight></codeline>
+<codeline lineno="157"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__GPDMA_8h_1a0a0cd2463a495d333e9b49ed0513b630" kindref="member">csk_address_mode_t</ref><sp/>dst_mode;</highlight></codeline>
+<codeline lineno="158" refid="Driver__GPDMA_8h_1ae690f6eb6e24a28d99381a1097bf2cda" refkind="member"><highlight class="normal">}<sp/><ref refid="Driver__GPDMA_8h_1ae690f6eb6e24a28d99381a1097bf2cda" kindref="member">csk_gpdma_scatt_gath_t</ref>;</highlight></codeline>
+<codeline lineno="159"><highlight class="normal"></highlight></codeline>
+<codeline lineno="160"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal">_csk_gpdma_info<sp/>{</highlight></codeline>
+<codeline lineno="161"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__GPDMA_8h_1a22c655be2fde22aad35e81a518680ec9" kindref="member">csk_gpdma_status_t</ref><sp/>status;</highlight></codeline>
+<codeline lineno="162"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/>cur_src_addr;</highlight></codeline>
+<codeline lineno="163"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/>cur_dst_addr;</highlight></codeline>
+<codeline lineno="164" refid="Driver__GPDMA_8h_1a60be794367d6b8831ff7dd610b27dfaa" refkind="member"><highlight class="normal">}<sp/><ref refid="Driver__GPDMA_8h_1a60be794367d6b8831ff7dd610b27dfaa" kindref="member">csk_gpdma_info_t</ref>;</highlight></codeline>
+<codeline lineno="165"><highlight class="normal"></highlight></codeline>
+<codeline lineno="166"><highlight class="normal">int32_t</highlight></codeline>
+<codeline lineno="167"><highlight class="normal"><ref refid="Driver__GPDMA_8h_1ae131c6995cf34b579bee4d9d697f1d55" kindref="member">GPDMA_Initialize</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="168"><highlight class="normal"></highlight></codeline>
+<codeline lineno="169"><highlight class="normal">int32_t</highlight></codeline>
+<codeline lineno="170"><highlight class="normal"><ref refid="Driver__GPDMA_8h_1aef926c1ab43f9fa6df2b0c24956adc0e" kindref="member">GPDMA_Uninitialize</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="171"><highlight class="normal"></highlight></codeline>
+<codeline lineno="172"><highlight class="normal">int32_t</highlight></codeline>
+<codeline lineno="173"><highlight class="normal"><ref refid="Driver__GPDMA_8h_1a49134dff6a4c9dfa79f3d2b8c78d118d" kindref="member">GPDMA_Config</ref>(<ref refid="Driver__GPDMA_8h_1a7d16e4579f63b360c67b4a8fa1c34f72" kindref="member">csk_gpdma_init_t</ref>*<sp/>res,<sp/><ref refid="Driver__GPDMA_8h_1a434c92016b92f891b2ff911c10e9cb0a" kindref="member">CSK_GPDMA_SignalEvent_t</ref><sp/>cb_event,<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/>workspace);</highlight></codeline>
+<codeline lineno="174"><highlight class="normal"></highlight></codeline>
+<codeline lineno="175"><highlight class="normal">int32_t</highlight></codeline>
+<codeline lineno="176"><highlight class="normal"><ref refid="Driver__GPDMA_8h_1a8b272936f1e48120de45f8556618c4f3" kindref="member">GPDMA_Config_Scatt_Gath</ref>(<ref refid="Driver__GPDMA_8h_1aeb35096a4bab85870904779f0bd5fe2e" kindref="member">csk_gpdma_ch_t</ref><sp/>ch,<sp/><ref refid="Driver__GPDMA_8h_1ae690f6eb6e24a28d99381a1097bf2cda" kindref="member">csk_gpdma_scatt_gath_t</ref>*<sp/>sg);<sp/></highlight><highlight class="comment">//<sp/>Configure<sp/>Scatter-Gather<sp/>ONLY!</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="177"><highlight class="normal"></highlight></codeline>
+<codeline lineno="178"><highlight class="normal">int32_t<sp/></highlight><highlight class="comment">//<sp/>src_mode<sp/>/<sp/>dst_mode<sp/>=<sp/>0xff,<sp/>don&apos;t<sp/>change<sp/>its<sp/>original<sp/>value...</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="179"><highlight class="normal"><ref refid="Driver__GPDMA_8h_1a0cc0b207bcb6f31fed17cbdd79919126" kindref="member">GPDMA_Config_Addr_Mode</ref>(<ref refid="Driver__GPDMA_8h_1aeb35096a4bab85870904779f0bd5fe2e" kindref="member">csk_gpdma_ch_t</ref><sp/>ch,<sp/><ref refid="Driver__GPDMA_8h_1a0a0cd2463a495d333e9b49ed0513b630" kindref="member">csk_address_mode_t</ref><sp/>src_mode,<sp/><ref refid="Driver__GPDMA_8h_1a0a0cd2463a495d333e9b49ed0513b630" kindref="member">csk_address_mode_t</ref><sp/>dst_mode);<sp/></highlight><highlight class="comment">//<sp/>Configure<sp/>address_mode<sp/>ONLY!</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="180"><highlight class="normal"></highlight></codeline>
+<codeline lineno="181"><highlight class="normal">int32_t<sp/></highlight><highlight class="comment">//<sp/>src_mode_p<sp/>/<sp/>dst_mode_p<sp/>=<sp/>NULL,<sp/>don&apos;t<sp/>care<sp/>its<sp/>address<sp/>mode...</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="182"><highlight class="normal"><ref refid="Driver__GPDMA_8h_1a2208828171fcb1befc2ac49da50ea460" kindref="member">GPDMA_Get_Addr_Mode</ref>(<ref refid="Driver__GPDMA_8h_1aeb35096a4bab85870904779f0bd5fe2e" kindref="member">csk_gpdma_ch_t</ref><sp/>ch,<sp/><ref refid="Driver__GPDMA_8h_1a0a0cd2463a495d333e9b49ed0513b630" kindref="member">csk_address_mode_t</ref><sp/>*src_mode_p,<sp/><ref refid="Driver__GPDMA_8h_1a0a0cd2463a495d333e9b49ed0513b630" kindref="member">csk_address_mode_t</ref><sp/>*dst_mode_p);</highlight></codeline>
+<codeline lineno="183"><highlight class="normal"></highlight></codeline>
+<codeline lineno="184"><highlight class="normal">int32_t</highlight></codeline>
+<codeline lineno="185"><highlight class="normal"><ref refid="Driver__GPDMA_8h_1a2600619a51c2915ad59c535ead1da3fd" kindref="member">GPDMA_Start_Normal</ref>(<ref refid="Driver__GPDMA_8h_1aeb35096a4bab85870904779f0bd5fe2e" kindref="member">csk_gpdma_ch_t</ref><sp/>ch,<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/>src,<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/>dst,<sp/>uint32_t<sp/>sample_len);</highlight></codeline>
+<codeline lineno="186"><highlight class="normal"></highlight></codeline>
+<codeline lineno="187"><highlight class="normal"></highlight></codeline>
+<codeline lineno="188"><highlight class="normal"></highlight><highlight class="preprocessor">#if<sp/>GPDMAC_ARCS_D0</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="189"><highlight class="normal">int32_t</highlight></codeline>
+<codeline lineno="190" refid="Driver__GPDMA_8h_1a9abb734ca8c229b95c0d436b89a73b75" refkind="member"><highlight class="normal"><ref refid="Driver__GPDMA_8h_1a9abb734ca8c229b95c0d436b89a73b75" kindref="member">GPDMA_Start_PiPoEx</ref>(<ref refid="Driver__GPDMA_8h_1aeb35096a4bab85870904779f0bd5fe2e" kindref="member">csk_gpdma_ch_t</ref><sp/>ch,<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/>src0,<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/>src1,<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/>dst0,<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/>dst1,<sp/>uint32_t<sp/>sample_len,<sp/>uint32_t<sp/>sample_len1);</highlight></codeline>
+<codeline lineno="191"><highlight class="normal"></highlight></codeline>
+<codeline lineno="192"><highlight class="normal">int32_t<sp/></highlight><highlight class="comment">//<sp/>flags<sp/>=<sp/>1<sp/>indicates<sp/>Stop<sp/>PingPing<sp/>after<sp/>this<sp/>block<sp/>transfer</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="193" refid="Driver__GPDMA_8h_1ae1de669fc6db590101919bbdf3f3be33" refkind="member"><highlight class="normal"><ref refid="Driver__GPDMA_8h_1ae1de669fc6db590101919bbdf3f3be33" kindref="member">GPDMA_PiPo_ReloadEx</ref>(<ref refid="Driver__GPDMA_8h_1aeb35096a4bab85870904779f0bd5fe2e" kindref="member">csk_gpdma_ch_t</ref><sp/>ch,<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/>src,<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/>dst,<sp/>uint32_t<sp/>sample_len,<sp/>uint32_t<sp/>flags);</highlight></codeline>
+<codeline lineno="194"><highlight class="normal"></highlight></codeline>
+<codeline lineno="195"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Obsolete<sp/>API,<sp/>compatible<sp/>with<sp/>ARCS<sp/>C0.<sp/>GPDMA_Start_PiPoEx<sp/>is<sp/>recommended<sp/>on<sp/>ARCS<sp/>D0.</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="196" refid="Driver__GPDMA_8h_1a215ffe0906a51158e0d8db4354b9417f" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>GPDMA_Start_PiPo(ch,<sp/>src0,<sp/>src1,<sp/>dst0,<sp/>dst1,<sp/>sample_len)<sp/><sp/><sp/>\</highlight></codeline>
+<codeline lineno="197"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>GPDMA_Start_PiPoEx(ch,<sp/>src0,<sp/>src1,<sp/>dst0,<sp/>dst1,<sp/>sample_len,<sp/>sample_len)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="198"><highlight class="normal"></highlight></codeline>
+<codeline lineno="199"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Obsolete<sp/>API,<sp/>compatible<sp/>with<sp/>ARCS<sp/>C0.<sp/>GPDMA_PiPo_ReloadEx<sp/>is<sp/>recommended<sp/>on<sp/>ARCS<sp/>D0.</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="200" refid="Driver__GPDMA_8h_1a76dbabbf88fb18a10c5b5c3d2698c9ef" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>GPDMA_PiPo_Reload(...)<sp/><sp/>\</highlight></codeline>
+<codeline lineno="201"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>GPDMA_PiPo_ReloadEx(__VA_ARGS__,<sp/>0,<sp/>0)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="202"><highlight class="normal"></highlight></codeline>
+<codeline lineno="203"><highlight class="normal"></highlight><highlight class="preprocessor">#else</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="204"><highlight class="normal">int32_t</highlight></codeline>
+<codeline lineno="205"><highlight class="normal"><ref refid="Driver__GPDMA_8h_1a215ffe0906a51158e0d8db4354b9417f" kindref="member">GPDMA_Start_PiPo</ref>(<ref refid="Driver__GPDMA_8h_1aeb35096a4bab85870904779f0bd5fe2e" kindref="member">csk_gpdma_ch_t</ref><sp/>ch,<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/>src0,<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/>src1,<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/>dst0,<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/>dst1,<sp/>uint32_t<sp/>sample_len);</highlight></codeline>
+<codeline lineno="206"><highlight class="normal"></highlight></codeline>
+<codeline lineno="207"><highlight class="normal">int32_t</highlight></codeline>
+<codeline lineno="208"><highlight class="normal"><ref refid="Driver__GPDMA_8h_1a76dbabbf88fb18a10c5b5c3d2698c9ef" kindref="member">GPDMA_PiPo_Reload</ref>(<ref refid="Driver__GPDMA_8h_1aeb35096a4bab85870904779f0bd5fe2e" kindref="member">csk_gpdma_ch_t</ref><sp/>ch,<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/>src,<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/>dst);</highlight></codeline>
+<codeline lineno="209"><highlight class="normal"></highlight></codeline>
+<codeline lineno="210"><highlight class="normal"></highlight><highlight class="preprocessor">#endif<sp/></highlight><highlight class="comment">//<sp/>GPDMAC_ARCS_D0</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="211"><highlight class="normal"></highlight></codeline>
+<codeline lineno="212"><highlight class="normal">int32_t</highlight></codeline>
+<codeline lineno="213"><highlight class="normal"><ref refid="Driver__GPDMA_8h_1a6755ec42a6bff9b405d8e2c35261aa4f" kindref="member">GPDMA_Stop</ref>(<ref refid="Driver__GPDMA_8h_1aeb35096a4bab85870904779f0bd5fe2e" kindref="member">csk_gpdma_ch_t</ref><sp/>ch);</highlight></codeline>
+<codeline lineno="214"><highlight class="normal"></highlight></codeline>
+<codeline lineno="215"><highlight class="normal">int32_t</highlight></codeline>
+<codeline lineno="216"><highlight class="normal"><ref refid="Driver__GPDMA_8h_1a5b2a9b511f2adb98d64b75239c55565e" kindref="member">GPDMA_Resume</ref>(<ref refid="Driver__GPDMA_8h_1aeb35096a4bab85870904779f0bd5fe2e" kindref="member">csk_gpdma_ch_t</ref><sp/>ch);</highlight></codeline>
+<codeline lineno="217"><highlight class="normal"></highlight></codeline>
+<codeline lineno="218"><highlight class="normal">uint32_t</highlight></codeline>
+<codeline lineno="219"><highlight class="normal"><ref refid="Driver__GPDMA_8h_1a3d75ba443640f9ad00a3d6ce52f65a1c" kindref="member">GPDMA_GetCnt</ref>(<ref refid="Driver__GPDMA_8h_1aeb35096a4bab85870904779f0bd5fe2e" kindref="member">csk_gpdma_ch_t</ref><sp/>ch,<sp/>uint32_t*<sp/>sample_len);</highlight></codeline>
+<codeline lineno="220"><highlight class="normal"></highlight></codeline>
+<codeline lineno="221"><highlight class="normal"></highlight><highlight class="comment">//<sp/>pipo_sel:<sp/>0<sp/>indicates<sp/>ping<sp/>block,<sp/>1<sp/>indicates<sp/>pong<sp/>block,<sp/>-1<sp/>indicate<sp/>last<sp/>done<sp/>block<sp/>(ping<sp/>or<sp/>pong)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="222"><highlight class="normal"></highlight><highlight class="comment">//<sp/>src/dst<sp/>:<sp/>return<sp/>source/destination<sp/>address<sp/>of<sp/>the<sp/>ping/pong<sp/>block<sp/>if<sp/>NOT<sp/>NULL</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="223"><highlight class="normal">uint32_t</highlight></codeline>
+<codeline lineno="224"><highlight class="normal"><ref refid="Driver__GPDMA_8h_1af3d3360ec17d7c32605665d9594c9787" kindref="member">GPDMA_GetCnt_PiPoBlk</ref>(<ref refid="Driver__GPDMA_8h_1aeb35096a4bab85870904779f0bd5fe2e" kindref="member">csk_gpdma_ch_t</ref><sp/>ch,<sp/>int8_t<sp/>pipo_sel,<sp/>uint32_t<sp/>*src,<sp/>uint32_t<sp/>*dst);</highlight></codeline>
+<codeline lineno="225"><highlight class="normal"></highlight></codeline>
+<codeline lineno="226"><highlight class="normal">int32_t</highlight></codeline>
+<codeline lineno="227"><highlight class="normal"><ref refid="Driver__GPDMA_8h_1ab203d21e9e33fe59d320ed4eacc1dfa7" kindref="member">GPDMA_GetStatus</ref>(<ref refid="Driver__GPDMA_8h_1aeb35096a4bab85870904779f0bd5fe2e" kindref="member">csk_gpdma_ch_t</ref><sp/>ch,<sp/><ref refid="Driver__GPDMA_8h_1a60be794367d6b8831ff7dd610b27dfaa" kindref="member">csk_gpdma_info_t</ref>*<sp/><ref refid="calendar_8c_1a5cc31ac0072717b159aafb00af0721af" kindref="member">info</ref>);</highlight></codeline>
+<codeline lineno="228"><highlight class="normal"></highlight></codeline>
+<codeline lineno="229"><highlight class="normal"></highlight><highlight class="preprocessor">#endif<sp/></highlight><highlight class="comment">/*<sp/>ListenAI_INCLUDE_DRIVER_GPDMA_H_<sp/>*/</highlight><highlight class="preprocessor"></highlight></codeline>
+    </programlisting>
+    <location file="arcs-base/hal/chip/arcs/include/Driver_GPDMA.h"/>
+  </compounddef>
+</doxygen>

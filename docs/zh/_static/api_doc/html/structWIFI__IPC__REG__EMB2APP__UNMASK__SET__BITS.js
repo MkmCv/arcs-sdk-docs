@@ -1,0 +1,4 @@
+var structWIFI__IPC__REG__EMB2APP__UNMASK__SET__BITS =
+[
+    [ "EMB2APP_UNMASK", "structWIFI__IPC__REG__EMB2APP__UNMASK__SET__BITS.html#af9bd213118ed9076ecd7b5e81f6b52e1", null ]
+];

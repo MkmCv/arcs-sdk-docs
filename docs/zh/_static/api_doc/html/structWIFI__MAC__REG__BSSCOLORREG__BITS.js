@@ -1,0 +1,8 @@
+var structWIFI__MAC__REG__BSSCOLORREG__BITS =
+[
+    [ "BSSCOLOR", "structWIFI__MAC__REG__BSSCOLORREG__BITS.html#ac943687c6948bdbb4a76f799407d8b91", null ],
+    [ "BSSCOLOREN", "structWIFI__MAC__REG__BSSCOLORREG__BITS.html#a090acbd80ec844220626c97b728605ee", null ],
+    [ "PARTIALBSSCOLOREN", "structWIFI__MAC__REG__BSSCOLORREG__BITS.html#a342be5c58df710db653b5b172c7bd038", null ],
+    [ "RESV_10_31", "structWIFI__MAC__REG__BSSCOLORREG__BITS.html#aa2dcf9e43db25c39b81e2e8521393eb6", null ],
+    [ "RESV_6_7", "structWIFI__MAC__REG__BSSCOLORREG__BITS.html#a635bd8c0433027efc6b7849567b5cb1d", null ]
+];

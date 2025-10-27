@@ -1,0 +1,8 @@
+var structBLE__REG__BLE__RADIOPWRUPDN0__BITS =
+[
+    [ "BLE_RXPWRUP0", "structBLE__REG__BLE__RADIOPWRUPDN0__BITS.html#a7cdcd9036de158739f2150e1d00331f4", null ],
+    [ "BLE_SYNC_POSITION0", "structBLE__REG__BLE__RADIOPWRUPDN0__BITS.html#ac6d45baa21e60e2c7e51d5d771dbdb2f", null ],
+    [ "BLE_TXPWRDN0", "structBLE__REG__BLE__RADIOPWRUPDN0__BITS.html#a688f0a1623a18455a20dfbd8a63be211", null ],
+    [ "BLE_TXPWRUP0", "structBLE__REG__BLE__RADIOPWRUPDN0__BITS.html#afcd7cc79d3557470c2919d36610f9d14", null ],
+    [ "RESV_15_15", "structBLE__REG__BLE__RADIOPWRUPDN0__BITS.html#ac81ef3e63a3b1272cb8ecb3e095e42f6", null ]
+];

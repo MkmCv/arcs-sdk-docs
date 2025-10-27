@@ -1,0 +1,7 @@
+var structGP__DMAC__REG__DMA__SCATTER__GATHER__CTRL__CH2__BITS =
+[
+    [ "CFG_DSC_CH2", "structGP__DMAC__REG__DMA__SCATTER__GATHER__CTRL__CH2__BITS.html#aba74a50a1d55693dfb95d63296f37fd0", null ],
+    [ "CFG_DSI_CH2", "structGP__DMAC__REG__DMA__SCATTER__GATHER__CTRL__CH2__BITS.html#ae7f361142dbc96bda6f4ff7da3417b85", null ],
+    [ "CFG_SGC_CH2", "structGP__DMAC__REG__DMA__SCATTER__GATHER__CTRL__CH2__BITS.html#aeeb4a3543cd373b333cd867330381917", null ],
+    [ "CFG_SGI_CH2", "structGP__DMAC__REG__DMA__SCATTER__GATHER__CTRL__CH2__BITS.html#a19719d8886856fd522f8d78c830dbf25", null ]
+];

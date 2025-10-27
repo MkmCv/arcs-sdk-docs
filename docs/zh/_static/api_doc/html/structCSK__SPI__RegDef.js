@@ -1,0 +1,25 @@
+var structCSK__SPI__RegDef =
+[
+    [ "ADDR", "structCSK__SPI__RegDef.html#ab32f42e9f01c6595792c664668254695", null ],
+    [ "CMD", "structCSK__SPI__RegDef.html#a649b40eec8ebe303a89caf51d84818cc", null ],
+    [ "CONFIG", "structCSK__SPI__RegDef.html#a47aaf94c87e4091a4cd46bd561e72e14", null ],
+    [ "CTRL", "structCSK__SPI__RegDef.html#a35ed8b1344fb703a49506f0a3a5599dc", null ],
+    [ "DATA", "structCSK__SPI__RegDef.html#aeee55acee0e26ce2eda50c93dc4f4d9e", null ],
+    [ "DIRECTIO", "structCSK__SPI__RegDef.html#aa6e328b5243ae2056a387814dd5f70a6", null ],
+    [ "IDREV", "structCSK__SPI__RegDef.html#aa59878a98d4a34fa05ce13cba4316c16", null ],
+    [ "INTREN", "structCSK__SPI__RegDef.html#a1f66d93a254637c4201821e4858f888f", null ],
+    [ "INTRST", "structCSK__SPI__RegDef.html#a5879406312d95001c1eaed8bf1668d87", null ],
+    [ "MEMCTRL", "structCSK__SPI__RegDef.html#a7d37b1989d4e98ba6b2683c7abc2bc29", null ],
+    [ "RD_LEN", "structCSK__SPI__RegDef.html#a8aed2c2a0ffb92505417209ceda11f87", null ],
+    [ "RESERVED0", "structCSK__SPI__RegDef.html#adf03c0d21ff680d698d751726a431688", null ],
+    [ "RESERVED2", "structCSK__SPI__RegDef.html#add9da68feb35887f2a01d29ee090ede9", null ],
+    [ "RESERVED3", "structCSK__SPI__RegDef.html#afc9b754696ba9e9b9db2a9022ab0b019", null ],
+    [ "RESERVED4", "structCSK__SPI__RegDef.html#a27d643e6142e3a80ebe5d6bee93bae66", null ],
+    [ "SLVDATACNT", "structCSK__SPI__RegDef.html#afdd6b5f650ff2e5268449f9bcd3c1d3c", null ],
+    [ "SLVST", "structCSK__SPI__RegDef.html#a4e9104741882c3b7ee85850ab4c2c045", null ],
+    [ "STATUS", "structCSK__SPI__RegDef.html#a1a355c3ea9e0a53522dcb28592a1aaba", null ],
+    [ "TIMING", "structCSK__SPI__RegDef.html#a48082b75156af5d1c897e3e750044a0e", null ],
+    [ "TRANSCTRL", "structCSK__SPI__RegDef.html#a713f6435fe70a4fd73e1c279a422aa14", null ],
+    [ "TRANSFMT", "structCSK__SPI__RegDef.html#a529d8593413e87e0c73fc262923ea036", null ],
+    [ "WR_LEN", "structCSK__SPI__RegDef.html#af856964bddb92a5d20e7a84968c63101", null ]
+];

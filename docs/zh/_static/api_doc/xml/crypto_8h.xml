@@ -1,0 +1,1598 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="crypto_8h" kind="file" language="C++">
+    <compoundname>crypto.h</compoundname>
+    <includes refid="crypto__aes__reg_8h" local="yes">crypto_aes_reg.h</includes>
+    <includes refid="crypto__hsu__reg_8h" local="yes">crypto_hsu_reg.h</includes>
+    <includes refid="crypto__ecc__reg_8h" local="yes">crypto_ecc_reg.h</includes>
+    <includes refid="Driver__CRYPTO_8h" local="yes">Driver_CRYPTO.h</includes>
+    <includes refid="arcs__ap_8h" local="yes">arcs_ap.h</includes>
+    <includedby refid="crypto_8c" local="yes">arcs-base/hal/chip/arcs/driver/crypto/crypto.c</includedby>
+    <includedby refid="crypto__aes_8c" local="yes">arcs-base/hal/chip/arcs/driver/crypto/crypto_aes.c</includedby>
+    <includedby refid="crypto__ecc_8c" local="yes">arcs-base/hal/chip/arcs/driver/crypto/crypto_ecc.c</includedby>
+    <includedby refid="crypto__hsu_8c" local="yes">arcs-base/hal/chip/arcs/driver/crypto/crypto_hsu.c</includedby>
+    <includedby refid="crypto__rsa_8c" local="yes">arcs-base/hal/chip/arcs/driver/crypto/crypto_rsa.c</includedby>
+    <includedby refid="crypto__sha_8c" local="yes">arcs-base/hal/chip/arcs/driver/crypto/crypto_sha.c</includedby>
+    <includedby refid="crypto__sign_8c" local="yes">arcs-base/hal/chip/arcs/driver/crypto/crypto_sign.c</includedby>
+    <incdepgraph>
+      <node id="6">
+        <label>Driver_CRYPTO.h</label>
+        <link refid="Driver__CRYPTO_8h"/>
+        <childnode refid="7" relation="include">
+        </childnode>
+      </node>
+      <node id="7">
+        <label>Driver_Common.h</label>
+        <link refid="Driver__Common_8h"/>
+        <childnode refid="8" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="9" relation="include">
+        </childnode>
+      </node>
+      <node id="10">
+        <label>arcs_ap.h</label>
+        <link refid="arcs__ap_8h"/>
+        <childnode refid="8" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="11" relation="include">
+        </childnode>
+        <childnode refid="12" relation="include">
+        </childnode>
+        <childnode refid="13" relation="include">
+        </childnode>
+        <childnode refid="14" relation="include">
+        </childnode>
+        <childnode refid="15" relation="include">
+        </childnode>
+        <childnode refid="16" relation="include">
+        </childnode>
+        <childnode refid="17" relation="include">
+        </childnode>
+        <childnode refid="18" relation="include">
+        </childnode>
+        <childnode refid="19" relation="include">
+        </childnode>
+        <childnode refid="20" relation="include">
+        </childnode>
+        <childnode refid="21" relation="include">
+        </childnode>
+        <childnode refid="22" relation="include">
+        </childnode>
+        <childnode refid="23" relation="include">
+        </childnode>
+        <childnode refid="24" relation="include">
+        </childnode>
+        <childnode refid="25" relation="include">
+        </childnode>
+        <childnode refid="26" relation="include">
+        </childnode>
+        <childnode refid="27" relation="include">
+        </childnode>
+        <childnode refid="28" relation="include">
+        </childnode>
+        <childnode refid="29" relation="include">
+        </childnode>
+        <childnode refid="30" relation="include">
+        </childnode>
+        <childnode refid="31" relation="include">
+        </childnode>
+        <childnode refid="32" relation="include">
+        </childnode>
+        <childnode refid="33" relation="include">
+        </childnode>
+        <childnode refid="34" relation="include">
+        </childnode>
+        <childnode refid="35" relation="include">
+        </childnode>
+        <childnode refid="36" relation="include">
+        </childnode>
+        <childnode refid="37" relation="include">
+        </childnode>
+        <childnode refid="38" relation="include">
+        </childnode>
+        <childnode refid="39" relation="include">
+        </childnode>
+        <childnode refid="40" relation="include">
+        </childnode>
+        <childnode refid="41" relation="include">
+        </childnode>
+        <childnode refid="42" relation="include">
+        </childnode>
+        <childnode refid="43" relation="include">
+        </childnode>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="44" relation="include">
+        </childnode>
+        <childnode refid="45" relation="include">
+        </childnode>
+        <childnode refid="46" relation="include">
+        </childnode>
+        <childnode refid="47" relation="include">
+        </childnode>
+        <childnode refid="48" relation="include">
+        </childnode>
+        <childnode refid="49" relation="include">
+        </childnode>
+        <childnode refid="50" relation="include">
+        </childnode>
+        <childnode refid="51" relation="include">
+        </childnode>
+        <childnode refid="52" relation="include">
+        </childnode>
+        <childnode refid="53" relation="include">
+        </childnode>
+        <childnode refid="54" relation="include">
+        </childnode>
+        <childnode refid="55" relation="include">
+        </childnode>
+        <childnode refid="56" relation="include">
+        </childnode>
+        <childnode refid="57" relation="include">
+        </childnode>
+        <childnode refid="58" relation="include">
+        </childnode>
+      </node>
+      <node id="11">
+        <label>arcs_ap_base.h</label>
+        <link refid="arcs__ap__base_8h"/>
+      </node>
+      <node id="12">
+        <label>aon_ctrl_reg.h</label>
+        <link refid="aon__ctrl__reg_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="13">
+        <label>aon_iomux_reg.h</label>
+        <link refid="aon__iomux__reg_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="23">
+        <label>aon_timer_reg.h</label>
+        <link refid="aon__timer__reg_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="45">
+        <label>aon_wdt_reg.h</label>
+        <link refid="aon__wdt__reg_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="22">
+        <label>ap_cfg_reg.h</label>
+        <link refid="ap__cfg__reg_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="39">
+        <label>apc_reg.h</label>
+        <link refid="apc__reg_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="40">
+        <label>audio_codec_reg.h</label>
+        <link refid="audio__codec__reg_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="43">
+        <label>bt_ctrl_top_reg.h</label>
+        <link refid="bt__ctrl__top__reg_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="42">
+        <label>bt_modem_reg.h</label>
+        <link refid="bt__modem__reg_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="52">
+        <label>calendar_reg.h</label>
+        <link refid="calendar__reg_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="16">
+        <label>cmn_buscfg_reg.h</label>
+        <link refid="cmn__buscfg__reg_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="48">
+        <label>cmn_mailbox_reg.h</label>
+        <link refid="cmn__mailbox__reg_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="15">
+        <label>cmn_syscfg_reg.h</label>
+        <link refid="cmn__syscfg__reg_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="14">
+        <label>core_iomux_reg.h</label>
+        <link refid="core__iomux__reg_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="1">
+        <label>arcs-base/hal/chip/arcs/include/register/crypto.h</label>
+        <link refid="crypto_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="10" relation="include">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>crypto_aes_reg.h</label>
+        <link refid="crypto__aes__reg_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="5">
+        <label>crypto_ecc_reg.h</label>
+        <link refid="crypto__ecc__reg_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="4">
+        <label>crypto_hsu_reg.h</label>
+        <link refid="crypto__hsu__reg_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="17">
+        <label>dual_timer_reg.h</label>
+        <link refid="dual__timer__reg_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="46">
+        <label>efuse_ctrl_reg.h</label>
+        <link refid="efuse__ctrl__reg_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="41">
+        <label>flashc_reg.h</label>
+        <link refid="flashc__reg_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="47">
+        <label>gp_dmac_reg.h</label>
+        <link refid="gp__dmac__reg_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="29">
+        <label>gpadc_reg.h</label>
+        <link refid="gpadc__reg_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="18">
+        <label>gpio_reg.h</label>
+        <link refid="gpio__reg_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="27">
+        <label>gpt_reg.h</label>
+        <link refid="gpt__reg_8h"/>
+      </node>
+      <node id="30">
+        <label>i2c_reg.h</label>
+        <link refid="i2c__reg_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="37">
+        <label>image_d2blender_reg.h</label>
+        <link refid="image__d2blender__reg_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="35">
+        <label>image_vic_reg.h</label>
+        <link refid="image__vic__reg_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="31">
+        <label>ir_reg.h</label>
+        <link refid="ir__reg_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="36">
+        <label>jpeg_reg.h</label>
+        <link refid="jpeg__reg_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="44">
+        <label>keysense_reg.h</label>
+        <link refid="keysense__reg_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="49">
+        <label>new_dfe_reg.h</label>
+        <link refid="new__dfe__reg_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="19">
+        <label>psram_mc_reg.h</label>
+        <link refid="psram__mc__reg_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="33">
+        <label>qspi_lcd_reg.h</label>
+        <link refid="qspi__lcd__reg_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="34">
+        <label>qspi_sensor_in_reg.h</label>
+        <link refid="qspi__sensor__in__reg_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="20">
+        <label>rfif_reg.h</label>
+        <link refid="rfif__reg_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="38">
+        <label>rgb_interface_reg.h</label>
+        <link refid="rgb__interface__reg_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="26">
+        <label>sdiod_reg.h</label>
+        <link refid="sdiod__reg_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="25">
+        <label>sdioh_reg.h</label>
+        <link refid="sdioh__reg_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="32">
+        <label>spi_reg.h</label>
+        <link refid="spi__reg_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="28">
+        <label>trng_reg.h</label>
+        <link refid="trng__reg_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="21">
+        <label>uart_reg.h</label>
+        <link refid="uart__reg_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="24">
+        <label>usb_reg.h</label>
+        <link refid="usb__reg_8h"/>
+      </node>
+      <node id="51">
+        <label>wdt_reg.h</label>
+        <link refid="wdt__reg_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="53">
+        <label>wifi_crm_reg.h</label>
+        <link refid="wifi__crm__reg_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="50">
+        <label>wifi_ctrl_reg.h</label>
+        <link refid="wifi__ctrl__reg_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="56">
+        <label>wifi_la_reg.h</label>
+        <link refid="wifi__la__reg_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="55">
+        <label>wifi_mac_pl_reg.h</label>
+        <link refid="wifi__mac__pl__reg_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="54">
+        <label>wifi_mac_reg.h</label>
+        <link refid="wifi__mac__reg_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="57">
+        <label>nmsis_core.h</label>
+      </node>
+      <node id="9">
+        <label>stdbool.h</label>
+      </node>
+      <node id="8">
+        <label>stddef.h</label>
+      </node>
+      <node id="3">
+        <label>stdint.h</label>
+      </node>
+      <node id="58">
+        <label>system_RISCVN300.h</label>
+      </node>
+    </incdepgraph>
+    <invincdepgraph>
+      <node id="2">
+        <label>arcs-base/hal/chip/arcs/driver/crypto/crypto.c</label>
+        <link refid="crypto_8c"/>
+      </node>
+      <node id="3">
+        <label>arcs-base/hal/chip/arcs/driver/crypto/crypto_aes.c</label>
+        <link refid="crypto__aes_8c"/>
+      </node>
+      <node id="4">
+        <label>arcs-base/hal/chip/arcs/driver/crypto/crypto_ecc.c</label>
+        <link refid="crypto__ecc_8c"/>
+      </node>
+      <node id="5">
+        <label>arcs-base/hal/chip/arcs/driver/crypto/crypto_hsu.c</label>
+        <link refid="crypto__hsu_8c"/>
+      </node>
+      <node id="6">
+        <label>arcs-base/hal/chip/arcs/driver/crypto/crypto_rsa.c</label>
+        <link refid="crypto__rsa_8c"/>
+      </node>
+      <node id="7">
+        <label>arcs-base/hal/chip/arcs/driver/crypto/crypto_sha.c</label>
+        <link refid="crypto__sha_8c"/>
+      </node>
+      <node id="8">
+        <label>arcs-base/hal/chip/arcs/driver/crypto/crypto_sign.c</label>
+        <link refid="crypto__sign_8c"/>
+      </node>
+      <node id="1">
+        <label>arcs-base/hal/chip/arcs/include/register/crypto.h</label>
+        <link refid="crypto_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+      </node>
+    </invincdepgraph>
+    <innerclass refid="structCRYPTO__RESOURCES" prot="public">CRYPTO_RESOURCES</innerclass>
+    <sectiondef kind="define">
+      <memberdef kind="define" id="crypto_8h_1a173f65dd0bac70125e58118dcbff8eb6" prot="public" static="no">
+        <name>CRYPTO_AES_BLOCK_SIZE</name>
+        <initializer>(16)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/crypto.h" line="20" column="9" bodyfile="arcs-base/hal/chip/arcs/include/register/crypto.h" bodystart="20" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="crypto_8h_1aa3f0b96f34483997fa22a3a1fa8b7306" prot="public" static="no">
+        <name>CHECK_RESOURCES</name>
+        <param><defname>res</defname></param>
+        <initializer>    do{\
+    if(res != &amp;<ref refid="crypto_8h_1a65f9aa1f9e3a40ac7755728eb07e0bf1" kindref="member">crypto0_resources</ref>){\
+        return <ref refid="Driver__Common_8h_1aaaff51db58d7cbb1fe57868710a2560f" kindref="member">CSK_DRIVER_ERROR_PARAMETER</ref>;\
+    }\
+}while(0)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/crypto.h" line="22" column="9" bodyfile="arcs-base/hal/chip/arcs/include/register/crypto.h" bodystart="22" bodyend="26"/>
+      </memberdef>
+      <memberdef kind="define" id="crypto_8h_1a571d51360926bac393fcf9c972a5ffa8" prot="public" static="no">
+        <name>DEBUG_LOG</name>
+        <initializer>0</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/crypto.h" line="28" column="9" bodyfile="arcs-base/hal/chip/arcs/include/register/crypto.h" bodystart="28" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="crypto_8h_1ac513f19c263aad44a00d9e2e5c817fa0" prot="public" static="no">
+        <name>LOGD</name>
+        <param><defname>format</defname></param>
+        <param><defname>...</defname></param>
+        <initializer>((void)0)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/crypto.h" line="34" column="10" bodyfile="arcs-base/hal/chip/arcs/include/register/crypto.h" bodystart="34" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="crypto_8h_1a3f23ccf3d19746b40852b2d8b6d06a1c" prot="public" static="no">
+        <name>CRYPTO_HSU_SUPPORT</name>
+        <param><defname>m</defname></param>
+        <initializer>(crypto-&gt;hsu_reg-&gt;REG_REVISION.bit.m)</initializer>
+        <briefdescription>
+<para>True if HSU support feature <bold>m</bold>, false otherwise. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/crypto.h" line="89" column="9" bodyfile="arcs-base/hal/chip/arcs/include/register/crypto.h" bodystart="89" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="crypto_8h_1a4dc7f32d4d485062b6b18d3619a9aae7" prot="public" static="no">
+        <name>CRYPTO_HSU_WAIT_DONE</name>
+        <param><defname>m</defname></param>
+        <initializer>while (!(crypto-&gt;hsu_reg-&gt;REG_STATUS_SET.bit.DONE_SET_##m));</initializer>
+        <briefdescription>
+<para>Wait until HSU set the done status. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/crypto.h" line="91" column="9" bodyfile="arcs-base/hal/chip/arcs/include/register/crypto.h" bodystart="91" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="enum">
+      <memberdef kind="enum" id="crypto_8h_1a1b7b7893d940926615b39239ac05829d" prot="public" static="no" strong="no">
+        <type></type>
+        <name></name>
+        <enumvalue id="crypto_8h_1a1b7b7893d940926615b39239ac05829da71a43b209bb9bb5b74db03001e059738" prot="public">
+          <name>CRYPTO_FLAG_INITIALIZED</name>
+          <initializer>= (1U &lt;&lt; 0)</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/crypto.h" line="38" column="1" bodyfile="arcs-base/hal/chip/arcs/include/register/crypto.h" bodystart="38" bodyend="40"/>
+      </memberdef>
+      <memberdef kind="enum" id="crypto_8h_1a098384b0034af0daa7c9c5c82b563567" prot="public" static="no" strong="no">
+        <type></type>
+        <name></name>
+        <enumvalue id="crypto_8h_1a098384b0034af0daa7c9c5c82b563567ae6f2b691e8a00a5ba19745b59443c3d5" prot="public">
+          <name>CRYPTO_AES_KEY_SIZE_128</name>
+          <initializer>= 1</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="crypto_8h_1a098384b0034af0daa7c9c5c82b563567a4c562cd8fe78d6e938766a3179be174c" prot="public">
+          <name>CRYPTO_AES_KEY_SIZE_192</name>
+          <initializer>= 2</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="crypto_8h_1a098384b0034af0daa7c9c5c82b563567a554ce36ecdac93f115db724555933fa6" prot="public">
+          <name>CRYPTO_AES_KEY_SIZE_256</name>
+          <initializer>= 3</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/crypto.h" line="42" column="1" bodyfile="arcs-base/hal/chip/arcs/include/register/crypto.h" bodystart="42" bodyend="46"/>
+      </memberdef>
+      <memberdef kind="enum" id="crypto_8h_1a92c4bd66c8074c3d126a069275a0a80c" prot="public" static="no" strong="no">
+        <type></type>
+        <name></name>
+        <enumvalue id="crypto_8h_1a92c4bd66c8074c3d126a069275a0a80ca33fbd4aa798d0eb7583d58b054d0a6c6" prot="public">
+          <name>CRYPTO_AES_KEY_USER</name>
+          <initializer>= (2U)</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="crypto_8h_1a92c4bd66c8074c3d126a069275a0a80ca6c049a2478ecc91c79d38a4c583ddea5" prot="public">
+          <name>CRYPTO_AES_KEY_EFUSE1</name>
+          <initializer>= (4U)</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="crypto_8h_1a92c4bd66c8074c3d126a069275a0a80ca9df51286c844e3d92cdbc47e093afe6b" prot="public">
+          <name>CRYPTO_AES_KEY_EFUSE2</name>
+          <initializer>= (5U)</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="crypto_8h_1a92c4bd66c8074c3d126a069275a0a80ca8702af52c4c8c1f22f31762507e59c09" prot="public">
+          <name>CRYPTO_AES_KEY_EFUSE3</name>
+          <initializer>= (6U)</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/crypto.h" line="48" column="1" bodyfile="arcs-base/hal/chip/arcs/include/register/crypto.h" bodystart="48" bodyend="53"/>
+      </memberdef>
+      <memberdef kind="enum" id="crypto_8h_1a2ee507fea44084259042ff7bb45ecabf" prot="public" static="no" strong="no">
+        <type></type>
+        <name></name>
+        <enumvalue id="crypto_8h_1a2ee507fea44084259042ff7bb45ecabfac0b45c73474d93542295a90c7ee19734" prot="public">
+          <name>CRYPTO_RSA_MODE_1024</name>
+          <initializer>= 1</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="crypto_8h_1a2ee507fea44084259042ff7bb45ecabfa0a20b047fb9b89f1628286e551c30c11" prot="public">
+          <name>CRYPTO_RSA_MODE_2048</name>
+          <initializer>= 2</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="crypto_8h_1a2ee507fea44084259042ff7bb45ecabfa5c9703687c04fbc581a9f004815b1fb3" prot="public">
+          <name>CRYPTO_RSA_MODE_4096</name>
+          <initializer>= 3</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/crypto.h" line="55" column="1" bodyfile="arcs-base/hal/chip/arcs/include/register/crypto.h" bodystart="56" bodyend="60"/>
+      </memberdef>
+      <memberdef kind="enum" id="crypto_8h_1aa0faf6b3aa5d543983da70cc9931d0d9" prot="public" static="no" strong="no">
+        <type></type>
+        <name>hsu_modes</name>
+        <enumvalue id="crypto_8h_1aa0faf6b3aa5d543983da70cc9931d0d9a92e5604ba4bb554c45a12772bb03f8da" prot="public">
+          <name>HSU_MODE_TKIP_MIC</name>
+          <initializer>= 0</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="crypto_8h_1aa0faf6b3aa5d543983da70cc9931d0d9ae3ef308cb448483edf3a4bca92f700c8" prot="public">
+          <name>HSU_MODE_AES_128_CMAC</name>
+          <initializer>= 1</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="crypto_8h_1aa0faf6b3aa5d543983da70cc9931d0d9a674e3842d8e7874fac92a4e0b136af30" prot="public">
+          <name>HSU_MODE_IP_CHK</name>
+          <initializer>= 2</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="crypto_8h_1aa0faf6b3aa5d543983da70cc9931d0d9a50710ed4144a2fd18c1c0cc9f1852d3d" prot="public">
+          <name>HSU_MODE_SHA_1</name>
+          <initializer>= 3</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="crypto_8h_1aa0faf6b3aa5d543983da70cc9931d0d9a5a4440c9f0d11ddb6152d6918a9d2b8c" prot="public">
+          <name>HSU_MODE_SHA_256</name>
+          <initializer>= 4</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="crypto_8h_1aa0faf6b3aa5d543983da70cc9931d0d9a69e66bf6263ec25586c7793f93a27c04" prot="public">
+          <name>HSU_MODE_SHA_224</name>
+          <initializer>= 5</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="crypto_8h_1aa0faf6b3aa5d543983da70cc9931d0d9aa67424883d9068660bf11c43224f0709" prot="public">
+          <name>HSU_MODE_HMAC_SHA1</name>
+          <initializer>= 6</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="crypto_8h_1aa0faf6b3aa5d543983da70cc9931d0d9a650912acd1522f41b49b2ebd680eadad" prot="public">
+          <name>HSU_MODE_HMAC_SHA256</name>
+          <initializer>= 7</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="crypto_8h_1aa0faf6b3aa5d543983da70cc9931d0d9afa5f4e2e772a3b1e2dcef21b19810027" prot="public">
+          <name>HSU_MODE_HMAC_SHA224</name>
+          <initializer>= 8</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="crypto_8h_1aa0faf6b3aa5d543983da70cc9931d0d9a93c7a0bd5ee84cc4e29e845415eaf8bd" prot="public">
+          <name>HSU_MODE_SHA_512</name>
+          <initializer>= 9</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="crypto_8h_1aa0faf6b3aa5d543983da70cc9931d0d9a4725b141b356c65c2cc4d9dda922ff66" prot="public">
+          <name>HSU_MODE_SHA_384</name>
+          <initializer>= 10</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="crypto_8h_1aa0faf6b3aa5d543983da70cc9931d0d9a08a2cd22bdb86f5b2278a83a6f316900" prot="public">
+          <name>HSU_MODE_HMAC_SHA512</name>
+          <initializer>= 11</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="crypto_8h_1aa0faf6b3aa5d543983da70cc9931d0d9a1b3032f5a4acbf4c1f7cd551f3e0c786" prot="public">
+          <name>HSU_MODE_HMAC_SHA384</name>
+          <initializer>= 12</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="crypto_8h_1aa0faf6b3aa5d543983da70cc9931d0d9adec212f319923f5986dad7568929c4de" prot="public">
+          <name>HSU_MODE_RSA_1024</name>
+          <initializer>= 13</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="crypto_8h_1aa0faf6b3aa5d543983da70cc9931d0d9a9b7701f0bdd8740b08cc3f93af6cce00" prot="public">
+          <name>HSU_MODE_RSA_2048</name>
+          <initializer>= 14</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="crypto_8h_1aa0faf6b3aa5d543983da70cc9931d0d9a8e3e417ae0503433737c45e1dc4f59bf" prot="public">
+          <name>HSU_MODE_RSA_4096</name>
+          <initializer>= 15</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="crypto_8h_1aa0faf6b3aa5d543983da70cc9931d0d9a90e28277c1a769067cd7e7181d9ea2ed" prot="public">
+          <name>HSU_MODE_RSA_256</name>
+          <initializer>= 16</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="crypto_8h_1aa0faf6b3aa5d543983da70cc9931d0d9a35e68e82cec732467198ffd3793b3f36" prot="public">
+          <name>HSU_MODE_RSA_512</name>
+          <initializer>= 17</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="crypto_8h_1aa0faf6b3aa5d543983da70cc9931d0d9a8ff4494f37dc8ca3365d21f2663e7c09" prot="public">
+          <name>HSU_MODE_RSA_768</name>
+          <initializer>= 18</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="crypto_8h_1aa0faf6b3aa5d543983da70cc9931d0d9ac0c1e352a95ad01b836ae9db20a1317f" prot="public">
+          <name>HSU_MODE_AES</name>
+          <initializer>= 19</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <briefdescription>
+<para>Operation modes supported by HSU. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/crypto.h" line="64" column="1" bodyfile="arcs-base/hal/chip/arcs/include/register/crypto.h" bodystart="65" bodyend="86"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="typedef">
+      <memberdef kind="typedef" id="crypto_8h_1a79b7e33cfe2a95fded244e4fa3322aff" prot="public" static="no">
+        <type>struct _AES_INFO</type>
+        <definition>typedef struct _AES_INFO AES_INFO</definition>
+        <argsstring></argsstring>
+        <name>AES_INFO</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/crypto.h" line="104" column="10"/>
+      </memberdef>
+      <memberdef kind="typedef" id="crypto_8h_1ae63e978ba0275220d03d70676bd01cc3" prot="public" static="no">
+        <type>struct _SHA_INFO</type>
+        <definition>typedef struct _SHA_INFO SHA_INFO</definition>
+        <argsstring></argsstring>
+        <name>SHA_INFO</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/crypto.h" line="109" column="10"/>
+      </memberdef>
+      <memberdef kind="typedef" id="crypto_8h_1a78a38820aadc2f20047fa99fc2fa0a00" prot="public" static="no">
+        <type>struct _ECC_INFO</type>
+        <definition>typedef struct _ECC_INFO ECC_INFO</definition>
+        <argsstring></argsstring>
+        <name>ECC_INFO</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/crypto.h" line="116" column="10"/>
+      </memberdef>
+      <memberdef kind="typedef" id="crypto_8h_1a9dd39c32a53b7510bc0da528bcd748c5" prot="public" static="no">
+        <type>struct _RSA_INFO</type>
+        <definition>typedef struct _RSA_INFO RSA_INFO</definition>
+        <argsstring></argsstring>
+        <name>RSA_INFO</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/crypto.h" line="124" column="10"/>
+      </memberdef>
+      <memberdef kind="typedef" id="crypto_8h_1ae6664323c0b979a59316ff5bdd8f8303" prot="public" static="no">
+        <type>struct _CRYPTO_INFO</type>
+        <definition>typedef struct _CRYPTO_INFO CRYPTO_INFO</definition>
+        <argsstring></argsstring>
+        <name>CRYPTO_INFO</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/crypto.h" line="138" column="13"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="var">
+      <memberdef kind="variable" id="crypto_8h_1a65f9aa1f9e3a40ac7755728eb07e0bf1" prot="public" static="no" extern="yes" mutable="no">
+        <type>const <ref refid="structCRYPTO__RESOURCES" kindref="compound">CRYPTO_RESOURCES</ref></type>
+        <definition>const CRYPTO_RESOURCES crypto0_resources</definition>
+        <argsstring></argsstring>
+        <name>crypto0_resources</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/crypto.h" line="159" column="31" bodyfile="arcs-base/hal/chip/arcs/driver/crypto/crypto.c" bodystart="42" bodyend="57" declfile="arcs-base/hal/chip/arcs/include/register/crypto.h" declline="159" declcolumn="31"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="func">
+      <memberdef kind="function" id="crypto_8h_1a50975ebf612caada2d349a6a204f170c" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void crypto_aes_irq_handler</definition>
+        <argsstring>(CRYPTO_RESOURCES *crypto)</argsstring>
+        <name>crypto_aes_irq_handler</name>
+        <param>
+          <type><ref refid="structCRYPTO__RESOURCES" kindref="compound">CRYPTO_RESOURCES</ref> *</type>
+          <declname>crypto</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/crypto.h" line="161" column="6" bodyfile="arcs-base/hal/chip/arcs/driver/crypto/crypto_aes.c" bodystart="533" bodyend="582" declfile="arcs-base/hal/chip/arcs/include/register/crypto.h" declline="161" declcolumn="6"/>
+      </memberdef>
+      <memberdef kind="function" id="crypto_8h_1aa538199c9e653a14b46ebb3f8e1b2a6a" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void crypto_ecc_irq_handler</definition>
+        <argsstring>(CRYPTO_RESOURCES *crypto)</argsstring>
+        <name>crypto_ecc_irq_handler</name>
+        <param>
+          <type><ref refid="structCRYPTO__RESOURCES" kindref="compound">CRYPTO_RESOURCES</ref> *</type>
+          <declname>crypto</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/crypto.h" line="162" column="6" bodyfile="arcs-base/hal/chip/arcs/driver/crypto/crypto_ecc.c" bodystart="909" bodyend="936" declfile="arcs-base/hal/chip/arcs/include/register/crypto.h" declline="162" declcolumn="6"/>
+      </memberdef>
+      <memberdef kind="function" id="crypto_8h_1ae78e47690215f8ab590c54387e3a0429" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void crypto_rsa_irq_handler</definition>
+        <argsstring>(CRYPTO_RESOURCES *crypto)</argsstring>
+        <name>crypto_rsa_irq_handler</name>
+        <param>
+          <type><ref refid="structCRYPTO__RESOURCES" kindref="compound">CRYPTO_RESOURCES</ref> *</type>
+          <declname>crypto</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/crypto.h" line="163" column="6" bodyfile="arcs-base/hal/chip/arcs/driver/crypto/crypto_rsa.c" bodystart="1043" bodyend="1052" declfile="arcs-base/hal/chip/arcs/include/register/crypto.h" declline="163" declcolumn="6"/>
+      </memberdef>
+      <memberdef kind="function" id="crypto_8h_1a5d5c41a313c37c10486f3ea5bb52325d" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void crypto_sha_irq_handler</definition>
+        <argsstring>(CRYPTO_RESOURCES *crypto)</argsstring>
+        <name>crypto_sha_irq_handler</name>
+        <param>
+          <type><ref refid="structCRYPTO__RESOURCES" kindref="compound">CRYPTO_RESOURCES</ref> *</type>
+          <declname>crypto</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/crypto.h" line="164" column="6" bodyfile="arcs-base/hal/chip/arcs/driver/crypto/crypto_sha.c" bodystart="156" bodyend="164" declfile="arcs-base/hal/chip/arcs/include/register/crypto.h" declline="164" declcolumn="6"/>
+      </memberdef>
+      <memberdef kind="function" id="crypto_8h_1a62414ed31f417965c00dc8f98c51890f" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t crypto_aes_set_mode</definition>
+        <argsstring>(CRYPTO_RESOURCES *crypto, uint32_t mode)</argsstring>
+        <name>crypto_aes_set_mode</name>
+        <param>
+          <type><ref refid="structCRYPTO__RESOURCES" kindref="compound">CRYPTO_RESOURCES</ref> *</type>
+          <declname>crypto</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>mode</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/crypto.h" line="166" column="9" bodyfile="arcs-base/hal/chip/arcs/driver/crypto/crypto_aes.c" bodystart="443" bodyend="451" declfile="arcs-base/hal/chip/arcs/include/register/crypto.h" declline="166" declcolumn="9"/>
+      </memberdef>
+      <memberdef kind="function" id="crypto_8h_1acab1e6ed26664a3b7ea3a76d421cd8e9" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t crypto_aes_set_key_size</definition>
+        <argsstring>(CRYPTO_RESOURCES *crypto, uint32_t key_size)</argsstring>
+        <name>crypto_aes_set_key_size</name>
+        <param>
+          <type><ref refid="structCRYPTO__RESOURCES" kindref="compound">CRYPTO_RESOURCES</ref> *</type>
+          <declname>crypto</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>key_size</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/crypto.h" line="167" column="9" bodyfile="arcs-base/hal/chip/arcs/driver/crypto/crypto_aes.c" bodystart="453" bodyend="458" declfile="arcs-base/hal/chip/arcs/include/register/crypto.h" declline="167" declcolumn="9"/>
+      </memberdef>
+      <memberdef kind="function" id="crypto_8h_1ab4fdef442cadf88cc6da66e9c781042b" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t crypto_aes_set_key</definition>
+        <argsstring>(CRYPTO_RESOURCES *crypto, uint32_t key_mode, uint32_t arg0)</argsstring>
+        <name>crypto_aes_set_key</name>
+        <param>
+          <type><ref refid="structCRYPTO__RESOURCES" kindref="compound">CRYPTO_RESOURCES</ref> *</type>
+          <declname>crypto</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>key_mode</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>arg0</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/crypto.h" line="168" column="9" bodyfile="arcs-base/hal/chip/arcs/driver/crypto/crypto_aes.c" bodystart="392" bodyend="441" declfile="arcs-base/hal/chip/arcs/include/register/crypto.h" declline="168" declcolumn="9"/>
+      </memberdef>
+      <memberdef kind="function" id="crypto_8h_1a799d794983ab7ee2c19b33b955e50f4d" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t crypto_aes_set_lengths</definition>
+        <argsstring>(CRYPTO_RESOURCES *crypto, uint32_t *lens)</argsstring>
+        <name>crypto_aes_set_lengths</name>
+        <param>
+          <type><ref refid="structCRYPTO__RESOURCES" kindref="compound">CRYPTO_RESOURCES</ref> *</type>
+          <declname>crypto</declname>
+        </param>
+        <param>
+          <type>uint32_t *</type>
+          <declname>lens</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/crypto.h" line="169" column="9" bodyfile="arcs-base/hal/chip/arcs/driver/crypto/crypto_aes.c" bodystart="514" bodyend="531" declfile="arcs-base/hal/chip/arcs/include/register/crypto.h" declline="169" declcolumn="9"/>
+      </memberdef>
+      <memberdef kind="function" id="crypto_8h_1a56ebae9052b48c84306b97175a390044" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t crypto_aes_set_iv</definition>
+        <argsstring>(CRYPTO_RESOURCES *crypto, uint32_t *iv)</argsstring>
+        <name>crypto_aes_set_iv</name>
+        <param>
+          <type><ref refid="structCRYPTO__RESOURCES" kindref="compound">CRYPTO_RESOURCES</ref> *</type>
+          <declname>crypto</declname>
+        </param>
+        <param>
+          <type>uint32_t *</type>
+          <declname>iv</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/crypto.h" line="170" column="9" bodyfile="arcs-base/hal/chip/arcs/driver/crypto/crypto_aes.c" bodystart="460" bodyend="500" declfile="arcs-base/hal/chip/arcs/include/register/crypto.h" declline="170" declcolumn="9"/>
+      </memberdef>
+      <memberdef kind="function" id="crypto_8h_1a5e2f4a1e70e062973614e5daa51d890f" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t crypto_aes_get_mac</definition>
+        <argsstring>(CRYPTO_RESOURCES *crypto, uint32_t *mac)</argsstring>
+        <name>crypto_aes_get_mac</name>
+        <param>
+          <type><ref refid="structCRYPTO__RESOURCES" kindref="compound">CRYPTO_RESOURCES</ref> *</type>
+          <declname>crypto</declname>
+        </param>
+        <param>
+          <type>uint32_t *</type>
+          <declname>mac</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/crypto.h" line="171" column="9" bodyfile="arcs-base/hal/chip/arcs/driver/crypto/crypto_aes.c" bodystart="502" bodyend="512" declfile="arcs-base/hal/chip/arcs/include/register/crypto.h" declline="171" declcolumn="9"/>
+      </memberdef>
+      <memberdef kind="function" id="crypto_8h_1a23a3d4a0406aee15290b382c68ca32b3" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t crypto_sha_reset</definition>
+        <argsstring>(CRYPTO_RESOURCES *crypto)</argsstring>
+        <name>crypto_sha_reset</name>
+        <param>
+          <type><ref refid="structCRYPTO__RESOURCES" kindref="compound">CRYPTO_RESOURCES</ref> *</type>
+          <declname>crypto</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/crypto.h" line="173" column="9" bodyfile="arcs-base/hal/chip/arcs/driver/crypto/crypto_sha.c" bodystart="145" bodyend="148" declfile="arcs-base/hal/chip/arcs/include/register/crypto.h" declline="173" declcolumn="9"/>
+      </memberdef>
+      <memberdef kind="function" id="crypto_8h_1a927b4cfa7c79db61c15771880008d531" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t crypto_sha_set_mode</definition>
+        <argsstring>(CRYPTO_RESOURCES *crypto, uint32_t mode)</argsstring>
+        <name>crypto_sha_set_mode</name>
+        <param>
+          <type><ref refid="structCRYPTO__RESOURCES" kindref="compound">CRYPTO_RESOURCES</ref> *</type>
+          <declname>crypto</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>mode</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/crypto.h" line="174" column="9" bodyfile="arcs-base/hal/chip/arcs/driver/crypto/crypto_sha.c" bodystart="150" bodyend="154" declfile="arcs-base/hal/chip/arcs/include/register/crypto.h" declline="174" declcolumn="9"/>
+      </memberdef>
+      <memberdef kind="function" id="crypto_8h_1a4eb122d487cebac0128c8b29fde0b61e" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t crypto_hash</definition>
+        <argsstring>(CRYPTO_RESOURCES *crypto, uint32_t *p_source, uint32_t num_bytes, uint32_t *p_dest, uint32_t update)</argsstring>
+        <name>crypto_hash</name>
+        <param>
+          <type><ref refid="structCRYPTO__RESOURCES" kindref="compound">CRYPTO_RESOURCES</ref> *</type>
+          <declname>crypto</declname>
+        </param>
+        <param>
+          <type>uint32_t *</type>
+          <declname>p_source</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>num_bytes</declname>
+        </param>
+        <param>
+          <type>uint32_t *</type>
+          <declname>p_dest</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>update</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/crypto.h" line="175" column="9" declfile="arcs-base/hal/chip/arcs/include/register/crypto.h" declline="175" declcolumn="9"/>
+      </memberdef>
+      <memberdef kind="function" id="crypto_8h_1af031f81d9049fa7246d8ec6e9cb31187" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t crypto_rsa_set_mode</definition>
+        <argsstring>(CRYPTO_RESOURCES *crypto, uint32_t mode)</argsstring>
+        <name>crypto_rsa_set_mode</name>
+        <param>
+          <type><ref refid="structCRYPTO__RESOURCES" kindref="compound">CRYPTO_RESOURCES</ref> *</type>
+          <declname>crypto</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>mode</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/crypto.h" line="178" column="9" bodyfile="arcs-base/hal/chip/arcs/driver/crypto/crypto_rsa.c" bodystart="942" bodyend="952" declfile="arcs-base/hal/chip/arcs/include/register/crypto.h" declline="178" declcolumn="9"/>
+      </memberdef>
+      <memberdef kind="function" id="crypto_8h_1ab3f6896330d255459f08f65a794d8ce0" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t crypto_rsa_set_padding_mode</definition>
+        <argsstring>(CRYPTO_RESOURCES *crypto, uint32_t mode)</argsstring>
+        <name>crypto_rsa_set_padding_mode</name>
+        <param>
+          <type><ref refid="structCRYPTO__RESOURCES" kindref="compound">CRYPTO_RESOURCES</ref> *</type>
+          <declname>crypto</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>mode</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/crypto.h" line="179" column="9" bodyfile="arcs-base/hal/chip/arcs/driver/crypto/crypto_rsa.c" bodystart="954" bodyend="960" declfile="arcs-base/hal/chip/arcs/include/register/crypto.h" declline="179" declcolumn="9"/>
+      </memberdef>
+      <memberdef kind="function" id="crypto_8h_1a3a155dc4b32968a8d367de52dc5687db" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t crypto_rsa_set_padding_label</definition>
+        <argsstring>(CRYPTO_RESOURCES *crypto, char *label)</argsstring>
+        <name>crypto_rsa_set_padding_label</name>
+        <param>
+          <type><ref refid="structCRYPTO__RESOURCES" kindref="compound">CRYPTO_RESOURCES</ref> *</type>
+          <declname>crypto</declname>
+        </param>
+        <param>
+          <type>char *</type>
+          <declname>label</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/crypto.h" line="180" column="9" bodyfile="arcs-base/hal/chip/arcs/driver/crypto/crypto_rsa.c" bodystart="962" bodyend="968" declfile="arcs-base/hal/chip/arcs/include/register/crypto.h" declline="180" declcolumn="9"/>
+      </memberdef>
+      <memberdef kind="function" id="crypto_8h_1a7d9b124ce7101fcd15f345a122ae5b4c" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t crypto_ecc_select_curve</definition>
+        <argsstring>(CRYPTO_RESOURCES *crypto, CRYPTO_ECC_CURVE *p_curve)</argsstring>
+        <name>crypto_ecc_select_curve</name>
+        <param>
+          <type><ref refid="structCRYPTO__RESOURCES" kindref="compound">CRYPTO_RESOURCES</ref> *</type>
+          <declname>crypto</declname>
+        </param>
+        <param>
+          <type><ref refid="Driver__CRYPTO_8h_1a84214dd00a1603b929e14cc5596b162f" kindref="member">CRYPTO_ECC_CURVE</ref> *</type>
+          <declname>p_curve</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/crypto.h" line="182" column="9" bodyfile="arcs-base/hal/chip/arcs/driver/crypto/crypto_ecc.c" bodystart="902" bodyend="907" declfile="arcs-base/hal/chip/arcs/include/register/crypto.h" declline="182" declcolumn="9"/>
+      </memberdef>
+      <memberdef kind="function" id="crypto_8h_1aef6eb0560dc0f1d91b8dd4f833b0c79c" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t crypto_hsu_set_key</definition>
+        <argsstring>(CRYPTO_RESOURCES *crypto, uint32_t *key)</argsstring>
+        <name>crypto_hsu_set_key</name>
+        <param>
+          <type><ref refid="structCRYPTO__RESOURCES" kindref="compound">CRYPTO_RESOURCES</ref> *</type>
+          <declname>crypto</declname>
+        </param>
+        <param>
+          <type>uint32_t *</type>
+          <declname>key</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/crypto.h" line="184" column="9" bodyfile="arcs-base/hal/chip/arcs/driver/crypto/crypto_hsu.c" bodystart="16" bodyend="26" declfile="arcs-base/hal/chip/arcs/include/register/crypto.h" declline="184" declcolumn="9"/>
+      </memberdef>
+      <memberdef kind="function" id="crypto_8h_1a90463d29ff9d6da3248057f910e09071" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t crypto_mod_exp</definition>
+        <argsstring>(CRYPTO_RESOURCES *crypto, uint32_t *res, int *res_len, const uint32_t *val, int val_len, const uint32_t *exponent, int exponent_len, const uint32_t *modulus, int modulus_len)</argsstring>
+        <name>crypto_mod_exp</name>
+        <param>
+          <type><ref refid="structCRYPTO__RESOURCES" kindref="compound">CRYPTO_RESOURCES</ref> *</type>
+          <declname>crypto</declname>
+        </param>
+        <param>
+          <type>uint32_t *</type>
+          <declname>res</declname>
+        </param>
+        <param>
+          <type>int *</type>
+          <declname>res_len</declname>
+        </param>
+        <param>
+          <type>const uint32_t *</type>
+          <declname>val</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>val_len</declname>
+        </param>
+        <param>
+          <type>const uint32_t *</type>
+          <declname>exponent</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>exponent_len</declname>
+        </param>
+        <param>
+          <type>const uint32_t *</type>
+          <declname>modulus</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>modulus_len</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/crypto.h" line="186" column="9" bodyfile="arcs-base/hal/chip/arcs/driver/crypto/crypto_rsa.c" bodystart="970" bodyend="1041" declfile="arcs-base/hal/chip/arcs/include/register/crypto.h" declline="186" declcolumn="9"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="comment">/*</highlight></codeline>
+<codeline lineno="2"><highlight class="comment"><sp/>*<sp/>crypto.h</highlight></codeline>
+<codeline lineno="3"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="4"><highlight class="comment"><sp/>*<sp/><sp/>Created<sp/>on:<sp/>2023/5/23</highlight></codeline>
+<codeline lineno="5"><highlight class="comment"><sp/>*<sp/><sp/><sp/><sp/><sp/><sp/>Author:<sp/>LAPTOP-07</highlight></codeline>
+<codeline lineno="6"><highlight class="comment"><sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="7"><highlight class="normal"></highlight></codeline>
+<codeline lineno="8"><highlight class="normal"></highlight><highlight class="preprocessor">#ifndef<sp/>MODULES_DRIVER_PRIVATE_INCLUDE_CRYPTO_H_</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="9"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>MODULES_DRIVER_PRIVATE_INCLUDE_CRYPTO_H_</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="10"><highlight class="normal"></highlight></codeline>
+<codeline lineno="11"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="crypto__aes__reg_8h" kindref="compound">crypto_aes_reg.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="12"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="crypto__hsu__reg_8h" kindref="compound">crypto_hsu_reg.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="13"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="crypto__ecc__reg_8h" kindref="compound">crypto_ecc_reg.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="14"><highlight class="normal"></highlight></codeline>
+<codeline lineno="15"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="Driver__CRYPTO_8h" kindref="compound">Driver_CRYPTO.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="16"><highlight class="normal"></highlight></codeline>
+<codeline lineno="17"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="arcs__ap_8h" kindref="compound">arcs_ap.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="18"><highlight class="normal"></highlight></codeline>
+<codeline lineno="19"><highlight class="normal"></highlight><highlight class="comment">//<sp/>aes<sp/>block<sp/>size<sp/>128bit</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="20" refid="crypto_8h_1a173f65dd0bac70125e58118dcbff8eb6" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CRYPTO_AES_BLOCK_SIZE<sp/><sp/><sp/>(16)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="21"><highlight class="normal"></highlight></codeline>
+<codeline lineno="22" refid="crypto_8h_1aa3f0b96f34483997fa22a3a1fa8b7306" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CHECK_RESOURCES(res)<sp/><sp/>do{\</highlight></codeline>
+<codeline lineno="23"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>if(res<sp/>!=<sp/>&amp;crypto0_resources){\</highlight></codeline>
+<codeline lineno="24"><highlight class="preprocessor"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>return<sp/>CSK_DRIVER_ERROR_PARAMETER;\</highlight></codeline>
+<codeline lineno="25"><highlight class="preprocessor"><sp/><sp/><sp/><sp/>}\</highlight></codeline>
+<codeline lineno="26"><highlight class="preprocessor">}while(0)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="27"><highlight class="normal"></highlight></codeline>
+<codeline lineno="28" refid="crypto_8h_1a571d51360926bac393fcf9c972a5ffa8" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>DEBUG_LOG<sp/><sp/><sp/><sp/>0<sp/></highlight><highlight class="comment">//1<sp/>//</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="29"><highlight class="normal"></highlight><highlight class="preprocessor">#if<sp/>DEBUG_LOG</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="30"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="log__print_8h" kindref="compound">log_print.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="31"><highlight class="normal"></highlight></codeline>
+<codeline lineno="32"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>LOGD(format,<sp/>...)<sp/><sp/><sp/>CLOG(format,<sp/>##__VA_ARGS__)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="33"><highlight class="normal"></highlight><highlight class="preprocessor">#else</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="34" refid="crypto_8h_1ac513f19c263aad44a00d9e2e5c817fa0" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>LOGD(format,<sp/>...)<sp/><sp/><sp/>((void)0)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="35"><highlight class="normal"></highlight><highlight class="preprocessor">#endif<sp/></highlight><highlight class="comment">//<sp/>DEBUG_LOG</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="36"><highlight class="normal"></highlight></codeline>
+<codeline lineno="37"><highlight class="normal"></highlight><highlight class="comment">//<sp/>CRYPTO<sp/>flags</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="38"><highlight class="normal"></highlight><highlight class="keyword">enum</highlight><highlight class="normal"><sp/>{</highlight></codeline>
+<codeline lineno="39" refid="crypto_8h_1a1b7b7893d940926615b39239ac05829da71a43b209bb9bb5b74db03001e059738" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="crypto_8h_1a1b7b7893d940926615b39239ac05829da71a43b209bb9bb5b74db03001e059738" kindref="member">CRYPTO_FLAG_INITIALIZED</ref><sp/><sp/><sp/><sp/><sp/><sp/><sp/>=<sp/>(1U<sp/>&lt;&lt;<sp/>0),</highlight></codeline>
+<codeline lineno="40"><highlight class="normal">};</highlight></codeline>
+<codeline lineno="41"><highlight class="normal"></highlight></codeline>
+<codeline lineno="42"><highlight class="normal"></highlight><highlight class="keyword">enum</highlight><highlight class="normal"><sp/>{</highlight></codeline>
+<codeline lineno="43" refid="crypto_8h_1a098384b0034af0daa7c9c5c82b563567ae6f2b691e8a00a5ba19745b59443c3d5" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="crypto_8h_1a098384b0034af0daa7c9c5c82b563567ae6f2b691e8a00a5ba19745b59443c3d5" kindref="member">CRYPTO_AES_KEY_SIZE_128</ref><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>=<sp/>1,</highlight></codeline>
+<codeline lineno="44" refid="crypto_8h_1a098384b0034af0daa7c9c5c82b563567a4c562cd8fe78d6e938766a3179be174c" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="crypto_8h_1a098384b0034af0daa7c9c5c82b563567a4c562cd8fe78d6e938766a3179be174c" kindref="member">CRYPTO_AES_KEY_SIZE_192</ref><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>=<sp/>2,</highlight></codeline>
+<codeline lineno="45" refid="crypto_8h_1a098384b0034af0daa7c9c5c82b563567a554ce36ecdac93f115db724555933fa6" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="crypto_8h_1a098384b0034af0daa7c9c5c82b563567a554ce36ecdac93f115db724555933fa6" kindref="member">CRYPTO_AES_KEY_SIZE_256</ref><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>=<sp/>3,</highlight></codeline>
+<codeline lineno="46"><highlight class="normal">};</highlight></codeline>
+<codeline lineno="47"><highlight class="normal"></highlight></codeline>
+<codeline lineno="48"><highlight class="normal"></highlight><highlight class="keyword">enum</highlight><highlight class="normal"><sp/>{</highlight></codeline>
+<codeline lineno="49" refid="crypto_8h_1a92c4bd66c8074c3d126a069275a0a80ca33fbd4aa798d0eb7583d58b054d0a6c6" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="crypto_8h_1a92c4bd66c8074c3d126a069275a0a80ca33fbd4aa798d0eb7583d58b054d0a6c6" kindref="member">CRYPTO_AES_KEY_USER</ref><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>=<sp/>(2U),</highlight></codeline>
+<codeline lineno="50" refid="crypto_8h_1a92c4bd66c8074c3d126a069275a0a80ca6c049a2478ecc91c79d38a4c583ddea5" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="crypto_8h_1a92c4bd66c8074c3d126a069275a0a80ca6c049a2478ecc91c79d38a4c583ddea5" kindref="member">CRYPTO_AES_KEY_EFUSE1</ref><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>=<sp/>(4U),</highlight></codeline>
+<codeline lineno="51" refid="crypto_8h_1a92c4bd66c8074c3d126a069275a0a80ca9df51286c844e3d92cdbc47e093afe6b" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="crypto_8h_1a92c4bd66c8074c3d126a069275a0a80ca9df51286c844e3d92cdbc47e093afe6b" kindref="member">CRYPTO_AES_KEY_EFUSE2</ref><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>=<sp/>(5U),</highlight></codeline>
+<codeline lineno="52" refid="crypto_8h_1a92c4bd66c8074c3d126a069275a0a80ca8702af52c4c8c1f22f31762507e59c09" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="crypto_8h_1a92c4bd66c8074c3d126a069275a0a80ca8702af52c4c8c1f22f31762507e59c09" kindref="member">CRYPTO_AES_KEY_EFUSE3</ref><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>=<sp/>(6U),</highlight></codeline>
+<codeline lineno="53"><highlight class="normal">};</highlight></codeline>
+<codeline lineno="54"><highlight class="normal"></highlight></codeline>
+<codeline lineno="55"><highlight class="normal"></highlight><highlight class="keyword">enum</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="56"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="57" refid="crypto_8h_1a2ee507fea44084259042ff7bb45ecabfac0b45c73474d93542295a90c7ee19734" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="crypto_8h_1a2ee507fea44084259042ff7bb45ecabfac0b45c73474d93542295a90c7ee19734" kindref="member">CRYPTO_RSA_MODE_1024</ref><sp/><sp/><sp/>=<sp/>1,</highlight></codeline>
+<codeline lineno="58" refid="crypto_8h_1a2ee507fea44084259042ff7bb45ecabfa0a20b047fb9b89f1628286e551c30c11" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="crypto_8h_1a2ee507fea44084259042ff7bb45ecabfa0a20b047fb9b89f1628286e551c30c11" kindref="member">CRYPTO_RSA_MODE_2048</ref><sp/><sp/><sp/>=<sp/>2,</highlight></codeline>
+<codeline lineno="59" refid="crypto_8h_1a2ee507fea44084259042ff7bb45ecabfa5c9703687c04fbc581a9f004815b1fb3" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="crypto_8h_1a2ee507fea44084259042ff7bb45ecabfa5c9703687c04fbc581a9f004815b1fb3" kindref="member">CRYPTO_RSA_MODE_4096</ref><sp/><sp/><sp/>=<sp/>3,</highlight></codeline>
+<codeline lineno="60"><highlight class="normal">};</highlight></codeline>
+<codeline lineno="61"><highlight class="normal"></highlight></codeline>
+<codeline lineno="62"><highlight class="normal"></highlight><highlight class="comment">//<sp/>hsu<sp/>macro</highlight></codeline>
+<codeline lineno="64" refid="crypto_8h_1aa0faf6b3aa5d543983da70cc9931d0d9" refkind="member"><highlight class="keyword">enum</highlight><highlight class="normal"><sp/><ref refid="crypto_8h_1aa0faf6b3aa5d543983da70cc9931d0d9" kindref="member">hsu_modes</ref></highlight></codeline>
+<codeline lineno="65"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="66" refid="crypto_8h_1aa0faf6b3aa5d543983da70cc9931d0d9a92e5604ba4bb554c45a12772bb03f8da" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="crypto_8h_1aa0faf6b3aa5d543983da70cc9931d0d9a92e5604ba4bb554c45a12772bb03f8da" kindref="member">HSU_MODE_TKIP_MIC</ref><sp/>=<sp/>0,</highlight></codeline>
+<codeline lineno="67" refid="crypto_8h_1aa0faf6b3aa5d543983da70cc9931d0d9ae3ef308cb448483edf3a4bca92f700c8" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="crypto_8h_1aa0faf6b3aa5d543983da70cc9931d0d9ae3ef308cb448483edf3a4bca92f700c8" kindref="member">HSU_MODE_AES_128_CMAC</ref><sp/>=<sp/>1,</highlight></codeline>
+<codeline lineno="68" refid="crypto_8h_1aa0faf6b3aa5d543983da70cc9931d0d9a674e3842d8e7874fac92a4e0b136af30" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="crypto_8h_1aa0faf6b3aa5d543983da70cc9931d0d9a674e3842d8e7874fac92a4e0b136af30" kindref="member">HSU_MODE_IP_CHK</ref><sp/>=<sp/>2,</highlight></codeline>
+<codeline lineno="69" refid="crypto_8h_1aa0faf6b3aa5d543983da70cc9931d0d9a50710ed4144a2fd18c1c0cc9f1852d3d" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="crypto_8h_1aa0faf6b3aa5d543983da70cc9931d0d9a50710ed4144a2fd18c1c0cc9f1852d3d" kindref="member">HSU_MODE_SHA_1</ref><sp/>=<sp/>3,</highlight></codeline>
+<codeline lineno="70" refid="crypto_8h_1aa0faf6b3aa5d543983da70cc9931d0d9a5a4440c9f0d11ddb6152d6918a9d2b8c" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="crypto_8h_1aa0faf6b3aa5d543983da70cc9931d0d9a5a4440c9f0d11ddb6152d6918a9d2b8c" kindref="member">HSU_MODE_SHA_256</ref><sp/>=<sp/>4,</highlight></codeline>
+<codeline lineno="71" refid="crypto_8h_1aa0faf6b3aa5d543983da70cc9931d0d9a69e66bf6263ec25586c7793f93a27c04" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="crypto_8h_1aa0faf6b3aa5d543983da70cc9931d0d9a69e66bf6263ec25586c7793f93a27c04" kindref="member">HSU_MODE_SHA_224</ref><sp/>=<sp/>5,</highlight></codeline>
+<codeline lineno="72" refid="crypto_8h_1aa0faf6b3aa5d543983da70cc9931d0d9aa67424883d9068660bf11c43224f0709" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="crypto_8h_1aa0faf6b3aa5d543983da70cc9931d0d9aa67424883d9068660bf11c43224f0709" kindref="member">HSU_MODE_HMAC_SHA1</ref><sp/>=<sp/>6,</highlight></codeline>
+<codeline lineno="73" refid="crypto_8h_1aa0faf6b3aa5d543983da70cc9931d0d9a650912acd1522f41b49b2ebd680eadad" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="crypto_8h_1aa0faf6b3aa5d543983da70cc9931d0d9a650912acd1522f41b49b2ebd680eadad" kindref="member">HSU_MODE_HMAC_SHA256</ref><sp/>=<sp/>7,</highlight></codeline>
+<codeline lineno="74" refid="crypto_8h_1aa0faf6b3aa5d543983da70cc9931d0d9afa5f4e2e772a3b1e2dcef21b19810027" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="crypto_8h_1aa0faf6b3aa5d543983da70cc9931d0d9afa5f4e2e772a3b1e2dcef21b19810027" kindref="member">HSU_MODE_HMAC_SHA224</ref><sp/>=<sp/>8,</highlight></codeline>
+<codeline lineno="75" refid="crypto_8h_1aa0faf6b3aa5d543983da70cc9931d0d9a93c7a0bd5ee84cc4e29e845415eaf8bd" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="crypto_8h_1aa0faf6b3aa5d543983da70cc9931d0d9a93c7a0bd5ee84cc4e29e845415eaf8bd" kindref="member">HSU_MODE_SHA_512</ref><sp/>=<sp/>9,</highlight></codeline>
+<codeline lineno="76" refid="crypto_8h_1aa0faf6b3aa5d543983da70cc9931d0d9a4725b141b356c65c2cc4d9dda922ff66" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="crypto_8h_1aa0faf6b3aa5d543983da70cc9931d0d9a4725b141b356c65c2cc4d9dda922ff66" kindref="member">HSU_MODE_SHA_384</ref><sp/>=<sp/>10,</highlight></codeline>
+<codeline lineno="77" refid="crypto_8h_1aa0faf6b3aa5d543983da70cc9931d0d9a08a2cd22bdb86f5b2278a83a6f316900" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="crypto_8h_1aa0faf6b3aa5d543983da70cc9931d0d9a08a2cd22bdb86f5b2278a83a6f316900" kindref="member">HSU_MODE_HMAC_SHA512</ref><sp/>=<sp/>11,</highlight></codeline>
+<codeline lineno="78" refid="crypto_8h_1aa0faf6b3aa5d543983da70cc9931d0d9a1b3032f5a4acbf4c1f7cd551f3e0c786" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="crypto_8h_1aa0faf6b3aa5d543983da70cc9931d0d9a1b3032f5a4acbf4c1f7cd551f3e0c786" kindref="member">HSU_MODE_HMAC_SHA384</ref><sp/>=<sp/>12,</highlight></codeline>
+<codeline lineno="79" refid="crypto_8h_1aa0faf6b3aa5d543983da70cc9931d0d9adec212f319923f5986dad7568929c4de" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="crypto_8h_1aa0faf6b3aa5d543983da70cc9931d0d9adec212f319923f5986dad7568929c4de" kindref="member">HSU_MODE_RSA_1024</ref><sp/>=<sp/>13,</highlight></codeline>
+<codeline lineno="80" refid="crypto_8h_1aa0faf6b3aa5d543983da70cc9931d0d9a9b7701f0bdd8740b08cc3f93af6cce00" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="crypto_8h_1aa0faf6b3aa5d543983da70cc9931d0d9a9b7701f0bdd8740b08cc3f93af6cce00" kindref="member">HSU_MODE_RSA_2048</ref><sp/>=<sp/>14,</highlight></codeline>
+<codeline lineno="81" refid="crypto_8h_1aa0faf6b3aa5d543983da70cc9931d0d9a8e3e417ae0503433737c45e1dc4f59bf" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="crypto_8h_1aa0faf6b3aa5d543983da70cc9931d0d9a8e3e417ae0503433737c45e1dc4f59bf" kindref="member">HSU_MODE_RSA_4096</ref><sp/>=<sp/>15,</highlight></codeline>
+<codeline lineno="82" refid="crypto_8h_1aa0faf6b3aa5d543983da70cc9931d0d9a90e28277c1a769067cd7e7181d9ea2ed" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="crypto_8h_1aa0faf6b3aa5d543983da70cc9931d0d9a90e28277c1a769067cd7e7181d9ea2ed" kindref="member">HSU_MODE_RSA_256</ref><sp/>=<sp/>16,</highlight></codeline>
+<codeline lineno="83" refid="crypto_8h_1aa0faf6b3aa5d543983da70cc9931d0d9a35e68e82cec732467198ffd3793b3f36" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="crypto_8h_1aa0faf6b3aa5d543983da70cc9931d0d9a35e68e82cec732467198ffd3793b3f36" kindref="member">HSU_MODE_RSA_512</ref><sp/>=<sp/>17,</highlight></codeline>
+<codeline lineno="84" refid="crypto_8h_1aa0faf6b3aa5d543983da70cc9931d0d9a8ff4494f37dc8ca3365d21f2663e7c09" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="crypto_8h_1aa0faf6b3aa5d543983da70cc9931d0d9a8ff4494f37dc8ca3365d21f2663e7c09" kindref="member">HSU_MODE_RSA_768</ref><sp/>=<sp/>18,</highlight></codeline>
+<codeline lineno="85" refid="crypto_8h_1aa0faf6b3aa5d543983da70cc9931d0d9ac0c1e352a95ad01b836ae9db20a1317f" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="crypto_8h_1aa0faf6b3aa5d543983da70cc9931d0d9ac0c1e352a95ad01b836ae9db20a1317f" kindref="member">HSU_MODE_AES</ref><sp/>=<sp/>19,</highlight></codeline>
+<codeline lineno="86"><highlight class="normal">};</highlight></codeline>
+<codeline lineno="87"><highlight class="normal"></highlight></codeline>
+<codeline lineno="89" refid="crypto_8h_1a3f23ccf3d19746b40852b2d8b6d06a1c" refkind="member"><highlight class="preprocessor">#define<sp/>CRYPTO_HSU_SUPPORT(m)<sp/>(crypto-&gt;hsu_reg-&gt;REG_REVISION.bit.m)</highlight></codeline>
+<codeline lineno="91" refid="crypto_8h_1a4dc7f32d4d485062b6b18d3619a9aae7" refkind="member"><highlight class="preprocessor">#define<sp/>CRYPTO_HSU_WAIT_DONE(m)<sp/><sp/>while<sp/>(!(crypto-&gt;hsu_reg-&gt;REG_STATUS_SET.bit.DONE_SET_##m));</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="92"><highlight class="normal"></highlight></codeline>
+<codeline lineno="93"><highlight class="normal"></highlight></codeline>
+<codeline lineno="94"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal">_AES_INFO<sp/>{</highlight></codeline>
+<codeline lineno="95"><highlight class="normal"><sp/><sp/><sp/><sp/>uint8_t<sp/>key_size;</highlight></codeline>
+<codeline lineno="96"><highlight class="normal"><sp/><sp/><sp/><sp/>uint8_t<sp/><ref refid="lis__ocr_8c_1a78aa289127d1375124bf86f41b213372" kindref="member">mode</ref>;</highlight></codeline>
+<codeline lineno="97"><highlight class="normal"><sp/><sp/><sp/><sp/>uint8_t<sp/>iv_len;</highlight></codeline>
+<codeline lineno="98"><highlight class="normal"><sp/><sp/><sp/><sp/>uint8_t<sp/>aad_len;</highlight></codeline>
+<codeline lineno="99"><highlight class="normal"><sp/><sp/><sp/><sp/>uint8_t<sp/>aad_flag;</highlight></codeline>
+<codeline lineno="100"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/>done_len;<sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>enc/dec<sp/>data<sp/>length</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="101"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/>last_len;<sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>data<sp/>not<sp/>process<sp/>in<sp/>current<sp/>segment</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="102"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>uint32_t<sp/>*source;<sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>source<sp/>address</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="103"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/>*<ref refid="lis__ocr_8c_1a179b70ad0fead86555368dc8edf9469e" kindref="member">result</ref>;<sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>result<sp/>address</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="104" refid="crypto_8h_1a79b7e33cfe2a95fded244e4fa3322aff" refkind="member"><highlight class="normal">}<sp/><ref refid="crypto_8h_1a79b7e33cfe2a95fded244e4fa3322aff" kindref="member">AES_INFO</ref>;</highlight></codeline>
+<codeline lineno="105"><highlight class="normal"></highlight></codeline>
+<codeline lineno="106"><highlight class="normal"></highlight></codeline>
+<codeline lineno="107"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal">_SHA_INFO<sp/>{</highlight></codeline>
+<codeline lineno="108"><highlight class="normal"><sp/><sp/><sp/><sp/>uint8_t<sp/><ref refid="lis__ocr_8c_1a78aa289127d1375124bf86f41b213372" kindref="member">mode</ref>;</highlight></codeline>
+<codeline lineno="109" refid="crypto_8h_1ae63e978ba0275220d03d70676bd01cc3" refkind="member"><highlight class="normal">}<sp/><ref refid="crypto_8h_1ae63e978ba0275220d03d70676bd01cc3" kindref="member">SHA_INFO</ref>;</highlight></codeline>
+<codeline lineno="110"><highlight class="normal"></highlight></codeline>
+<codeline lineno="111"><highlight class="normal"></highlight></codeline>
+<codeline lineno="112"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal">_ECC_INFO<sp/>{</highlight></codeline>
+<codeline lineno="113"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__CRYPTO_8h_1a84214dd00a1603b929e14cc5596b162f" kindref="member">CRYPTO_ECC_CURVE</ref><sp/>*curve;</highlight></codeline>
+<codeline lineno="114"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/>entry;</highlight></codeline>
+<codeline lineno="115"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/>param_len;</highlight></codeline>
+<codeline lineno="116" refid="crypto_8h_1a78a38820aadc2f20047fa99fc2fa0a00" refkind="member"><highlight class="normal">}<sp/><ref refid="crypto_8h_1a78a38820aadc2f20047fa99fc2fa0a00" kindref="member">ECC_INFO</ref>;</highlight></codeline>
+<codeline lineno="117"><highlight class="normal"></highlight></codeline>
+<codeline lineno="118"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal">_RSA_INFO<sp/>{</highlight></codeline>
+<codeline lineno="119"><highlight class="normal"><sp/><sp/><sp/><sp/>uint8_t<sp/><sp/><sp/><ref refid="lis__ocr_8c_1a78aa289127d1375124bf86f41b213372" kindref="member">mode</ref>;</highlight></codeline>
+<codeline lineno="120"><highlight class="normal"><sp/><sp/><sp/><sp/>uint8_t<sp/><sp/><sp/>operation;</highlight></codeline>
+<codeline lineno="121"><highlight class="normal"><sp/><sp/><sp/><sp/>uint8_t<sp/><sp/><sp/>padding_mode;</highlight></codeline>
+<codeline lineno="122"><highlight class="normal"><sp/><sp/><sp/><sp/>uint8_t<sp/><sp/><sp/>msb_n;<sp/></highlight><highlight class="comment">//<sp/>for<sp/>pss<sp/>padding</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="123"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal"><sp/><sp/><sp/><sp/><sp/>*oaep_label;</highlight></codeline>
+<codeline lineno="124" refid="crypto_8h_1a9dd39c32a53b7510bc0da528bcd748c5" refkind="member"><highlight class="normal">}<sp/><ref refid="crypto_8h_1a9dd39c32a53b7510bc0da528bcd748c5" kindref="member">RSA_INFO</ref>;</highlight></codeline>
+<codeline lineno="125"><highlight class="normal"></highlight></codeline>
+<codeline lineno="126"><highlight class="normal"></highlight><highlight class="comment">//<sp/>CRYPTO<sp/>Information<sp/>(Run-Time)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="127"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal">_CRYPTO_INFO<sp/>{</highlight></codeline>
+<codeline lineno="128"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Event<sp/>callback</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="129"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__CRYPTO_8h_1a21d9187692e5a5534972c32fe09d2f37" kindref="member">CSK_CRYPTO_SignalEvent_t</ref><sp/>cb_event;</highlight></codeline>
+<codeline lineno="130"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/>workspace;</highlight></codeline>
+<codeline lineno="131"><highlight class="normal"></highlight></codeline>
+<codeline lineno="132"><highlight class="normal"><sp/><sp/><sp/><sp/>uint8_t<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>flags;<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>CRYPTO<sp/>driver<sp/>flags</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="133"><highlight class="normal"></highlight></codeline>
+<codeline lineno="134"><highlight class="normal"><sp/><sp/><sp/><sp/>uint8_t<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>little_endian;</highlight></codeline>
+<codeline lineno="135"><highlight class="normal"></highlight></codeline>
+<codeline lineno="136"><highlight class="normal"><sp/><sp/><sp/><sp/>uint8_t<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>power_on;</highlight></codeline>
+<codeline lineno="137"><highlight class="normal"></highlight></codeline>
+<codeline lineno="138" refid="crypto_8h_1ae6664323c0b979a59316ff5bdd8f8303" refkind="member"><highlight class="normal">}<sp/><ref refid="crypto_8h_1ae6664323c0b979a59316ff5bdd8f8303" kindref="member">CRYPTO_INFO</ref>;</highlight></codeline>
+<codeline lineno="139"><highlight class="normal"></highlight></codeline>
+<codeline lineno="140"><highlight class="normal"></highlight><highlight class="comment">//<sp/>CRYPTO<sp/>Resources<sp/>definitions</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="141" refid="structCRYPTO__RESOURCES" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal">{</highlight></codeline>
+<codeline lineno="142" refid="structCRYPTO__RESOURCES_1abd854bd00ccc31ff10f7f05f730d899f" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="structCRYPTO__AES__RegDef" kindref="compound">CRYPTO_AES_RegDef</ref><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>*<ref refid="structCRYPTO__RESOURCES_1abd854bd00ccc31ff10f7f05f730d899f" kindref="member">aes_reg</ref>;<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>Pointer<sp/>to<sp/>crypto<sp/>peripheral</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="143" refid="structCRYPTO__RESOURCES_1a9a8cee431bc3d7f656a37e1632ebf400" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="structCRYPTO__ECC__RegDef" kindref="compound">CRYPTO_ECC_RegDef</ref><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>*<ref refid="structCRYPTO__RESOURCES_1a9a8cee431bc3d7f656a37e1632ebf400" kindref="member">ecc_reg</ref>;</highlight></codeline>
+<codeline lineno="144" refid="structCRYPTO__RESOURCES_1ac8d22576000dd6028ed8f5340366d9c8" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="structCRYPTO__HSU__RegDef" kindref="compound">CRYPTO_HSU_RegDef</ref><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>*<ref refid="structCRYPTO__RESOURCES_1ac8d22576000dd6028ed8f5340366d9c8" kindref="member">hsu_reg</ref>;</highlight></codeline>
+<codeline lineno="145" refid="structCRYPTO__RESOURCES_1a0cf797211eb0fdebba0a46ec2853ebab" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="structCRYPTO__RESOURCES_1a0cf797211eb0fdebba0a46ec2853ebab" kindref="member">irq_num_aes</ref>;<sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>IRQ<sp/>Number</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="146" refid="structCRYPTO__RESOURCES_1a23072eb5488f6637e1e4fff1bf695dc3" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="structCRYPTO__RESOURCES_1a23072eb5488f6637e1e4fff1bf695dc3" kindref="member">irq_num_ecc</ref>;<sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>IRQ<sp/>Number</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="147" refid="structCRYPTO__RESOURCES_1aa5e8bd0d94655f42a871ed153cfbe040" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="structCRYPTO__RESOURCES_1aa5e8bd0d94655f42a871ed153cfbe040" kindref="member">irq_num_hsu</ref>;<sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>IRQ<sp/>Number</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="148" refid="structCRYPTO__RESOURCES_1a9f22661bf4e8953a8371ffa3cc83994f" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>void<sp/>(*irq_handler_aes)(void);</highlight></codeline>
+<codeline lineno="149" refid="structCRYPTO__RESOURCES_1a47fe5cee704eb74281e8a379f44078b1" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>void<sp/>(*irq_handler_ecc)(void);</highlight></codeline>
+<codeline lineno="150" refid="structCRYPTO__RESOURCES_1a09071f5ee4e587985219ab813c910902" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>void<sp/>(*irq_handler_hsu)(void);</highlight></codeline>
+<codeline lineno="151"><highlight class="normal"></highlight></codeline>
+<codeline lineno="152" refid="structCRYPTO__RESOURCES_1a6e3d7255e6f7cb222276215f4fd57100" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="crypto_8h_1a79b7e33cfe2a95fded244e4fa3322aff" kindref="member">AES_INFO</ref>*<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="structCRYPTO__RESOURCES_1a6e3d7255e6f7cb222276215f4fd57100" kindref="member">aes_info</ref>;</highlight></codeline>
+<codeline lineno="153" refid="structCRYPTO__RESOURCES_1afd1c8c2fa0985345b6fadad34b71a5ad" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="crypto_8h_1ae63e978ba0275220d03d70676bd01cc3" kindref="member">SHA_INFO</ref>*<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="structCRYPTO__RESOURCES_1afd1c8c2fa0985345b6fadad34b71a5ad" kindref="member">sha_info</ref>;</highlight></codeline>
+<codeline lineno="154" refid="structCRYPTO__RESOURCES_1af879025c2dcd946aa3a7583d47a355ad" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="crypto_8h_1a78a38820aadc2f20047fa99fc2fa0a00" kindref="member">ECC_INFO</ref>*<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="structCRYPTO__RESOURCES_1af879025c2dcd946aa3a7583d47a355ad" kindref="member">ecc_info</ref>;</highlight></codeline>
+<codeline lineno="155" refid="structCRYPTO__RESOURCES_1ac1eb28f54ca73ae39e23a934ead3d57d" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="crypto_8h_1a9dd39c32a53b7510bc0da528bcd748c5" kindref="member">RSA_INFO</ref>*<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="structCRYPTO__RESOURCES_1ac1eb28f54ca73ae39e23a934ead3d57d" kindref="member">rsa_info</ref>;</highlight></codeline>
+<codeline lineno="156" refid="structCRYPTO__RESOURCES_1a443b71a0793d777f196c54d7dc5edf59" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="crypto_8h_1ae6664323c0b979a59316ff5bdd8f8303" kindref="member">CRYPTO_INFO</ref>*<sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="structCRYPTO__RESOURCES_1a443b71a0793d777f196c54d7dc5edf59" kindref="member">info</ref>;</highlight></codeline>
+<codeline lineno="157"><highlight class="normal">}<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/><ref refid="structCRYPTO__RESOURCES" kindref="compound">CRYPTO_RESOURCES</ref>;</highlight></codeline>
+<codeline lineno="158"><highlight class="normal"></highlight></codeline>
+<codeline lineno="159"><highlight class="normal"></highlight><highlight class="keyword">extern</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/><ref refid="structCRYPTO__RESOURCES" kindref="compound">CRYPTO_RESOURCES</ref><sp/><ref refid="crypto_8h_1a65f9aa1f9e3a40ac7755728eb07e0bf1" kindref="member">crypto0_resources</ref>;</highlight></codeline>
+<codeline lineno="160"><highlight class="normal"></highlight></codeline>
+<codeline lineno="161"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="crypto_8h_1a50975ebf612caada2d349a6a204f170c" kindref="member">crypto_aes_irq_handler</ref>(<ref refid="structCRYPTO__RESOURCES" kindref="compound">CRYPTO_RESOURCES</ref><sp/>*crypto);</highlight></codeline>
+<codeline lineno="162"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="crypto_8h_1aa538199c9e653a14b46ebb3f8e1b2a6a" kindref="member">crypto_ecc_irq_handler</ref>(<ref refid="structCRYPTO__RESOURCES" kindref="compound">CRYPTO_RESOURCES</ref><sp/>*crypto);</highlight></codeline>
+<codeline lineno="163"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="crypto_8h_1ae78e47690215f8ab590c54387e3a0429" kindref="member">crypto_rsa_irq_handler</ref>(<ref refid="structCRYPTO__RESOURCES" kindref="compound">CRYPTO_RESOURCES</ref><sp/>*crypto);</highlight></codeline>
+<codeline lineno="164"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="crypto_8h_1a5d5c41a313c37c10486f3ea5bb52325d" kindref="member">crypto_sha_irq_handler</ref>(<ref refid="structCRYPTO__RESOURCES" kindref="compound">CRYPTO_RESOURCES</ref><sp/>*crypto);</highlight></codeline>
+<codeline lineno="165"><highlight class="normal"></highlight></codeline>
+<codeline lineno="166"><highlight class="normal">int32_t<sp/><ref refid="crypto_8h_1a62414ed31f417965c00dc8f98c51890f" kindref="member">crypto_aes_set_mode</ref>(<ref refid="structCRYPTO__RESOURCES" kindref="compound">CRYPTO_RESOURCES</ref><sp/>*crypto,<sp/>uint32_t<sp/><ref refid="lis__ocr_8c_1a78aa289127d1375124bf86f41b213372" kindref="member">mode</ref>);</highlight></codeline>
+<codeline lineno="167"><highlight class="normal">int32_t<sp/><ref refid="crypto_8h_1acab1e6ed26664a3b7ea3a76d421cd8e9" kindref="member">crypto_aes_set_key_size</ref>(<ref refid="structCRYPTO__RESOURCES" kindref="compound">CRYPTO_RESOURCES</ref><sp/>*crypto,<sp/>uint32_t<sp/>key_size);</highlight></codeline>
+<codeline lineno="168"><highlight class="normal">int32_t<sp/><ref refid="crypto_8h_1ab4fdef442cadf88cc6da66e9c781042b" kindref="member">crypto_aes_set_key</ref>(<ref refid="structCRYPTO__RESOURCES" kindref="compound">CRYPTO_RESOURCES</ref><sp/>*crypto,<sp/>uint32_t<sp/>key_mode,<sp/>uint32_t<sp/>arg0);</highlight></codeline>
+<codeline lineno="169"><highlight class="normal">int32_t<sp/><ref refid="crypto_8h_1a799d794983ab7ee2c19b33b955e50f4d" kindref="member">crypto_aes_set_lengths</ref>(<ref refid="structCRYPTO__RESOURCES" kindref="compound">CRYPTO_RESOURCES</ref><sp/>*crypto,<sp/>uint32_t*<sp/>lens);</highlight></codeline>
+<codeline lineno="170"><highlight class="normal">int32_t<sp/><ref refid="crypto_8h_1a56ebae9052b48c84306b97175a390044" kindref="member">crypto_aes_set_iv</ref>(<ref refid="structCRYPTO__RESOURCES" kindref="compound">CRYPTO_RESOURCES</ref><sp/>*crypto,<sp/>uint32_t*<sp/>iv);</highlight></codeline>
+<codeline lineno="171"><highlight class="normal">int32_t<sp/><ref refid="crypto_8h_1a5e2f4a1e70e062973614e5daa51d890f" kindref="member">crypto_aes_get_mac</ref>(<ref refid="structCRYPTO__RESOURCES" kindref="compound">CRYPTO_RESOURCES</ref><sp/>*crypto,<sp/>uint32_t*<sp/>mac);</highlight></codeline>
+<codeline lineno="172"><highlight class="normal"></highlight></codeline>
+<codeline lineno="173"><highlight class="normal">int32_t<sp/><ref refid="crypto_8h_1a23a3d4a0406aee15290b382c68ca32b3" kindref="member">crypto_sha_reset</ref>(<ref refid="structCRYPTO__RESOURCES" kindref="compound">CRYPTO_RESOURCES</ref><sp/>*crypto);</highlight></codeline>
+<codeline lineno="174"><highlight class="normal">int32_t<sp/><ref refid="crypto_8h_1a927b4cfa7c79db61c15771880008d531" kindref="member">crypto_sha_set_mode</ref>(<ref refid="structCRYPTO__RESOURCES" kindref="compound">CRYPTO_RESOURCES</ref><sp/>*crypto,<sp/>uint32_t<sp/><ref refid="lis__ocr_8c_1a78aa289127d1375124bf86f41b213372" kindref="member">mode</ref>);</highlight></codeline>
+<codeline lineno="175" refid="crypto_8h_1a4eb122d487cebac0128c8b29fde0b61e" refkind="member"><highlight class="normal">int32_t<sp/><ref refid="crypto_8h_1a4eb122d487cebac0128c8b29fde0b61e" kindref="member">crypto_hash</ref><sp/>(<ref refid="structCRYPTO__RESOURCES" kindref="compound">CRYPTO_RESOURCES</ref><sp/>*crypto,<sp/>uint32_t<sp/>*<sp/>p_source,</highlight></codeline>
+<codeline lineno="176"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>uint32_t<sp/>num_bytes,<sp/>uint32_t<sp/>*<sp/>p_dest,<sp/>uint32_t<sp/>update);</highlight></codeline>
+<codeline lineno="177"><highlight class="normal"></highlight></codeline>
+<codeline lineno="178"><highlight class="normal">int32_t<sp/><ref refid="crypto_8h_1af031f81d9049fa7246d8ec6e9cb31187" kindref="member">crypto_rsa_set_mode</ref>(<ref refid="structCRYPTO__RESOURCES" kindref="compound">CRYPTO_RESOURCES</ref><sp/>*crypto,<sp/>uint32_t<sp/><ref refid="lis__ocr_8c_1a78aa289127d1375124bf86f41b213372" kindref="member">mode</ref>);</highlight></codeline>
+<codeline lineno="179"><highlight class="normal">int32_t<sp/><ref refid="crypto_8h_1ab3f6896330d255459f08f65a794d8ce0" kindref="member">crypto_rsa_set_padding_mode</ref>(<ref refid="structCRYPTO__RESOURCES" kindref="compound">CRYPTO_RESOURCES</ref><sp/>*crypto,<sp/>uint32_t<sp/><ref refid="lis__ocr_8c_1a78aa289127d1375124bf86f41b213372" kindref="member">mode</ref>);</highlight></codeline>
+<codeline lineno="180"><highlight class="normal">int32_t<sp/><ref refid="crypto_8h_1a3a155dc4b32968a8d367de52dc5687db" kindref="member">crypto_rsa_set_padding_label</ref>(<ref refid="structCRYPTO__RESOURCES" kindref="compound">CRYPTO_RESOURCES</ref><sp/>*crypto,<sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal"><sp/>*label);</highlight></codeline>
+<codeline lineno="181"><highlight class="normal"></highlight></codeline>
+<codeline lineno="182"><highlight class="normal">int32_t<sp/><ref refid="crypto_8h_1a7d9b124ce7101fcd15f345a122ae5b4c" kindref="member">crypto_ecc_select_curve</ref>(<ref refid="structCRYPTO__RESOURCES" kindref="compound">CRYPTO_RESOURCES</ref><sp/>*crypto,<sp/><ref refid="Driver__CRYPTO_8h_1a84214dd00a1603b929e14cc5596b162f" kindref="member">CRYPTO_ECC_CURVE</ref><sp/>*p_curve);</highlight></codeline>
+<codeline lineno="183"><highlight class="normal"></highlight></codeline>
+<codeline lineno="184"><highlight class="normal">int32_t<sp/><ref refid="crypto_8h_1aef6eb0560dc0f1d91b8dd4f833b0c79c" kindref="member">crypto_hsu_set_key</ref>(<ref refid="structCRYPTO__RESOURCES" kindref="compound">CRYPTO_RESOURCES</ref><sp/>*crypto,<sp/>uint32_t*<sp/>key);</highlight></codeline>
+<codeline lineno="185"><highlight class="normal"></highlight></codeline>
+<codeline lineno="186"><highlight class="normal">int32_t<sp/><ref refid="crypto_8h_1a90463d29ff9d6da3248057f910e09071" kindref="member">crypto_mod_exp</ref>(<ref refid="structCRYPTO__RESOURCES" kindref="compound">CRYPTO_RESOURCES</ref><sp/>*crypto,<sp/>uint32_t<sp/>*res,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>*res_len,<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>uint32_t<sp/>*val,</highlight></codeline>
+<codeline lineno="187"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>val_len,<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>uint32_t<sp/>*exponent,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>exponent_len,<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>uint32_t<sp/>*modulus,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>modulus_len);</highlight></codeline>
+<codeline lineno="188"><highlight class="normal"></highlight></codeline>
+<codeline lineno="189"><highlight class="normal"></highlight><highlight class="preprocessor">#endif<sp/></highlight><highlight class="comment">//<sp/>MODULES_DRIVER_PRIVATE_INCLUDE_CRYPTO_H_</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="190"><highlight class="normal"></highlight></codeline>
+    </programlisting>
+    <location file="arcs-base/hal/chip/arcs/include/register/crypto.h"/>
+  </compounddef>
+</doxygen>

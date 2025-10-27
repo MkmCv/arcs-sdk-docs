@@ -1,0 +1,5 @@
+var structBLE__REG__BLE__FINETIMTGT__BITS =
+[
+    [ "BLE_FINETARGET", "structBLE__REG__BLE__FINETIMTGT__BITS.html#afd28500567a0e7472c441a28f71e16ee", null ],
+    [ "RESV_28_31", "structBLE__REG__BLE__FINETIMTGT__BITS.html#a1679538350abfb4c06a1fb2b101f9576", null ]
+];

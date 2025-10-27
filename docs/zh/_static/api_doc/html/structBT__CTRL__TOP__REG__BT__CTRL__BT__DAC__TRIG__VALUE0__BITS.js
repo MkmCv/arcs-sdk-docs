@@ -1,0 +1,5 @@
+var structBT__CTRL__TOP__REG__BT__CTRL__BT__DAC__TRIG__VALUE0__BITS =
+[
+    [ "CLKNCNT_TRIG_VALUE", "structBT__CTRL__TOP__REG__BT__CTRL__BT__DAC__TRIG__VALUE0__BITS.html#a72efa6796c756d1f708473f1ce72dc41", null ],
+    [ "RESV_28_31", "structBT__CTRL__TOP__REG__BT__CTRL__BT__DAC__TRIG__VALUE0__BITS.html#a137f5d932d760cfcd70e0239350c5c48", null ]
+];

@@ -1,0 +1,4 @@
+var structWIFI__CTRL__REG__WIFI__CTRL__NOTCH__RESERVED0__BITS =
+[
+    [ "RESV_0_31", "structWIFI__CTRL__REG__WIFI__CTRL__NOTCH__RESERVED0__BITS.html#a8b1e77f37eb18fbae0afe90865690a81", null ]
+];

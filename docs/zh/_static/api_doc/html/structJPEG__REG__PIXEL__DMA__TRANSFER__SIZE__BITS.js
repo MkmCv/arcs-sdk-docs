@@ -1,0 +1,5 @@
+var structJPEG__REG__PIXEL__DMA__TRANSFER__SIZE__BITS =
+[
+    [ "PDMA_SIZE", "structJPEG__REG__PIXEL__DMA__TRANSFER__SIZE__BITS.html#af2905f8064a3f7f056ee49d91d5a2894", null ],
+    [ "RESV_24_31", "structJPEG__REG__PIXEL__DMA__TRANSFER__SIZE__BITS.html#a130a4e70af0a2c2b76b8236a2cd7bb32", null ]
+];

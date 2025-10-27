@@ -1,0 +1,7 @@
+var structBT__REG__MWSWCICNTL0__BITS =
+[
+    [ "MWSWCI_RXFRACTDIV", "structBT__REG__MWSWCICNTL0__BITS.html#a1eb636e3a8c940a491a00de9f8c70031", null ],
+    [ "MWSWCI_RXINTDIV", "structBT__REG__MWSWCICNTL0__BITS.html#ae0cd41a0754f7d5659ab691b1184ccf5", null ],
+    [ "MWSWCI_TXFRACTDIV", "structBT__REG__MWSWCICNTL0__BITS.html#aa431be38d641de53537552ab893b4294", null ],
+    [ "MWSWCI_TXINTDIV", "structBT__REG__MWSWCICNTL0__BITS.html#ad9e4cfc5096776d2866fb6bb8bbc6792", null ]
+];

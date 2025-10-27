@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="_2home_2mkmcv_2_xE6_xA1_x8C_xE9_x9D_xA2_2Mywork_2arcs-sdk_2arcs-base_2hal_2chip_2arcs_2include_2PowerManager_8h-example" kind="example">
+    <compoundname>/home/mkmcv/桌面/Mywork/arcs-sdk/arcs-base/hal/chip/arcs/include/PowerManager.h</compoundname>
+    <briefdescription>
+<para>Enter the chip into deep sleep mode. </para>
+    </briefdescription>
+    <detaileddescription>
+<para>Enter the chip into deep sleep mode.This function configures the system to enter deep sleep mode based on the specified power mode, sleep entry method, and sleep target. It allows selective masking of AP and/or CP cores for sleep operations.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>SleepMode</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Power mode for deep sleep (e.g., PMU_SLEEPMODE_MODE1, PMU_SLEEPMODE_MODE2). </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>SLEEPEntry</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Sleep entry method:<itemizedlist>
+<listitem><para>PMU_DEEPSLEEPENTRY_WFI: Use WFI instruction to enter sleep.</para>
+</listitem><listitem><para>PMU_DEEPSLEEPENTRY_WFE: Use WFE instruction to enter sleep. </para>
+</listitem></itemizedlist>
+</para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>sleepTarget</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Target cores for sleep:<itemizedlist>
+<listitem><para>PMU_SLEEP_NONE: No cores are masked from sleep.</para>
+</listitem><listitem><para>PMU_SLEEP_AP: Only mask AP core for sleep.</para>
+</listitem><listitem><para>PMU_SLEEP_CP: Only mask CP core for sleep.</para>
+</listitem><listitem><para>PMU_SLEEP_AP_AND_CP: Mask both AP and CP cores for sleep.</para>
+</listitem></itemizedlist>
+</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>None.</para>
+</simplesect>
+<simplesect kind="note"><para>Ensure that the required conditions for entering deep sleep mode are met before calling this function. The function automatically handles enabling power mode and deep sleep settings.</para>
+</simplesect>
+// Example usage: Enter deep sleep mode with AP masked and WFI entry. HAL_PMU_EnterDeepSleepMode(PMU_SLEEPMODE_MODE2, PMU_DEEPSLEEPENTRY_WFI, PMU_SLEEP_AP); <programlisting filename="/home/mkmcv"></programlisting>/桌面/Mywork/arcs-sdk/arcs-base/hal/chip/arcs/include/PowerManager.h </para>
+    </detaileddescription>
+    <location file="arcs-base/hal/chip/arcs/include/PowerManager.h"/>
+  </compounddef>
+</doxygen>

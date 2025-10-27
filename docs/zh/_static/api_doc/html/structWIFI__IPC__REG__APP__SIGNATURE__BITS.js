@@ -1,0 +1,4 @@
+var structWIFI__IPC__REG__APP__SIGNATURE__BITS =
+[
+    [ "APP_SIGNATURE", "structWIFI__IPC__REG__APP__SIGNATURE__BITS.html#a4387b705e53ddd5d47b4071ea5e40251", null ]
+];

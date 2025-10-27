@@ -1,0 +1,111 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="structipc__c2a__msg__tag" kind="struct" language="C++" prot="public">
+    <compoundname>ipc_c2a_msg_tag</compoundname>
+    <includes refid="ipc__shared_8h" local="no">ipc_shared.h</includes>
+    <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structipc__c2a__msg__tag_1a5881363285dd75d8f5e997c76e55a3c1" prot="public" static="no" mutable="no">
+        <type>struct vring_hdr</type>
+        <definition>struct vring_hdr ipc_c2a_msg_tag::ring</definition>
+        <argsstring></argsstring>
+        <name>ring</name>
+        <qualifiedname>ipc_c2a_msg_tag::ring</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/ipc/ipc_shared.h" line="166" column="20" bodyfile="arcs-base/hal/chip/arcs/include/ipc/ipc_shared.h" bodystart="166" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structipc__c2a__msg__tag_1aee22db7c21306c9e2faaea9692ad0e24" prot="public" static="no" mutable="no">
+        <type>struct vring_desc</type>
+        <definition>struct vring_desc ipc_c2a_msg_tag::desc[16]</definition>
+        <argsstring>[16]</argsstring>
+        <name>desc</name>
+        <qualifiedname>ipc_c2a_msg_tag::desc</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/ipc/ipc_shared.h" line="167" column="21" bodyfile="arcs-base/hal/chip/arcs/include/ipc/ipc_shared.h" bodystart="167" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structipc__c2a__msg__tag_1a4ef4dcae35507a62db7389ec23e77c4a" prot="public" static="no" mutable="no">
+        <type>struct vring_avail</type>
+        <definition>struct vring_avail ipc_c2a_msg_tag::avail[16]</definition>
+        <argsstring>[16]</argsstring>
+        <name>avail</name>
+        <qualifiedname>ipc_c2a_msg_tag::avail</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/ipc/ipc_shared.h" line="168" column="22" bodyfile="arcs-base/hal/chip/arcs/include/ipc/ipc_shared.h" bodystart="168" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structipc__c2a__msg__tag_1a324b26c81fd98f1e53bafe7a7e086951" prot="public" static="no" mutable="no">
+        <type>struct vring_ready</type>
+        <definition>struct vring_ready ipc_c2a_msg_tag::ready[16]</definition>
+        <argsstring>[16]</argsstring>
+        <name>ready</name>
+        <qualifiedname>ipc_c2a_msg_tag::ready</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/ipc/ipc_shared.h" line="169" column="22" bodyfile="arcs-base/hal/chip/arcs/include/ipc/ipc_shared.h" bodystart="169" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structipc__c2a__msg__tag_1afe258945c0ce79d27ae1f46b4d34915d" prot="public" static="no" mutable="no">
+        <type>struct <ref refid="structipc__epmsg__c2a__msg" kindref="compound">ipc_epmsg_c2a_msg</ref></type>
+        <definition>struct ipc_epmsg_c2a_msg ipc_c2a_msg_tag::items[16]</definition>
+        <argsstring>[16]</argsstring>
+        <name>items</name>
+        <qualifiedname>ipc_c2a_msg_tag::items</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/ipc/ipc_shared.h" line="170" column="28" bodyfile="arcs-base/hal/chip/arcs/include/ipc/ipc_shared.h" bodystart="170" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <collaborationgraph>
+      <node id="3">
+        <label>ipc_c2a_buf</label>
+        <link refid="structipc__c2a__buf"/>
+      </node>
+      <node id="1">
+        <label>ipc_c2a_msg_tag</label>
+        <link refid="structipc__c2a__msg__tag"/>
+        <childnode refid="2" relation="usage">
+          <edgelabel>items</edgelabel>
+        </childnode>
+      </node>
+      <node id="2">
+        <label>ipc_epmsg_c2a_msg</label>
+        <link refid="structipc__epmsg__c2a__msg"/>
+        <childnode refid="3" relation="usage">
+          <edgelabel>buf</edgelabel>
+        </childnode>
+      </node>
+    </collaborationgraph>
+    <location file="arcs-base/hal/chip/arcs/include/ipc/ipc_shared.h" line="164" column="1" bodyfile="arcs-base/hal/chip/arcs/include/ipc/ipc_shared.h" bodystart="165" bodyend="171"/>
+    <listofallmembers>
+      <member refid="structipc__c2a__msg__tag_1a4ef4dcae35507a62db7389ec23e77c4a" prot="public" virt="non-virtual"><scope>ipc_c2a_msg_tag</scope><name>avail</name></member>
+      <member refid="structipc__c2a__msg__tag_1aee22db7c21306c9e2faaea9692ad0e24" prot="public" virt="non-virtual"><scope>ipc_c2a_msg_tag</scope><name>desc</name></member>
+      <member refid="structipc__c2a__msg__tag_1afe258945c0ce79d27ae1f46b4d34915d" prot="public" virt="non-virtual"><scope>ipc_c2a_msg_tag</scope><name>items</name></member>
+      <member refid="structipc__c2a__msg__tag_1a324b26c81fd98f1e53bafe7a7e086951" prot="public" virt="non-virtual"><scope>ipc_c2a_msg_tag</scope><name>ready</name></member>
+      <member refid="structipc__c2a__msg__tag_1a5881363285dd75d8f5e997c76e55a3c1" prot="public" virt="non-virtual"><scope>ipc_c2a_msg_tag</scope><name>ring</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

@@ -1,0 +1,92 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="dbg__assert_8h" kind="file" language="C++">
+    <compoundname>dbg_assert.h</compoundname>
+    <includedby refid="crypto_8c" local="yes">arcs-base/hal/chip/arcs/driver/crypto/crypto.c</includedby>
+    <includedby refid="crypto__aes_8c" local="yes">arcs-base/hal/chip/arcs/driver/crypto/crypto_aes.c</includedby>
+    <includedby refid="crypto__ecc_8c" local="yes">arcs-base/hal/chip/arcs/driver/crypto/crypto_ecc.c</includedby>
+    <includedby refid="crypto__hsu_8c" local="yes">arcs-base/hal/chip/arcs/driver/crypto/crypto_hsu.c</includedby>
+    <includedby refid="crypto__rsa_8c" local="yes">arcs-base/hal/chip/arcs/driver/crypto/crypto_rsa.c</includedby>
+    <includedby refid="crypto__sha_8c" local="yes">arcs-base/hal/chip/arcs/driver/crypto/crypto_sha.c</includedby>
+    <includedby refid="crypto__sign_8c" local="yes">arcs-base/hal/chip/arcs/driver/crypto/crypto_sign.c</includedby>
+    <includedby refid="assert_8c" local="yes">arcs-base/hal/chip/arcs/driver/debug/assert.c</includedby>
+    <invincdepgraph>
+      <node id="2">
+        <label>arcs-base/hal/chip/arcs/driver/crypto/crypto.c</label>
+        <link refid="crypto_8c"/>
+      </node>
+      <node id="3">
+        <label>arcs-base/hal/chip/arcs/driver/crypto/crypto_aes.c</label>
+        <link refid="crypto__aes_8c"/>
+      </node>
+      <node id="4">
+        <label>arcs-base/hal/chip/arcs/driver/crypto/crypto_ecc.c</label>
+        <link refid="crypto__ecc_8c"/>
+      </node>
+      <node id="5">
+        <label>arcs-base/hal/chip/arcs/driver/crypto/crypto_hsu.c</label>
+        <link refid="crypto__hsu_8c"/>
+      </node>
+      <node id="6">
+        <label>arcs-base/hal/chip/arcs/driver/crypto/crypto_rsa.c</label>
+        <link refid="crypto__rsa_8c"/>
+      </node>
+      <node id="7">
+        <label>arcs-base/hal/chip/arcs/driver/crypto/crypto_sha.c</label>
+        <link refid="crypto__sha_8c"/>
+      </node>
+      <node id="8">
+        <label>arcs-base/hal/chip/arcs/driver/crypto/crypto_sign.c</label>
+        <link refid="crypto__sign_8c"/>
+      </node>
+      <node id="9">
+        <label>arcs-base/hal/chip/arcs/driver/debug/assert.c</label>
+        <link refid="assert_8c"/>
+      </node>
+      <node id="1">
+        <label>arcs-base/hal/chip/arcs/include/dbg_assert.h</label>
+        <link refid="dbg__assert_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+        <childnode refid="9" relation="include">
+        </childnode>
+      </node>
+    </invincdepgraph>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="comment">/*</highlight></codeline>
+<codeline lineno="2"><highlight class="comment"><sp/><sp/><sp/><sp/>dbg_assert.h</highlight></codeline>
+<codeline lineno="3"><highlight class="comment">*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="4"><highlight class="normal"></highlight></codeline>
+<codeline lineno="5"><highlight class="normal"></highlight><highlight class="comment">//<sp/>#undef<sp/>assert</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="6"><highlight class="normal"></highlight></codeline>
+<codeline lineno="7"><highlight class="normal"></highlight><highlight class="comment">//<sp/>#ifdef<sp/>NDEBUG<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>/*<sp/>required<sp/>by<sp/>ANSI<sp/>standard<sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="8"><highlight class="normal"></highlight><highlight class="comment">//<sp/>#<sp/>define<sp/>assert(__e)<sp/>((void)0)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="9"><highlight class="normal"></highlight><highlight class="comment">//<sp/>#else</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="10"><highlight class="normal"></highlight><highlight class="comment">//<sp/>extern<sp/>void<sp/>__dbg_assert();</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="11"><highlight class="normal"></highlight><highlight class="comment">//<sp/>#ifndef<sp/>assert</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="12"><highlight class="normal"></highlight><highlight class="comment">//<sp/>#define<sp/>assert(__e)<sp/>((__e)<sp/>?<sp/>(void)0<sp/>:<sp/>__dbg_assert())</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="13"><highlight class="normal"></highlight><highlight class="comment">//<sp/>#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="14"><highlight class="normal"></highlight></codeline>
+<codeline lineno="15"><highlight class="normal"></highlight><highlight class="comment">//<sp/>#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="16"><highlight class="normal"></highlight></codeline>
+<codeline lineno="17"><highlight class="normal"></highlight><highlight class="comment">//<sp/>#define<sp/>ASSERT_ERR<sp/>assert</highlight></codeline>
+    </programlisting>
+    <location file="arcs-base/hal/chip/arcs/include/dbg_assert.h"/>
+  </compounddef>
+</doxygen>

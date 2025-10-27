@@ -1,0 +1,9 @@
+var structWIFI__MDMCFG__REG__DCESTIMCTRL__BITS =
+[
+    [ "DELAYSYNC", "structWIFI__MDMCFG__REG__DCESTIMCTRL__BITS.html#a5c8ef9f83904443e5e11a662b6e080ca", null ],
+    [ "RESV_15_23", "structWIFI__MDMCFG__REG__DCESTIMCTRL__BITS.html#a71c2e2c26b102fdc96946ab3d2a5ac77", null ],
+    [ "RESV_7_7", "structWIFI__MDMCFG__REG__DCESTIMCTRL__BITS.html#a32a8d52e583e28c57ed67e1fb434f4c1", null ],
+    [ "STARTDC", "structWIFI__MDMCFG__REG__DCESTIMCTRL__BITS.html#a2d4d7198e8eb6a98ad01808a829b039d", null ],
+    [ "STARTHTDC", "structWIFI__MDMCFG__REG__DCESTIMCTRL__BITS.html#af7b00ad8c896a80847592d62a178f705", null ],
+    [ "WAITHTSTF", "structWIFI__MDMCFG__REG__DCESTIMCTRL__BITS.html#a5e76bb0d367e951c35caa6fbf09bbb40", null ]
+];

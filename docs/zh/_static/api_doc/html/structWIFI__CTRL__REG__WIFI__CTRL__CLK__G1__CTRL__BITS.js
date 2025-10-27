@@ -1,0 +1,10 @@
+var structWIFI__CTRL__REG__WIFI__CTRL__CLK__G1__CTRL__BITS =
+[
+    [ "MAC_CORE_ROOT_CLK_DIV_LD", "structWIFI__CTRL__REG__WIFI__CTRL__CLK__G1__CTRL__BITS.html#a4cf78e3368bc73dc79e9f7ba1ba744e5", null ],
+    [ "MAC_CORE_ROOT_CLK_DIV_M", "structWIFI__CTRL__REG__WIFI__CTRL__CLK__G1__CTRL__BITS.html#aa1723a1dc27605c9d107afc8fe9d3a2a", null ],
+    [ "MAC_WT_ROOT_CLK_DIV_LD", "structWIFI__CTRL__REG__WIFI__CTRL__CLK__G1__CTRL__BITS.html#a6a52e9b580b743ec437cc39ba9017adf", null ],
+    [ "MAC_WT_ROOT_CLK_DIV_M", "structWIFI__CTRL__REG__WIFI__CTRL__CLK__G1__CTRL__BITS.html#aa8034772db6b3185ca186d2d64215983", null ],
+    [ "RESV_10_14", "structWIFI__CTRL__REG__WIFI__CTRL__CLK__G1__CTRL__BITS.html#a7c570aa248a5a63d80964cd272038071", null ],
+    [ "RESV_16_31", "structWIFI__CTRL__REG__WIFI__CTRL__CLK__G1__CTRL__BITS.html#a08a57ecd586c3a82727627f692470e67", null ],
+    [ "RESV_3_6", "structWIFI__CTRL__REG__WIFI__CTRL__CLK__G1__CTRL__BITS.html#aef6172a6807c86eedd704fb8b8396488", null ]
+];

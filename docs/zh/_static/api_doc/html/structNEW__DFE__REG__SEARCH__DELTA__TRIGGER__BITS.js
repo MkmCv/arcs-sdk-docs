@@ -1,0 +1,5 @@
+var structNEW__DFE__REG__SEARCH__DELTA__TRIGGER__BITS =
+[
+    [ "REG_SEARCH_DELTA_TRIGGER", "structNEW__DFE__REG__SEARCH__DELTA__TRIGGER__BITS.html#a6942f682ca0bf7d223c199f3cd9db6dd", null ],
+    [ "RESV_6_31", "structNEW__DFE__REG__SEARCH__DELTA__TRIGGER__BITS.html#af00f4952cc2f427492320b110f3de738", null ]
+];

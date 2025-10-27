@@ -1,0 +1,12 @@
+var structNEW__DFE__REG__NEW__DFE__DC__AVG__PART3__BITS =
+[
+    [ "REG_DAGC_DC_EN", "structNEW__DFE__REG__NEW__DFE__DC__AVG__PART3__BITS.html#a0927ebfa6ea385199e244249d639f62c", null ],
+    [ "REG_DAGCSCALEEN", "structNEW__DFE__REG__NEW__DFE__DC__AVG__PART3__BITS.html#a6e3554b1a9c4016268290649bb06ab2a", null ],
+    [ "REG_DC_SECLOCK_CASE_FORCE_EN", "structNEW__DFE__REG__NEW__DFE__DC__AVG__PART3__BITS.html#a390433ef17a8bbd2ff81309adadf4ba6", null ],
+    [ "REG_DC_SECLOCK_CASE_FORCE_SET", "structNEW__DFE__REG__NEW__DFE__DC__AVG__PART3__BITS.html#a90931646cb7ca44984a988f090680093", null ],
+    [ "REG_DF_DCAVG_HE", "structNEW__DFE__REG__NEW__DFE__DC__AVG__PART3__BITS.html#a5b88150be045e75b96a42623c6f4c984", null ],
+    [ "REG_DF_DCAVG_HT", "structNEW__DFE__REG__NEW__DFE__DC__AVG__PART3__BITS.html#a5b15dc65b6f9310e3ce71b63a4d6b828", null ],
+    [ "REG_SHIFT1_ADD", "structNEW__DFE__REG__NEW__DFE__DC__AVG__PART3__BITS.html#acd68f3408560e38eb33d339b976639fc", null ],
+    [ "REG_SHIFT2_ADD", "structNEW__DFE__REG__NEW__DFE__DC__AVG__PART3__BITS.html#ac7371edd731a084e706ec16d4551ac74", null ],
+    [ "RESV_29_31", "structNEW__DFE__REG__NEW__DFE__DC__AVG__PART3__BITS.html#ac3c3d36e6c3cac1b74676a7109776205", null ]
+];

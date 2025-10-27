@@ -1,0 +1,5 @@
+var structAUDIO__CODEC__REG__AUD__R19__DAC__CTRL4__BITS =
+[
+    [ "DAC_OFFSET", "structAUDIO__CODEC__REG__AUD__R19__DAC__CTRL4__BITS.html#ae785fb959030d5f019e4ef423874fcd7", null ],
+    [ "RESV_16_31", "structAUDIO__CODEC__REG__AUD__R19__DAC__CTRL4__BITS.html#a0438713174649235394be3e5552a6afe", null ]
+];

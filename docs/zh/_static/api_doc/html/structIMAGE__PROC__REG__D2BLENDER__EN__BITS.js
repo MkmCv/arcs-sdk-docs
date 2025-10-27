@@ -1,0 +1,5 @@
+var structIMAGE__PROC__REG__D2BLENDER__EN__BITS =
+[
+    [ "D2BLENDER_EN", "structIMAGE__PROC__REG__D2BLENDER__EN__BITS.html#a09990800b83d469cb8e406208182afd7", null ],
+    [ "RESV_1_31", "structIMAGE__PROC__REG__D2BLENDER__EN__BITS.html#ad643da71af9b2619128c63a151f6cff3", null ]
+];

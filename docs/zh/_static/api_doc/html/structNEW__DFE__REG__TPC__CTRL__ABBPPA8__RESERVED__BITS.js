@@ -1,0 +1,4 @@
+var structNEW__DFE__REG__TPC__CTRL__ABBPPA8__RESERVED__BITS =
+[
+    [ "RESV_0_31", "structNEW__DFE__REG__TPC__CTRL__ABBPPA8__RESERVED__BITS.html#a83e37bc32b72996c15bca6e0c815595f", null ]
+];

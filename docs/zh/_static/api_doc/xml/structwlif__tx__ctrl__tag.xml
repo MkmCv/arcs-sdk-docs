@@ -1,0 +1,180 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="structwlif__tx__ctrl__tag" kind="struct" language="C++" prot="public">
+    <compoundname>wlif_tx_ctrl_tag</compoundname>
+    <includes refid="wlif_8h" local="no">wlif.h</includes>
+    <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structwlif__tx__ctrl__tag_1a35607f8c0ee658749d8cdcc616e0d9e9" prot="public" static="no" mutable="no">
+        <type>void *</type>
+        <definition>void* wlif_tx_ctrl_tag::buf</definition>
+        <argsstring></argsstring>
+        <name>buf</name>
+        <qualifiedname>wlif_tx_ctrl_tag::buf</qualifiedname>
+        <briefdescription>
+<para>Pointer to the network stack buffer structure. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/wlif.h" line="362" column="10" bodyfile="arcs-base/hal/chip/arcs/include/net/wlif.h" bodystart="362" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structwlif__tx__ctrl__tag_1ab1e5ad891f74cb774f1d948d2619d968" prot="public" static="no" mutable="no">
+        <type>void *</type>
+        <definition>void* wlif_tx_ctrl_tag::cfm_cb</definition>
+        <argsstring></argsstring>
+        <name>cfm_cb</name>
+        <qualifiedname>wlif_tx_ctrl_tag::cfm_cb</qualifiedname>
+        <briefdescription>
+<para>TX confirmation callback (Only used for mgmt frame) </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/wlif.h" line="364" column="10" bodyfile="arcs-base/hal/chip/arcs/include/net/wlif.h" bodystart="364" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structwlif__tx__ctrl__tag_1aee5b96636c5010a02a908b78938f4d88" prot="public" static="no" mutable="no">
+        <type>void *</type>
+        <definition>void* wlif_tx_ctrl_tag::cfm_cb_arg</definition>
+        <argsstring></argsstring>
+        <name>cfm_cb_arg</name>
+        <qualifiedname>wlif_tx_ctrl_tag::cfm_cb_arg</qualifiedname>
+        <briefdescription>
+<para>TX confirmation callback argument. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/wlif.h" line="366" column="10" bodyfile="arcs-base/hal/chip/arcs/include/net/wlif.h" bodystart="366" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structwlif__tx__ctrl__tag_1a249c7842e7c51e63b5935aed73be92b7" prot="public" static="no" mutable="no">
+        <type>struct <ref refid="structwlif__rx__buf__tag" kindref="compound">wlif_rx_buf_tag</ref> *</type>
+        <definition>struct wlif_rx_buf_tag* wlif_tx_ctrl_tag::buf_rx</definition>
+        <argsstring></argsstring>
+        <name>buf_rx</name>
+        <qualifiedname>wlif_tx_ctrl_tag::buf_rx</qualifiedname>
+        <briefdescription>
+<para>RX environment structure that is resent. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/wlif.h" line="368" column="26" bodyfile="arcs-base/hal/chip/arcs/include/net/wlif.h" bodystart="368" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structwlif__tx__ctrl__tag_1a178bec17e8dfad88e4ad8bbcd209fe88" prot="public" static="no" mutable="no">
+        <type>uint32_t</type>
+        <definition>uint32_t wlif_tx_ctrl_tag::timeout</definition>
+        <argsstring></argsstring>
+        <name>timeout</name>
+        <qualifiedname>wlif_tx_ctrl_tag::timeout</qualifiedname>
+        <briefdescription>
+<para>Buffer timeout. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/wlif.h" line="370" column="14" bodyfile="arcs-base/hal/chip/arcs/include/net/wlif.h" bodystart="370" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>Structure containing FHOST control information for the present buffer. </para>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <collaborationgraph>
+      <node id="12">
+        <label>phy_channel_info</label>
+        <link refid="structphy__channel__info"/>
+      </node>
+      <node id="4">
+        <label>rx_info</label>
+        <link refid="structrx__info"/>
+        <childnode refid="5" relation="usage">
+          <edgelabel>vect</edgelabel>
+        </childnode>
+        <childnode refid="12" relation="usage">
+          <edgelabel>phy_info</edgelabel>
+        </childnode>
+      </node>
+      <node id="10">
+        <label>rx_vect_1_he</label>
+        <link refid="structrx__vect__1__he"/>
+      </node>
+      <node id="8">
+        <label>rx_vect_1_ht</label>
+        <link refid="structrx__vect__1__ht"/>
+      </node>
+      <node id="7">
+        <label>rx_vect_1_leg</label>
+        <link refid="structrx__vect__1__leg"/>
+      </node>
+      <node id="9">
+        <label>rx_vect_1_vht</label>
+        <link refid="structrx__vect__1__vht"/>
+      </node>
+      <node id="5">
+        <label>rx_vector</label>
+        <link refid="structrx__vector"/>
+        <childnode refid="6" relation="usage">
+          <edgelabel>rx_vec_1</edgelabel>
+        </childnode>
+        <childnode refid="11" relation="usage">
+          <edgelabel>rx_vec_2</edgelabel>
+        </childnode>
+      </node>
+      <node id="6">
+        <label>rx_vector_1</label>
+        <link refid="structrx__vector__1"/>
+        <childnode refid="7" relation="usage">
+          <edgelabel>leg</edgelabel>
+        </childnode>
+        <childnode refid="8" relation="usage">
+          <edgelabel>ht</edgelabel>
+        </childnode>
+        <childnode refid="9" relation="usage">
+          <edgelabel>vht</edgelabel>
+        </childnode>
+        <childnode refid="10" relation="usage">
+          <edgelabel>he</edgelabel>
+        </childnode>
+      </node>
+      <node id="11">
+        <label>rx_vector_2</label>
+        <link refid="structrx__vector__2"/>
+      </node>
+      <node id="3">
+        <label>tx_info</label>
+        <link refid="structtx__info"/>
+      </node>
+      <node id="2">
+        <label>wlif_rx_buf_tag</label>
+        <link refid="structwlif__rx__buf__tag"/>
+        <childnode refid="3" relation="usage">
+          <edgelabel>info_tx</edgelabel>
+        </childnode>
+        <childnode refid="4" relation="usage">
+          <edgelabel>info</edgelabel>
+        </childnode>
+      </node>
+      <node id="1">
+        <label>wlif_tx_ctrl_tag</label>
+        <link refid="structwlif__tx__ctrl__tag"/>
+        <childnode refid="2" relation="usage">
+          <edgelabel>buf_rx</edgelabel>
+        </childnode>
+      </node>
+    </collaborationgraph>
+    <location file="arcs-base/hal/chip/arcs/include/net/wlif.h" line="359" column="1" bodyfile="arcs-base/hal/chip/arcs/include/net/wlif.h" bodystart="360" bodyend="371"/>
+    <listofallmembers>
+      <member refid="structwlif__tx__ctrl__tag_1a35607f8c0ee658749d8cdcc616e0d9e9" prot="public" virt="non-virtual"><scope>wlif_tx_ctrl_tag</scope><name>buf</name></member>
+      <member refid="structwlif__tx__ctrl__tag_1a249c7842e7c51e63b5935aed73be92b7" prot="public" virt="non-virtual"><scope>wlif_tx_ctrl_tag</scope><name>buf_rx</name></member>
+      <member refid="structwlif__tx__ctrl__tag_1ab1e5ad891f74cb774f1d948d2619d968" prot="public" virt="non-virtual"><scope>wlif_tx_ctrl_tag</scope><name>cfm_cb</name></member>
+      <member refid="structwlif__tx__ctrl__tag_1aee5b96636c5010a02a908b78938f4d88" prot="public" virt="non-virtual"><scope>wlif_tx_ctrl_tag</scope><name>cfm_cb_arg</name></member>
+      <member refid="structwlif__tx__ctrl__tag_1a178bec17e8dfad88e4ad8bbcd209fe88" prot="public" virt="non-virtual"><scope>wlif_tx_ctrl_tag</scope><name>timeout</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

@@ -1,0 +1,5 @@
+var structWIFI__MDMCFG__REG__RXCFOBIASEST__BITS =
+[
+    [ "OFFSETBIAS", "structWIFI__MDMCFG__REG__RXCFOBIASEST__BITS.html#a1a03d5ae28ed1efa373c59120e528f7f", null ],
+    [ "RESV_16_31", "structWIFI__MDMCFG__REG__RXCFOBIASEST__BITS.html#a78edf60c357e0881526ed72f896ec4ae", null ]
+];

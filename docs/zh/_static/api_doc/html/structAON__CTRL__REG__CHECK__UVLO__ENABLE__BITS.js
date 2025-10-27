@@ -1,0 +1,5 @@
+var structAON__CTRL__REG__CHECK__UVLO__ENABLE__BITS =
+[
+    [ "CHECK_UVLO", "structAON__CTRL__REG__CHECK__UVLO__ENABLE__BITS.html#ad466e4b39e8170c82731b13a67f6b2a1", null ],
+    [ "RESV_16_31", "structAON__CTRL__REG__CHECK__UVLO__ENABLE__BITS.html#a30a4467f6ff1509f1544a1c0079943b8", null ]
+];

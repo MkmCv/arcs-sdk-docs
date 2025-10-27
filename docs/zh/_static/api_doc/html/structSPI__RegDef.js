@@ -1,0 +1,26 @@
+var structSPI__RegDef =
+[
+    [ "REG_ADDR", "structSPI__RegDef.html#a2a74072798cba842ab6fd5f166f24691", null ],
+    [ "REG_CMD", "structSPI__RegDef.html#a9e2110adc12260581a04b1cea2c44370", null ],
+    [ "REG_CONFIG", "structSPI__RegDef.html#a9f89488c3d624aab7e3840b607cced27", null ],
+    [ "REG_CTRL", "structSPI__RegDef.html#a1081b3c2b2619f3fae9fef760ddc3c32", null ],
+    [ "REG_DATA", "structSPI__RegDef.html#a3c5123e736cba700028b6f0598758296", null ],
+    [ "REG_DIRECTIO", "structSPI__RegDef.html#a7b1a3f0757ffc319d4f03dd882d10e46", null ],
+    [ "REG_IDREV", "structSPI__RegDef.html#a78884aed7b21645e7a7c587b722cf4fa", null ],
+    [ "REG_INTREN", "structSPI__RegDef.html#a6017ab52b8d0fac00f5baa87e5292b57", null ],
+    [ "REG_INTRST", "structSPI__RegDef.html#a21ccdf770f424e6a7593ab79ea756a69", null ],
+    [ "REG_MEMCTRL", "structSPI__RegDef.html#a52f7ede50f419c483d686761252b643c", null ],
+    [ "REG_RCNT", "structSPI__RegDef.html#a4e521d1c7559594ddb145f6b4aac4f25", null ],
+    [ "REG_RD_LEN", "structSPI__RegDef.html#a83410657387905374792aea024c4d487", null ],
+    [ "REG_RESV_0X44_0X4C", "structSPI__RegDef.html#ab8ce794cabcdb7998a63b81e0227efee", null ],
+    [ "REG_RESV_0X4_0XC", "structSPI__RegDef.html#ad26b80452b09285ee0a01ef42dd58043", null ],
+    [ "REG_RESV_0X54_0X5C", "structSPI__RegDef.html#aec96cbef3b67415764415c6d0acb96a2", null ],
+    [ "REG_RESV_0X6C_0X78", "structSPI__RegDef.html#ac5f9a7fff63900c9ebbbe52ea7662d54", null ],
+    [ "REG_SLVST", "structSPI__RegDef.html#a9385b646c83074a878d9e6510b7f4dff", null ],
+    [ "REG_STATUS", "structSPI__RegDef.html#a102f2d21097afafd95ae31f4aada23e7", null ],
+    [ "REG_TIMING", "structSPI__RegDef.html#a5c7ced813a0705fd37ced5dd0bce5aaa", null ],
+    [ "REG_TRANSCTRL", "structSPI__RegDef.html#ae47033bbc9f3a273130d0fbeeadeffc3", null ],
+    [ "REG_TRANSFMT", "structSPI__RegDef.html#a794367fd9634f6a719fd467c731cca2b", null ],
+    [ "REG_WCNT", "structSPI__RegDef.html#a3edaf0a7817d78ddb89106b855db7105", null ],
+    [ "REG_WR_LEN", "structSPI__RegDef.html#af86ee43ec455f8f4b90a0fd5a28c0459", null ]
+];

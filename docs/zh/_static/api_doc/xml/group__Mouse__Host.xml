@@ -1,0 +1,292 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="group__Mouse__Host" kind="group">
+    <compoundname>Mouse_Host</compoundname>
+    <title>Host</title>
+    <sectiondef kind="func">
+      <memberdef kind="function" id="group__Mouse__Host_1ga2c1726f9a59504608f4f047763727749" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool tuh_hid_mouse_is_mounted</definition>
+        <argsstring>(uint8_t dev_addr)</argsstring>
+        <name>tuh_hid_mouse_is_mounted</name>
+        <param>
+          <type>uint8_t</type>
+          <declname>dev_addr</declname>
+        </param>
+        <briefdescription>
+<para>Check if device supports Mouse interface or not. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">dev_addr</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>device address </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<parameterlist kind="retval"><parameteritem>
+<parameternamelist>
+<parametername>true</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>if device supports Mouse interface </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>false</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>if device does not support Mouse interface or is not mounted </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/class/hid/hid_host.h" line="123" column="15" declfile="arcs-base/hal/chip/arcs/driver/usb_subsys/class/hid/hid_host.h" declline="123" declcolumn="15"/>
+      </memberdef>
+      <memberdef kind="function" id="group__Mouse__Host_1gaf6261cf36ceea298f38a6639ee99475a" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool tuh_hid_mouse_is_busy</definition>
+        <argsstring>(uint8_t dev_addr)</argsstring>
+        <name>tuh_hid_mouse_is_busy</name>
+        <param>
+          <type>uint8_t</type>
+          <declname>dev_addr</declname>
+        </param>
+        <briefdescription>
+<para>Check if the interface is currently busy or not. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">dev_addr</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>device address </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<parameterlist kind="retval"><parameteritem>
+<parameternamelist>
+<parametername>true</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>if the interface is busy meaning the stack is still transferring/waiting data from/to device </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>false</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>if the interface is not busy meaning the stack successfully transferred data from/to device </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="note"><para>This function is primarily used for polling/waiting result after <ref refid="group__Mouse__Host_1ga976c91da6652c3dab75d188de3eb3c8a" kindref="member">tuh_hid_mouse_get_report</ref>. Alternatively, asynchronous event API can be used </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/class/hid/hid_host.h" line="132" column="15" declfile="arcs-base/hal/chip/arcs/driver/usb_subsys/class/hid/hid_host.h" declline="132" declcolumn="15"/>
+      </memberdef>
+      <memberdef kind="function" id="group__Mouse__Host_1ga976c91da6652c3dab75d188de3eb3c8a" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="group__Group__Error_1ga225612897c510054ef4026586562f716" kindref="member">tusb_error_t</ref></type>
+        <definition>tusb_error_t tuh_hid_mouse_get_report</definition>
+        <argsstring>(uint8_t dev_addr, void *p_report)</argsstring>
+        <name>tuh_hid_mouse_get_report</name>
+        <param>
+          <type>uint8_t</type>
+          <declname>dev_addr</declname>
+        </param>
+        <param>
+          <type>void *</type>
+          <declname>p_report</declname>
+        </param>
+        <briefdescription>
+<para>Perform a get report from Mouse interface. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">dev_addr</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>device address </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="inout">p_report</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>address that is used to store data from device. Must be accessible by usb controller (see <ref refid="tusb__config_8h_1a360b21fa11ef498d9c4dc49428ab780f" kindref="member">CFG_TUSB_MEM_SECTION</ref>) </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para><ref refid="group__Group__Error_1ga225612897c510054ef4026586562f716" kindref="member">tusb_error_t</ref> type to indicate success or error condition. </para>
+</simplesect>
+<parameterlist kind="retval"><parameteritem>
+<parameternamelist>
+<parametername>TUSB_ERROR_NONE</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>on success </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>TUSB_ERROR_INTERFACE_IS_BUSY</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>if the interface is already transferring data with device </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>TUSB_ERROR_DEVICE_NOT_READY</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>if device is not yet configured (by SET CONFIGURED request) </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>TUSB_ERROR_INVALID_PARA</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>if input parameters are not correct </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="note"><para>This function is non-blocking and returns immediately. The result of usb transfer will be reported by the interface&apos;s callback function </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/class/hid/hid_host.h" line="144" column="15" declfile="arcs-base/hal/chip/arcs/driver/usb_subsys/class/hid/hid_host.h" declline="144" declcolumn="15"/>
+      </memberdef>
+      <memberdef kind="function" id="group__Mouse__Host_1ga932cc401dec8170ee58a0ba773f12099" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void tuh_hid_mouse_isr</definition>
+        <argsstring>(uint8_t dev_addr, xfer_result_t event)</argsstring>
+        <name>tuh_hid_mouse_isr</name>
+        <param>
+          <type>uint8_t</type>
+          <declname>dev_addr</declname>
+        </param>
+        <param>
+          <type><ref refid="group__USBDef__Type_1ga6a3b3a4d6801fd9b02feb0510c84e5f9" kindref="member">xfer_result_t</ref></type>
+          <declname>event</declname>
+        </param>
+        <briefdescription>
+<para>Callback function that is invoked when an transferring event occurred. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">dev_addr</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Address of device </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="in">event</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>an value from <ref refid="group__USBDef__Type_1ga6a3b3a4d6801fd9b02feb0510c84e5f9" kindref="member">xfer_result_t</ref> </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="note"><para>event can be one of following<itemizedlist>
+<listitem><para>XFER_RESULT_SUCCESS : previously scheduled transfer completes successfully.</para>
+</listitem><listitem><para>XFER_RESULT_FAILED : previously scheduled transfer encountered a transaction error.</para>
+</listitem><listitem><para>XFER_RESULT_STALLED : previously scheduled transfer is stalled by device. </para>
+</listitem></itemizedlist>
+</para>
+</simplesect>
+<simplesect kind="note"><para>Application should schedule the next report by calling <ref refid="group__Mouse__Host_1ga976c91da6652c3dab75d188de3eb3c8a" kindref="member">tuh_hid_mouse_get_report</ref> within this callback </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/class/hid/hid_host.h" line="156" column="6" declfile="arcs-base/hal/chip/arcs/driver/usb_subsys/class/hid/hid_host.h" declline="156" declcolumn="6"/>
+      </memberdef>
+      <memberdef kind="function" id="group__Mouse__Host_1ga4e48f6db3c3f9e25f5b03a79e76d8556" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void tuh_hid_mouse_mounted_cb</definition>
+        <argsstring>(uint8_t dev_addr)</argsstring>
+        <name>tuh_hid_mouse_mounted_cb</name>
+        <param>
+          <type>uint8_t</type>
+          <declname>dev_addr</declname>
+        </param>
+        <briefdescription>
+<para>Callback function that will be invoked when a device with Mouse interface is mounted. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">dev_addr</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Address of newly mounted device </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="note"><para>This callback should be used by Application to set-up interface-related data </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/class/hid/hid_host.h" line="162" column="6" declfile="arcs-base/hal/chip/arcs/driver/usb_subsys/class/hid/hid_host.h" declline="162" declcolumn="6"/>
+      </memberdef>
+      <memberdef kind="function" id="group__Mouse__Host_1ga23a035532887bb6ce0728c0a98b7c648" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void tuh_hid_mouse_unmounted_cb</definition>
+        <argsstring>(uint8_t dev_addr)</argsstring>
+        <name>tuh_hid_mouse_unmounted_cb</name>
+        <param>
+          <type>uint8_t</type>
+          <declname>dev_addr</declname>
+        </param>
+        <briefdescription>
+<para>Callback function that will be invoked when a device with Mouse interface is unmounted. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">dev_addr</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Address of newly unmounted device </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="note"><para>This callback should be used by Application to tear-down interface-related data </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/driver/usb_subsys/class/hid/hid_host.h" line="168" column="6" declfile="arcs-base/hal/chip/arcs/driver/usb_subsys/class/hid/hid_host.h" declline="168" declcolumn="6"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>The interface API includes status checking function, data transferring function and callback functions </para>
+    </detaileddescription>
+  </compounddef>
+</doxygen>

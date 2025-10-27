@@ -1,0 +1,5 @@
+var structNEW__DFE__REG__FLOOR__EN__TRIGGER__BITS =
+[
+    [ "REG_FLOOR_EN_TRIGGER", "structNEW__DFE__REG__FLOOR__EN__TRIGGER__BITS.html#a198a868728c3be608f2f19a1c63817d7", null ],
+    [ "RESV_1_31", "structNEW__DFE__REG__FLOOR__EN__TRIGGER__BITS.html#a0a17f25d68a53197e4f83c96c0893b22", null ]
+];

@@ -1,0 +1,5 @@
+var structNEW__DFE__REG__DUMP__AFIFO__FULL__CNT__RPT__CLR__BITS =
+[
+    [ "REG_DUMP_AFIFO_FULL_CNT_RPT_CLR", "structNEW__DFE__REG__DUMP__AFIFO__FULL__CNT__RPT__CLR__BITS.html#aebb8d64e8445997786899769acff93ed", null ],
+    [ "RESV_1_31", "structNEW__DFE__REG__DUMP__AFIFO__FULL__CNT__RPT__CLR__BITS.html#a8525b0e5529bd04c0e93c8280c527ae7", null ]
+];

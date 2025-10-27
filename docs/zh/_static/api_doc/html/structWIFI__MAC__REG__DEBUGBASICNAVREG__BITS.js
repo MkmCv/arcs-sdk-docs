@@ -1,0 +1,5 @@
+var structWIFI__MAC__REG__DEBUGBASICNAVREG__BITS =
+[
+    [ "BASICNAVCOUNTER", "structWIFI__MAC__REG__DEBUGBASICNAVREG__BITS.html#abf99d5a551b0b1c8176b747c6cae3cd4", null ],
+    [ "RESV_26_31", "structWIFI__MAC__REG__DEBUGBASICNAVREG__BITS.html#a04c3e9a36b88fb5af6e34777f04b9f2e", null ]
+];

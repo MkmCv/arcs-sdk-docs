@@ -1,0 +1,140 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="group____CRM__GPADC" kind="group">
+    <compoundname>_CRM_GPADC</compoundname>
+    <title>GPADC_CLK_FUNC</title>
+    <sectiondef kind="func">
+      <memberdef kind="function" id="group____CRM__GPADC_1ga8ce63dced766feb912f59cd3f1c914a8" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>uint32_t</type>
+        <definition>static uint32_t HAL_CRM_GpadcClkIsEnabled</definition>
+        <argsstring>()</argsstring>
+        <name>HAL_CRM_GpadcClkIsEnabled</name>
+        <briefdescription>
+<para>Checks if the GPADC clock is enabled. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>This inline static function determines whether the clock for the GPADC module is currently enabled. It typically checks a specific bit in a control register and returns the status. This function can be used to verify the clock state of GPADC before performing operations that require the clock to be active.</para>
+<para><simplesect kind="return"><para>uint32_t Returns 1 if the GPADC clock is enabled, and 0 if it is disabled.</para>
+</simplesect>
+<simplesect kind="note"><para>Since this is an inline function, it is expanded at the point of each call, which can lead to increased code size if used frequently. However, inlining often results in faster execution, as the overhead of a function call is eliminated.</para>
+</simplesect>
+<simplesect kind="warning"><para>This function should be used with the understanding that the state of the clock could change immediately after the function call, especially in multi-threaded or interrupt-driven environments. Additional synchronization mechanisms may be needed in such cases. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/ClockManager.h" line="1949" column="24" bodyfile="arcs-base/hal/chip/arcs/include/ClockManager.h" bodystart="1949" bodyend="1951"/>
+      </memberdef>
+      <memberdef kind="function" id="group____CRM__GPADC_1ga9e1b54a96f8efdb9072ab4f03291091c" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t HAL_CRM_SetGpadcClkDiv</definition>
+        <argsstring>(uint32_t div_m)</argsstring>
+        <name>HAL_CRM_SetGpadcClkDiv</name>
+        <param>
+          <type>uint32_t</type>
+          <declname>div_m</declname>
+        </param>
+        <briefdescription>
+<para>Sets the clock divider for Gpadc. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>This function configures the clock division for Gpadc by setting the divider ratios to the specified values. The division is defined by and &apos;div_m&apos;. These parameters determine how the input clock frequency is divided to derive the desired Gpadc clock frequency.<itemizedlist>
+<listitem><para>*<parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>div_m</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The denominator part of the clock division ratio. Specifies the lower part of the division ratio, The div_m select range from [1 - 1023].</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+</listitem><listitem><para><simplesect kind="return"><para>int32_t Returns 0 on success, or a non-zero error code on failure. The error code typically indicates what went wrong during the configuration process.</para>
+</simplesect>
+<simplesect kind="note"><para>The exact behavior and limitations of the division ratio depend on the specific hardware capabilities and clock configuration. Ensure that the values of and &apos;div_m&apos; * are within the valid range for your hardware.</para>
+</simplesect>
+<simplesect kind="warning"><para>Improper configuration of the clock divider might disrupt UART0 communication. It&apos;s important to ensure that and &apos;div_m&apos; are set to values that are compatible with the Gpadc specifications and the overall system clock settings. </para>
+</simplesect>
+</para>
+</listitem></itemizedlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/ClockManager.h" line="1971" column="9" bodyfile="arcs-base/hal/chip/arcs/driver/cmu/ClockManager.c" bodystart="1439" bodyend="1449" declfile="arcs-base/hal/chip/arcs/include/ClockManager.h" declline="1971" declcolumn="9"/>
+      </memberdef>
+      <memberdef kind="function" id="group____CRM__GPADC_1gad146b7fc80ec7371f93c77c966508bb8" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>static void HAL_CRM_GetGpadcClkConfig</definition>
+        <argsstring>(uint32_t *div_m)</argsstring>
+        <name>HAL_CRM_GetGpadcClkConfig</name>
+        <param>
+          <type>uint32_t *</type>
+          <declname>div_m</declname>
+        </param>
+        <briefdescription>
+<para>Retrieves the clock configuration for GPADC. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>This inline static function obtains the current clock source and division factors for the GPADC module. The clock source and divider values are returned through the pointer parameters &apos;div_m&apos;.<itemizedlist>
+<listitem><para>* *<parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="out">div_m</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pointer to a &apos;uint32_t&apos; variable where the denominator of the clock division ratio will be stored.</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+</listitem><listitem><para><simplesect kind="note"><para>Being an inline function, &apos;<ref refid="group____CRM__GPADC_1gad146b7fc80ec7371f93c77c966508bb8" kindref="member">HAL_CRM_GetGpadcClkConfig()</ref>&apos; is expanded at each point of call, which can increase code size but typically reduces execution time by avoiding a function call overhead. Use this function judiciously where performance is critical.</para>
+</simplesect>
+<simplesect kind="warning"><para>Ensure that the pointers passed to this function are valid and point to appropriate memory locations. Passing invalid pointers may lead to undefined behavior, including crashes. Also, consider the potential for race conditions if the clock configuration can be changed by other parts of the program while this function is being executed. </para>
+</simplesect>
+</para>
+</listitem></itemizedlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/ClockManager.h" line="1988" column="20" bodyfile="arcs-base/hal/chip/arcs/include/ClockManager.h" bodystart="1988" bodyend="1990"/>
+      </memberdef>
+      <memberdef kind="function" id="group____CRM__GPADC_1gacd7da7856c5df35755ed9b91ef2b77f4" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>uint32_t</type>
+        <definition>uint32_t CRM_GetGpadcFreq</definition>
+        <argsstring>()</argsstring>
+        <name>CRM_GetGpadcFreq</name>
+        <briefdescription>
+<para>Retrieves the current operating frequency of GPADC. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>This function returns the frequency (in Hz) at which the GPADC is currently operating. The frequency is calculated based on the current configuration of the system&apos;s clock sources and the GPADC clock divider settings.</para>
+<para><simplesect kind="return"><para>uint32_t The operating frequency of GPADC in Hertz. If the frequency cannot be determined, or if GPADC is not properly configured, the function may return 0.</para>
+</simplesect>
+<simplesect kind="note"><para>The returned frequency value is dependent on the current state of the system&apos;s clock configuration and the GPADC divider settings. Changes in these parameters can affect the GPADC frequency.</para>
+</simplesect>
+<simplesect kind="warning"><para>Ensure that GPADC and its clock sources are properly configured before calling this function. Calling this function without proper initialization may lead to undefined behavior or incorrect frequency values.</para>
+</simplesect>
+Retrieves the current operating frequency of GPADC.</para>
+<para>This function returns the frequency (in Hz) at which Gpadc is currently operating. The frequency is determined by the current configuration of the system&apos;s clock sources and the Gpadc clock divider settings. This value is important for setting up Gpadc communication parameters.</para>
+<para><simplesect kind="return"><para>uint32_t The operating frequency of Gpadc in Hertz. If the frequency cannot be determined or if Gpadc is not properly configured, the function may return 0.</para>
+</simplesect>
+<simplesect kind="note"><para>The returned frequency value is dependent on the current state of the system&apos;s clock configuration. Changes to the clock setup may affect the Gpadc frequency.</para>
+</simplesect>
+<simplesect kind="warning"><para>This function can call anywhere which get the Gpadc clock frequency. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/ClockManager.h" line="2010" column="10" bodyfile="arcs-base/hal/chip/arcs/driver/cmu/ClockManager.c" bodystart="1465" bodyend="1476" declfile="arcs-base/hal/chip/arcs/include/ClockManager.h" declline="2010" declcolumn="10"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>GPADC clock control function which can enable, disable or get status from corresponding device, set ip clock source, set ip clock divider, or get ip clock configuration, help you calculate the ip divider parameter when having ip reference clock and desire clock. </para>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+  </compounddef>
+</doxygen>

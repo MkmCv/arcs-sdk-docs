@@ -1,0 +1,9 @@
+var structCMN__SYSCFG__REG__USB__SOF__CNT__BITS =
+[
+    [ "SOF_FRAME_CNT", "structCMN__SYSCFG__REG__USB__SOF__CNT__BITS.html#a1f78e9672a8e7ecd2435857700ea8df1", null ],
+    [ "SOF_FRAME_CNT_ENABLE", "structCMN__SYSCFG__REG__USB__SOF__CNT__BITS.html#ad7b09f7ab33f2c9f9d6909a9bdbb6bc6", null ],
+    [ "SOF_FRAME_OVERFLOW", "structCMN__SYSCFG__REG__USB__SOF__CNT__BITS.html#a5b534e4e9ebcb977558b516cdb880408", null ],
+    [ "SOF_FRAME_OVERFLOW_CNT", "structCMN__SYSCFG__REG__USB__SOF__CNT__BITS.html#aa6dff3caf6958b773f992704cc626473", null ],
+    [ "SOF_FRAME_OVERFLOW_INT_ENABLE", "structCMN__SYSCFG__REG__USB__SOF__CNT__BITS.html#a78f15985887426611f97fca081b9a252", null ],
+    [ "SOF_FRAME_OVERFLOW_RAW", "structCMN__SYSCFG__REG__USB__SOF__CNT__BITS.html#ac4bf4e5fab0be5205d4b494874c5fd84", null ]
+];

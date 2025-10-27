@@ -1,0 +1,172 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="structwlif__rx__buf__tag" kind="struct" language="C++" prot="public">
+    <compoundname>wlif_rx_buf_tag</compoundname>
+    <includes refid="wlif_8h" local="no">wlif.h</includes>
+    <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structwlif__rx__buf__tag_1a84dcb0f89cd6f07c35b4df0fe2a526d4" prot="public" static="no" mutable="no">
+        <type><ref refid="net__def_8h_1a494c8e5bfa0f8cff213f4d085d85815d" kindref="member">net_buf_rx_t</ref></type>
+        <definition>net_buf_rx_t wlif_rx_buf_tag::net_buf</definition>
+        <argsstring></argsstring>
+        <name>net_buf</name>
+        <qualifiedname>wlif_rx_buf_tag::net_buf</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/wlif.h" line="346" column="18" bodyfile="arcs-base/hal/chip/arcs/include/net/wlif.h" bodystart="346" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structwlif__rx__buf__tag_1a21238a6e25e60a3f819ff8ab6f5815cc" prot="public" static="no" mutable="no">
+        <type>struct <ref refid="structtx__info" kindref="compound">tx_info</ref></type>
+        <definition>struct tx_info wlif_rx_buf_tag::info_tx</definition>
+        <argsstring></argsstring>
+        <name>info_tx</name>
+        <qualifiedname>wlif_rx_buf_tag::info_tx</qualifiedname>
+        <briefdescription>
+<para>Structure containing the information to resend on Tx. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/wlif.h" line="348" column="18" bodyfile="arcs-base/hal/chip/arcs/include/net/wlif.h" bodystart="348" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structwlif__rx__buf__tag_1ad3a9e67d7346513f551e8c00fc2678c4" prot="public" static="no" mutable="no">
+        <type>uint8_t</type>
+        <definition>uint8_t wlif_rx_buf_tag::ref</definition>
+        <argsstring></argsstring>
+        <name>ref</name>
+        <qualifiedname>wlif_rx_buf_tag::ref</qualifiedname>
+        <briefdescription>
+<para>Number of reference to Rx buffer. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/wlif.h" line="350" column="13" bodyfile="arcs-base/hal/chip/arcs/include/net/wlif.h" bodystart="350" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structwlif__rx__buf__tag_1aa246f0a504def2b1170dec2b747a5301" prot="public" static="no" mutable="no">
+        <type>struct <ref refid="structrx__info" kindref="compound">rx_info</ref></type>
+        <definition>struct rx_info wlif_rx_buf_tag::info</definition>
+        <argsstring></argsstring>
+        <name>info</name>
+        <qualifiedname>wlif_rx_buf_tag::info</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Structure containing the information about the received payload - Payload must be just after !!! </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/wlif.h" line="353" column="18" bodyfile="arcs-base/hal/chip/arcs/include/net/wlif.h" bodystart="353" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structwlif__rx__buf__tag_1ac020d9451d4e52d3deef5b253cd8c1c6" prot="public" static="no" mutable="no">
+        <type>uint32_t</type>
+        <definition>uint32_t wlif_rx_buf_tag::payload[CO_ALIGN4_HI(((14+(3+ 5)+ 1500)+1))/sizeof(uint32_t)]</definition>
+        <argsstring>[CO_ALIGN4_HI(((14+(3+5)+1500)+1))/sizeof(uint32_t)]</argsstring>
+        <name>payload</name>
+        <qualifiedname>wlif_rx_buf_tag::payload</qualifiedname>
+        <briefdescription>
+<para>Payload buffer space - must be after <ref refid="structrx__info" kindref="compound">rx_info</ref> !!! </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/wlif.h" line="355" column="14" bodyfile="arcs-base/hal/chip/arcs/include/net/wlif.h" bodystart="355" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>FHOST RX environment structure. </para>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <collaborationgraph>
+      <node id="11">
+        <label>phy_channel_info</label>
+        <link refid="structphy__channel__info"/>
+      </node>
+      <node id="3">
+        <label>rx_info</label>
+        <link refid="structrx__info"/>
+        <childnode refid="4" relation="usage">
+          <edgelabel>vect</edgelabel>
+        </childnode>
+        <childnode refid="11" relation="usage">
+          <edgelabel>phy_info</edgelabel>
+        </childnode>
+      </node>
+      <node id="9">
+        <label>rx_vect_1_he</label>
+        <link refid="structrx__vect__1__he"/>
+      </node>
+      <node id="7">
+        <label>rx_vect_1_ht</label>
+        <link refid="structrx__vect__1__ht"/>
+      </node>
+      <node id="6">
+        <label>rx_vect_1_leg</label>
+        <link refid="structrx__vect__1__leg"/>
+      </node>
+      <node id="8">
+        <label>rx_vect_1_vht</label>
+        <link refid="structrx__vect__1__vht"/>
+      </node>
+      <node id="4">
+        <label>rx_vector</label>
+        <link refid="structrx__vector"/>
+        <childnode refid="5" relation="usage">
+          <edgelabel>rx_vec_1</edgelabel>
+        </childnode>
+        <childnode refid="10" relation="usage">
+          <edgelabel>rx_vec_2</edgelabel>
+        </childnode>
+      </node>
+      <node id="5">
+        <label>rx_vector_1</label>
+        <link refid="structrx__vector__1"/>
+        <childnode refid="6" relation="usage">
+          <edgelabel>leg</edgelabel>
+        </childnode>
+        <childnode refid="7" relation="usage">
+          <edgelabel>ht</edgelabel>
+        </childnode>
+        <childnode refid="8" relation="usage">
+          <edgelabel>vht</edgelabel>
+        </childnode>
+        <childnode refid="9" relation="usage">
+          <edgelabel>he</edgelabel>
+        </childnode>
+      </node>
+      <node id="10">
+        <label>rx_vector_2</label>
+        <link refid="structrx__vector__2"/>
+      </node>
+      <node id="2">
+        <label>tx_info</label>
+        <link refid="structtx__info"/>
+      </node>
+      <node id="1">
+        <label>wlif_rx_buf_tag</label>
+        <link refid="structwlif__rx__buf__tag"/>
+        <childnode refid="2" relation="usage">
+          <edgelabel>info_tx</edgelabel>
+        </childnode>
+        <childnode refid="3" relation="usage">
+          <edgelabel>info</edgelabel>
+        </childnode>
+      </node>
+    </collaborationgraph>
+    <location file="arcs-base/hal/chip/arcs/include/net/wlif.h" line="344" column="1" bodyfile="arcs-base/hal/chip/arcs/include/net/wlif.h" bodystart="345" bodyend="356"/>
+    <listofallmembers>
+      <member refid="structwlif__rx__buf__tag_1aa246f0a504def2b1170dec2b747a5301" prot="public" virt="non-virtual"><scope>wlif_rx_buf_tag</scope><name>info</name></member>
+      <member refid="structwlif__rx__buf__tag_1a21238a6e25e60a3f819ff8ab6f5815cc" prot="public" virt="non-virtual"><scope>wlif_rx_buf_tag</scope><name>info_tx</name></member>
+      <member refid="structwlif__rx__buf__tag_1a84dcb0f89cd6f07c35b4df0fe2a526d4" prot="public" virt="non-virtual"><scope>wlif_rx_buf_tag</scope><name>net_buf</name></member>
+      <member refid="structwlif__rx__buf__tag_1ac020d9451d4e52d3deef5b253cd8c1c6" prot="public" virt="non-virtual"><scope>wlif_rx_buf_tag</scope><name>payload</name></member>
+      <member refid="structwlif__rx__buf__tag_1ad3a9e67d7346513f551e8c00fc2678c4" prot="public" virt="non-virtual"><scope>wlif_rx_buf_tag</scope><name>ref</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

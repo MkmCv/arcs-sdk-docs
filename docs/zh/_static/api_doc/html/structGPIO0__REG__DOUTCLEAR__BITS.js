@@ -1,0 +1,4 @@
+var structGPIO0__REG__DOUTCLEAR__BITS =
+[
+    [ "DOUTCLEAR", "structGPIO0__REG__DOUTCLEAR__BITS.html#a0609980a5b3184645f80ba65720d568f", null ]
+];

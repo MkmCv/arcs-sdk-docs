@@ -1,0 +1,5 @@
+var structBT__DM__REG__DM__HMICROSECTGT3__BITS =
+[
+    [ "DM_HMICROSECTGT3", "structBT__DM__REG__DM__HMICROSECTGT3__BITS.html#af75724a32017fba5c17de8427f90f65c", null ],
+    [ "RESV_10_31", "structBT__DM__REG__DM__HMICROSECTGT3__BITS.html#ac183a82fa94568bbf60f749775e74d2e", null ]
+];

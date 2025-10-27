@@ -1,0 +1,80 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="lwiphooks_8h" kind="file" language="C++">
+    <compoundname>lwiphooks.h</compoundname>
+    <sectiondef kind="define">
+      <memberdef kind="define" id="lwiphooks_8h_1abdfc2d6479137680adecf088b1d7ba0a" prot="public" static="no">
+        <name>LWIP_HOOK_UNKNOWN_ETH_PROTOCOL</name>
+        <initializer><ref refid="lwiphooks_8h_1a6802c12d180d66dc4b65aeba325e87b7" kindref="member">net_eth_receive</ref></initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/lwiphooks.h" line="5" column="9" bodyfile="arcs-base/hal/chip/arcs/include/net/lwiphooks.h" bodystart="5" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="func">
+      <memberdef kind="function" id="lwiphooks_8h_1a6802c12d180d66dc4b65aeba325e87b7" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>err_t</type>
+        <definition>err_t net_eth_receive</definition>
+        <argsstring>(struct pbuf *pbuf, struct netif *netif)</argsstring>
+        <name>net_eth_receive</name>
+        <param>
+          <type>struct pbuf *</type>
+          <declname>pbuf</declname>
+        </param>
+        <param>
+          <type>struct netif *</type>
+          <declname>netif</declname>
+        </param>
+        <briefdescription>
+<para>LWIP hook to process ethernet packet not supported. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>Check if a socket has been created for this (netif, ethertype) couple. If so push the buffer in the socket buffer list. (no buffer copy is done)</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">pbuf</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Buffer containing the ethernet frame </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="in">netif</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pointer to the network interface that received the frame</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>ERR_OK if a L2 socket exist for this frame and buffer has been successfully pushed, ERR_MEM/ERR_VAL otherwise. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/lwiphooks.h" line="21" column="7" declfile="arcs-base/hal/chip/arcs/include/net/lwiphooks.h" declline="21" declcolumn="7"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="normal"></highlight></codeline>
+<codeline lineno="2"><highlight class="normal"></highlight><highlight class="preprocessor">#ifndef<sp/>_LWIPHOOKS_H_</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="3"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>_LWIPHOOKS_H_</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="4"><highlight class="normal"></highlight></codeline>
+<codeline lineno="5" refid="lwiphooks_8h_1abdfc2d6479137680adecf088b1d7ba0a" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>LWIP_HOOK_UNKNOWN_ETH_PROTOCOL<sp/><sp/>net_eth_receive</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="6"><highlight class="normal"></highlight></codeline>
+<codeline lineno="21" refid="lwiphooks_8h_1a6802c12d180d66dc4b65aeba325e87b7" refkind="member"><highlight class="normal">err_t<sp/><ref refid="lwiphooks_8h_1a6802c12d180d66dc4b65aeba325e87b7" kindref="member">net_eth_receive</ref>(</highlight><highlight class="keyword">struct</highlight><highlight class="normal"><sp/>pbuf<sp/>*pbuf,<sp/></highlight><highlight class="keyword">struct</highlight><highlight class="normal"><sp/>netif<sp/>*netif);</highlight></codeline>
+<codeline lineno="22"><highlight class="normal"></highlight></codeline>
+<codeline lineno="23"><highlight class="normal"></highlight><highlight class="preprocessor">#endif<sp/></highlight><highlight class="comment">/*<sp/>_LWIPHOOKS_H_<sp/>*/</highlight><highlight class="preprocessor"></highlight></codeline>
+    </programlisting>
+    <location file="arcs-base/hal/chip/arcs/include/net/lwiphooks.h"/>
+  </compounddef>
+</doxygen>

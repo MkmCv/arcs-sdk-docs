@@ -1,0 +1,6 @@
+var structBT__MODEM__REG__BT__INI__PHASE__DLY__LE2M__BITS =
+[
+    [ "CFG_ADC32M_LE2M_DLY", "structBT__MODEM__REG__BT__INI__PHASE__DLY__LE2M__BITS.html#aef7c78f4befc8b6490ed2a12002e18f4", null ],
+    [ "CFG_ADC48M_LE2M_DLY", "structBT__MODEM__REG__BT__INI__PHASE__DLY__LE2M__BITS.html#ad721da2f9ba93e44986648001556d018", null ],
+    [ "RESV_20_31", "structBT__MODEM__REG__BT__INI__PHASE__DLY__LE2M__BITS.html#af8247fadc19079ff193e4171bd991b13", null ]
+];

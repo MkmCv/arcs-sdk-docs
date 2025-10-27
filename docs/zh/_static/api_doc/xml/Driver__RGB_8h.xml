@@ -1,0 +1,1105 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="Driver__RGB_8h" kind="file" language="C++">
+    <compoundname>Driver_RGB.h</compoundname>
+    <includes refid="Driver__Common_8h" local="yes">Driver_Common.h</includes>
+    <includedby refid="rgb_8h" local="yes">arcs-base/hal/chip/arcs/driver/rgb/rgb.h</includedby>
+    <incdepgraph>
+      <node id="2">
+        <label>Driver_Common.h</label>
+        <link refid="Driver__Common_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+      </node>
+      <node id="1">
+        <label>arcs-base/hal/chip/arcs/include/Driver_RGB.h</label>
+        <link refid="Driver__RGB_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+      <node id="5">
+        <label>stdbool.h</label>
+      </node>
+      <node id="3">
+        <label>stddef.h</label>
+      </node>
+      <node id="4">
+        <label>stdint.h</label>
+      </node>
+    </incdepgraph>
+    <invincdepgraph>
+      <node id="3">
+        <label>arcs-base/hal/chip/arcs/driver/rgb/rgb.c</label>
+        <link refid="rgb_8c"/>
+      </node>
+      <node id="2">
+        <label>arcs-base/hal/chip/arcs/driver/rgb/rgb.h</label>
+        <link refid="rgb_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="1">
+        <label>arcs-base/hal/chip/arcs/include/Driver_RGB.h</label>
+        <link refid="Driver__RGB_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+    </invincdepgraph>
+    <innerclass refid="structRGB__InitTypeDef" prot="public">RGB_InitTypeDef</innerclass>
+    <sectiondef kind="define">
+      <memberdef kind="define" id="Driver__RGB_8h_1a8bb16bce0d5f6d03375588564575384d" prot="public" static="no">
+        <name>CSK_RGB_API_VERSION</name>
+        <initializer><ref refid="Driver__Common_8h_1ad534cba282ac5abf1c7b51aa313cc971" kindref="member">CSK_DRIVER_VERSION_MAJOR_MINOR</ref>(1,0)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>API version </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_RGB.h" line="6" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_RGB.h" bodystart="6" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="enum">
+      <memberdef kind="enum" id="Driver__RGB_8h_1abf066e3e614b877cf51eeb701784f68b" prot="public" static="no" strong="no">
+        <type></type>
+        <name>rgb_emFrms</name>
+        <enumvalue id="Driver__RGB_8h_1abf066e3e614b877cf51eeb701784f68baca8b24e3b7d570bd59094cc0169b9c0f" prot="public">
+          <name>RGB_FRAME_ONCE</name>
+          <initializer>= 0x00U</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="Driver__RGB_8h_1abf066e3e614b877cf51eeb701784f68ba5b489f48ae9ef5c175ba5eecaf2747b1" prot="public">
+          <name>RGB_FRAME_CONTINUE</name>
+          <initializer>= 0x01U</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="Driver__RGB_8h_1abf066e3e614b877cf51eeb701784f68ba70f580fcf7c4a38000e3d9498fd38c24" prot="public">
+          <name>RGB_FRAME_BUTT</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_RGB.h" line="10" column="1" bodyfile="arcs-base/hal/chip/arcs/include/Driver_RGB.h" bodystart="11" bodyend="15"/>
+      </memberdef>
+      <memberdef kind="enum" id="Driver__RGB_8h_1a1f4891bf39efebbb0a31310febf9ee61" prot="public" static="no" strong="no">
+        <type></type>
+        <name>rgb_emWires</name>
+        <enumvalue id="Driver__RGB_8h_1a1f4891bf39efebbb0a31310febf9ee61ad9d7ba4f065465f61d19fe9dcc745f05" prot="public">
+          <name>RGB_OUTPUT_WIRES_24</name>
+          <initializer>= 0x00U</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="Driver__RGB_8h_1a1f4891bf39efebbb0a31310febf9ee61a0666d1df1518f893aaba845b3fef2877" prot="public">
+          <name>RGB_OUTPUT_WIRES_8</name>
+          <initializer>= 0x01U</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="Driver__RGB_8h_1a1f4891bf39efebbb0a31310febf9ee61a3bf4a1064209e7e842abd3e47953c913" prot="public">
+          <name>RGB_OUTPUT_WIRES_BUTT</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_RGB.h" line="17" column="1" bodyfile="arcs-base/hal/chip/arcs/include/Driver_RGB.h" bodystart="18" bodyend="22"/>
+      </memberdef>
+      <memberdef kind="enum" id="Driver__RGB_8h_1a4cbc1e9c19eb9d479b8b2c59bb3be01b" prot="public" static="no" strong="no">
+        <type></type>
+        <name>rgb_emSync</name>
+        <enumvalue id="Driver__RGB_8h_1a4cbc1e9c19eb9d479b8b2c59bb3be01ba1331ece4e155444fa9c14109cfc5bb4c" prot="public">
+          <name>RGB_SYNC_MODE_SYNC</name>
+          <initializer>= 0x00U</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="Driver__RGB_8h_1a4cbc1e9c19eb9d479b8b2c59bb3be01ba0875446c51cf297591fc6a18d61eb6db" prot="public">
+          <name>RGB_SYNC_MODE_SYNC_DE</name>
+          <initializer>= 0x01U</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="Driver__RGB_8h_1a4cbc1e9c19eb9d479b8b2c59bb3be01ba8faddefbb8f9313c28c11fc364b6cd09" prot="public">
+          <name>RGB_SYNC_MODE_BUTT</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_RGB.h" line="24" column="1" bodyfile="arcs-base/hal/chip/arcs/include/Driver_RGB.h" bodystart="25" bodyend="29"/>
+      </memberdef>
+      <memberdef kind="enum" id="Driver__RGB_8h_1a58472608f9ec1fa037d25d3b83f9c600" prot="public" static="no" strong="no">
+        <type></type>
+        <name>rgb_emFormatIn</name>
+        <enumvalue id="Driver__RGB_8h_1a58472608f9ec1fa037d25d3b83f9c600affc17e5ab4a098f5ab0ed1d08b7a73e0" prot="public">
+          <name>RGB_INPUT_FORMAT_RGB888</name>
+          <initializer>= 0x00U</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="Driver__RGB_8h_1a58472608f9ec1fa037d25d3b83f9c600a8bf0f730f4b6bd6f9a4d5e8d3932a5de" prot="public">
+          <name>RGB_INPUT_FORMAT_XRGB8888</name>
+          <initializer>= 0x01U</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="Driver__RGB_8h_1a58472608f9ec1fa037d25d3b83f9c600a0b97e9b12028367ea6400ad77dbcb4ca" prot="public">
+          <name>RGB_INPUT_FORMAT_RGB565</name>
+          <initializer>= 0x02U</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="Driver__RGB_8h_1a58472608f9ec1fa037d25d3b83f9c600a7cbb231ca63374f15c5343817e9a28e3" prot="public">
+          <name>RGB_INPUT_FORMAT_BUTT</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_RGB.h" line="31" column="1" bodyfile="arcs-base/hal/chip/arcs/include/Driver_RGB.h" bodystart="32" bodyend="37"/>
+      </memberdef>
+      <memberdef kind="enum" id="Driver__RGB_8h_1aa591e2b0a3d2ee1c09b029e5d1b97362" prot="public" static="no" strong="no">
+        <type></type>
+        <name>rgb_emFormatOut</name>
+        <enumvalue id="Driver__RGB_8h_1aa591e2b0a3d2ee1c09b029e5d1b97362a7c8050083c3d610afa5e04aa3de03b30" prot="public">
+          <name>RGB_OUTPUT_FORMAT_RGB888</name>
+          <initializer>= 0x00U</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="Driver__RGB_8h_1aa591e2b0a3d2ee1c09b029e5d1b97362adf0a9c728213b05584e659bb72f372bb" prot="public">
+          <name>RGB_OUTPUT_FORMAT_RGB666</name>
+          <initializer>= 0x01U</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="Driver__RGB_8h_1aa591e2b0a3d2ee1c09b029e5d1b97362aa06fd2476b7515e6dba353febce78bfa" prot="public">
+          <name>RGB_OUTPUT_FORMAT_RGB565</name>
+          <initializer>= 0x02U</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="Driver__RGB_8h_1aa591e2b0a3d2ee1c09b029e5d1b97362a1008baef502fafd7cd1ca88c837ed5f6" prot="public">
+          <name>RGB_OUTPUT_FORMAT_BGR888</name>
+          <initializer>= 0x03U</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="Driver__RGB_8h_1aa591e2b0a3d2ee1c09b029e5d1b97362a15440f7912d39804771eeddcfbffcff8" prot="public">
+          <name>RGB_OUTPUT_FORMAT_BGR666</name>
+          <initializer>= 0x04U</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="Driver__RGB_8h_1aa591e2b0a3d2ee1c09b029e5d1b97362a8788bbf7c1c8eeb31eb5a3641c04534e" prot="public">
+          <name>RGB_OUTPUT_FORMAT_BGR565</name>
+          <initializer>= 0x05U</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="Driver__RGB_8h_1aa591e2b0a3d2ee1c09b029e5d1b97362ad018630fe9c05238d26ea1545684890c" prot="public">
+          <name>RGB_OUTPUT_FORMAT_BUTT</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_RGB.h" line="39" column="1" bodyfile="arcs-base/hal/chip/arcs/include/Driver_RGB.h" bodystart="40" bodyend="48"/>
+      </memberdef>
+      <memberdef kind="enum" id="Driver__RGB_8h_1ab2d93888c79935303e9539af41db004e" prot="public" static="no" strong="no">
+        <type></type>
+        <name>rgb_emPol</name>
+        <enumvalue id="Driver__RGB_8h_1ab2d93888c79935303e9539af41db004ea678af07c2e1e5d9dea1da24cc356dc8f" prot="public">
+          <name>RGB_POLARITY_POSITIVE</name>
+          <initializer>= 0x00U</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="Driver__RGB_8h_1ab2d93888c79935303e9539af41db004ea049332ad2264f07f9bd22bbcedd62bae" prot="public">
+          <name>RGB_POLARITY_NEGATIVE</name>
+          <initializer>= 0x01U</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="Driver__RGB_8h_1ab2d93888c79935303e9539af41db004ea5d857c5f60c7ebd9dd74e95041a6bd7e" prot="public">
+          <name>RGB_POLARITY_BUTT</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_RGB.h" line="50" column="1" bodyfile="arcs-base/hal/chip/arcs/include/Driver_RGB.h" bodystart="51" bodyend="55"/>
+      </memberdef>
+      <memberdef kind="enum" id="Driver__RGB_8h_1a3d23664f7a88c3080d1936536c952a84" prot="public" static="no" strong="no">
+        <type></type>
+        <name>RGB_emState</name>
+        <enumvalue id="Driver__RGB_8h_1a3d23664f7a88c3080d1936536c952a84a4460d833c590774ae9c2e0a6081d0644" prot="public">
+          <name>RGB_STATE_RESET</name>
+          <initializer>= 0x00U</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+<para>RGB not yet initialized or disabled <linebreak/>
+ </para>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="Driver__RGB_8h_1a3d23664f7a88c3080d1936536c952a84a1dfefcccd11043247e68364532b48e83" prot="public">
+          <name>RGB_STATE_READY</name>
+          <initializer>= 0x01U</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+<para>RGB initialized and ready for use <linebreak/>
+ </para>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="Driver__RGB_8h_1a3d23664f7a88c3080d1936536c952a84a537b2b52f40d1b7e9747862bc2ee04f5" prot="public">
+          <name>RGB_STATE_BUSY</name>
+          <initializer>= 0x02U</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+<para>RGB internal processing is ongoing <linebreak/>
+ </para>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="Driver__RGB_8h_1a3d23664f7a88c3080d1936536c952a84a2242210ce5620b9dc191a775c51f1ad1" prot="public">
+          <name>RGB_STATE_TIMEOUT</name>
+          <initializer>= 0x03U</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+<para>RGB timeout state <linebreak/>
+ </para>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="Driver__RGB_8h_1a3d23664f7a88c3080d1936536c952a84ae2c64e1e86b84e8853e3f3b044e81962" prot="public">
+          <name>RGB_STATE_ERROR</name>
+          <initializer>= 0x04U</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+<para>RGB error state <linebreak/>
+ </para>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="Driver__RGB_8h_1a3d23664f7a88c3080d1936536c952a84a416444f47c8afa29a52b98da64a54bdc" prot="public">
+          <name>RGB_STATE_SUSPENDED</name>
+          <initializer>= 0x05U</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+<para>RGB suspend state <linebreak/>
+ </para>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="Driver__RGB_8h_1a3d23664f7a88c3080d1936536c952a84a672393489cb4a919600d6871f183273b" prot="public">
+          <name>RGB_STATE_BUTT</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <briefdescription>
+<para>RGB State enum definition. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_RGB.h" line="60" column="1" bodyfile="arcs-base/hal/chip/arcs/include/Driver_RGB.h" bodystart="61" bodyend="69"/>
+      </memberdef>
+      <memberdef kind="enum" id="Driver__RGB_8h_1a215efbeceb827858c978f5bf240aa66d" prot="public" static="no" strong="no">
+        <type></type>
+        <name>RGB_emError</name>
+        <enumvalue id="Driver__RGB_8h_1a215efbeceb827858c978f5bf240aa66da3e8d7b664f180ccaa4de49c84c9f1571" prot="public">
+          <name>RGB_ERROR_NONE</name>
+          <initializer>= 0x00U</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+<para>RGB not yet initialized or disabled <linebreak/>
+ </para>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="Driver__RGB_8h_1a215efbeceb827858c978f5bf240aa66da61699b6a2230dd6987e6e119f3d5dcdb" prot="public">
+          <name>RGB_ERROR_FIFO_RD_EMPTY</name>
+          <initializer>= 0x04U</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+<para>RGB fifo_read_empty <linebreak/>
+ </para>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="Driver__RGB_8h_1a215efbeceb827858c978f5bf240aa66dab56f3c6a6702fde27db0a250fdb56855" prot="public">
+          <name>RGB_ERROR_FIFO_RD_FULL</name>
+          <initializer>= 0x08U</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+<para>RGB fifo_read_full <linebreak/>
+ </para>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="Driver__RGB_8h_1a215efbeceb827858c978f5bf240aa66da1bf5d68ce24bbe234515b28d675e8f0e" prot="public">
+          <name>RGB_ERROR_FIFO_WR_EMPTY</name>
+          <initializer>= 0x10U</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+<para>RGB fifo_write_empty <linebreak/>
+ </para>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="Driver__RGB_8h_1a215efbeceb827858c978f5bf240aa66da6fb462db191fb525f2695389c55ceb6d" prot="public">
+          <name>RGB_ERROR_FIFO_WR_FULL</name>
+          <initializer>= 0x20U</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+<para>RGB fifo_write_full <linebreak/>
+ </para>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="Driver__RGB_8h_1a215efbeceb827858c978f5bf240aa66da732e88c71b3aef6d274cf15fb2170f1e" prot="public">
+          <name>RGB_ERROR_BUTT</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <briefdescription>
+<para>RGB error enum definition. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_RGB.h" line="75" column="1" bodyfile="arcs-base/hal/chip/arcs/include/Driver_RGB.h" bodystart="76" bodyend="83"/>
+      </memberdef>
+      <memberdef kind="enum" id="Driver__RGB_8h_1a135cae270cfb335b832682f235a18c1f" prot="public" static="no" strong="no">
+        <type></type>
+        <name>RGB_emIrqEvent</name>
+        <enumvalue id="Driver__RGB_8h_1a135cae270cfb335b832682f235a18c1fa3dc57e3a9646397bd97e4edb4c248705" prot="public">
+          <name>RGB_IRQ_EVENT_EOF</name>
+          <initializer>= 0x00U</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+<para>RGB eof <linebreak/>
+ </para>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="Driver__RGB_8h_1a135cae270cfb335b832682f235a18c1facb97777aa8ce533b2a669907a6b0b6d0" prot="public">
+          <name>RGB_IRQ_EVENT_SOF</name>
+          <initializer>= 0x01U</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+<para>RGB sof <linebreak/>
+ </para>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="Driver__RGB_8h_1a135cae270cfb335b832682f235a18c1fa1cf3a8d5c668f7f63b20bdd1faacc622" prot="public">
+          <name>RGB_IRQ_EVENT_FIFO_RD_EMPTY</name>
+          <initializer>= 0x02U</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+<para>RGB fifo_read_empty <linebreak/>
+ </para>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="Driver__RGB_8h_1a135cae270cfb335b832682f235a18c1fadf1334bd998f2a0fc1b1447b18739d3b" prot="public">
+          <name>RGB_IRQ_EVENT_FIFO_RD_FULL</name>
+          <initializer>= 0x03U</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+<para>RGB fifo_read_full <linebreak/>
+ </para>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="Driver__RGB_8h_1a135cae270cfb335b832682f235a18c1fab728a06d35b25922ec76280775cab81c" prot="public">
+          <name>RGB_IRQ_EVENT_FIFO_WR_EMPTY</name>
+          <initializer>= 0x04U</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+<para>RGB fifo_write_empty <linebreak/>
+ </para>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="Driver__RGB_8h_1a135cae270cfb335b832682f235a18c1fa3d2455c317fafb24db81b138f9a56f69" prot="public">
+          <name>RGB_IRQ_EVENT_FIFO_WR_FULL</name>
+          <initializer>= 0x05U</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+<para>RGB fifo_write_full <linebreak/>
+ </para>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="Driver__RGB_8h_1a135cae270cfb335b832682f235a18c1fa961199ec41840acc07d8e26ff3a1b3e1" prot="public">
+          <name>RGB_IRQ_EVENT_BUTT</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <briefdescription>
+<para>RGB interrupt status enum definition. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_RGB.h" line="89" column="1" bodyfile="arcs-base/hal/chip/arcs/include/Driver_RGB.h" bodystart="90" bodyend="98"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="typedef">
+      <memberdef kind="typedef" id="Driver__RGB_8h_1a7079e2eba0c09dbccfb1ec0aa7744057" prot="public" static="no">
+        <type>void(*</type>
+        <definition>void CSK_RGB_SignalEvent_t</definition>
+        <argsstring>)(RGB_emIrqEvent event, uint32_t param)</argsstring>
+        <name>CSK_RGB_SignalEvent_t</name>
+        <briefdescription>
+<para>Signal RGB Events. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">event</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>RGB event notification mask </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="in">usr_param</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>user parameter </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>none </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_RGB.h" line="136" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_RGB.h" bodystart="136" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="func">
+      <memberdef kind="function" id="Driver__RGB_8h_1aecc1e8caf8ca5979fd40783ca30e886c" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="Driver__Common_8h_1a5bb0cc88f57371dda97b753ecd447a99" kindref="member">CSK_DRIVER_VERSION</ref></type>
+        <definition>CSK_DRIVER_VERSION RGB_GetVersion</definition>
+        <argsstring>(void)</argsstring>
+        <name>RGB_GetVersion</name>
+        <param>
+          <type>void</type>
+        </param>
+        <briefdescription>
+<para>Return RGB driver version. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="return"><para>CSK_DRIVER_VERSION </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_RGB.h" line="147" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/rgb/rgb.c" bodystart="159" bodyend="162" declfile="arcs-base/hal/chip/arcs/include/Driver_RGB.h" declline="147" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__RGB_8h_1a259b565e5a183462d01e070612e3e426" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t RGB_Initialize</definition>
+        <argsstring>(void *pRgbDev, void *pCallback, RGB_InitTypeDef *pcfg)</argsstring>
+        <name>RGB_Initialize</name>
+        <param>
+          <type>void *</type>
+          <declname>pRgbDev</declname>
+        </param>
+        <param>
+          <type>void *</type>
+          <declname>pCallback</declname>
+        </param>
+        <param>
+          <type><ref refid="structRGB__InitTypeDef" kindref="compound">RGB_InitTypeDef</ref> *</type>
+          <declname>pcfg</declname>
+        </param>
+        <briefdescription>
+<para>Initialize the RGB (Digital Video Processor) device. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>pRgbDev</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>A pointer to the RGB device structure. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>pCallback</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The callback function for RGB events. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>pCfg</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The configuration structure for the RGB device. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>int32_t Returns CSK_DRIVER_OK if initialization is successful, otherwise returns an error code.</para>
+</simplesect>
+<parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>pRgbDev</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>A pointer to the RGB device structure. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>pCallback</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The callback function for RGB events. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>pcfg</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The configuration structure for the RGB device. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>int32_t Returns CSK_DRIVER_OK if initialization is successful, otherwise returns an error code. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_RGB.h" line="158" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/rgb/rgb.c" bodystart="195" bodyend="464" declfile="arcs-base/hal/chip/arcs/include/Driver_RGB.h" declline="158" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__RGB_8h_1a644e1061b4db070c05038c5284c209e7" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t RGB_Uninitialize</definition>
+        <argsstring>(void *pRgbDev)</argsstring>
+        <name>RGB_Uninitialize</name>
+        <param>
+          <type>void *</type>
+          <declname>pRgbDev</declname>
+        </param>
+        <briefdescription>
+<para>Uninitializes the RGB device. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>This function uninitializes the RGB device by performing a reset and disabling the VI.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>pRgbDev</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>A pointer to the RGB device structure. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>CSK_DRIVER_OK if the operation is successful, otherwise returns an error code. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_RGB.h" line="169" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/rgb/rgb.c" bodystart="475" bodyend="517" declfile="arcs-base/hal/chip/arcs/include/Driver_RGB.h" declline="169" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__RGB_8h_1a8c49ce741f6eb7adbfb8032fa473b9c0" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t RGB_Start</definition>
+        <argsstring>(void *pRgbDev)</argsstring>
+        <name>RGB_Start</name>
+        <param>
+          <type>void *</type>
+          <declname>pRgbDev</declname>
+        </param>
+        <briefdescription>
+<para>Start the RGB to capture video frames. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>pRgbDev</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>A pointer to the RGB device structure. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>int32_t Returns CSK_DRIVER_OK if successful, otherwise returns an error code. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_RGB.h" line="178" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/rgb/rgb.c" bodystart="526" bodyend="556" declfile="arcs-base/hal/chip/arcs/include/Driver_RGB.h" declline="178" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__RGB_8h_1aa412c6275dfd7967d082005094b8fc32" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t RGB_Stop</definition>
+        <argsstring>(void *pRgbDev)</argsstring>
+        <name>RGB_Stop</name>
+        <param>
+          <type>void *</type>
+          <declname>pRgbDev</declname>
+        </param>
+        <briefdescription>
+<para>Stops the RGB and releases its resources. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>pRgbDev</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>A pointer to the RGB device structure. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>int32_t Returns CSK_DRIVER_OK if successful, otherwise returns an error code. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_RGB.h" line="187" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/rgb/rgb.c" bodystart="565" bodyend="593" declfile="arcs-base/hal/chip/arcs/include/Driver_RGB.h" declline="187" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__RGB_8h_1a90b83b95498e1af523ffd536a8fda125" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t RGB_EnableClockout</definition>
+        <argsstring>(uint32_t freq_hz)</argsstring>
+        <name>RGB_EnableClockout</name>
+        <param>
+          <type>uint32_t</type>
+          <declname>freq_hz</declname>
+        </param>
+        <briefdescription>
+<para>Enables the RGB clock output. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>freq_hz</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The desired frequency of the RGB clock output in Hz. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>int32_t Returns CSK_DRIVER_OK if successful, otherwise returns an error code. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_RGB.h" line="196" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/rgb/rgb.c" bodystart="623" bodyend="667" declfile="arcs-base/hal/chip/arcs/include/Driver_RGB.h" declline="196" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__RGB_8h_1a0fb4cb35f249c95e7db0480a234c5161" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t RGB_DisableClockout</definition>
+        <argsstring>(void)</argsstring>
+        <name>RGB_DisableClockout</name>
+        <param>
+          <type>void</type>
+        </param>
+        <briefdescription>
+<para>Disables the RGB clock output. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="return"><para>int32_t Returns CSK_DRIVER_OK if successful, otherwise returns an error code. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_RGB.h" line="204" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/rgb/rgb.c" bodystart="675" bodyend="678" declfile="arcs-base/hal/chip/arcs/include/Driver_RGB.h" declline="204" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__RGB_8h_1a3117d48f1b24d6a3057005a37e265e12" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t RGB_GetState</definition>
+        <argsstring>(void *pRgbDev, RGB_emState *pState)</argsstring>
+        <name>RGB_GetState</name>
+        <param>
+          <type>void *</type>
+          <declname>pRgbDev</declname>
+        </param>
+        <param>
+          <type><ref refid="Driver__RGB_8h_1a3d23664f7a88c3080d1936536c952a84" kindref="member">RGB_emState</ref> *</type>
+          <declname>pState</declname>
+        </param>
+        <briefdescription>
+<para>Get the current state of the RGB device. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>pRgbDev</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>A pointer to the RGB device structure. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>pState</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>A pointer to a RGB_emState variable where the current state will be stored. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>int32_t Returns CSK_DRIVER_OK if successful, otherwise returns an error code. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_RGB.h" line="214" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/rgb/rgb.c" bodystart="688" bodyend="708" declfile="arcs-base/hal/chip/arcs/include/Driver_RGB.h" declline="214" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__RGB_8h_1a17ee468be62294f2617dab1c4e980601" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t RGB_GetError</definition>
+        <argsstring>(void *pRgbDev, uint32_t *pError)</argsstring>
+        <name>RGB_GetError</name>
+        <param>
+          <type>void *</type>
+          <declname>pRgbDev</declname>
+        </param>
+        <param>
+          <type>uint32_t *</type>
+          <declname>pError</declname>
+        </param>
+        <briefdescription>
+<para>Get the error code from a RGB device. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>pRgbDev</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>A pointer to the RGB device structure. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>pError</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>A pointer to a variable where the error code will be stored. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>int32_t Returns CSK_DRIVER_OK if successful, otherwise returns an error code. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_RGB.h" line="224" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/rgb/rgb.c" bodystart="718" bodyend="738" declfile="arcs-base/hal/chip/arcs/include/Driver_RGB.h" declline="224" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__RGB_8h_1a887da0118290d58effee5280c0d59a49" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void *</type>
+        <definition>void * RGB0</definition>
+        <argsstring>(void)</argsstring>
+        <name>RGB0</name>
+        <param>
+          <type>void</type>
+        </param>
+        <briefdescription>
+<para>Return RGB instance. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="return"><para>Instance of RGB </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_RGB.h" line="231" column="6" bodyfile="arcs-base/hal/chip/arcs/driver/rgb/rgb.c" bodystart="170" bodyend="173" declfile="arcs-base/hal/chip/arcs/include/Driver_RGB.h" declline="231" declcolumn="6"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__RGB_8h_1a1e541581dca3b92d03cbf2bd8f27d922" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>uint32_t</type>
+        <definition>uint32_t RGB0_Buf</definition>
+        <argsstring>(void)</argsstring>
+        <name>RGB0_Buf</name>
+        <param>
+          <type>void</type>
+        </param>
+        <briefdescription>
+<para>Return RGB BUF instance. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="return"><para>Instance of RGB </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_RGB.h" line="238" column="10" bodyfile="arcs-base/hal/chip/arcs/driver/rgb/rgb.c" bodystart="181" bodyend="184" declfile="arcs-base/hal/chip/arcs/include/Driver_RGB.h" declline="238" declcolumn="10"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="preprocessor">#ifndef<sp/>__INCLUDE_DRIVER_RGB_H</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="2"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>__INCLUDE_DRIVER_RGB_H</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="3"><highlight class="normal"></highlight></codeline>
+<codeline lineno="4"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="Driver__Common_8h" kindref="compound">Driver_Common.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="5"><highlight class="normal"></highlight></codeline>
+<codeline lineno="6" refid="Driver__RGB_8h_1a8bb16bce0d5f6d03375588564575384d" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_RGB_API_VERSION<sp/>CSK_DRIVER_VERSION_MAJOR_MINOR(1,0)<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="10" refid="Driver__RGB_8h_1abf066e3e614b877cf51eeb701784f68b" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">enum</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="11"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="12" refid="Driver__RGB_8h_1abf066e3e614b877cf51eeb701784f68baca8b24e3b7d570bd59094cc0169b9c0f" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__RGB_8h_1abf066e3e614b877cf51eeb701784f68baca8b24e3b7d570bd59094cc0169b9c0f" kindref="member">RGB_FRAME_ONCE</ref><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>=<sp/>0x00U,</highlight></codeline>
+<codeline lineno="13" refid="Driver__RGB_8h_1abf066e3e614b877cf51eeb701784f68ba5b489f48ae9ef5c175ba5eecaf2747b1" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__RGB_8h_1abf066e3e614b877cf51eeb701784f68ba5b489f48ae9ef5c175ba5eecaf2747b1" kindref="member">RGB_FRAME_CONTINUE</ref><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>=<sp/>0x01U,</highlight></codeline>
+<codeline lineno="14"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__RGB_8h_1abf066e3e614b877cf51eeb701784f68ba70f580fcf7c4a38000e3d9498fd38c24" kindref="member">RGB_FRAME_BUTT</ref></highlight></codeline>
+<codeline lineno="15" refid="Driver__RGB_8h_1abf066e3e614b877cf51eeb701784f68ba70f580fcf7c4a38000e3d9498fd38c24" refkind="member"><highlight class="normal">}<ref refid="Driver__RGB_8h_1abf066e3e614b877cf51eeb701784f68b" kindref="member">rgb_emFrms</ref>;</highlight></codeline>
+<codeline lineno="16"><highlight class="normal"></highlight></codeline>
+<codeline lineno="17" refid="Driver__RGB_8h_1a1f4891bf39efebbb0a31310febf9ee61" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">enum</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="18"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="19" refid="Driver__RGB_8h_1a1f4891bf39efebbb0a31310febf9ee61ad9d7ba4f065465f61d19fe9dcc745f05" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__RGB_8h_1a1f4891bf39efebbb0a31310febf9ee61ad9d7ba4f065465f61d19fe9dcc745f05" kindref="member">RGB_OUTPUT_WIRES_24</ref><sp/><sp/><sp/><sp/><sp/><sp/><sp/>=<sp/>0x00U,</highlight></codeline>
+<codeline lineno="20" refid="Driver__RGB_8h_1a1f4891bf39efebbb0a31310febf9ee61a0666d1df1518f893aaba845b3fef2877" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__RGB_8h_1a1f4891bf39efebbb0a31310febf9ee61a0666d1df1518f893aaba845b3fef2877" kindref="member">RGB_OUTPUT_WIRES_8</ref><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>=<sp/>0x01U,</highlight></codeline>
+<codeline lineno="21"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__RGB_8h_1a1f4891bf39efebbb0a31310febf9ee61a3bf4a1064209e7e842abd3e47953c913" kindref="member">RGB_OUTPUT_WIRES_BUTT</ref></highlight></codeline>
+<codeline lineno="22" refid="Driver__RGB_8h_1a1f4891bf39efebbb0a31310febf9ee61a3bf4a1064209e7e842abd3e47953c913" refkind="member"><highlight class="normal">}<ref refid="Driver__RGB_8h_1a1f4891bf39efebbb0a31310febf9ee61" kindref="member">rgb_emWires</ref>;</highlight></codeline>
+<codeline lineno="23"><highlight class="normal"></highlight></codeline>
+<codeline lineno="24" refid="Driver__RGB_8h_1a4cbc1e9c19eb9d479b8b2c59bb3be01b" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">enum</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="25"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="26" refid="Driver__RGB_8h_1a4cbc1e9c19eb9d479b8b2c59bb3be01ba1331ece4e155444fa9c14109cfc5bb4c" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__RGB_8h_1a4cbc1e9c19eb9d479b8b2c59bb3be01ba1331ece4e155444fa9c14109cfc5bb4c" kindref="member">RGB_SYNC_MODE_SYNC</ref><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>=<sp/>0x00U,</highlight></codeline>
+<codeline lineno="27" refid="Driver__RGB_8h_1a4cbc1e9c19eb9d479b8b2c59bb3be01ba0875446c51cf297591fc6a18d61eb6db" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__RGB_8h_1a4cbc1e9c19eb9d479b8b2c59bb3be01ba0875446c51cf297591fc6a18d61eb6db" kindref="member">RGB_SYNC_MODE_SYNC_DE</ref><sp/><sp/><sp/><sp/><sp/>=<sp/>0x01U,</highlight></codeline>
+<codeline lineno="28"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__RGB_8h_1a4cbc1e9c19eb9d479b8b2c59bb3be01ba8faddefbb8f9313c28c11fc364b6cd09" kindref="member">RGB_SYNC_MODE_BUTT</ref></highlight></codeline>
+<codeline lineno="29" refid="Driver__RGB_8h_1a4cbc1e9c19eb9d479b8b2c59bb3be01ba8faddefbb8f9313c28c11fc364b6cd09" refkind="member"><highlight class="normal">}<ref refid="Driver__RGB_8h_1a4cbc1e9c19eb9d479b8b2c59bb3be01b" kindref="member">rgb_emSync</ref>;</highlight></codeline>
+<codeline lineno="30"><highlight class="normal"></highlight></codeline>
+<codeline lineno="31" refid="Driver__RGB_8h_1a58472608f9ec1fa037d25d3b83f9c600" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">enum</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="32"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="33" refid="Driver__RGB_8h_1a58472608f9ec1fa037d25d3b83f9c600affc17e5ab4a098f5ab0ed1d08b7a73e0" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__RGB_8h_1a58472608f9ec1fa037d25d3b83f9c600affc17e5ab4a098f5ab0ed1d08b7a73e0" kindref="member">RGB_INPUT_FORMAT_RGB888</ref><sp/><sp/><sp/>=<sp/>0x00U,</highlight></codeline>
+<codeline lineno="34" refid="Driver__RGB_8h_1a58472608f9ec1fa037d25d3b83f9c600a8bf0f730f4b6bd6f9a4d5e8d3932a5de" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__RGB_8h_1a58472608f9ec1fa037d25d3b83f9c600a8bf0f730f4b6bd6f9a4d5e8d3932a5de" kindref="member">RGB_INPUT_FORMAT_XRGB8888</ref><sp/>=<sp/>0x01U,</highlight></codeline>
+<codeline lineno="35" refid="Driver__RGB_8h_1a58472608f9ec1fa037d25d3b83f9c600a0b97e9b12028367ea6400ad77dbcb4ca" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__RGB_8h_1a58472608f9ec1fa037d25d3b83f9c600a0b97e9b12028367ea6400ad77dbcb4ca" kindref="member">RGB_INPUT_FORMAT_RGB565</ref><sp/><sp/><sp/>=<sp/>0x02U,</highlight></codeline>
+<codeline lineno="36"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__RGB_8h_1a58472608f9ec1fa037d25d3b83f9c600a7cbb231ca63374f15c5343817e9a28e3" kindref="member">RGB_INPUT_FORMAT_BUTT</ref></highlight></codeline>
+<codeline lineno="37" refid="Driver__RGB_8h_1a58472608f9ec1fa037d25d3b83f9c600a7cbb231ca63374f15c5343817e9a28e3" refkind="member"><highlight class="normal">}<ref refid="Driver__RGB_8h_1a58472608f9ec1fa037d25d3b83f9c600" kindref="member">rgb_emFormatIn</ref>;</highlight></codeline>
+<codeline lineno="38"><highlight class="normal"></highlight></codeline>
+<codeline lineno="39" refid="Driver__RGB_8h_1aa591e2b0a3d2ee1c09b029e5d1b97362" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">enum</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="40"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="41" refid="Driver__RGB_8h_1aa591e2b0a3d2ee1c09b029e5d1b97362a7c8050083c3d610afa5e04aa3de03b30" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__RGB_8h_1aa591e2b0a3d2ee1c09b029e5d1b97362a7c8050083c3d610afa5e04aa3de03b30" kindref="member">RGB_OUTPUT_FORMAT_RGB888</ref><sp/><sp/>=<sp/>0x00U,</highlight></codeline>
+<codeline lineno="42" refid="Driver__RGB_8h_1aa591e2b0a3d2ee1c09b029e5d1b97362adf0a9c728213b05584e659bb72f372bb" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__RGB_8h_1aa591e2b0a3d2ee1c09b029e5d1b97362adf0a9c728213b05584e659bb72f372bb" kindref="member">RGB_OUTPUT_FORMAT_RGB666</ref><sp/><sp/>=<sp/>0x01U,</highlight></codeline>
+<codeline lineno="43" refid="Driver__RGB_8h_1aa591e2b0a3d2ee1c09b029e5d1b97362aa06fd2476b7515e6dba353febce78bfa" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__RGB_8h_1aa591e2b0a3d2ee1c09b029e5d1b97362aa06fd2476b7515e6dba353febce78bfa" kindref="member">RGB_OUTPUT_FORMAT_RGB565</ref><sp/><sp/>=<sp/>0x02U,</highlight></codeline>
+<codeline lineno="44" refid="Driver__RGB_8h_1aa591e2b0a3d2ee1c09b029e5d1b97362a1008baef502fafd7cd1ca88c837ed5f6" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__RGB_8h_1aa591e2b0a3d2ee1c09b029e5d1b97362a1008baef502fafd7cd1ca88c837ed5f6" kindref="member">RGB_OUTPUT_FORMAT_BGR888</ref><sp/><sp/>=<sp/>0x03U,</highlight></codeline>
+<codeline lineno="45" refid="Driver__RGB_8h_1aa591e2b0a3d2ee1c09b029e5d1b97362a15440f7912d39804771eeddcfbffcff8" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__RGB_8h_1aa591e2b0a3d2ee1c09b029e5d1b97362a15440f7912d39804771eeddcfbffcff8" kindref="member">RGB_OUTPUT_FORMAT_BGR666</ref><sp/><sp/>=<sp/>0x04U,</highlight></codeline>
+<codeline lineno="46" refid="Driver__RGB_8h_1aa591e2b0a3d2ee1c09b029e5d1b97362a8788bbf7c1c8eeb31eb5a3641c04534e" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__RGB_8h_1aa591e2b0a3d2ee1c09b029e5d1b97362a8788bbf7c1c8eeb31eb5a3641c04534e" kindref="member">RGB_OUTPUT_FORMAT_BGR565</ref><sp/><sp/>=<sp/>0x05U,</highlight></codeline>
+<codeline lineno="47"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__RGB_8h_1aa591e2b0a3d2ee1c09b029e5d1b97362ad018630fe9c05238d26ea1545684890c" kindref="member">RGB_OUTPUT_FORMAT_BUTT</ref></highlight></codeline>
+<codeline lineno="48" refid="Driver__RGB_8h_1aa591e2b0a3d2ee1c09b029e5d1b97362ad018630fe9c05238d26ea1545684890c" refkind="member"><highlight class="normal">}<ref refid="Driver__RGB_8h_1aa591e2b0a3d2ee1c09b029e5d1b97362" kindref="member">rgb_emFormatOut</ref>;</highlight></codeline>
+<codeline lineno="49"><highlight class="normal"></highlight></codeline>
+<codeline lineno="50" refid="Driver__RGB_8h_1ab2d93888c79935303e9539af41db004e" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">enum</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="51"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="52" refid="Driver__RGB_8h_1ab2d93888c79935303e9539af41db004ea678af07c2e1e5d9dea1da24cc356dc8f" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__RGB_8h_1ab2d93888c79935303e9539af41db004ea678af07c2e1e5d9dea1da24cc356dc8f" kindref="member">RGB_POLARITY_POSITIVE</ref><sp/><sp/><sp/><sp/><sp/>=<sp/>0x00U,</highlight></codeline>
+<codeline lineno="53" refid="Driver__RGB_8h_1ab2d93888c79935303e9539af41db004ea049332ad2264f07f9bd22bbcedd62bae" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__RGB_8h_1ab2d93888c79935303e9539af41db004ea049332ad2264f07f9bd22bbcedd62bae" kindref="member">RGB_POLARITY_NEGATIVE</ref><sp/><sp/><sp/><sp/><sp/>=<sp/>0x01U,</highlight></codeline>
+<codeline lineno="54"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__RGB_8h_1ab2d93888c79935303e9539af41db004ea5d857c5f60c7ebd9dd74e95041a6bd7e" kindref="member">RGB_POLARITY_BUTT</ref></highlight></codeline>
+<codeline lineno="55" refid="Driver__RGB_8h_1ab2d93888c79935303e9539af41db004ea5d857c5f60c7ebd9dd74e95041a6bd7e" refkind="member"><highlight class="normal">}<ref refid="Driver__RGB_8h_1ab2d93888c79935303e9539af41db004e" kindref="member">rgb_emPol</ref>;</highlight></codeline>
+<codeline lineno="56"><highlight class="normal"></highlight></codeline>
+<codeline lineno="60" refid="Driver__RGB_8h_1a3d23664f7a88c3080d1936536c952a84" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">enum</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="61"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="62" refid="Driver__RGB_8h_1a3d23664f7a88c3080d1936536c952a84a4460d833c590774ae9c2e0a6081d0644" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__RGB_8h_1a3d23664f7a88c3080d1936536c952a84a4460d833c590774ae9c2e0a6081d0644" kindref="member">RGB_STATE_RESET</ref><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>=<sp/>0x00U,<sp/><sp/></highlight></codeline>
+<codeline lineno="63" refid="Driver__RGB_8h_1a3d23664f7a88c3080d1936536c952a84a1dfefcccd11043247e68364532b48e83" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__RGB_8h_1a3d23664f7a88c3080d1936536c952a84a1dfefcccd11043247e68364532b48e83" kindref="member">RGB_STATE_READY</ref><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>=<sp/>0x01U,<sp/><sp/></highlight></codeline>
+<codeline lineno="64" refid="Driver__RGB_8h_1a3d23664f7a88c3080d1936536c952a84a537b2b52f40d1b7e9747862bc2ee04f5" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__RGB_8h_1a3d23664f7a88c3080d1936536c952a84a537b2b52f40d1b7e9747862bc2ee04f5" kindref="member">RGB_STATE_BUSY</ref><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>=<sp/>0x02U,<sp/><sp/></highlight></codeline>
+<codeline lineno="65" refid="Driver__RGB_8h_1a3d23664f7a88c3080d1936536c952a84a2242210ce5620b9dc191a775c51f1ad1" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__RGB_8h_1a3d23664f7a88c3080d1936536c952a84a2242210ce5620b9dc191a775c51f1ad1" kindref="member">RGB_STATE_TIMEOUT</ref><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>=<sp/>0x03U,<sp/><sp/></highlight></codeline>
+<codeline lineno="66" refid="Driver__RGB_8h_1a3d23664f7a88c3080d1936536c952a84ae2c64e1e86b84e8853e3f3b044e81962" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__RGB_8h_1a3d23664f7a88c3080d1936536c952a84ae2c64e1e86b84e8853e3f3b044e81962" kindref="member">RGB_STATE_ERROR</ref><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>=<sp/>0x04U,<sp/><sp/></highlight></codeline>
+<codeline lineno="67" refid="Driver__RGB_8h_1a3d23664f7a88c3080d1936536c952a84a416444f47c8afa29a52b98da64a54bdc" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__RGB_8h_1a3d23664f7a88c3080d1936536c952a84a416444f47c8afa29a52b98da64a54bdc" kindref="member">RGB_STATE_SUSPENDED</ref><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>=<sp/>0x05U,<sp/><sp/></highlight></codeline>
+<codeline lineno="68"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__RGB_8h_1a3d23664f7a88c3080d1936536c952a84a672393489cb4a919600d6871f183273b" kindref="member">RGB_STATE_BUTT</ref></highlight></codeline>
+<codeline lineno="69" refid="Driver__RGB_8h_1a3d23664f7a88c3080d1936536c952a84a672393489cb4a919600d6871f183273b" refkind="member"><highlight class="normal">}<ref refid="Driver__RGB_8h_1a3d23664f7a88c3080d1936536c952a84" kindref="member">RGB_emState</ref>;</highlight></codeline>
+<codeline lineno="70"><highlight class="normal"></highlight></codeline>
+<codeline lineno="71"><highlight class="normal"></highlight></codeline>
+<codeline lineno="75" refid="Driver__RGB_8h_1a215efbeceb827858c978f5bf240aa66d" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">enum</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="76"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="77" refid="Driver__RGB_8h_1a215efbeceb827858c978f5bf240aa66da3e8d7b664f180ccaa4de49c84c9f1571" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__RGB_8h_1a215efbeceb827858c978f5bf240aa66da3e8d7b664f180ccaa4de49c84c9f1571" kindref="member">RGB_ERROR_NONE</ref><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>=<sp/>0x00U,<sp/><sp/></highlight></codeline>
+<codeline lineno="78" refid="Driver__RGB_8h_1a215efbeceb827858c978f5bf240aa66da61699b6a2230dd6987e6e119f3d5dcdb" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__RGB_8h_1a215efbeceb827858c978f5bf240aa66da61699b6a2230dd6987e6e119f3d5dcdb" kindref="member">RGB_ERROR_FIFO_RD_EMPTY</ref><sp/><sp/><sp/><sp/><sp/>=<sp/>0x04U,<sp/><sp/></highlight></codeline>
+<codeline lineno="79" refid="Driver__RGB_8h_1a215efbeceb827858c978f5bf240aa66dab56f3c6a6702fde27db0a250fdb56855" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__RGB_8h_1a215efbeceb827858c978f5bf240aa66dab56f3c6a6702fde27db0a250fdb56855" kindref="member">RGB_ERROR_FIFO_RD_FULL</ref><sp/><sp/><sp/><sp/><sp/><sp/>=<sp/>0x08U,<sp/><sp/></highlight></codeline>
+<codeline lineno="80" refid="Driver__RGB_8h_1a215efbeceb827858c978f5bf240aa66da1bf5d68ce24bbe234515b28d675e8f0e" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__RGB_8h_1a215efbeceb827858c978f5bf240aa66da1bf5d68ce24bbe234515b28d675e8f0e" kindref="member">RGB_ERROR_FIFO_WR_EMPTY</ref><sp/><sp/><sp/><sp/><sp/>=<sp/>0x10U,<sp/><sp/></highlight></codeline>
+<codeline lineno="81" refid="Driver__RGB_8h_1a215efbeceb827858c978f5bf240aa66da6fb462db191fb525f2695389c55ceb6d" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__RGB_8h_1a215efbeceb827858c978f5bf240aa66da6fb462db191fb525f2695389c55ceb6d" kindref="member">RGB_ERROR_FIFO_WR_FULL</ref><sp/><sp/><sp/><sp/><sp/><sp/>=<sp/>0x20U,<sp/><sp/></highlight></codeline>
+<codeline lineno="82"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__RGB_8h_1a215efbeceb827858c978f5bf240aa66da732e88c71b3aef6d274cf15fb2170f1e" kindref="member">RGB_ERROR_BUTT</ref></highlight></codeline>
+<codeline lineno="83" refid="Driver__RGB_8h_1a215efbeceb827858c978f5bf240aa66da732e88c71b3aef6d274cf15fb2170f1e" refkind="member"><highlight class="normal">}<ref refid="Driver__RGB_8h_1a215efbeceb827858c978f5bf240aa66d" kindref="member">RGB_emError</ref>;</highlight></codeline>
+<codeline lineno="84"><highlight class="normal"></highlight></codeline>
+<codeline lineno="85"><highlight class="normal"></highlight></codeline>
+<codeline lineno="89" refid="Driver__RGB_8h_1a135cae270cfb335b832682f235a18c1f" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">enum</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="90"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="91" refid="Driver__RGB_8h_1a135cae270cfb335b832682f235a18c1fa3dc57e3a9646397bd97e4edb4c248705" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__RGB_8h_1a135cae270cfb335b832682f235a18c1fa3dc57e3a9646397bd97e4edb4c248705" kindref="member">RGB_IRQ_EVENT_EOF</ref><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>=<sp/>0x00U,<sp/><sp/></highlight></codeline>
+<codeline lineno="92" refid="Driver__RGB_8h_1a135cae270cfb335b832682f235a18c1facb97777aa8ce533b2a669907a6b0b6d0" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__RGB_8h_1a135cae270cfb335b832682f235a18c1facb97777aa8ce533b2a669907a6b0b6d0" kindref="member">RGB_IRQ_EVENT_SOF</ref><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>=<sp/>0x01U,<sp/><sp/></highlight></codeline>
+<codeline lineno="93" refid="Driver__RGB_8h_1a135cae270cfb335b832682f235a18c1fa1cf3a8d5c668f7f63b20bdd1faacc622" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__RGB_8h_1a135cae270cfb335b832682f235a18c1fa1cf3a8d5c668f7f63b20bdd1faacc622" kindref="member">RGB_IRQ_EVENT_FIFO_RD_EMPTY</ref><sp/><sp/><sp/><sp/><sp/><sp/><sp/>=<sp/>0x02U,<sp/><sp/></highlight></codeline>
+<codeline lineno="94" refid="Driver__RGB_8h_1a135cae270cfb335b832682f235a18c1fadf1334bd998f2a0fc1b1447b18739d3b" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__RGB_8h_1a135cae270cfb335b832682f235a18c1fadf1334bd998f2a0fc1b1447b18739d3b" kindref="member">RGB_IRQ_EVENT_FIFO_RD_FULL</ref><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>=<sp/>0x03U,<sp/><sp/></highlight></codeline>
+<codeline lineno="95" refid="Driver__RGB_8h_1a135cae270cfb335b832682f235a18c1fab728a06d35b25922ec76280775cab81c" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__RGB_8h_1a135cae270cfb335b832682f235a18c1fab728a06d35b25922ec76280775cab81c" kindref="member">RGB_IRQ_EVENT_FIFO_WR_EMPTY</ref><sp/><sp/><sp/><sp/><sp/><sp/><sp/>=<sp/>0x04U,<sp/><sp/></highlight></codeline>
+<codeline lineno="96" refid="Driver__RGB_8h_1a135cae270cfb335b832682f235a18c1fa3d2455c317fafb24db81b138f9a56f69" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__RGB_8h_1a135cae270cfb335b832682f235a18c1fa3d2455c317fafb24db81b138f9a56f69" kindref="member">RGB_IRQ_EVENT_FIFO_WR_FULL</ref><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>=<sp/>0x05U,<sp/><sp/></highlight></codeline>
+<codeline lineno="97"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__RGB_8h_1a135cae270cfb335b832682f235a18c1fa961199ec41840acc07d8e26ff3a1b3e1" kindref="member">RGB_IRQ_EVENT_BUTT</ref></highlight></codeline>
+<codeline lineno="98" refid="Driver__RGB_8h_1a135cae270cfb335b832682f235a18c1fa961199ec41840acc07d8e26ff3a1b3e1" refkind="member"><highlight class="normal">}<ref refid="Driver__RGB_8h_1a135cae270cfb335b832682f235a18c1f" kindref="member">RGB_emIrqEvent</ref>;</highlight></codeline>
+<codeline lineno="99"><highlight class="normal"></highlight></codeline>
+<codeline lineno="100"><highlight class="normal"></highlight></codeline>
+<codeline lineno="104" refid="structRGB__InitTypeDef" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">struct</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="105"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="106" refid="structRGB__InitTypeDef_1a9d5954db976e8ad52bf43b8e2a43b17b" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__RGB_8h_1abf066e3e614b877cf51eeb701784f68b" kindref="member">rgb_emFrms</ref><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="structRGB__InitTypeDef_1a9d5954db976e8ad52bf43b8e2a43b17b" kindref="member">frms</ref>;</highlight></codeline>
+<codeline lineno="107" refid="structRGB__InitTypeDef_1a098b3445a5401a1a24a2f97001233609" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__RGB_8h_1a1f4891bf39efebbb0a31310febf9ee61" kindref="member">rgb_emWires</ref><sp/><sp/><sp/><sp/><sp/><ref refid="structRGB__InitTypeDef_1a098b3445a5401a1a24a2f97001233609" kindref="member">wires</ref>;</highlight></codeline>
+<codeline lineno="108" refid="structRGB__InitTypeDef_1a5c61ef2da86fc2bc3e5d3b6b3d89535a" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__RGB_8h_1a4cbc1e9c19eb9d479b8b2c59bb3be01b" kindref="member">rgb_emSync</ref><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="structRGB__InitTypeDef_1a5c61ef2da86fc2bc3e5d3b6b3d89535a" kindref="member">sync</ref>;</highlight></codeline>
+<codeline lineno="109" refid="structRGB__InitTypeDef_1a2e2f8773465648bc0b01d3e72e21a470" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="structRGB__InitTypeDef_1a2e2f8773465648bc0b01d3e72e21a470" kindref="member">de_continue</ref>;</highlight></codeline>
+<codeline lineno="110" refid="structRGB__InitTypeDef_1a97fd8213a985bd1403c034a17904a0a3" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__RGB_8h_1a58472608f9ec1fa037d25d3b83f9c600" kindref="member">rgb_emFormatIn</ref><sp/><sp/><ref refid="structRGB__InitTypeDef_1a97fd8213a985bd1403c034a17904a0a3" kindref="member">format_in</ref>;</highlight></codeline>
+<codeline lineno="111" refid="structRGB__InitTypeDef_1a3b1e9cd289881bce945aea67ae1b62cb" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__RGB_8h_1aa591e2b0a3d2ee1c09b029e5d1b97362" kindref="member">rgb_emFormatOut</ref><sp/><ref refid="structRGB__InitTypeDef_1a3b1e9cd289881bce945aea67ae1b62cb" kindref="member">format_out</ref>;</highlight></codeline>
+<codeline lineno="112" refid="structRGB__InitTypeDef_1a94326560844799a0b171bf012b81d047" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="structRGB__InitTypeDef_1a94326560844799a0b171bf012b81d047" kindref="member">out_lsb</ref>;</highlight></codeline>
+<codeline lineno="113" refid="structRGB__InitTypeDef_1a68c55636888408bd883e6fd129789a90" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__RGB_8h_1ab2d93888c79935303e9539af41db004e" kindref="member">rgb_emPol</ref><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="structRGB__InitTypeDef_1a68c55636888408bd883e6fd129789a90" kindref="member">VSPolarity</ref>;</highlight></codeline>
+<codeline lineno="114" refid="structRGB__InitTypeDef_1a510c0180544584ee9e70618e37eb842e" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__RGB_8h_1ab2d93888c79935303e9539af41db004e" kindref="member">rgb_emPol</ref><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="structRGB__InitTypeDef_1a510c0180544584ee9e70618e37eb842e" kindref="member">HSPolarity</ref>;</highlight></codeline>
+<codeline lineno="115" refid="structRGB__InitTypeDef_1a0e228e4496a6eb27d580322ee2bb1060" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__RGB_8h_1ab2d93888c79935303e9539af41db004e" kindref="member">rgb_emPol</ref><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="structRGB__InitTypeDef_1a0e228e4496a6eb27d580322ee2bb1060" kindref="member">DEPolarity</ref>;</highlight></codeline>
+<codeline lineno="116" refid="structRGB__InitTypeDef_1a2f3f53becf017e8be7e3a321df80467f" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__RGB_8h_1ab2d93888c79935303e9539af41db004e" kindref="member">rgb_emPol</ref><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="structRGB__InitTypeDef_1a2f3f53becf017e8be7e3a321df80467f" kindref="member">CLKPolarity</ref>;</highlight></codeline>
+<codeline lineno="117" refid="structRGB__InitTypeDef_1ad2841d70b9eb99a0ec56764e94d6b2c3" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="structRGB__InitTypeDef_1ad2841d70b9eb99a0ec56764e94d6b2c3" kindref="member">clk_hz</ref>;</highlight></codeline>
+<codeline lineno="118" refid="structRGB__InitTypeDef_1a9f659468a061df3d011f1289bfb0e4c1" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint16_t<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="structRGB__InitTypeDef_1a9f659468a061df3d011f1289bfb0e4c1" kindref="member">img_width</ref>;<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>0~0xFFFF</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="119" refid="structRGB__InitTypeDef_1a22cd0bc72940366ebfd6b52734ec1791" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint16_t<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="structRGB__InitTypeDef_1a22cd0bc72940366ebfd6b52734ec1791" kindref="member">img_height</ref>;<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>0~0xFFFF</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="120" refid="structRGB__InitTypeDef_1a36587d1cb0083a774996c9cc09de3f10" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint8_t<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="structRGB__InitTypeDef_1a36587d1cb0083a774996c9cc09de3f10" kindref="member">v_pulse_width</ref>;<sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>0~0xF</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="121" refid="structRGB__InitTypeDef_1a587f8ee73b278680e98b1aa90bb58338" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint8_t<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="structRGB__InitTypeDef_1a587f8ee73b278680e98b1aa90bb58338" kindref="member">h_pulse_width</ref>;<sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>0~0xF</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="122" refid="structRGB__InitTypeDef_1aea559dd660b28f012a5dae64cd44a43d" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint8_t<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="structRGB__InitTypeDef_1aea559dd660b28f012a5dae64cd44a43d" kindref="member">v_front_blanking</ref>;<sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>0~0xFF</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="123" refid="structRGB__InitTypeDef_1a8bc63ee0958175ece298b9265e4b90ae" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint8_t<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="structRGB__InitTypeDef_1a8bc63ee0958175ece298b9265e4b90ae" kindref="member">h_front_blanking</ref>;<sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>0~0xFF</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="124" refid="structRGB__InitTypeDef_1a97a5ef55fa5eab6e16e9add424f086c8" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint8_t<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="structRGB__InitTypeDef_1a97a5ef55fa5eab6e16e9add424f086c8" kindref="member">v_back_blanking</ref>;<sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>0~0xFF</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="125" refid="structRGB__InitTypeDef_1a28f7ef0d524f8384855d3c9c214681ec" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint8_t<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="structRGB__InitTypeDef_1a28f7ef0d524f8384855d3c9c214681ec" kindref="member">h_back_blanking</ref>;<sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>0~0xFF</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="126"><highlight class="normal">}<ref refid="structRGB__InitTypeDef" kindref="compound">RGB_InitTypeDef</ref>;</highlight></codeline>
+<codeline lineno="127"><highlight class="normal"></highlight></codeline>
+<codeline lineno="128"><highlight class="normal"></highlight></codeline>
+<codeline lineno="136" refid="Driver__RGB_8h_1a7079e2eba0c09dbccfb1ec0aa7744057" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/>void<sp/>(*<ref refid="Driver__RGB_8h_1a7079e2eba0c09dbccfb1ec0aa7744057" kindref="member">CSK_RGB_SignalEvent_t</ref>)(<ref refid="Driver__RGB_8h_1a135cae270cfb335b832682f235a18c1f" kindref="member">RGB_emIrqEvent</ref><sp/>event,<sp/>uint32_t<sp/><ref refid="structparam" kindref="compound">param</ref>);</highlight></codeline>
+<codeline lineno="137"><highlight class="normal"></highlight></codeline>
+<codeline lineno="138"><highlight class="normal"></highlight></codeline>
+<codeline lineno="139"><highlight class="normal"></highlight></codeline>
+<codeline lineno="140"><highlight class="normal"></highlight><highlight class="comment">//------------------------------------------------------------------------------------------</highlight></codeline>
+<codeline lineno="146"><highlight class="normal"><ref refid="Driver__Common_8h_1a5bb0cc88f57371dda97b753ecd447a99" kindref="member">CSK_DRIVER_VERSION</ref></highlight></codeline>
+<codeline lineno="147"><highlight class="normal"><ref refid="Driver__RGB_8h_1aecc1e8caf8ca5979fd40783ca30e886c" kindref="member">RGB_GetVersion</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="148"><highlight class="normal"></highlight></codeline>
+<codeline lineno="157"><highlight class="normal">int32_t</highlight></codeline>
+<codeline lineno="158"><highlight class="normal"><ref refid="Driver__RGB_8h_1a259b565e5a183462d01e070612e3e426" kindref="member">RGB_Initialize</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*pRgbDev,<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*pCallback,<sp/><ref refid="structRGB__InitTypeDef" kindref="compound">RGB_InitTypeDef</ref><sp/>*pcfg);</highlight></codeline>
+<codeline lineno="159"><highlight class="normal"></highlight></codeline>
+<codeline lineno="168"><highlight class="normal">int32_t</highlight></codeline>
+<codeline lineno="169"><highlight class="normal"><ref refid="Driver__RGB_8h_1a644e1061b4db070c05038c5284c209e7" kindref="member">RGB_Uninitialize</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*pRgbDev);</highlight></codeline>
+<codeline lineno="170"><highlight class="normal"></highlight></codeline>
+<codeline lineno="177"><highlight class="normal">int32_t</highlight></codeline>
+<codeline lineno="178"><highlight class="normal"><ref refid="Driver__RGB_8h_1a8c49ce741f6eb7adbfb8032fa473b9c0" kindref="member">RGB_Start</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*pRgbDev);</highlight></codeline>
+<codeline lineno="179"><highlight class="normal"></highlight></codeline>
+<codeline lineno="186"><highlight class="normal">int32_t</highlight></codeline>
+<codeline lineno="187"><highlight class="normal"><ref refid="Driver__RGB_8h_1aa412c6275dfd7967d082005094b8fc32" kindref="member">RGB_Stop</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*pRgbDev);</highlight></codeline>
+<codeline lineno="188"><highlight class="normal"></highlight></codeline>
+<codeline lineno="195"><highlight class="normal">int32_t</highlight></codeline>
+<codeline lineno="196"><highlight class="normal"><ref refid="Driver__RGB_8h_1a90b83b95498e1af523ffd536a8fda125" kindref="member">RGB_EnableClockout</ref>(uint32_t<sp/>freq_hz);</highlight></codeline>
+<codeline lineno="197"><highlight class="normal"></highlight></codeline>
+<codeline lineno="203"><highlight class="normal">int32_t</highlight></codeline>
+<codeline lineno="204"><highlight class="normal"><ref refid="Driver__RGB_8h_1a0fb4cb35f249c95e7db0480a234c5161" kindref="member">RGB_DisableClockout</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="205"><highlight class="normal"></highlight></codeline>
+<codeline lineno="213"><highlight class="normal">int32_t</highlight></codeline>
+<codeline lineno="214"><highlight class="normal"><ref refid="Driver__RGB_8h_1a3117d48f1b24d6a3057005a37e265e12" kindref="member">RGB_GetState</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*pRgbDev,<sp/><ref refid="Driver__RGB_8h_1a3d23664f7a88c3080d1936536c952a84" kindref="member">RGB_emState</ref><sp/>*pState);</highlight></codeline>
+<codeline lineno="215"><highlight class="normal"></highlight></codeline>
+<codeline lineno="223"><highlight class="normal">int32_t</highlight></codeline>
+<codeline lineno="224"><highlight class="normal"><ref refid="Driver__RGB_8h_1a17ee468be62294f2617dab1c4e980601" kindref="member">RGB_GetError</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*pRgbDev,<sp/>uint32_t<sp/>*pError);</highlight></codeline>
+<codeline lineno="225"><highlight class="normal"></highlight></codeline>
+<codeline lineno="231"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/><ref refid="Driver__RGB_8h_1a887da0118290d58effee5280c0d59a49" kindref="member">RGB0</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="232"><highlight class="normal"></highlight></codeline>
+<codeline lineno="238"><highlight class="normal">uint32_t<sp/><ref refid="Driver__RGB_8h_1a1e541581dca3b92d03cbf2bd8f27d922" kindref="member">RGB0_Buf</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="239"><highlight class="normal"></highlight></codeline>
+<codeline lineno="240"><highlight class="normal"></highlight></codeline>
+<codeline lineno="241"><highlight class="normal"></highlight><highlight class="preprocessor">#endif<sp/></highlight><highlight class="comment">/*<sp/>__DRIVER_RGB_H<sp/>*/</highlight><highlight class="preprocessor"></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="242"><highlight class="normal"></highlight></codeline>
+<codeline lineno="243"><highlight class="normal"></highlight></codeline>
+    </programlisting>
+    <location file="arcs-base/hal/chip/arcs/include/Driver_RGB.h"/>
+  </compounddef>
+</doxygen>

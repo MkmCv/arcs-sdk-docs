@@ -1,0 +1,6 @@
+var structWIFI__MDMCFG__REG__RXCTRL7__BITS =
+[
+    [ "RESV_0_3", "structWIFI__MDMCFG__REG__RXCTRL7__BITS.html#ae8c23f3640e6d9cd0af6ad15b72085f6", null ],
+    [ "RESV_8_31", "structWIFI__MDMCFG__REG__RXCTRL7__BITS.html#af6d557cc9f4aed22a1e1fd1999c5778b", null ],
+    [ "RXVHTMUFRAMEVIOLATIONMASK", "structWIFI__MDMCFG__REG__RXCTRL7__BITS.html#a637349ce5e37c17b6c529f937a5b2949", null ]
+];

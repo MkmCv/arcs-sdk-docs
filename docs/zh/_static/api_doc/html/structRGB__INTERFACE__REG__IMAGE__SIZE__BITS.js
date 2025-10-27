@@ -1,0 +1,5 @@
+var structRGB__INTERFACE__REG__IMAGE__SIZE__BITS =
+[
+    [ "HEIGHT_IN", "structRGB__INTERFACE__REG__IMAGE__SIZE__BITS.html#a480ee440767892746a42cbee732018bb", null ],
+    [ "WIDTH_IN", "structRGB__INTERFACE__REG__IMAGE__SIZE__BITS.html#acbda555c50f6cbcf707645429d39682c", null ]
+];

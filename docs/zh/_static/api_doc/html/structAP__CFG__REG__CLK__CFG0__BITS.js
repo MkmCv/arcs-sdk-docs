@@ -1,0 +1,25 @@
+var structAP__CFG__REG__CLK__CFG0__BITS =
+[
+    [ "AUD_ADC_CLK_SRC", "structAP__CFG__REG__CLK__CFG0__BITS.html#af13a817fd426d150f39111333b1a0886", null ],
+    [ "AUD_DAC_MCLK_SRC", "structAP__CFG__REG__CLK__CFG0__BITS.html#aa87b6e7e9331efb276f8e8d1960219f4", null ],
+    [ "DIV_AP_PERI_PCLK_LD", "structAP__CFG__REG__CLK__CFG0__BITS.html#af127a4844b53e200f1bac65c6b5c6a90", null ],
+    [ "DIV_AP_PERI_PCLK_M", "structAP__CFG__REG__CLK__CFG0__BITS.html#aeff712a5003e4555c47c6ed44b85d9e2", null ],
+    [ "DIV_AP_PERI_PCLK_N", "structAP__CFG__REG__CLK__CFG0__BITS.html#a38ddd44727c3d7ce5d430ebe8bbaae83", null ],
+    [ "DIV_RGB_CLK_LD", "structAP__CFG__REG__CLK__CFG0__BITS.html#afcd4dceaa6fe0f6a6b0a3dd605cf6ee3", null ],
+    [ "DIV_RGB_CLK_M", "structAP__CFG__REG__CLK__CFG0__BITS.html#ac4753e481c71c3ce12325b290a1a532e", null ],
+    [ "ENA_APC_CLK", "structAP__CFG__REG__CLK__CFG0__BITS.html#a36d7cc706086f331761c937d9536b0d0", null ],
+    [ "ENA_CODEC_ADC_CLK", "structAP__CFG__REG__CLK__CFG0__BITS.html#a1b5638f2664d5dc047b01026d2f315c4", null ],
+    [ "ENA_CODEC_DAC_CLK", "structAP__CFG__REG__CLK__CFG0__BITS.html#aaf3c388067acca68fd6464a674983610", null ],
+    [ "ENA_CRYPTO_CLK", "structAP__CFG__REG__CLK__CFG0__BITS.html#a3ecc55079e0636292adcde0c09b5465f", null ],
+    [ "ENA_DMAC_GP_CLK", "structAP__CFG__REG__CLK__CFG0__BITS.html#ae88c32c11bd77af6a7757d2cdd10e5c1", null ],
+    [ "ENA_I2S_CLK", "structAP__CFG__REG__CLK__CFG0__BITS.html#ae00716d5d27dfd51ce69508a7daabb8a", null ],
+    [ "ENA_LUNA_CLK", "structAP__CFG__REG__CLK__CFG0__BITS.html#ac153d39116195e68c4880835826db67d", null ],
+    [ "ENA_RGB_CLK", "structAP__CFG__REG__CLK__CFG0__BITS.html#ae1e2e08e354bd3b39b4ac828b7b82e57", null ],
+    [ "ENA_VIC_CLK", "structAP__CFG__REG__CLK__CFG0__BITS.html#a486dc6e4d71f8a859624563b1866f2fb", null ],
+    [ "ENA_VIDEO_CLK", "structAP__CFG__REG__CLK__CFG0__BITS.html#ae38e4ec010893ca63d893c18ddd5ce6f", null ],
+    [ "RESV_31_31", "structAP__CFG__REG__CLK__CFG0__BITS.html#a16bf0cfc2c365cb83e4e125911f06e09", null ],
+    [ "SEL_I2S_MCLK", "structAP__CFG__REG__CLK__CFG0__BITS.html#a75c4c3f49fa585b830b2ef47adeeb13c", null ],
+    [ "SEL_RGB_CLK", "structAP__CFG__REG__CLK__CFG0__BITS.html#af8168394d1ce4996635971db10e40d33", null ],
+    [ "SEL_RGB_INV_CLK", "structAP__CFG__REG__CLK__CFG0__BITS.html#a5554cd0f677cb998802e326f712dfe58", null ],
+    [ "SEL_VIC_CLK", "structAP__CFG__REG__CLK__CFG0__BITS.html#a559afebf8e35864e7c03491506378e0e", null ]
+];

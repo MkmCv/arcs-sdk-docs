@@ -1,0 +1,1015 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="cache_8h" kind="file" language="C++">
+    <compoundname>cache.h</compoundname>
+    <includes local="yes">stdint.h</includes>
+    <includedby refid="apc_8c" local="yes">arcs-base/hal/chip/arcs/driver/apc/apc.c</includedby>
+    <includedby refid="crypto_8c" local="yes">arcs-base/hal/chip/arcs/driver/crypto/crypto.c</includedby>
+    <includedby refid="crypto__hsu_8c" local="yes">arcs-base/hal/chip/arcs/driver/crypto/crypto_hsu.c</includedby>
+    <includedby refid="dma_8c" local="yes">arcs-base/hal/chip/arcs/driver/dma/dma.c</includedby>
+    <includedby refid="ota_8c" local="yes">arcs-base/hal/chip/arcs/driver/ota/ota.c</includedby>
+    <includedby refid="ftsdc021_8c" local="yes">arcs-base/hal/chip/arcs/driver/sdmmc/ftsdc021.c</includedby>
+    <includedby refid="spiflash_8c" local="yes">arcs-base/hal/chip/arcs/driver/spiflash/spiflash.c</includedby>
+    <includedby refid="PSRAMManager_8c" local="yes">arcs-base/hal/chip/arcs/driver/system/PSRAMManager.c</includedby>
+    <includedby refid="usb__controller_8c" local="yes">arcs-base/hal/chip/arcs/driver/usb_subsys/controller/usb_controller.c</includedby>
+    <includedby refid="camera__core_8c" local="yes">components/camera/camera_core.c</includedby>
+    <includedby refid="display__axs15231b_8c" local="yes">components/display/display_axs15231b.c</includedby>
+    <includedby refid="display__gc9309na_8c" local="yes">components/display/display_gc9309na.c</includedby>
+    <includedby refid="display__gc9a01_8c" local="yes">components/display/display_gc9a01.c</includedby>
+    <includedby refid="display__nv3030b_8c" local="yes">components/display/display_nv3030b.c</includedby>
+    <includedby refid="display__ssd1683_8c" local="yes">components/display/display_ssd1683.c</includedby>
+    <includedby refid="display__st7789p3_8c" local="yes">components/display/display_st7789p3.c</includedby>
+    <includedby refid="display__st7789v_8c" local="yes">components/display/display_st7789v.c</includedby>
+    <includedby refid="display__uc8253c_8c" local="yes">components/display/display_uc8253c.c</includedby>
+    <includedby refid="arcs__flash_8c" local="yes">components/flash/arcs_flash.c</includedby>
+    <includedby refid="components_2ipclsf_2port_2platform_8h" local="yes">components/ipclsf/port/platform.h</includedby>
+    <includedby refid="algo__lsf__client_8c" local="yes">components/lis_algo/algo/algo_lsf_client.c</includedby>
+    <includedby refid="img__stream_8c" local="yes">components/lis_algo/algo/img_stream/img_stream.c</includedby>
+    <includedby refid="lis__tts_8c" local="yes">components/lis_algo/lis_tts.c</includedby>
+    <includedby refid="playmp3_8c" local="yes">components/lisa_evs/lisa_evs_app/playmp3.c</includedby>
+    <includedby refid="lite__adc_8c" local="yes">components/lite_adc/lite_adc.c</includedby>
+    <includedby refid="lite__adc__proxy_8c" local="yes">components/lite_adc/lite_adc_proxy.c</includedby>
+    <includedby refid="lite__dac_8c" local="yes">components/lite_dac/lite_dac.c</includedby>
+    <includedby refid="lite__dac__proxy_8c" local="yes">components/lite_dac/lite_dac_proxy.c</includedby>
+    <incdepgraph>
+      <node id="1">
+        <label>arcs-base/hal/chip/arcs/include/cache.h</label>
+        <link refid="cache_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>stdint.h</label>
+      </node>
+    </incdepgraph>
+    <invincdepgraph>
+      <node id="2">
+        <label>arcs-base/hal/chip/arcs/driver/apc/apc.c</label>
+        <link refid="apc_8c"/>
+      </node>
+      <node id="3">
+        <label>arcs-base/hal/chip/arcs/driver/crypto/crypto.c</label>
+        <link refid="crypto_8c"/>
+      </node>
+      <node id="4">
+        <label>arcs-base/hal/chip/arcs/driver/crypto/crypto_hsu.c</label>
+        <link refid="crypto__hsu_8c"/>
+      </node>
+      <node id="5">
+        <label>arcs-base/hal/chip/arcs/driver/dma/dma.c</label>
+        <link refid="dma_8c"/>
+      </node>
+      <node id="6">
+        <label>arcs-base/hal/chip/arcs/driver/ota/ota.c</label>
+        <link refid="ota_8c"/>
+      </node>
+      <node id="7">
+        <label>arcs-base/hal/chip/arcs/driver/sdmmc/ftsdc021.c</label>
+        <link refid="ftsdc021_8c"/>
+      </node>
+      <node id="8">
+        <label>arcs-base/hal/chip/arcs/driver/spiflash/spiflash.c</label>
+        <link refid="spiflash_8c"/>
+      </node>
+      <node id="9">
+        <label>arcs-base/hal/chip/arcs/driver/system/PSRAMManager.c</label>
+        <link refid="PSRAMManager_8c"/>
+      </node>
+      <node id="10">
+        <label>arcs-base/hal/chip/arcs/driver/usb_subsys/controller/usb_controller.c</label>
+        <link refid="usb__controller_8c"/>
+      </node>
+      <node id="1">
+        <label>arcs-base/hal/chip/arcs/include/cache.h</label>
+        <link refid="cache_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+        <childnode refid="9" relation="include">
+        </childnode>
+        <childnode refid="10" relation="include">
+        </childnode>
+        <childnode refid="11" relation="include">
+        </childnode>
+        <childnode refid="12" relation="include">
+        </childnode>
+        <childnode refid="13" relation="include">
+        </childnode>
+        <childnode refid="14" relation="include">
+        </childnode>
+        <childnode refid="15" relation="include">
+        </childnode>
+        <childnode refid="16" relation="include">
+        </childnode>
+        <childnode refid="17" relation="include">
+        </childnode>
+        <childnode refid="18" relation="include">
+        </childnode>
+        <childnode refid="19" relation="include">
+        </childnode>
+        <childnode refid="20" relation="include">
+        </childnode>
+        <childnode refid="21" relation="include">
+        </childnode>
+        <childnode refid="22" relation="include">
+        </childnode>
+        <childnode refid="23" relation="include">
+        </childnode>
+        <childnode refid="24" relation="include">
+        </childnode>
+        <childnode refid="25" relation="include">
+        </childnode>
+        <childnode refid="26" relation="include">
+        </childnode>
+        <childnode refid="27" relation="include">
+        </childnode>
+        <childnode refid="28" relation="include">
+        </childnode>
+        <childnode refid="29" relation="include">
+        </childnode>
+      </node>
+      <node id="11">
+        <label>components/camera/camera_core.c</label>
+        <link refid="camera__core_8c"/>
+      </node>
+      <node id="12">
+        <label>components/display/display_axs15231b.c</label>
+        <link refid="display__axs15231b_8c"/>
+      </node>
+      <node id="13">
+        <label>components/display/display_gc9309na.c</label>
+        <link refid="display__gc9309na_8c"/>
+      </node>
+      <node id="14">
+        <label>components/display/display_gc9a01.c</label>
+        <link refid="display__gc9a01_8c"/>
+      </node>
+      <node id="15">
+        <label>components/display/display_nv3030b.c</label>
+        <link refid="display__nv3030b_8c"/>
+      </node>
+      <node id="16">
+        <label>components/display/display_ssd1683.c</label>
+        <link refid="display__ssd1683_8c"/>
+      </node>
+      <node id="17">
+        <label>components/display/display_st7789p3.c</label>
+        <link refid="display__st7789p3_8c"/>
+      </node>
+      <node id="18">
+        <label>components/display/display_st7789v.c</label>
+        <link refid="display__st7789v_8c"/>
+      </node>
+      <node id="19">
+        <label>components/display/display_uc8253c.c</label>
+        <link refid="display__uc8253c_8c"/>
+      </node>
+      <node id="20">
+        <label>components/flash/arcs_flash.c</label>
+        <link refid="arcs__flash_8c"/>
+      </node>
+      <node id="21">
+        <label>components/ipclsf/port/platform.h</label>
+        <link refid="components_2ipclsf_2port_2platform_8h"/>
+      </node>
+      <node id="22">
+        <label>components/lis_algo/algo/algo_lsf_client.c</label>
+        <link refid="algo__lsf__client_8c"/>
+      </node>
+      <node id="23">
+        <label>components/lis_algo/algo/img_stream/img_stream.c</label>
+        <link refid="img__stream_8c"/>
+      </node>
+      <node id="24">
+        <label>components/lis_algo/lis_tts.c</label>
+        <link refid="lis__tts_8c"/>
+      </node>
+      <node id="25">
+        <label>components/lisa_evs/lisa_evs_app/playmp3.c</label>
+        <link refid="playmp3_8c"/>
+      </node>
+      <node id="26">
+        <label>components/lite_adc/lite_adc.c</label>
+        <link refid="lite__adc_8c"/>
+      </node>
+      <node id="27">
+        <label>components/lite_adc/lite_adc_proxy.c</label>
+        <link refid="lite__adc__proxy_8c"/>
+      </node>
+      <node id="28">
+        <label>components/lite_dac/lite_dac.c</label>
+        <link refid="lite__dac_8c"/>
+      </node>
+      <node id="29">
+        <label>components/lite_dac/lite_dac_proxy.c</label>
+        <link refid="lite__dac__proxy_8c"/>
+      </node>
+    </invincdepgraph>
+    <sectiondef kind="define">
+      <memberdef kind="define" id="cache_8h_1a1fa4b2aa4f8ce57127f7755dbb5e67d6" prot="public" static="no">
+        <name>HAL_ICACHE_VALID</name>
+        <initializer>1</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/cache.h" line="11" column="9" bodyfile="arcs-base/hal/chip/arcs/include/cache.h" bodystart="11" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="cache_8h_1a1401bd3ea29e40ab100d7eab0a5d35d9" prot="public" static="no">
+        <name>HAL_ICACHE_CFG_LINE_SIZE</name>
+        <initializer>32</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/cache.h" line="12" column="9" bodyfile="arcs-base/hal/chip/arcs/include/cache.h" bodystart="12" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="cache_8h_1afada8b42530445e48f11a089d5b7839a" prot="public" static="no">
+        <name>HAL_ICACHE_CFG_WAYS</name>
+        <initializer>2</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/cache.h" line="13" column="9" bodyfile="arcs-base/hal/chip/arcs/include/cache.h" bodystart="13" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="cache_8h_1acc3a4b087cdee7daf0cc018a9518d8e1" prot="public" static="no">
+        <name>HAL_ICACHE_CFG_SET</name>
+        <initializer>512</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/cache.h" line="14" column="9" bodyfile="arcs-base/hal/chip/arcs/include/cache.h" bodystart="14" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="cache_8h_1a2a037b8155ea969c8ff5fbcf94800166" prot="public" static="no">
+        <name>HAL_ICACHE_RAM_SIZE</name>
+        <initializer>(32*1024)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/cache.h" line="16" column="9" bodyfile="arcs-base/hal/chip/arcs/include/cache.h" bodystart="16" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="cache_8h_1a5aed929c2d980e99d28d47253993f72a" prot="public" static="no">
+        <name>HAL_DCACHE_VALID</name>
+        <initializer>1</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/cache.h" line="21" column="9" bodyfile="arcs-base/hal/chip/arcs/include/cache.h" bodystart="21" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="cache_8h_1af097a0b4dcf8821e9f8e61e81fe2e14a" prot="public" static="no">
+        <name>HAL_DCACHE_CFG_LINE_SIZE</name>
+        <initializer>32</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/cache.h" line="22" column="9" bodyfile="arcs-base/hal/chip/arcs/include/cache.h" bodystart="22" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="cache_8h_1a083502c95811948566a2ece1e010a41e" prot="public" static="no">
+        <name>HAL_DCACHE_CFG_WAYS</name>
+        <initializer>2</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/cache.h" line="23" column="9" bodyfile="arcs-base/hal/chip/arcs/include/cache.h" bodystart="23" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="cache_8h_1a0eb5afd58a9ddb4ae9d741a81107d40b" prot="public" static="no">
+        <name>HAL_DCACHE_CFG_SET</name>
+        <initializer>256</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/cache.h" line="24" column="9" bodyfile="arcs-base/hal/chip/arcs/include/cache.h" bodystart="24" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="cache_8h_1afcf35816b85db016e705f0ea51e0b436" prot="public" static="no">
+        <name>HAL_DCACHE_RAM_SIZE</name>
+        <initializer>(16*1024)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/cache.h" line="26" column="9" bodyfile="arcs-base/hal/chip/arcs/include/cache.h" bodystart="26" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="func">
+      <memberdef kind="function" id="cache_8h_1ac1233bbf06c5c6fcef925a53e7e580c0" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void HAL_EnableICache</definition>
+        <argsstring>(void)</argsstring>
+        <name>HAL_EnableICache</name>
+        <param>
+          <type>void</type>
+        </param>
+        <briefdescription>
+<para>Enables the CPU instruction cache. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>This function activates the internal instruction cache of the CPU to enhance the execution speed of programs. It is part of the Hardware Abstraction Layer (HAL), providing an interface to manage hardware-specific features such as caching operations. Enabling the instruction cache allows for faster access to frequently executed instructions, which is crucial for performance-critical applications. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/cache.h" line="44" column="6" declfile="arcs-base/hal/chip/arcs/include/cache.h" declline="44" declcolumn="6"/>
+      </memberdef>
+      <memberdef kind="function" id="cache_8h_1a416ce0aa83148e908a780e39c021fb13" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void HAL_DisableICache</definition>
+        <argsstring>(void)</argsstring>
+        <name>HAL_DisableICache</name>
+        <param>
+          <type>void</type>
+        </param>
+        <briefdescription>
+<para>Disables the CPU instruction cache. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>This function deactivates the internal instruction cache of the CPU to potentially aid in debugging or to meet specific system requirements where caching of instructions needs to be prevented. It is part of the Hardware Abstraction Layer (HAL), providing an interface to manage hardware-specific features such as caching operations. Disabling the instruction cache may be necessary in scenarios where precise control over instruction execution is required. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/cache.h" line="56" column="6" declfile="arcs-base/hal/chip/arcs/include/cache.h" declline="56" declcolumn="6"/>
+      </memberdef>
+      <memberdef kind="function" id="cache_8h_1a459d804baefd35d29baf720e1709204a" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void HAL_InvalidateICache</definition>
+        <argsstring>(void)</argsstring>
+        <name>HAL_InvalidateICache</name>
+        <param>
+          <type>void</type>
+        </param>
+        <briefdescription>
+<para>Invalidates the CPU instruction cache. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>This function clears the contents of the internal instruction cache of the CPU. Invalidating the cache is useful to ensure that no stale or corrupted data is used by the CPU, which is particularly important after direct memory access (DMA) operations or after loading new programs into memory. It is part of the Hardware Abstraction Layer (HAL), providing an interface to manage hardware-specific features such as caching operations. This operation helps in maintaining data coherency and consistency across the system. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/cache.h" line="68" column="6" declfile="arcs-base/hal/chip/arcs/include/cache.h" declline="68" declcolumn="6"/>
+      </memberdef>
+      <memberdef kind="function" id="cache_8h_1acce27522de409d255b416514fa498922" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void HAL_InvalidateICache_by_Addr</definition>
+        <argsstring>(uint32_t *addr, uint32_t dsize)</argsstring>
+        <name>HAL_InvalidateICache_by_Addr</name>
+        <param>
+          <type>uint32_t *</type>
+          <declname>addr</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>dsize</declname>
+        </param>
+        <briefdescription>
+<para>Invalidates a range of the CPU data cache based on address and size. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>This function clears a specific portion of the CPU&apos;s internal data cache. By providing an address and the size of the area, this function ensures that any modifications in memory in this specified range do not use stale or outdated cache entries. This is particularly useful for systems where memory regions are dynamically altered or when devices not supporting cache coherency modify the memory. It helps in maintaining data integrity and coherency especially in systems involving direct memory access (DMA) operations.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>addr</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pointer to the start address of the memory region to invalidate. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>dsize</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Size of the memory region to invalidate, in bytes. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/cache.h" line="83" column="6" declfile="arcs-base/hal/chip/arcs/include/cache.h" declline="83" declcolumn="6"/>
+      </memberdef>
+      <memberdef kind="function" id="cache_8h_1a90e2933369ad4c7a3e14c9808972c45a" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void HAL_LockICache_by_Addr</definition>
+        <argsstring>(uint32_t *addr, uint32_t dsize)</argsstring>
+        <name>HAL_LockICache_by_Addr</name>
+        <param>
+          <type>uint32_t *</type>
+          <declname>addr</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>dsize</declname>
+        </param>
+        <briefdescription>
+<para>Locks a range of the CPU instruction cache based on address and size. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>This function prevents the CPU instruction cache from being updated or invalidated within a specified range. It ensures that the cache entries in this range remain fixed and are not replaced or evicted. This can be useful in scenarios where instruction stability is critical and should not be changed by other operations or processes.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>addr</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pointer to the start address of the memory region to lock. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>dsize</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Size of the memory region to lock, in bytes. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/cache.h" line="96" column="6" declfile="arcs-base/hal/chip/arcs/include/cache.h" declline="96" declcolumn="6"/>
+      </memberdef>
+      <memberdef kind="function" id="cache_8h_1aa5f5f888e5d5a7be813710c47d95fb45" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void HAL_UnLockICache_by_Addr</definition>
+        <argsstring>(uint32_t *addr, uint32_t dsize)</argsstring>
+        <name>HAL_UnLockICache_by_Addr</name>
+        <param>
+          <type>uint32_t *</type>
+          <declname>addr</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>dsize</declname>
+        </param>
+        <briefdescription>
+<para>Unlocks a previously locked range of the CPU instruction cache based on address and size. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>This function allows the CPU instruction cache to be updated or invalidated within a previously locked range. It ensures that the cache entries in this range can now be replaced or evicted as needed, returning the cache operation to its normal behavior. This is useful when the critical operation requiring instruction stability is complete and normal cache operations need to resume.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>addr</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pointer to the start address of the memory region to unlock. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>dsize</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Size of the memory region to unlock, in bytes. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/cache.h" line="109" column="6" declfile="arcs-base/hal/chip/arcs/include/cache.h" declline="109" declcolumn="6"/>
+      </memberdef>
+      <memberdef kind="function" id="cache_8h_1ad5782cfb4b8c2c1624939f894cc77d97" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void HAL_EnableDCache</definition>
+        <argsstring>(void)</argsstring>
+        <name>HAL_EnableDCache</name>
+        <param>
+          <type>void</type>
+        </param>
+        <briefdescription>
+<para>Enables the CPU data cache. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>This function activates the internal data cache of the CPU to enhance the execution speed and efficiency of data access and processing. It is part of the Hardware Abstraction Layer (HAL), providing an interface to manage hardware-specific features such as caching operations. Enabling the data cache helps improve system performance by reducing memory access times and minimizing CPU idle time during data fetches from main memory. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/cache.h" line="122" column="6" declfile="arcs-base/hal/chip/arcs/include/cache.h" declline="122" declcolumn="6"/>
+      </memberdef>
+      <memberdef kind="function" id="cache_8h_1a12bd6f8e3d3950eb3801b7c221282ca0" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void HAL_DisableDCache</definition>
+        <argsstring>(void)</argsstring>
+        <name>HAL_DisableDCache</name>
+        <param>
+          <type>void</type>
+        </param>
+        <briefdescription>
+<para>Disables the CPU data cache. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>This function deactivates the internal data cache of the CPU. Disabling the data cache can be useful in scenarios where data caching may lead to consistency issues, such as during non-cache-coherent DMA operations or when the predictability of every data access is required. It is part of the Hardware Abstraction Layer (HAL), providing an interface to manage hardware-specific features. Disabling the data cache ensures that all data reads and writes are directly made to and from the main memory, which can be crucial for real-time and safety-critical applications. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/cache.h" line="135" column="6" declfile="arcs-base/hal/chip/arcs/include/cache.h" declline="135" declcolumn="6"/>
+      </memberdef>
+      <memberdef kind="function" id="cache_8h_1ad3ca15da942abfe04dd8ce70317c54e5" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void HAL_InvalidateDCache</definition>
+        <argsstring>(void)</argsstring>
+        <name>HAL_InvalidateDCache</name>
+        <param>
+          <type>void</type>
+        </param>
+        <briefdescription>
+<para>Invalidates the CPU data cache. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>This function clears the contents of the internal data cache of the CPU. Invalidating the cache is essential to prevent the use of stale or incorrect data that might remain after changes in memory. It is commonly used after direct memory access (DMA) operations or when hardware devices modify memory outside of the CPU&apos;s control. It is part of the Hardware Abstraction Layer (HAL), providing an interface to manage hardware-specific features such as caching operations. This operation ensures data coherency and consistency across the system, particularly in systems where memory is shared between the CPU and other hardware components. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/cache.h" line="150" column="6" declfile="arcs-base/hal/chip/arcs/include/cache.h" declline="150" declcolumn="6"/>
+      </memberdef>
+      <memberdef kind="function" id="cache_8h_1ae83064f7eac3904262c83cb42c509189" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void HAL_FlushDCache</definition>
+        <argsstring>(void)</argsstring>
+        <name>HAL_FlushDCache</name>
+        <param>
+          <type>void</type>
+        </param>
+        <briefdescription>
+<para>Flushes the CPU data cache. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>This function ensures that all modified data within the CPU&apos;s internal data cache are written back to the main memory. Flushing the data cache is crucial before any operations that require up-to-date data from other processors or hardware that do not have cache coherency mechanisms. It is part of the Hardware Abstraction Layer (HAL), providing an interface to manage hardware-specific features such as caching operations. This operation helps maintain data coherency and consistency across different parts of the system, particularly in multi-core or multi-processor environments. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/cache.h" line="164" column="6" declfile="arcs-base/hal/chip/arcs/include/cache.h" declline="164" declcolumn="6"/>
+      </memberdef>
+      <memberdef kind="function" id="cache_8h_1a3099d94cf6a71d1dc23b608ee5e14e35" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void HAL_FlushInvalidateDCache</definition>
+        <argsstring>(void)</argsstring>
+        <name>HAL_FlushInvalidateDCache</name>
+        <param>
+          <type>void</type>
+        </param>
+        <briefdescription>
+<para>Flushes and invalidates the CPU data cache. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>This function ensures that all modified data within the CPU&apos;s internal data cache are written back to the main memory, and then invalidates the cache to remove all entries. This is particularly useful in scenarios where data coherence and consistency are critical, such as before DMA operations where peripheral devices need to access the latest data, or after updating firmware that changes the memory layout. It is part of the Hardware Abstraction Layer (HAL), providing an interface to manage hardware-specific features such as caching operations. Flushing and invalidating the data cache ensures that no stale data is used and all future data reads are done directly from the main memory. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/cache.h" line="178" column="6" declfile="arcs-base/hal/chip/arcs/include/cache.h" declline="178" declcolumn="6"/>
+      </memberdef>
+      <memberdef kind="function" id="cache_8h_1a46542350d479124f30aa0f893088991a" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void HAL_InvalidateDCache_by_Addr</definition>
+        <argsstring>(uint32_t *addr, uint32_t dsize)</argsstring>
+        <name>HAL_InvalidateDCache_by_Addr</name>
+        <param>
+          <type>uint32_t *</type>
+          <declname>addr</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>dsize</declname>
+        </param>
+        <briefdescription>
+<para>Invalidates a range of the CPU data cache based on address and size. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>This function clears a specific portion of the CPU&apos;s internal data cache. By providing an address and the size of the area, this function ensures that any modifications in memory in this specified range do not use stale or outdated cache entries. This is particularly useful for systems where memory regions are dynamically altered or when devices not supporting cache coherency modify the memory. It helps in maintaining data integrity and coherency especially in systems involving direct memory access (DMA) operations.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>addr</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pointer to the start address of the memory region to invalidate. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>dsize</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Size of the memory region to invalidate, in bytes. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/cache.h" line="193" column="6" declfile="arcs-base/hal/chip/arcs/include/cache.h" declline="193" declcolumn="6"/>
+      </memberdef>
+      <memberdef kind="function" id="cache_8h_1a242f73853ea0f5159b3ae1b78d03c6a9" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void HAL_FlushDCache_by_Addr</definition>
+        <argsstring>(uint32_t *addr, uint32_t dsize)</argsstring>
+        <name>HAL_FlushDCache_by_Addr</name>
+        <param>
+          <type>uint32_t *</type>
+          <declname>addr</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>dsize</declname>
+        </param>
+        <briefdescription>
+<para>Flushes a range of the CPU data cache based on address and size. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>This function writes back all modified data within a specified range of the CPU&apos;s internal data cache to the main memory. This operation is crucial for ensuring data coherence in systems where other processors or hardware devices access the same memory region but do not share a cache coherency mechanism. It is typically used prior to DMA operations or when processors in a multi-processor system access shared data.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>addr</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pointer to the start address of the memory region to flush. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>dsize</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Size of the memory region to flush, in bytes. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/cache.h" line="206" column="6" declfile="arcs-base/hal/chip/arcs/include/cache.h" declline="206" declcolumn="6"/>
+      </memberdef>
+      <memberdef kind="function" id="cache_8h_1a3a5b1540c02895f58489b904c8586e4d" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void HAL_FlushInvalidateDCache_by_Addr</definition>
+        <argsstring>(uint32_t *addr, uint32_t dsize)</argsstring>
+        <name>HAL_FlushInvalidateDCache_by_Addr</name>
+        <param>
+          <type>uint32_t *</type>
+          <declname>addr</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>dsize</declname>
+        </param>
+        <briefdescription>
+<para>Flushes and invalidates a range of the CPU data cache based on address and size. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>This function combines the actions of writing back all modified data within a specified range of the CPU&apos;s internal data cache to the main memory and then invalidating the cache entries. This ensures that no stale data remains and all future accesses to this memory range will be fetched directly from the main memory. This operation is particularly vital in systems with non-cache-coherent DMA operations or in multi-core systems where processors need to share up-to-date data without any inconsistencies.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>addr</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pointer to the start address of the memory region to flush and invalidate. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>dsize</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Size of the memory region to flush and invalidate, in bytes. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/cache.h" line="221" column="6" declfile="arcs-base/hal/chip/arcs/include/cache.h" declline="221" declcolumn="6"/>
+      </memberdef>
+      <memberdef kind="function" id="cache_8h_1a4ddf330758b570319b3dfba58ff79bfa" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void HAL_LockDCache_by_Addr</definition>
+        <argsstring>(uint32_t *addr, uint32_t dsize)</argsstring>
+        <name>HAL_LockDCache_by_Addr</name>
+        <param>
+          <type>uint32_t *</type>
+          <declname>addr</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>dsize</declname>
+        </param>
+        <briefdescription>
+<para>Locks a range of the CPU data cache based on address and size. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>This function prevents the CPU data cache from being updated or invalidated within a specified range. It ensures that the cache entries in this range remain fixed and are not replaced or evicted. This can be useful in scenarios where data stability is critical and should not be changed by other operations or processes.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>addr</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pointer to the start address of the memory region to lock. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>dsize</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Size of the memory region to lock, in bytes. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/cache.h" line="234" column="6" declfile="arcs-base/hal/chip/arcs/include/cache.h" declline="234" declcolumn="6"/>
+      </memberdef>
+      <memberdef kind="function" id="cache_8h_1a8d313ed7308cf7f4a89c93a90b9f0711" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void HAL_UnLockDCache_by_Addr</definition>
+        <argsstring>(uint32_t *addr, uint32_t dsize)</argsstring>
+        <name>HAL_UnLockDCache_by_Addr</name>
+        <param>
+          <type>uint32_t *</type>
+          <declname>addr</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>dsize</declname>
+        </param>
+        <briefdescription>
+<para>Unlocks a previously locked range of the CPU data cache based on address and size. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>This function allows the CPU data cache to be updated or invalidated within a previously locked range. It ensures that the cache entries in this range can now be replaced or evicted as needed, returning the cache operation to its normal behavior. This is useful when the critical operation requiring data stability is complete and normal cache operations need to resume.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>addr</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pointer to the start address of the memory region to unlock. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>dsize</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Size of the memory region to unlock, in bytes. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/cache.h" line="247" column="6" declfile="arcs-base/hal/chip/arcs/include/cache.h" declline="247" declcolumn="6"/>
+      </memberdef>
+      <memberdef kind="function" id="cache_8h_1aee661af0ca8fbb4a2c050fa695b72aae" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int range_is_cacheable</definition>
+        <argsstring>(unsigned long start, unsigned long size)</argsstring>
+        <name>range_is_cacheable</name>
+        <param>
+          <type>unsigned long</type>
+          <declname>start</declname>
+        </param>
+        <param>
+          <type>unsigned long</type>
+          <declname>size</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/cache.h" line="250" column="5" declfile="arcs-base/hal/chip/arcs/include/cache.h" declline="250" declcolumn="5"/>
+      </memberdef>
+      <memberdef kind="function" id="cache_8h_1a5848ce42d96678dd23fed94315b1086a" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void dcache_clean_range</definition>
+        <argsstring>(unsigned long start, unsigned long end)</argsstring>
+        <name>dcache_clean_range</name>
+        <param>
+          <type>unsigned long</type>
+          <declname>start</declname>
+        </param>
+        <param>
+          <type>unsigned long</type>
+          <declname>end</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/cache.h" line="251" column="6" declfile="arcs-base/hal/chip/arcs/include/cache.h" declline="251" declcolumn="6"/>
+      </memberdef>
+      <memberdef kind="function" id="cache_8h_1ac19e6b094098810240615e023dfd5c79" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void dcache_invalidate_range</definition>
+        <argsstring>(unsigned long start, unsigned long end)</argsstring>
+        <name>dcache_invalidate_range</name>
+        <param>
+          <type>unsigned long</type>
+          <declname>start</declname>
+        </param>
+        <param>
+          <type>unsigned long</type>
+          <declname>end</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/cache.h" line="252" column="6" declfile="arcs-base/hal/chip/arcs/include/cache.h" declline="252" declcolumn="6"/>
+      </memberdef>
+      <memberdef kind="function" id="cache_8h_1a878fc70c47e1ccbddb28836a5c6d080f" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void dcache_flush_range</definition>
+        <argsstring>(unsigned long start, unsigned long end)</argsstring>
+        <name>dcache_flush_range</name>
+        <param>
+          <type>unsigned long</type>
+          <declname>start</declname>
+        </param>
+        <param>
+          <type>unsigned long</type>
+          <declname>end</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/cache.h" line="253" column="6" declfile="arcs-base/hal/chip/arcs/include/cache.h" declline="253" declcolumn="6"/>
+      </memberdef>
+      <memberdef kind="function" id="cache_8h_1a39932bac29932b8a4b847eb319e99f07" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void cache_dma_fast_inv_stage1</definition>
+        <argsstring>(unsigned long start, unsigned long end)</argsstring>
+        <name>cache_dma_fast_inv_stage1</name>
+        <param>
+          <type>unsigned long</type>
+          <declname>start</declname>
+        </param>
+        <param>
+          <type>unsigned long</type>
+          <declname>end</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/cache.h" line="254" column="6" declfile="arcs-base/hal/chip/arcs/include/cache.h" declline="254" declcolumn="6"/>
+      </memberdef>
+      <memberdef kind="function" id="cache_8h_1ab8fb607e0759f5d4f84d1003241ddcf9" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void cache_dma_fast_inv_stage2</definition>
+        <argsstring>(unsigned long start, unsigned long end)</argsstring>
+        <name>cache_dma_fast_inv_stage2</name>
+        <param>
+          <type>unsigned long</type>
+          <declname>start</declname>
+        </param>
+        <param>
+          <type>unsigned long</type>
+          <declname>end</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/cache.h" line="255" column="6" declfile="arcs-base/hal/chip/arcs/include/cache.h" declline="255" declcolumn="6"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="comment">/*</highlight></codeline>
+<codeline lineno="2"><highlight class="comment"><sp/>*<sp/>cache.h</highlight></codeline>
+<codeline lineno="3"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="4"><highlight class="comment"><sp/>*<sp/><sp/>Created<sp/>on:<sp/>Jul<sp/>10,<sp/>2020</highlight></codeline>
+<codeline lineno="5"><highlight class="comment"><sp/>*</highlight></codeline>
+<codeline lineno="6"><highlight class="comment"><sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="7"><highlight class="normal"></highlight></codeline>
+<codeline lineno="8"><highlight class="normal"></highlight><highlight class="preprocessor">#ifndef<sp/>INCLUDE_CACHE_H_</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="9"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>INCLUDE_CACHE_H_</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="10"><highlight class="normal"></highlight></codeline>
+<codeline lineno="11" refid="cache_8h_1a1fa4b2aa4f8ce57127f7755dbb5e67d6" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>HAL_ICACHE_VALID<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>1</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="12" refid="cache_8h_1a1401bd3ea29e40ab100d7eab0a5d35d9" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>HAL_ICACHE_CFG_LINE_SIZE<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>32</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="13" refid="cache_8h_1afada8b42530445e48f11a089d5b7839a" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>HAL_ICACHE_CFG_WAYS<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>2</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="14" refid="cache_8h_1acc3a4b087cdee7daf0cc018a9518d8e1" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>HAL_ICACHE_CFG_SET<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>512</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="15"><highlight class="normal"></highlight><highlight class="preprocessor">#if<sp/>HAL_ICACHE_VALID</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="16" refid="cache_8h_1a2a037b8155ea969c8ff5fbcf94800166" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>HAL_ICACHE_RAM_SIZE<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(32*1024)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="17"><highlight class="normal"></highlight><highlight class="preprocessor">#else</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="18"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>HAL_ICACHE_RAM_SIZE<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>0</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="19"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="20"><highlight class="normal"></highlight></codeline>
+<codeline lineno="21" refid="cache_8h_1a5aed929c2d980e99d28d47253993f72a" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>HAL_DCACHE_VALID<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>1</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="22" refid="cache_8h_1af097a0b4dcf8821e9f8e61e81fe2e14a" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>HAL_DCACHE_CFG_LINE_SIZE<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>32</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="23" refid="cache_8h_1a083502c95811948566a2ece1e010a41e" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>HAL_DCACHE_CFG_WAYS<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>2</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="24" refid="cache_8h_1a0eb5afd58a9ddb4ae9d741a81107d40b" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>HAL_DCACHE_CFG_SET<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>256</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="25"><highlight class="normal"></highlight><highlight class="preprocessor">#if<sp/>HAL_DCACHE_VALID</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="26" refid="cache_8h_1afcf35816b85db016e705f0ea51e0b436" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>HAL_DCACHE_RAM_SIZE<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(16*1024)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="27"><highlight class="normal"></highlight><highlight class="preprocessor">#else</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="28"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>HAL_DCACHE_RAM_SIZE<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>0</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="29"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="30"><highlight class="normal"></highlight></codeline>
+<codeline lineno="31"><highlight class="normal"></highlight></codeline>
+<codeline lineno="32"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;stdint.h&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="33"><highlight class="normal"></highlight></codeline>
+<codeline lineno="44" refid="cache_8h_1ac1233bbf06c5c6fcef925a53e7e580c0" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="cache_8h_1ac1233bbf06c5c6fcef925a53e7e580c0" kindref="member">HAL_EnableICache</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="45"><highlight class="normal"></highlight></codeline>
+<codeline lineno="56" refid="cache_8h_1a416ce0aa83148e908a780e39c021fb13" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="cache_8h_1a416ce0aa83148e908a780e39c021fb13" kindref="member">HAL_DisableICache</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="57"><highlight class="normal"></highlight></codeline>
+<codeline lineno="68" refid="cache_8h_1a459d804baefd35d29baf720e1709204a" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="cache_8h_1a459d804baefd35d29baf720e1709204a" kindref="member">HAL_InvalidateICache</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="69"><highlight class="normal"></highlight></codeline>
+<codeline lineno="83" refid="cache_8h_1acce27522de409d255b416514fa498922" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="cache_8h_1acce27522de409d255b416514fa498922" kindref="member">HAL_InvalidateICache_by_Addr</ref>(uint32_t<sp/>*<ref refid="img__stream_8h_1ab439e3a90339e2e8ca8f82d4557a34e5" kindref="member">addr</ref>,<sp/>uint32_t<sp/>dsize);</highlight></codeline>
+<codeline lineno="84"><highlight class="normal"></highlight></codeline>
+<codeline lineno="96" refid="cache_8h_1a90e2933369ad4c7a3e14c9808972c45a" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="cache_8h_1a90e2933369ad4c7a3e14c9808972c45a" kindref="member">HAL_LockICache_by_Addr</ref>(uint32_t<sp/>*<ref refid="img__stream_8h_1ab439e3a90339e2e8ca8f82d4557a34e5" kindref="member">addr</ref>,<sp/>uint32_t<sp/>dsize);</highlight></codeline>
+<codeline lineno="97"><highlight class="normal"></highlight></codeline>
+<codeline lineno="109" refid="cache_8h_1aa5f5f888e5d5a7be813710c47d95fb45" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="cache_8h_1aa5f5f888e5d5a7be813710c47d95fb45" kindref="member">HAL_UnLockICache_by_Addr</ref>(uint32_t<sp/>*<ref refid="img__stream_8h_1ab439e3a90339e2e8ca8f82d4557a34e5" kindref="member">addr</ref>,<sp/>uint32_t<sp/>dsize);</highlight></codeline>
+<codeline lineno="110"><highlight class="normal"></highlight></codeline>
+<codeline lineno="111"><highlight class="normal"></highlight></codeline>
+<codeline lineno="122" refid="cache_8h_1ad5782cfb4b8c2c1624939f894cc77d97" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="cache_8h_1ad5782cfb4b8c2c1624939f894cc77d97" kindref="member">HAL_EnableDCache</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="123"><highlight class="normal"></highlight></codeline>
+<codeline lineno="135" refid="cache_8h_1a12bd6f8e3d3950eb3801b7c221282ca0" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="cache_8h_1a12bd6f8e3d3950eb3801b7c221282ca0" kindref="member">HAL_DisableDCache</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="136"><highlight class="normal"></highlight></codeline>
+<codeline lineno="137"><highlight class="normal"></highlight></codeline>
+<codeline lineno="150" refid="cache_8h_1ad3ca15da942abfe04dd8ce70317c54e5" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="cache_8h_1ad3ca15da942abfe04dd8ce70317c54e5" kindref="member">HAL_InvalidateDCache</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="151"><highlight class="normal"></highlight></codeline>
+<codeline lineno="164" refid="cache_8h_1ae83064f7eac3904262c83cb42c509189" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="cache_8h_1ae83064f7eac3904262c83cb42c509189" kindref="member">HAL_FlushDCache</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="165"><highlight class="normal"></highlight></codeline>
+<codeline lineno="178" refid="cache_8h_1a3099d94cf6a71d1dc23b608ee5e14e35" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="cache_8h_1a3099d94cf6a71d1dc23b608ee5e14e35" kindref="member">HAL_FlushInvalidateDCache</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="179"><highlight class="normal"></highlight></codeline>
+<codeline lineno="193" refid="cache_8h_1a46542350d479124f30aa0f893088991a" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="cache_8h_1a46542350d479124f30aa0f893088991a" kindref="member">HAL_InvalidateDCache_by_Addr</ref>(uint32_t<sp/>*<ref refid="img__stream_8h_1ab439e3a90339e2e8ca8f82d4557a34e5" kindref="member">addr</ref>,<sp/>uint32_t<sp/>dsize);</highlight></codeline>
+<codeline lineno="194"><highlight class="normal"></highlight></codeline>
+<codeline lineno="206" refid="cache_8h_1a242f73853ea0f5159b3ae1b78d03c6a9" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="cache_8h_1a242f73853ea0f5159b3ae1b78d03c6a9" kindref="member">HAL_FlushDCache_by_Addr</ref>(uint32_t<sp/>*<ref refid="img__stream_8h_1ab439e3a90339e2e8ca8f82d4557a34e5" kindref="member">addr</ref>,<sp/>uint32_t<sp/>dsize);</highlight></codeline>
+<codeline lineno="207"><highlight class="normal"></highlight></codeline>
+<codeline lineno="221" refid="cache_8h_1a3a5b1540c02895f58489b904c8586e4d" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="cache_8h_1a3a5b1540c02895f58489b904c8586e4d" kindref="member">HAL_FlushInvalidateDCache_by_Addr</ref>(uint32_t<sp/>*<ref refid="img__stream_8h_1ab439e3a90339e2e8ca8f82d4557a34e5" kindref="member">addr</ref>,<sp/>uint32_t<sp/>dsize);</highlight></codeline>
+<codeline lineno="222"><highlight class="normal"></highlight></codeline>
+<codeline lineno="234" refid="cache_8h_1a4ddf330758b570319b3dfba58ff79bfa" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="cache_8h_1a4ddf330758b570319b3dfba58ff79bfa" kindref="member">HAL_LockDCache_by_Addr</ref>(uint32_t<sp/>*<ref refid="img__stream_8h_1ab439e3a90339e2e8ca8f82d4557a34e5" kindref="member">addr</ref>,<sp/>uint32_t<sp/>dsize);</highlight></codeline>
+<codeline lineno="235"><highlight class="normal"></highlight></codeline>
+<codeline lineno="247" refid="cache_8h_1a8d313ed7308cf7f4a89c93a90b9f0711" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="cache_8h_1a8d313ed7308cf7f4a89c93a90b9f0711" kindref="member">HAL_UnLockDCache_by_Addr</ref>(uint32_t<sp/>*<ref refid="img__stream_8h_1ab439e3a90339e2e8ca8f82d4557a34e5" kindref="member">addr</ref>,<sp/>uint32_t<sp/>dsize);</highlight></codeline>
+<codeline lineno="248"><highlight class="normal"></highlight></codeline>
+<codeline lineno="249"><highlight class="normal"></highlight><highlight class="comment">//<sp/>This<sp/>function<sp/>will<sp/>be<sp/>abandon</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="250" refid="cache_8h_1aee661af0ca8fbb4a2c050fa695b72aae" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="cache_8h_1aee661af0ca8fbb4a2c050fa695b72aae" kindref="member">range_is_cacheable</ref>(</highlight><highlight class="keywordtype">unsigned</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">long</highlight><highlight class="normal"><sp/><ref refid="bf3901_8c_1aaafab785093516341e250d96e2d62459" kindref="member">start</ref>,<sp/></highlight><highlight class="keywordtype">unsigned</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">long</highlight><highlight class="normal"><sp/><ref refid="client_2disk__mem_8h_1ab2c6b258f02add8fdf4cfc7c371dd772" kindref="member">size</ref>);</highlight></codeline>
+<codeline lineno="251" refid="cache_8h_1a5848ce42d96678dd23fed94315b1086a" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="cache_8h_1a5848ce42d96678dd23fed94315b1086a" kindref="member">dcache_clean_range</ref>(</highlight><highlight class="keywordtype">unsigned</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">long</highlight><highlight class="normal"><sp/><ref refid="bf3901_8c_1aaafab785093516341e250d96e2d62459" kindref="member">start</ref>,<sp/></highlight><highlight class="keywordtype">unsigned</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">long</highlight><highlight class="normal"><sp/>end);</highlight></codeline>
+<codeline lineno="252" refid="cache_8h_1ac19e6b094098810240615e023dfd5c79" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="cache_8h_1ac19e6b094098810240615e023dfd5c79" kindref="member">dcache_invalidate_range</ref>(</highlight><highlight class="keywordtype">unsigned</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">long</highlight><highlight class="normal"><sp/><ref refid="bf3901_8c_1aaafab785093516341e250d96e2d62459" kindref="member">start</ref>,<sp/></highlight><highlight class="keywordtype">unsigned</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">long</highlight><highlight class="normal"><sp/>end);</highlight></codeline>
+<codeline lineno="253" refid="cache_8h_1a878fc70c47e1ccbddb28836a5c6d080f" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="cache_8h_1a878fc70c47e1ccbddb28836a5c6d080f" kindref="member">dcache_flush_range</ref>(</highlight><highlight class="keywordtype">unsigned</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">long</highlight><highlight class="normal"><sp/><ref refid="bf3901_8c_1aaafab785093516341e250d96e2d62459" kindref="member">start</ref>,<sp/></highlight><highlight class="keywordtype">unsigned</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">long</highlight><highlight class="normal"><sp/>end);</highlight></codeline>
+<codeline lineno="254" refid="cache_8h_1a39932bac29932b8a4b847eb319e99f07" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="cache_8h_1a39932bac29932b8a4b847eb319e99f07" kindref="member">cache_dma_fast_inv_stage1</ref>(</highlight><highlight class="keywordtype">unsigned</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">long</highlight><highlight class="normal"><sp/><ref refid="bf3901_8c_1aaafab785093516341e250d96e2d62459" kindref="member">start</ref>,<sp/></highlight><highlight class="keywordtype">unsigned</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">long</highlight><highlight class="normal"><sp/>end);</highlight></codeline>
+<codeline lineno="255" refid="cache_8h_1ab8fb607e0759f5d4f84d1003241ddcf9" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="cache_8h_1ab8fb607e0759f5d4f84d1003241ddcf9" kindref="member">cache_dma_fast_inv_stage2</ref>(</highlight><highlight class="keywordtype">unsigned</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">long</highlight><highlight class="normal"><sp/><ref refid="bf3901_8c_1aaafab785093516341e250d96e2d62459" kindref="member">start</ref>,<sp/></highlight><highlight class="keywordtype">unsigned</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">long</highlight><highlight class="normal"><sp/>end);</highlight></codeline>
+<codeline lineno="256"><highlight class="normal"></highlight></codeline>
+<codeline lineno="257"><highlight class="normal"></highlight><highlight class="preprocessor">#endif<sp/></highlight><highlight class="comment">/*<sp/>INCLUDE_CACHE_H_<sp/>*/</highlight><highlight class="preprocessor"></highlight></codeline>
+    </programlisting>
+    <location file="arcs-base/hal/chip/arcs/include/cache.h"/>
+  </compounddef>
+</doxygen>

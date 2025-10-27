@@ -1,0 +1,12 @@
+var structNEW__DFE__REG__DUMP__EST__RESULT__VLD__RPT__BITS =
+[
+    [ "DFE_DCI_DCQ_RESULT_VLD_RPT", "structNEW__DFE__REG__DUMP__EST__RESULT__VLD__RPT__BITS.html#ab6286de702987c8578c3f33eee3f6baa", null ],
+    [ "DFE_DUMP_AFIFO_FULL_CNT_RPT", "structNEW__DFE__REG__DUMP__EST__RESULT__VLD__RPT__BITS.html#a6ea334769b969a8d3e7c1f1e1dc1bd5c", null ],
+    [ "DFE_I2_Q2_IQ_RESULT_VLD_RPT", "structNEW__DFE__REG__DUMP__EST__RESULT__VLD__RPT__BITS.html#a5deefeab41a64919ed7f4ef3af589b4f", null ],
+    [ "DFE_M0_AFIFO_WATERLINE_RPT", "structNEW__DFE__REG__DUMP__EST__RESULT__VLD__RPT__BITS.html#a3add12f62791e2ea0f65c347c1cd6bb9", null ],
+    [ "DFE_M1_AFIFO_WATERLINE_RPT", "structNEW__DFE__REG__DUMP__EST__RESULT__VLD__RPT__BITS.html#a36656d4d103bf7e18646d00d33694426", null ],
+    [ "DFE_SHAREMEM_FINISH_0_RPT", "structNEW__DFE__REG__DUMP__EST__RESULT__VLD__RPT__BITS.html#aa274def5df3fa876155b0c34f5eb9c26", null ],
+    [ "DFE_SHAREMEM_FINISH_1_RPT", "structNEW__DFE__REG__DUMP__EST__RESULT__VLD__RPT__BITS.html#a9efcc12ef5b7e26e814d3f9466b36cd3", null ],
+    [ "RESV_15_15", "structNEW__DFE__REG__DUMP__EST__RESULT__VLD__RPT__BITS.html#aaa1966f5a2c548c32b1aab5d619f0d9d", null ],
+    [ "RESV_23_31", "structNEW__DFE__REG__DUMP__EST__RESULT__VLD__RPT__BITS.html#ab28bbf4034dff93aaed42727d7775871", null ]
+];

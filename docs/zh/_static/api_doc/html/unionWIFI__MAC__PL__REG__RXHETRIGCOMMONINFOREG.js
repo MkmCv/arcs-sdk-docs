@@ -1,0 +1,5 @@
+var unionWIFI__MAC__PL__REG__RXHETRIGCOMMONINFOREG =
+[
+    [ "all", "unionWIFI__MAC__PL__REG__RXHETRIGCOMMONINFOREG.html#a9d941989349fb70cb37497ce421b739d", null ],
+    [ "bit", "unionWIFI__MAC__PL__REG__RXHETRIGCOMMONINFOREG.html#a9db0f4414d6b5da5a386ca80b818af65", null ]
+];

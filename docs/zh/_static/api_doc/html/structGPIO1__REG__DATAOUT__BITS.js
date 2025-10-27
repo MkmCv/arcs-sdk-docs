@@ -1,0 +1,4 @@
+var structGPIO1__REG__DATAOUT__BITS =
+[
+    [ "DATAOUT", "structGPIO1__REG__DATAOUT__BITS.html#a290cc5966c1003c603d3015d78548474", null ]
+];

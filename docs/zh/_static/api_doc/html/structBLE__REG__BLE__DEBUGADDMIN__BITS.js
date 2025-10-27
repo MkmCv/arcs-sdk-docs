@@ -1,0 +1,5 @@
+var structBLE__REG__BLE__DEBUGADDMIN__BITS =
+[
+    [ "BLE_EM_ADDMIN", "structBLE__REG__BLE__DEBUGADDMIN__BITS.html#ab7d75e70b1a918ce947609bc7cdd76cc", null ],
+    [ "BLE_REG_ADDMIN", "structBLE__REG__BLE__DEBUGADDMIN__BITS.html#a6c54a09b3739645dcb264852796a0568", null ]
+];

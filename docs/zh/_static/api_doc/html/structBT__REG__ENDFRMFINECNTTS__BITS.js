@@ -1,0 +1,5 @@
+var structBT__REG__ENDFRMFINECNTTS__BITS =
+[
+    [ "ENDFRMFINECNTTS", "structBT__REG__ENDFRMFINECNTTS__BITS.html#a99958ef7a7e9bb7fa943a76aac8822a4", null ],
+    [ "RESV_10_31", "structBT__REG__ENDFRMFINECNTTS__BITS.html#a635e4a6d2d9b88902191c93242c76ad4", null ]
+];

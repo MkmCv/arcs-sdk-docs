@@ -1,0 +1,199 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="net__iperf__al_8h" kind="file" language="C++">
+    <compoundname>net_iperf_al.h</compoundname>
+    <sectiondef kind="func">
+      <memberdef kind="function" id="net__iperf__al_8h_1a030a0a0a37df4d848a53bc3b42172480" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int net_iperf_udp_client_run</definition>
+        <argsstring>(struct net_iperf_stream *iperf_stream_ptr)</argsstring>
+        <name>net_iperf_udp_client_run</name>
+        <param>
+          <type>struct <ref refid="structnet__iperf__stream" kindref="compound">net_iperf_stream</ref> *</type>
+          <declname>iperf_stream_ptr</declname>
+        </param>
+        <briefdescription>
+<para>Open UDP connection as client and connect to UDP server. Initialize UDP transmission and send UDP datagram to server. After sending a burst of UDP frames, wait in order to meet bandwidth constraints. The last UDP datagram needs to have a negative packet id to indicate the server that transmission is over. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">iperf_stream_ptr</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pointer to iperf stream </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>0 if successful, -1 otherwise. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_iperf_al.h" line="46" column="5" declfile="arcs-base/hal/chip/arcs/include/net/net_iperf_al.h" declline="46" declcolumn="5"/>
+      </memberdef>
+      <memberdef kind="function" id="net__iperf__al_8h_1ab59c941a5c6f0f34c87c0bc3fecd0342" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int net_iperf_udp_server_run</definition>
+        <argsstring>(struct net_iperf_stream *iperf_stream_ptr)</argsstring>
+        <name>net_iperf_udp_server_run</name>
+        <param>
+          <type>struct <ref refid="structnet__iperf__stream" kindref="compound">net_iperf_stream</ref> *</type>
+          <declname>iperf_stream_ptr</declname>
+        </param>
+        <briefdescription>
+<para>Open UDP connection as server and listen to UDP port. Set packet reception callback function to handle UDP packets. When a packet with ID &lt; 0 is received, the server report is sent to the client and statistics are printed. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">iperf_stream_ptr</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pointer to iperf stream </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>0 if successful, -1 otherwise. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_iperf_al.h" line="58" column="5" declfile="arcs-base/hal/chip/arcs/include/net/net_iperf_al.h" declline="58" declcolumn="5"/>
+      </memberdef>
+      <memberdef kind="function" id="net__iperf__al_8h_1a2e87e1a527830fe2c40df49c8dcb9b28" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int net_iperf_tcp_server_run</definition>
+        <argsstring>(struct net_iperf_stream *iperf_stream_ptr)</argsstring>
+        <name>net_iperf_tcp_server_run</name>
+        <param>
+          <type>struct <ref refid="structnet__iperf__stream" kindref="compound">net_iperf_stream</ref> *</type>
+          <declname>iperf_stream_ptr</declname>
+        </param>
+        <briefdescription>
+<para>Open TCP connection as server and listen to TCP port. Wait for TCP traffic to end before returning. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">iperf_stream_ptr</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pointer to iperf stream </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>0 if successful, -1 otherwise. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_iperf_al.h" line="69" column="5" declfile="arcs-base/hal/chip/arcs/include/net/net_iperf_al.h" declline="69" declcolumn="5"/>
+      </memberdef>
+      <memberdef kind="function" id="net__iperf__al_8h_1a7c2b2f05b1d2a2b40eb3004ff5b70858" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int net_iperf_tcp_client_run</definition>
+        <argsstring>(struct net_iperf_stream *stream)</argsstring>
+        <name>net_iperf_tcp_client_run</name>
+        <param>
+          <type>struct <ref refid="structnet__iperf__stream" kindref="compound">net_iperf_stream</ref> *</type>
+          <declname>stream</declname>
+        </param>
+        <briefdescription>
+<para>Open UDP connection as client and connect to UDP server. Initialize UDP transmission and send UDP datagram to server. After sending a burst of UDP frames, wait in order to meet bandwidth constraints. The last UDP datagram needs to have a negative packet id to indicate the server that transmission is over. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">stream</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pointer to iperf stream </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>0 if successful, -1 otherwise. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_iperf_al.h" line="83" column="5" declfile="arcs-base/hal/chip/arcs/include/net/net_iperf_al.h" declline="83" declcolumn="5"/>
+      </memberdef>
+      <memberdef kind="function" id="net__iperf__al_8h_1a6e1ca2033b1c17e7b9d054d8f6ae9265" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void net_iperf_tcp_close</definition>
+        <argsstring>(struct net_iperf_stream *stream, bool close_tcp)</argsstring>
+        <name>net_iperf_tcp_close</name>
+        <param>
+          <type>struct <ref refid="structnet__iperf__stream" kindref="compound">net_iperf_stream</ref> *</type>
+          <declname>stream</declname>
+        </param>
+        <param>
+          <type>bool</type>
+          <declname>close_tcp</declname>
+        </param>
+        <briefdescription>
+<para>TCP closing function. Remove TCP callbacks, print final stats, close TCP protocol control block and wake-up iperf task. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">stream</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pointer to iperf stream </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/net/net_iperf_al.h" line="93" column="6" declfile="arcs-base/hal/chip/arcs/include/net/net_iperf_al.h" declline="93" declcolumn="6"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>Declaration of the networking stack abstraction layer used for iperf. The functions declared here shall be implemented in the networking stack and call the corresponding functions. </para>
+    </briefdescription>
+    <detaileddescription>
+<para>Copyright (C) ListenAI 2024-2025 </para>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="normal"></highlight></codeline>
+<codeline lineno="15"><highlight class="normal"></highlight><highlight class="preprocessor">#ifndef<sp/>NET_IPERF_AL_H_</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="16"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>NET_IPERF_AL_H_</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="17"><highlight class="normal"></highlight></codeline>
+<codeline lineno="18"><highlight class="normal"></highlight><highlight class="comment">/*</highlight></codeline>
+<codeline lineno="19"><highlight class="comment"><sp/>*<sp/>DEFINITIONS</highlight></codeline>
+<codeline lineno="20"><highlight class="comment"><sp/>****************************************************************************************</highlight></codeline>
+<codeline lineno="21"><highlight class="comment"><sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="22"><highlight class="normal"></highlight><highlight class="comment">//<sp/>Forward<sp/>declarations<sp/>of<sp/>iperf<sp/>stream</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="23"><highlight class="normal"></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="structnet__iperf__stream" kindref="compound">net_iperf_stream</ref>;</highlight></codeline>
+<codeline lineno="24"><highlight class="normal"></highlight></codeline>
+<codeline lineno="25"><highlight class="normal"></highlight><highlight class="comment">/*</highlight></codeline>
+<codeline lineno="26"><highlight class="comment"><sp/>*<sp/>GLOBAL<sp/>VARIABLES</highlight></codeline>
+<codeline lineno="27"><highlight class="comment"><sp/>****************************************************************************************</highlight></codeline>
+<codeline lineno="28"><highlight class="comment"><sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="29"><highlight class="normal"></highlight></codeline>
+<codeline lineno="30"><highlight class="normal"></highlight><highlight class="comment">/*</highlight></codeline>
+<codeline lineno="31"><highlight class="comment"><sp/>*<sp/>FUNCTIONS</highlight></codeline>
+<codeline lineno="32"><highlight class="comment"><sp/>****************************************************************************************</highlight></codeline>
+<codeline lineno="33"><highlight class="comment"><sp/>*/</highlight></codeline>
+<codeline lineno="46" refid="net__iperf__al_8h_1a030a0a0a37df4d848a53bc3b42172480" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="net__iperf__al_8h_1a030a0a0a37df4d848a53bc3b42172480" kindref="member">net_iperf_udp_client_run</ref>(</highlight><highlight class="keyword">struct</highlight><highlight class="normal"><sp/><ref refid="structnet__iperf__stream" kindref="compound">net_iperf_stream</ref><sp/>*iperf_stream_ptr);</highlight></codeline>
+<codeline lineno="47"><highlight class="normal"></highlight></codeline>
+<codeline lineno="58" refid="net__iperf__al_8h_1ab59c941a5c6f0f34c87c0bc3fecd0342" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="net__iperf__al_8h_1ab59c941a5c6f0f34c87c0bc3fecd0342" kindref="member">net_iperf_udp_server_run</ref>(</highlight><highlight class="keyword">struct</highlight><highlight class="normal"><sp/><ref refid="structnet__iperf__stream" kindref="compound">net_iperf_stream</ref><sp/>*iperf_stream_ptr);</highlight></codeline>
+<codeline lineno="59"><highlight class="normal"></highlight></codeline>
+<codeline lineno="69" refid="net__iperf__al_8h_1a2e87e1a527830fe2c40df49c8dcb9b28" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="net__iperf__al_8h_1a2e87e1a527830fe2c40df49c8dcb9b28" kindref="member">net_iperf_tcp_server_run</ref>(</highlight><highlight class="keyword">struct</highlight><highlight class="normal"><sp/><ref refid="structnet__iperf__stream" kindref="compound">net_iperf_stream</ref><sp/>*iperf_stream_ptr);</highlight></codeline>
+<codeline lineno="70"><highlight class="normal"></highlight></codeline>
+<codeline lineno="83" refid="net__iperf__al_8h_1a7c2b2f05b1d2a2b40eb3004ff5b70858" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><ref refid="net__iperf__al_8h_1a7c2b2f05b1d2a2b40eb3004ff5b70858" kindref="member">net_iperf_tcp_client_run</ref>(</highlight><highlight class="keyword">struct</highlight><highlight class="normal"><sp/><ref refid="structnet__iperf__stream" kindref="compound">net_iperf_stream</ref><sp/>*stream);</highlight></codeline>
+<codeline lineno="84"><highlight class="normal"></highlight></codeline>
+<codeline lineno="93" refid="net__iperf__al_8h_1a6e1ca2033b1c17e7b9d054d8f6ae9265" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="net__iperf__al_8h_1a6e1ca2033b1c17e7b9d054d8f6ae9265" kindref="member">net_iperf_tcp_close</ref>(</highlight><highlight class="keyword">struct</highlight><highlight class="normal"><sp/><ref refid="structnet__iperf__stream" kindref="compound">net_iperf_stream</ref><sp/>*stream,<sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>close_tcp);</highlight></codeline>
+<codeline lineno="94"><highlight class="normal"></highlight><highlight class="preprocessor">#endif<sp/></highlight><highlight class="comment">//NET_IPERF_AL_H_</highlight><highlight class="normal"></highlight></codeline>
+    </programlisting>
+    <location file="arcs-base/hal/chip/arcs/include/net/net_iperf_al.h"/>
+  </compounddef>
+</doxygen>

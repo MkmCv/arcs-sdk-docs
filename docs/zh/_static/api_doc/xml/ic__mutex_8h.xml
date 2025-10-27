@@ -1,0 +1,495 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="ic__mutex_8h" kind="file" language="C++">
+    <compoundname>ic_mutex.h</compoundname>
+    <includes local="yes">ic_platform.h</includes>
+    <includedby refid="ic__lock_8h" local="yes">arcs-base/hal/chip/arcs/include/ic_lock.h</includedby>
+    <incdepgraph>
+      <node id="1">
+        <label>arcs-base/hal/chip/arcs/include/ic_mutex.h</label>
+        <link refid="ic__mutex_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>ic_platform.h</label>
+      </node>
+    </incdepgraph>
+    <invincdepgraph>
+      <node id="2">
+        <label>arcs-base/hal/chip/arcs/include/ic_lock.h</label>
+        <link refid="ic__lock_8h"/>
+      </node>
+      <node id="1">
+        <label>arcs-base/hal/chip/arcs/include/ic_mutex.h</label>
+        <link refid="ic__mutex_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+    </invincdepgraph>
+    <sectiondef kind="define">
+      <memberdef kind="define" id="ic__mutex_8h_1ac594756bf0e2e37cd78c20bbb132401d" prot="public" static="no">
+        <name>IC_MUTEX_STRUCT_SIZE</name>
+        <initializer>(20)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Minimum size of a mutex object in bytes. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/ic_mutex.h" line="47" column="9" bodyfile="arcs-base/hal/chip/arcs/include/ic_mutex.h" bodystart="47" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="enum">
+      <memberdef kind="enum" id="ic__mutex_8h_1a77b42aa46f92b9bcc70b9af7cabd5312" prot="public" static="no" strong="no">
+        <type></type>
+        <name>ic_mutex_type</name>
+        <enumvalue id="ic__mutex_8h_1a77b42aa46f92b9bcc70b9af7cabd5312a2c9fef081cdbf7119b930e25c758350d" prot="public">
+          <name>IC_MUTEX_TYPE_CRYPTO</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="ic__mutex_8h_1a77b42aa46f92b9bcc70b9af7cabd5312afecd7bddfb09bd9429c13547636478ee" prot="public">
+          <name>IC_MUTEX_TYPE_GPADC</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="ic__mutex_8h_1a77b42aa46f92b9bcc70b9af7cabd5312a4add6efaf0fc0c71bb4b0efe153a27a7" prot="public">
+          <name>IC_MUTEX_TYPE_I2C</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="ic__mutex_8h_1a77b42aa46f92b9bcc70b9af7cabd5312a1533408771d96f406bd73bb752539e6d" prot="public">
+          <name>IC_MUTEX_TYPE_IPC</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="ic__mutex_8h_1a77b42aa46f92b9bcc70b9af7cabd5312ac55a4c16973197bcfbab32e8af5bbfc9" prot="public">
+          <name>IC_MUTEX_TYPE_LUNA</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="ic__mutex_8h_1a77b42aa46f92b9bcc70b9af7cabd5312a79bce9e8d683bd75939cb37fd3a544f0" prot="public">
+          <name>IC_MUTEX_TYPE_5</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="ic__mutex_8h_1a77b42aa46f92b9bcc70b9af7cabd5312a51d85898dc64470eb55fcdeda872cd15" prot="public">
+          <name>IC_MUTEX_TYPE_6</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="ic__mutex_8h_1a77b42aa46f92b9bcc70b9af7cabd5312ae014eff59cc38e08403654cb6e19797d" prot="public">
+          <name>IC_MUTEX_TYPE_7</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="ic__mutex_8h_1a77b42aa46f92b9bcc70b9af7cabd5312ace7ae735027ccd966bb5dfb7f4ad8cfc" prot="public">
+          <name>IC_MUTEX_TYPE_MAX</name>
+          <initializer>= 8</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/ic_mutex.h" line="10" column="1" bodyfile="arcs-base/hal/chip/arcs/include/ic_mutex.h" bodystart="10" bodyend="20"/>
+      </memberdef>
+      <memberdef kind="enum" id="ic__mutex_8h_1aab6298c45c3d813f45aaad57dfba3ab8" prot="public" static="no" strong="no">
+        <type></type>
+        <name>ic_mutex_status_t</name>
+        <enumvalue id="ic__mutex_8h_1aab6298c45c3d813f45aaad57dfba3ab8aa3f27dfb23f57110ad6d35c23d9c7f0f" prot="public">
+          <name>IC_MUTEX_OK</name>
+          <initializer>=  0</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+<para>No Error </para>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="ic__mutex_8h_1aab6298c45c3d813f45aaad57dfba3ab8a60a4391ce5440b015b7451eddaddc0ab" prot="public">
+          <name>IC_MUTEX_ERR_INVALID_ARG</name>
+          <initializer>= -1</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+<para>Arguments to the API functions are not valid <linebreak/>
+ </para>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="ic__mutex_8h_1aab6298c45c3d813f45aaad57dfba3ab8af9bfbece5134557b568018e84f7023d7" prot="public">
+          <name>IC_MUTEX_ERR_NOT_OWNER</name>
+          <initializer>= -2</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+<para>Attempting to release a mutex not acquired by the core </para>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="ic__mutex_8h_1aab6298c45c3d813f45aaad57dfba3ab8a84d1f8f3ba9d3e29ed38b8bb035e8a0f" prot="public">
+          <name>IC_MUTEX_ERR_ACQUIRED</name>
+          <initializer>= -3</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+<para>Mutex has already been acquired </para>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="ic__mutex_8h_1aab6298c45c3d813f45aaad57dfba3ab8aa1b8520496eb8aa67a319b618874b0b8" prot="public">
+          <name>IC_MUTEX_ERR_MAX_WAITERS</name>
+          <initializer>= -4</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+<para>Maximum number of waiters limit reached on mutex </para>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="ic__mutex_8h_1aab6298c45c3d813f45aaad57dfba3ab8a740446c88a1003edea496a2933cbd1a2" prot="public">
+          <name>IC_MUTEX_ERR_PREEMPTED</name>
+          <initializer>= -5</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="ic__mutex_8h_1aab6298c45c3d813f45aaad57dfba3ab8a5dd370567aff4fcbbd067f649124f9e2" prot="public">
+          <name>IC_MUTEX_ERR_REACQUIRE</name>
+          <initializer>= -6</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="ic__mutex_8h_1aab6298c45c3d813f45aaad57dfba3ab8a151fba3721c4a4796173efd4c819d690" prot="public">
+          <name>IC_MUTEX_ERR_INTERNAL</name>
+          <initializer>= -10</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+<para>Encountered an internal error </para>
+          </detaileddescription>
+        </enumvalue>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/ic_mutex.h" line="26" column="1" bodyfile="arcs-base/hal/chip/arcs/include/ic_mutex.h" bodystart="26" bodyend="43"/>
+      </memberdef>
+      <memberdef kind="enum" id="ic__mutex_8h_1a7ffe1de233bae30657894bf19f4be1a8" prot="public" static="no" strong="no">
+        <type></type>
+        <name>ic_mutex_wait_kind</name>
+        <enumvalue id="ic__mutex_8h_1a7ffe1de233bae30657894bf19f4be1a8a918381806fcbb2de568857f713723354" prot="public">
+          <name>IC_MUTEX_SPIN_WAIT</name>
+          <initializer>= 0</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+<para>Spins checking for the inter-core mutex to be available </para>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="ic__mutex_8h_1a7ffe1de233bae30657894bf19f4be1a8ad136538c0622318f00bf309064376d28" prot="public">
+          <name>IC_MUTEX_SLEEP_WAIT</name>
+          <initializer>= 1</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+<para>Blocks waiting for the inter-core mutex&apos;s notification </para>
+          </detaileddescription>
+        </enumvalue>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>This enum defines what a core needs to do when waiting for an inter-core mutex to be released.</para>
+<para>The spin-wait is useful if the application expects the synchronization to happen rather quickly and wants to avoid the overheads of the block and wakeup.</para>
+<para>The sleep-wait provides a low-power alternative if the wait time is significant. If sleep-waiting, the core that releases the inter-core mutex, uses the mailbox-interrupt to notify the suspended cores.</para>
+<para>[sleep-wait behavior on RTOS] <linebreak/>
+ The core do a sleep-wait by waiting on a RTOS semephore or else.</para>
+<para>[sleep-wait behavior on bare-metal] <linebreak/>
+ The core do a sleep-wait using the wait-for-interrupt instruction. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/ic_mutex.h" line="76" column="1" bodyfile="arcs-base/hal/chip/arcs/include/ic_mutex.h" bodystart="76" bodyend="81"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="typedef">
+      <memberdef kind="typedef" id="ic__mutex_8h_1a3fddf4c65edcb47ebc953bb1b333a944" prot="public" static="no">
+        <type>struct _ic_mutex</type>
+        <definition>typedef struct _ic_mutex IC_Mutex</definition>
+        <argsstring></argsstring>
+        <name>IC_Mutex</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Inter-core Mutex object type. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/ic_mutex.h" line="56" column="24" bodyfile="arcs-base/hal/chip/arcs/include/ic_mutex.h" bodystart="56" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="func">
+      <memberdef kind="function" id="ic__mutex_8h_1a04fb443f7102e142de408148a872b822" prot="public" static="no" extern="yes" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="ic__mutex_8h_1aab6298c45c3d813f45aaad57dfba3ab8" kindref="member">ic_mutex_status_t</ref></type>
+        <definition>ic_mutex_status_t IC_Mutex_init</definition>
+        <argsstring>(IC_Mutex *mutex, ic_mutex_wait_kind wait_kind, ic_mutex_type mutex_id)</argsstring>
+        <name>IC_Mutex_init</name>
+        <param>
+          <type><ref refid="ic__mutex_8h_1a3fddf4c65edcb47ebc953bb1b333a944" kindref="member">IC_Mutex</ref> *</type>
+          <declname>mutex</declname>
+        </param>
+        <param>
+          <type><ref refid="ic__mutex_8h_1a7ffe1de233bae30657894bf19f4be1a8" kindref="member">ic_mutex_wait_kind</ref></type>
+          <declname>wait_kind</declname>
+        </param>
+        <param>
+          <type><ref refid="ic__mutex_8h_1a77b42aa46f92b9bcc70b9af7cabd5312" kindref="member">ic_mutex_type</ref></type>
+          <declname>mutex_id</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Initialize the inter-core mutex. The inter-core mutex object needs to be initialized prior to use.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>mutex</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pointer to inter-core mutex object <linebreak/>
+ </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>wait_kind</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Spin wait or sleep when waiting on the inter-core mutex. <linebreak/>
+ </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>IC_MUTEX_OK if successful, else returns one of <linebreak/>
+<itemizedlist>
+<listitem><para>IC_ERROR_INTERNAL <linebreak/>
+</para>
+</listitem><listitem><para>IC_ERROR_INVALID_ARG </para>
+</listitem></itemizedlist>
+</para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/ic_mutex.h" line="93" column="26" declfile="arcs-base/hal/chip/arcs/include/ic_mutex.h" declline="93" declcolumn="26"/>
+      </memberdef>
+      <memberdef kind="function" id="ic__mutex_8h_1af505533b3a1e1c3c9b798d9f9b99dcf8" prot="public" static="no" extern="yes" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="ic__mutex_8h_1aab6298c45c3d813f45aaad57dfba3ab8" kindref="member">ic_mutex_status_t</ref></type>
+        <definition>ic_mutex_status_t IC_Mutex_acquire</definition>
+        <argsstring>(IC_Mutex *mutex)</argsstring>
+        <name>IC_Mutex_acquire</name>
+        <param>
+          <type><ref refid="ic__mutex_8h_1a3fddf4c65edcb47ebc953bb1b333a944" kindref="member">IC_Mutex</ref> *</type>
+          <declname>mutex</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Acquire the inter-core mutex. <linebreak/>
+ If the inter-core mutex is not available, the core that does the acquire either spin-waits or sleep-waits until the inter-core mutex is released. <linebreak/>
+ If blocked, the core that releases the inter-core mutex triggers the mailbox-interrupt to unblock this core. <linebreak/>
+ Note, a core cannot reacquire an inter-core mutex that has already been acquired by the same core prior to a release.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>mutex</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pointer to inter-core mutex object. <linebreak/>
+ </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>IC_MUTEX_OK if successful, else returns <linebreak/>
+<itemizedlist>
+<listitem><para>IC_ERROR_INTERNAL </para>
+</listitem></itemizedlist>
+</para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/ic_mutex.h" line="108" column="26" declfile="arcs-base/hal/chip/arcs/include/ic_mutex.h" declline="108" declcolumn="26"/>
+      </memberdef>
+      <memberdef kind="function" id="ic__mutex_8h_1a9593aeea071d07ded7c7babdda4bc3f6" prot="public" static="no" extern="yes" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="ic__mutex_8h_1aab6298c45c3d813f45aaad57dfba3ab8" kindref="member">ic_mutex_status_t</ref></type>
+        <definition>ic_mutex_status_t IC_Mutex_release</definition>
+        <argsstring>(IC_Mutex *mutex)</argsstring>
+        <name>IC_Mutex_release</name>
+        <param>
+          <type><ref refid="ic__mutex_8h_1a3fddf4c65edcb47ebc953bb1b333a944" kindref="member">IC_Mutex</ref> *</type>
+          <declname>mutex</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Releases the inter-core mutex that was acquired using a prior call to ic_mutex_acquire. <linebreak/>
+ If there are other blocked cores waiting to acquire the inter-core mutex, the release unblocks the ealiest waiter. The inter-core mutex needs to be released by the core that originally acquired it.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>mutex</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pointer to inter-core mutex object. <linebreak/>
+ </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>IC_MUTEX_OK, if successful, else returns <linebreak/>
+<itemizedlist>
+<listitem><para>IC_ERROR_MUTEX_NOT_OWNER <linebreak/>
+ if attempting to release the inter-core mutex that was not acquired by this core. </para>
+</listitem></itemizedlist>
+</para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/ic_mutex.h" line="123" column="26" declfile="arcs-base/hal/chip/arcs/include/ic_mutex.h" declline="123" declcolumn="26"/>
+      </memberdef>
+      <memberdef kind="function" id="ic__mutex_8h_1a3f6c9f7e5c35dfb339323872fd1a5924" prot="public" static="no" extern="yes" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="ic__mutex_8h_1aab6298c45c3d813f45aaad57dfba3ab8" kindref="member">ic_mutex_status_t</ref></type>
+        <definition>ic_mutex_status_t IC_Mutex_try_acquire</definition>
+        <argsstring>(IC_Mutex *mutex)</argsstring>
+        <name>IC_Mutex_try_acquire</name>
+        <param>
+          <type><ref refid="ic__mutex_8h_1a3fddf4c65edcb47ebc953bb1b333a944" kindref="member">IC_Mutex</ref> *</type>
+          <declname>mutex</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Try to acquire the inter-core mutex and returns an error code if it cannot. <linebreak/>
+ On success, the inter-core mutex is acquired. Unlike ic_mutex_acquire, this does not block.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>mutex</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pointer to inter-core mutex object. <linebreak/>
+ </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>IC_MUTEX_OK if successful, else returns <linebreak/>
+<itemizedlist>
+<listitem><para>IC_ERROR_MUTEX_ACQUIRED <linebreak/>
+ if inter-core mutex is already acquired. </para>
+</listitem></itemizedlist>
+</para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/ic_mutex.h" line="135" column="26" declfile="arcs-base/hal/chip/arcs/include/ic_mutex.h" declline="135" declcolumn="26"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="preprocessor">#ifndef<sp/>__IC_MUTEX_H__</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="2"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>__IC_MUTEX_H__</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="3"><highlight class="normal"></highlight></codeline>
+<codeline lineno="4"><highlight class="normal"></highlight><highlight class="preprocessor">#ifdef<sp/>__cplusplus</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="5"><highlight class="normal"></highlight><highlight class="keyword">extern</highlight><highlight class="normal"><sp/></highlight><highlight class="stringliteral">&quot;C&quot;</highlight><highlight class="normal"><sp/>{</highlight></codeline>
+<codeline lineno="6"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="7"><highlight class="normal"></highlight></codeline>
+<codeline lineno="8"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;ic_platform.h&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="9"><highlight class="normal"></highlight></codeline>
+<codeline lineno="10" refid="ic__mutex_8h_1a77b42aa46f92b9bcc70b9af7cabd5312" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">enum</highlight><highlight class="normal"><sp/>{</highlight></codeline>
+<codeline lineno="11" refid="ic__mutex_8h_1a77b42aa46f92b9bcc70b9af7cabd5312a2c9fef081cdbf7119b930e25c758350d" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="ic__mutex_8h_1a77b42aa46f92b9bcc70b9af7cabd5312a2c9fef081cdbf7119b930e25c758350d" kindref="member">IC_MUTEX_TYPE_CRYPTO</ref>,</highlight></codeline>
+<codeline lineno="12" refid="ic__mutex_8h_1a77b42aa46f92b9bcc70b9af7cabd5312afecd7bddfb09bd9429c13547636478ee" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="ic__mutex_8h_1a77b42aa46f92b9bcc70b9af7cabd5312afecd7bddfb09bd9429c13547636478ee" kindref="member">IC_MUTEX_TYPE_GPADC</ref>,</highlight></codeline>
+<codeline lineno="13" refid="ic__mutex_8h_1a77b42aa46f92b9bcc70b9af7cabd5312a4add6efaf0fc0c71bb4b0efe153a27a7" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="ic__mutex_8h_1a77b42aa46f92b9bcc70b9af7cabd5312a4add6efaf0fc0c71bb4b0efe153a27a7" kindref="member">IC_MUTEX_TYPE_I2C</ref>,</highlight></codeline>
+<codeline lineno="14" refid="ic__mutex_8h_1a77b42aa46f92b9bcc70b9af7cabd5312a1533408771d96f406bd73bb752539e6d" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="ic__mutex_8h_1a77b42aa46f92b9bcc70b9af7cabd5312a1533408771d96f406bd73bb752539e6d" kindref="member">IC_MUTEX_TYPE_IPC</ref>,</highlight></codeline>
+<codeline lineno="15" refid="ic__mutex_8h_1a77b42aa46f92b9bcc70b9af7cabd5312ac55a4c16973197bcfbab32e8af5bbfc9" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="ic__mutex_8h_1a77b42aa46f92b9bcc70b9af7cabd5312ac55a4c16973197bcfbab32e8af5bbfc9" kindref="member">IC_MUTEX_TYPE_LUNA</ref>,</highlight></codeline>
+<codeline lineno="16" refid="ic__mutex_8h_1a77b42aa46f92b9bcc70b9af7cabd5312a79bce9e8d683bd75939cb37fd3a544f0" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="ic__mutex_8h_1a77b42aa46f92b9bcc70b9af7cabd5312a79bce9e8d683bd75939cb37fd3a544f0" kindref="member">IC_MUTEX_TYPE_5</ref>,</highlight></codeline>
+<codeline lineno="17" refid="ic__mutex_8h_1a77b42aa46f92b9bcc70b9af7cabd5312a51d85898dc64470eb55fcdeda872cd15" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="ic__mutex_8h_1a77b42aa46f92b9bcc70b9af7cabd5312a51d85898dc64470eb55fcdeda872cd15" kindref="member">IC_MUTEX_TYPE_6</ref>,</highlight></codeline>
+<codeline lineno="18" refid="ic__mutex_8h_1a77b42aa46f92b9bcc70b9af7cabd5312ae014eff59cc38e08403654cb6e19797d" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="ic__mutex_8h_1a77b42aa46f92b9bcc70b9af7cabd5312ae014eff59cc38e08403654cb6e19797d" kindref="member">IC_MUTEX_TYPE_7</ref>,</highlight></codeline>
+<codeline lineno="19" refid="ic__mutex_8h_1a77b42aa46f92b9bcc70b9af7cabd5312ace7ae735027ccd966bb5dfb7f4ad8cfc" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="ic__mutex_8h_1a77b42aa46f92b9bcc70b9af7cabd5312ace7ae735027ccd966bb5dfb7f4ad8cfc" kindref="member">IC_MUTEX_TYPE_MAX</ref><sp/>=<sp/>8,</highlight></codeline>
+<codeline lineno="20"><highlight class="normal">}<sp/><ref refid="ic__mutex_8h_1a77b42aa46f92b9bcc70b9af7cabd5312" kindref="member">ic_mutex_type</ref>;</highlight></codeline>
+<codeline lineno="21"><highlight class="normal"></highlight></codeline>
+<codeline lineno="22"><highlight class="normal"></highlight><highlight class="preprocessor">#if<sp/>IC_MUTEX_TYPE_MAX<sp/>&gt;<sp/>IC_MUTEX_CHANNEL_MAX</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="23"><highlight class="normal"></highlight><highlight class="preprocessor">#error<sp/>&quot;IC_MUTEX_TYPE_MAX<sp/>must<sp/>be<sp/>less<sp/>than<sp/>IC_MUTEX_CHANNEL_MAX.&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="24"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="25"><highlight class="normal"></highlight></codeline>
+<codeline lineno="26" refid="ic__mutex_8h_1aab6298c45c3d813f45aaad57dfba3ab8" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">enum</highlight><highlight class="normal"><sp/>{</highlight></codeline>
+<codeline lineno="28" refid="ic__mutex_8h_1aab6298c45c3d813f45aaad57dfba3ab8aa3f27dfb23f57110ad6d35c23d9c7f0f" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="ic__mutex_8h_1aab6298c45c3d813f45aaad57dfba3ab8aa3f27dfb23f57110ad6d35c23d9c7f0f" kindref="member">IC_MUTEX_OK</ref><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>=<sp/><sp/>0,</highlight></codeline>
+<codeline lineno="30" refid="ic__mutex_8h_1aab6298c45c3d813f45aaad57dfba3ab8a60a4391ce5440b015b7451eddaddc0ab" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="ic__mutex_8h_1aab6298c45c3d813f45aaad57dfba3ab8a60a4391ce5440b015b7451eddaddc0ab" kindref="member">IC_MUTEX_ERR_INVALID_ARG</ref><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>=<sp/>-1,</highlight></codeline>
+<codeline lineno="32" refid="ic__mutex_8h_1aab6298c45c3d813f45aaad57dfba3ab8af9bfbece5134557b568018e84f7023d7" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="ic__mutex_8h_1aab6298c45c3d813f45aaad57dfba3ab8af9bfbece5134557b568018e84f7023d7" kindref="member">IC_MUTEX_ERR_NOT_OWNER</ref><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>=<sp/>-2,</highlight></codeline>
+<codeline lineno="34" refid="ic__mutex_8h_1aab6298c45c3d813f45aaad57dfba3ab8a84d1f8f3ba9d3e29ed38b8bb035e8a0f" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="ic__mutex_8h_1aab6298c45c3d813f45aaad57dfba3ab8a84d1f8f3ba9d3e29ed38b8bb035e8a0f" kindref="member">IC_MUTEX_ERR_ACQUIRED</ref><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>=<sp/>-3,</highlight></codeline>
+<codeline lineno="36" refid="ic__mutex_8h_1aab6298c45c3d813f45aaad57dfba3ab8aa1b8520496eb8aa67a319b618874b0b8" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="ic__mutex_8h_1aab6298c45c3d813f45aaad57dfba3ab8aa1b8520496eb8aa67a319b618874b0b8" kindref="member">IC_MUTEX_ERR_MAX_WAITERS</ref><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>=<sp/>-4,</highlight></codeline>
+<codeline lineno="37"><highlight class="normal"></highlight></codeline>
+<codeline lineno="38" refid="ic__mutex_8h_1aab6298c45c3d813f45aaad57dfba3ab8a740446c88a1003edea496a2933cbd1a2" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="ic__mutex_8h_1aab6298c45c3d813f45aaad57dfba3ab8a740446c88a1003edea496a2933cbd1a2" kindref="member">IC_MUTEX_ERR_PREEMPTED</ref><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>=<sp/>-5,</highlight></codeline>
+<codeline lineno="39"><highlight class="normal"></highlight></codeline>
+<codeline lineno="40" refid="ic__mutex_8h_1aab6298c45c3d813f45aaad57dfba3ab8a5dd370567aff4fcbbd067f649124f9e2" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="ic__mutex_8h_1aab6298c45c3d813f45aaad57dfba3ab8a5dd370567aff4fcbbd067f649124f9e2" kindref="member">IC_MUTEX_ERR_REACQUIRE</ref><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>=<sp/>-6,</highlight></codeline>
+<codeline lineno="42"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="ic__mutex_8h_1aab6298c45c3d813f45aaad57dfba3ab8a151fba3721c4a4796173efd4c819d690" kindref="member">IC_MUTEX_ERR_INTERNAL</ref><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>=<sp/>-10</highlight></codeline>
+<codeline lineno="43" refid="ic__mutex_8h_1aab6298c45c3d813f45aaad57dfba3ab8a151fba3721c4a4796173efd4c819d690" refkind="member"><highlight class="normal">}<sp/><ref refid="ic__mutex_8h_1aab6298c45c3d813f45aaad57dfba3ab8" kindref="member">ic_mutex_status_t</ref>;</highlight></codeline>
+<codeline lineno="44"><highlight class="normal"></highlight></codeline>
+<codeline lineno="45"><highlight class="normal"></highlight></codeline>
+<codeline lineno="47" refid="ic__mutex_8h_1ac594756bf0e2e37cd78c20bbb132401d" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>IC_MUTEX_STRUCT_SIZE<sp/><sp/><sp/><sp/><sp/>(20)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="48"><highlight class="normal"></highlight></codeline>
+<codeline lineno="49"><highlight class="normal"></highlight><highlight class="preprocessor">#ifndef<sp/>__IC_MUTEX_INTERNAL_H__</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="50"><highlight class="normal"></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal">_ic_mutex<sp/>{</highlight></codeline>
+<codeline lineno="51"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal"><sp/>_[<ref refid="ic__mutex_8h_1ac594756bf0e2e37cd78c20bbb132401d" kindref="member">IC_MUTEX_STRUCT_SIZE</ref>];</highlight></codeline>
+<codeline lineno="52"><highlight class="normal">};</highlight></codeline>
+<codeline lineno="53"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="54"><highlight class="normal"></highlight></codeline>
+<codeline lineno="56" refid="ic__mutex_8h_1a3fddf4c65edcb47ebc953bb1b333a944" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal">_ic_mutex<sp/><ref refid="ic__mutex_8h_1a3fddf4c65edcb47ebc953bb1b333a944" kindref="member">IC_Mutex</ref>;</highlight></codeline>
+<codeline lineno="57"><highlight class="normal"></highlight></codeline>
+<codeline lineno="76" refid="ic__mutex_8h_1a7ffe1de233bae30657894bf19f4be1a8" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">enum</highlight><highlight class="normal"><sp/>{</highlight></codeline>
+<codeline lineno="78" refid="ic__mutex_8h_1a7ffe1de233bae30657894bf19f4be1a8a918381806fcbb2de568857f713723354" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="ic__mutex_8h_1a7ffe1de233bae30657894bf19f4be1a8a918381806fcbb2de568857f713723354" kindref="member">IC_MUTEX_SPIN_WAIT</ref><sp/><sp/>=<sp/>0,<sp/></highlight></codeline>
+<codeline lineno="80"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="ic__mutex_8h_1a7ffe1de233bae30657894bf19f4be1a8ad136538c0622318f00bf309064376d28" kindref="member">IC_MUTEX_SLEEP_WAIT</ref><sp/>=<sp/>1</highlight></codeline>
+<codeline lineno="81" refid="ic__mutex_8h_1a7ffe1de233bae30657894bf19f4be1a8ad136538c0622318f00bf309064376d28" refkind="member"><highlight class="normal">}<sp/><ref refid="ic__mutex_8h_1a7ffe1de233bae30657894bf19f4be1a8" kindref="member">ic_mutex_wait_kind</ref>;</highlight></codeline>
+<codeline lineno="82"><highlight class="normal"></highlight></codeline>
+<codeline lineno="93" refid="ic__mutex_8h_1a04fb443f7102e142de408148a872b822" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">extern</highlight><highlight class="normal"><sp/><ref refid="ic__mutex_8h_1aab6298c45c3d813f45aaad57dfba3ab8" kindref="member">ic_mutex_status_t</ref><sp/><ref refid="ic__mutex_8h_1a04fb443f7102e142de408148a872b822" kindref="member">IC_Mutex_init</ref>(<ref refid="ic__mutex_8h_1a3fddf4c65edcb47ebc953bb1b333a944" kindref="member">IC_Mutex</ref><sp/>*mutex,<sp/><ref refid="ic__mutex_8h_1a7ffe1de233bae30657894bf19f4be1a8" kindref="member">ic_mutex_wait_kind</ref><sp/>wait_kind,<sp/><ref refid="ic__mutex_8h_1a77b42aa46f92b9bcc70b9af7cabd5312" kindref="member">ic_mutex_type</ref><sp/>mutex_id);</highlight></codeline>
+<codeline lineno="94"><highlight class="normal"></highlight></codeline>
+<codeline lineno="108" refid="ic__mutex_8h_1af505533b3a1e1c3c9b798d9f9b99dcf8" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">extern</highlight><highlight class="normal"><sp/><ref refid="ic__mutex_8h_1aab6298c45c3d813f45aaad57dfba3ab8" kindref="member">ic_mutex_status_t</ref><sp/><ref refid="ic__mutex_8h_1af505533b3a1e1c3c9b798d9f9b99dcf8" kindref="member">IC_Mutex_acquire</ref>(<ref refid="ic__mutex_8h_1a3fddf4c65edcb47ebc953bb1b333a944" kindref="member">IC_Mutex</ref><sp/>*mutex);</highlight></codeline>
+<codeline lineno="109"><highlight class="normal"></highlight></codeline>
+<codeline lineno="123" refid="ic__mutex_8h_1a9593aeea071d07ded7c7babdda4bc3f6" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">extern</highlight><highlight class="normal"><sp/><ref refid="ic__mutex_8h_1aab6298c45c3d813f45aaad57dfba3ab8" kindref="member">ic_mutex_status_t</ref><sp/><ref refid="ic__mutex_8h_1a9593aeea071d07ded7c7babdda4bc3f6" kindref="member">IC_Mutex_release</ref>(<ref refid="ic__mutex_8h_1a3fddf4c65edcb47ebc953bb1b333a944" kindref="member">IC_Mutex</ref><sp/>*mutex);</highlight></codeline>
+<codeline lineno="124"><highlight class="normal"></highlight></codeline>
+<codeline lineno="135" refid="ic__mutex_8h_1a3f6c9f7e5c35dfb339323872fd1a5924" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">extern</highlight><highlight class="normal"><sp/><ref refid="ic__mutex_8h_1aab6298c45c3d813f45aaad57dfba3ab8" kindref="member">ic_mutex_status_t</ref><sp/><ref refid="ic__mutex_8h_1a3f6c9f7e5c35dfb339323872fd1a5924" kindref="member">IC_Mutex_try_acquire</ref>(<ref refid="ic__mutex_8h_1a3fddf4c65edcb47ebc953bb1b333a944" kindref="member">IC_Mutex</ref><sp/>*mutex);</highlight></codeline>
+<codeline lineno="136"><highlight class="normal"></highlight></codeline>
+<codeline lineno="137"><highlight class="normal"></highlight><highlight class="preprocessor">#endif<sp/></highlight><highlight class="comment">/*<sp/>__IC_MUTEX_H__<sp/>*/</highlight><highlight class="preprocessor"></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="138"><highlight class="normal"></highlight></codeline>
+    </programlisting>
+    <location file="arcs-base/hal/chip/arcs/include/ic_mutex.h"/>
+  </compounddef>
+</doxygen>

@@ -1,0 +1,80 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="group____CRM__USB" kind="group">
+    <compoundname>_CRM_USB</compoundname>
+    <title>USB_CLK_FUNC</title>
+    <sectiondef kind="func">
+      <memberdef kind="function" id="group____CRM__USB_1gaa416b1383a5104bf3d2b28f5a85d9fde" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>uint32_t</type>
+        <definition>static uint32_t HAL_CRM_UsbClkIsEnabled</definition>
+        <argsstring>()</argsstring>
+        <name>HAL_CRM_UsbClkIsEnabled</name>
+        <briefdescription>
+<para>Macro to enable the clock for USB. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>This macro enables the clock for the USB module. It typically modifies a specific bit in a hardware register to provide the clock to USB, allowing the module to operate. This macro should be called before initializing or using USB to ensure that the hardware is properly powered and ready for operation.</para>
+<para>Usage: __HAL_CRM_USB_CLK_ENABLE();</para>
+<para><simplesect kind="note"><para>This macro directly interacts with hardware registers, and its effects are immediate. Ensure that the system is in a state where enabling the USB clock is safe and appropriate.</para>
+</simplesect>
+<simplesect kind="warning"><para>Incorrect use of this macro, such as enabling the clock without proper configuration of the USB module, may lead to unexpected behavior or system instability. Always ensure that the peripheral is configured correctly before enabling its clock.</para>
+</simplesect>
+Macro to disable the clock for USB.</para>
+<para>This macro disables the clock for the USB module. Disabling the clock can be useful in power-saving modes or when the USB module is not in use. This macro typically modifies a specific bit in a hardware register to stop the clock supply to USB.</para>
+<para>Usage: __HAL_CRM_SPI0_CLK_DISABLE();</para>
+<para><simplesect kind="note"><para>Disabling the clock to a module while it is in use can lead to incomplete or corrupted data transfers and should be done with caution. Ensure that USB is not actively transmitting or receiving data before calling this macro.</para>
+</simplesect>
+<simplesect kind="warning"><para>Improper use of this macro, such as disabling the clock during an active USB operation, may result in system instability or data corruption. Always make sure that the peripheral is idle or powered off before disabling its clock.</para>
+</simplesect>
+Checks if the USB clock is enabled.</para>
+<para>This inline static function determines whether the clock for the USB module is currently enabled. It typically checks a specific bit in a control register and returns the status. This function can be used to verify the clock state of USB before performing operations that require the clock to be active.</para>
+<para><simplesect kind="return"><para>uint32_t Returns 1 if the USB clock is enabled, and 0 if it is disabled.</para>
+</simplesect>
+<simplesect kind="note"><para>Since this is an inline function, it is expanded at the point of each call, which can lead to increased code size if used frequently. However, inlining often results in faster execution, as the overhead of a function call is eliminated.</para>
+</simplesect>
+<simplesect kind="warning"><para>This function should be used with the understanding that the state of the clock could change immediately after the function call, especially in multi-threaded or interrupt-driven environments. Additional synchronization mechanisms may be needed in such cases. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/ClockManager.h" line="3234" column="24" bodyfile="arcs-base/hal/chip/arcs/include/ClockManager.h" bodystart="3234" bodyend="3236"/>
+      </memberdef>
+      <memberdef kind="function" id="group____CRM__USB_1gadda5df82ac0b544ebabdd51d7379eb5d" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>uint32_t</type>
+        <definition>uint32_t CRM_GetUsbFreq</definition>
+        <argsstring>()</argsstring>
+        <name>CRM_GetUsbFreq</name>
+        <briefdescription>
+<para>Retrieves the current operating frequency of USB. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>This function returns the frequency (in Hz) at which the USB is currently operating. The frequency is calculated based on the current configuration of the system&apos;s clock sources and the USB clock divider settings.</para>
+<para><simplesect kind="return"><para>uint32_t The operating frequency of USB in Hertz. If the frequency cannot be determined, or if USB is not properly configured, the function may return 0.</para>
+</simplesect>
+<simplesect kind="note"><para>The returned frequency value is dependent on the current state of the system&apos;s clock configuration and the USB divider settings. Changes in these parameters can affect the USB frequency.</para>
+</simplesect>
+<simplesect kind="warning"><para>Ensure that USB and its clock sources are properly configured before calling this function. Calling this function without proper initialization may lead to undefined behavior or incorrect frequency values.</para>
+</simplesect>
+Retrieves the current operating frequency of USB.</para>
+<para>This function returns the frequency (in Hz) at which Usb is currently operating. The frequency is determined by the current configuration of the system&apos;s clock sources and the Usb clock divider settings. This value is important for setting up Usb communication parameters.</para>
+<para><simplesect kind="return"><para>uint32_t The operating frequency of Usb in Hertz. If the frequency cannot be determined or if Usb is not properly configured, the function may return 0.</para>
+</simplesect>
+<simplesect kind="note"><para>The returned frequency value is dependent on the current state of the system&apos;s clock configuration. Changes to the clock setup may affect the Usb frequency.</para>
+</simplesect>
+<simplesect kind="warning"><para>This function can call anywhere which get the Usb clock frequency. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/ClockManager.h" line="3255" column="10" bodyfile="arcs-base/hal/chip/arcs/driver/cmu/ClockManager.c" bodystart="1821" bodyend="1830" declfile="arcs-base/hal/chip/arcs/include/ClockManager.h" declline="3255" declcolumn="10"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>USB clock control function which can enable, disable or get status from corresponding device, set ip clock source, set ip clock divider, or get ip clock configuration, help you calculate the ip divider parameter when having ip reference clock and desire clock. </para>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+  </compounddef>
+</doxygen>

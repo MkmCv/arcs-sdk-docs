@@ -1,0 +1,1258 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="group__CO__ERROR" kind="group">
+    <compoundname>CO_ERROR</compoundname>
+    <title>Error Codes</title>
+    <innerclass refid="structlap" prot="public">lap</innerclass>
+    <innerclass refid="structbd__addr" prot="public">bd_addr</innerclass>
+    <innerclass refid="structhci__wr__scan__en__cmd" prot="public">hci_wr_scan_en_cmd</innerclass>
+    <innerclass refid="structld__inquiry__params" prot="public">ld_inquiry_params</innerclass>
+    <innerclass refid="structld__inquiry__scan__params" prot="public">ld_inquiry_scan_params</innerclass>
+    <innerclass refid="structhci__create__con__cmd" prot="public">hci_create_con_cmd</innerclass>
+    <innerclass refid="structhci__disconnect__cmd" prot="public">hci_disconnect_cmd</innerclass>
+    <innerclass refid="structhci__nonsig__tx__enable__cmd" prot="public">hci_nonsig_tx_enable_cmd</innerclass>
+    <innerclass refid="structhci__nonsig__rx__enable__cmd" prot="public">hci_nonsig_rx_enable_cmd</innerclass>
+    <sectiondef kind="enum">
+      <memberdef kind="enum" id="group__CO__ERROR_1gaa41df59d7f98faca1f5273d2383e54af" prot="public" static="no" strong="no">
+        <type></type>
+        <name>hci_opcode</name>
+        <enumvalue id="group__CO__ERROR_1ggaa41df59d7f98faca1f5273d2383e54afa48f3ba2c9abfc5847f70c0634558bdf8" prot="public">
+          <name>HCI_CREATE_CON_CMD_OPCODE</name>
+          <initializer>= 0x0405</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__CO__ERROR_1ggaa41df59d7f98faca1f5273d2383e54afabd97f60b174a9895f42112b9a79ed293" prot="public">
+          <name>HCI_DISCONNECT_CMD_OPCODE</name>
+          <initializer>= 0x0406</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__CO__ERROR_1ggaa41df59d7f98faca1f5273d2383e54afa6bc6e8b2fab85fd2520a143cd91fbf3f" prot="public">
+          <name>HCI_WR_SCAN_EN_CMD_OPCODE</name>
+          <initializer>= 0x0C1A</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__CO__ERROR_1ggaa41df59d7f98faca1f5273d2383e54afa49489bb50faebfdf1d63d57084ca7706" prot="public">
+          <name>HCI_EN_DUT_MODE_CMD_OPCODE</name>
+          <initializer>= 0x1803</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <briefdescription>
+<para>HCI enumeration of possible Command OP Codes. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/bt/bt_api.h" line="18" column="1" bodyfile="arcs-base/hal/chip/arcs/include/bt/bt_api.h" bodystart="19" bodyend="27"/>
+      </memberdef>
+      <memberdef kind="enum" id="group__CO__ERROR_1ga5349fabe20ab907c6ac215cd7141a397" prot="public" static="no" strong="no">
+        <type></type>
+        <name>co_error</name>
+        <enumvalue id="group__CO__ERROR_1gga5349fabe20ab907c6ac215cd7141a397a8809bff5b33f0560c6b02759f461d5b0" prot="public">
+          <name>CO_ERROR_NO_ERROR</name>
+          <initializer>= 0x00</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__CO__ERROR_1gga5349fabe20ab907c6ac215cd7141a397aaf6394cc6f61b4fd99b135ba25d2e9a3" prot="public">
+          <name>CO_ERROR_UNKNOWN_HCI_COMMAND</name>
+          <initializer>= 0x01</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__CO__ERROR_1gga5349fabe20ab907c6ac215cd7141a397a429ab798bc650915045bab37a0ef2ab4" prot="public">
+          <name>CO_ERROR_UNKNOWN_CONNECTION_ID</name>
+          <initializer>= 0x02</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__CO__ERROR_1gga5349fabe20ab907c6ac215cd7141a397a75d115ccfb22317e0210f8d50fc76c62" prot="public">
+          <name>CO_ERROR_HARDWARE_FAILURE</name>
+          <initializer>= 0x03</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__CO__ERROR_1gga5349fabe20ab907c6ac215cd7141a397a1e09fc09cd08e3519c31a24dc802ab9c" prot="public">
+          <name>CO_ERROR_PAGE_TIMEOUT</name>
+          <initializer>= 0x04</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__CO__ERROR_1gga5349fabe20ab907c6ac215cd7141a397af0bf1f0f9cbfe83364afa7699dacdf7f" prot="public">
+          <name>CO_ERROR_AUTH_FAILURE</name>
+          <initializer>= 0x05</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__CO__ERROR_1gga5349fabe20ab907c6ac215cd7141a397a18d7bbb848b1e8a2072ef9909b228fe8" prot="public">
+          <name>CO_ERROR_PIN_MISSING</name>
+          <initializer>= 0x06</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__CO__ERROR_1gga5349fabe20ab907c6ac215cd7141a397ad0dcdaf17428bc6ecd55b3eeea5fc41f" prot="public">
+          <name>CO_ERROR_MEMORY_CAPA_EXCEED</name>
+          <initializer>= 0x07</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__CO__ERROR_1gga5349fabe20ab907c6ac215cd7141a397a69407403cd77a9c397b96d9bcea999c3" prot="public">
+          <name>CO_ERROR_CON_TIMEOUT</name>
+          <initializer>= 0x08</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__CO__ERROR_1gga5349fabe20ab907c6ac215cd7141a397aaf53f69ec2fe94887ad15f5657f9905e" prot="public">
+          <name>CO_ERROR_CON_LIMIT_EXCEED</name>
+          <initializer>= 0x09</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__CO__ERROR_1gga5349fabe20ab907c6ac215cd7141a397ae30094e63d25e2efbac83a23db3a27d3" prot="public">
+          <name>CO_ERROR_SYNC_CON_LIMIT_DEV_EXCEED</name>
+          <initializer>= 0x0A</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__CO__ERROR_1gga5349fabe20ab907c6ac215cd7141a397ab1f414965117b8d2ba48242b6e33e5ed" prot="public">
+          <name>CO_ERROR_CON_ALREADY_EXISTS</name>
+          <initializer>= 0x0B</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__CO__ERROR_1gga5349fabe20ab907c6ac215cd7141a397a1e87443c91eb5f10a9b14f435829304c" prot="public">
+          <name>CO_ERROR_COMMAND_DISALLOWED</name>
+          <initializer>= 0x0C</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__CO__ERROR_1gga5349fabe20ab907c6ac215cd7141a397ac9e030a27fccde30746dc85d38f73e4d" prot="public">
+          <name>CO_ERROR_CONN_REJ_LIMITED_RESOURCES</name>
+          <initializer>= 0x0D</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__CO__ERROR_1gga5349fabe20ab907c6ac215cd7141a397a41bdf8442849d548d5a6e143a2ed765e" prot="public">
+          <name>CO_ERROR_CONN_REJ_SECURITY_REASONS</name>
+          <initializer>= 0x0E</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__CO__ERROR_1gga5349fabe20ab907c6ac215cd7141a397ac15d36601d405288c8c18a58ba9cf130" prot="public">
+          <name>CO_ERROR_CONN_REJ_UNACCEPTABLE_BDADDR</name>
+          <initializer>= 0x0F</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__CO__ERROR_1gga5349fabe20ab907c6ac215cd7141a397af9224b8aef2c8f77a68431f948e7aa17" prot="public">
+          <name>CO_ERROR_CONN_ACCEPT_TIMEOUT_EXCEED</name>
+          <initializer>= 0x10</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__CO__ERROR_1gga5349fabe20ab907c6ac215cd7141a397ad5e58ec05181a16c775196a4b3dabcd7" prot="public">
+          <name>CO_ERROR_UNSUPPORTED</name>
+          <initializer>= 0x11</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__CO__ERROR_1gga5349fabe20ab907c6ac215cd7141a397a755699bc4adc665bff18b252e6e35009" prot="public">
+          <name>CO_ERROR_INVALID_HCI_PARAM</name>
+          <initializer>= 0x12</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__CO__ERROR_1gga5349fabe20ab907c6ac215cd7141a397a518ae7da2586e853f4a207b12da83e67" prot="public">
+          <name>CO_ERROR_REMOTE_USER_TERM_CON</name>
+          <initializer>= 0x13</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__CO__ERROR_1gga5349fabe20ab907c6ac215cd7141a397af8d8669522e371ab91dc7bdfa8ed4089" prot="public">
+          <name>CO_ERROR_REMOTE_DEV_TERM_LOW_RESOURCES</name>
+          <initializer>= 0x14</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__CO__ERROR_1gga5349fabe20ab907c6ac215cd7141a397a2159c10ad6d5dc75a0a72139199080f0" prot="public">
+          <name>CO_ERROR_REMOTE_DEV_POWER_OFF</name>
+          <initializer>= 0x15</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__CO__ERROR_1gga5349fabe20ab907c6ac215cd7141a397aba9b5ab08e82316eb67c9d22743f5554" prot="public">
+          <name>CO_ERROR_CON_TERM_BY_LOCAL_HOST</name>
+          <initializer>= 0x16</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__CO__ERROR_1gga5349fabe20ab907c6ac215cd7141a397af4c34da959aa6023f7ce90d2ddf49176" prot="public">
+          <name>CO_ERROR_REPEATED_ATTEMPTS</name>
+          <initializer>= 0x17</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__CO__ERROR_1gga5349fabe20ab907c6ac215cd7141a397a14c4ad4b0e28266747a62eb40a27c468" prot="public">
+          <name>CO_ERROR_PAIRING_NOT_ALLOWED</name>
+          <initializer>= 0x18</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__CO__ERROR_1gga5349fabe20ab907c6ac215cd7141a397a583244ae88565a7080cf6dbf67e322a4" prot="public">
+          <name>CO_ERROR_UNKNOWN_LMP_PDU</name>
+          <initializer>= 0x19</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__CO__ERROR_1gga5349fabe20ab907c6ac215cd7141a397a31e67b4b44be36a49f5513abe19830c9" prot="public">
+          <name>CO_ERROR_UNSUPPORTED_REMOTE_FEATURE</name>
+          <initializer>= 0x1A</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__CO__ERROR_1gga5349fabe20ab907c6ac215cd7141a397a3b8a9a50949aed51126b869a83116026" prot="public">
+          <name>CO_ERROR_SCO_OFFSET_REJECTED</name>
+          <initializer>= 0x1B</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__CO__ERROR_1gga5349fabe20ab907c6ac215cd7141a397a2a6d0e9467b257e55dd3f8ff09e6eeb5" prot="public">
+          <name>CO_ERROR_SCO_INTERVAL_REJECTED</name>
+          <initializer>= 0x1C</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__CO__ERROR_1gga5349fabe20ab907c6ac215cd7141a397a6f51c1fcc3ad9943f49453a6e4f0961d" prot="public">
+          <name>CO_ERROR_SCO_AIR_MODE_REJECTED</name>
+          <initializer>= 0x1D</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__CO__ERROR_1gga5349fabe20ab907c6ac215cd7141a397adcb340ad0d5a699795f0039154717b36" prot="public">
+          <name>CO_ERROR_INVALID_LMP_PARAM</name>
+          <initializer>= 0x1E</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__CO__ERROR_1gga5349fabe20ab907c6ac215cd7141a397a0a7a5290bb2ee743a1bc7aac12c7ba9b" prot="public">
+          <name>CO_ERROR_UNSPECIFIED_ERROR</name>
+          <initializer>= 0x1F</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__CO__ERROR_1gga5349fabe20ab907c6ac215cd7141a397a8a8b079e44d5780e6c45176b6e267711" prot="public">
+          <name>CO_ERROR_UNSUPPORTED_LMP_PARAM_VALUE</name>
+          <initializer>= 0x20</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__CO__ERROR_1gga5349fabe20ab907c6ac215cd7141a397a8acc8552cf179eff21868220624ca56a" prot="public">
+          <name>CO_ERROR_ROLE_CHANGE_NOT_ALLOWED</name>
+          <initializer>= 0x21</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__CO__ERROR_1gga5349fabe20ab907c6ac215cd7141a397ad3532237bac6f8280bedea96091ff445" prot="public">
+          <name>CO_ERROR_LMP_RSP_TIMEOUT</name>
+          <initializer>= 0x22</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__CO__ERROR_1gga5349fabe20ab907c6ac215cd7141a397a5767e447f5b4bf110c1343b33e2f5bab" prot="public">
+          <name>CO_ERROR_LMP_COLLISION</name>
+          <initializer>= 0x23</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__CO__ERROR_1gga5349fabe20ab907c6ac215cd7141a397a728e3f250afd3306b5325c6c5c695bd6" prot="public">
+          <name>CO_ERROR_LMP_PDU_NOT_ALLOWED</name>
+          <initializer>= 0x24</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__CO__ERROR_1gga5349fabe20ab907c6ac215cd7141a397aa69d3991533ce54c39b784de30be1093" prot="public">
+          <name>CO_ERROR_ENC_MODE_NOT_ACCEPT</name>
+          <initializer>= 0x25</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__CO__ERROR_1gga5349fabe20ab907c6ac215cd7141a397a3ece8d2a6240fe9057f7de4b2db663be" prot="public">
+          <name>CO_ERROR_LINK_KEY_CANT_CHANGE</name>
+          <initializer>= 0x26</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__CO__ERROR_1gga5349fabe20ab907c6ac215cd7141a397aa4c1eef9755d7c5abd7d05c58d5afe6c" prot="public">
+          <name>CO_ERROR_QOS_NOT_SUPPORTED</name>
+          <initializer>= 0x27</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__CO__ERROR_1gga5349fabe20ab907c6ac215cd7141a397a7d1bbbe2186be3c51821e07d33100fee" prot="public">
+          <name>CO_ERROR_INSTANT_PASSED</name>
+          <initializer>= 0x28</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__CO__ERROR_1gga5349fabe20ab907c6ac215cd7141a397a4bdd0a3b844c19fe7d6df33d8d4dfe7a" prot="public">
+          <name>CO_ERROR_PAIRING_WITH_UNIT_KEY_NOT_SUP</name>
+          <initializer>= 0x29</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__CO__ERROR_1gga5349fabe20ab907c6ac215cd7141a397a1bd9b8cf376038c9d2171e68f3888b4c" prot="public">
+          <name>CO_ERROR_DIFF_TRANSACTION_COLLISION</name>
+          <initializer>= 0x2A</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__CO__ERROR_1gga5349fabe20ab907c6ac215cd7141a397a1b4247c91aab00c3b740f34db18cda91" prot="public">
+          <name>CO_ERROR_QOS_UNACCEPTABLE_PARAM</name>
+          <initializer>= 0x2C</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__CO__ERROR_1gga5349fabe20ab907c6ac215cd7141a397af334127815bb883c3326242c614bdfbb" prot="public">
+          <name>CO_ERROR_QOS_REJECTED</name>
+          <initializer>= 0x2D</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__CO__ERROR_1gga5349fabe20ab907c6ac215cd7141a397a3b3c7fd43301999522291e110421a160" prot="public">
+          <name>CO_ERROR_CHANNEL_CLASS_NOT_SUP</name>
+          <initializer>= 0x2E</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__CO__ERROR_1gga5349fabe20ab907c6ac215cd7141a397a06adf86841855331ffc64d4a6c8ef746" prot="public">
+          <name>CO_ERROR_INSUFFICIENT_SECURITY</name>
+          <initializer>= 0x2F</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__CO__ERROR_1gga5349fabe20ab907c6ac215cd7141a397a3d2db890d20697831679f20273a1afd0" prot="public">
+          <name>CO_ERROR_PARAM_OUT_OF_MAND_RANGE</name>
+          <initializer>= 0x30</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__CO__ERROR_1gga5349fabe20ab907c6ac215cd7141a397af6a34dff22465479b511342feac2c394" prot="public">
+          <name>CO_ERROR_ROLE_SWITCH_PEND</name>
+          <initializer>= 0x32</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__CO__ERROR_1gga5349fabe20ab907c6ac215cd7141a397abe7008342d575197ea5e967b9c9a7932" prot="public">
+          <name>CO_ERROR_RESERVED_SLOT_VIOLATION</name>
+          <initializer>= 0x34</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__CO__ERROR_1gga5349fabe20ab907c6ac215cd7141a397a0d5d98a0913dd3a9183d6314abc3f17c" prot="public">
+          <name>CO_ERROR_ROLE_SWITCH_FAIL</name>
+          <initializer>= 0x35</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__CO__ERROR_1gga5349fabe20ab907c6ac215cd7141a397ad792613b5d88e511f312f164bc5362a7" prot="public">
+          <name>CO_ERROR_EIR_TOO_LARGE</name>
+          <initializer>= 0x36</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__CO__ERROR_1gga5349fabe20ab907c6ac215cd7141a397ae70bb9d16b94fc87f3eb54974d652576" prot="public">
+          <name>CO_ERROR_SP_NOT_SUPPORTED_HOST</name>
+          <initializer>= 0x37</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__CO__ERROR_1gga5349fabe20ab907c6ac215cd7141a397a92f89d76e2951e1fa5246453c9d52833" prot="public">
+          <name>CO_ERROR_HOST_BUSY_PAIRING</name>
+          <initializer>= 0x38</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__CO__ERROR_1gga5349fabe20ab907c6ac215cd7141a397a86e179ac6b882e736453313030651337" prot="public">
+          <name>CO_ERROR_CONTROLLER_BUSY</name>
+          <initializer>= 0x3A</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__CO__ERROR_1gga5349fabe20ab907c6ac215cd7141a397a7182c8a5eca53d66b934bd988afeb248" prot="public">
+          <name>CO_ERROR_UNACCEPTABLE_CONN_PARAM</name>
+          <initializer>= 0x3B</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__CO__ERROR_1gga5349fabe20ab907c6ac215cd7141a397a779a90f35d66b00001c3f05294278976" prot="public">
+          <name>CO_ERROR_ADV_TO</name>
+          <initializer>= 0x3C</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__CO__ERROR_1gga5349fabe20ab907c6ac215cd7141a397aa9de00043572a1b5ff06fa3e98a5586e" prot="public">
+          <name>CO_ERROR_TERMINATED_MIC_FAILURE</name>
+          <initializer>= 0x3D</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__CO__ERROR_1gga5349fabe20ab907c6ac215cd7141a397a80421a675d9427f577b03adf171d5238" prot="public">
+          <name>CO_ERROR_CONN_FAILED_TO_BE_EST</name>
+          <initializer>= 0x3E</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__CO__ERROR_1gga5349fabe20ab907c6ac215cd7141a397afd5ea77dd5a3f17edc4fcbf8893bb533" prot="public">
+          <name>CO_ERROR_CCA_REJ_USE_CLOCK_DRAG</name>
+          <initializer>= 0x40</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__CO__ERROR_1gga5349fabe20ab907c6ac215cd7141a397af89f8c810b08dd469146c117e2eafd0c" prot="public">
+          <name>CO_ERROR_TYPE0_SUBMAP_NOT_DEFINED</name>
+          <initializer>= 0x41</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__CO__ERROR_1gga5349fabe20ab907c6ac215cd7141a397a8aeb423ba4104e926efc222ac0e2b0e9" prot="public">
+          <name>CO_ERROR_UNKNOWN_ADVERTISING_ID</name>
+          <initializer>= 0x42</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__CO__ERROR_1gga5349fabe20ab907c6ac215cd7141a397a96d895878a3681dc875185e007fef727" prot="public">
+          <name>CO_ERROR_LIMIT_REACHED</name>
+          <initializer>= 0x43</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__CO__ERROR_1gga5349fabe20ab907c6ac215cd7141a397a4777db1aec3d42a28a609c6c511b3d2f" prot="public">
+          <name>CO_ERROR_OPERATION_CANCELED_BY_HOST</name>
+          <initializer>= 0x44</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__CO__ERROR_1gga5349fabe20ab907c6ac215cd7141a397a621f1a3b0f1fe6026a7d2d6ff491af4b" prot="public">
+          <name>CO_ERROR_PKT_TOO_LONG</name>
+          <initializer>= 0x45</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__CO__ERROR_1gga5349fabe20ab907c6ac215cd7141a397a9696befd0119f6ff3d4d24dc8c39729e" prot="public">
+          <name>CO_ERROR_UNDEFINED</name>
+          <initializer>= 0xFF</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__CO__ERROR_1gga5349fabe20ab907c6ac215cd7141a397a4038cfa3175def741a106eca824d28e6" prot="public">
+          <name>CO_ERROR_HW_UART_OUT_OF_SYNC</name>
+          <initializer>= 0x00</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="group__CO__ERROR_1gga5349fabe20ab907c6ac215cd7141a397a6ae989a63e93f4c15b9afe0493fa4bf9" prot="public">
+          <name>CO_ERROR_HW_MEM_ALLOC_FAIL</name>
+          <initializer>= 0x01</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/bt/bt_api.h" line="34" column="1" bodyfile="arcs-base/hal/chip/arcs/include/bt/bt_api.h" bodystart="35" bodyend="115"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="var">
+      <memberdef kind="variable" id="group__CO__ERROR_1ga2b54a29311f420d323fa2e246b110ed5" prot="public" static="no" mutable="no">
+        <type>uint8_t</type>
+        <definition>uint8_t lap::A[3]</definition>
+        <argsstring>[3]</argsstring>
+        <name>A</name>
+        <qualifiedname>lap::A</qualifiedname>
+        <briefdescription>
+<para>LAP. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/bt/bt_api.h" line="125" column="13" bodyfile="arcs-base/hal/chip/arcs/include/bt/bt_api.h" bodystart="125" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="group__CO__ERROR_1ga47483c57b4bc71ced8f652233a3a4d43" prot="public" static="no" mutable="no">
+        <type>uint8_t</type>
+        <definition>uint8_t bd_addr::addr[6]</definition>
+        <argsstring>[6]</argsstring>
+        <name>addr</name>
+        <qualifiedname>bd_addr::addr</qualifiedname>
+        <briefdescription>
+<para>6-byte array address value </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/bt/bt_api.h" line="131" column="14" bodyfile="arcs-base/hal/chip/arcs/include/bt/bt_api.h" bodystart="131" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="group__CO__ERROR_1ga3fdddd4fe1ed8866eae1eb5668d9d702" prot="public" static="no" mutable="no">
+        <type>uint8_t</type>
+        <definition>uint8_t hci_wr_scan_en_cmd::scan_en</definition>
+        <argsstring></argsstring>
+        <name>scan_en</name>
+        <qualifiedname>hci_wr_scan_en_cmd::scan_en</qualifiedname>
+        <briefdescription>
+<para>Status of the scan enable. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/bt/bt_api.h" line="139" column="13" bodyfile="arcs-base/hal/chip/arcs/include/bt/bt_api.h" bodystart="139" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="group__CO__ERROR_1gac92dfe88ffe8a1993a3f3d33e0fc40fe" prot="public" static="no" mutable="no">
+        <type>struct <ref refid="structlap" kindref="compound">lap</ref></type>
+        <definition>struct lap ld_inquiry_params::lap</definition>
+        <argsstring></argsstring>
+        <name>lap</name>
+        <qualifiedname>ld_inquiry_params::lap</qualifiedname>
+        <briefdescription>
+<para>LAP to be used for the access code construction (GIAC or DIAC) </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/bt/bt_api.h" line="145" column="14" bodyfile="arcs-base/hal/chip/arcs/include/bt/bt_api.h" bodystart="145" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="group__CO__ERROR_1ga74b38c38378e6f4247f552e3b7807676" prot="public" static="no" mutable="no">
+        <type>uint16_t</type>
+        <definition>uint16_t ld_inquiry_params::per_min</definition>
+        <argsstring></argsstring>
+        <name>per_min</name>
+        <qualifiedname>ld_inquiry_params::per_min</qualifiedname>
+        <briefdescription>
+<para>Minimum duration between consecutive inquiries in number of 1.28 seconds (0 for non-periodic inquiry) </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/bt/bt_api.h" line="147" column="14" bodyfile="arcs-base/hal/chip/arcs/include/bt/bt_api.h" bodystart="147" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="group__CO__ERROR_1gac6a1e55b4c87345f3d1d7ea1df03b665" prot="public" static="no" mutable="no">
+        <type>uint16_t</type>
+        <definition>uint16_t ld_inquiry_params::per_max</definition>
+        <argsstring></argsstring>
+        <name>per_max</name>
+        <qualifiedname>ld_inquiry_params::per_max</qualifiedname>
+        <briefdescription>
+<para>Maximum duration between consecutive inquiries in number of 1.28 seconds (0 for non-periodic inquiry) </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/bt/bt_api.h" line="149" column="14" bodyfile="arcs-base/hal/chip/arcs/include/bt/bt_api.h" bodystart="149" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="group__CO__ERROR_1ga42507c1f338c978d7c143d45c54c2c81" prot="public" static="no" mutable="no">
+        <type>uint16_t</type>
+        <definition>uint16_t ld_inquiry_params::inq_len</definition>
+        <argsstring></argsstring>
+        <name>inq_len</name>
+        <qualifiedname>ld_inquiry_params::inq_len</qualifiedname>
+        <briefdescription>
+<para>Length of the inquiry in number of 1.28 seconds (2048 slots) </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/bt/bt_api.h" line="151" column="14" bodyfile="arcs-base/hal/chip/arcs/include/bt/bt_api.h" bodystart="151" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="group__CO__ERROR_1ga78d23a8ae9978fc38a885fcb16df82c3" prot="public" static="no" mutable="no">
+        <type>uint8_t</type>
+        <definition>uint8_t ld_inquiry_params::nb_rsp_max</definition>
+        <argsstring></argsstring>
+        <name>nb_rsp_max</name>
+        <qualifiedname>ld_inquiry_params::nb_rsp_max</qualifiedname>
+        <briefdescription>
+<para>Max number of responses before halting the inquiry. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/bt/bt_api.h" line="153" column="13" bodyfile="arcs-base/hal/chip/arcs/include/bt/bt_api.h" bodystart="153" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="group__CO__ERROR_1ga9f39952f9d4b3923856028be2b195f26" prot="public" static="no" mutable="no">
+        <type>int8_t</type>
+        <definition>int8_t ld_inquiry_params::tx_pwr_lvl</definition>
+        <argsstring></argsstring>
+        <name>tx_pwr_lvl</name>
+        <qualifiedname>ld_inquiry_params::tx_pwr_lvl</qualifiedname>
+        <briefdescription>
+<para>Inquiry TX power level (in dBm) </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/bt/bt_api.h" line="155" column="12" bodyfile="arcs-base/hal/chip/arcs/include/bt/bt_api.h" bodystart="155" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="group__CO__ERROR_1ga30ba962cc95c8084f9b39180ad677dc1" prot="public" static="no" mutable="no">
+        <type>bool</type>
+        <definition>bool ld_inquiry_params::eir_en</definition>
+        <argsstring></argsstring>
+        <name>eir_en</name>
+        <qualifiedname>ld_inquiry_params::eir_en</qualifiedname>
+        <briefdescription>
+<para>Enable/disable EIR response. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/bt/bt_api.h" line="157" column="10" bodyfile="arcs-base/hal/chip/arcs/include/bt/bt_api.h" bodystart="157" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="group__CO__ERROR_1gab0100c11a01d57cf6af859e034926bdf" prot="public" static="no" mutable="no">
+        <type>uint16_t</type>
+        <definition>uint16_t ld_inquiry_params::n_inq</definition>
+        <argsstring></argsstring>
+        <name>n_inq</name>
+        <qualifiedname>ld_inquiry_params::n_inq</qualifiedname>
+        <briefdescription>
+<para>Ninquiry. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/bt/bt_api.h" line="159" column="14" bodyfile="arcs-base/hal/chip/arcs/include/bt/bt_api.h" bodystart="159" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="group__CO__ERROR_1ga60f0a7ae26c6f44faf372cfd483c044e" prot="public" static="no" mutable="no">
+        <type>struct <ref refid="structlap" kindref="compound">lap</ref></type>
+        <definition>struct lap ld_inquiry_scan_params::lap</definition>
+        <argsstring></argsstring>
+        <name>lap</name>
+        <qualifiedname>ld_inquiry_scan_params::lap</qualifiedname>
+        <briefdescription>
+<para>LAP to be used for the access code construction (GIAC or DIAC) </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/bt/bt_api.h" line="166" column="14" bodyfile="arcs-base/hal/chip/arcs/include/bt/bt_api.h" bodystart="166" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="group__CO__ERROR_1ga9cc781a92600e58ef51c218a0d2021cd" prot="public" static="no" mutable="no">
+        <type>uint16_t</type>
+        <definition>uint16_t ld_inquiry_scan_params::iscan_intv</definition>
+        <argsstring></argsstring>
+        <name>iscan_intv</name>
+        <qualifiedname>ld_inquiry_scan_params::iscan_intv</qualifiedname>
+        <briefdescription>
+<para>Amount of time between consecutive inquiry scans in slots (625 us) </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/bt/bt_api.h" line="168" column="14" bodyfile="arcs-base/hal/chip/arcs/include/bt/bt_api.h" bodystart="168" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="group__CO__ERROR_1ga2fb43f541b3bd22776b7a67d3bb8f3d0" prot="public" static="no" mutable="no">
+        <type>uint16_t</type>
+        <definition>uint16_t ld_inquiry_scan_params::iscan_win</definition>
+        <argsstring></argsstring>
+        <name>iscan_win</name>
+        <qualifiedname>ld_inquiry_scan_params::iscan_win</qualifiedname>
+        <briefdescription>
+<para>Amount of time for the duration of the inquiry scan in slots (625 us) </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/bt/bt_api.h" line="170" column="14" bodyfile="arcs-base/hal/chip/arcs/include/bt/bt_api.h" bodystart="170" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="group__CO__ERROR_1gaba1ee712d937e947df54edff0a985774" prot="public" static="no" mutable="no">
+        <type>uint8_t</type>
+        <definition>uint8_t ld_inquiry_scan_params::iscan_type</definition>
+        <argsstring></argsstring>
+        <name>iscan_type</name>
+        <qualifiedname>ld_inquiry_scan_params::iscan_type</qualifiedname>
+        <briefdescription>
+<para>Inquiry Scan type. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/bt/bt_api.h" line="172" column="13" bodyfile="arcs-base/hal/chip/arcs/include/bt/bt_api.h" bodystart="172" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="group__CO__ERROR_1ga12aeaa59389b1ceb073881e4eea2c4e5" prot="public" static="no" mutable="no">
+        <type>uint8_t</type>
+        <definition>uint8_t ld_inquiry_scan_params::page_scan_rep_mode</definition>
+        <argsstring></argsstring>
+        <name>page_scan_rep_mode</name>
+        <qualifiedname>ld_inquiry_scan_params::page_scan_rep_mode</qualifiedname>
+        <briefdescription>
+<para>Page scan repetition mode. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/bt/bt_api.h" line="174" column="13" bodyfile="arcs-base/hal/chip/arcs/include/bt/bt_api.h" bodystart="174" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="group__CO__ERROR_1ga8792c811858e10a4989c98a34361b588" prot="public" static="no" mutable="no">
+        <type>struct <ref refid="structbd__addr" kindref="compound">bd_addr</ref></type>
+        <definition>struct bd_addr hci_create_con_cmd::bd_addr</definition>
+        <argsstring></argsstring>
+        <name>bd_addr</name>
+        <qualifiedname>hci_create_con_cmd::bd_addr</qualifiedname>
+        <briefdescription>
+<para>BdAddr. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/bt/bt_api.h" line="180" column="18" bodyfile="arcs-base/hal/chip/arcs/include/bt/bt_api.h" bodystart="180" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="group__CO__ERROR_1gada08babb2e73c9cdffa85d7bc918a74c" prot="public" static="no" mutable="no">
+        <type>uint16_t</type>
+        <definition>uint16_t hci_create_con_cmd::pkt_type</definition>
+        <argsstring></argsstring>
+        <name>pkt_type</name>
+        <qualifiedname>hci_create_con_cmd::pkt_type</qualifiedname>
+        <briefdescription>
+<para>Packet Type. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/bt/bt_api.h" line="182" column="21" bodyfile="arcs-base/hal/chip/arcs/include/bt/bt_api.h" bodystart="182" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="group__CO__ERROR_1gafc8d73fe845dd9066ffe67fa170f6ec9" prot="public" static="no" mutable="no">
+        <type>uint8_t</type>
+        <definition>uint8_t hci_create_con_cmd::page_scan_rep_mode</definition>
+        <argsstring></argsstring>
+        <name>page_scan_rep_mode</name>
+        <qualifiedname>hci_create_con_cmd::page_scan_rep_mode</qualifiedname>
+        <briefdescription>
+<para>Page Scan Repetition Mode. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/bt/bt_api.h" line="184" column="21" bodyfile="arcs-base/hal/chip/arcs/include/bt/bt_api.h" bodystart="184" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="group__CO__ERROR_1ga9ccae3ed8064f6977a01ccf631091b81" prot="public" static="no" mutable="no">
+        <type>uint8_t</type>
+        <definition>uint8_t hci_create_con_cmd::rsvd</definition>
+        <argsstring></argsstring>
+        <name>rsvd</name>
+        <qualifiedname>hci_create_con_cmd::rsvd</qualifiedname>
+        <briefdescription>
+<para>Reserved. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/bt/bt_api.h" line="186" column="21" bodyfile="arcs-base/hal/chip/arcs/include/bt/bt_api.h" bodystart="186" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="group__CO__ERROR_1gaa561246b446a6f410e57ff190870b5c2" prot="public" static="no" mutable="no">
+        <type>uint16_t</type>
+        <definition>uint16_t hci_create_con_cmd::clk_off</definition>
+        <argsstring></argsstring>
+        <name>clk_off</name>
+        <qualifiedname>hci_create_con_cmd::clk_off</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Clock Offset</para>
+<para>Bits 14-0 : Bits 16-2 of CLKNslave-CLK Bit 15 : Clock_Offset_Valid_Flag Invalid Clock Offset = 0 Valid Clock Offset = 1 </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/bt/bt_api.h" line="195" column="21" bodyfile="arcs-base/hal/chip/arcs/include/bt/bt_api.h" bodystart="195" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="group__CO__ERROR_1ga24bc273ab3e7fa85360e2baffa59a7ac" prot="public" static="no" mutable="no">
+        <type>uint8_t</type>
+        <definition>uint8_t hci_create_con_cmd::switch_en</definition>
+        <argsstring></argsstring>
+        <name>switch_en</name>
+        <qualifiedname>hci_create_con_cmd::switch_en</qualifiedname>
+        <briefdescription>
+<para>Allow Switch. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/bt/bt_api.h" line="197" column="21" bodyfile="arcs-base/hal/chip/arcs/include/bt/bt_api.h" bodystart="197" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="group__CO__ERROR_1gadd2335b73674600a9ef7d66b808578d4" prot="public" static="no" mutable="no">
+        <type>uint16_t</type>
+        <definition>uint16_t hci_disconnect_cmd::conhdl</definition>
+        <argsstring></argsstring>
+        <name>conhdl</name>
+        <qualifiedname>hci_disconnect_cmd::conhdl</qualifiedname>
+        <briefdescription>
+<para>connection handle </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/bt/bt_api.h" line="203" column="17" bodyfile="arcs-base/hal/chip/arcs/include/bt/bt_api.h" bodystart="203" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="group__CO__ERROR_1ga5086fd7d5199b2f4a01b96349189469b" prot="public" static="no" mutable="no">
+        <type>uint8_t</type>
+        <definition>uint8_t hci_disconnect_cmd::reason</definition>
+        <argsstring></argsstring>
+        <name>reason</name>
+        <qualifiedname>hci_disconnect_cmd::reason</qualifiedname>
+        <briefdescription>
+<para>reason </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="see"><para>enum <ref refid="group__CO__ERROR_1ga5349fabe20ab907c6ac215cd7141a397" kindref="member">co_error</ref> </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/bt/bt_api.h" line="205" column="17" bodyfile="arcs-base/hal/chip/arcs/include/bt/bt_api.h" bodystart="205" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="group__CO__ERROR_1gad57214eedb8bd47f4f71f55778dc3830" prot="public" static="no" mutable="no">
+        <type>uint8_t</type>
+        <definition>uint8_t hci_nonsig_tx_enable_cmd::pkt_type</definition>
+        <argsstring></argsstring>
+        <name>pkt_type</name>
+        <qualifiedname>hci_nonsig_tx_enable_cmd::pkt_type</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/bt/bt_api.h" line="210" column="13" bodyfile="arcs-base/hal/chip/arcs/include/bt/bt_api.h" bodystart="210" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="group__CO__ERROR_1ga46747df1776079442630a1c4f8ecdb0a" prot="public" static="no" mutable="no">
+        <type>uint16_t</type>
+        <definition>uint16_t hci_nonsig_tx_enable_cmd::pkt_len</definition>
+        <argsstring></argsstring>
+        <name>pkt_len</name>
+        <qualifiedname>hci_nonsig_tx_enable_cmd::pkt_len</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/bt/bt_api.h" line="211" column="14" bodyfile="arcs-base/hal/chip/arcs/include/bt/bt_api.h" bodystart="211" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="group__CO__ERROR_1ga86a37bda9d50580aa2e0a6298414fb68" prot="public" static="no" mutable="no">
+        <type>uint8_t</type>
+        <definition>uint8_t hci_nonsig_tx_enable_cmd::packet_period</definition>
+        <argsstring></argsstring>
+        <name>packet_period</name>
+        <qualifiedname>hci_nonsig_tx_enable_cmd::packet_period</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/bt/bt_api.h" line="212" column="13" bodyfile="arcs-base/hal/chip/arcs/include/bt/bt_api.h" bodystart="212" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="group__CO__ERROR_1ga6ad9bfda08148760181b88910e2434b5" prot="public" static="no" mutable="no">
+        <type>uint8_t</type>
+        <definition>uint8_t hci_nonsig_tx_enable_cmd::pattern</definition>
+        <argsstring></argsstring>
+        <name>pattern</name>
+        <qualifiedname>hci_nonsig_tx_enable_cmd::pattern</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/bt/bt_api.h" line="213" column="13" bodyfile="arcs-base/hal/chip/arcs/include/bt/bt_api.h" bodystart="213" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="group__CO__ERROR_1ga4f6aa12ecfc467b6ae1d771010102581" prot="public" static="no" mutable="no">
+        <type>uint8_t</type>
+        <definition>uint8_t hci_nonsig_tx_enable_cmd::tx_ch</definition>
+        <argsstring></argsstring>
+        <name>tx_ch</name>
+        <qualifiedname>hci_nonsig_tx_enable_cmd::tx_ch</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/bt/bt_api.h" line="214" column="13" bodyfile="arcs-base/hal/chip/arcs/include/bt/bt_api.h" bodystart="214" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="group__CO__ERROR_1ga639c1ec04798d38d329bbfdb428b3d3e" prot="public" static="no" mutable="no">
+        <type>uint8_t</type>
+        <definition>uint8_t hci_nonsig_tx_enable_cmd::tx_power</definition>
+        <argsstring></argsstring>
+        <name>tx_power</name>
+        <qualifiedname>hci_nonsig_tx_enable_cmd::tx_power</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/bt/bt_api.h" line="215" column="13" bodyfile="arcs-base/hal/chip/arcs/include/bt/bt_api.h" bodystart="215" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="group__CO__ERROR_1gaadcb966876ea3629409bb332bce0b600" prot="public" static="no" mutable="no">
+        <type>uint8_t</type>
+        <definition>uint8_t hci_nonsig_tx_enable_cmd::tx_value</definition>
+        <argsstring></argsstring>
+        <name>tx_value</name>
+        <qualifiedname>hci_nonsig_tx_enable_cmd::tx_value</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/bt/bt_api.h" line="216" column="13" bodyfile="arcs-base/hal/chip/arcs/include/bt/bt_api.h" bodystart="216" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="group__CO__ERROR_1ga92679d4e601210daec34f13ca8c8c013" prot="public" static="no" mutable="no">
+        <type>struct <ref refid="structbd__addr" kindref="compound">bd_addr</ref></type>
+        <definition>struct bd_addr hci_nonsig_rx_enable_cmd::peer_addr</definition>
+        <argsstring></argsstring>
+        <name>peer_addr</name>
+        <qualifiedname>hci_nonsig_rx_enable_cmd::peer_addr</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/bt/bt_api.h" line="221" column="18" bodyfile="arcs-base/hal/chip/arcs/include/bt/bt_api.h" bodystart="221" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="group__CO__ERROR_1ga8ba695ebef8746a3ea979e374301c7f3" prot="public" static="no" mutable="no">
+        <type>uint8_t</type>
+        <definition>uint8_t hci_nonsig_rx_enable_cmd::pkt_type</definition>
+        <argsstring></argsstring>
+        <name>pkt_type</name>
+        <qualifiedname>hci_nonsig_rx_enable_cmd::pkt_type</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/bt/bt_api.h" line="222" column="13" bodyfile="arcs-base/hal/chip/arcs/include/bt/bt_api.h" bodystart="222" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="group__CO__ERROR_1ga0bc0c79a45ed32931ad0e16e7c81c54a" prot="public" static="no" mutable="no">
+        <type>uint8_t</type>
+        <definition>uint8_t hci_nonsig_rx_enable_cmd::rx_ch</definition>
+        <argsstring></argsstring>
+        <name>rx_ch</name>
+        <qualifiedname>hci_nonsig_rx_enable_cmd::rx_ch</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/bt/bt_api.h" line="223" column="13" bodyfile="arcs-base/hal/chip/arcs/include/bt/bt_api.h" bodystart="223" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="group__CO__ERROR_1gafc9cb600785c23d2b1b2f13b97a0e9f2" prot="public" static="no" mutable="no">
+        <type>uint8_t</type>
+        <definition>uint8_t hci_nonsig_rx_enable_cmd::infinite_rx_mode</definition>
+        <argsstring></argsstring>
+        <name>infinite_rx_mode</name>
+        <qualifiedname>hci_nonsig_rx_enable_cmd::infinite_rx_mode</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/bt/bt_api.h" line="224" column="13" bodyfile="arcs-base/hal/chip/arcs/include/bt/bt_api.h" bodystart="224" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="func">
+      <memberdef kind="function" id="group__CO__ERROR_1gaa45bcbb0998b60c9874e54b38eedd08e" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void lsip_reset</definition>
+        <argsstring>(void)</argsstring>
+        <name>lsip_reset</name>
+        <param>
+          <type>void</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/bt/bt_api.h" line="229" column="6" declfile="arcs-base/hal/chip/arcs/include/bt/bt_api.h" declline="229" declcolumn="6"/>
+      </memberdef>
+      <memberdef kind="function" id="group__CO__ERROR_1gab99353b4f2801815414f27e06aad9a44" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>uint8_t</type>
+        <definition>uint8_t ld_inq_start</definition>
+        <argsstring>(struct ld_inquiry_params *params)</argsstring>
+        <name>ld_inq_start</name>
+        <param>
+          <type>struct <ref refid="structld__inquiry__params" kindref="compound">ld_inquiry_params</ref> *</type>
+          <declname>params</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/bt/bt_api.h" line="232" column="9" declfile="arcs-base/hal/chip/arcs/include/bt/bt_api.h" declline="232" declcolumn="9"/>
+      </memberdef>
+      <memberdef kind="function" id="group__CO__ERROR_1ga61ea61419347f7fd11e6fcef461667a5" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void hci_cmd_received</definition>
+        <argsstring>(uint16_t opcode, uint8_t length, uint8_t *payload)</argsstring>
+        <name>hci_cmd_received</name>
+        <param>
+          <type>uint16_t</type>
+          <declname>opcode</declname>
+        </param>
+        <param>
+          <type>uint8_t</type>
+          <declname>length</declname>
+        </param>
+        <param>
+          <type>uint8_t *</type>
+          <declname>payload</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/bt/bt_api.h" line="235" column="6" declfile="arcs-base/hal/chip/arcs/include/bt/bt_api.h" declline="235" declcolumn="6"/>
+      </memberdef>
+      <memberdef kind="function" id="group__CO__ERROR_1gaf7b00e0dccfe32d46378cf5e91f4aca1" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>uint8_t</type>
+        <definition>uint8_t ld_iscan_stop</definition>
+        <argsstring>(void)</argsstring>
+        <name>ld_iscan_stop</name>
+        <param>
+          <type>void</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/bt/bt_api.h" line="238" column="9" declfile="arcs-base/hal/chip/arcs/include/bt/bt_api.h" declline="238" declcolumn="9"/>
+      </memberdef>
+      <memberdef kind="function" id="group__CO__ERROR_1ga495019b9c067be2c0c62a5e87a6caa56" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>uint8_t</type>
+        <definition>uint8_t ld_pscan_stop</definition>
+        <argsstring>(void)</argsstring>
+        <name>ld_pscan_stop</name>
+        <param>
+          <type>void</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/bt/bt_api.h" line="241" column="9" declfile="arcs-base/hal/chip/arcs/include/bt/bt_api.h" declline="241" declcolumn="9"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="define">
+      <memberdef kind="define" id="group__CO__ERROR_1ga195b78f2f16bebfc320650630ab1c558" prot="public" static="no">
+        <name>BD_ADDR_LAP_LEN</name>
+        <initializer>3</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/bt/bt_api.h" line="118" column="9" bodyfile="arcs-base/hal/chip/arcs/include/bt/bt_api.h" bodystart="118" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="group__CO__ERROR_1gadc5356a86213ced2eebbc50b6251f6fe" prot="public" static="no">
+        <name>BD_ADDR_LEN</name>
+        <initializer>6</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/bt/bt_api.h" line="119" column="9" bodyfile="arcs-base/hal/chip/arcs/include/bt/bt_api.h" bodystart="119" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>Defines error codes in messages. </para>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+  </compounddef>
+</doxygen>

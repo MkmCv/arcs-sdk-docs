@@ -1,0 +1,4 @@
+var structBLE__REG__BLE__ISOCNTCORR__BITS =
+[
+    [ "BLE_ISOCNTCORR", "structBLE__REG__BLE__ISOCNTCORR__BITS.html#a40bcbd062a184b6b1d455aa28622192c", null ]
+];

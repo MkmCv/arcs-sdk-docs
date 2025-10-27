@@ -1,0 +1,1176 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="Driver__DVP_8h" kind="file" language="C++">
+    <compoundname>Driver_DVP.h</compoundname>
+    <includes refid="Driver__Common_8h" local="yes">Driver_Common.h</includes>
+    <includedby refid="dvp_8h" local="yes">arcs-base/hal/chip/arcs/driver/dvp/dvp.h</includedby>
+    <includedby refid="camera__core_8c" local="yes">components/camera/camera_core.c</includedby>
+    <includedby refid="dvp__camera_8c" local="yes">components/camera/dvp_camera/dvp_camera.c</includedby>
+    <includedby refid="spi__vic__xfer_8c" local="yes">components/camera/spi_camera/spi_vic_xfer.c</includedby>
+    <incdepgraph>
+      <node id="2">
+        <label>Driver_Common.h</label>
+        <link refid="Driver__Common_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+      </node>
+      <node id="1">
+        <label>arcs-base/hal/chip/arcs/include/Driver_DVP.h</label>
+        <link refid="Driver__DVP_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+      <node id="5">
+        <label>stdbool.h</label>
+      </node>
+      <node id="3">
+        <label>stddef.h</label>
+      </node>
+      <node id="4">
+        <label>stdint.h</label>
+      </node>
+    </incdepgraph>
+    <invincdepgraph>
+      <node id="3">
+        <label>arcs-base/hal/chip/arcs/driver/dvp/dvp.c</label>
+        <link refid="dvp_8c"/>
+      </node>
+      <node id="2">
+        <label>arcs-base/hal/chip/arcs/driver/dvp/dvp.h</label>
+        <link refid="dvp_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="1">
+        <label>arcs-base/hal/chip/arcs/include/Driver_DVP.h</label>
+        <link refid="Driver__DVP_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+      </node>
+      <node id="4">
+        <label>components/camera/camera_core.c</label>
+        <link refid="camera__core_8c"/>
+      </node>
+      <node id="5">
+        <label>components/camera/dvp_camera/dvp_camera.c</label>
+        <link refid="dvp__camera_8c"/>
+      </node>
+      <node id="6">
+        <label>components/camera/spi_camera/spi_vic_xfer.c</label>
+        <link refid="spi__vic__xfer_8c"/>
+      </node>
+    </invincdepgraph>
+    <innerclass refid="structDVP__InitTypeDef" prot="public">DVP_InitTypeDef</innerclass>
+    <sectiondef kind="define">
+      <memberdef kind="define" id="Driver__DVP_8h_1aeffc08d3fb179d11d0c94d8e6b4725af" prot="public" static="no">
+        <name>CSK_DVP_API_VERSION</name>
+        <initializer><ref refid="Driver__Common_8h_1ad534cba282ac5abf1c7b51aa313cc971" kindref="member">CSK_DRIVER_VERSION_MAJOR_MINOR</ref>(1,0)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>API version </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DVP.h" line="6" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_DVP.h" bodystart="6" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="enum">
+      <memberdef kind="enum" id="Driver__DVP_8h_1ac89705d0ac569c75807d5cc0aa21e655" prot="public" static="no" strong="no">
+        <type></type>
+        <name>DVP_emPol</name>
+        <enumvalue id="Driver__DVP_8h_1ac89705d0ac569c75807d5cc0aa21e655a35562b934765c2e2f6a859e333fa324a" prot="public">
+          <name>DVP_POL_RISING</name>
+          <initializer>= 0x00U</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+<para>Signal polarity is effective on the rising edge <linebreak/>
+ </para>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="Driver__DVP_8h_1ac89705d0ac569c75807d5cc0aa21e655aeb1b358461062e2b7aecf01e7c02286d" prot="public">
+          <name>DVP_POL_FALLING</name>
+          <initializer>= 0x01U</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+<para>Signal polarity is effective on the falling edge </para>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="Driver__DVP_8h_1ac89705d0ac569c75807d5cc0aa21e655a445a0b93f9efc0c42bfd35aa30c4a57b" prot="public">
+          <name>DVP_POL_BUTT</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <briefdescription>
+<para>DVP clk/hsync/vhync polarity status enum definition. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DVP.h" line="12" column="1" bodyfile="arcs-base/hal/chip/arcs/include/Driver_DVP.h" bodystart="13" bodyend="17"/>
+      </memberdef>
+      <memberdef kind="enum" id="Driver__DVP_8h_1a64dd0fc9e51f6a50e3afb05e1e2c659f" prot="public" static="no" strong="no">
+        <type></type>
+        <name>DVP_emJlbHanshk</name>
+        <enumvalue id="Driver__DVP_8h_1a64dd0fc9e51f6a50e3afb05e1e2c659fa9c637b333da6232b7f348f9a14d5a4f1" prot="public">
+          <name>DVP_JLB_HANSHK_HARD</name>
+          <initializer>= 0x00U</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+<para>Hardware mode </para>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="Driver__DVP_8h_1a64dd0fc9e51f6a50e3afb05e1e2c659fabc02cfc94e6fdc8dc4cb3940a87c683e" prot="public">
+          <name>DVP_JLB_HANSHK_SOFT</name>
+          <initializer>= 0x01U</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+<para>Software mode </para>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="Driver__DVP_8h_1a64dd0fc9e51f6a50e3afb05e1e2c659fa55add2bfc09ff755ca959eecf9fd8d71" prot="public">
+          <name>DVP_JLB_HANSHK_BUTT</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <briefdescription>
+<para>DVP_JLB_HANSHK_SEL enum definition. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>Only software mode is supported now. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DVP.h" line="25" column="1" bodyfile="arcs-base/hal/chip/arcs/include/Driver_DVP.h" bodystart="26" bodyend="30"/>
+      </memberdef>
+      <memberdef kind="enum" id="Driver__DVP_8h_1ae650173d83fd36a2bc611d6297795191" prot="public" static="no" strong="no">
+        <type></type>
+        <name>DVP_emDataAlign</name>
+        <enumvalue id="Driver__DVP_8h_1ae650173d83fd36a2bc611d6297795191accc88545e31e0acf38f3f0bd18370a20" prot="public">
+          <name>DVP_DATA_ALIGN_RIGHT</name>
+          <initializer>= 0x00U</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+<para>Keep data right aligned (bit7~0) </para>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="Driver__DVP_8h_1ae650173d83fd36a2bc611d6297795191ac207c42cde6712144e04d8a720407bc3" prot="public">
+          <name>DVP_DATA_ALIGN_LEFT</name>
+          <initializer>= 0x01U</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+<para>Keep data left aligned (bit11~4) </para>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="Driver__DVP_8h_1ae650173d83fd36a2bc611d6297795191ab261dce38344036ab539d8280a469a8f" prot="public">
+          <name>DVP_DATA_ALIGN_BUTT</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <briefdescription>
+<para>DVP data bus sel enum definition. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DVP.h" line="36" column="1" bodyfile="arcs-base/hal/chip/arcs/include/Driver_DVP.h" bodystart="37" bodyend="41"/>
+      </memberdef>
+      <memberdef kind="enum" id="Driver__DVP_8h_1a14f9a9dc7b398ee18320e5e12d4c1636" prot="public" static="no" strong="no">
+        <type></type>
+        <name>DVP_emInputFormat</name>
+        <enumvalue id="Driver__DVP_8h_1a14f9a9dc7b398ee18320e5e12d4c1636ab790fb557acfdb3bdc84444c06d85d6b" prot="public">
+          <name>DVP_INPUT_FORM_YUV422_Y0CBY1CR</name>
+          <initializer>= 0x00U</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+<para>YUV422 YUYV <linebreak/>
+ </para>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="Driver__DVP_8h_1a14f9a9dc7b398ee18320e5e12d4c1636abdb745b6a63b605fa9e972b0810944e5" prot="public">
+          <name>DVP_INPUT_FORM_YUV422_CBY0CRY1</name>
+          <initializer>= 0x01U</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+<para>YUV422 UYVY <linebreak/>
+ </para>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="Driver__DVP_8h_1a14f9a9dc7b398ee18320e5e12d4c1636a0cc9aa425ebbfb72d0e6bf533ac71df1" prot="public">
+          <name>DVP_INPUT_FORM_YUV422_Y0CRY1CB</name>
+          <initializer>= 0x02U</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+<para>YUV422 YVYU <linebreak/>
+ </para>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="Driver__DVP_8h_1a14f9a9dc7b398ee18320e5e12d4c1636a7129312e31ff9631c6055e01ba43c6ea" prot="public">
+          <name>DVP_INPUT_FORM_YUV422_CRY0CBY1</name>
+          <initializer>= 0x03U</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+<para>YUV422 VYUY <linebreak/>
+ </para>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="Driver__DVP_8h_1a14f9a9dc7b398ee18320e5e12d4c1636a430722fd5f1e7a8e7fbb9e48d5438c40" prot="public">
+          <name>DVP_INPUT_FORM_YUV420_Y0CBY1Y2CRY3</name>
+          <initializer>= 0x04U</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+<para>YUV420 YUYYVY </para>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="Driver__DVP_8h_1a14f9a9dc7b398ee18320e5e12d4c1636a37b822d39af5960f06f427890d0fe0a2" prot="public">
+          <name>DVP_INPUT_FORM_YUV420_CBY0Y1CRY2Y3</name>
+          <initializer>= 0x05U</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+<para>YUV420 UYYVYY </para>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="Driver__DVP_8h_1a14f9a9dc7b398ee18320e5e12d4c1636a8f2756a0388f90103a1c2fa10cfc96bc" prot="public">
+          <name>DVP_INPUT_FORM_YUV420_Y0Y1CBY2Y3CR</name>
+          <initializer>= 0x06U</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+<para>YUV420 YYUYYV </para>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="Driver__DVP_8h_1a14f9a9dc7b398ee18320e5e12d4c1636af35ae00e7faf3908690db4657ff04bf2" prot="public">
+          <name>DVP_INPUT_FORM_YUV444_Y0CBCR</name>
+          <initializer>= 0x07U</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+<para>YUV444 YUV <linebreak/>
+ </para>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="Driver__DVP_8h_1a14f9a9dc7b398ee18320e5e12d4c1636afd1c460fceb9848ff49bc885f72139eb" prot="public">
+          <name>DVP_INPUT_FORM_LUMINA_12BIT</name>
+          <initializer>= 0x08U</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+<para>RAW12 <linebreak/>
+ </para>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="Driver__DVP_8h_1a14f9a9dc7b398ee18320e5e12d4c1636a80ad3971242b46f0157d96dae48c4b89" prot="public">
+          <name>DVP_INPUT_FORM_LUMINA_10BIT</name>
+          <initializer>= 0x09U</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+<para>RAW10 <linebreak/>
+ </para>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="Driver__DVP_8h_1a14f9a9dc7b398ee18320e5e12d4c1636a7842229fb6c6183b4447011b98b4071c" prot="public">
+          <name>DVP_INPUT_FORM_LUMINA_8BIT</name>
+          <initializer>= 0x0AU</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+<para>RAW8 <linebreak/>
+ </para>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="Driver__DVP_8h_1a14f9a9dc7b398ee18320e5e12d4c1636a94dd30adf8d05c3d2f73fcb61dfe53cc" prot="public">
+          <name>DVP_INPUT_FORM_BUTT</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <briefdescription>
+<para>DVP input frame format enum definition. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DVP.h" line="47" column="1" bodyfile="arcs-base/hal/chip/arcs/include/Driver_DVP.h" bodystart="48" bodyend="61"/>
+      </memberdef>
+      <memberdef kind="enum" id="Driver__DVP_8h_1a7a54ac7e5510b3036960a6a3c9b51ac1" prot="public" static="no" strong="no">
+        <type></type>
+        <name>DVP_emState</name>
+        <enumvalue id="Driver__DVP_8h_1a7a54ac7e5510b3036960a6a3c9b51ac1a094865b4eb99a4086987c795f5fde033" prot="public">
+          <name>DVP_STATE_RESET</name>
+          <initializer>= 0x00U</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+<para>DVP not yet initialized or disabled <linebreak/>
+ </para>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="Driver__DVP_8h_1a7a54ac7e5510b3036960a6a3c9b51ac1ada1637a7d677b57d2dd7de79ab9fa03e" prot="public">
+          <name>DVP_STATE_READY</name>
+          <initializer>= 0x01U</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+<para>DVP initialized and ready for use <linebreak/>
+ </para>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="Driver__DVP_8h_1a7a54ac7e5510b3036960a6a3c9b51ac1acf4b17ab26b3fb688ca838d3e9202d29" prot="public">
+          <name>DVP_STATE_BUSY</name>
+          <initializer>= 0x02U</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+<para>DVP internal processing is ongoing <linebreak/>
+ </para>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="Driver__DVP_8h_1a7a54ac7e5510b3036960a6a3c9b51ac1afb1cfc4c2a51edf52954580bf51812b0" prot="public">
+          <name>DVP_STATE_TIMEOUT</name>
+          <initializer>= 0x03U</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+<para>DVP timeout state <linebreak/>
+ </para>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="Driver__DVP_8h_1a7a54ac7e5510b3036960a6a3c9b51ac1a480d289c9fda10708e19cfb1c1640939" prot="public">
+          <name>DVP_STATE_ERROR</name>
+          <initializer>= 0x04U</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+<para>DVP error state <linebreak/>
+ </para>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="Driver__DVP_8h_1a7a54ac7e5510b3036960a6a3c9b51ac1acd7f781c16b2a3d023c3365f2618e8af" prot="public">
+          <name>DVP_STATE_SUSPENDED</name>
+          <initializer>= 0x05U</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+<para>DVP suspend state <linebreak/>
+ </para>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="Driver__DVP_8h_1a7a54ac7e5510b3036960a6a3c9b51ac1a7ec53044f016b6fe27c74521223c53d8" prot="public">
+          <name>DVP_STATE_BUTT</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <briefdescription>
+<para>DVP State enum definition. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DVP.h" line="66" column="1" bodyfile="arcs-base/hal/chip/arcs/include/Driver_DVP.h" bodystart="67" bodyend="75"/>
+      </memberdef>
+      <memberdef kind="enum" id="Driver__DVP_8h_1ab9f72d8bcc9fbf76aabde79226df3210" prot="public" static="no" strong="no">
+        <type></type>
+        <name>DVP_emError</name>
+        <enumvalue id="Driver__DVP_8h_1ab9f72d8bcc9fbf76aabde79226df3210a0631e42a5b84c42d4cad249ba29b8882" prot="public">
+          <name>DVP_ERROR_NONE</name>
+          <initializer>= 0x00U</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+<para>DVP not yet initialized or disabled <linebreak/>
+ </para>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="Driver__DVP_8h_1ab9f72d8bcc9fbf76aabde79226df3210a3ea0b5e4dd8c14e594c08a9fd93f959a" prot="public">
+          <name>DVP_ERROR_FIFO_UNFLOW</name>
+          <initializer>= 0x01U</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+<para>DVP fifo_unflow <linebreak/>
+ </para>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="Driver__DVP_8h_1ab9f72d8bcc9fbf76aabde79226df3210a08bc4fb11520bea0269b89a9e615271d" prot="public">
+          <name>DVP_ERROR_FIFO_OVFLOW</name>
+          <initializer>= 0x02U</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+<para>DVP fifo_ovflow <linebreak/>
+ </para>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="Driver__DVP_8h_1ab9f72d8bcc9fbf76aabde79226df3210a5d2a1d1f567ad4a784bf3352a888d3c5" prot="public">
+          <name>DVP_ERROR_FIFO_RD_EMPTY</name>
+          <initializer>= 0x04U</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+<para>DVP fifo_rd_empty <linebreak/>
+ </para>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="Driver__DVP_8h_1ab9f72d8bcc9fbf76aabde79226df3210a902e06ee69f88d548d0158a384032e60" prot="public">
+          <name>DVP_ERROR_FIFO_RD_FULL</name>
+          <initializer>= 0x08U</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+<para>DVP fifo_rd_full <linebreak/>
+ </para>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="Driver__DVP_8h_1ab9f72d8bcc9fbf76aabde79226df3210ab7e24db04d946c5b0e499ebf3b0d4195" prot="public">
+          <name>DVP_ERROR_EOF_CNT_ABNOR</name>
+          <initializer>= 0x10U</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+<para>DVP EOF_CNT_ABNOR <linebreak/>
+ </para>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="Driver__DVP_8h_1ab9f72d8bcc9fbf76aabde79226df3210a435c4215d039d290776cb17454e7641d" prot="public">
+          <name>DVP_ERROR_BUTT</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <briefdescription>
+<para>DVP error enum definition. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DVP.h" line="81" column="1" bodyfile="arcs-base/hal/chip/arcs/include/Driver_DVP.h" bodystart="82" bodyend="90"/>
+      </memberdef>
+      <memberdef kind="enum" id="Driver__DVP_8h_1a4f1e1e8bc0ff8a472fc745614214c0cc" prot="public" static="no" strong="no">
+        <type></type>
+        <name>DVP_emIrqEvent</name>
+        <enumvalue id="Driver__DVP_8h_1a4f1e1e8bc0ff8a472fc745614214c0ccad31302221455838c9927f2e68886dcb0" prot="public">
+          <name>DVP_IRQ_EVENT_DMA_VIC_SINGLE</name>
+          <initializer>= 0x00U</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+<para>DVP dma_vic_single <linebreak/>
+ </para>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="Driver__DVP_8h_1a4f1e1e8bc0ff8a472fc745614214c0cca65c4ef9bb49e749712907295be609567" prot="public">
+          <name>DVP_IRQ_EVENT_DMA_VIC_REQ</name>
+          <initializer>= 0x01U</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+<para>DVP dma_vic_req <linebreak/>
+ </para>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="Driver__DVP_8h_1a4f1e1e8bc0ff8a472fc745614214c0ccac46f6c31006324143984d80ce51633d2" prot="public">
+          <name>DVP_IRQ_EVENT_FIFO_UNFLOW</name>
+          <initializer>= 0x02U</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+<para>DVP fifo_unflow <linebreak/>
+ </para>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="Driver__DVP_8h_1a4f1e1e8bc0ff8a472fc745614214c0cca455c9e1d1e0283b12f5dc937af07fb0c" prot="public">
+          <name>DVP_IRQ_EVENT_FIFO_OVFLOW</name>
+          <initializer>= 0x03U</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+<para>DVP fifo_ovflow <linebreak/>
+ </para>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="Driver__DVP_8h_1a4f1e1e8bc0ff8a472fc745614214c0cca87fd46581d39eb9d947dd160e3311e44" prot="public">
+          <name>DVP_IRQ_EVENT_FIFO_RD_EMPTY</name>
+          <initializer>= 0x04U</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+<para>DVP fifo_rd_empty <linebreak/>
+ </para>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="Driver__DVP_8h_1a4f1e1e8bc0ff8a472fc745614214c0cca2c2b909324ec1b78e8e28fc3f3e0d333" prot="public">
+          <name>DVP_IRQ_EVENT_FIFO_RD_FULL</name>
+          <initializer>= 0x05U</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+<para>DVP fifo_rd_full <linebreak/>
+ </para>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="Driver__DVP_8h_1a4f1e1e8bc0ff8a472fc745614214c0ccaf6b940d3c38265d18bcf0df58baaad45" prot="public">
+          <name>DVP_IRQ_EVENT_EOF</name>
+          <initializer>= 0x06U</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+<para>DVP eof <linebreak/>
+ </para>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="Driver__DVP_8h_1a4f1e1e8bc0ff8a472fc745614214c0ccaa1a1e4d23542774de25737162e7c8491" prot="public">
+          <name>DVP_IRQ_EVENT_SOF</name>
+          <initializer>= 0x07U</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+<para>DVP sof <linebreak/>
+ </para>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="Driver__DVP_8h_1a4f1e1e8bc0ff8a472fc745614214c0cca66ba9e85636a2d84455ea0916491b63c" prot="public">
+          <name>DVP_IRQ_EVENT_EOF_CNT_ABNOR</name>
+          <initializer>= 0x08U</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+<para>DVP EOF_CNT_ABNOR <linebreak/>
+ </para>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="Driver__DVP_8h_1a4f1e1e8bc0ff8a472fc745614214c0cca9c29c2f2291a212d180d1c201b18ad9a" prot="public">
+          <name>DVP_IRQ_EVENT_BUTT</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <briefdescription>
+<para>DVP interrupt status enum definition. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DVP.h" line="96" column="1" bodyfile="arcs-base/hal/chip/arcs/include/Driver_DVP.h" bodystart="97" bodyend="108"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="typedef">
+      <memberdef kind="typedef" id="Driver__DVP_8h_1ad45d660a5e57e35c811c111f172c6b78" prot="public" static="no">
+        <type>void(*</type>
+        <definition>void CSK_DVP_SignalEvent_t</definition>
+        <argsstring>)(DVP_emIrqEvent event, uint32_t param)</argsstring>
+        <name>CSK_DVP_SignalEvent_t</name>
+        <briefdescription>
+<para>Signal DVP Events. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">event</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>DVP event notification mask </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername direction="in">usr_param</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>user parameter </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>none </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DVP.h" line="151" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_DVP.h" bodystart="151" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="func">
+      <memberdef kind="function" id="Driver__DVP_8h_1af54ffa989d9a01dddef34b6c46a04a34" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="Driver__Common_8h_1a5bb0cc88f57371dda97b753ecd447a99" kindref="member">CSK_DRIVER_VERSION</ref></type>
+        <definition>CSK_DRIVER_VERSION DVP_GetVersion</definition>
+        <argsstring>(void)</argsstring>
+        <name>DVP_GetVersion</name>
+        <param>
+          <type>void</type>
+        </param>
+        <briefdescription>
+<para>Return DVP driver version. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="return"><para>CSK_DRIVER_VERSION </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DVP.h" line="162" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/dvp/dvp.c" bodystart="188" bodyend="191" declfile="arcs-base/hal/chip/arcs/include/Driver_DVP.h" declline="162" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__DVP_8h_1a3a8ebea8b3068f4be32ffc199a16bcc6" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t DVP_Initialize</definition>
+        <argsstring>(void *pDvpDev, void *pCallback, DVP_InitTypeDef *pCfg)</argsstring>
+        <name>DVP_Initialize</name>
+        <param>
+          <type>void *</type>
+          <declname>pDvpDev</declname>
+        </param>
+        <param>
+          <type>void *</type>
+          <declname>pCallback</declname>
+        </param>
+        <param>
+          <type><ref refid="structDVP__InitTypeDef" kindref="compound">DVP_InitTypeDef</ref> *</type>
+          <declname>pCfg</declname>
+        </param>
+        <briefdescription>
+<para>Initialize the DVP (Digital Video Processor) device. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>pDvpDev</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>A pointer to the DVP device structure. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>pCallback</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The callback function for DVP events. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>pCfg</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The configuration structure for the DVP device. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>int32_t Returns CSK_DRIVER_OK if initialization is successful, otherwise returns an error code. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+<para>&lt; 0~63 0x3F</para>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DVP.h" line="173" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/dvp/dvp.c" bodystart="224" bodyend="443" declfile="arcs-base/hal/chip/arcs/include/Driver_DVP.h" declline="173" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__DVP_8h_1a98b36509983e51960bbd8d3a4ba64ac1" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t DVP_Uninitialize</definition>
+        <argsstring>(void *pDvpDev)</argsstring>
+        <name>DVP_Uninitialize</name>
+        <param>
+          <type>void *</type>
+          <declname>pDvpDev</declname>
+        </param>
+        <briefdescription>
+<para>Uninitializes the DVP device. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>This function uninitializes the DVP device by performing a reset and disabling the VI.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>pDvpDev</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>A pointer to the DVP device structure. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>CSK_DRIVER_OK if the operation is successful, otherwise returns an error code. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DVP.h" line="184" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/dvp/dvp.c" bodystart="454" bodyend="500" declfile="arcs-base/hal/chip/arcs/include/Driver_DVP.h" declline="184" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__DVP_8h_1acdbab088662387cf90e97b734e3d0583" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void DVP_Reset</definition>
+        <argsstring>(void)</argsstring>
+        <name>DVP_Reset</name>
+        <param>
+          <type>void</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DVP.h" line="186" column="6" bodyfile="arcs-base/hal/chip/arcs/driver/dvp/dvp.c" bodystart="36" bodyend="42" declfile="arcs-base/hal/chip/arcs/include/Driver_DVP.h" declline="186" declcolumn="6"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__DVP_8h_1a3687ca444dda909634d9b81114b294dc" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t DVP_Start</definition>
+        <argsstring>(void *pDvpDev)</argsstring>
+        <name>DVP_Start</name>
+        <param>
+          <type>void *</type>
+          <declname>pDvpDev</declname>
+        </param>
+        <briefdescription>
+<para>Start the DVP to capture video frames. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>pDvpDev</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>A pointer to the DVP device structure. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>int32_t Returns CSK_DRIVER_OK if successful, otherwise returns an error code. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DVP.h" line="195" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/dvp/dvp.c" bodystart="509" bodyend="534" declfile="arcs-base/hal/chip/arcs/include/Driver_DVP.h" declline="195" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__DVP_8h_1a6ec2053ecc85dfa12c38a4ce0329631f" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t DVP_Stop</definition>
+        <argsstring>(void *pDvpDev)</argsstring>
+        <name>DVP_Stop</name>
+        <param>
+          <type>void *</type>
+          <declname>pDvpDev</declname>
+        </param>
+        <briefdescription>
+<para>Stops the DVP and releases its resources. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>pDvpDev</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>A pointer to the DVP device structure. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>int32_t Returns CSK_DRIVER_OK if successful, otherwise returns an error code. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DVP.h" line="204" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/dvp/dvp.c" bodystart="543" bodyend="567" declfile="arcs-base/hal/chip/arcs/include/Driver_DVP.h" declline="204" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__DVP_8h_1a9e87576c7fefc0453496a0e13ac50557" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t DVP_EnableClockout</definition>
+        <argsstring>(void *pDvpDev, uint32_t freq_hz)</argsstring>
+        <name>DVP_EnableClockout</name>
+        <param>
+          <type>void *</type>
+          <declname>pDvpDev</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>freq_hz</declname>
+        </param>
+        <briefdescription>
+<para>Enables the DVP clock output. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>This function enables the DVP clock output with a specified frequency. The clock output frequency is set to hclk/2/(divider+1), hclk=300MHz, divider=0~63. If the frequency setting is greater than 150000000Hz, it is limited to 150000000Hz; If the frequency setting is less than 2343750Hz, it is limited to 2343750Hz;</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>pDvpDev</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>A pointer to the DVP device structure. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>freq_hz</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The desired frequency of the DVP clock output in Hz. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>int32_t Returns CSK_DRIVER_OK if successful, otherwise returns an error code. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+<para>&lt; 75MHz</para>
+<para>&lt; 75MHz</para>
+<para>&lt; 75MHz</para>
+<para>&lt; 63</para>
+<para>&lt; 75MHz</para>
+<para>&lt; 63</para>
+<para>&lt; 75MHz</para>
+<para>&lt; 75MHz</para>
+<para>&lt; 75MHz</para>
+<para>&lt; 63</para>
+<para>&lt; 63</para>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DVP.h" line="219" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/dvp/dvp.c" bodystart="582" bodyend="626" declfile="arcs-base/hal/chip/arcs/include/Driver_DVP.h" declline="219" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__DVP_8h_1ac52811b05eebcfccfdb4b11d2ce20a19" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t DVP_DisableClockout</definition>
+        <argsstring>(void *pDvpDev)</argsstring>
+        <name>DVP_DisableClockout</name>
+        <param>
+          <type>void *</type>
+          <declname>pDvpDev</declname>
+        </param>
+        <briefdescription>
+<para>Disables the DVP clock output. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>pDvpDev</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>A pointer to the DVP device structure. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>int32_t Returns CSK_DRIVER_OK if successful, otherwise returns an error code. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DVP.h" line="228" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/dvp/dvp.c" bodystart="635" bodyend="649" declfile="arcs-base/hal/chip/arcs/include/Driver_DVP.h" declline="228" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__DVP_8h_1a4a43501b14de5b9fbfd307fcf5efd7fe" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t DVP_GetState</definition>
+        <argsstring>(void *pDvpDev, DVP_emState *pState)</argsstring>
+        <name>DVP_GetState</name>
+        <param>
+          <type>void *</type>
+          <declname>pDvpDev</declname>
+        </param>
+        <param>
+          <type><ref refid="Driver__DVP_8h_1a7a54ac7e5510b3036960a6a3c9b51ac1" kindref="member">DVP_emState</ref> *</type>
+          <declname>pState</declname>
+        </param>
+        <briefdescription>
+<para>Get the current state of the DVP device. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>pDvpDev</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>A pointer to the DVP device structure. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>pState</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>A pointer to a DVP_emState variable where the current state will be stored. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>int32_t Returns CSK_DRIVER_OK if successful, otherwise returns an error code. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DVP.h" line="238" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/dvp/dvp.c" bodystart="659" bodyend="679" declfile="arcs-base/hal/chip/arcs/include/Driver_DVP.h" declline="238" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__DVP_8h_1a2fa6028ead8cec57070c28943e2f41b0" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t DVP_GetError</definition>
+        <argsstring>(void *pDvpDev, uint32_t *pError)</argsstring>
+        <name>DVP_GetError</name>
+        <param>
+          <type>void *</type>
+          <declname>pDvpDev</declname>
+        </param>
+        <param>
+          <type>uint32_t *</type>
+          <declname>pError</declname>
+        </param>
+        <briefdescription>
+<para>Get the error code from a DVP device. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>pDvpDev</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>A pointer to the DVP device structure. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>pError</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>A pointer to a variable where the error code will be stored. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>int32_t Returns CSK_DRIVER_OK if successful, otherwise returns an error code. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DVP.h" line="248" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/dvp/dvp.c" bodystart="689" bodyend="709" declfile="arcs-base/hal/chip/arcs/include/Driver_DVP.h" declline="248" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__DVP_8h_1a5fe6dd3874692474b9fc047b24d0ee75" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void *</type>
+        <definition>void * DVP0</definition>
+        <argsstring>(void)</argsstring>
+        <name>DVP0</name>
+        <param>
+          <type>void</type>
+        </param>
+        <briefdescription>
+<para>Return DVP instance. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="return"><para>Instance of DVP </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DVP.h" line="255" column="6" bodyfile="arcs-base/hal/chip/arcs/driver/dvp/dvp.c" bodystart="199" bodyend="202" declfile="arcs-base/hal/chip/arcs/include/Driver_DVP.h" declline="255" declcolumn="6"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__DVP_8h_1a706de93e7591af19ca24e7b293436d48" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>uint32_t</type>
+        <definition>uint32_t DVP0_Buf</definition>
+        <argsstring>(void)</argsstring>
+        <name>DVP0_Buf</name>
+        <param>
+          <type>void</type>
+        </param>
+        <briefdescription>
+<para>Return DVP BUF instance. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="return"><para>Instance of RGB</para>
+</simplesect>
+<simplesect kind="return"><para>Instance of DVP </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_DVP.h" line="262" column="10" bodyfile="arcs-base/hal/chip/arcs/driver/dvp/dvp.c" bodystart="210" bodyend="213" declfile="arcs-base/hal/chip/arcs/include/Driver_DVP.h" declline="262" declcolumn="10"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="preprocessor">#ifndef<sp/>__INCLUDE_DRIVER_DVP_H</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="2"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>__INCLUDE_DRIVER_DVP_H</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="3"><highlight class="normal"></highlight></codeline>
+<codeline lineno="4"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="Driver__Common_8h" kindref="compound">Driver_Common.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="5"><highlight class="normal"></highlight></codeline>
+<codeline lineno="6" refid="Driver__DVP_8h_1aeffc08d3fb179d11d0c94d8e6b4725af" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_DVP_API_VERSION<sp/>CSK_DRIVER_VERSION_MAJOR_MINOR(1,0)<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="12" refid="Driver__DVP_8h_1ac89705d0ac569c75807d5cc0aa21e655" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">enum</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="13"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="14" refid="Driver__DVP_8h_1ac89705d0ac569c75807d5cc0aa21e655a35562b934765c2e2f6a859e333fa324a" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__DVP_8h_1ac89705d0ac569c75807d5cc0aa21e655a35562b934765c2e2f6a859e333fa324a" kindref="member">DVP_POL_RISING</ref><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>=<sp/>0x00U,<sp/><sp/></highlight></codeline>
+<codeline lineno="15" refid="Driver__DVP_8h_1ac89705d0ac569c75807d5cc0aa21e655aeb1b358461062e2b7aecf01e7c02286d" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__DVP_8h_1ac89705d0ac569c75807d5cc0aa21e655aeb1b358461062e2b7aecf01e7c02286d" kindref="member">DVP_POL_FALLING</ref><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>=<sp/>0x01U,<sp/><sp/></highlight></codeline>
+<codeline lineno="16"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__DVP_8h_1ac89705d0ac569c75807d5cc0aa21e655a445a0b93f9efc0c42bfd35aa30c4a57b" kindref="member">DVP_POL_BUTT</ref></highlight></codeline>
+<codeline lineno="17" refid="Driver__DVP_8h_1ac89705d0ac569c75807d5cc0aa21e655a445a0b93f9efc0c42bfd35aa30c4a57b" refkind="member"><highlight class="normal">}<ref refid="Driver__DVP_8h_1ac89705d0ac569c75807d5cc0aa21e655" kindref="member">DVP_emPol</ref>;</highlight></codeline>
+<codeline lineno="18"><highlight class="normal"></highlight></codeline>
+<codeline lineno="19"><highlight class="normal"></highlight></codeline>
+<codeline lineno="25" refid="Driver__DVP_8h_1a64dd0fc9e51f6a50e3afb05e1e2c659f" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">enum</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="26"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="27" refid="Driver__DVP_8h_1a64dd0fc9e51f6a50e3afb05e1e2c659fa9c637b333da6232b7f348f9a14d5a4f1" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__DVP_8h_1a64dd0fc9e51f6a50e3afb05e1e2c659fa9c637b333da6232b7f348f9a14d5a4f1" kindref="member">DVP_JLB_HANSHK_HARD</ref><sp/><sp/><sp/><sp/>=<sp/>0x00U,<sp/><sp/></highlight></codeline>
+<codeline lineno="28" refid="Driver__DVP_8h_1a64dd0fc9e51f6a50e3afb05e1e2c659fabc02cfc94e6fdc8dc4cb3940a87c683e" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__DVP_8h_1a64dd0fc9e51f6a50e3afb05e1e2c659fabc02cfc94e6fdc8dc4cb3940a87c683e" kindref="member">DVP_JLB_HANSHK_SOFT</ref><sp/><sp/><sp/><sp/>=<sp/>0x01U,<sp/><sp/></highlight></codeline>
+<codeline lineno="29"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__DVP_8h_1a64dd0fc9e51f6a50e3afb05e1e2c659fa55add2bfc09ff755ca959eecf9fd8d71" kindref="member">DVP_JLB_HANSHK_BUTT</ref></highlight></codeline>
+<codeline lineno="30" refid="Driver__DVP_8h_1a64dd0fc9e51f6a50e3afb05e1e2c659fa55add2bfc09ff755ca959eecf9fd8d71" refkind="member"><highlight class="normal">}<ref refid="Driver__DVP_8h_1a64dd0fc9e51f6a50e3afb05e1e2c659f" kindref="member">DVP_emJlbHanshk</ref>;</highlight></codeline>
+<codeline lineno="31"><highlight class="normal"></highlight></codeline>
+<codeline lineno="32"><highlight class="normal"></highlight></codeline>
+<codeline lineno="36" refid="Driver__DVP_8h_1ae650173d83fd36a2bc611d6297795191" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">enum</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="37"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="38" refid="Driver__DVP_8h_1ae650173d83fd36a2bc611d6297795191accc88545e31e0acf38f3f0bd18370a20" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__DVP_8h_1ae650173d83fd36a2bc611d6297795191accc88545e31e0acf38f3f0bd18370a20" kindref="member">DVP_DATA_ALIGN_RIGHT</ref><sp/><sp/><sp/>=<sp/>0x00U,<sp/><sp/></highlight></codeline>
+<codeline lineno="39" refid="Driver__DVP_8h_1ae650173d83fd36a2bc611d6297795191ac207c42cde6712144e04d8a720407bc3" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__DVP_8h_1ae650173d83fd36a2bc611d6297795191ac207c42cde6712144e04d8a720407bc3" kindref="member">DVP_DATA_ALIGN_LEFT</ref><sp/><sp/><sp/><sp/>=<sp/>0x01U,<sp/><sp/></highlight></codeline>
+<codeline lineno="40"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__DVP_8h_1ae650173d83fd36a2bc611d6297795191ab261dce38344036ab539d8280a469a8f" kindref="member">DVP_DATA_ALIGN_BUTT</ref></highlight></codeline>
+<codeline lineno="41" refid="Driver__DVP_8h_1ae650173d83fd36a2bc611d6297795191ab261dce38344036ab539d8280a469a8f" refkind="member"><highlight class="normal">}<ref refid="Driver__DVP_8h_1ae650173d83fd36a2bc611d6297795191" kindref="member">DVP_emDataAlign</ref>;</highlight></codeline>
+<codeline lineno="42"><highlight class="normal"></highlight></codeline>
+<codeline lineno="43"><highlight class="normal"></highlight></codeline>
+<codeline lineno="47" refid="Driver__DVP_8h_1a14f9a9dc7b398ee18320e5e12d4c1636" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">enum</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="48"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="49" refid="Driver__DVP_8h_1a14f9a9dc7b398ee18320e5e12d4c1636ab790fb557acfdb3bdc84444c06d85d6b" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__DVP_8h_1a14f9a9dc7b398ee18320e5e12d4c1636ab790fb557acfdb3bdc84444c06d85d6b" kindref="member">DVP_INPUT_FORM_YUV422_Y0CBY1CR</ref><sp/><sp/><sp/><sp/><sp/><sp/><sp/>=<sp/>0x00U,<sp/><sp/></highlight></codeline>
+<codeline lineno="50" refid="Driver__DVP_8h_1a14f9a9dc7b398ee18320e5e12d4c1636abdb745b6a63b605fa9e972b0810944e5" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__DVP_8h_1a14f9a9dc7b398ee18320e5e12d4c1636abdb745b6a63b605fa9e972b0810944e5" kindref="member">DVP_INPUT_FORM_YUV422_CBY0CRY1</ref><sp/><sp/><sp/><sp/><sp/><sp/><sp/>=<sp/>0x01U,<sp/><sp/></highlight></codeline>
+<codeline lineno="51" refid="Driver__DVP_8h_1a14f9a9dc7b398ee18320e5e12d4c1636a0cc9aa425ebbfb72d0e6bf533ac71df1" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__DVP_8h_1a14f9a9dc7b398ee18320e5e12d4c1636a0cc9aa425ebbfb72d0e6bf533ac71df1" kindref="member">DVP_INPUT_FORM_YUV422_Y0CRY1CB</ref><sp/><sp/><sp/><sp/><sp/><sp/><sp/>=<sp/>0x02U,<sp/><sp/></highlight></codeline>
+<codeline lineno="52" refid="Driver__DVP_8h_1a14f9a9dc7b398ee18320e5e12d4c1636a7129312e31ff9631c6055e01ba43c6ea" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__DVP_8h_1a14f9a9dc7b398ee18320e5e12d4c1636a7129312e31ff9631c6055e01ba43c6ea" kindref="member">DVP_INPUT_FORM_YUV422_CRY0CBY1</ref><sp/><sp/><sp/><sp/><sp/><sp/><sp/>=<sp/>0x03U,<sp/><sp/></highlight></codeline>
+<codeline lineno="53" refid="Driver__DVP_8h_1a14f9a9dc7b398ee18320e5e12d4c1636a430722fd5f1e7a8e7fbb9e48d5438c40" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__DVP_8h_1a14f9a9dc7b398ee18320e5e12d4c1636a430722fd5f1e7a8e7fbb9e48d5438c40" kindref="member">DVP_INPUT_FORM_YUV420_Y0CBY1Y2CRY3</ref><sp/><sp/><sp/>=<sp/>0x04U,<sp/><sp/></highlight></codeline>
+<codeline lineno="54" refid="Driver__DVP_8h_1a14f9a9dc7b398ee18320e5e12d4c1636a37b822d39af5960f06f427890d0fe0a2" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__DVP_8h_1a14f9a9dc7b398ee18320e5e12d4c1636a37b822d39af5960f06f427890d0fe0a2" kindref="member">DVP_INPUT_FORM_YUV420_CBY0Y1CRY2Y3</ref><sp/><sp/><sp/>=<sp/>0x05U,<sp/><sp/></highlight></codeline>
+<codeline lineno="55" refid="Driver__DVP_8h_1a14f9a9dc7b398ee18320e5e12d4c1636a8f2756a0388f90103a1c2fa10cfc96bc" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__DVP_8h_1a14f9a9dc7b398ee18320e5e12d4c1636a8f2756a0388f90103a1c2fa10cfc96bc" kindref="member">DVP_INPUT_FORM_YUV420_Y0Y1CBY2Y3CR</ref><sp/><sp/><sp/>=<sp/>0x06U,<sp/><sp/></highlight></codeline>
+<codeline lineno="56" refid="Driver__DVP_8h_1a14f9a9dc7b398ee18320e5e12d4c1636af35ae00e7faf3908690db4657ff04bf2" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__DVP_8h_1a14f9a9dc7b398ee18320e5e12d4c1636af35ae00e7faf3908690db4657ff04bf2" kindref="member">DVP_INPUT_FORM_YUV444_Y0CBCR</ref><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>=<sp/>0x07U,<sp/><sp/></highlight></codeline>
+<codeline lineno="57" refid="Driver__DVP_8h_1a14f9a9dc7b398ee18320e5e12d4c1636afd1c460fceb9848ff49bc885f72139eb" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__DVP_8h_1a14f9a9dc7b398ee18320e5e12d4c1636afd1c460fceb9848ff49bc885f72139eb" kindref="member">DVP_INPUT_FORM_LUMINA_12BIT</ref><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>=<sp/>0x08U,<sp/><sp/></highlight></codeline>
+<codeline lineno="58" refid="Driver__DVP_8h_1a14f9a9dc7b398ee18320e5e12d4c1636a80ad3971242b46f0157d96dae48c4b89" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__DVP_8h_1a14f9a9dc7b398ee18320e5e12d4c1636a80ad3971242b46f0157d96dae48c4b89" kindref="member">DVP_INPUT_FORM_LUMINA_10BIT</ref><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>=<sp/>0x09U,<sp/><sp/></highlight></codeline>
+<codeline lineno="59" refid="Driver__DVP_8h_1a14f9a9dc7b398ee18320e5e12d4c1636a7842229fb6c6183b4447011b98b4071c" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__DVP_8h_1a14f9a9dc7b398ee18320e5e12d4c1636a7842229fb6c6183b4447011b98b4071c" kindref="member">DVP_INPUT_FORM_LUMINA_8BIT</ref><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>=<sp/>0x0AU,<sp/><sp/></highlight></codeline>
+<codeline lineno="60"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__DVP_8h_1a14f9a9dc7b398ee18320e5e12d4c1636a94dd30adf8d05c3d2f73fcb61dfe53cc" kindref="member">DVP_INPUT_FORM_BUTT</ref></highlight></codeline>
+<codeline lineno="61" refid="Driver__DVP_8h_1a14f9a9dc7b398ee18320e5e12d4c1636a94dd30adf8d05c3d2f73fcb61dfe53cc" refkind="member"><highlight class="normal">}<ref refid="Driver__DVP_8h_1a14f9a9dc7b398ee18320e5e12d4c1636" kindref="member">DVP_emInputFormat</ref>;</highlight></codeline>
+<codeline lineno="62"><highlight class="normal"></highlight></codeline>
+<codeline lineno="66" refid="Driver__DVP_8h_1a7a54ac7e5510b3036960a6a3c9b51ac1" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">enum</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="67"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="68" refid="Driver__DVP_8h_1a7a54ac7e5510b3036960a6a3c9b51ac1a094865b4eb99a4086987c795f5fde033" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__DVP_8h_1a7a54ac7e5510b3036960a6a3c9b51ac1a094865b4eb99a4086987c795f5fde033" kindref="member">DVP_STATE_RESET</ref><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>=<sp/>0x00U,<sp/><sp/></highlight></codeline>
+<codeline lineno="69" refid="Driver__DVP_8h_1a7a54ac7e5510b3036960a6a3c9b51ac1ada1637a7d677b57d2dd7de79ab9fa03e" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__DVP_8h_1a7a54ac7e5510b3036960a6a3c9b51ac1ada1637a7d677b57d2dd7de79ab9fa03e" kindref="member">DVP_STATE_READY</ref><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>=<sp/>0x01U,<sp/><sp/></highlight></codeline>
+<codeline lineno="70" refid="Driver__DVP_8h_1a7a54ac7e5510b3036960a6a3c9b51ac1acf4b17ab26b3fb688ca838d3e9202d29" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__DVP_8h_1a7a54ac7e5510b3036960a6a3c9b51ac1acf4b17ab26b3fb688ca838d3e9202d29" kindref="member">DVP_STATE_BUSY</ref><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>=<sp/>0x02U,<sp/><sp/></highlight></codeline>
+<codeline lineno="71" refid="Driver__DVP_8h_1a7a54ac7e5510b3036960a6a3c9b51ac1afb1cfc4c2a51edf52954580bf51812b0" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__DVP_8h_1a7a54ac7e5510b3036960a6a3c9b51ac1afb1cfc4c2a51edf52954580bf51812b0" kindref="member">DVP_STATE_TIMEOUT</ref><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>=<sp/>0x03U,<sp/><sp/></highlight></codeline>
+<codeline lineno="72" refid="Driver__DVP_8h_1a7a54ac7e5510b3036960a6a3c9b51ac1a480d289c9fda10708e19cfb1c1640939" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__DVP_8h_1a7a54ac7e5510b3036960a6a3c9b51ac1a480d289c9fda10708e19cfb1c1640939" kindref="member">DVP_STATE_ERROR</ref><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>=<sp/>0x04U,<sp/><sp/></highlight></codeline>
+<codeline lineno="73" refid="Driver__DVP_8h_1a7a54ac7e5510b3036960a6a3c9b51ac1acd7f781c16b2a3d023c3365f2618e8af" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__DVP_8h_1a7a54ac7e5510b3036960a6a3c9b51ac1acd7f781c16b2a3d023c3365f2618e8af" kindref="member">DVP_STATE_SUSPENDED</ref><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>=<sp/>0x05U,<sp/><sp/></highlight></codeline>
+<codeline lineno="74"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__DVP_8h_1a7a54ac7e5510b3036960a6a3c9b51ac1a7ec53044f016b6fe27c74521223c53d8" kindref="member">DVP_STATE_BUTT</ref></highlight></codeline>
+<codeline lineno="75" refid="Driver__DVP_8h_1a7a54ac7e5510b3036960a6a3c9b51ac1a7ec53044f016b6fe27c74521223c53d8" refkind="member"><highlight class="normal">}<ref refid="Driver__DVP_8h_1a7a54ac7e5510b3036960a6a3c9b51ac1" kindref="member">DVP_emState</ref>;</highlight></codeline>
+<codeline lineno="76"><highlight class="normal"></highlight></codeline>
+<codeline lineno="77"><highlight class="normal"></highlight></codeline>
+<codeline lineno="81" refid="Driver__DVP_8h_1ab9f72d8bcc9fbf76aabde79226df3210" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">enum</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="82"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="83" refid="Driver__DVP_8h_1ab9f72d8bcc9fbf76aabde79226df3210a0631e42a5b84c42d4cad249ba29b8882" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__DVP_8h_1ab9f72d8bcc9fbf76aabde79226df3210a0631e42a5b84c42d4cad249ba29b8882" kindref="member">DVP_ERROR_NONE</ref><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>=<sp/>0x00U,<sp/><sp/></highlight></codeline>
+<codeline lineno="84" refid="Driver__DVP_8h_1ab9f72d8bcc9fbf76aabde79226df3210a3ea0b5e4dd8c14e594c08a9fd93f959a" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__DVP_8h_1ab9f72d8bcc9fbf76aabde79226df3210a3ea0b5e4dd8c14e594c08a9fd93f959a" kindref="member">DVP_ERROR_FIFO_UNFLOW</ref><sp/><sp/><sp/><sp/><sp/><sp/><sp/>=<sp/>0x01U,<sp/><sp/></highlight></codeline>
+<codeline lineno="85" refid="Driver__DVP_8h_1ab9f72d8bcc9fbf76aabde79226df3210a08bc4fb11520bea0269b89a9e615271d" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__DVP_8h_1ab9f72d8bcc9fbf76aabde79226df3210a08bc4fb11520bea0269b89a9e615271d" kindref="member">DVP_ERROR_FIFO_OVFLOW</ref><sp/><sp/><sp/><sp/><sp/><sp/><sp/>=<sp/>0x02U,<sp/><sp/></highlight></codeline>
+<codeline lineno="86" refid="Driver__DVP_8h_1ab9f72d8bcc9fbf76aabde79226df3210a5d2a1d1f567ad4a784bf3352a888d3c5" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__DVP_8h_1ab9f72d8bcc9fbf76aabde79226df3210a5d2a1d1f567ad4a784bf3352a888d3c5" kindref="member">DVP_ERROR_FIFO_RD_EMPTY</ref><sp/><sp/><sp/><sp/><sp/>=<sp/>0x04U,<sp/><sp/></highlight></codeline>
+<codeline lineno="87" refid="Driver__DVP_8h_1ab9f72d8bcc9fbf76aabde79226df3210a902e06ee69f88d548d0158a384032e60" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__DVP_8h_1ab9f72d8bcc9fbf76aabde79226df3210a902e06ee69f88d548d0158a384032e60" kindref="member">DVP_ERROR_FIFO_RD_FULL</ref><sp/><sp/><sp/><sp/><sp/><sp/>=<sp/>0x08U,<sp/><sp/></highlight></codeline>
+<codeline lineno="88" refid="Driver__DVP_8h_1ab9f72d8bcc9fbf76aabde79226df3210ab7e24db04d946c5b0e499ebf3b0d4195" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__DVP_8h_1ab9f72d8bcc9fbf76aabde79226df3210ab7e24db04d946c5b0e499ebf3b0d4195" kindref="member">DVP_ERROR_EOF_CNT_ABNOR</ref><sp/><sp/><sp/><sp/><sp/>=<sp/>0x10U,<sp/><sp/></highlight></codeline>
+<codeline lineno="89"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__DVP_8h_1ab9f72d8bcc9fbf76aabde79226df3210a435c4215d039d290776cb17454e7641d" kindref="member">DVP_ERROR_BUTT</ref></highlight></codeline>
+<codeline lineno="90" refid="Driver__DVP_8h_1ab9f72d8bcc9fbf76aabde79226df3210a435c4215d039d290776cb17454e7641d" refkind="member"><highlight class="normal">}<ref refid="Driver__DVP_8h_1ab9f72d8bcc9fbf76aabde79226df3210" kindref="member">DVP_emError</ref>;</highlight></codeline>
+<codeline lineno="91"><highlight class="normal"></highlight></codeline>
+<codeline lineno="92"><highlight class="normal"></highlight></codeline>
+<codeline lineno="96" refid="Driver__DVP_8h_1a4f1e1e8bc0ff8a472fc745614214c0cc" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">enum</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="97"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="98" refid="Driver__DVP_8h_1a4f1e1e8bc0ff8a472fc745614214c0ccad31302221455838c9927f2e68886dcb0" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__DVP_8h_1a4f1e1e8bc0ff8a472fc745614214c0ccad31302221455838c9927f2e68886dcb0" kindref="member">DVP_IRQ_EVENT_DMA_VIC_SINGLE</ref><sp/><sp/><sp/><sp/><sp/><sp/>=<sp/>0x00U,<sp/><sp/></highlight></codeline>
+<codeline lineno="99" refid="Driver__DVP_8h_1a4f1e1e8bc0ff8a472fc745614214c0cca65c4ef9bb49e749712907295be609567" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__DVP_8h_1a4f1e1e8bc0ff8a472fc745614214c0cca65c4ef9bb49e749712907295be609567" kindref="member">DVP_IRQ_EVENT_DMA_VIC_REQ</ref><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>=<sp/>0x01U,<sp/><sp/></highlight></codeline>
+<codeline lineno="100" refid="Driver__DVP_8h_1a4f1e1e8bc0ff8a472fc745614214c0ccac46f6c31006324143984d80ce51633d2" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__DVP_8h_1a4f1e1e8bc0ff8a472fc745614214c0ccac46f6c31006324143984d80ce51633d2" kindref="member">DVP_IRQ_EVENT_FIFO_UNFLOW</ref><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>=<sp/>0x02U,<sp/><sp/></highlight></codeline>
+<codeline lineno="101" refid="Driver__DVP_8h_1a4f1e1e8bc0ff8a472fc745614214c0cca455c9e1d1e0283b12f5dc937af07fb0c" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__DVP_8h_1a4f1e1e8bc0ff8a472fc745614214c0cca455c9e1d1e0283b12f5dc937af07fb0c" kindref="member">DVP_IRQ_EVENT_FIFO_OVFLOW</ref><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>=<sp/>0x03U,<sp/><sp/></highlight></codeline>
+<codeline lineno="102" refid="Driver__DVP_8h_1a4f1e1e8bc0ff8a472fc745614214c0cca87fd46581d39eb9d947dd160e3311e44" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__DVP_8h_1a4f1e1e8bc0ff8a472fc745614214c0cca87fd46581d39eb9d947dd160e3311e44" kindref="member">DVP_IRQ_EVENT_FIFO_RD_EMPTY</ref><sp/><sp/><sp/><sp/><sp/><sp/><sp/>=<sp/>0x04U,<sp/><sp/></highlight></codeline>
+<codeline lineno="103" refid="Driver__DVP_8h_1a4f1e1e8bc0ff8a472fc745614214c0cca2c2b909324ec1b78e8e28fc3f3e0d333" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__DVP_8h_1a4f1e1e8bc0ff8a472fc745614214c0cca2c2b909324ec1b78e8e28fc3f3e0d333" kindref="member">DVP_IRQ_EVENT_FIFO_RD_FULL</ref><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>=<sp/>0x05U,<sp/><sp/></highlight></codeline>
+<codeline lineno="104" refid="Driver__DVP_8h_1a4f1e1e8bc0ff8a472fc745614214c0ccaf6b940d3c38265d18bcf0df58baaad45" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__DVP_8h_1a4f1e1e8bc0ff8a472fc745614214c0ccaf6b940d3c38265d18bcf0df58baaad45" kindref="member">DVP_IRQ_EVENT_EOF</ref><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>=<sp/>0x06U,<sp/><sp/></highlight></codeline>
+<codeline lineno="105" refid="Driver__DVP_8h_1a4f1e1e8bc0ff8a472fc745614214c0ccaa1a1e4d23542774de25737162e7c8491" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__DVP_8h_1a4f1e1e8bc0ff8a472fc745614214c0ccaa1a1e4d23542774de25737162e7c8491" kindref="member">DVP_IRQ_EVENT_SOF</ref><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>=<sp/>0x07U,<sp/><sp/></highlight></codeline>
+<codeline lineno="106" refid="Driver__DVP_8h_1a4f1e1e8bc0ff8a472fc745614214c0cca66ba9e85636a2d84455ea0916491b63c" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__DVP_8h_1a4f1e1e8bc0ff8a472fc745614214c0cca66ba9e85636a2d84455ea0916491b63c" kindref="member">DVP_IRQ_EVENT_EOF_CNT_ABNOR</ref><sp/><sp/><sp/><sp/><sp/><sp/><sp/>=<sp/>0x08U,<sp/><sp/></highlight></codeline>
+<codeline lineno="107"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__DVP_8h_1a4f1e1e8bc0ff8a472fc745614214c0cca9c29c2f2291a212d180d1c201b18ad9a" kindref="member">DVP_IRQ_EVENT_BUTT</ref></highlight></codeline>
+<codeline lineno="108" refid="Driver__DVP_8h_1a4f1e1e8bc0ff8a472fc745614214c0cca9c29c2f2291a212d180d1c201b18ad9a" refkind="member"><highlight class="normal">}<ref refid="Driver__DVP_8h_1a4f1e1e8bc0ff8a472fc745614214c0cc" kindref="member">DVP_emIrqEvent</ref>;</highlight></codeline>
+<codeline lineno="109"><highlight class="normal"></highlight></codeline>
+<codeline lineno="110"><highlight class="normal"></highlight></codeline>
+<codeline lineno="114" refid="structDVP__InitTypeDef" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">struct</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="115"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="116" refid="structDVP__InitTypeDef_1a23dc9eea13646f7b96371aa7327422f1" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint16_t<sp/><sp/><ref refid="structDVP__InitTypeDef_1a23dc9eea13646f7b96371aa7327422f1" kindref="member">FrameWidth</ref>;<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="118" refid="structDVP__InitTypeDef_1a8f5006d9250e58d54454fb0d7ac89a4a" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint16_t<sp/><sp/><ref refid="structDVP__InitTypeDef_1a8f5006d9250e58d54454fb0d7ac89a4a" kindref="member">FrameHeight</ref>;<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="120" refid="structDVP__InitTypeDef_1ad23c0207c4ee22cfaf9cbc5c9319655c" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint16_t<sp/><sp/><ref refid="structDVP__InitTypeDef_1ad23c0207c4ee22cfaf9cbc5c9319655c" kindref="member">PixelOffset</ref>;<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="123" refid="structDVP__InitTypeDef_1adbbde15299fc8619275a08c0095f9277" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint16_t<sp/><sp/><ref refid="structDVP__InitTypeDef_1adbbde15299fc8619275a08c0095f9277" kindref="member">LineOffset</ref>;<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="126" refid="structDVP__InitTypeDef_1a7b4ee120a7e812f378454526957b5bef" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__DVP_8h_1a14f9a9dc7b398ee18320e5e12d4c1636" kindref="member">DVP_emInputFormat</ref><sp/><sp/><ref refid="structDVP__InitTypeDef_1a7b4ee120a7e812f378454526957b5bef" kindref="member">InputFormat</ref>;<sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="128" refid="structDVP__InitTypeDef_1a4c09a518ce68f8ea0433048ce15648c3" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__DVP_8h_1ae650173d83fd36a2bc611d6297795191" kindref="member">DVP_emDataAlign</ref><sp/><sp/><ref refid="structDVP__InitTypeDef_1a4c09a518ce68f8ea0433048ce15648c3" kindref="member">DataAlign</ref>;<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="130" refid="structDVP__InitTypeDef_1a543070cf456d424d173a90b3319d3c06" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__DVP_8h_1ac89705d0ac569c75807d5cc0aa21e655" kindref="member">DVP_emPol</ref><sp/><sp/><ref refid="structDVP__InitTypeDef_1a543070cf456d424d173a90b3319d3c06" kindref="member">VSPolarity</ref>;<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="133" refid="structDVP__InitTypeDef_1a9325a72a0175d3f58216c1ab67ebd1c9" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__DVP_8h_1ac89705d0ac569c75807d5cc0aa21e655" kindref="member">DVP_emPol</ref><sp/><sp/><ref refid="structDVP__InitTypeDef_1a9325a72a0175d3f58216c1ab67ebd1c9" kindref="member">HSPolarity</ref>;<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="136" refid="structDVP__InitTypeDef_1a099c5ac46dbe015a7ed9e7d0cd0cde5e" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__DVP_8h_1ac89705d0ac569c75807d5cc0aa21e655" kindref="member">DVP_emPol</ref><sp/><sp/><ref refid="structDVP__InitTypeDef_1a099c5ac46dbe015a7ed9e7d0cd0cde5e" kindref="member">PCKPolarity</ref>;<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="139" refid="structDVP__InitTypeDef_1a90fa39b25116a6b9b126a41fc30fa1d9" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="Driver__DVP_8h_1a64dd0fc9e51f6a50e3afb05e1e2c659f" kindref="member">DVP_emJlbHanshk</ref><sp/><sp/><ref refid="structDVP__InitTypeDef_1a90fa39b25116a6b9b126a41fc30fa1d9" kindref="member">HandshakingMode</ref>;<sp/><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="141"><highlight class="normal">}<ref refid="structDVP__InitTypeDef" kindref="compound">DVP_InitTypeDef</ref>;</highlight></codeline>
+<codeline lineno="142"><highlight class="normal"></highlight></codeline>
+<codeline lineno="143"><highlight class="normal"></highlight></codeline>
+<codeline lineno="151" refid="Driver__DVP_8h_1ad45d660a5e57e35c811c111f172c6b78" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/>void<sp/>(*<ref refid="Driver__DVP_8h_1ad45d660a5e57e35c811c111f172c6b78" kindref="member">CSK_DVP_SignalEvent_t</ref>)(<ref refid="Driver__DVP_8h_1a4f1e1e8bc0ff8a472fc745614214c0cc" kindref="member">DVP_emIrqEvent</ref><sp/>event,<sp/>uint32_t<sp/><ref refid="structparam" kindref="compound">param</ref>);</highlight></codeline>
+<codeline lineno="152"><highlight class="normal"></highlight></codeline>
+<codeline lineno="153"><highlight class="normal"></highlight></codeline>
+<codeline lineno="154"><highlight class="normal"></highlight></codeline>
+<codeline lineno="155"><highlight class="normal"></highlight><highlight class="comment">//------------------------------------------------------------------------------------------</highlight></codeline>
+<codeline lineno="161"><highlight class="normal"><ref refid="Driver__Common_8h_1a5bb0cc88f57371dda97b753ecd447a99" kindref="member">CSK_DRIVER_VERSION</ref></highlight></codeline>
+<codeline lineno="162"><highlight class="normal"><ref refid="Driver__DVP_8h_1af54ffa989d9a01dddef34b6c46a04a34" kindref="member">DVP_GetVersion</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="163"><highlight class="normal"></highlight></codeline>
+<codeline lineno="172"><highlight class="normal">int32_t</highlight></codeline>
+<codeline lineno="173"><highlight class="normal"><ref refid="Driver__DVP_8h_1a3a8ebea8b3068f4be32ffc199a16bcc6" kindref="member">DVP_Initialize</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*pDvpDev,<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*pCallback,<sp/><ref refid="structDVP__InitTypeDef" kindref="compound">DVP_InitTypeDef</ref><sp/>*pCfg);</highlight></codeline>
+<codeline lineno="174"><highlight class="normal"></highlight></codeline>
+<codeline lineno="183"><highlight class="normal">int32_t</highlight></codeline>
+<codeline lineno="184"><highlight class="normal"><ref refid="Driver__DVP_8h_1a98b36509983e51960bbd8d3a4ba64ac1" kindref="member">DVP_Uninitialize</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*pDvpDev);</highlight></codeline>
+<codeline lineno="185"><highlight class="normal"></highlight></codeline>
+<codeline lineno="186"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="Driver__DVP_8h_1acdbab088662387cf90e97b734e3d0583" kindref="member">DVP_Reset</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="187"><highlight class="normal"></highlight></codeline>
+<codeline lineno="194"><highlight class="normal">int32_t</highlight></codeline>
+<codeline lineno="195"><highlight class="normal"><ref refid="Driver__DVP_8h_1a3687ca444dda909634d9b81114b294dc" kindref="member">DVP_Start</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*pDvpDev);</highlight></codeline>
+<codeline lineno="196"><highlight class="normal"></highlight></codeline>
+<codeline lineno="203"><highlight class="normal">int32_t</highlight></codeline>
+<codeline lineno="204"><highlight class="normal"><ref refid="Driver__DVP_8h_1a6ec2053ecc85dfa12c38a4ce0329631f" kindref="member">DVP_Stop</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*pDvpDev);</highlight></codeline>
+<codeline lineno="205"><highlight class="normal"></highlight></codeline>
+<codeline lineno="218"><highlight class="normal">int32_t</highlight></codeline>
+<codeline lineno="219"><highlight class="normal"><ref refid="Driver__DVP_8h_1a9e87576c7fefc0453496a0e13ac50557" kindref="member">DVP_EnableClockout</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*pDvpDev,<sp/>uint32_t<sp/>freq_hz);</highlight></codeline>
+<codeline lineno="220"><highlight class="normal"></highlight></codeline>
+<codeline lineno="227"><highlight class="normal">int32_t</highlight></codeline>
+<codeline lineno="228"><highlight class="normal"><ref refid="Driver__DVP_8h_1ac52811b05eebcfccfdb4b11d2ce20a19" kindref="member">DVP_DisableClockout</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*pDvpDev);</highlight></codeline>
+<codeline lineno="229"><highlight class="normal"></highlight></codeline>
+<codeline lineno="237"><highlight class="normal">int32_t</highlight></codeline>
+<codeline lineno="238"><highlight class="normal"><ref refid="Driver__DVP_8h_1a4a43501b14de5b9fbfd307fcf5efd7fe" kindref="member">DVP_GetState</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*pDvpDev,<sp/><ref refid="Driver__DVP_8h_1a7a54ac7e5510b3036960a6a3c9b51ac1" kindref="member">DVP_emState</ref><sp/>*pState);</highlight></codeline>
+<codeline lineno="239"><highlight class="normal"></highlight></codeline>
+<codeline lineno="247"><highlight class="normal">int32_t</highlight></codeline>
+<codeline lineno="248"><highlight class="normal"><ref refid="Driver__DVP_8h_1a2fa6028ead8cec57070c28943e2f41b0" kindref="member">DVP_GetError</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*pDvpDev,<sp/>uint32_t<sp/>*pError);</highlight></codeline>
+<codeline lineno="249"><highlight class="normal"></highlight></codeline>
+<codeline lineno="255"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/><ref refid="Driver__DVP_8h_1a5fe6dd3874692474b9fc047b24d0ee75" kindref="member">DVP0</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="256"><highlight class="normal"></highlight></codeline>
+<codeline lineno="262"><highlight class="normal">uint32_t<sp/><ref refid="Driver__DVP_8h_1a706de93e7591af19ca24e7b293436d48" kindref="member">DVP0_Buf</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="263"><highlight class="normal"></highlight></codeline>
+<codeline lineno="264"><highlight class="normal"></highlight></codeline>
+<codeline lineno="265"><highlight class="normal"></highlight><highlight class="preprocessor">#endif<sp/></highlight><highlight class="comment">/*<sp/>__DRIVER_DVP_H<sp/>*/</highlight><highlight class="preprocessor"></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="266"><highlight class="normal"></highlight></codeline>
+<codeline lineno="267"><highlight class="normal"></highlight></codeline>
+    </programlisting>
+    <location file="arcs-base/hal/chip/arcs/include/Driver_DVP.h"/>
+  </compounddef>
+</doxygen>

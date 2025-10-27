@@ -1,0 +1,110 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="mrpc__lwip__api__server_8h" kind="file" language="C++">
+    <compoundname>mrpc_lwip_api_server.h</compoundname>
+    <includes refid="mrpc__server_8h" local="yes">mrpc_server.h</includes>
+    <incdepgraph>
+      <node id="4">
+        <label>mrpc.h</label>
+        <link refid="mrpc_8h"/>
+      </node>
+      <node id="1">
+        <label>arcs-base/hal/chip/arcs/include/ipc/mrpc_lwip_api_server.h</label>
+        <link refid="mrpc__lwip__api__server_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>mrpc_server.h</label>
+        <link refid="mrpc__server_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+      </node>
+      <node id="3">
+        <label>ls_err.h</label>
+      </node>
+    </incdepgraph>
+    <sectiondef kind="enum">
+      <memberdef kind="enum" id="mrpc__lwip__api__server_8h_1aa3d70ed580682dd87baa435e4dc4c6fd" prot="public" static="no" strong="no">
+        <type></type>
+        <name>ipc_msg_id_lwip_t</name>
+        <enumvalue id="mrpc__lwip__api__server_8h_1aa3d70ed580682dd87baa435e4dc4c6fda85db634d09a6d8ed706a36cd25f1ee31" prot="public">
+          <name>MRPC_MSG_ID_LWIP_START</name>
+          <initializer>= MRPC_SERVICE_TYPE_LWIP &lt;&lt; 24</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="mrpc__lwip__api__server_8h_1aa3d70ed580682dd87baa435e4dc4c6fda864b1f868738c7e080f0caa8d32a821f" prot="public">
+          <name>MRPC_MSG_ID_LWIP_PBUF_ALLOC</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="mrpc__lwip__api__server_8h_1aa3d70ed580682dd87baa435e4dc4c6fda96b7f6eebff6820a2518551578bdb584" prot="public">
+          <name>MRPC_MSG_ID_LWIP_PBUF_FREE</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="mrpc__lwip__api__server_8h_1aa3d70ed580682dd87baa435e4dc4c6fda8e1f46e69d63d44ebfda2a57a2d9cef8" prot="public">
+          <name>MRPC_MSG_ID_LWIP_MAX</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/ipc/mrpc_lwip_api_server.h" line="6" column="1" bodyfile="arcs-base/hal/chip/arcs/include/ipc/mrpc_lwip_api_server.h" bodystart="7" bodyend="12"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="var">
+      <memberdef kind="variable" id="mrpc__lwip__api__server_8h_1a7821458804c30c890900972d48af989e" prot="public" static="no" extern="yes" mutable="no">
+        <type><ref refid="mrpc__server_8h_1ac7f6e892b9a3eeba9c992700be661025" kindref="member">mrpc_msg_handler_t</ref></type>
+        <definition>mrpc_msg_handler_t mrpc_msg_lwip_handlers[MRPC_MSG_ID_LWIP_MAX - MRPC_MSG_ID_LWIP_START]</definition>
+        <argsstring>[MRPC_MSG_ID_LWIP_MAX - MRPC_MSG_ID_LWIP_START]</argsstring>
+        <name>mrpc_msg_lwip_handlers</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/ipc/mrpc_lwip_api_server.h" line="14" column="27" declfile="arcs-base/hal/chip/arcs/include/ipc/mrpc_lwip_api_server.h" declline="14" declcolumn="27"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="preprocessor">#ifndef<sp/>__MRPC_LWIP_API_SERVER_H__</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="2"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>__MRPC_LWIP_API_SERVER_H__</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="3"><highlight class="normal"></highlight></codeline>
+<codeline lineno="4"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="mrpc__server_8h" kindref="compound">mrpc_server.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="5"><highlight class="normal"></highlight></codeline>
+<codeline lineno="6" refid="mrpc__lwip__api__server_8h_1aa3d70ed580682dd87baa435e4dc4c6fd" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">enum</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="7"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="8" refid="mrpc__lwip__api__server_8h_1aa3d70ed580682dd87baa435e4dc4c6fda85db634d09a6d8ed706a36cd25f1ee31" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="mrpc__lwip__api__server_8h_1aa3d70ed580682dd87baa435e4dc4c6fda85db634d09a6d8ed706a36cd25f1ee31" kindref="member">MRPC_MSG_ID_LWIP_START</ref><sp/>=<sp/><ref refid="mrpc_8h_1a83e8bc15645f9d99ab91a152bb3dc8cea8bed63791c5388bcc7453dac50b7b919" kindref="member">MRPC_SERVICE_TYPE_LWIP</ref><sp/>&lt;&lt;<sp/>24,</highlight></codeline>
+<codeline lineno="9" refid="mrpc__lwip__api__server_8h_1aa3d70ed580682dd87baa435e4dc4c6fda864b1f868738c7e080f0caa8d32a821f" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="mrpc__lwip__api__server_8h_1aa3d70ed580682dd87baa435e4dc4c6fda864b1f868738c7e080f0caa8d32a821f" kindref="member">MRPC_MSG_ID_LWIP_PBUF_ALLOC</ref>,</highlight></codeline>
+<codeline lineno="10" refid="mrpc__lwip__api__server_8h_1aa3d70ed580682dd87baa435e4dc4c6fda96b7f6eebff6820a2518551578bdb584" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="mrpc__lwip__api__server_8h_1aa3d70ed580682dd87baa435e4dc4c6fda96b7f6eebff6820a2518551578bdb584" kindref="member">MRPC_MSG_ID_LWIP_PBUF_FREE</ref>,</highlight></codeline>
+<codeline lineno="11"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="mrpc__lwip__api__server_8h_1aa3d70ed580682dd87baa435e4dc4c6fda8e1f46e69d63d44ebfda2a57a2d9cef8" kindref="member">MRPC_MSG_ID_LWIP_MAX</ref></highlight></codeline>
+<codeline lineno="12" refid="mrpc__lwip__api__server_8h_1aa3d70ed580682dd87baa435e4dc4c6fda8e1f46e69d63d44ebfda2a57a2d9cef8" refkind="member"><highlight class="normal">}<sp/><ref refid="mrpc__lwip__api__server_8h_1aa3d70ed580682dd87baa435e4dc4c6fd" kindref="member">ipc_msg_id_lwip_t</ref>;</highlight></codeline>
+<codeline lineno="13"><highlight class="normal"></highlight></codeline>
+<codeline lineno="14"><highlight class="normal"></highlight><highlight class="keyword">extern</highlight><highlight class="normal"><sp/><ref refid="mrpc__server_8h_1ac7f6e892b9a3eeba9c992700be661025" kindref="member">mrpc_msg_handler_t</ref><sp/><ref refid="mrpc__lwip__api__server_8h_1a7821458804c30c890900972d48af989e" kindref="member">mrpc_msg_lwip_handlers</ref>[<ref refid="mrpc__lwip__api__server_8h_1aa3d70ed580682dd87baa435e4dc4c6fda8e1f46e69d63d44ebfda2a57a2d9cef8" kindref="member">MRPC_MSG_ID_LWIP_MAX</ref><sp/>-<sp/><ref refid="mrpc__lwip__api__server_8h_1aa3d70ed580682dd87baa435e4dc4c6fda85db634d09a6d8ed706a36cd25f1ee31" kindref="member">MRPC_MSG_ID_LWIP_START</ref>];</highlight></codeline>
+<codeline lineno="15"><highlight class="normal"></highlight></codeline>
+<codeline lineno="16"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight></codeline>
+    </programlisting>
+    <location file="arcs-base/hal/chip/arcs/include/ipc/mrpc_lwip_api_server.h"/>
+  </compounddef>
+</doxygen>

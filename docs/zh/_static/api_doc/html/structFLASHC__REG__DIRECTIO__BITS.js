@@ -1,0 +1,26 @@
+var structFLASHC__REG__DIRECTIO__BITS =
+[
+    [ "CS_I", "structFLASHC__REG__DIRECTIO__BITS.html#a75ff2358d64e190c151409ca6c5ca82c", null ],
+    [ "CS_O", "structFLASHC__REG__DIRECTIO__BITS.html#a6e6b098850aae4738b120aa4b4518fbd", null ],
+    [ "CS_OE", "structFLASHC__REG__DIRECTIO__BITS.html#a5a1175b7a97b52aab2b071e1d708f88a", null ],
+    [ "DIRECTIOEN", "structFLASHC__REG__DIRECTIO__BITS.html#a381034af8b6ec101ec3ee00ee30eb6c0", null ],
+    [ "HOLD_I", "structFLASHC__REG__DIRECTIO__BITS.html#abcf53fd8adb2745db00a40e353b02ebd", null ],
+    [ "HOLD_O", "structFLASHC__REG__DIRECTIO__BITS.html#abb5f6e5e69c7bb17e241983c8be24208", null ],
+    [ "HOLD_OE", "structFLASHC__REG__DIRECTIO__BITS.html#a0821d4576fdab2d29c4a24b0be2ed567", null ],
+    [ "MISO_I", "structFLASHC__REG__DIRECTIO__BITS.html#ae2f32b34109b57b9542c3f1eb0864af9", null ],
+    [ "MISO_O", "structFLASHC__REG__DIRECTIO__BITS.html#a7004733aa9ebc68241cf7842c011449f", null ],
+    [ "MISO_OE", "structFLASHC__REG__DIRECTIO__BITS.html#adcf690029b32eeee08d9f58291c73550", null ],
+    [ "MOSI_I", "structFLASHC__REG__DIRECTIO__BITS.html#a659ddf978bc85c7f96ec500e649b5b41", null ],
+    [ "MOSI_O", "structFLASHC__REG__DIRECTIO__BITS.html#af91d5f0112f180f9d7a1bca894e74a2a", null ],
+    [ "MOSI_OE", "structFLASHC__REG__DIRECTIO__BITS.html#a0ef70957a4928d89d8b52cb4ae739ea7", null ],
+    [ "RESV_14_15", "structFLASHC__REG__DIRECTIO__BITS.html#abfa46947e81ba26c95a987252a2db37a", null ],
+    [ "RESV_22_23", "structFLASHC__REG__DIRECTIO__BITS.html#a9eb92c8fe94629b69eef924f8109b115", null ],
+    [ "RESV_25_31", "structFLASHC__REG__DIRECTIO__BITS.html#ad26b397eabefbbf6fab3b9634818de6a", null ],
+    [ "RESV_6_7", "structFLASHC__REG__DIRECTIO__BITS.html#a65b9bfd55b97cabf325ab8d6313719c9", null ],
+    [ "SCLK_I", "structFLASHC__REG__DIRECTIO__BITS.html#a98a8d045d3dd32a9205d7b4dbc44f14d", null ],
+    [ "SCLK_O", "structFLASHC__REG__DIRECTIO__BITS.html#ad3c992d2221fa1e38681e2cbdee6d992", null ],
+    [ "SCLK_OE", "structFLASHC__REG__DIRECTIO__BITS.html#a627e12e2c32b9e4fb847879271011462", null ],
+    [ "WP_I", "structFLASHC__REG__DIRECTIO__BITS.html#a85598bdff4342457c6f60523b361c9fc", null ],
+    [ "WP_O", "structFLASHC__REG__DIRECTIO__BITS.html#a8c3898d01911b9420a956629247a876e", null ],
+    [ "WP_OE", "structFLASHC__REG__DIRECTIO__BITS.html#a31c58642d77a86a516980248b1a1dbea", null ]
+];

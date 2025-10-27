@@ -1,0 +1,4 @@
+var structWIFI__LA__REG__TRIGGER__VALUE1__BITS =
+[
+    [ "TRIGGER_VALUE1", "structWIFI__LA__REG__TRIGGER__VALUE1__BITS.html#a31b09692dea1232adc9b272152ff31a9", null ]
+];

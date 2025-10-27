@@ -1,0 +1,6 @@
+var structNEW__DFE__REG__DSSS__CORR__RESERVED0__BITS =
+[
+    [ "REG_POWER_TH_1ST", "structNEW__DFE__REG__DSSS__CORR__RESERVED0__BITS.html#a9a3a6cde67410331a0a9b1ede43217a2", null ],
+    [ "REG_POWER_TH_5ST", "structNEW__DFE__REG__DSSS__CORR__RESERVED0__BITS.html#aed45c21cacf542d0101d383e85093c30", null ],
+    [ "RESV_8_31", "structNEW__DFE__REG__DSSS__CORR__RESERVED0__BITS.html#a281ab3464c3869f5961a5d18f4010f34", null ]
+];

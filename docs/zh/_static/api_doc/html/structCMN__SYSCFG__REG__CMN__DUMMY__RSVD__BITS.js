@@ -1,0 +1,4 @@
+var structCMN__SYSCFG__REG__CMN__DUMMY__RSVD__BITS =
+[
+    [ "CMN_DUMMY_RSVD", "structCMN__SYSCFG__REG__CMN__DUMMY__RSVD__BITS.html#a7f019f088207531e81e1d06c89385997", null ]
+];

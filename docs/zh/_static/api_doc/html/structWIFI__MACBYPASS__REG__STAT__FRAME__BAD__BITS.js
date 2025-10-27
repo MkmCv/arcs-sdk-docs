@@ -1,0 +1,4 @@
+var structWIFI__MACBYPASS__REG__STAT__FRAME__BAD__BITS =
+[
+    [ "STAT_FRAME_BAD", "structWIFI__MACBYPASS__REG__STAT__FRAME__BAD__BITS.html#a79a41757adf9765401fffe4f99276983", null ]
+];

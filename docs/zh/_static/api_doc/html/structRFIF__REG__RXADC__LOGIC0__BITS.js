@@ -1,0 +1,22 @@
+var structRFIF__REG__RXADC__LOGIC0__BITS =
+[
+    [ "REG_RXADC_DL_CTRL", "structRFIF__REG__RXADC__LOGIC0__BITS.html#aaa04ced84734e84dd5a180eb50240096", null ],
+    [ "REG_RXADC_ENI", "structRFIF__REG__RXADC__LOGIC0__BITS.html#ab154a6ec6b18a57f7c4e0f7725f328f5", null ],
+    [ "REG_RXADC_ENQ", "structRFIF__REG__RXADC__LOGIC0__BITS.html#a92fa43cc84ee16375bf916888279522f", null ],
+    [ "REG_RXADC_REFBUF_EN", "structRFIF__REG__RXADC__LOGIC0__BITS.html#ae6777c7e6b1cf20d66fd0d982927ccb4", null ],
+    [ "REG_RXADC_REFBUF_OPA_EN", "structRFIF__REG__RXADC__LOGIC0__BITS.html#aeb6aa2c5c2767855da234e50095b249b", null ],
+    [ "REG_RXADC_REFBUF_RES_SEL_BT_0", "structRFIF__REG__RXADC__LOGIC0__BITS.html#a1b64ec9519a4b4e957489a53a50ea13d", null ],
+    [ "REG_RXADC_REFBUF_RES_SEL_BT_1", "structRFIF__REG__RXADC__LOGIC0__BITS.html#abec8fa7112f3b162c8691c8dedec1afa", null ],
+    [ "REG_RXADC_REFBUF_RES_SEL_WF", "structRFIF__REG__RXADC__LOGIC0__BITS.html#a56ca52d262203bd231eef00dc6672a36", null ],
+    [ "REG_RXADC_VR_EN", "structRFIF__REG__RXADC__LOGIC0__BITS.html#ae3a1c4e35946dab8aa817376133c81ff", null ],
+    [ "REG_RXADC_VR_FC", "structRFIF__REG__RXADC__LOGIC0__BITS.html#a568e31e0269305af9546758c4df22388", null ],
+    [ "RESV_26_31", "structRFIF__REG__RXADC__LOGIC0__BITS.html#aa0bac48a736b49a67d97a8331e6cb1a6", null ],
+    [ "RXADC_DL_CTRL_FORCE", "structRFIF__REG__RXADC__LOGIC0__BITS.html#a6cfd4b00bb35485dd93dee387cf46bf0", null ],
+    [ "RXADC_ENI_FORCE", "structRFIF__REG__RXADC__LOGIC0__BITS.html#aa1f248047f2bedb8cd50734cc19b3463", null ],
+    [ "RXADC_ENQ_FORCE", "structRFIF__REG__RXADC__LOGIC0__BITS.html#acdb534c2c4125095a13b18c18972293f", null ],
+    [ "RXADC_REFBUF_EN_FORCE", "structRFIF__REG__RXADC__LOGIC0__BITS.html#ac2344073c537a6a054cea9cfcd6fe833", null ],
+    [ "RXADC_REFBUF_OPA_EN_FORCE", "structRFIF__REG__RXADC__LOGIC0__BITS.html#a847be4a0273341b73407439b5e03cd24", null ],
+    [ "RXADC_REFBUF_RES_SEL_FORCE", "structRFIF__REG__RXADC__LOGIC0__BITS.html#a60f76ea24ed3f0eb360e58a8fa1caf80", null ],
+    [ "RXADC_VR_EN_FORCE", "structRFIF__REG__RXADC__LOGIC0__BITS.html#a19e85cc68dc12e569e09b5d416445f03", null ],
+    [ "RXADC_VR_FC_FORCE", "structRFIF__REG__RXADC__LOGIC0__BITS.html#a26e41a5f008da0521a86be90404ebe3d", null ]
+];

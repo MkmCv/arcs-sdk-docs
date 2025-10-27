@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="group____CRM__DUALTIMER" kind="group">
+    <compoundname>_CRM_DUALTIMER</compoundname>
+    <title>DUALTIMER_CLK_FUNC</title>
+    <sectiondef kind="func">
+      <memberdef kind="function" id="group____CRM__DUALTIMER_1gad2079d611dfd10c6e75617e5019a4f07" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>uint32_t</type>
+        <definition>uint32_t CRM_GetDualtimerFreq</definition>
+        <argsstring>()</argsstring>
+        <name>CRM_GetDualtimerFreq</name>
+        <briefdescription>
+<para>Retrieves the current operating frequency of DUALTIMER. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>This function returns the frequency (in Hz) at which the DUALTIMER is currently operating. The frequency is calculated based on the current configuration of the system&apos;s clock sources and the DUALTIMER clock divider settings.</para>
+<para><simplesect kind="return"><para>uint32_t The operating frequency of DUALTIMER in Hertz. If the frequency cannot be determined, or if DUALTIMER is not properly configured, the function may return 0.</para>
+</simplesect>
+<simplesect kind="note"><para>The returned frequency value is dependent on the current state of the system&apos;s clock configuration and the DUALTIMER divider settings. Changes in these parameters can affect the DUALTIMER frequency.</para>
+</simplesect>
+<simplesect kind="warning"><para>Ensure that DUALTIMER and its clock sources are properly configured before calling this function. Calling this function without proper initialization may lead to undefined behavior or incorrect frequency values.</para>
+</simplesect>
+Retrieves the current operating frequency of DUALTIMER.</para>
+<para>This function returns the frequency (in Hz) at which Dualtimer is currently operating. The frequency is determined by the current configuration of the system&apos;s clock sources and the Dualtimer clock divider settings. This value is important for setting up Dualtimer communication parameters.</para>
+<para><simplesect kind="return"><para>uint32_t The operating frequency of Dualtimer in Hertz. If the frequency cannot be determined or if Dualtimer is not properly configured, the function may return 0.</para>
+</simplesect>
+<simplesect kind="note"><para>The returned frequency value is dependent on the current state of the system&apos;s clock configuration. Changes to the clock setup may affect the Dualtimer frequency.</para>
+</simplesect>
+<simplesect kind="warning"><para>This function can call anywhere which get the Dualtimer clock frequency. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/ClockManager.h" line="5475" column="10" bodyfile="arcs-base/hal/chip/arcs/driver/cmu/ClockManager.c" bodystart="2658" bodyend="2664" declfile="arcs-base/hal/chip/arcs/include/ClockManager.h" declline="5475" declcolumn="10"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>DUALTIMER clock control function which can enable, disable or get status from corresponding device, set ip clock source, set ip clock divider, or get ip clock configuration, help you calculate the ip divider parameter when having ip reference clock and desire clock. </para>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+  </compounddef>
+</doxygen>

@@ -1,0 +1,4 @@
+var structBT__CTRL__TOP__REG__BT__CTRL__TEST__SYNCW__CFG1__BITS =
+[
+    [ "REG_SYNCWORD_L", "structBT__CTRL__TOP__REG__BT__CTRL__TEST__SYNCW__CFG1__BITS.html#a48c76e91232251d47975a41f2fa24892", null ]
+];

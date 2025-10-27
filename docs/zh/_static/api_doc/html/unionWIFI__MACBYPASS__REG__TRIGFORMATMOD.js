@@ -1,0 +1,5 @@
+var unionWIFI__MACBYPASS__REG__TRIGFORMATMOD =
+[
+    [ "all", "unionWIFI__MACBYPASS__REG__TRIGFORMATMOD.html#ad14dfc870e9846eb1692661e041691cd", null ],
+    [ "bit", "unionWIFI__MACBYPASS__REG__TRIGFORMATMOD.html#a58aad13a9699c187873ade70c334c4c4", null ]
+];

@@ -1,0 +1,6 @@
+var structNEW__DFE__REG__TPC__CTRL__DCCOMP__I7__BITS =
+[
+    [ "CFG_TPC_DCCOMP_I_14", "structNEW__DFE__REG__TPC__CTRL__DCCOMP__I7__BITS.html#a5ffc18f1698b56183269924b4b20906d", null ],
+    [ "CFG_TPC_DCCOMP_I_15", "structNEW__DFE__REG__TPC__CTRL__DCCOMP__I7__BITS.html#a8bd63146418869defa9dcd2b55201302", null ],
+    [ "RESV_24_31", "structNEW__DFE__REG__TPC__CTRL__DCCOMP__I7__BITS.html#a2346bfda55fa7b606f80848762907225", null ]
+];

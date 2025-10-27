@@ -1,0 +1,8 @@
+var structNEW__DFE__REG__DFE__OFDM__CTRL1__BITS =
+[
+    [ "REG_CORRDET_DC_EN_5ST", "structNEW__DFE__REG__DFE__OFDM__CTRL1__BITS.html#ab1e9c90c75b69629652ced6f2e81befe", null ],
+    [ "REG_CORRDET_LOWTH_5ST", "structNEW__DFE__REG__DFE__OFDM__CTRL1__BITS.html#aa7ad631397184655c596819b0b77debe", null ],
+    [ "REG_CORRDET_RETH_5ST", "structNEW__DFE__REG__DFE__OFDM__CTRL1__BITS.html#a64a6609030dad7bcdead8983bea66035", null ],
+    [ "REG_CORRDET_TH_5ST", "structNEW__DFE__REG__DFE__OFDM__CTRL1__BITS.html#a9471a104f0632cf91f3c478b4c53d80f", null ],
+    [ "RESV_21_31", "structNEW__DFE__REG__DFE__OFDM__CTRL1__BITS.html#a982121b0499ba290028ca3758101c854", null ]
+];

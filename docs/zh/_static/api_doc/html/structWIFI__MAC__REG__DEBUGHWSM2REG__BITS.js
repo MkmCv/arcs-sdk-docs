@@ -1,0 +1,8 @@
+var structWIFI__MAC__REG__DEBUGHWSM2REG__BITS =
+[
+    [ "MACCONTROLCS", "structWIFI__MAC__REG__DEBUGHWSM2REG__BITS.html#a4d1878d14ae6a95ca1b6bf4fd4b4a5fe", null ],
+    [ "RESV_17_23", "structWIFI__MAC__REG__DEBUGHWSM2REG__BITS.html#a6566947ca27d2978a70b0cce687eee88", null ],
+    [ "RESV_6_7", "structWIFI__MAC__REG__DEBUGHWSM2REG__BITS.html#a07284a25740aa855ff0220bf57602fcc", null ],
+    [ "RXCONTROLCS", "structWIFI__MAC__REG__DEBUGHWSM2REG__BITS.html#a5022a471053ce796abe2fb8796a4d7c8", null ],
+    [ "TXCONTROLCS", "structWIFI__MAC__REG__DEBUGHWSM2REG__BITS.html#a4abfe7fa2aed825ff9f767c1425566c1", null ]
+];

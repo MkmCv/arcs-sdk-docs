@@ -1,0 +1,405 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="ipc__slave_8h" kind="file" language="C++">
+    <compoundname>ipc_slave.h</compoundname>
+    <includes local="no">stdint.h</includes>
+    <includes local="no">stdbool.h</includes>
+    <includes refid="ipc__shared_8h" local="yes">ipc_shared.h</includes>
+    <includes local="yes">ipc_msg.h</includes>
+    <includes refid="ipc__config_8h" local="yes">ipc_config.h</includes>
+    <includes local="yes">ipc_mem.h</includes>
+    <includes local="yes">ipc_utils.h</includes>
+    <includedby refid="ipc_8h" local="yes">arcs-base/hal/chip/arcs/include/ipc/ipc.h</includedby>
+    <incdepgraph>
+      <node id="7">
+        <label>ipc_config.h</label>
+        <link refid="ipc__config_8h"/>
+      </node>
+      <node id="4">
+        <label>ipc_shared.h</label>
+        <link refid="ipc__shared_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+      </node>
+      <node id="1">
+        <label>arcs-base/hal/chip/arcs/include/ipc/ipc_slave.h</label>
+        <link refid="ipc__slave_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+        <childnode refid="9" relation="include">
+        </childnode>
+      </node>
+      <node id="5">
+        <label>ipc_core.h</label>
+      </node>
+      <node id="8">
+        <label>ipc_mem.h</label>
+      </node>
+      <node id="6">
+        <label>ipc_msg.h</label>
+      </node>
+      <node id="9">
+        <label>ipc_utils.h</label>
+      </node>
+      <node id="3">
+        <label>stdbool.h</label>
+      </node>
+      <node id="2">
+        <label>stdint.h</label>
+      </node>
+    </incdepgraph>
+    <invincdepgraph>
+      <node id="2">
+        <label>arcs-base/hal/chip/arcs/include/ipc/ipc.h</label>
+        <link refid="ipc_8h"/>
+      </node>
+      <node id="1">
+        <label>arcs-base/hal/chip/arcs/include/ipc/ipc_slave.h</label>
+        <link refid="ipc__slave_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+    </invincdepgraph>
+    <innerclass refid="structipc__slave__cb__tag" prot="public">ipc_slave_cb_tag</innerclass>
+    <innerclass refid="structipc__slave__env__tag" prot="public">ipc_slave_env_tag</innerclass>
+    <sectiondef kind="define">
+      <memberdef kind="define" id="ipc__slave_8h_1a1969db3df768e290835c5f15b8c70e33" prot="public" static="no">
+        <name>IPC_MSG_MGMT</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/ipc/ipc_slave.h" line="27" column="9" bodyfile="arcs-base/hal/chip/arcs/include/ipc/ipc_slave.h" bodystart="27" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="ipc__slave_8h_1a003b848371462821d13f6afb064b1919" prot="public" static="no">
+        <name>IPC_MSG_BUFFER_SIZE</name>
+        <initializer><ref refid="ipc__shared_8h_1a09244f5e072846a65e70a260f72c201d" kindref="member">IPC_C2A_MSG_BUF_SIZE</ref></initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/ipc/ipc_slave.h" line="35" column="9" bodyfile="arcs-base/hal/chip/arcs/include/ipc/ipc_slave.h" bodystart="35" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="enum">
+      <memberdef kind="enum" id="ipc__slave_8h_1a550cb4231d535863c55643bbd2d3c6ba" prot="public" static="no" strong="no">
+        <type></type>
+        <name></name>
+        <enumvalue id="ipc__slave_8h_1a550cb4231d535863c55643bbd2d3c6baafa2fb1675837a464dee6a82ae538c78e" prot="public">
+          <name>IPC_LINK_STATE_INIT</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="ipc__slave_8h_1a550cb4231d535863c55643bbd2d3c6baa9afc0f5a01f4e7f94ee2f68dd93bf1d6" prot="public">
+          <name>IPC_LINK_STATE_READY</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="ipc__slave_8h_1a550cb4231d535863c55643bbd2d3c6baa44db375e61f935d4e5c95c99c14b4981" prot="public">
+          <name>IPC_LINK_STATE_FAIL</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/ipc/ipc_slave.h" line="39" column="1" bodyfile="arcs-base/hal/chip/arcs/include/ipc/ipc_slave.h" bodystart="40" bodyend="44"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="func">
+      <memberdef kind="function" id="ipc__slave_8h_1abc28b9884e4c2a4c0423f0f416c8ad97" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t ipc_slave_init</definition>
+        <argsstring>(struct ipc_slave_cb_tag *cb)</argsstring>
+        <name>ipc_slave_init</name>
+        <param>
+          <type>struct <ref refid="structipc__slave__cb__tag" kindref="compound">ipc_slave_cb_tag</ref> *</type>
+          <declname>cb</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/ipc/ipc_slave.h" line="62" column="9" declfile="arcs-base/hal/chip/arcs/include/ipc/ipc_slave.h" declline="62" declcolumn="9"/>
+      </memberdef>
+      <memberdef kind="function" id="ipc__slave_8h_1ace40c8bb509f3be543fc7f946000b318" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t ipc_slave_wifi_rxdesc_push</definition>
+        <argsstring>(void *data, int32_t size)</argsstring>
+        <name>ipc_slave_wifi_rxdesc_push</name>
+        <param>
+          <type>void *</type>
+          <declname>data</declname>
+        </param>
+        <param>
+          <type>int32_t</type>
+          <declname>size</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/ipc/ipc_slave.h" line="63" column="9" declfile="arcs-base/hal/chip/arcs/include/ipc/ipc_slave.h" declline="63" declcolumn="9"/>
+      </memberdef>
+      <memberdef kind="function" id="ipc__slave_8h_1a0886c47e3d59fe155d2700053133ffa5" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t ipc_slave_wifi_txcfm_push</definition>
+        <argsstring>(void *data, int32_t size)</argsstring>
+        <name>ipc_slave_wifi_txcfm_push</name>
+        <param>
+          <type>void *</type>
+          <declname>data</declname>
+        </param>
+        <param>
+          <type>int32_t</type>
+          <declname>size</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/ipc/ipc_slave.h" line="64" column="9" declfile="arcs-base/hal/chip/arcs/include/ipc/ipc_slave.h" declline="64" declcolumn="9"/>
+      </memberdef>
+      <memberdef kind="function" id="ipc__slave_8h_1a5302c99e8ac87fcb1c67cfdc8090c028" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t ipc_slave_msg_reply</definition>
+        <argsstring>(uint16_t dst_id, uint16_t src_id, int32_t len, void *data)</argsstring>
+        <name>ipc_slave_msg_reply</name>
+        <param>
+          <type>uint16_t</type>
+          <declname>dst_id</declname>
+        </param>
+        <param>
+          <type>uint16_t</type>
+          <declname>src_id</declname>
+        </param>
+        <param>
+          <type>int32_t</type>
+          <declname>len</declname>
+        </param>
+        <param>
+          <type>void *</type>
+          <declname>data</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/ipc/ipc_slave.h" line="65" column="9" declfile="arcs-base/hal/chip/arcs/include/ipc/ipc_slave.h" declline="65" declcolumn="9"/>
+      </memberdef>
+      <memberdef kind="function" id="ipc__slave_8h_1aa14bb6f3656001bd88e6675097941721" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t ipc_slave_msg_push</definition>
+        <argsstring>(uint32_t chan, uint32_t ep_idx, int32_t len, void *data)</argsstring>
+        <name>ipc_slave_msg_push</name>
+        <param>
+          <type>uint32_t</type>
+          <declname>chan</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>ep_idx</declname>
+        </param>
+        <param>
+          <type>int32_t</type>
+          <declname>len</declname>
+        </param>
+        <param>
+          <type>void *</type>
+          <declname>data</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/ipc/ipc_slave.h" line="66" column="9" declfile="arcs-base/hal/chip/arcs/include/ipc/ipc_slave.h" declline="66" declcolumn="9"/>
+      </memberdef>
+      <memberdef kind="function" id="ipc__slave_8h_1a7d330a28192f9dd8a99b508ec41b67e2" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t ipc_slave_print</definition>
+        <argsstring>(char *string, int32_t len)</argsstring>
+        <name>ipc_slave_print</name>
+        <param>
+          <type>char *</type>
+          <declname>string</declname>
+        </param>
+        <param>
+          <type>int32_t</type>
+          <declname>len</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/ipc/ipc_slave.h" line="67" column="9" declfile="arcs-base/hal/chip/arcs/include/ipc/ipc_slave.h" declline="67" declcolumn="9"/>
+      </memberdef>
+      <memberdef kind="function" id="ipc__slave_8h_1a8d3e19af9345033ab20a85e93466bf21" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void ipc_slave_putchar</definition>
+        <argsstring>(char c)</argsstring>
+        <name>ipc_slave_putchar</name>
+        <param>
+          <type>char</type>
+          <declname>c</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/ipc/ipc_slave.h" line="68" column="6" declfile="arcs-base/hal/chip/arcs/include/ipc/ipc_slave.h" declline="68" declcolumn="6"/>
+      </memberdef>
+      <memberdef kind="function" id="ipc__slave_8h_1a880ea2517ef33c7aac2c4a4d0b61c122" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void ipc_slave_release_msg</definition>
+        <argsstring>(void *msg)</argsstring>
+        <name>ipc_slave_release_msg</name>
+        <param>
+          <type>void *</type>
+          <declname>msg</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/ipc/ipc_slave.h" line="69" column="6" declfile="arcs-base/hal/chip/arcs/include/ipc/ipc_slave.h" declline="69" declcolumn="6"/>
+      </memberdef>
+      <memberdef kind="function" id="ipc__slave_8h_1a1942c10562de801485cfa6a7865173f6" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>struct ipc_ep *</type>
+        <definition>struct ipc_ep * ipc_slave_ep_register</definition>
+        <argsstring>(uint32_t ep_idx, ipc_ep_handler_t handler, void *arg)</argsstring>
+        <name>ipc_slave_ep_register</name>
+        <param>
+          <type>uint32_t</type>
+          <declname>ep_idx</declname>
+        </param>
+        <param>
+          <type>ipc_ep_handler_t</type>
+          <declname>handler</declname>
+        </param>
+        <param>
+          <type>void *</type>
+          <declname>arg</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/ipc/ipc_slave.h" line="70" column="14" declfile="arcs-base/hal/chip/arcs/include/ipc/ipc_slave.h" declline="70" declcolumn="14"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>IPC module. </para>
+    </briefdescription>
+    <detaileddescription>
+<para>Copyright (C) ListenAI 2023 </para>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="normal"></highlight></codeline>
+<codeline lineno="12"><highlight class="normal"></highlight><highlight class="preprocessor">#ifndef<sp/>_IPC_SLAVE_H_</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="13"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>_IPC_SLAVE_H_</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="14"><highlight class="normal"></highlight></codeline>
+<codeline lineno="15"><highlight class="normal"></highlight><highlight class="comment">/*</highlight></codeline>
+<codeline lineno="16"><highlight class="comment"><sp/>*<sp/>INCLUDE<sp/>FILES</highlight></codeline>
+<codeline lineno="17"><highlight class="comment"><sp/>****************************************************************************************</highlight></codeline>
+<codeline lineno="18"><highlight class="comment"><sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="19"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;stdint.h&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="20"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;stdbool.h&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="21"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="ipc__shared_8h" kindref="compound">ipc_shared.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="22"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;ipc_msg.h&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="23"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="ipc__config_8h" kindref="compound">ipc_config.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="24"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;ipc_mem.h&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="25"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;ipc_utils.h&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="26"><highlight class="normal"></highlight></codeline>
+<codeline lineno="27" refid="ipc__slave_8h_1a1969db3df768e290835c5f15b8c70e33" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>IPC_MSG_MGMT</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="28"><highlight class="normal"></highlight></codeline>
+<codeline lineno="29"><highlight class="normal"></highlight><highlight class="preprocessor">#ifdef<sp/>IPC_MSG_SEGMENT</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="30"><highlight class="normal"></highlight></codeline>
+<codeline lineno="31"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>IPC_MSG_BUFFER_SIZE<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(IPC_C2A_MSG_BUF_SIZE<sp/>*<sp/>IPC_MSG_SEGMENT_MAX)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="32"><highlight class="normal"></highlight></codeline>
+<codeline lineno="33"><highlight class="normal"></highlight><highlight class="preprocessor">#else</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="34"><highlight class="normal"></highlight></codeline>
+<codeline lineno="35" refid="ipc__slave_8h_1a003b848371462821d13f6afb064b1919" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>IPC_MSG_BUFFER_SIZE<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>IPC_C2A_MSG_BUF_SIZE</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="36"><highlight class="normal"></highlight></codeline>
+<codeline lineno="37"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="38"><highlight class="normal"></highlight></codeline>
+<codeline lineno="39"><highlight class="normal"></highlight><highlight class="keyword">enum</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="40"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="41" refid="ipc__slave_8h_1a550cb4231d535863c55643bbd2d3c6baafa2fb1675837a464dee6a82ae538c78e" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="ipc__slave_8h_1a550cb4231d535863c55643bbd2d3c6baafa2fb1675837a464dee6a82ae538c78e" kindref="member">IPC_LINK_STATE_INIT</ref>,</highlight></codeline>
+<codeline lineno="42" refid="ipc__slave_8h_1a550cb4231d535863c55643bbd2d3c6baa9afc0f5a01f4e7f94ee2f68dd93bf1d6" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="ipc__slave_8h_1a550cb4231d535863c55643bbd2d3c6baa9afc0f5a01f4e7f94ee2f68dd93bf1d6" kindref="member">IPC_LINK_STATE_READY</ref>,</highlight></codeline>
+<codeline lineno="43"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="ipc__slave_8h_1a550cb4231d535863c55643bbd2d3c6baa44db375e61f935d4e5c95c99c14b4981" kindref="member">IPC_LINK_STATE_FAIL</ref></highlight></codeline>
+<codeline lineno="44" refid="ipc__slave_8h_1a550cb4231d535863c55643bbd2d3c6baa44db375e61f935d4e5c95c99c14b4981" refkind="member"><highlight class="normal">};</highlight></codeline>
+<codeline lineno="45"><highlight class="normal"></highlight></codeline>
+<codeline lineno="46"><highlight class="normal"></highlight></codeline>
+<codeline lineno="47" refid="structipc__slave__cb__tag" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="structipc__slave__cb__tag" kindref="compound">ipc_slave_cb_tag</ref></highlight></codeline>
+<codeline lineno="48"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="49" refid="structipc__slave__cb__tag_1abc5187ba57273d250341dbe325d2c6c8" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>int32_t<sp/>(*<ref refid="structipc__slave__cb__tag_1abc5187ba57273d250341dbe325d2c6c8" kindref="member">ipc_wifi_tx</ref>)(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*ecb,<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*<ref refid="structparam" kindref="compound">param</ref>);</highlight></codeline>
+<codeline lineno="50" refid="structipc__slave__cb__tag_1ab06f8e1e188447ba87b3a81075928ee8" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>int32_t<sp/>(*<ref refid="structipc__slave__cb__tag_1ab06f8e1e188447ba87b3a81075928ee8" kindref="member">ipc_wifi_rx_cfm</ref>)(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*ecb,<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*<ref refid="structparam" kindref="compound">param</ref>);</highlight></codeline>
+<codeline lineno="51"><highlight class="normal">};</highlight></codeline>
+<codeline lineno="52"><highlight class="normal"></highlight></codeline>
+<codeline lineno="53" refid="structipc__slave__env__tag" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="structipc__slave__env__tag" kindref="compound">ipc_slave_env_tag</ref></highlight></codeline>
+<codeline lineno="54"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="55"><highlight class="normal"></highlight><highlight class="preprocessor">#ifdef<sp/>IPC_SLAVE_DATA_CHAN_IN_USER_MODE</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="56"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="structipc__slave__cb__tag" kindref="compound">ipc_slave_cb_tag</ref><sp/>cb;</highlight></codeline>
+<codeline lineno="57"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="58" refid="structipc__slave__env__tag_1a04a8177e519c0136d25ebca5bdef4576" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint32_t<sp/><ref refid="structipc__slave__env__tag_1a04a8177e519c0136d25ebca5bdef4576" kindref="member">link_state</ref>;</highlight></codeline>
+<codeline lineno="59"><highlight class="normal">};</highlight></codeline>
+<codeline lineno="60"><highlight class="normal"></highlight></codeline>
+<codeline lineno="61"><highlight class="normal"></highlight></codeline>
+<codeline lineno="62" refid="ipc__slave_8h_1abc28b9884e4c2a4c0423f0f416c8ad97" refkind="member"><highlight class="normal">int32_t<sp/><ref refid="ipc__slave_8h_1abc28b9884e4c2a4c0423f0f416c8ad97" kindref="member">ipc_slave_init</ref>(</highlight><highlight class="keyword">struct</highlight><highlight class="normal"><sp/><ref refid="structipc__slave__cb__tag" kindref="compound">ipc_slave_cb_tag</ref><sp/>*cb);</highlight></codeline>
+<codeline lineno="63" refid="ipc__slave_8h_1ace40c8bb509f3be543fc7f946000b318" refkind="member"><highlight class="normal">int32_t<sp/><ref refid="ipc__slave_8h_1ace40c8bb509f3be543fc7f946000b318" kindref="member">ipc_slave_wifi_rxdesc_push</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*data,<sp/>int32_t<sp/><ref refid="client_2disk__mem_8h_1ab2c6b258f02add8fdf4cfc7c371dd772" kindref="member">size</ref>);</highlight></codeline>
+<codeline lineno="64" refid="ipc__slave_8h_1a0886c47e3d59fe155d2700053133ffa5" refkind="member"><highlight class="normal">int32_t<sp/><ref refid="ipc__slave_8h_1a0886c47e3d59fe155d2700053133ffa5" kindref="member">ipc_slave_wifi_txcfm_push</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*data,<sp/>int32_t<sp/><ref refid="client_2disk__mem_8h_1ab2c6b258f02add8fdf4cfc7c371dd772" kindref="member">size</ref>);</highlight></codeline>
+<codeline lineno="65" refid="ipc__slave_8h_1a5302c99e8ac87fcb1c67cfdc8090c028" refkind="member"><highlight class="normal">int32_t<sp/><ref refid="ipc__slave_8h_1a5302c99e8ac87fcb1c67cfdc8090c028" kindref="member">ipc_slave_msg_reply</ref>(uint16_t<sp/>dst_id,<sp/>uint16_t<sp/>src_id,<sp/>int32_t<sp/>len,<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*data);</highlight></codeline>
+<codeline lineno="66" refid="ipc__slave_8h_1aa14bb6f3656001bd88e6675097941721" refkind="member"><highlight class="normal">int32_t<sp/><ref refid="ipc__slave_8h_1aa14bb6f3656001bd88e6675097941721" kindref="member">ipc_slave_msg_push</ref>(uint32_t<sp/>chan,<sp/>uint32_t<sp/>ep_idx,<sp/>int32_t<sp/>len,<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*data);</highlight></codeline>
+<codeline lineno="67" refid="ipc__slave_8h_1a7d330a28192f9dd8a99b508ec41b67e2" refkind="member"><highlight class="normal">int32_t<sp/><ref refid="ipc__slave_8h_1a7d330a28192f9dd8a99b508ec41b67e2" kindref="member">ipc_slave_print</ref>(</highlight><highlight class="keywordtype">char</highlight><highlight class="normal"><sp/>*</highlight><highlight class="keywordtype">string</highlight><highlight class="normal">,<sp/>int32_t<sp/>len);</highlight></codeline>
+<codeline lineno="68" refid="ipc__slave_8h_1a8d3e19af9345033ab20a85e93466bf21" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="ipc__slave_8h_1a8d3e19af9345033ab20a85e93466bf21" kindref="member">ipc_slave_putchar</ref>(</highlight><highlight class="keywordtype">char</highlight><highlight class="normal"><sp/>c);</highlight></codeline>
+<codeline lineno="69" refid="ipc__slave_8h_1a880ea2517ef33c7aac2c4a4d0b61c122" refkind="member"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="ipc__slave_8h_1a880ea2517ef33c7aac2c4a4d0b61c122" kindref="member">ipc_slave_release_msg</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*<ref refid="client_2disk__mem__urpc_8c_1a251291bdd63168bfdeaa6192aa31c2b3" kindref="member">msg</ref>);</highlight></codeline>
+<codeline lineno="70" refid="ipc__slave_8h_1a1942c10562de801485cfa6a7865173f6" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal">ipc_ep*<sp/><ref refid="ipc__slave_8h_1a1942c10562de801485cfa6a7865173f6" kindref="member">ipc_slave_ep_register</ref>(uint32_t<sp/>ep_idx,<sp/>ipc_ep_handler_t<sp/>handler,<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*arg);</highlight></codeline>
+<codeline lineno="71"><highlight class="normal"></highlight></codeline>
+<codeline lineno="72"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight></codeline>
+    </programlisting>
+    <location file="arcs-base/hal/chip/arcs/include/ipc/ipc_slave.h"/>
+  </compounddef>
+</doxygen>

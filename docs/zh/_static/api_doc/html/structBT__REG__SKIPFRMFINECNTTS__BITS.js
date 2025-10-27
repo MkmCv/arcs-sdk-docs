@@ -1,0 +1,5 @@
+var structBT__REG__SKIPFRMFINECNTTS__BITS =
+[
+    [ "RESV_10_31", "structBT__REG__SKIPFRMFINECNTTS__BITS.html#a0f1b94653991d286ddff4b97594027f6", null ],
+    [ "SKIPFRMFINECNTTS", "structBT__REG__SKIPFRMFINECNTTS__BITS.html#ab912d9ef20d556e2b1ab19329abd2e32", null ]
+];

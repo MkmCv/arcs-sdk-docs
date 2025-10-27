@@ -1,0 +1,5 @@
+var unionWIFI__MACBYPASS__REG__TRIGSOUNDING =
+[
+    [ "all", "unionWIFI__MACBYPASS__REG__TRIGSOUNDING.html#a392896015148d7737a8abba04c851500", null ],
+    [ "bit", "unionWIFI__MACBYPASS__REG__TRIGSOUNDING.html#a76e01d2f9499f48ac2d25c85842c3bb7", null ]
+];

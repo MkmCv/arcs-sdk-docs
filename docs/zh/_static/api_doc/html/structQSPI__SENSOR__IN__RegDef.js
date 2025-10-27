@@ -1,0 +1,28 @@
+var structQSPI__SENSOR__IN__RegDef =
+[
+    [ "REG_ADDR", "structQSPI__SENSOR__IN__RegDef.html#ae1bd446f41ab76a1268ba7d49d325ac9", null ],
+    [ "REG_CMD", "structQSPI__SENSOR__IN__RegDef.html#a2cc82d56557886eba9150e5a2a10ad5e", null ],
+    [ "REG_CONFIG", "structQSPI__SENSOR__IN__RegDef.html#a077184234bfdf39bb15c05aafff471fc", null ],
+    [ "REG_CTRL", "structQSPI__SENSOR__IN__RegDef.html#ab2bc24b5c708cfa1b50e6ad4e63c5fdc", null ],
+    [ "REG_DATA", "structQSPI__SENSOR__IN__RegDef.html#a5779d6b72ab5df78e38f58a10c709670", null ],
+    [ "REG_DIRECTIO", "structQSPI__SENSOR__IN__RegDef.html#a4744b5f5c2bc7f70b88991057512718c", null ],
+    [ "REG_IDREV", "structQSPI__SENSOR__IN__RegDef.html#ab100b6ab0f31060fa2671760f0a7bfec", null ],
+    [ "REG_IMAGE_SIZE", "structQSPI__SENSOR__IN__RegDef.html#a7fca553fab366eae5640dace74378077", null ],
+    [ "REG_INTREN", "structQSPI__SENSOR__IN__RegDef.html#a4a30fff525e4ca605efe024bbd74eb5d", null ],
+    [ "REG_INTRST", "structQSPI__SENSOR__IN__RegDef.html#a47fa014242749723c466a9c8e10e1dab", null ],
+    [ "REG_LINE_NUM", "structQSPI__SENSOR__IN__RegDef.html#aaecfb20d8389f56f3f7095059033a21a", null ],
+    [ "REG_MEMCTRL", "structQSPI__SENSOR__IN__RegDef.html#a43c66962297f2c3920d481de3741a807", null ],
+    [ "REG_PACKET_ID", "structQSPI__SENSOR__IN__RegDef.html#a4bc5653bdd5973c962399808328497b0", null ],
+    [ "REG_RESV_0X18_0X1C", "structQSPI__SENSOR__IN__RegDef.html#a885eef8717f0eadac6bc1adee725a150", null ],
+    [ "REG_RESV_0X44_0X4C", "structQSPI__SENSOR__IN__RegDef.html#aa7a908f73fd8703fc5bda7c897470f83", null ],
+    [ "REG_RESV_0X4_0XC", "structQSPI__SENSOR__IN__RegDef.html#ac685fba2d5f2231eedd585576420d8f0", null ],
+    [ "REG_RESV_0X54_0X5C", "structQSPI__SENSOR__IN__RegDef.html#a3c5e6f2034d2663361086523eff7ceb8", null ],
+    [ "REG_SLVDATACNT", "structQSPI__SENSOR__IN__RegDef.html#ad7294627c09c3bec5e10e2fd147edb5d", null ],
+    [ "REG_SLVST", "structQSPI__SENSOR__IN__RegDef.html#a1995a94472b047aed364583ca38b4dbb", null ],
+    [ "REG_SPI_CAMERA_CTRL", "structQSPI__SENSOR__IN__RegDef.html#a5f20ce395ded7ab815941ef4293e5514", null ],
+    [ "REG_STATUS", "structQSPI__SENSOR__IN__RegDef.html#ac569dcd6aaea5e93b28fedc4e5b1db43", null ],
+    [ "REG_SYNC_CODE", "structQSPI__SENSOR__IN__RegDef.html#a7bdef60186af834db9e8e4d3e41f9a11", null ],
+    [ "REG_TIMING", "structQSPI__SENSOR__IN__RegDef.html#aa704a4a25b32d218dc61b704a984afa7", null ],
+    [ "REG_TRANSCTRL", "structQSPI__SENSOR__IN__RegDef.html#a56888e7e4e753d510609adb37609be93", null ],
+    [ "REG_TRANSFMT", "structQSPI__SENSOR__IN__RegDef.html#a343e9ab4efe51bda4d85742b0879a655", null ]
+];

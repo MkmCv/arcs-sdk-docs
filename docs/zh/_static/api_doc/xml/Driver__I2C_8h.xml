@@ -1,0 +1,733 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="Driver__I2C_8h" kind="file" language="C++">
+    <compoundname>Driver_I2C.h</compoundname>
+    <includes refid="Driver__Common_8h" local="yes">Driver_Common.h</includes>
+    <includedby refid="i2c_8c" local="yes">arcs-base/hal/chip/arcs/driver/i2c/i2c.c</includedby>
+    <includedby refid="sensor_8c" local="yes">components/camera/sensors/sensor.c</includedby>
+    <includedby refid="lisa__touch_8c" local="yes">components/touch/lisa_touch.c</includedby>
+    <includedby refid="touch__axs15231b_8c" local="yes">components/touch/touch_axs15231b.c</includedby>
+    <includedby refid="touch__bl6133_8c" local="yes">components/touch/touch_bl6133.c</includedby>
+    <includedby refid="touch__cst328_8c" local="yes">components/touch/touch_cst328.c</includedby>
+    <includedby refid="touch__cst816d_8c" local="yes">components/touch/touch_cst816d.c</includedby>
+    <includedby refid="touch__ft5336_8c" local="yes">components/touch/touch_ft5336.c</includedby>
+    <includedby refid="touch__st77921_8c" local="yes">components/touch/touch_st77921.c</includedby>
+    <incdepgraph>
+      <node id="2">
+        <label>Driver_Common.h</label>
+        <link refid="Driver__Common_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+      </node>
+      <node id="1">
+        <label>arcs-base/hal/chip/arcs/include/Driver_I2C.h</label>
+        <link refid="Driver__I2C_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+      <node id="5">
+        <label>stdbool.h</label>
+      </node>
+      <node id="3">
+        <label>stddef.h</label>
+      </node>
+      <node id="4">
+        <label>stdint.h</label>
+      </node>
+    </incdepgraph>
+    <invincdepgraph>
+      <node id="2">
+        <label>arcs-base/hal/chip/arcs/driver/i2c/i2c.c</label>
+        <link refid="i2c_8c"/>
+      </node>
+      <node id="1">
+        <label>arcs-base/hal/chip/arcs/include/Driver_I2C.h</label>
+        <link refid="Driver__I2C_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+        <childnode refid="9" relation="include">
+        </childnode>
+        <childnode refid="10" relation="include">
+        </childnode>
+      </node>
+      <node id="3">
+        <label>components/camera/sensors/sensor.c</label>
+        <link refid="sensor_8c"/>
+      </node>
+      <node id="4">
+        <label>components/touch/lisa_touch.c</label>
+        <link refid="lisa__touch_8c"/>
+      </node>
+      <node id="5">
+        <label>components/touch/touch_axs15231b.c</label>
+        <link refid="touch__axs15231b_8c"/>
+      </node>
+      <node id="6">
+        <label>components/touch/touch_bl6133.c</label>
+        <link refid="touch__bl6133_8c"/>
+      </node>
+      <node id="7">
+        <label>components/touch/touch_cst328.c</label>
+        <link refid="touch__cst328_8c"/>
+      </node>
+      <node id="8">
+        <label>components/touch/touch_cst816d.c</label>
+        <link refid="touch__cst816d_8c"/>
+      </node>
+      <node id="9">
+        <label>components/touch/touch_ft5336.c</label>
+        <link refid="touch__ft5336_8c"/>
+      </node>
+      <node id="10">
+        <label>components/touch/touch_st77921.c</label>
+        <link refid="touch__st77921_8c"/>
+      </node>
+    </invincdepgraph>
+    <sectiondef kind="define">
+      <memberdef kind="define" id="Driver__I2C_8h_1af09aa8c1c891ebb53dd4b48617976bcc" prot="public" static="no">
+        <name>CSK_I2C_API_VERSION</name>
+        <initializer><ref refid="Driver__Common_8h_1ad534cba282ac5abf1c7b51aa313cc971" kindref="member">CSK_DRIVER_VERSION_MAJOR_MINOR</ref>(1,01)  /* API version */</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_I2C.h" line="10" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_I2C.h" bodystart="10" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__I2C_8h_1adb31d9b1de4c3104be280cbfa77e92c4" prot="public" static="no">
+        <name>CSK_I2C_OWN_ADDRESS</name>
+        <initializer>(0x01)</initializer>
+        <briefdescription>
+<para>Set Own Slave Address; arg = address. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_I2C.h" line="14" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_I2C.h" bodystart="14" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__I2C_8h_1a6078a0d88d064222a4e40219b1a2de3d" prot="public" static="no">
+        <name>CSK_I2C_BUS_SPEED</name>
+        <initializer>(0x02)</initializer>
+        <briefdescription>
+<para>Set Bus Speed; arg = speed. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_I2C.h" line="15" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_I2C.h" bodystart="15" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__I2C_8h_1a41c68cc966d938083906504221e6b974" prot="public" static="no">
+        <name>CSK_I2C_BUS_CLEAR</name>
+        <initializer>(0x03)</initializer>
+        <briefdescription>
+<para>Execute Bus clear: send nine clock pulses. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_I2C.h" line="16" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_I2C.h" bodystart="16" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__I2C_8h_1a0d3f6dbaab362e68de8310947fbd346b" prot="public" static="no">
+        <name>CSK_I2C_ABORT_TRANSFER</name>
+        <initializer>(0x04)</initializer>
+        <briefdescription>
+<para>Abort Master/Slave Transmit/Receive. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_I2C.h" line="17" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_I2C.h" bodystart="17" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__I2C_8h_1ad3061a0e81eee5ab0c7251bd0921322b" prot="public" static="no">
+        <name>CSK_I2C_TRANSMIT_MODE</name>
+        <initializer>(0x06)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>If arg0 = 0, using interrupt to transmit(default) If arg0 = 1, using DMA to transmit </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_I2C.h" line="19" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_I2C.h" bodystart="19" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__I2C_8h_1a1227828c3e32fa0918cdabdb7658a744" prot="public" static="no">
+        <name>CSK_I2C_BUS_SPEED_STANDARD</name>
+        <initializer>(0x01)</initializer>
+        <briefdescription>
+<para>Standard Speed (100kHz) </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_I2C.h" line="23" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_I2C.h" bodystart="23" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__I2C_8h_1a9fbd14d040b0a1ec07d9697662b24e59" prot="public" static="no">
+        <name>CSK_I2C_BUS_SPEED_FAST</name>
+        <initializer>(0x02)</initializer>
+        <briefdescription>
+<para>Fast Speed (400kHz) </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_I2C.h" line="24" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_I2C.h" bodystart="24" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__I2C_8h_1a76e93004032110012648e60cff96f40f" prot="public" static="no">
+        <name>CSK_I2C_BUS_SPEED_FAST_PLUS</name>
+        <initializer>(0x03)</initializer>
+        <briefdescription>
+<para>Fast+ Speed ( 1MHz) </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_I2C.h" line="25" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_I2C.h" bodystart="25" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__I2C_8h_1af08d1adb962267d99cc502d70d32e747" prot="public" static="no">
+        <name>CSK_I2C_ADDRESS_10BIT</name>
+        <initializer>0x0400</initializer>
+        <briefdescription>
+<para>10-bit address flag </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_I2C.h" line="29" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_I2C.h" bodystart="29" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__I2C_8h_1a84c3b04ad321c178f212ff6289e7155d" prot="public" static="no">
+        <name>CSK_I2C_ADDRESS_GC</name>
+        <initializer>0x8000</initializer>
+        <briefdescription>
+<para>General Call flag. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_I2C.h" line="30" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_I2C.h" bodystart="30" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__I2C_8h_1ad7f56bb040fddaa454aea3273686f376" prot="public" static="no">
+        <name>CSK_I2C_EVENT_TRANSFER_DONE</name>
+        <initializer>(1UL &lt;&lt; 0)</initializer>
+        <briefdescription>
+<para>Master/Slave Transmit/Receive finished. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_I2C.h" line="33" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_I2C.h" bodystart="33" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__I2C_8h_1aa0184c6cefbd5f0eab3c26bb5bf9fd36" prot="public" static="no">
+        <name>CSK_I2C_EVENT_TRANSFER_INCOMPLETE</name>
+        <initializer>(1UL &lt;&lt; 1)</initializer>
+        <briefdescription>
+<para>Master/Slave Transmit/Receive incomplete transfer. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_I2C.h" line="34" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_I2C.h" bodystart="34" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__I2C_8h_1adcc581149faa3a769f02d3832377f370" prot="public" static="no">
+        <name>CSK_I2C_EVENT_SLAVE_TRANSMIT</name>
+        <initializer>(1UL &lt;&lt; 2)</initializer>
+        <briefdescription>
+<para>Slave Transmit operation requested. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_I2C.h" line="35" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_I2C.h" bodystart="35" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__I2C_8h_1a2729fa9ff154eba0033f8a5fa8c1e1b5" prot="public" static="no">
+        <name>CSK_I2C_EVENT_SLAVE_RECEIVE</name>
+        <initializer>(1UL &lt;&lt; 3)</initializer>
+        <briefdescription>
+<para>Slave Receive operation requested. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_I2C.h" line="36" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_I2C.h" bodystart="36" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__I2C_8h_1a4b950a0ed6d211935c271d01c64d9c3f" prot="public" static="no">
+        <name>CSK_I2C_EVENT_ADDRESS_NACK</name>
+        <initializer>(1UL &lt;&lt; 4)</initializer>
+        <briefdescription>
+<para>Address not acknowledged from Slave. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_I2C.h" line="37" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_I2C.h" bodystart="37" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__I2C_8h_1a33591b2afffe1ee37d26fd5884e216e6" prot="public" static="no">
+        <name>CSK_I2C_EVENT_GENERAL_CALL</name>
+        <initializer>(1UL &lt;&lt; 5)</initializer>
+        <briefdescription>
+<para>General Call indication. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_I2C.h" line="38" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_I2C.h" bodystart="38" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__I2C_8h_1aef2721a04d7b8ad2b779e4cbcda12e0b" prot="public" static="no">
+        <name>CSK_I2C_EVENT_ARBITRATION_LOST</name>
+        <initializer>(1UL &lt;&lt; 6)</initializer>
+        <briefdescription>
+<para>Master lost arbitration. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_I2C.h" line="39" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_I2C.h" bodystart="39" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__I2C_8h_1ae3ec39c543ee69f32fb7869adc4120e1" prot="public" static="no">
+        <name>CSK_I2C_EVENT_BUS_ERROR</name>
+        <initializer>(1UL &lt;&lt; 7)</initializer>
+        <briefdescription>
+<para>Bus error detected (START/STOP at illegal position) </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_I2C.h" line="40" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_I2C.h" bodystart="40" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__I2C_8h_1a1c2998ffb87d88a6385a5667cf433089" prot="public" static="no">
+        <name>CSK_I2C_EVENT_BUS_CLEAR</name>
+        <initializer>(1UL &lt;&lt; 8)</initializer>
+        <briefdescription>
+<para>Bus clear finished. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_I2C.h" line="41" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_I2C.h" bodystart="41" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="Driver__I2C_8h_1ab9b03ebb2ce6d25de271a5235a372cb6" prot="public" static="no">
+        <name>CSK_I2C_EVENT_ADDRESS_ACK</name>
+        <initializer>(1UL &lt;&lt; 9)</initializer>
+        <briefdescription>
+<para>Address acknowledged from Slave. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_I2C.h" line="42" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_I2C.h" bodystart="42" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="typedef">
+      <memberdef kind="typedef" id="Driver__I2C_8h_1aa5d25c564bd7dea961b446da33975147" prot="public" static="no">
+        <type>void(*</type>
+        <definition>typedef void(* CSK_I2C_SignalEvent_t) (uint32_t event, void *workspace)</definition>
+        <argsstring>)(uint32_t event, void *workspace)</argsstring>
+        <name>CSK_I2C_SignalEvent_t</name>
+        <briefdescription>
+<para>Pointer to CSK_I2C_SignalEvent : Signal I2C Event. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_I2C.h" line="44" column="9" bodyfile="arcs-base/hal/chip/arcs/include/Driver_I2C.h" bodystart="45" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="func">
+      <memberdef kind="function" id="Driver__I2C_8h_1abe880090ebcad82b860aa192d5da53e0" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="Driver__Common_8h_1a5bb0cc88f57371dda97b753ecd447a99" kindref="member">CSK_DRIVER_VERSION</ref></type>
+        <definition>CSK_DRIVER_VERSION I2C_GetVersion</definition>
+        <argsstring>(void)</argsstring>
+        <name>I2C_GetVersion</name>
+        <param>
+          <type>void</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_I2C.h" line="48" column="1" declfile="arcs-base/hal/chip/arcs/include/Driver_I2C.h" declline="48" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__I2C_8h_1a7a9dde876f039e24d01830a9c6c066ea" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t I2C_Initialize</definition>
+        <argsstring>(void *res, CSK_I2C_SignalEvent_t cb_event, void *workspace)</argsstring>
+        <name>I2C_Initialize</name>
+        <param>
+          <type>void *</type>
+          <declname>res</declname>
+        </param>
+        <param>
+          <type><ref refid="Driver__I2C_8h_1aa5d25c564bd7dea961b446da33975147" kindref="member">CSK_I2C_SignalEvent_t</ref></type>
+          <declname>cb_event</declname>
+        </param>
+        <param>
+          <type>void *</type>
+          <declname>workspace</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_I2C.h" line="51" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/i2c/i2c.c" bodystart="342" bodyend="358" declfile="arcs-base/hal/chip/arcs/include/Driver_I2C.h" declline="51" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__I2C_8h_1a97467908c1422e82d46087e07fadc6aa" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t I2C_Uninitialize</definition>
+        <argsstring>(void *res)</argsstring>
+        <name>I2C_Uninitialize</name>
+        <param>
+          <type>void *</type>
+          <declname>res</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_I2C.h" line="54" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/i2c/i2c.c" bodystart="361" bodyend="377" declfile="arcs-base/hal/chip/arcs/include/Driver_I2C.h" declline="54" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__I2C_8h_1a5226a65bde6cc27b573bb87d39e24c91" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t I2C_PowerControl</definition>
+        <argsstring>(void *res, CSK_POWER_STATE state)</argsstring>
+        <name>I2C_PowerControl</name>
+        <param>
+          <type>void *</type>
+          <declname>res</declname>
+        </param>
+        <param>
+          <type><ref refid="Driver__Common_8h_1acbec325fbdaf2e9c14bb4ddcef23d224" kindref="member">CSK_POWER_STATE</ref></type>
+          <declname>state</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_I2C.h" line="57" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/i2c/i2c.c" bodystart="380" bodyend="485" declfile="arcs-base/hal/chip/arcs/include/Driver_I2C.h" declline="57" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__I2C_8h_1ab1e8ef0020f4b5941d79660194fd928d" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t I2C_MasterTransmit</definition>
+        <argsstring>(void *res, uint32_t addr, const uint8_t *data, uint32_t num, bool xfer_pending)</argsstring>
+        <name>I2C_MasterTransmit</name>
+        <param>
+          <type>void *</type>
+          <declname>res</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>addr</declname>
+        </param>
+        <param>
+          <type>const uint8_t *</type>
+          <declname>data</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>num</declname>
+        </param>
+        <param>
+          <type>bool</type>
+          <declname>xfer_pending</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_I2C.h" line="62" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/i2c/i2c.c" bodystart="488" bodyend="625" declfile="arcs-base/hal/chip/arcs/include/Driver_I2C.h" declline="62" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__I2C_8h_1a5d3b1e505c50a3d07a191d08b758a82a" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t I2C_MasterReceive</definition>
+        <argsstring>(void *res, uint32_t addr, uint8_t *data, uint32_t num, bool xfer_pending)</argsstring>
+        <name>I2C_MasterReceive</name>
+        <param>
+          <type>void *</type>
+          <declname>res</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>addr</declname>
+        </param>
+        <param>
+          <type>uint8_t *</type>
+          <declname>data</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>num</declname>
+        </param>
+        <param>
+          <type>bool</type>
+          <declname>xfer_pending</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_I2C.h" line="66" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/i2c/i2c.c" bodystart="628" bodyend="756" declfile="arcs-base/hal/chip/arcs/include/Driver_I2C.h" declline="66" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__I2C_8h_1ab5fe7711c8e845943af97c50575d0bb2" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t I2C_SlaveTransmit</definition>
+        <argsstring>(void *res, const uint8_t *data, uint32_t num)</argsstring>
+        <name>I2C_SlaveTransmit</name>
+        <param>
+          <type>void *</type>
+          <declname>res</declname>
+        </param>
+        <param>
+          <type>const uint8_t *</type>
+          <declname>data</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>num</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_I2C.h" line="70" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/i2c/i2c.c" bodystart="760" bodyend="802" declfile="arcs-base/hal/chip/arcs/include/Driver_I2C.h" declline="70" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__I2C_8h_1a939666a64b66679bb1e5671b8647b1d8" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t I2C_SlaveReceive</definition>
+        <argsstring>(void *res, uint8_t *data, uint32_t num)</argsstring>
+        <name>I2C_SlaveReceive</name>
+        <param>
+          <type>void *</type>
+          <declname>res</declname>
+        </param>
+        <param>
+          <type>uint8_t *</type>
+          <declname>data</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>num</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_I2C.h" line="73" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/i2c/i2c.c" bodystart="806" bodyend="849" declfile="arcs-base/hal/chip/arcs/include/Driver_I2C.h" declline="73" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__I2C_8h_1a7144d07ce4b2b319f19c40d30e9f22d1" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t I2C_GetDataCount</definition>
+        <argsstring>(void *res)</argsstring>
+        <name>I2C_GetDataCount</name>
+        <param>
+          <type>void *</type>
+          <declname>res</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_I2C.h" line="76" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/i2c/i2c.c" bodystart="852" bodyend="859" declfile="arcs-base/hal/chip/arcs/include/Driver_I2C.h" declline="76" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__I2C_8h_1aebb7c0815f01ec641f9ecf29b4e5b412" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t I2C_Control</definition>
+        <argsstring>(void *res, uint32_t control, uint32_t arg0)</argsstring>
+        <name>I2C_Control</name>
+        <param>
+          <type>void *</type>
+          <declname>res</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>control</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>arg0</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_I2C.h" line="79" column="1" bodyfile="arcs-base/hal/chip/arcs/driver/i2c/i2c.c" bodystart="862" bodyend="1012" declfile="arcs-base/hal/chip/arcs/include/Driver_I2C.h" declline="79" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__I2C_8h_1a69c9befeb5675c0807a2ff77d2fd15cc" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void *</type>
+        <definition>void * I2C0</definition>
+        <argsstring>(void)</argsstring>
+        <name>I2C0</name>
+        <param>
+          <type>void</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_I2C.h" line="81" column="6" bodyfile="arcs-base/hal/chip/arcs/driver/i2c/i2c.c" bodystart="308" bodyend="310" declfile="arcs-base/hal/chip/arcs/include/Driver_I2C.h" declline="81" declcolumn="6"/>
+      </memberdef>
+      <memberdef kind="function" id="Driver__I2C_8h_1a33db6f76cfe903c6d10a16fc317c5d9e" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void *</type>
+        <definition>void * I2C1</definition>
+        <argsstring>(void)</argsstring>
+        <name>I2C1</name>
+        <param>
+          <type>void</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/Driver_I2C.h" line="82" column="6" bodyfile="arcs-base/hal/chip/arcs/driver/i2c/i2c.c" bodystart="312" bodyend="314" declfile="arcs-base/hal/chip/arcs/include/Driver_I2C.h" declline="82" declcolumn="6"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="comment">/*</highlight></codeline>
+<codeline lineno="2"><highlight class="comment"><sp/>*<sp/>Project:<sp/><sp/><sp/><sp/><sp/><sp/>I2C<sp/>(Inter-Integrated<sp/>Circuit)<sp/>Driver<sp/>definitions</highlight></codeline>
+<codeline lineno="3"><highlight class="comment"><sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="4"><highlight class="normal"></highlight></codeline>
+<codeline lineno="5"><highlight class="normal"></highlight><highlight class="preprocessor">#ifndef<sp/>__DRIVER_I2C_H</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="6"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>__DRIVER_I2C_H</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="7"><highlight class="normal"></highlight></codeline>
+<codeline lineno="8"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="Driver__Common_8h" kindref="compound">Driver_Common.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="9"><highlight class="normal"></highlight></codeline>
+<codeline lineno="10" refid="Driver__I2C_8h_1af09aa8c1c891ebb53dd4b48617976bcc" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_I2C_API_VERSION<sp/>CSK_DRIVER_VERSION_MAJOR_MINOR(1,01)<sp/><sp/></highlight><highlight class="comment">/*<sp/>API<sp/>version<sp/>*/</highlight><highlight class="preprocessor"></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="11"><highlight class="normal"></highlight></codeline>
+<codeline lineno="12"><highlight class="normal"></highlight><highlight class="comment">/******<sp/>I2C<sp/>Control<sp/>Codes<sp/>*****/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="13"><highlight class="normal"></highlight></codeline>
+<codeline lineno="14" refid="Driver__I2C_8h_1adb31d9b1de4c3104be280cbfa77e92c4" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_I2C_OWN_ADDRESS<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x01)<sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="15" refid="Driver__I2C_8h_1a6078a0d88d064222a4e40219b1a2de3d" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_I2C_BUS_SPEED<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x02)<sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="16" refid="Driver__I2C_8h_1a41c68cc966d938083906504221e6b974" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_I2C_BUS_CLEAR<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x03)<sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="17" refid="Driver__I2C_8h_1a0d3f6dbaab362e68de8310947fbd346b" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_I2C_ABORT_TRANSFER<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x04)<sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="18"><highlight class="normal"></highlight></codeline>
+<codeline lineno="19"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_I2C_TRANSMIT_MODE<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x06)<sp/><sp/><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="21"><highlight class="normal"></highlight></codeline>
+<codeline lineno="22"><highlight class="normal"></highlight><highlight class="comment">/*-----<sp/>I2C<sp/>Bus<sp/>Speed<sp/>-----*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="23" refid="Driver__I2C_8h_1a1227828c3e32fa0918cdabdb7658a744" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_I2C_BUS_SPEED_STANDARD<sp/><sp/><sp/><sp/><sp/><sp/>(0x01)<sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="24" refid="Driver__I2C_8h_1a9fbd14d040b0a1ec07d9697662b24e59" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_I2C_BUS_SPEED_FAST<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(0x02)<sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="25" refid="Driver__I2C_8h_1a76e93004032110012648e60cff96f40f" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_I2C_BUS_SPEED_FAST_PLUS<sp/><sp/><sp/><sp/><sp/>(0x03)<sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="26"><highlight class="normal"></highlight></codeline>
+<codeline lineno="27"><highlight class="normal"></highlight><highlight class="comment">/******<sp/>I2C<sp/>Address<sp/>Flags<sp/>*****/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="28"><highlight class="normal"></highlight></codeline>
+<codeline lineno="29" refid="Driver__I2C_8h_1af08d1adb962267d99cc502d70d32e747" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_I2C_ADDRESS_10BIT<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>0x0400<sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="30" refid="Driver__I2C_8h_1a84c3b04ad321c178f212ff6289e7155d" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_I2C_ADDRESS_GC<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>0x8000<sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="31"><highlight class="normal"></highlight></codeline>
+<codeline lineno="32"><highlight class="normal"></highlight><highlight class="comment">/******<sp/>I2C<sp/>Event<sp/>*****/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="33" refid="Driver__I2C_8h_1ad7f56bb040fddaa454aea3273686f376" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_I2C_EVENT_TRANSFER_DONE<sp/><sp/><sp/><sp/><sp/><sp/><sp/>(1UL<sp/>&lt;&lt;<sp/>0)<sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="34" refid="Driver__I2C_8h_1aa0184c6cefbd5f0eab3c26bb5bf9fd36" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_I2C_EVENT_TRANSFER_INCOMPLETE<sp/>(1UL<sp/>&lt;&lt;<sp/>1)<sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="35" refid="Driver__I2C_8h_1adcc581149faa3a769f02d3832377f370" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_I2C_EVENT_SLAVE_TRANSMIT<sp/><sp/><sp/><sp/><sp/><sp/>(1UL<sp/>&lt;&lt;<sp/>2)<sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="36" refid="Driver__I2C_8h_1a2729fa9ff154eba0033f8a5fa8c1e1b5" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_I2C_EVENT_SLAVE_RECEIVE<sp/><sp/><sp/><sp/><sp/><sp/><sp/>(1UL<sp/>&lt;&lt;<sp/>3)<sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="37" refid="Driver__I2C_8h_1a4b950a0ed6d211935c271d01c64d9c3f" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_I2C_EVENT_ADDRESS_NACK<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(1UL<sp/>&lt;&lt;<sp/>4)<sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="38" refid="Driver__I2C_8h_1a33591b2afffe1ee37d26fd5884e216e6" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_I2C_EVENT_GENERAL_CALL<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(1UL<sp/>&lt;&lt;<sp/>5)<sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="39" refid="Driver__I2C_8h_1aef2721a04d7b8ad2b779e4cbcda12e0b" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_I2C_EVENT_ARBITRATION_LOST<sp/><sp/><sp/><sp/>(1UL<sp/>&lt;&lt;<sp/>6)<sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="40" refid="Driver__I2C_8h_1ae3ec39c543ee69f32fb7869adc4120e1" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_I2C_EVENT_BUS_ERROR<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(1UL<sp/>&lt;&lt;<sp/>7)<sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="41" refid="Driver__I2C_8h_1a1c2998ffb87d88a6385a5667cf433089" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_I2C_EVENT_BUS_CLEAR<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(1UL<sp/>&lt;&lt;<sp/>8)<sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="42" refid="Driver__I2C_8h_1ab9b03ebb2ce6d25de271a5235a372cb6" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>CSK_I2C_EVENT_ADDRESS_ACK<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(1UL<sp/>&lt;&lt;<sp/>9)<sp/><sp/><sp/></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="43"><highlight class="normal"></highlight></codeline>
+<codeline lineno="44" refid="Driver__I2C_8h_1aa5d25c564bd7dea961b446da33975147" refkind="member"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/>void</highlight></codeline>
+<codeline lineno="45"><highlight class="normal">(*<ref refid="Driver__I2C_8h_1aa5d25c564bd7dea961b446da33975147" kindref="member">CSK_I2C_SignalEvent_t</ref>)(uint32_t<sp/>event,<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/>workspace);<sp/></highlight></codeline>
+<codeline lineno="46"><highlight class="normal"></highlight></codeline>
+<codeline lineno="47"><highlight class="normal"><ref refid="Driver__Common_8h_1a5bb0cc88f57371dda97b753ecd447a99" kindref="member">CSK_DRIVER_VERSION</ref></highlight></codeline>
+<codeline lineno="48" refid="Driver__I2C_8h_1abe880090ebcad82b860aa192d5da53e0" refkind="member"><highlight class="normal"><ref refid="Driver__I2C_8h_1abe880090ebcad82b860aa192d5da53e0" kindref="member">I2C_GetVersion</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="49"><highlight class="normal"></highlight></codeline>
+<codeline lineno="50"><highlight class="normal">int32_t</highlight></codeline>
+<codeline lineno="51"><highlight class="normal"><ref refid="Driver__I2C_8h_1a7a9dde876f039e24d01830a9c6c066ea" kindref="member">I2C_Initialize</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/>res,<sp/><ref refid="Driver__I2C_8h_1aa5d25c564bd7dea961b446da33975147" kindref="member">CSK_I2C_SignalEvent_t</ref><sp/>cb_event,<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/>workspace);</highlight></codeline>
+<codeline lineno="52"><highlight class="normal"></highlight></codeline>
+<codeline lineno="53"><highlight class="normal">int32_t</highlight></codeline>
+<codeline lineno="54"><highlight class="normal"><ref refid="Driver__I2C_8h_1a97467908c1422e82d46087e07fadc6aa" kindref="member">I2C_Uninitialize</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/>res);</highlight></codeline>
+<codeline lineno="55"><highlight class="normal"></highlight></codeline>
+<codeline lineno="56"><highlight class="normal">int32_t</highlight></codeline>
+<codeline lineno="57"><highlight class="normal"><ref refid="Driver__I2C_8h_1a5226a65bde6cc27b573bb87d39e24c91" kindref="member">I2C_PowerControl</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/>res,<sp/><ref refid="Driver__Common_8h_1acbec325fbdaf2e9c14bb4ddcef23d224" kindref="member">CSK_POWER_STATE</ref><sp/>state);</highlight></codeline>
+<codeline lineno="58"><highlight class="normal"></highlight></codeline>
+<codeline lineno="59"><highlight class="normal"></highlight><highlight class="comment">//<sp/>xfer_pending<sp/>=<sp/>0,<sp/>will<sp/>send<sp/>stop<sp/>condition<sp/>in<sp/>this<sp/>transmit</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="60"><highlight class="normal"></highlight><highlight class="comment">//<sp/>xfer_pending<sp/>=<sp/>1,<sp/>won&apos;t<sp/>send<sp/>stop<sp/>condition</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="61"><highlight class="normal">int32_t</highlight></codeline>
+<codeline lineno="62"><highlight class="normal"><ref refid="Driver__I2C_8h_1ab1e8ef0020f4b5941d79660194fd928d" kindref="member">I2C_MasterTransmit</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/>res,<sp/>uint32_t<sp/><ref refid="img__stream_8h_1ab439e3a90339e2e8ca8f82d4557a34e5" kindref="member">addr</ref>,<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>uint8_t*<sp/>data,<sp/>uint32_t<sp/>num,</highlight></codeline>
+<codeline lineno="63"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>xfer_pending);</highlight></codeline>
+<codeline lineno="64"><highlight class="normal"></highlight></codeline>
+<codeline lineno="65"><highlight class="normal">int32_t</highlight></codeline>
+<codeline lineno="66"><highlight class="normal"><ref refid="Driver__I2C_8h_1a5d3b1e505c50a3d07a191d08b758a82a" kindref="member">I2C_MasterReceive</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/>res,<sp/>uint32_t<sp/><ref refid="img__stream_8h_1ab439e3a90339e2e8ca8f82d4557a34e5" kindref="member">addr</ref>,<sp/>uint8_t*<sp/>data,<sp/>uint32_t<sp/>num,</highlight></codeline>
+<codeline lineno="67"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/>xfer_pending);</highlight></codeline>
+<codeline lineno="68"><highlight class="normal"></highlight></codeline>
+<codeline lineno="69"><highlight class="normal">int32_t</highlight></codeline>
+<codeline lineno="70"><highlight class="normal"><ref refid="Driver__I2C_8h_1ab5fe7711c8e845943af97c50575d0bb2" kindref="member">I2C_SlaveTransmit</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/>res,<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>uint8_t*<sp/>data,<sp/>uint32_t<sp/>num);</highlight></codeline>
+<codeline lineno="71"><highlight class="normal"></highlight></codeline>
+<codeline lineno="72"><highlight class="normal">int32_t</highlight></codeline>
+<codeline lineno="73"><highlight class="normal"><ref refid="Driver__I2C_8h_1a939666a64b66679bb1e5671b8647b1d8" kindref="member">I2C_SlaveReceive</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/>res,<sp/>uint8_t*<sp/>data,<sp/>uint32_t<sp/>num);</highlight></codeline>
+<codeline lineno="74"><highlight class="normal"></highlight></codeline>
+<codeline lineno="75"><highlight class="normal">int32_t</highlight></codeline>
+<codeline lineno="76"><highlight class="normal"><ref refid="Driver__I2C_8h_1a7144d07ce4b2b319f19c40d30e9f22d1" kindref="member">I2C_GetDataCount</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/>res);</highlight></codeline>
+<codeline lineno="77"><highlight class="normal"></highlight></codeline>
+<codeline lineno="78"><highlight class="normal">int32_t</highlight></codeline>
+<codeline lineno="79"><highlight class="normal"><ref refid="Driver__I2C_8h_1aebb7c0815f01ec641f9ecf29b4e5b412" kindref="member">I2C_Control</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/>res,<sp/>uint32_t<sp/>control,<sp/>uint32_t<sp/>arg0);</highlight></codeline>
+<codeline lineno="80"><highlight class="normal"></highlight></codeline>
+<codeline lineno="81"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/><ref refid="Driver__I2C_8h_1a69c9befeb5675c0807a2ff77d2fd15cc" kindref="member">I2C0</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="82"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*<sp/><ref refid="Driver__I2C_8h_1a33db6f76cfe903c6d10a16fc317c5d9e" kindref="member">I2C1</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="83"><highlight class="normal"></highlight></codeline>
+<codeline lineno="84"><highlight class="normal"></highlight><highlight class="preprocessor">#endif<sp/></highlight><highlight class="comment">/*<sp/>__DRIVER_I2C_H<sp/>*/</highlight><highlight class="preprocessor"></highlight></codeline>
+    </programlisting>
+    <location file="arcs-base/hal/chip/arcs/include/Driver_I2C.h"/>
+  </compounddef>
+</doxygen>

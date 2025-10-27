@@ -1,0 +1,217 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="group____CRM__UART0" kind="group">
+    <compoundname>_CRM_UART0</compoundname>
+    <title>UART0_CLK_FUNC</title>
+    <sectiondef kind="func">
+      <memberdef kind="function" id="group____CRM__UART0_1ga23044d61686cbf2c241565d9404ea734" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>uint32_t</type>
+        <definition>static uint32_t HAL_CRM_Uart0ClkIsEnabled</definition>
+        <argsstring>()</argsstring>
+        <name>HAL_CRM_Uart0ClkIsEnabled</name>
+        <briefdescription>
+<para>Checks if the UART0 clock is enabled. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>This inline static function determines whether the clock for the UART0 module is currently enabled. It typically checks a specific bit in a control register and returns the status. This function can be used to verify the clock state of UART0 before performing operations that require the clock to be active.</para>
+<para><simplesect kind="return"><para>uint32_t Returns 1 if the UART0 clock is enabled, and 0 if it is disabled.</para>
+</simplesect>
+<simplesect kind="note"><para>Since this is an inline function, it is expanded at the point of each call, which can lead to increased code size if used frequently. However, inlining often results in faster execution, as the overhead of a function call is eliminated.</para>
+</simplesect>
+<simplesect kind="warning"><para>This function should be used with the understanding that the state of the clock could change immediately after the function call, especially in multi-threaded or interrupt-driven environments. Additional synchronization mechanisms may be needed in such cases. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/ClockManager.h" line="788" column="24" bodyfile="arcs-base/hal/chip/arcs/include/ClockManager.h" bodystart="788" bodyend="790"/>
+      </memberdef>
+      <memberdef kind="function" id="group____CRM__UART0_1gaccf7a4d07d95ae468879faa2291e22aa" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>uint32_t</type>
+        <definition>uint32_t HAL_CRM_SetUart0ClkSrc</definition>
+        <argsstring>(clock_src_name_t src)</argsstring>
+        <name>HAL_CRM_SetUart0ClkSrc</name>
+        <param>
+          <type><ref refid="ClockManager_8h_1a2f21205c9d591004d16d621fbd37ff02" kindref="member">clock_src_name_t</ref></type>
+          <declname>src</declname>
+        </param>
+        <briefdescription>
+<para>Sets the clock source for Uart0. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>This function configures Uart0 to use a specific clock source as defined by the &apos;src&apos; parameter. The &apos;src&apos; parameter should be one of the values defined in the &apos;clock_src_name_t&apos; enumeration, representing the various clock sources available in the system. This allows for flexible configuration of the Uart0 clocking, depending on the system&apos;s requirements and the available clock sources.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>src</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The desired clock source for Uart0. This should be a value from the &apos;clock_src_name_t&apos; enumeration that specifies which clock source to use that Can choose this source -&gt; CRM_IpSrcXtalClk, CRM_IpSrcPeriClk.</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>uint32_t Returns 0 on success, or a non-zero error code on failure. The error code can indicate issues such as an invalid clock source or a failure in applying the new clock source setting.</para>
+</simplesect>
+<simplesect kind="note"><para>The function&apos;s ability to change the clock source may depend on the current state of Uart0 and the system&apos;s clock configuration. It is advisable to ensure that Uart0 is not actively transmitting data when changing its clock source.</para>
+</simplesect>
+<simplesect kind="warning"><para>Using an incorrect or unsupported clock source for Uart0 can lead to communication failures or system instability. Ensure that the selected clock source is compatible with Uart0&apos;s operational requirements. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/ClockManager.h" line="814" column="10" bodyfile="arcs-base/hal/chip/arcs/driver/cmu/ClockManager.c" bodystart="882" bodyend="890" declfile="arcs-base/hal/chip/arcs/include/ClockManager.h" declline="814" declcolumn="10"/>
+      </memberdef>
+      <memberdef kind="function" id="group____CRM__UART0_1ga71dabffb00c11fc31cb4d70e4d45c33b" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int32_t</type>
+        <definition>int32_t HAL_CRM_SetUart0ClkDiv</definition>
+        <argsstring>(uint32_t div_n, uint32_t div_m)</argsstring>
+        <name>HAL_CRM_SetUart0ClkDiv</name>
+        <param>
+          <type>uint32_t</type>
+          <declname>div_n</declname>
+        </param>
+        <param>
+          <type>uint32_t</type>
+          <declname>div_m</declname>
+        </param>
+        <briefdescription>
+<para>Sets the clock divider for Uart0. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>This function configures the clock division for Uart0 by setting the divider ratios to the specified values. The division is defined by &apos;div_n&apos; and &apos;div_m&apos;. These parameters determine how the input clock frequency is divided to derive the desired Uart0 clock frequency.<itemizedlist>
+<listitem><para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>div_n</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The numerator part of the clock division ratio. Specifies the upper part of the division ratio, The div_n select range from [1 - 511].</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+</listitem><listitem><para>*<parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>div_m</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The denominator part of the clock division ratio. Specifies the lower part of the division ratio, The div_m select range from [1 - 1023].</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+</listitem><listitem><para><simplesect kind="return"><para>int32_t Returns 0 on success, or a non-zero error code on failure. The error code typically indicates what went wrong during the configuration process.</para>
+</simplesect>
+<simplesect kind="note"><para>The exact behavior and limitations of the division ratio depend on the specific hardware capabilities and clock configuration. Ensure that the values of &apos;div_n&apos; and &apos;div_m&apos; * are within the valid range for your hardware.</para>
+</simplesect>
+<simplesect kind="warning"><para>Improper configuration of the clock divider might disrupt UART0 communication. It&apos;s important to ensure that &apos;div_n&apos; and &apos;div_m&apos; are set to values that are compatible with the Uart0 specifications and the overall system clock settings. </para>
+</simplesect>
+</para>
+</listitem></itemizedlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/ClockManager.h" line="836" column="9" bodyfile="arcs-base/hal/chip/arcs/driver/cmu/ClockManager.c" bodystart="844" bodyend="858" declfile="arcs-base/hal/chip/arcs/include/ClockManager.h" declline="836" declcolumn="9"/>
+      </memberdef>
+      <memberdef kind="function" id="group____CRM__UART0_1ga1cb99f482c01e3432bb43d24d55b1c12" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>static void HAL_CRM_GetUart0ClkConfig</definition>
+        <argsstring>(clock_src_name_t *src, uint32_t *div_n, uint32_t *div_m)</argsstring>
+        <name>HAL_CRM_GetUart0ClkConfig</name>
+        <param>
+          <type><ref refid="ClockManager_8h_1a2f21205c9d591004d16d621fbd37ff02" kindref="member">clock_src_name_t</ref> *</type>
+          <declname>src</declname>
+        </param>
+        <param>
+          <type>uint32_t *</type>
+          <declname>div_n</declname>
+        </param>
+        <param>
+          <type>uint32_t *</type>
+          <declname>div_m</declname>
+        </param>
+        <briefdescription>
+<para>Retrieves the clock configuration for UART0. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>This inline static function obtains the current clock source and division factors for the UART0 module. The clock source and divider values are returned through the pointer parameters &apos;src&apos;, &apos;div_n&apos;, and&apos;div_m&apos;.<itemizedlist>
+<listitem><para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="out">src</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pointer to a &apos;clock_src_name_t&apos; variable where the clock source will be stored. The clock source is indicated as an enumeration value of type &apos;clock_src_name_t&apos;.</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+</listitem><listitem><para>*<parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="out">div_n</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pointer to a &apos;uint32_t&apos; variable where the numerator of the clock division ratio will be stored.</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+</listitem><listitem><para>*<parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="out">div_m</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Pointer to a &apos;uint32_t&apos; variable where the denominator of the clock division ratio will be stored.</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+</listitem><listitem><para><simplesect kind="note"><para>Being an inline function, &apos;<ref refid="group____CRM__UART0_1ga1cb99f482c01e3432bb43d24d55b1c12" kindref="member">HAL_CRM_GetUart0ClkConfig()</ref>&apos; is expanded at each point of call, which can increase code size but typically reduces execution time by avoiding a function call overhead. Use this function judiciously where performance is critical.</para>
+</simplesect>
+<simplesect kind="warning"><para>Ensure that the pointers passed to this function are valid and point to appropriate memory locations. Passing invalid pointers may lead to undefined behavior, including crashes. Also, consider the potential for race conditions if the clock configuration can be changed by other parts of the program while this function is being executed. </para>
+</simplesect>
+</para>
+</listitem></itemizedlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/ClockManager.h" line="857" column="20" bodyfile="arcs-base/hal/chip/arcs/include/ClockManager.h" bodystart="857" bodyend="868"/>
+      </memberdef>
+      <memberdef kind="function" id="group____CRM__UART0_1gab665919dafc429b11bfd7e0d26c4c9be" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>uint32_t</type>
+        <definition>uint32_t CRM_GetUart0Freq</definition>
+        <argsstring>()</argsstring>
+        <name>CRM_GetUart0Freq</name>
+        <briefdescription>
+<para>Retrieves the current operating frequency of UART0. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>This function returns the frequency (in Hz) at which the UART0 is currently operating. The frequency is calculated based on the current configuration of the system&apos;s clock sources and the UART0 clock divider settings.</para>
+<para><simplesect kind="return"><para>uint32_t The operating frequency of UART0 in Hertz. If the frequency cannot be determined, or if UART0 is not properly configured, the function may return 0.</para>
+</simplesect>
+<simplesect kind="note"><para>The returned frequency value is dependent on the current state of the system&apos;s clock configuration and the UART0 divider settings. Changes in these parameters can affect the UART0 frequency.</para>
+</simplesect>
+<simplesect kind="warning"><para>Ensure that UART0 and its clock sources are properly configured before calling this function. Calling this function without proper initialization may lead to undefined behavior or incorrect frequency values.</para>
+</simplesect>
+Retrieves the current operating frequency of UART0.</para>
+<para>This function returns the frequency (in Hz) at which Uart0 is currently operating. The frequency is determined by the current configuration of the system&apos;s clock sources and the Uart0 clock divider settings. This value is important for setting up Uart0 communication parameters.</para>
+<para><simplesect kind="return"><para>uint32_t The operating frequency of Uart0 in Hertz. If the frequency cannot be determined or if Uart0 is not properly configured, the function may return 0.</para>
+</simplesect>
+<simplesect kind="note"><para>The returned frequency value is dependent on the current state of the system&apos;s clock configuration. Changes to the clock setup may affect the Uart0 frequency.</para>
+</simplesect>
+<simplesect kind="warning"><para>This function can call anywhere which get the Uart0 clock frequency. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/ClockManager.h" line="888" column="10" bodyfile="arcs-base/hal/chip/arcs/driver/cmu/ClockManager.c" bodystart="906" bodyend="918" declfile="arcs-base/hal/chip/arcs/include/ClockManager.h" declline="888" declcolumn="10"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>UART0 clock control function which can enable, disable or get status from corresponding device, set ip clock source, set ip clock divider, or get ip clock configuration, help you calculate the ip divider parameter when having ip reference clock and desire clock. </para>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+  </compounddef>
+</doxygen>

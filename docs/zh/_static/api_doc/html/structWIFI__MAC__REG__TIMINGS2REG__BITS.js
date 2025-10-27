@@ -1,0 +1,6 @@
+var structWIFI__MAC__REG__TIMINGS2REG__BITS =
+[
+    [ "RESV_24_31", "structWIFI__MAC__REG__TIMINGS2REG__BITS.html#afee5b866fca2fc9468a049eabbde3682", null ],
+    [ "SLOTTIME", "structWIFI__MAC__REG__TIMINGS2REG__BITS.html#ad3ce927f013e545fd165d2d17ba85596", null ],
+    [ "SLOTTIMEINMACCLK", "structWIFI__MAC__REG__TIMINGS2REG__BITS.html#a50fe7e25096c2d9d0f5385b36230a347", null ]
+];

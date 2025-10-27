@@ -1,0 +1,5 @@
+var structQSPI__SENSOR__IN__REG__IMAGE__SIZE__BITS =
+[
+    [ "IMAGE_HEIGHT_R", "structQSPI__SENSOR__IN__REG__IMAGE__SIZE__BITS.html#a49c3275ff406634e19be282645843e24", null ],
+    [ "IMAGE_WIDTH_R", "structQSPI__SENSOR__IN__REG__IMAGE__SIZE__BITS.html#ac3313a74e14cfc3202721f4aad021c93", null ]
+];

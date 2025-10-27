@@ -1,0 +1,8 @@
+var structNEW__DFE__REG__DFE__SPUR__CANCEL__CTRL3__BITS =
+[
+    [ "CFG_PARAM_SPUR_COMP_FORCE_OFF", "structNEW__DFE__REG__DFE__SPUR__CANCEL__CTRL3__BITS.html#ae2d27acd4ac389c910e8d96ce2208f43", null ],
+    [ "CFG_PARAM_SPUR_FORCE_EN", "structNEW__DFE__REG__DFE__SPUR__CANCEL__CTRL3__BITS.html#a77d8b02bbac63df893bb6cd1ca7be960", null ],
+    [ "CFG_PARAM_SPUR_FORCE_I", "structNEW__DFE__REG__DFE__SPUR__CANCEL__CTRL3__BITS.html#a32a7103ecf6c319b131534552474de2e", null ],
+    [ "CFG_PARAM_SPUR_FORCE_Q", "structNEW__DFE__REG__DFE__SPUR__CANCEL__CTRL3__BITS.html#ae1c0616a260d0971db9f8be126a91e1b", null ],
+    [ "RESV_26_31", "structNEW__DFE__REG__DFE__SPUR__CANCEL__CTRL3__BITS.html#a06a0e8e68c14fd0efcbbcc710ee47645", null ]
+];

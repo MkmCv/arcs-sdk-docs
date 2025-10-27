@@ -1,0 +1,4 @@
+var structNEW__DFE__REG__CFR__POST__DIG__GAIN__RESERVED1__BITS =
+[
+    [ "RESV_0_31", "structNEW__DFE__REG__CFR__POST__DIG__GAIN__RESERVED1__BITS.html#aff4a83d8272947281fb5f57ef858a09a", null ]
+];

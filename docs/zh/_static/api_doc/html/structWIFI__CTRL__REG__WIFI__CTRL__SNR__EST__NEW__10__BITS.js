@@ -1,0 +1,7 @@
+var structWIFI__CTRL__REG__WIFI__CTRL__SNR__EST__NEW__10__BITS =
+[
+    [ "PARAM_SNRLEVEL_HE_1", "structWIFI__CTRL__REG__WIFI__CTRL__SNR__EST__NEW__10__BITS.html#a42ea932109a5815caea52301f450738d", null ],
+    [ "PARAM_SNRLEVEL_HE_2", "structWIFI__CTRL__REG__WIFI__CTRL__SNR__EST__NEW__10__BITS.html#a7797a958f702244191e4868d8bfee755", null ],
+    [ "PARAM_SNRLEVEL_HE_3", "structWIFI__CTRL__REG__WIFI__CTRL__SNR__EST__NEW__10__BITS.html#a55e03585f7021f9471d69eaa4c4fcd8c", null ],
+    [ "RESV_21_31", "structWIFI__CTRL__REG__WIFI__CTRL__SNR__EST__NEW__10__BITS.html#a5b0bc4d7ec6e2a4253bc8ef3eccdfa2b", null ]
+];

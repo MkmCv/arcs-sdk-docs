@@ -1,0 +1,514 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.8" xml:lang="en-US">
+  <compounddef id="ftsdc021__mmc_8h" kind="file" language="C++">
+    <compoundname>ftsdc021_mmc.h</compoundname>
+    <includedby refid="ftsdc021_8h" local="yes">arcs-base/hal/chip/arcs/include/register/ftsdc021.h</includedby>
+    <invincdepgraph>
+      <node id="3">
+        <label>arcs-base/hal/chip/arcs/driver/sdmmc/drv_sdc.c</label>
+        <link refid="drv__sdc_8c"/>
+      </node>
+      <node id="4">
+        <label>arcs-base/hal/chip/arcs/driver/sdmmc/ftsdc021.c</label>
+        <link refid="ftsdc021_8c"/>
+      </node>
+      <node id="5">
+        <label>arcs-base/hal/chip/arcs/driver/sdmmc/ftsdc021_cis.c</label>
+        <link refid="ftsdc021__cis_8c"/>
+      </node>
+      <node id="6">
+        <label>arcs-base/hal/chip/arcs/driver/sdmmc/ftsdc021_ops.c</label>
+        <link refid="ftsdc021__ops_8c"/>
+      </node>
+      <node id="7">
+        <label>arcs-base/hal/chip/arcs/driver/sdmmc/ftsdc021_sdio.c</label>
+        <link refid="ftsdc021__sdio_8c"/>
+      </node>
+      <node id="8">
+        <label>arcs-base/hal/chip/arcs/include/register/drv_sdc.h</label>
+        <link refid="drv__sdc_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="9" relation="include">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>arcs-base/hal/chip/arcs/include/register/ftsdc021.h</label>
+        <link refid="ftsdc021_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+      </node>
+      <node id="1">
+        <label>arcs-base/hal/chip/arcs/include/register/ftsdc021_mmc.h</label>
+        <link refid="ftsdc021__mmc_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+      <node id="9">
+        <label>components/ipclsf/diskmem/server/disk_mem_urpc.c</label>
+        <link refid="server_2disk__mem__urpc_8c"/>
+      </node>
+    </invincdepgraph>
+    <innerclass refid="structMMC__CSD" prot="public">MMC_CSD</innerclass>
+    <innerclass refid="structMMC__EXT__CSD" prot="public">MMC_EXT_CSD</innerclass>
+    <sectiondef kind="define">
+      <memberdef kind="define" id="ftsdc021__mmc_8h_1a2ca3ba44777a23f6df397c2cfcd07aa4" prot="public" static="no">
+        <name>SDHCI_MMC_SWITCH</name>
+        <initializer>6</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/ftsdc021_mmc.h" line="136" column="9" bodyfile="arcs-base/hal/chip/arcs/include/register/ftsdc021_mmc.h" bodystart="136" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="ftsdc021__mmc_8h_1a86cb73dc3d576f7491d758004a8ac1b7" prot="public" static="no">
+        <name>SDHCI_MMC_VENDOR_CMD</name>
+        <initializer>62</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/ftsdc021_mmc.h" line="137" column="9" bodyfile="arcs-base/hal/chip/arcs/include/register/ftsdc021_mmc.h" bodystart="137" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="ftsdc021__mmc_8h_1abd7fa757ff87bd644d5b372be08d37b2" prot="public" static="no">
+        <name>EXT_CSD_CMD_SET_NORMAL</name>
+        <initializer>(1&lt;&lt;0)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/ftsdc021_mmc.h" line="140" column="9" bodyfile="arcs-base/hal/chip/arcs/include/register/ftsdc021_mmc.h" bodystart="140" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="ftsdc021__mmc_8h_1a0c6de5a990a956edda8bbae16af695a6" prot="public" static="no">
+        <name>EXT_CSD_CMD_SET_SECURE</name>
+        <initializer>(1&lt;&lt;1)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/ftsdc021_mmc.h" line="141" column="9" bodyfile="arcs-base/hal/chip/arcs/include/register/ftsdc021_mmc.h" bodystart="141" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="ftsdc021__mmc_8h_1a4507c48bbec9a091f0e9a3fb60bdffbd" prot="public" static="no">
+        <name>EXT_CSD_CMD_SET_CPSECURE</name>
+        <initializer>(1&lt;&lt;2)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/ftsdc021_mmc.h" line="142" column="9" bodyfile="arcs-base/hal/chip/arcs/include/register/ftsdc021_mmc.h" bodystart="142" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="ftsdc021__mmc_8h_1a2e76a5a1984984a578eb299fe809cd8d" prot="public" static="no">
+        <name>EXT_CSD_PARTITION_SETTING_COMPLETED</name>
+        <initializer>156</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/ftsdc021_mmc.h" line="145" column="9" bodyfile="arcs-base/hal/chip/arcs/include/register/ftsdc021_mmc.h" bodystart="145" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="ftsdc021__mmc_8h_1a9275acf4209708be16d4dca03d535c06" prot="public" static="no">
+        <name>EXT_CSD_PARTITION_CONF</name>
+        <initializer>179</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/ftsdc021_mmc.h" line="146" column="9" bodyfile="arcs-base/hal/chip/arcs/include/register/ftsdc021_mmc.h" bodystart="146" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="ftsdc021__mmc_8h_1a1e22ba024443772d93228148802dcd30" prot="public" static="no">
+        <name>EXT_CSD_BUS_WIDTH</name>
+        <initializer>183 /* R/W */</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/ftsdc021_mmc.h" line="147" column="9" bodyfile="arcs-base/hal/chip/arcs/include/register/ftsdc021_mmc.h" bodystart="147" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="ftsdc021__mmc_8h_1ac00579caf34817310cb3135ffac40bdc" prot="public" static="no">
+        <name>EXT_CSD_HS_TIMING</name>
+        <initializer>185 /* R/W */</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/ftsdc021_mmc.h" line="148" column="9" bodyfile="arcs-base/hal/chip/arcs/include/register/ftsdc021_mmc.h" bodystart="148" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="ftsdc021__mmc_8h_1ae13b357e4e71a2b34bfc98e1b54ab99d" prot="public" static="no">
+        <name>EXT_CSD_CARD_TYPE</name>
+        <initializer>196 /* RO */</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/ftsdc021_mmc.h" line="149" column="9" bodyfile="arcs-base/hal/chip/arcs/include/register/ftsdc021_mmc.h" bodystart="149" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="ftsdc021__mmc_8h_1ac536b29ebfbae3bd6eaddb7a7369a62e" prot="public" static="no">
+        <name>EXT_CSD_SEC_CNT</name>
+        <initializer>212 /* RO, 4 bytes */</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/ftsdc021_mmc.h" line="150" column="9" bodyfile="arcs-base/hal/chip/arcs/include/register/ftsdc021_mmc.h" bodystart="150" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="ftsdc021__mmc_8h_1a436d9787f297585dce28a6acbbd7c2d3" prot="public" static="no">
+        <name>EXT_CSD_BOOT_SIZE_MULT</name>
+        <initializer>226</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/ftsdc021_mmc.h" line="151" column="9" bodyfile="arcs-base/hal/chip/arcs/include/register/ftsdc021_mmc.h" bodystart="151" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="ftsdc021__mmc_8h_1a45500795802e71be5b3f993f2dc6387f" prot="public" static="no">
+        <name>EXT_CSD_Command_set</name>
+        <initializer>0x0</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/ftsdc021_mmc.h" line="154" column="9" bodyfile="arcs-base/hal/chip/arcs/include/register/ftsdc021_mmc.h" bodystart="154" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="ftsdc021__mmc_8h_1a6487d1c0adbf364b8254841d7bcd2d10" prot="public" static="no">
+        <name>EXT_CSD_Set_bit</name>
+        <initializer>0x1</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/ftsdc021_mmc.h" line="155" column="9" bodyfile="arcs-base/hal/chip/arcs/include/register/ftsdc021_mmc.h" bodystart="155" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="ftsdc021__mmc_8h_1acb84355b15c307b0b4c06dcf4a18d0b6" prot="public" static="no">
+        <name>EXT_CSD_Clear_byte</name>
+        <initializer>0x2</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/ftsdc021_mmc.h" line="156" column="9" bodyfile="arcs-base/hal/chip/arcs/include/register/ftsdc021_mmc.h" bodystart="156" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="ftsdc021__mmc_8h_1abf0b71e8940024d4f575464a0dd6e34a" prot="public" static="no">
+        <name>EXT_CSD_Write_byte</name>
+        <initializer>0x3</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/ftsdc021_mmc.h" line="157" column="9" bodyfile="arcs-base/hal/chip/arcs/include/register/ftsdc021_mmc.h" bodystart="157" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="ftsdc021__mmc_8h_1a34d1cee21b40b25f12be9d38bf7496f9" prot="public" static="no">
+        <name>EXT_CSD_Bus8bit</name>
+        <initializer>0x2</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/ftsdc021_mmc.h" line="159" column="9" bodyfile="arcs-base/hal/chip/arcs/include/register/ftsdc021_mmc.h" bodystart="159" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="ftsdc021__mmc_8h_1a61552a2e7f79ab501f68070694d29251" prot="public" static="no">
+        <name>EXT_CSD_Bus4bit</name>
+        <initializer>0x1</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/ftsdc021_mmc.h" line="160" column="9" bodyfile="arcs-base/hal/chip/arcs/include/register/ftsdc021_mmc.h" bodystart="160" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="ftsdc021__mmc_8h_1a4018e3fd379174940f582762552c2307" prot="public" static="no">
+        <name>EXT_CSD_Bus1bit</name>
+        <initializer>0x0</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/ftsdc021_mmc.h" line="161" column="9" bodyfile="arcs-base/hal/chip/arcs/include/register/ftsdc021_mmc.h" bodystart="161" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="ftsdc021__mmc_8h_1ab064f6294879c7aace71da1d6fceadb7" prot="public" static="no">
+        <name>MMC_CMD6_Access_mode</name>
+        <param><defname>x</defname></param>
+        <initializer>(<ref refid="lib__sdc_8h_1a332ccd83dfe2973e6cb2b61e4f3ab7e6" kindref="member">u32</ref>)( x &lt;&lt; 24)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/ftsdc021_mmc.h" line="163" column="9" bodyfile="arcs-base/hal/chip/arcs/include/register/ftsdc021_mmc.h" bodystart="163" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="ftsdc021__mmc_8h_1a842a5748a29d0efff2885315bbc63f47" prot="public" static="no">
+        <name>MMC_CMD6_Index</name>
+        <param><defname>x</defname></param>
+        <initializer>(<ref refid="lib__sdc_8h_1a332ccd83dfe2973e6cb2b61e4f3ab7e6" kindref="member">u32</ref>)( x &lt;&lt; 16)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/ftsdc021_mmc.h" line="164" column="9" bodyfile="arcs-base/hal/chip/arcs/include/register/ftsdc021_mmc.h" bodystart="164" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="ftsdc021__mmc_8h_1a43b6fa2d0793f5d0fff11705f09b130a" prot="public" static="no">
+        <name>MMC_CMD6_Value</name>
+        <param><defname>x</defname></param>
+        <initializer>(<ref refid="lib__sdc_8h_1a332ccd83dfe2973e6cb2b61e4f3ab7e6" kindref="member">u32</ref>)( x &lt;&lt; 8)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/ftsdc021_mmc.h" line="165" column="9" bodyfile="arcs-base/hal/chip/arcs/include/register/ftsdc021_mmc.h" bodystart="165" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="ftsdc021__mmc_8h_1a5af8326a264f9a3647545e98052d3cd5" prot="public" static="no">
+        <name>MMC_CMD6_Cmd_set</name>
+        <param><defname>x</defname></param>
+        <initializer>(<ref refid="lib__sdc_8h_1a332ccd83dfe2973e6cb2b61e4f3ab7e6" kindref="member">u32</ref>)( x )</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/ftsdc021_mmc.h" line="166" column="9" bodyfile="arcs-base/hal/chip/arcs/include/register/ftsdc021_mmc.h" bodystart="166" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="define" id="ftsdc021__mmc_8h_1af65eb7333e7fca111303aa5a4cbef094" prot="public" static="no">
+        <name>MMC_CARD_BUSY</name>
+        <initializer>0x80000000UL  /* Card Power up status <ref refid="lite__dac__proxy_8c_1a90634fb2745f9a300c54f6c1553d01a9" kindref="member">bit</ref> */</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="arcs-base/hal/chip/arcs/include/register/ftsdc021_mmc.h" line="168" column="9" bodyfile="arcs-base/hal/chip/arcs/include/register/ftsdc021_mmc.h" bodystart="168" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="preprocessor">#ifndef<sp/>FTSDC021_MMC_H</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="2"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>FTSDC021_MMC_H</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="3"><highlight class="normal"></highlight></codeline>
+<codeline lineno="4" refid="structMMC__CSD" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">struct</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="5"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="6" refid="structMMC__CSD_1a6ccd916e4fe72f91a1e4aab21478e9be" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lib__sdc_8h_1a332ccd83dfe2973e6cb2b61e4f3ab7e6" kindref="member">u32</ref><sp/><ref refid="structMMC__CSD_1a6ccd916e4fe72f91a1e4aab21478e9be" kindref="member">CSD_STRUCTURE</ref>:<sp/>2;</highlight></codeline>
+<codeline lineno="7" refid="structMMC__CSD_1adb4f6b4777ada5eca8ce045f30a699c2" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lib__sdc_8h_1a332ccd83dfe2973e6cb2b61e4f3ab7e6" kindref="member">u32</ref><sp/><ref refid="structMMC__CSD_1adb4f6b4777ada5eca8ce045f30a699c2" kindref="member">SPEC_VERS</ref>:<sp/>4;</highlight></codeline>
+<codeline lineno="8" refid="structMMC__CSD_1a1907937571adbe9470ac012c213c338f" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lib__sdc_8h_1a332ccd83dfe2973e6cb2b61e4f3ab7e6" kindref="member">u32</ref><sp/><ref refid="structMMC__CSD_1a1907937571adbe9470ac012c213c338f" kindref="member">Reserved1</ref>:<sp/>2;</highlight></codeline>
+<codeline lineno="9" refid="structMMC__CSD_1a65e7c7801d28462aa671a2664cd6b472" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lib__sdc_8h_1af3b86d961da0a3575b4f99c9ffaf01fd" kindref="member">u8</ref><sp/><ref refid="structMMC__CSD_1a65e7c7801d28462aa671a2664cd6b472" kindref="member">TAAC</ref>;</highlight></codeline>
+<codeline lineno="10" refid="structMMC__CSD_1a2178cc19064e03d0f8121d232d2907d7" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lib__sdc_8h_1af3b86d961da0a3575b4f99c9ffaf01fd" kindref="member">u8</ref><sp/><ref refid="structMMC__CSD_1a2178cc19064e03d0f8121d232d2907d7" kindref="member">NSAC</ref>;</highlight></codeline>
+<codeline lineno="11" refid="structMMC__CSD_1aaf2cd00aee0ed9ea082318e9fa7747f3" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lib__sdc_8h_1af3b86d961da0a3575b4f99c9ffaf01fd" kindref="member">u8</ref><sp/><ref refid="structMMC__CSD_1aaf2cd00aee0ed9ea082318e9fa7747f3" kindref="member">TRAN_SPEED</ref>;</highlight></codeline>
+<codeline lineno="12" refid="structMMC__CSD_1a4bb08dfcc977157940ef638493b35cb5" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lib__sdc_8h_1a332ccd83dfe2973e6cb2b61e4f3ab7e6" kindref="member">u32</ref><sp/><ref refid="structMMC__CSD_1a4bb08dfcc977157940ef638493b35cb5" kindref="member">CCC</ref>:<sp/>12;</highlight></codeline>
+<codeline lineno="13" refid="structMMC__CSD_1a28929eddada4f3f6a1446385b8bceab3" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lib__sdc_8h_1a332ccd83dfe2973e6cb2b61e4f3ab7e6" kindref="member">u32</ref><sp/><ref refid="structMMC__CSD_1a28929eddada4f3f6a1446385b8bceab3" kindref="member">READ_BL_LEN</ref>:<sp/>4;</highlight></codeline>
+<codeline lineno="14" refid="structMMC__CSD_1a4279af176109135aa5bd65473e61045f" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lib__sdc_8h_1a332ccd83dfe2973e6cb2b61e4f3ab7e6" kindref="member">u32</ref><sp/><ref refid="structMMC__CSD_1a4279af176109135aa5bd65473e61045f" kindref="member">READ_BL_PARTIAL</ref>:<sp/>1;</highlight></codeline>
+<codeline lineno="15" refid="structMMC__CSD_1ae5e94deaa253de7cf3e94dd4b8e08061" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lib__sdc_8h_1a332ccd83dfe2973e6cb2b61e4f3ab7e6" kindref="member">u32</ref><sp/><ref refid="structMMC__CSD_1ae5e94deaa253de7cf3e94dd4b8e08061" kindref="member">WRITE_BLK_MISALIGN</ref>:<sp/>1;</highlight></codeline>
+<codeline lineno="16" refid="structMMC__CSD_1aaac5c1fca5ef61a0e94ec9a1ced00eef" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lib__sdc_8h_1a332ccd83dfe2973e6cb2b61e4f3ab7e6" kindref="member">u32</ref><sp/><ref refid="structMMC__CSD_1aaac5c1fca5ef61a0e94ec9a1ced00eef" kindref="member">READ_BLK_MISALIGN</ref>:<sp/>1;</highlight></codeline>
+<codeline lineno="17" refid="structMMC__CSD_1a764d6311d2329a24cdf8ec6b5791bcba" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lib__sdc_8h_1a332ccd83dfe2973e6cb2b61e4f3ab7e6" kindref="member">u32</ref><sp/><ref refid="structMMC__CSD_1a764d6311d2329a24cdf8ec6b5791bcba" kindref="member">DSR_IMP</ref>:<sp/>1;</highlight></codeline>
+<codeline lineno="18" refid="structMMC__CSD_1a6408a58db7a2ff38b9465e4011ddb672" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lib__sdc_8h_1a332ccd83dfe2973e6cb2b61e4f3ab7e6" kindref="member">u32</ref><sp/><ref refid="structMMC__CSD_1a6408a58db7a2ff38b9465e4011ddb672" kindref="member">Reserved2</ref>:<sp/>2;</highlight></codeline>
+<codeline lineno="19" refid="structMMC__CSD_1a33a0594582044d71217e545f75d1bcd5" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lib__sdc_8h_1a332ccd83dfe2973e6cb2b61e4f3ab7e6" kindref="member">u32</ref><sp/><ref refid="structMMC__CSD_1a33a0594582044d71217e545f75d1bcd5" kindref="member">C_SIZE</ref>:<sp/>12;</highlight></codeline>
+<codeline lineno="20" refid="structMMC__CSD_1a5cb22d3bfe82dc8c6e006fb43a37cc2f" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lib__sdc_8h_1a332ccd83dfe2973e6cb2b61e4f3ab7e6" kindref="member">u32</ref><sp/><ref refid="structMMC__CSD_1a5cb22d3bfe82dc8c6e006fb43a37cc2f" kindref="member">VDD_R_CURR_MIN</ref>:<sp/>3;</highlight></codeline>
+<codeline lineno="21" refid="structMMC__CSD_1acd4170129a427bf7e4bb6f556d5ffcaa" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lib__sdc_8h_1a332ccd83dfe2973e6cb2b61e4f3ab7e6" kindref="member">u32</ref><sp/><ref refid="structMMC__CSD_1acd4170129a427bf7e4bb6f556d5ffcaa" kindref="member">VDD_R_CURR_MAX</ref>:<sp/>3;</highlight></codeline>
+<codeline lineno="22" refid="structMMC__CSD_1abd644daff6cbef81591566070173b447" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lib__sdc_8h_1a332ccd83dfe2973e6cb2b61e4f3ab7e6" kindref="member">u32</ref><sp/><ref refid="structMMC__CSD_1abd644daff6cbef81591566070173b447" kindref="member">VDD_W_CURR_MIN</ref>:<sp/>3;</highlight></codeline>
+<codeline lineno="23" refid="structMMC__CSD_1ae88b306f4346cce73b36890bb0f47146" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lib__sdc_8h_1a332ccd83dfe2973e6cb2b61e4f3ab7e6" kindref="member">u32</ref><sp/><ref refid="structMMC__CSD_1ae88b306f4346cce73b36890bb0f47146" kindref="member">VDD_W_CURR_MAX</ref>:<sp/>3;</highlight></codeline>
+<codeline lineno="24" refid="structMMC__CSD_1aa03b2566073ee54ff42935070ab62c67" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lib__sdc_8h_1a332ccd83dfe2973e6cb2b61e4f3ab7e6" kindref="member">u32</ref><sp/><ref refid="structMMC__CSD_1aa03b2566073ee54ff42935070ab62c67" kindref="member">C_SIZE_MULT</ref>:<sp/>3;</highlight></codeline>
+<codeline lineno="25" refid="structMMC__CSD_1a36982a3293d5c43f8394d427f617d0b4" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lib__sdc_8h_1a332ccd83dfe2973e6cb2b61e4f3ab7e6" kindref="member">u32</ref><sp/><ref refid="structMMC__CSD_1a36982a3293d5c43f8394d427f617d0b4" kindref="member">ERASE_GRP_SIZE</ref>:<sp/>5;</highlight></codeline>
+<codeline lineno="26" refid="structMMC__CSD_1a5a1874693fca0fbc58057655fa13ba49" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lib__sdc_8h_1a332ccd83dfe2973e6cb2b61e4f3ab7e6" kindref="member">u32</ref><sp/><ref refid="structMMC__CSD_1a5a1874693fca0fbc58057655fa13ba49" kindref="member">ERASE_GRP_MULT</ref>:<sp/>5;</highlight></codeline>
+<codeline lineno="27" refid="structMMC__CSD_1ab30efad64b06f8227c2a20ec571e903a" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lib__sdc_8h_1a332ccd83dfe2973e6cb2b61e4f3ab7e6" kindref="member">u32</ref><sp/><ref refid="structMMC__CSD_1ab30efad64b06f8227c2a20ec571e903a" kindref="member">WP_GRP_SIZE</ref>:<sp/>5;</highlight></codeline>
+<codeline lineno="28" refid="structMMC__CSD_1a1261353735f5385a3e0400a51d0188d4" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lib__sdc_8h_1a332ccd83dfe2973e6cb2b61e4f3ab7e6" kindref="member">u32</ref><sp/><ref refid="structMMC__CSD_1a1261353735f5385a3e0400a51d0188d4" kindref="member">WP_GRP_ENABLE</ref>:<sp/>1;</highlight></codeline>
+<codeline lineno="29" refid="structMMC__CSD_1afeba1e5f20fbc9b23b4173795ee65b7c" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lib__sdc_8h_1a332ccd83dfe2973e6cb2b61e4f3ab7e6" kindref="member">u32</ref><sp/><ref refid="structMMC__CSD_1afeba1e5f20fbc9b23b4173795ee65b7c" kindref="member">DEFAULT_ECC</ref>:<sp/>2;</highlight></codeline>
+<codeline lineno="30" refid="structMMC__CSD_1aa9a71ff6408ada41648a9741547334b7" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lib__sdc_8h_1a332ccd83dfe2973e6cb2b61e4f3ab7e6" kindref="member">u32</ref><sp/><ref refid="structMMC__CSD_1aa9a71ff6408ada41648a9741547334b7" kindref="member">R2W_FACTOR</ref>:<sp/>3;</highlight></codeline>
+<codeline lineno="31" refid="structMMC__CSD_1ac1e2183ac27c3ceed0180c1d394a1909" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lib__sdc_8h_1a332ccd83dfe2973e6cb2b61e4f3ab7e6" kindref="member">u32</ref><sp/><ref refid="structMMC__CSD_1ac1e2183ac27c3ceed0180c1d394a1909" kindref="member">WRITE_BL_LEN</ref>:<sp/>4;</highlight></codeline>
+<codeline lineno="32" refid="structMMC__CSD_1afc1c0a4889456393712c221fec1adb5a" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lib__sdc_8h_1a332ccd83dfe2973e6cb2b61e4f3ab7e6" kindref="member">u32</ref><sp/><ref refid="structMMC__CSD_1afc1c0a4889456393712c221fec1adb5a" kindref="member">WRITE_BL_PARTIAL</ref>:<sp/>1;</highlight></codeline>
+<codeline lineno="33" refid="structMMC__CSD_1a1d9bc730e93bd59b140efcbb9afeddf6" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lib__sdc_8h_1a332ccd83dfe2973e6cb2b61e4f3ab7e6" kindref="member">u32</ref><sp/><ref refid="structMMC__CSD_1a1d9bc730e93bd59b140efcbb9afeddf6" kindref="member">Reserved3</ref>:<sp/>4;</highlight></codeline>
+<codeline lineno="34" refid="structMMC__CSD_1a0b5db00d75f5bfd779b1e4797d3480e2" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lib__sdc_8h_1a332ccd83dfe2973e6cb2b61e4f3ab7e6" kindref="member">u32</ref><sp/><ref refid="structMMC__CSD_1a0b5db00d75f5bfd779b1e4797d3480e2" kindref="member">CONTENT_PROT_APP</ref>:<sp/>1;</highlight></codeline>
+<codeline lineno="35" refid="structMMC__CSD_1aa43c091ee3e89456255f9f9687c898c8" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lib__sdc_8h_1a332ccd83dfe2973e6cb2b61e4f3ab7e6" kindref="member">u32</ref><sp/><ref refid="structMMC__CSD_1aa43c091ee3e89456255f9f9687c898c8" kindref="member">FILE_FORMAT_GRP</ref>:<sp/>1;</highlight></codeline>
+<codeline lineno="36" refid="structMMC__CSD_1a280f9a431903199423007b1fd24d9cba" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lib__sdc_8h_1a332ccd83dfe2973e6cb2b61e4f3ab7e6" kindref="member">u32</ref><sp/><ref refid="structMMC__CSD_1a280f9a431903199423007b1fd24d9cba" kindref="member">COPY</ref>:<sp/>1;</highlight></codeline>
+<codeline lineno="37" refid="structMMC__CSD_1a7dc9df08da9131fb4b3dc6ed1dc591af" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lib__sdc_8h_1a332ccd83dfe2973e6cb2b61e4f3ab7e6" kindref="member">u32</ref><sp/><ref refid="structMMC__CSD_1a7dc9df08da9131fb4b3dc6ed1dc591af" kindref="member">PERM_WRITE_PROTECT</ref>:<sp/>1;</highlight></codeline>
+<codeline lineno="38" refid="structMMC__CSD_1a18a60f35988526fae5ae60a28468c417" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lib__sdc_8h_1a332ccd83dfe2973e6cb2b61e4f3ab7e6" kindref="member">u32</ref><sp/><ref refid="structMMC__CSD_1a18a60f35988526fae5ae60a28468c417" kindref="member">TMP_WRITE_PROTECT</ref>:<sp/>1;</highlight></codeline>
+<codeline lineno="39" refid="structMMC__CSD_1a199884ab1c2a25a0c869a90746c35ee2" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lib__sdc_8h_1a332ccd83dfe2973e6cb2b61e4f3ab7e6" kindref="member">u32</ref><sp/><ref refid="structMMC__CSD_1a199884ab1c2a25a0c869a90746c35ee2" kindref="member">FILE_FORMAT</ref>:<sp/>2;</highlight></codeline>
+<codeline lineno="40" refid="structMMC__CSD_1a8742b03ba6418a3fb6034ff81a98fafb" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lib__sdc_8h_1a332ccd83dfe2973e6cb2b61e4f3ab7e6" kindref="member">u32</ref><sp/><ref refid="structMMC__CSD_1a8742b03ba6418a3fb6034ff81a98fafb" kindref="member">ECC</ref>:<sp/>2;</highlight></codeline>
+<codeline lineno="41"><highlight class="normal">}<sp/><ref refid="structMMC__CSD" kindref="compound">MMC_CSD</ref>;</highlight></codeline>
+<codeline lineno="42"><highlight class="normal"></highlight></codeline>
+<codeline lineno="43"><highlight class="normal"></highlight><highlight class="preprocessor">#pragma<sp/>pack(1)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="44" refid="structMMC__EXT__CSD" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">struct</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="45"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="46"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">/*<sp/>Modes<sp/>Segment<sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="47" refid="structMMC__EXT__CSD_1abcb0f2f536ebcae060839a2ac0752d00" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lib__sdc_8h_1af3b86d961da0a3575b4f99c9ffaf01fd" kindref="member">u8</ref><sp/>Reserved27[134];</highlight></codeline>
+<codeline lineno="48" refid="structMMC__EXT__CSD_1a2c4914e82cfdaddf8f1653b235c92e96" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lib__sdc_8h_1af3b86d961da0a3575b4f99c9ffaf01fd" kindref="member">u8</ref><sp/><ref refid="structMMC__EXT__CSD_1a2c4914e82cfdaddf8f1653b235c92e96" kindref="member">SEC_BAD_BLK_MGMNT</ref>;</highlight></codeline>
+<codeline lineno="49" refid="structMMC__EXT__CSD_1a99a266de2caee279d968c6dfc41691b9" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lib__sdc_8h_1af3b86d961da0a3575b4f99c9ffaf01fd" kindref="member">u8</ref><sp/><ref refid="structMMC__EXT__CSD_1a99a266de2caee279d968c6dfc41691b9" kindref="member">Reserved26</ref>;</highlight></codeline>
+<codeline lineno="50" refid="structMMC__EXT__CSD_1abc3917f362ef6dc5c157c1fad9c3b6a7" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lib__sdc_8h_1af3b86d961da0a3575b4f99c9ffaf01fd" kindref="member">u8</ref><sp/>ENH_SATRT_ADDR[4];</highlight></codeline>
+<codeline lineno="51" refid="structMMC__EXT__CSD_1abb48941e612a420366baad1e54fe3e5e" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lib__sdc_8h_1af3b86d961da0a3575b4f99c9ffaf01fd" kindref="member">u8</ref><sp/>ENH_SIZE_MULT[3];</highlight></codeline>
+<codeline lineno="52" refid="structMMC__EXT__CSD_1afdf2c49d06c6daf62bf5c6acf40d126e" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lib__sdc_8h_1af3b86d961da0a3575b4f99c9ffaf01fd" kindref="member">u8</ref><sp/>GP_SIZE_MULT[12];</highlight></codeline>
+<codeline lineno="53" refid="structMMC__EXT__CSD_1a5e1bedddcccbc9f078194fa0f72001a4" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lib__sdc_8h_1af3b86d961da0a3575b4f99c9ffaf01fd" kindref="member">u8</ref><sp/><ref refid="structMMC__EXT__CSD_1a5e1bedddcccbc9f078194fa0f72001a4" kindref="member">PARTITION_SETTING_COMPLETED</ref>;</highlight></codeline>
+<codeline lineno="54" refid="structMMC__EXT__CSD_1a1372bb4edb5e5009887723e9532a7e9d" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lib__sdc_8h_1af3b86d961da0a3575b4f99c9ffaf01fd" kindref="member">u8</ref><sp/><ref refid="structMMC__EXT__CSD_1a1372bb4edb5e5009887723e9532a7e9d" kindref="member">PARTITIONING_ATTRIBUTE</ref>;</highlight></codeline>
+<codeline lineno="55" refid="structMMC__EXT__CSD_1ab0097f5d58721ec2b5a6b4a59d890a64" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lib__sdc_8h_1af3b86d961da0a3575b4f99c9ffaf01fd" kindref="member">u8</ref><sp/>MAX_ENH_SIZE_MULT[3];</highlight></codeline>
+<codeline lineno="56" refid="structMMC__EXT__CSD_1a3c665b49de16881469c559206734deee" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lib__sdc_8h_1af3b86d961da0a3575b4f99c9ffaf01fd" kindref="member">u8</ref><sp/><ref refid="structMMC__EXT__CSD_1a3c665b49de16881469c559206734deee" kindref="member">PARTITIONING_SUPPORT</ref>;</highlight></codeline>
+<codeline lineno="57" refid="structMMC__EXT__CSD_1a11f97fbb46fa330c74bceb3fd2f701c1" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lib__sdc_8h_1af3b86d961da0a3575b4f99c9ffaf01fd" kindref="member">u8</ref><sp/><ref refid="structMMC__EXT__CSD_1a11f97fbb46fa330c74bceb3fd2f701c1" kindref="member">Reserved25</ref>;</highlight></codeline>
+<codeline lineno="58" refid="structMMC__EXT__CSD_1a6b9a9c6eb5188245870ff3a388e59574" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lib__sdc_8h_1af3b86d961da0a3575b4f99c9ffaf01fd" kindref="member">u8</ref><sp/><ref refid="structMMC__EXT__CSD_1a6b9a9c6eb5188245870ff3a388e59574" kindref="member">RST_n_FUNCTION</ref>;</highlight></codeline>
+<codeline lineno="59" refid="structMMC__EXT__CSD_1ad435c2d76bd990e91a8ea3df68cde782" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lib__sdc_8h_1af3b86d961da0a3575b4f99c9ffaf01fd" kindref="member">u8</ref><sp/>Reserved24[5];</highlight></codeline>
+<codeline lineno="60" refid="structMMC__EXT__CSD_1a740424bfc8d70a2f68f3df0561ab01a5" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lib__sdc_8h_1af3b86d961da0a3575b4f99c9ffaf01fd" kindref="member">u8</ref><sp/><ref refid="structMMC__EXT__CSD_1a740424bfc8d70a2f68f3df0561ab01a5" kindref="member">RPMB_SIZE_MULT</ref>;</highlight></codeline>
+<codeline lineno="61" refid="structMMC__EXT__CSD_1a5d1f06e9099877b0b61a3cdd9525b30d" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lib__sdc_8h_1af3b86d961da0a3575b4f99c9ffaf01fd" kindref="member">u8</ref><sp/><ref refid="structMMC__EXT__CSD_1a5d1f06e9099877b0b61a3cdd9525b30d" kindref="member">FW_CONFIG</ref>;</highlight></codeline>
+<codeline lineno="62" refid="structMMC__EXT__CSD_1aee94f07e9a5105697862ad221638dc82" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lib__sdc_8h_1af3b86d961da0a3575b4f99c9ffaf01fd" kindref="member">u8</ref><sp/><ref refid="structMMC__EXT__CSD_1aee94f07e9a5105697862ad221638dc82" kindref="member">Reserved23</ref>;</highlight></codeline>
+<codeline lineno="63" refid="structMMC__EXT__CSD_1a2b2c4a7296fd1c43f2c43f5d2357d4c3" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lib__sdc_8h_1af3b86d961da0a3575b4f99c9ffaf01fd" kindref="member">u8</ref><sp/><ref refid="structMMC__EXT__CSD_1a2b2c4a7296fd1c43f2c43f5d2357d4c3" kindref="member">USER_WP</ref>;</highlight></codeline>
+<codeline lineno="64" refid="structMMC__EXT__CSD_1a1a54d75e29c9532e55745d155ca74d15" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lib__sdc_8h_1af3b86d961da0a3575b4f99c9ffaf01fd" kindref="member">u8</ref><sp/><ref refid="structMMC__EXT__CSD_1a1a54d75e29c9532e55745d155ca74d15" kindref="member">Reserved22</ref>;</highlight></codeline>
+<codeline lineno="65" refid="structMMC__EXT__CSD_1a318c5069250f4956505c6cafb4f60716" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lib__sdc_8h_1af3b86d961da0a3575b4f99c9ffaf01fd" kindref="member">u8</ref><sp/><ref refid="structMMC__EXT__CSD_1a318c5069250f4956505c6cafb4f60716" kindref="member">BOOT_WP</ref>;<sp/><sp/><sp/><sp/><sp/></highlight><highlight class="comment">/*<sp/>[173]<sp/>R/W<sp/>&amp;<sp/>R/W/C_P<sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="66" refid="structMMC__EXT__CSD_1acebdc4267e0be387223a4e6642b27e4e" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lib__sdc_8h_1af3b86d961da0a3575b4f99c9ffaf01fd" kindref="member">u8</ref><sp/><ref refid="structMMC__EXT__CSD_1acebdc4267e0be387223a4e6642b27e4e" kindref="member">Reserved21</ref>;</highlight></codeline>
+<codeline lineno="67" refid="structMMC__EXT__CSD_1aaf9cbe300d520c144ccae435a3fe25a9" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lib__sdc_8h_1af3b86d961da0a3575b4f99c9ffaf01fd" kindref="member">u8</ref><sp/><ref refid="structMMC__EXT__CSD_1aaf9cbe300d520c144ccae435a3fe25a9" kindref="member">ERASE_GROUP_DEF</ref>;</highlight></codeline>
+<codeline lineno="68" refid="structMMC__EXT__CSD_1ade3840df2eaa32d31a7a7645bf686634" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lib__sdc_8h_1af3b86d961da0a3575b4f99c9ffaf01fd" kindref="member">u8</ref><sp/><ref refid="structMMC__EXT__CSD_1ade3840df2eaa32d31a7a7645bf686634" kindref="member">Reserved20</ref>;</highlight></codeline>
+<codeline lineno="69" refid="structMMC__EXT__CSD_1a2927ee7df49f78c947a3a3ad3d679725" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lib__sdc_8h_1af3b86d961da0a3575b4f99c9ffaf01fd" kindref="member">u8</ref><sp/><ref refid="structMMC__EXT__CSD_1a2927ee7df49f78c947a3a3ad3d679725" kindref="member">BOOT_BUS_WIDTH</ref>;<sp/><sp/></highlight><highlight class="comment">/*<sp/>[177]<sp/>R/W/E<sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="70" refid="structMMC__EXT__CSD_1aab1c00ac050111c35f7c6fedd8a876a3" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lib__sdc_8h_1af3b86d961da0a3575b4f99c9ffaf01fd" kindref="member">u8</ref><sp/><ref refid="structMMC__EXT__CSD_1aab1c00ac050111c35f7c6fedd8a876a3" kindref="member">BOOT_CONFIG_PROT</ref>;<sp/><sp/><sp/><sp/></highlight><highlight class="comment">/*<sp/>[178]<sp/>R/W<sp/>&amp;<sp/>R/W/C_P<sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="71" refid="structMMC__EXT__CSD_1aa9f8323a297cb3ddc873543e4a8959e7" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lib__sdc_8h_1af3b86d961da0a3575b4f99c9ffaf01fd" kindref="member">u8</ref><sp/><ref refid="structMMC__EXT__CSD_1aa9f8323a297cb3ddc873543e4a8959e7" kindref="member">PARTITION_CONF</ref>;<sp/><sp/></highlight><highlight class="comment">/*<sp/>[179]<sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="72" refid="structMMC__EXT__CSD_1abda814c0cd6236f04a47de3a1876062f" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lib__sdc_8h_1af3b86d961da0a3575b4f99c9ffaf01fd" kindref="member">u8</ref><sp/><ref refid="structMMC__EXT__CSD_1abda814c0cd6236f04a47de3a1876062f" kindref="member">Reserved19</ref>;</highlight></codeline>
+<codeline lineno="73" refid="structMMC__EXT__CSD_1ac5f46612428a89df229e4d07a928782a" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lib__sdc_8h_1af3b86d961da0a3575b4f99c9ffaf01fd" kindref="member">u8</ref><sp/><ref refid="structMMC__EXT__CSD_1ac5f46612428a89df229e4d07a928782a" kindref="member">ERASED_MEM_CONT</ref>;</highlight></codeline>
+<codeline lineno="74" refid="structMMC__EXT__CSD_1a773a2fa3fcff4db1d0bdda1b24371dd0" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lib__sdc_8h_1af3b86d961da0a3575b4f99c9ffaf01fd" kindref="member">u8</ref><sp/><ref refid="structMMC__EXT__CSD_1a773a2fa3fcff4db1d0bdda1b24371dd0" kindref="member">Reserved18</ref>;</highlight></codeline>
+<codeline lineno="75" refid="structMMC__EXT__CSD_1ae83f797d366c72c1caa1046b9a99d310" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lib__sdc_8h_1af3b86d961da0a3575b4f99c9ffaf01fd" kindref="member">u8</ref><sp/><ref refid="structMMC__EXT__CSD_1ae83f797d366c72c1caa1046b9a99d310" kindref="member">BUS_WIDTH</ref>;<sp/><sp/><sp/></highlight><highlight class="comment">/*<sp/>[183]<sp/>W/E_P<sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="76" refid="structMMC__EXT__CSD_1abc82ba53ddd35b0ba88eb259fcb7f6aa" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lib__sdc_8h_1af3b86d961da0a3575b4f99c9ffaf01fd" kindref="member">u8</ref><sp/><ref refid="structMMC__EXT__CSD_1abc82ba53ddd35b0ba88eb259fcb7f6aa" kindref="member">Reserved17</ref>;</highlight></codeline>
+<codeline lineno="77" refid="structMMC__EXT__CSD_1a127d0c64dd68fd1e0f99f1adba337a45" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lib__sdc_8h_1af3b86d961da0a3575b4f99c9ffaf01fd" kindref="member">u8</ref><sp/><ref refid="structMMC__EXT__CSD_1a127d0c64dd68fd1e0f99f1adba337a45" kindref="member">HS_TIMING</ref>;<sp/><sp/><sp/></highlight><highlight class="comment">/*<sp/>[185]<sp/>R/W/E_P<sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="78" refid="structMMC__EXT__CSD_1a2f3ae2d1f4bb34b6fea792365490d542" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lib__sdc_8h_1af3b86d961da0a3575b4f99c9ffaf01fd" kindref="member">u8</ref><sp/><ref refid="structMMC__EXT__CSD_1a2f3ae2d1f4bb34b6fea792365490d542" kindref="member">Reserved16</ref>;</highlight></codeline>
+<codeline lineno="79" refid="structMMC__EXT__CSD_1ab74ec0f4b1898dd6240cdc7268afd05c" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lib__sdc_8h_1af3b86d961da0a3575b4f99c9ffaf01fd" kindref="member">u8</ref><sp/><ref refid="structMMC__EXT__CSD_1ab74ec0f4b1898dd6240cdc7268afd05c" kindref="member">POWER_CLASS</ref>;</highlight></codeline>
+<codeline lineno="80" refid="structMMC__EXT__CSD_1abc4322b4e2081e8c83049908fd1b6ab5" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lib__sdc_8h_1af3b86d961da0a3575b4f99c9ffaf01fd" kindref="member">u8</ref><sp/><ref refid="structMMC__EXT__CSD_1abc4322b4e2081e8c83049908fd1b6ab5" kindref="member">Reserved15</ref>;</highlight></codeline>
+<codeline lineno="81" refid="structMMC__EXT__CSD_1a4146886a751601ad75c2717ea0b6bb2e" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lib__sdc_8h_1af3b86d961da0a3575b4f99c9ffaf01fd" kindref="member">u8</ref><sp/><ref refid="structMMC__EXT__CSD_1a4146886a751601ad75c2717ea0b6bb2e" kindref="member">CMD_SET_REV</ref>;</highlight></codeline>
+<codeline lineno="82" refid="structMMC__EXT__CSD_1a7c56932b3e39d435744281d903f6b638" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lib__sdc_8h_1af3b86d961da0a3575b4f99c9ffaf01fd" kindref="member">u8</ref><sp/><ref refid="structMMC__EXT__CSD_1a7c56932b3e39d435744281d903f6b638" kindref="member">Reserved14</ref>;</highlight></codeline>
+<codeline lineno="83" refid="structMMC__EXT__CSD_1abfcd5145f1f5dc9f0eac48f4fcb0aa43" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lib__sdc_8h_1af3b86d961da0a3575b4f99c9ffaf01fd" kindref="member">u8</ref><sp/><ref refid="structMMC__EXT__CSD_1abfcd5145f1f5dc9f0eac48f4fcb0aa43" kindref="member">CMD_SET</ref>;</highlight></codeline>
+<codeline lineno="84"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">/*<sp/>Properties<sp/>Segment<sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="85" refid="structMMC__EXT__CSD_1a7b1eeba8273a56dbad922b33912804bb" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lib__sdc_8h_1af3b86d961da0a3575b4f99c9ffaf01fd" kindref="member">u8</ref><sp/><ref refid="structMMC__EXT__CSD_1a7b1eeba8273a56dbad922b33912804bb" kindref="member">EXT_CSD_REV</ref>;</highlight></codeline>
+<codeline lineno="86" refid="structMMC__EXT__CSD_1a96b9d99f1e5b377eb5443bed1cfc1add" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lib__sdc_8h_1af3b86d961da0a3575b4f99c9ffaf01fd" kindref="member">u8</ref><sp/><ref refid="structMMC__EXT__CSD_1a96b9d99f1e5b377eb5443bed1cfc1add" kindref="member">Reserved13</ref>;</highlight></codeline>
+<codeline lineno="87" refid="structMMC__EXT__CSD_1ab344c9b5367edd3c429fd27dbf051044" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lib__sdc_8h_1af3b86d961da0a3575b4f99c9ffaf01fd" kindref="member">u8</ref><sp/><ref refid="structMMC__EXT__CSD_1ab344c9b5367edd3c429fd27dbf051044" kindref="member">CSD_STRUCTURE</ref>;</highlight></codeline>
+<codeline lineno="88" refid="structMMC__EXT__CSD_1aee06cf231b60d28d75934a39759f30b0" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lib__sdc_8h_1af3b86d961da0a3575b4f99c9ffaf01fd" kindref="member">u8</ref><sp/><ref refid="structMMC__EXT__CSD_1aee06cf231b60d28d75934a39759f30b0" kindref="member">Reserved12</ref>;</highlight></codeline>
+<codeline lineno="89" refid="structMMC__EXT__CSD_1a880b2ee56326bcc69ba05c5d65f5683f" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lib__sdc_8h_1af3b86d961da0a3575b4f99c9ffaf01fd" kindref="member">u8</ref><sp/><ref refid="structMMC__EXT__CSD_1a880b2ee56326bcc69ba05c5d65f5683f" kindref="member">CARDTYPE</ref>;</highlight></codeline>
+<codeline lineno="90" refid="structMMC__EXT__CSD_1a9b6bd63736a08a1d6bf0ddcb07292ee3" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lib__sdc_8h_1af3b86d961da0a3575b4f99c9ffaf01fd" kindref="member">u8</ref><sp/>Reserved11[3];</highlight></codeline>
+<codeline lineno="91" refid="structMMC__EXT__CSD_1a3ae26a4f5cc34780fc616a16748d6543" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lib__sdc_8h_1af3b86d961da0a3575b4f99c9ffaf01fd" kindref="member">u8</ref><sp/><ref refid="structMMC__EXT__CSD_1a3ae26a4f5cc34780fc616a16748d6543" kindref="member">PWR_CL_52_195</ref>;</highlight></codeline>
+<codeline lineno="92" refid="structMMC__EXT__CSD_1a148240ec53c0d627c2695c42835d7e39" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lib__sdc_8h_1af3b86d961da0a3575b4f99c9ffaf01fd" kindref="member">u8</ref><sp/><ref refid="structMMC__EXT__CSD_1a148240ec53c0d627c2695c42835d7e39" kindref="member">PWR_CL_26_195</ref>;</highlight></codeline>
+<codeline lineno="93" refid="structMMC__EXT__CSD_1aefe198a159d328495d0357fe56e8d539" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lib__sdc_8h_1af3b86d961da0a3575b4f99c9ffaf01fd" kindref="member">u8</ref><sp/><ref refid="structMMC__EXT__CSD_1aefe198a159d328495d0357fe56e8d539" kindref="member">PWR_CL_52_360</ref>;</highlight></codeline>
+<codeline lineno="94" refid="structMMC__EXT__CSD_1ace19d1c44dc3aefe4f04296abb042929" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lib__sdc_8h_1af3b86d961da0a3575b4f99c9ffaf01fd" kindref="member">u8</ref><sp/><ref refid="structMMC__EXT__CSD_1ace19d1c44dc3aefe4f04296abb042929" kindref="member">PWR_CL_26_360</ref>;</highlight></codeline>
+<codeline lineno="95" refid="structMMC__EXT__CSD_1a15f2ebb64f3f0067101d233984f1fa01" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lib__sdc_8h_1af3b86d961da0a3575b4f99c9ffaf01fd" kindref="member">u8</ref><sp/><ref refid="structMMC__EXT__CSD_1a15f2ebb64f3f0067101d233984f1fa01" kindref="member">Reserved10</ref>;</highlight></codeline>
+<codeline lineno="96" refid="structMMC__EXT__CSD_1ab7fe508e3bb76ae54ece1fa98b1e484f" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lib__sdc_8h_1af3b86d961da0a3575b4f99c9ffaf01fd" kindref="member">u8</ref><sp/><ref refid="structMMC__EXT__CSD_1ab7fe508e3bb76ae54ece1fa98b1e484f" kindref="member">MIN_PERF_R_4_26</ref>;</highlight></codeline>
+<codeline lineno="97" refid="structMMC__EXT__CSD_1a6c224301fead6bad6dd34fe31f1a4166" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lib__sdc_8h_1af3b86d961da0a3575b4f99c9ffaf01fd" kindref="member">u8</ref><sp/><ref refid="structMMC__EXT__CSD_1a6c224301fead6bad6dd34fe31f1a4166" kindref="member">MIN_PERF_W_4_26</ref>;</highlight></codeline>
+<codeline lineno="98" refid="structMMC__EXT__CSD_1af6082a22167075ef173bfb770f76bd2d" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lib__sdc_8h_1af3b86d961da0a3575b4f99c9ffaf01fd" kindref="member">u8</ref><sp/><ref refid="structMMC__EXT__CSD_1af6082a22167075ef173bfb770f76bd2d" kindref="member">MIN_PERF_R_8_26_4_52</ref>;</highlight></codeline>
+<codeline lineno="99" refid="structMMC__EXT__CSD_1a9681c995ab3cc24624a9f9d86983d56c" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lib__sdc_8h_1af3b86d961da0a3575b4f99c9ffaf01fd" kindref="member">u8</ref><sp/><ref refid="structMMC__EXT__CSD_1a9681c995ab3cc24624a9f9d86983d56c" kindref="member">MIN_PERF_W_8_26_4_52</ref>;</highlight></codeline>
+<codeline lineno="100" refid="structMMC__EXT__CSD_1aca3f5881ce0004d684901acdf11675b7" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lib__sdc_8h_1af3b86d961da0a3575b4f99c9ffaf01fd" kindref="member">u8</ref><sp/><ref refid="structMMC__EXT__CSD_1aca3f5881ce0004d684901acdf11675b7" kindref="member">MIN_PERF_R_8_52</ref>;</highlight></codeline>
+<codeline lineno="101" refid="structMMC__EXT__CSD_1abfeec6c1d465469a4cdd0549cac1b3f5" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lib__sdc_8h_1af3b86d961da0a3575b4f99c9ffaf01fd" kindref="member">u8</ref><sp/><ref refid="structMMC__EXT__CSD_1abfeec6c1d465469a4cdd0549cac1b3f5" kindref="member">MIN_PERF_W_8_52</ref>;</highlight></codeline>
+<codeline lineno="102" refid="structMMC__EXT__CSD_1a6875fed7c42961d6629987c8cd6dc909" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lib__sdc_8h_1af3b86d961da0a3575b4f99c9ffaf01fd" kindref="member">u8</ref><sp/><ref refid="structMMC__EXT__CSD_1a6875fed7c42961d6629987c8cd6dc909" kindref="member">Reserved9</ref>;</highlight></codeline>
+<codeline lineno="103" refid="structMMC__EXT__CSD_1a21d7294889d33cd58bb7cb5762439169" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lib__sdc_8h_1a332ccd83dfe2973e6cb2b61e4f3ab7e6" kindref="member">u32</ref><sp/><ref refid="structMMC__EXT__CSD_1a21d7294889d33cd58bb7cb5762439169" kindref="member">SEC_COUNT</ref>;<sp/><sp/></highlight><highlight class="comment">/*<sp/>[215:212]<sp/>R<sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="104" refid="structMMC__EXT__CSD_1ae754cfd8c6ed4be5bfc7678a559b9d36" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lib__sdc_8h_1af3b86d961da0a3575b4f99c9ffaf01fd" kindref="member">u8</ref><sp/><ref refid="structMMC__EXT__CSD_1ae754cfd8c6ed4be5bfc7678a559b9d36" kindref="member">Reserved8</ref>;</highlight></codeline>
+<codeline lineno="105" refid="structMMC__EXT__CSD_1a6d5159cfebac3dc9adcc652911a5257a" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lib__sdc_8h_1af3b86d961da0a3575b4f99c9ffaf01fd" kindref="member">u8</ref><sp/><ref refid="structMMC__EXT__CSD_1a6d5159cfebac3dc9adcc652911a5257a" kindref="member">S_A_TIMEOUT</ref>;</highlight></codeline>
+<codeline lineno="106" refid="structMMC__EXT__CSD_1af089b2f107479b03d2ee70925d38bf18" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lib__sdc_8h_1af3b86d961da0a3575b4f99c9ffaf01fd" kindref="member">u8</ref><sp/><ref refid="structMMC__EXT__CSD_1af089b2f107479b03d2ee70925d38bf18" kindref="member">Reserved7</ref>;</highlight></codeline>
+<codeline lineno="107" refid="structMMC__EXT__CSD_1aa7d4dca49835fed5d69cfcb27d7cd564" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lib__sdc_8h_1af3b86d961da0a3575b4f99c9ffaf01fd" kindref="member">u8</ref><sp/><ref refid="structMMC__EXT__CSD_1aa7d4dca49835fed5d69cfcb27d7cd564" kindref="member">S_C_VCCQ</ref>;</highlight></codeline>
+<codeline lineno="108" refid="structMMC__EXT__CSD_1a228e0c40dcf1195fb87a5f0f3d6dc29c" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lib__sdc_8h_1af3b86d961da0a3575b4f99c9ffaf01fd" kindref="member">u8</ref><sp/><ref refid="structMMC__EXT__CSD_1a228e0c40dcf1195fb87a5f0f3d6dc29c" kindref="member">S_C_VCC</ref>;</highlight></codeline>
+<codeline lineno="109" refid="structMMC__EXT__CSD_1af040a55f012bfc28f6264c5cef698a38" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lib__sdc_8h_1af3b86d961da0a3575b4f99c9ffaf01fd" kindref="member">u8</ref><sp/><ref refid="structMMC__EXT__CSD_1af040a55f012bfc28f6264c5cef698a38" kindref="member">HC_WP_GRP_SIZE</ref>;</highlight></codeline>
+<codeline lineno="110" refid="structMMC__EXT__CSD_1ad96dadc0d22f9a0b0502e8358f9fbf77" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lib__sdc_8h_1af3b86d961da0a3575b4f99c9ffaf01fd" kindref="member">u8</ref><sp/><ref refid="structMMC__EXT__CSD_1ad96dadc0d22f9a0b0502e8358f9fbf77" kindref="member">REL_WR_SEC_C</ref>;</highlight></codeline>
+<codeline lineno="111" refid="structMMC__EXT__CSD_1ac5847a4189f466f83e83d7ecdfd4a0b0" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lib__sdc_8h_1af3b86d961da0a3575b4f99c9ffaf01fd" kindref="member">u8</ref><sp/><ref refid="structMMC__EXT__CSD_1ac5847a4189f466f83e83d7ecdfd4a0b0" kindref="member">ERASE_TIMEOUT_MULT</ref>;</highlight></codeline>
+<codeline lineno="112" refid="structMMC__EXT__CSD_1af98669a9dcb0296ac689cf1b32735673" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lib__sdc_8h_1af3b86d961da0a3575b4f99c9ffaf01fd" kindref="member">u8</ref><sp/><ref refid="structMMC__EXT__CSD_1af98669a9dcb0296ac689cf1b32735673" kindref="member">HC_ERASE_GRP_SIZE</ref>;</highlight></codeline>
+<codeline lineno="113" refid="structMMC__EXT__CSD_1a62d66b461d4455c4c07554c7291578d0" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lib__sdc_8h_1af3b86d961da0a3575b4f99c9ffaf01fd" kindref="member">u8</ref><sp/><ref refid="structMMC__EXT__CSD_1a62d66b461d4455c4c07554c7291578d0" kindref="member">ACC_SIZE</ref>;</highlight></codeline>
+<codeline lineno="114" refid="structMMC__EXT__CSD_1ac625505835063145f520e185124b5e95" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lib__sdc_8h_1af3b86d961da0a3575b4f99c9ffaf01fd" kindref="member">u8</ref><sp/><ref refid="structMMC__EXT__CSD_1ac625505835063145f520e185124b5e95" kindref="member">BOOT_SIZE_MULTI</ref>;<sp/></highlight><highlight class="comment">/*<sp/>[226]<sp/>R<sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="115" refid="structMMC__EXT__CSD_1a31eff3452942bfe80e471cf17860fd3e" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lib__sdc_8h_1af3b86d961da0a3575b4f99c9ffaf01fd" kindref="member">u8</ref><sp/><ref refid="structMMC__EXT__CSD_1a31eff3452942bfe80e471cf17860fd3e" kindref="member">Reserved6</ref>;<sp/><sp/><sp/></highlight><highlight class="comment">/*<sp/>[227]<sp/>,<sp/>(embedded<sp/>mmc<sp/>)is<sp/>2<sp/>bytes<sp/>width.<sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="116" refid="structMMC__EXT__CSD_1ad22ac61751f2f723594e22d0277a3d48" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lib__sdc_8h_1af3b86d961da0a3575b4f99c9ffaf01fd" kindref="member">u8</ref><sp/><ref refid="structMMC__EXT__CSD_1ad22ac61751f2f723594e22d0277a3d48" kindref="member">BOOT_INFO</ref>;<sp/><sp/><sp/></highlight><highlight class="comment">/*<sp/>[228]<sp/>R<sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="117" refid="structMMC__EXT__CSD_1afa309d0fe38dc1cbae5d28c6694d825f" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lib__sdc_8h_1af3b86d961da0a3575b4f99c9ffaf01fd" kindref="member">u8</ref><sp/><ref refid="structMMC__EXT__CSD_1afa309d0fe38dc1cbae5d28c6694d825f" kindref="member">SEC_TRIM_MULT</ref>;</highlight></codeline>
+<codeline lineno="118" refid="structMMC__EXT__CSD_1ae3c6accfc0c52f16465440341a98a5b0" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lib__sdc_8h_1af3b86d961da0a3575b4f99c9ffaf01fd" kindref="member">u8</ref><sp/><ref refid="structMMC__EXT__CSD_1ae3c6accfc0c52f16465440341a98a5b0" kindref="member">SEC_ERASE_MULT</ref>;</highlight></codeline>
+<codeline lineno="119" refid="structMMC__EXT__CSD_1a317eb75996f21cd08092bf624e5a1db0" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lib__sdc_8h_1af3b86d961da0a3575b4f99c9ffaf01fd" kindref="member">u8</ref><sp/><ref refid="structMMC__EXT__CSD_1a317eb75996f21cd08092bf624e5a1db0" kindref="member">SEC_FEATURE_SUPPORT</ref>;</highlight></codeline>
+<codeline lineno="120" refid="structMMC__EXT__CSD_1a3607a91f1d9224e7718ad23be7e12e85" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lib__sdc_8h_1af3b86d961da0a3575b4f99c9ffaf01fd" kindref="member">u8</ref><sp/><ref refid="structMMC__EXT__CSD_1a3607a91f1d9224e7718ad23be7e12e85" kindref="member">TRIM_MULT</ref>;</highlight></codeline>
+<codeline lineno="121" refid="structMMC__EXT__CSD_1a25e389f573537a6498ac22e0bdb45718" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lib__sdc_8h_1af3b86d961da0a3575b4f99c9ffaf01fd" kindref="member">u8</ref><sp/><ref refid="structMMC__EXT__CSD_1a25e389f573537a6498ac22e0bdb45718" kindref="member">Reserved5</ref>;</highlight></codeline>
+<codeline lineno="122" refid="structMMC__EXT__CSD_1ab256ee3f24e1eaf1a95d50bccd9fe181" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lib__sdc_8h_1af3b86d961da0a3575b4f99c9ffaf01fd" kindref="member">u8</ref><sp/><ref refid="structMMC__EXT__CSD_1ab256ee3f24e1eaf1a95d50bccd9fe181" kindref="member">MIN_PERF_DDR_R_8_52</ref>;</highlight></codeline>
+<codeline lineno="123" refid="structMMC__EXT__CSD_1a021f76ed4d40d33a9f228e36557de957" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lib__sdc_8h_1af3b86d961da0a3575b4f99c9ffaf01fd" kindref="member">u8</ref><sp/><ref refid="structMMC__EXT__CSD_1a021f76ed4d40d33a9f228e36557de957" kindref="member">MIN_PERF_DDR_W_8_52</ref>;</highlight></codeline>
+<codeline lineno="124" refid="structMMC__EXT__CSD_1a140ff8507f3c4f8d0c1575b445bf3537" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lib__sdc_8h_1af3b86d961da0a3575b4f99c9ffaf01fd" kindref="member">u8</ref><sp/>Reserved4[2];</highlight></codeline>
+<codeline lineno="125" refid="structMMC__EXT__CSD_1a5ea084bb6ea10a52a7614a9c2811efca" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lib__sdc_8h_1af3b86d961da0a3575b4f99c9ffaf01fd" kindref="member">u8</ref><sp/><ref refid="structMMC__EXT__CSD_1a5ea084bb6ea10a52a7614a9c2811efca" kindref="member">PWR_CL_DDR_52_195</ref>;<sp/><sp/><sp/></highlight><highlight class="comment">/*<sp/>[238]<sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="126" refid="structMMC__EXT__CSD_1a086938996342fdffebbcf730fc1ccda1" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lib__sdc_8h_1af3b86d961da0a3575b4f99c9ffaf01fd" kindref="member">u8</ref><sp/><ref refid="structMMC__EXT__CSD_1a086938996342fdffebbcf730fc1ccda1" kindref="member">PWR_CL_DDR_52_360</ref>;<sp/><sp/><sp/></highlight><highlight class="comment">/*<sp/>[239]<sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="127" refid="structMMC__EXT__CSD_1a66accfb3c824b11555bf6977207de4ec" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lib__sdc_8h_1af3b86d961da0a3575b4f99c9ffaf01fd" kindref="member">u8</ref><sp/><ref refid="structMMC__EXT__CSD_1a66accfb3c824b11555bf6977207de4ec" kindref="member">Reserved3</ref>;</highlight></codeline>
+<codeline lineno="128" refid="structMMC__EXT__CSD_1ab6da6c322998f10b51528b5d86893ea8" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lib__sdc_8h_1af3b86d961da0a3575b4f99c9ffaf01fd" kindref="member">u8</ref><sp/><ref refid="structMMC__EXT__CSD_1ab6da6c322998f10b51528b5d86893ea8" kindref="member">INI_TIMEOUT_AP</ref>;<sp/><sp/></highlight><highlight class="comment">/*<sp/>[241]<sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="129" refid="structMMC__EXT__CSD_1abd9297e6c7d47e107b57f8f7d4615680" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lib__sdc_8h_1af3b86d961da0a3575b4f99c9ffaf01fd" kindref="member">u8</ref><sp/>Reserved2[262];</highlight></codeline>
+<codeline lineno="130" refid="structMMC__EXT__CSD_1ad9b861694d53495f29fff2e5ad768f04" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lib__sdc_8h_1af3b86d961da0a3575b4f99c9ffaf01fd" kindref="member">u8</ref><sp/><ref refid="structMMC__EXT__CSD_1ad9b861694d53495f29fff2e5ad768f04" kindref="member">S_CMD_SET</ref>;<sp/><sp/><sp/></highlight><highlight class="comment">/*<sp/>[504]<sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="131" refid="structMMC__EXT__CSD_1a928d389791f02611e72564bae068ad57" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="lib__sdc_8h_1af3b86d961da0a3575b4f99c9ffaf01fd" kindref="member">u8</ref><sp/>Reserved1[7];<sp/><sp/><sp/><sp/></highlight><highlight class="comment">/*<sp/>[511:505]<sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="132"><highlight class="normal">}<sp/><ref refid="structMMC__EXT__CSD" kindref="compound">MMC_EXT_CSD</ref>;</highlight></codeline>
+<codeline lineno="133"><highlight class="normal"></highlight><highlight class="preprocessor">#pragma<sp/>pack()</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="134"><highlight class="normal"></highlight></codeline>
+<codeline lineno="135"><highlight class="normal"></highlight><highlight class="comment">/*<sp/>CMD<sp/>INDEX<sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="136" refid="ftsdc021__mmc_8h_1a2ca3ba44777a23f6df397c2cfcd07aa4" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SDHCI_MMC_SWITCH<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>6</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="137" refid="ftsdc021__mmc_8h_1a86cb73dc3d576f7491d758004a8ac1b7" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>SDHCI_MMC_VENDOR_CMD<sp/><sp/><sp/><sp/>62</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="138"><highlight class="normal"></highlight></codeline>
+<codeline lineno="139"><highlight class="normal"></highlight><highlight class="comment">/*<sp/>Cmd<sp/>Set<sp/>[2:0]<sp/>of<sp/>argument<sp/>SWITCH<sp/>command*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="140" refid="ftsdc021__mmc_8h_1abd7fa757ff87bd644d5b372be08d37b2" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>EXT_CSD_CMD_SET_NORMAL<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(1&lt;&lt;0)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="141" refid="ftsdc021__mmc_8h_1a0c6de5a990a956edda8bbae16af695a6" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>EXT_CSD_CMD_SET_SECURE<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(1&lt;&lt;1)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="142" refid="ftsdc021__mmc_8h_1a4507c48bbec9a091f0e9a3fb60bdffbd" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>EXT_CSD_CMD_SET_CPSECURE<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(1&lt;&lt;2)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="143"><highlight class="normal"></highlight></codeline>
+<codeline lineno="144"><highlight class="normal"></highlight><highlight class="comment">/*<sp/>Offset<sp/>at<sp/>EXT<sp/>CSD<sp/>to<sp/>access<sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="145" refid="ftsdc021__mmc_8h_1a2e76a5a1984984a578eb299fe809cd8d" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>EXT_CSD_PARTITION_SETTING_COMPLETED<sp/>156</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="146" refid="ftsdc021__mmc_8h_1a9275acf4209708be16d4dca03d535c06" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>EXT_CSD_PARTITION_CONF<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>179</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="147" refid="ftsdc021__mmc_8h_1a1e22ba024443772d93228148802dcd30" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>EXT_CSD_BUS_WIDTH<sp/><sp/><sp/><sp/><sp/><sp/><sp/>183<sp/></highlight><highlight class="comment">/*<sp/>R/W<sp/>*/</highlight><highlight class="preprocessor"></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="148" refid="ftsdc021__mmc_8h_1ac00579caf34817310cb3135ffac40bdc" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>EXT_CSD_HS_TIMING<sp/><sp/><sp/><sp/><sp/><sp/><sp/>185<sp/></highlight><highlight class="comment">/*<sp/>R/W<sp/>*/</highlight><highlight class="preprocessor"></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="149" refid="ftsdc021__mmc_8h_1ae13b357e4e71a2b34bfc98e1b54ab99d" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>EXT_CSD_CARD_TYPE<sp/><sp/><sp/><sp/><sp/><sp/><sp/>196<sp/></highlight><highlight class="comment">/*<sp/>RO<sp/>*/</highlight><highlight class="preprocessor"></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="150" refid="ftsdc021__mmc_8h_1ac536b29ebfbae3bd6eaddb7a7369a62e" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>EXT_CSD_SEC_CNT<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>212<sp/></highlight><highlight class="comment">/*<sp/>RO,<sp/>4<sp/>bytes<sp/>*/</highlight><highlight class="preprocessor"></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="151" refid="ftsdc021__mmc_8h_1a436d9787f297585dce28a6acbbd7c2d3" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>EXT_CSD_BOOT_SIZE_MULT<sp/><sp/>226</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="152"><highlight class="normal"></highlight></codeline>
+<codeline lineno="153"><highlight class="normal"></highlight></codeline>
+<codeline lineno="154" refid="ftsdc021__mmc_8h_1a45500795802e71be5b3f993f2dc6387f" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>EXT_CSD_Command_set<sp/><sp/><sp/><sp/><sp/>0x0</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="155" refid="ftsdc021__mmc_8h_1a6487d1c0adbf364b8254841d7bcd2d10" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>EXT_CSD_Set_bit<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>0x1</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="156" refid="ftsdc021__mmc_8h_1acb84355b15c307b0b4c06dcf4a18d0b6" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>EXT_CSD_Clear_byte<sp/><sp/><sp/><sp/><sp/><sp/>0x2</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="157" refid="ftsdc021__mmc_8h_1abf0b71e8940024d4f575464a0dd6e34a" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>EXT_CSD_Write_byte<sp/><sp/><sp/><sp/><sp/><sp/>0x3</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="158"><highlight class="normal"></highlight></codeline>
+<codeline lineno="159" refid="ftsdc021__mmc_8h_1a34d1cee21b40b25f12be9d38bf7496f9" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>EXT_CSD_Bus8bit<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>0x2</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="160" refid="ftsdc021__mmc_8h_1a61552a2e7f79ab501f68070694d29251" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>EXT_CSD_Bus4bit<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>0x1</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="161" refid="ftsdc021__mmc_8h_1a4018e3fd379174940f582762552c2307" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>EXT_CSD_Bus1bit<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>0x0</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="162"><highlight class="normal"></highlight></codeline>
+<codeline lineno="163" refid="ftsdc021__mmc_8h_1ab064f6294879c7aace71da1d6fceadb7" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>MMC_CMD6_Access_mode(x)<sp/>(u32)(<sp/>x<sp/>&lt;&lt;<sp/>24)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="164" refid="ftsdc021__mmc_8h_1a842a5748a29d0efff2885315bbc63f47" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>MMC_CMD6_Index(x)<sp/><sp/><sp/><sp/><sp/><sp/><sp/>(u32)(<sp/>x<sp/>&lt;&lt;<sp/>16)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="165" refid="ftsdc021__mmc_8h_1a43b6fa2d0793f5d0fff11705f09b130a" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>MMC_CMD6_Value(x)<sp/><sp/><sp/><sp/><sp/><sp/><sp/>(u32)(<sp/>x<sp/>&lt;&lt;<sp/>8)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="166" refid="ftsdc021__mmc_8h_1a5af8326a264f9a3647545e98052d3cd5" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>MMC_CMD6_Cmd_set(x)<sp/><sp/><sp/><sp/><sp/>(u32)(<sp/>x<sp/>)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="167"><highlight class="normal"></highlight></codeline>
+<codeline lineno="168" refid="ftsdc021__mmc_8h_1af65eb7333e7fca111303aa5a4cbef094" refkind="member"><highlight class="normal"></highlight><highlight class="preprocessor">#define<sp/>MMC_CARD_BUSY<sp/><sp/><sp/>0x80000000UL<sp/><sp/></highlight><highlight class="comment">/*<sp/>Card<sp/>Power<sp/>up<sp/>status<sp/>bit<sp/>*/</highlight><highlight class="preprocessor"></highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="169"><highlight class="normal"></highlight></codeline>
+<codeline lineno="170"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight></codeline>
+    </programlisting>
+    <location file="arcs-base/hal/chip/arcs/include/register/ftsdc021_mmc.h"/>
+  </compounddef>
+</doxygen>
